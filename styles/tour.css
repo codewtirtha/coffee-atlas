@@ -1,0 +1,1113 @@
+/* The guided tour (src/player/tour.js): the card of the pilot, the bright opening, the ring and the pointing hand. All names begin with tr- */
+#tour {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+  color: #33200f;
+  font: 400 17px/1.38 var(--sans);
+  transition: opacity 0.3s;
+}
+#tour.away {
+  opacity: 0;
+  visibility: hidden;
+}
+#tour button {
+  font: inherit;
+}
+
+.tr-dim {
+  position: absolute;
+  inset: 0;
+  background: #1a0d05;
+  opacity: 0;
+  transition: opacity 0.35s;
+  pointer-events: none;
+  touch-action: none;
+}
+.tr-dim.on {
+  opacity: 0.6;
+}
+.tr-dim.hold {
+  pointer-events: auto;
+}
+
+.tr-ring {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 0.25s;
+  box-shadow:
+    0 0 0 1.5px #2a170b,
+    0 0 0 5px #e9c27a,
+    0 0 0 6.5px #2a170b,
+    0 0 30px 10px #ffd98a70;
+}
+.eye .tr-ring {
+  opacity: 1;
+}
+.tr-ring::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: inherit;
+  animation: tr-pulse 1.7s ease-out infinite;
+}
+@keyframes tr-pulse {
+  0% {
+    box-shadow: 0 0 0 0 #ffe2a0d0;
+  }
+  75%,
+  100% {
+    box-shadow: 0 0 0 20px #ffe2a000;
+  }
+}
+.tr-ring.no {
+  animation: tr-flash 0.5s;
+}
+@keyframes tr-flash {
+  0%,
+  60% {
+    filter: brightness(1.7);
+  }
+  30%,
+  100% {
+    filter: none;
+  }
+}
+
+/* the hand taps, or draws the map along */
+.tr-hand {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.tr-hand.on {
+  opacity: 1;
+}
+.tr-hand > div {
+  position: absolute;
+  transform-origin: 0 0;
+  transform: scaleX(var(--s, 1)) rotate(var(--r, 0deg));
+}
+.tr-hand svg {
+  position: absolute;
+  left: -20px;
+  top: -20px;
+  width: 150px;
+  height: 240px;
+  overflow: visible;
+  filter: drop-shadow(0 7px 7px #1a0c0480);
+  transform-origin: 20px 20px;
+  scale: 0.8;
+  animation: tr-tap 1.5s ease-in-out infinite;
+}
+.tr-hand i {
+  position: absolute;
+  left: -17px;
+  top: -17px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2.5px solid #fff3cf;
+  animation: tr-drop 1.5s ease-out infinite;
+}
+@keyframes tr-tap {
+  0%,
+  22%,
+  100% {
+    translate: 0 0;
+  }
+  60% {
+    translate: 11px 18px;
+  }
+}
+@keyframes tr-drop {
+  0%,
+  6% {
+    transform: scale(0.25);
+    opacity: 0;
+  }
+  14% {
+    opacity: 1;
+  }
+  55%,
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+.tr-hand.drag svg {
+  animation: tr-drag 2.8s ease-in-out infinite;
+}
+.tr-hand.drag i {
+  display: none;
+}
+@keyframes tr-drag {
+  0%,
+  100% {
+    translate: 70px 14px;
+  }
+  12% {
+    translate: 70px 0;
+  }
+  50% {
+    translate: -90px 0;
+  }
+  62% {
+    translate: -90px 14px;
+  }
+}
+
+/* the card */
+.tr-card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: min(468px, calc(100vw - 16px));
+  padding: 17px 20px 12px 112px;
+  pointer-events: auto;
+  background:
+    var(--t-sheet, none) center/100% 100%,
+    #efe0bb;
+  border-radius: 10px;
+  box-shadow:
+    0 0 0 1.5px #2a170b,
+    inset 0 0 0 5px #efe0bb66,
+    inset 0 0 0 6px #7a5a3866,
+    0 14px 34px #120804b0;
+  transition:
+    transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 0.25s;
+}
+.tr-card.gone {
+  opacity: 0;
+  pointer-events: none;
+}
+.tr-card.no {
+  animation: tr-shake 0.4s;
+}
+@keyframes tr-shake {
+  20%,
+  60% {
+    margin-left: -5px;
+  }
+  40%,
+  80% {
+    margin-left: 5px;
+  }
+}
+.tr-face {
+  position: absolute;
+  left: -12px;
+  top: -30px;
+  width: 112px;
+  height: 112px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: default;
+  filter: drop-shadow(0 5px 8px #1a0c0470);
+}
+.tr-face svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.pl-scarf {
+  transform-origin: 78px 98px;
+  animation: tr-scarf 2.3s ease-in-out infinite;
+}
+@keyframes tr-scarf {
+  0%,
+  100% {
+    transform: rotate(-3deg) scaleY(1);
+  }
+  50% {
+    transform: rotate(4deg) scaleY(0.9);
+  }
+}
+.pl-eye {
+  transform-origin: 60px 62px;
+  animation: tr-blink 4.6s infinite;
+}
+@keyframes tr-blink {
+  0%,
+  95%,
+  100% {
+    transform: scaleY(1);
+  }
+  97% {
+    transform: scaleY(0.1);
+  }
+}
+.tr-card.in .tr-body {
+  animation: tr-in 0.4s both;
+}
+@keyframes tr-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+.tr-body {
+  min-height: 58px;
+}
+.tr-card h2 {
+  margin: 0 26px 3px 0;
+  font: 700 23px/1.1 var(--show);
+  letter-spacing: -0.01em;
+  color: #3a2010;
+  text-wrap: balance;
+}
+.tr-card p {
+  margin: 0;
+  max-width: 34em;
+  text-wrap: pretty;
+}
+.tr-card p b {
+  font-weight: 700;
+  color: #8a3414;
+}
+.tr-act {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.tr-act:not(:empty) {
+  margin-top: 11px;
+}
+#tour .btn.go {
+  padding: 9px 26px;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.01em;
+}
+.tr-x {
+  position: absolute;
+  right: 7px;
+  top: 7px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: #6a4a2c;
+  cursor: pointer;
+}
+.tr-x:hover {
+  background: #3a241518;
+  color: #33200f;
+}
+.tr-x svg {
+  width: 17px;
+  height: 17px;
+}
+.tr-foot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 13px 0 0 -92px;
+  padding-top: 9px;
+  border-top: 1px solid #b6955f80;
+}
+.tr-skip {
+  margin-left: auto;
+  min-height: 34px;
+  padding: 4px 6px;
+  border: 0;
+  background: none;
+  color: #6a4326;
+  font-size: 15px !important;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-color: #b6955f;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.tr-skip:hover {
+  color: #8a3414;
+}
+.tr-skip[hidden] {
+  display: none;
+}
+
+/* the route line with the plane */
+.tr-way {
+  position: relative;
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 330px;
+  --n: 25px;
+}
+.tr-way::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: calc(50% - 1px);
+  border-top: 2.5px dotted #9a7746;
+}
+.tr-way li {
+  position: relative;
+  width: var(--n);
+  height: var(--n);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f3e4c1;
+  color: #8d6d44;
+  box-shadow: 0 0 0 1.5px #b6955f;
+}
+.tr-way li svg {
+  width: 60%;
+  height: 60%;
+}
+.tr-way li.ok {
+  color: #ffe9cf;
+  background: radial-gradient(circle at 38% 30%, #c04a34, #8c2a1c 62%, #6d1d12);
+  box-shadow: 0 0 0 1.5px #5a160c;
+}
+.tr-way li.on {
+  color: #4a301c;
+  background: #ffe7ac;
+  box-shadow:
+    0 0 0 1.5px #2a170b,
+    0 0 0 4px #e9c27a;
+}
+.tr-fly {
+  position: absolute;
+  left: calc(var(--n) / 2 + (100% - var(--n)) * var(--k, 0));
+  top: -13px;
+  width: 34px;
+  height: 21px;
+  margin-left: -10px;
+  transition: left 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+  filter: drop-shadow(0 2px 1px #2a170b60);
+}
+.tr-fly svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: tr-bob 1.9s ease-in-out infinite;
+}
+@keyframes tr-bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-2.5px) rotate(1deg);
+  }
+}
+
+/* small round seals: parchment while open, red wax when earned */
+.tr-seal {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #6a4a2c;
+  background: radial-gradient(circle, #f7ead0, #dcc593);
+  box-shadow:
+    0 0 0 1.5px #3a2415,
+    inset 0 0 0 2.5px #f6ead0,
+    inset 0 0 0 3.5px #a1804e;
+}
+.tr-seal svg {
+  width: 54%;
+  height: 54%;
+}
+.tr-seal.on {
+  color: #ffe9cf;
+  background: radial-gradient(circle at 38% 30%, #c04a34, #8c2a1c 62%, #6d1d12);
+  box-shadow:
+    0 2px 5px #1a0a0690,
+    inset 0 0 0 3px #a53a28,
+    inset 0 0 0 4.5px #6d1d12,
+    inset 2px 3px 5px #f0a08466;
+}
+.tr-seal.pop {
+  width: 58px;
+  height: 58px;
+  animation: tr-pop 0.55s cubic-bezier(0.2, 1.7, 0.4, 1) both;
+}
+@keyframes tr-pop {
+  from {
+    transform: scale(2.4) rotate(-24deg);
+    opacity: 0;
+  }
+}
+.tr-slots {
+  display: flex;
+  gap: 8px;
+}
+.tr-card.yay .tr-act {
+  position: absolute;
+  right: 20px;
+  top: 12px;
+  margin: 0;
+}
+.tr-card.yay p {
+  font: 700 23px/1.15 var(--show);
+  padding: 14px 70px 14px 0;
+}
+.tr-card.yay p b {
+  color: #3a2010;
+}
+.tr-card.yay .tr-x {
+  display: none;
+}
+
+/* welcome: three seals make a stamp */
+.tr-card.mid {
+  width: min(560px, calc(100vw - 16px));
+  padding: 26px 30px 16px 172px;
+}
+.tr-card.mid .tr-face {
+  width: 176px;
+  height: 176px;
+  left: -18px;
+  top: -26px;
+}
+.tr-card.mid h2 {
+  font-size: 33px;
+  margin-bottom: 7px;
+}
+.tr-card.mid p {
+  font-size: 18.5px;
+}
+.tr-card.mid .tr-foot {
+  margin-left: -146px;
+  padding-bottom: 20px;
+}
+.tr-card.mid .tr-way {
+  max-width: none;
+  padding: 0 22px;
+}
+.tr-card.mid .tr-way::before {
+  left: 34px;
+  right: 34px;
+}
+.tr-card.mid .tr-fly {
+  left: calc(22px + var(--n) / 2 + (100% - 44px - var(--n)) * var(--k, 0));
+}
+.tr-card.mid .tr-way li::after {
+  content: attr(title);
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 50%;
+  transform: translateX(-50%);
+  font: 400 13.5px/1 var(--sans);
+  color: #6a4a2c;
+  white-space: nowrap;
+}
+#tour .tr-card.mid .btn.go {
+  font-size: 20px;
+  padding: 10px 38px;
+  min-height: 48px;
+}
+.tr-goal {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  margin-bottom: 4px;
+}
+.tr-goal .tr-seal {
+  width: 46px;
+  height: 46px;
+  animation: tr-turnred 6s infinite;
+}
+.tr-goal .tr-seal:nth-child(2) {
+  animation-delay: 0.5s;
+}
+.tr-goal .tr-seal:nth-child(3) {
+  animation-delay: 1s;
+}
+@keyframes tr-turnred {
+  0%,
+  8% {
+    color: #6a4a2c;
+    background: radial-gradient(circle, #f7ead0, #dcc593);
+  }
+  12%,
+  92% {
+    color: #ffe9cf;
+    background: radial-gradient(circle at 38% 30%, #c04a34, #8c2a1c 62%, #6d1d12);
+  }
+  98%,
+  100% {
+    color: #6a4a2c;
+    background: radial-gradient(circle, #f7ead0, #dcc593);
+  }
+}
+.tr-to {
+  width: 34px;
+  height: 16px;
+  color: #8a6a3c;
+  margin: 0 3px;
+}
+.tr-stamp {
+  width: 92px;
+  height: 92px;
+  margin: -14px 0;
+  rotate: -7deg;
+}
+.tr-stamp svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* slim: one line, for the stops where the screen itself matters */
+.tr-card.slim {
+  width: min(548px, calc(100vw - 16px));
+  padding: 13px 46px 9px 96px;
+}
+.tr-card.slim .tr-face {
+  width: 94px;
+  height: 94px;
+  left: -8px;
+  top: -10px;
+}
+.tr-card.slim:not(.yay) .tr-body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 40px;
+}
+.tr-card.slim:not(.yay) .tr-say {
+  flex: 1;
+}
+.tr-card.slim .tr-act {
+  margin-top: 0;
+  flex-wrap: nowrap;
+}
+.tr-card.slim .tr-foot {
+  margin: 8px -34px 0 0;
+  padding-top: 6px;
+}
+
+/* mini: only the face, with a hint that can be folded away */
+.tr-card.mini {
+  width: min(340px, calc(100vw - 16px));
+  padding: 11px 44px 11px 82px;
+  font-size: 16px;
+  line-height: 1.3;
+}
+.tr-card.mini .tr-face {
+  width: 76px;
+  height: 76px;
+  left: -4px;
+  top: -4px;
+  cursor: pointer;
+}
+.tr-card.mini .tr-foot {
+  display: none;
+}
+.tr-card.mini .tr-act {
+  margin: 2px 0 -4px;
+}
+.tr-card.mini .tr-skip {
+  margin: 0;
+  padding-left: 0;
+}
+.tr-card.mini.shut {
+  width: 62px;
+  height: 62px;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.tr-card.mini.shut .tr-face {
+  width: 62px;
+  height: 62px;
+  left: 0;
+  top: 0;
+}
+.tr-card.mini.shut .tr-body,
+.tr-card.mini.shut .tr-x {
+  display: none;
+}
+
+/* the last card: wings, and a fan of pictures to choose from */
+.tr-card.fan {
+  width: min(880px, calc(100vw - 16px));
+  max-height: calc(100vh - 16px);
+  max-height: calc(100dvh - 16px);
+  padding: 12px 34px 20px;
+  overflow: hidden auto;
+  text-align: center;
+}
+.tr-card.fan .tr-face,
+.tr-card.fan .tr-foot {
+  display: none;
+}
+.tr-wings {
+  width: 268px;
+  margin: 0 auto -2px;
+  animation: tr-wing 0.8s cubic-bezier(0.2, 1.5, 0.4, 1) both;
+}
+.tr-wings svg {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 4px 5px #1a0c0460);
+}
+@keyframes tr-wing {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}
+.tr-card.fan h2 {
+  margin: 0 20px 2px;
+}
+.tr-card.fan p {
+  margin: 0 auto;
+}
+.tr-card.fan .tr-act {
+  flex-direction: column;
+  margin-top: 15px;
+  gap: 16px;
+}
+.tr-fan {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.tr-fan button {
+  display: grid;
+  align-content: start;
+  gap: 1px;
+  padding: 7px 7px 11px;
+  border: 0;
+  border-radius: 6px;
+  background: #fffaf0;
+  color: #33200f;
+  text-align: center;
+  box-shadow:
+    0 0 0 1px #8a6a3c,
+    0 5px 12px #2a170b50;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  animation: tr-deal 0.5s both;
+}
+.tr-fan button:nth-child(odd) {
+  rotate: -0.9deg;
+}
+.tr-fan button:nth-child(even) {
+  rotate: 0.8deg;
+}
+.tr-fan button:nth-child(2) {
+  animation-delay: 0.07s;
+}
+.tr-fan button:nth-child(3) {
+  animation-delay: 0.14s;
+}
+.tr-fan button:nth-child(4) {
+  animation-delay: 0.21s;
+}
+.tr-fan button:nth-child(5) {
+  animation-delay: 0.28s;
+}
+.tr-fan button:nth-child(6) {
+  animation-delay: 0.35s;
+}
+@keyframes tr-deal {
+  from {
+    opacity: 0;
+    translate: 0 26px;
+  }
+}
+.tr-fan button:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 0 0 1.5px #a3572a,
+    0 11px 20px #2a170b66;
+}
+.tr-pic {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 124px;
+  margin-bottom: 7px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #dcc593;
+  color: #6a4a2c;
+}
+.tr-pic img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tr-pic svg {
+  width: 46px;
+  height: 46px;
+}
+.tr-pic.veil img {
+  filter: sepia(0.9) brightness(0.62) blur(1.5px);
+}
+.tr-pic em {
+  position: relative;
+  font: 700 74px/1 var(--show);
+  color: #ffe9c0;
+  text-shadow: 0 3px 8px #1a0c04;
+}
+.tr-fan b {
+  font: 700 18px/1.15 var(--show);
+}
+.tr-fan small {
+  font-size: 14.5px;
+  line-height: 1.25;
+  color: #6a4a2c;
+}
+
+/* what the bag reports is said by the pilot meanwhile */
+.touring #cheer {
+  display: none;
+}
+/* while the pilot talks about the map, the panels on it step back */
+.tr-quiet .hubp,
+.tr-quiet .lens,
+.tr-quiet .props {
+  opacity: 0 !important;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+
+/* the ticket on the title page */
+.tkt {
+  position: relative;
+  display: grid;
+  grid-template-columns: 96px 1fr auto;
+  align-items: center;
+  gap: 0 14px;
+  width: min(480px, 100%);
+  margin: 0 0 15px;
+  padding: 10px 0 10px 12px;
+  border: 0;
+  color: #33200f;
+  text-align: left;
+  font: 400 16px/1.25 var(--sans);
+  background: none;
+  cursor: pointer;
+  filter: drop-shadow(0 6px 10px #120804a0);
+  transition:
+    filter 0.15s,
+    transform 0.15s;
+}
+.tkt::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    var(--t-sheet, none) center/100% 100%,
+    #efe0bb;
+  border-radius: 9px;
+  -webkit-mask:
+    radial-gradient(circle 9px at calc(100% - 92px) 0, #0000 98%, #000) top/100% 51% no-repeat,
+    radial-gradient(circle 9px at calc(100% - 92px) 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
+  mask:
+    radial-gradient(circle 9px at calc(100% - 92px) 0, #0000 98%, #000) top/100% 51% no-repeat,
+    radial-gradient(circle 9px at calc(100% - 92px) 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
+}
+.tkt:hover {
+  filter: drop-shadow(0 8px 13px #120804b0) brightness(1.05);
+  transform: translateY(-1px);
+}
+.tkt .pilot {
+  display: block;
+  width: 96px;
+  height: 96px;
+}
+.tkt small {
+  display: block;
+  font-size: 15.5px;
+  color: #7a5230;
+}
+.tkt b {
+  display: block;
+  margin: 1px 0 3px;
+  font: 700 25px/1.05 var(--show);
+  letter-spacing: -0.01em;
+  color: #33200f;
+}
+.tkt em {
+  display: block;
+  font-style: normal;
+  color: #5a3c22;
+}
+.tkt .go2 {
+  align-self: stretch;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 3px;
+  width: 92px;
+  margin: -10px 0;
+  border-left: 2px dashed #a1804e;
+  border-radius: 0 9px 9px 0;
+  background: linear-gradient(#cf7f42, #a3572a 45%, #7d3a18);
+  color: #fff0d2;
+  font: 700 17px/1 var(--sans);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  box-shadow: inset 0 1px 0 #f0c58a;
+}
+.tkt .go2 svg {
+  width: 50px;
+  height: 31px;
+}
+.tkt:hover .go2 svg {
+  animation: tr-bob 0.9s ease-in-out infinite;
+}
+.flown {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+}
+.wingb {
+  flex: none;
+  width: 124px;
+}
+.wingb svg {
+  display: block;
+  width: 100%;
+} /* the wings beside the rank in the passport */
+
+@media (max-width: 700px) {
+  #tour {
+    font-size: 16px;
+    line-height: 1.32;
+  }
+  .tr-card {
+    padding: 12px 14px 8px 86px;
+  }
+  .tr-face {
+    width: 84px;
+    height: 84px;
+    left: -3px;
+    top: -8px;
+  }
+  .tr-card h2 {
+    font-size: 20px;
+  }
+  .tr-foot {
+    margin: 9px 0 0 -72px;
+    padding-top: 6px;
+    gap: 10px;
+  }
+  .tr-way {
+    --n: 22px;
+  }
+  .tr-skip {
+    font-size: 14.5px !important;
+  }
+  .tr-hand svg {
+    scale: 0.62;
+  }
+  .tr-act:not(:empty) {
+    margin-top: 8px;
+  }
+  .tr-card.slim {
+    padding: 9px 40px 6px 74px;
+  }
+  .tr-card.slim .tr-way {
+    --n: 18px;
+  }
+  .tr-card.slim .tr-face {
+    width: 72px;
+    height: 72px;
+    left: -2px;
+    top: -4px;
+  }
+  .tr-card.slim .tr-foot {
+    margin: 6px -28px 0 0;
+  }
+  .tr-card.slim .tr-seal:not(.pop) {
+    width: 27px;
+    height: 27px;
+  }
+  .tr-slots {
+    gap: 5px;
+  }
+  .tr-card.slim:not(.yay) .tr-body {
+    gap: 10px;
+  }
+  .tr-card.yay p {
+    font-size: 20px;
+    padding: 10px 62px 10px 0;
+  }
+  .tr-seal.pop {
+    width: 50px;
+    height: 50px;
+  }
+  .tr-card.yay .tr-act {
+    right: 14px;
+    top: 8px;
+  }
+  .tr-card.mid {
+    padding: 104px 20px 12px;
+    text-align: center;
+  }
+  .tr-card.mid .tr-face {
+    width: 132px;
+    height: 132px;
+    left: calc(50% - 66px);
+    top: -40px;
+  }
+  .tr-card.mid h2 {
+    margin: 0 0 6px;
+    font-size: 27px;
+  }
+  .tr-card.mid p {
+    font-size: 17px;
+  }
+  .tr-card.mid .tr-act,
+  .tr-goal {
+    justify-content: center;
+  }
+  .tr-goal {
+    margin-top: 5px;
+  }
+  .tr-card.mid .tr-foot {
+    margin-left: 0;
+    padding-bottom: 0;
+  }
+  .tr-card.mid .tr-way {
+    margin: 0 auto;
+    padding: 0;
+  }
+  .tr-card.mid .tr-way::before {
+    left: 12px;
+    right: 12px;
+  }
+  .tr-card.mid .tr-way li::after {
+    content: none;
+  }
+  .tr-card.mid .tr-fly {
+    left: calc(var(--n) / 2 + (100% - var(--n)) * var(--k, 0));
+  }
+  .tr-card.mini {
+    width: calc(100vw - 66px);
+    padding: 7px 36px 7px 66px;
+    font-size: 15px;
+    line-height: 1.25;
+  }
+  .tr-card.mini .tr-face {
+    width: 62px;
+    height: 62px;
+    left: -1px;
+    top: -2px;
+  }
+  .tr-card.mini.shut,
+  .tr-card.mini.shut .tr-face {
+    width: 48px;
+    height: 48px;
+  }
+  .tr-card.fan {
+    padding: 10px 12px 14px;
+  }
+  .tr-wings {
+    width: 176px;
+  }
+  .tr-card.fan h2 {
+    font-size: 23px;
+  }
+  .tr-card.fan .tr-act {
+    margin-top: 10px;
+    gap: 11px;
+  }
+  .tr-fan {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .tr-pic {
+    height: 74px;
+    margin-bottom: 4px;
+  }
+  .tr-fan button {
+    padding: 5px 5px 8px;
+  }
+  .tr-fan b {
+    font-size: 16px;
+  }
+  .tr-fan small {
+    font-size: 13.5px;
+  }
+  .tkt {
+    grid-template-columns: 76px 1fr auto;
+    gap: 0 11px;
+    padding: 8px 0 8px 9px;
+    margin-bottom: 12px;
+    font-size: 15px;
+  }
+  .tkt .pilot {
+    width: 76px;
+    height: 76px;
+  }
+  .tkt b {
+    font-size: 21px;
+  }
+  .tkt small {
+    font-size: 14.5px;
+  }
+  .tkt .go2 {
+    width: 70px;
+    margin: -8px 0;
+    font-size: 15px;
+  }
+  .tkt .go2 svg {
+    width: 40px;
+    height: 25px;
+  }
+  .tkt::before {
+    -webkit-mask:
+      radial-gradient(circle 8px at calc(100% - 70px) 0, #0000 98%, #000) top/100% 51% no-repeat,
+      radial-gradient(circle 8px at calc(100% - 70px) 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
+    mask:
+      radial-gradient(circle 8px at calc(100% - 70px) 0, #0000 98%, #000) top/100% 51% no-repeat,
+      radial-gradient(circle 8px at calc(100% - 70px) 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
+  }
+}
+@media (max-width: 700px) and (max-height: 700px) {
+  .tr-pic {
+    height: 54px;
+  }
+  .tr-wings {
+    width: 140px;
+  }
+  .tr-card.fan {
+    padding-top: 6px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #tour *,
+  #tour *::after,
+  .tkt * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

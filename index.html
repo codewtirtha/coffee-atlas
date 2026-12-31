@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Coffee Atlas: World Origin</title>
+    <meta
+      name="description"
+      content="Explore 197 countries through their coffee: beans, recipes, cafés, tools and traditional brewing, on an antique map with real terrain."
+    />
+    <meta name="theme-color" content="#38241a" />
+    <link rel="canonical" href="https://codewtirtha.github.io/coffee-atlas/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Coffee Atlas: World Origin" />
+    <meta
+      property="og:description"
+      content="An antique atlas you can play. Fly to 197 countries, visit their cafés and farms, and brew the local coffee by hand."
+    />
+    <meta property="og:url" content="https://codewtirtha.github.io/coffee-atlas/" />
+    <meta property="og:image" content="https://codewtirtha.github.io/coffee-atlas/docs/images/world-map.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='10' ry='14' fill='%238a4a24' transform='rotate(28 16 16)'/%3E%3Cpath d='M20 4c-6 7 1 13-8 24' stroke='%23f3e7cf' stroke-width='2.4' fill='none'/%3E%3C/svg%3E"
+    />
+    <script>
+      // One file that does not arrive would stop the whole game.
+      // So the page tries again by itself, twice, and then says what is wrong.
+      function lost() {
+        let tries = 0;
+        try {
+          tries = +sessionStorage.tries || 0;
+          sessionStorage.tries = tries + 1;
+        } catch {
+          tries = 2;
+        }
+        if (tries < 2) return setTimeout(() => location.reload(), 500);
+        const message = document.getElementById("loadmsg");
+        const local = /^(localhost|127\.|\[::1)/.test(location.hostname);
+        if (message)
+          message.innerHTML =
+            "A part of the game did not load.<br>" +
+            (local ? "Check that serve.py is still running." : "Check your internet connection.") +
+            '<br><button class="btn sm" style="margin-top:18px" onclick="sessionStorage.tries=0;location.reload()">Try again</button>';
+      }
+    </script>
+    <link rel="preload" href="assets/fonts/vollkorn-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/asapc-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles/base.css" onerror="lost()" />
+    <link rel="stylesheet" href="styles/atlas.css" onerror="lost()" />
+    <link rel="stylesheet" href="styles/features.css" onerror="lost()" />
+    <link rel="stylesheet" href="styles/guest.css" onerror="lost()" />
+    <link rel="stylesheet" href="styles/day.css" onerror="lost()" />
+    <link rel="stylesheet" href="styles/tour.css" onerror="lost()" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three/three.module.js" } }
+    </script>
+  </head>
+  <body data-screen="load">
+    <div id="sky" aria-hidden="true"></div>
+    <canvas
+      id="gl"
+      tabindex="-1"
+      aria-label="3D view. Everything in it can also be reached from the lists and search."
+    ></canvas>
+    <div id="labels"></div>
+    <div id="tip" aria-hidden="true"></div>
+    <div id="learn" role="tooltip"></div>
+    <main id="ui"></main>
+    <div id="over"></div>
+    <div id="veil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div id="cheer" role="status"></div>
+    <div id="turn">
+      <svg
+        viewBox="0 0 90 90"
+        width="90"
+        height="90"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <g>
+          <rect x="28" y="12" width="34" height="66" rx="7" />
+          <path d="M37 42h13v6a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM50 44h2a3 3 0 0 1 0 6h-2M41 36v-3M46 36v-3" />
+        </g>
+      </svg>
+      <div>
+        <h2 class="show">Turn your phone upright</h2>
+        <p>The brewing table needs the height. On a computer, make the window taller.</p>
+      </div>
+    </div>
+    <div id="toast" role="status"></div>
+    <div id="load">
+      <h1>Coffee Atlas</h1>
+      <p id="loadmsg">Opening the atlas</p>
+    </div>
+    <noscript><p style="padding: 2rem">Coffee Atlas needs JavaScript and WebGL to draw the globe.</p></noscript>
+    <script type="module" src="src/main.js" onerror="lost()"></script>
+  </body>
+</html>
