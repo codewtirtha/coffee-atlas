@@ -518,7 +518,7 @@ async function build(d, el) {
     cur = s;
     const old = $$('.dyi', view),
       v = document.createElement('div'),
-      out = s.p || /street|wild/.test(s.o.bg || A.acts()[s.act]?.bg);
+      out = s.p || /street|wild|front/.test(s.o.bg || A.acts()[s.act]?.bg);
     v.className = 'dyi';
     shop = null;
     glow.innerHTML = '';

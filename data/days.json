@@ -702,7 +702,7 @@
         13.0,
         "Friday, noon to 2 p.m.",
         "shut",
-        {},
+        {"h": 12},
         "The Friday pause",
         "Most businesses close for prayers, and the cafés with them.",
         ["https://swap.menu/guides/brunei-food-guide"]
@@ -1434,7 +1434,7 @@
         15.0,
         "2 to 4 p.m.",
         "shut",
-        {},
+        {"h": 14},
         "The door is closed",
         "Many small cafés rest in the afternoon. Come in the morning.",
         [
@@ -3727,7 +3727,7 @@
         10.5,
         "Mid-morning",
         "linger",
-        {"bg": "street"},
+        {},
         "Nobody is in a hurry",
         "Espresso orders start in the middle of the morning. People sit and talk.",
         [4, 0]
@@ -3998,7 +3998,7 @@
         15.8,
         "Afternoon",
         "linger",
-        {"bg": "street"},
+        {},
         "Tiny chairs, low tables",
         "The teashops fill. People talk, read the paper and order coffee with snacks.",
         [0, 1]
@@ -6324,7 +6324,7 @@
         19.4,
         "Evening",
         "shut",
-        {},
+        {"h": 18},
         "Early to close",
         "Many places finish serving by early evening.",
         ["https://swap.menu/guides/samoa-food-guide"]

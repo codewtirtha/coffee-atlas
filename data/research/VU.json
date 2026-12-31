@@ -653,7 +653,7 @@
   "acts": {
     "No tipping": ["notip"],
     "Paying locally": ["cash"],
-    "Quiet evenings": ["shut"],
+    "Quiet evenings": ["quiet", {"phone": 1, "bg": "night"}],
     "Tanna respect": ["ask", {"cam": 0}]
   },
   "fk": {

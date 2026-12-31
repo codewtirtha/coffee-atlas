@@ -84,7 +84,13 @@ const ringOn = (v, i, X, k0, dy, dim, on) =>
   });
 export const PLAY = {
   // on the way there
-  shut: [2, () => [turn(0, 0.62, 'Turn the clock and see when the door closes', 'kh', 2)]],
+  shut: [
+    2,
+    (c, o) =>
+      o.day
+        ? [tap(0.03, 0.6, 'Tear off the pages until it is Sunday', [418, 94], 2, { py: -58 })]
+        : [turn(0, 0.6, 'Turn the clock and see when the door closes', 'kh', 2)],
+  ],
   region: [3, () => [seq(0.03, 0.8, 'Touch the places on the map', ['p0', 'p1'], { seen: 1, dy: -18 })]],
   day: [4, () => [['drag', 0, 0.95, 'Push the sun across the sky', { arc: [40, 214, 240, -60, 440, 214] }]]],
   farm: [6, () => [tap(0, 0.94, 'Red tags are ripe. Pick all three', [294, 169], 3)]],
@@ -480,7 +486,9 @@ export const PLAY = {
     (c, o) =>
       o.bell
         ? [wait(0.02, 0.92, 'The bell rings. Sit still until it stops', 4, { no: 'Quiet, please.' })]
-        : [drag(0.28, 0.64, 'Close the laptop', [196, 190], [196, 256])],
+        : o.phone
+          ? [tap(0.3, 0.6, 'Switch the bright phone off', [200, 252], 1)]
+          : [drag(0.28, 0.64, 'Close the laptop', [196, 190], [196, 256])],
   ],
   talk: [
     55,
@@ -525,7 +533,7 @@ export const PLAY = {
     57,
     () => [
       tap(0.03, 0.46, 'Finish your plate first', [176, 250], 3),
-      drag(0.54, 0.84, 'Then comes the coffee', [462, 226], [306, 226]),
+      drag(0.54, 0.86, 'Then comes the coffee', [462, 226], [322, 226]),
     ],
   ],
   night: [58, () => [drag(0, 1, 'Let the evening pass. Push the moon along', [178, 104], [306, 66])]],
@@ -695,7 +703,7 @@ const tool = (s, k = 0.72) => `<g class="ghand" opacity="0"><g transform="scale(
 const LINE = (d, x = '') =>
   `<path d="${d}" fill="none" stroke="#fff6dc" stroke-width="11" stroke-linecap="round" opacity=".85" ${x}/><path d="${d}" fill="none" stroke="${DEEP}" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 9" ${x}/>`;
 const head = (x, y, a) =>
-  `<path d="M-11 -9L6 0L-11 9Z" transform="translate(${q(x)} ${q(y)}) rotate(${q(a)})" fill="${DEEP}" stroke="#fff6dc" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>`;
+  `<path d="M-13 -10L11 0L-13 10L-7 0Z" transform="translate(${q(x)} ${q(y)}) rotate(${q(a)})" fill="${DEEP}" stroke="#fff6dc" stroke-width="3" stroke-linejoin="round" paint-order="stroke"/>`;
 const RING = (x, y, r, c = '') =>
   `<g class="gr ${c}" transform="translate(${q(x)} ${q(y)})"><circle r="${r}" fill="#fff6dc" fill-opacity=".22" stroke="#fff6dc" stroke-width="7"/><circle r="${r}" fill="none" stroke="${DEEP}" stroke-width="2.6"/><circle class="ga" r="${r}" fill="none" stroke="${GOLDEN}" stroke-width="7" stroke-linecap="round" transform="rotate(-90)" pathLength="100" stroke-dasharray="0 100"/></g>`;
 const arcTo = (e, u) => e?.setAttribute('stroke-dasharray', `${(100 * clamp(u)).toFixed(1)} 100`);
@@ -980,7 +988,7 @@ const KIND = {
       return (
         LINE(d) +
         `<path class="gt" d="${d}" fill="none" stroke="${GOLDEN}" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/>` +
-        head(x - r * 0.87 + 4, y - r * 0.5 - 6, -58) +
+        head(x - r * 0.87 + 5, y - r * 0.5 - 7, -54) +
         tool(FINGER)
       );
     }

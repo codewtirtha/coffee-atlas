@@ -113,7 +113,7 @@ sort that list.**
 | `drinks`           | by recipe id: `look`, `taste` and `o`, the drink as an instruction (below)                                                           |
 | `tools`            | by tool name: how it looks, with shape and material                                                                                  |
 | `customs`, `fests` | by name: what one sees there                                                                                                         |
-| `acts`, `fk`       | by name: which small scene belongs to the custom or festival                                                                         |
+| `acts`, `fk`       | by name: which small scene belongs to the custom or festival, and its details: `["shut", {"h": 21}]` closes a door at nine           |
 | `home`, `dress`    | a kitchen at home, clothes for work                                                                                                  |
 | `land`, `farm`     | the land, the harvest, how coffee is dried                                                                                           |
 | `regions`          | by region id: `look`, `pl` neighbouring plants, `sh` shade, `t` and `mm` twelve temperatures and rain sums, `taste`, `ground` height |

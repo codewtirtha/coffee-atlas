@@ -447,7 +447,7 @@
     "Local greeting": ["greet"],
     "Name the drink": ["order"],
     "No routine tipping": ["notip"],
-    "Sunday restraint": ["shut"]
+    "Sunday restraint": ["quiet", {"bell": 1}]
   },
   "say": {"hi": "Kaselehlie", "thanks": "Kalahngan", "order": "A coffee, please", "bill": "The bill, please"},
   "fix": {

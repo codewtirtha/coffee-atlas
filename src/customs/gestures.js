@@ -1,7 +1,7 @@
 // The gestures behind the customs. draw(c, o): the drawing for the country c (see cast() in
 // custom-scenes.js), 480 by 300; o: what this custom adds.
 // move(g, p, c, o): how it looks at p, 0 to 1. t: seconds on the cards. near: a close view of the
-// table. bg: home, cafe, street, night.
+// table. bg: home, cafe, street, night, front (the front of a café, seen from outside).
 import {
   P,
   F,
@@ -47,6 +47,7 @@ import {
   icon,
   setActs,
 } from './custom-scenes.js';
+import { awning } from './home-rooms.js';
 import { bite, BITE } from '../art/snacks.js';
 import * as Pieces from '../history/cutouts.js';
 import * as Signs from '../art/emblems.js';
@@ -263,6 +264,14 @@ const FILL = (c, k, x, y, K, o = {}) =>
   line('st', 5, o.c || COFFEE) +
   pt('cup', x, y, cup(k, k === c.own ? c.ware : '#fbf6ea', { cut: 1, fill: 0, saucer: o.saucer, drink: o.c }), 0, K) +
   pt('pot', 62, 122, heldPot(c, 1.7, o.kind));
+
+// The way of the smoke: from the pan round a bend to its end. x, y at first, straight up, and x, y when
+// the guest has swept it over, to the nose
+const SMOKE = [
+  [231, 160],
+  [231, 116, 262, 92],
+  [228, 66, 350, 117],
+];
 
 export const ACT = {
   // ---- arriving
@@ -956,36 +965,38 @@ export const ACT = {
           : P('M-30 -4Q0 -12 30 -4Q20 8 0 8T-30 -4Z', '#3a3634', 1.7) + heap(0, -5, 22, 7, '#6b3a1c', 1.2, 10),
       }) +
       table(c) +
+      N(7, (i) =>
+        pt(
+          's' + i,
+          SMOKE[0][0],
+          SMOKE[0][1],
+          `<path d="M-3 16C-15 6 11 -4 -1 -16C-8 -24 6 -30 2 -38" fill="none" stroke="#fffaf0" stroke-width="${8 - (i % 3)}" stroke-linecap="round" opacity=".85"/>`,
+          0,
+          1,
+          0,
+        ),
+      ) +
       who(c, 1, 384, { n: 'guest', flip: 1, k: 1.56, y: 272, arm: 30, hand: 'flat!' }) +
-      [0, 1, 2, 3]
-        .map((i) =>
-          pt(
-            's' + i,
-            232,
-            178,
-            `<path d="M0 0C-22 -14 14 -30 -6 -52C-20 -70 16 -78 4 -98" fill="none" stroke="#fffaf0" stroke-width="${10 - i}" stroke-linecap="round" opacity=".8"/>`,
-            0,
-            1,
-            0,
-          ),
-        )
-        .join('') +
       bubble('ok', 350, 100, '*heart', -1),
     move(g, p) {
       const w = blip(p, 0.28, 0.82, 0.1);
       g('hostA', { r: -10 * span(p, 0, 0.2) });
       g('guestA', { r: -44 * w + wob(p, 7) * 17 * w });
-      [0, 1, 2, 3].forEach((i) => {
-        const u = (p * 2.6 + i / 4) % 1,
-          k = span(p, 0.25, 0.5);
+      const k = span(p, 0.25, 0.5),
+        [A, B, C] = SMOKE.map(([x, y, x2 = x, y2 = y]) => [lerp(x, x2, k), lerp(y, y2, k)]);
+      for (let i = 0; i < 7; i++) {
+        const u = (p * 2.4 + i / 7) % 1,
+          v = 1 - u,
+          on = (n) => v * v * A[n] + 2 * v * u * B[n] + u * u * C[n] - A[n],
+          to = (n) => v * (B[n] - A[n]) + u * (C[n] - B[n]);
         g('s' + i, {
-          x: k * (30 + u * 96),
-          y: 6 - u * (54 - 22 * k),
-          r: k * (24 + u * 34),
-          s: 0.5 + u * 0.6,
-          o: 0.85 * Math.sin(u * Math.PI),
+          x: on(0),
+          y: on(1),
+          r: Math.atan2(to(0), -to(1)) * 57.3,
+          s: 0.4 + 0.34 * Math.sin(u * Math.PI),
+          o: 0.9 * Math.min(1, u * 9, v * 3),
         });
-      });
+      }
       say(g, 'ok', p, 0.8, 1.1);
     },
   },
@@ -1472,10 +1483,16 @@ export const ACT = {
             panela: '#c9853a',
             piloncillo: '#b06f30',
             papelón: '#c9853a',
+            jaggery: '#bd7a35',
             syrup: '#c47a2c',
             máchica: '#dcb878',
             cocoa: '#5a3018',
-          }[W] || '#fffdf5';
+          }[W] || '#fffdf5',
+        n = Math.min(4, o.n || 2),
+        dose =
+          STEEL('M-2.4 -30H2.4L2 1H-2Z', 1.4) +
+          O(0, 7, 9, '#cfd4d2', 1.5, 8) +
+          P('M-9.5 7Q-8 -3 0 -2Q8 -3 9.5 7Q5 13 0 13T-9.5 7Z', col, 1.4);
       return (
         table(c) +
         (W === 'milk'
@@ -1510,7 +1527,13 @@ export const ACT = {
           0,
           1.25,
         ) +
-        [0, 1, 2, 3].map((i) => pt('n' + i, 34 + i * 24, 72, P('M-9 0V-16H9V0Z', col, 1.6), 0, 1, 0)).join('')
+        // how many: a slip of paper with one spoon for each
+        P(`M20 30H${36 + n * 27}L${34 + n * 27} 92L${24 + n * 14} 89L20 93Z`, '#fffaf0', 1.8) +
+        O(28 + n * 13.5, 34, 3.4, '#a5382b', 1.2) +
+        N(
+          n,
+          (i) => `<g opacity=".26">${at(41 + i * 27, 74, 1, dose)}</g>${pt('n' + i, 41 + i * 27, 74, dose, 0, 1, 0)}`,
+        )
       );
     },
     move(g, p, c, o) {
@@ -1654,7 +1677,7 @@ export const ACT = {
           0,
         ) +
         mark('no', 364, 146, 'no') +
-        clock('k', 396, 226, 30)
+        clock('k', 398, 230, 27, 'stand')
       );
     },
     move(g, p) {
@@ -1961,13 +1984,13 @@ export const ACT = {
     still: 0.6,
     bg: 'cafe',
     draw: (c) =>
-      clock('k', 238, 58, 30) +
+      clock('k', 254, 62, 28, 'hang') +
       who(c, 1, 122, { n: 'a', bend: 1, thing: at(0, 0, 0.6, U(c, sm(c))) }) +
       who(c, 2, 356, { n: 'b', flip: 1, bend: 1, thing: at(0, 0, 0.6, U(c, sm(c))) }) +
       table(c) +
       pt('lt', 0, 0, F('M60 228L210 228L300 272L120 272Z', '#fff2c4', 0.75)) +
       (c.seed % 2 ? at(240, 264, 0.8, ON.newspaper(c.A[0], 2005)[1]) : '') +
-      bubble('sm', 152, 96, '*smile', 1),
+      bubble('sm', 148, 96, '*smile', 1),
     move(g, p) {
       g('km', { r: 720 * p });
       g('kh', { r: 40 + 60 * p });
@@ -1978,6 +2001,8 @@ export const ACT = {
       say(g, 'sm', p, 0.4, 0.72);
     },
   },
+  // bell: it rings and all sit still; phone: its screen goes dark; w: people work here for hours and
+  // nothing is closed; else a laptop is put away
   quiet: {
     t: 5,
     still: 0.42,
@@ -1989,30 +2014,59 @@ export const ACT = {
       (o.bell
         ? pt(
             'bell',
-            278,
+            292,
             62,
             L('M0 -40V0', 4, 1) + P('M-22 34Q-24 -4 0 -6T22 34Q0 42 -22 34Z', GOLD, 2) + O(0, 40, 6, '#a97a2c', 1.5),
           ) + at(180, 262, ONTABLE(c.own), U(c, c.own, { saucer: /[bdg]/.test(c.own) }))
-        : pt('lap', 196, 262, P('M-52 0L-46 -7H46L52 0Z', '#b9bcba', 1.8), 0, 0.86) +
+        : o.phone
+          ? pt('glow', 200, 246, '<ellipse rx="128" ry="92" fill="url(#rm-glow)"/>') +
+            P('M166 263L173 246H226L235 263Z', '#33343b', 1.9) +
+            pt(
+              'scr',
+              200,
+              254.5,
+              F('M-28 6L-23 -6.5H22.5L29.5 6Z', '#f2fbff') + L('M-17 -2.5H8M-19 1.5H14', 1.8, 0.7, '#6d8fae'),
+            ) +
+            pt(
+              'cup',
+              330,
+              262,
+              U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.8),
+              0,
+              ONTABLE(c.own),
+            )
+          : pt('lap', 196, 262, P('M-52 0L-46 -7H46L52 0Z', '#b9bcba', 1.8), 0, 0.86) +
+            pt(
+              'lid',
+              196,
+              256,
+              P('M-46 0L-42 -62H42L46 0Z', '#55595c', 2) +
+                P('M-38 -6L-35 -56H35L38 -6Z', '#dfeef0', 1.3) +
+                L('M-26 -44H10M-26 -32H20M-26 -20H2', 3, 0.7, '#41658a'),
+              0,
+              0.86,
+            ) +
+            pt(
+              'cup',
+              330,
+              262,
+              U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.8),
+              0,
+              ONTABLE(c.own),
+            )) +
+      [0, 1]
+        .map((i) =>
           pt(
-            'lid',
-            196,
-            256,
-            P('M-46 0L-42 -62H42L46 0Z', '#55595c', 2) +
-              P('M-38 -6L-35 -56H35L38 -6Z', '#dfeef0', 1.3) +
-              L('M-26 -44H10M-26 -32H20M-26 -20H2', 3, 0.7, '#41658a'),
+            'n' + i,
+            o.bell ? 252 + i * 84 : 250 + i * 34,
+            96 + i * 12,
+            icon('note', o.bg === 'night' ? '#f0cf7c' : '#7a5232', 1.2),
             0,
-            0.86,
-          ) +
-          pt(
-            'cup',
-            330,
-            262,
-            U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.8),
+            1,
             0,
-            ONTABLE(c.own),
-          )) +
-      [0, 1].map((i) => pt('n' + i, 250 + i * 34, 96 + i * 12, icon('note', '#7a5232', 1.2), 0, 1, 0)).join('') +
+          ),
+        )
+        .join('') +
       bubble('sh', 200, 92, o.w || (o.bell ? '*dots' : 'shh…'), 1),
     move(g, p, c, o) {
       const q0 = 1 - span(p, 0.3, 0.45);
@@ -2024,9 +2078,11 @@ export const ACT = {
         }),
       );
       g('bell', { r: 24 * wob(p, 6) * (1 - span(p, 0.3, 0.5)) });
-      g('lid', { h: Math.max(0.08, 1 - span(p, 0.4, 0.62)) });
-      g('cup', { x: -110 * span(p, 0.7, 0.88) });
-      say(g, 'sh', p, o.bell ? 0.5 : 0.2, o.bell ? 0.96 : 0.5);
+      g('lid', { h: o.w ? 1 : Math.max(0.08, 1 - span(p, 0.4, 0.62)) });
+      ['glow', 'scr'].forEach((n) => g(n, { o: 1 - span(p, 0.42, 0.56) }));
+      g('cup', { x: (o.w ? -58 : o.phone ? 0 : -110) * span(p, 0.7, 0.88) });
+      if (o.w) say(g, 'sh', p, 0.24, 0.92);
+      else say(g, 'sh', p, o.bell ? 0.5 : 0.2, o.bell ? 0.96 : 0.5);
     },
   },
   street: {
@@ -2309,7 +2365,7 @@ export const ACT = {
         table(c) +
         pt('ds', 150, 264, O(0, 0, 45, '#f3ead6', 1.8, 9) + O(0, 0, 30, '#e6dabd', 1, 5), 0, K) +
         pt('cup', 150, 224, `<g transform="translate(0 20)">${cup(k, c.ware, { band: c.band, empty: 1 })}</g>`, 0, K) +
-        clock('k', 398, 230, 28) +
+        clock('k', 426, 230, 27, 'stand') +
         pt(
           'in',
           352,
@@ -2533,44 +2589,91 @@ export const ACT = {
       say(g, 'hs', p, 0.66, 0.98);
     },
   },
+  // the plate is eaten up first, then somebody serves the coffee
   meal: {
-    t: 5.5,
-    still: 0.7,
+    t: 6,
+    still: 0.84,
     near: 1,
     bg: 'cafe',
-    draw: (c, o) =>
-      table(c) +
-      pt(
-        'pl',
-        176,
-        256,
-        O(0, 0, 100, '#f8f2e3', 2.2, 25) +
-          O(0, -2, 70, '#efe4cb', 1.4, 16) +
-          F('M-34 -4Q-20 -12 -6 -6T18 -6Q8 4 -10 2T-34 -4Z', '#c98a4a', 0.8) +
-          pt(
-            'fk',
-            0,
-            0,
-            L('M-52 14L30 -14', 6, 1) +
-              L('M-52 14L30 -14', 3.4, 1, '#d5dad8') +
-              L('M-40 20L44 -8', 6, 1) +
-              L('M-40 20L44 -8', 3.4, 1, '#d5dad8'),
-            0,
-            1,
-            0,
-          ),
-      ) +
-      pt('cup', 300, 262, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 6, 2, 0.8), 0, 1.7, 0) +
-      tag('a', 176, 150, '1') +
-      tag('b', 300, 130, '2'),
+    draw: (c) => {
+      const lie = (n, x, d) => pt(n, x, 0, at(-55, 0, 1, STEEL(d, 2.2)), 90),
+        cloth = mix(c.A[0], '#fffaf0', 0.66);
+      return (
+        table(c) +
+        // a folded napkin
+        P('M28 266L46 240H98L86 266Z', cloth, 1.7) +
+        L('M34 262L50 243H93M62 241L52 265', 1.4, 0.6, mix(c.A[0], '#2a160b', 0.1)) +
+        pt(
+          'pl',
+          176,
+          256,
+          `<ellipse cy="6" rx="98" ry="22" fill="#2a160b" opacity=".2"/>` +
+            O(0, 0, 100, '#fbf6ea', 2.2, 25) +
+            O(0, -1, 73, '#efe4cb', 1.3, 17) +
+            F('M-30 3h5v2h-5ZM-8 8h4v2h-4ZM20 4h5v2h-5ZM36 -4h3v2h-3ZM4 -5h4v2h-4Z', '#b98a4e', 0.9) +
+            // rice or mash in the middle, vegetables beside it
+            pt(
+              'e1',
+              0,
+              0,
+              P('M-37 3Q-36 -20 -14 -25Q6 -33 24 -19Q38 -13 37 3Q18 11 0 11T-37 3Z', '#f8ecc9', 1.8) +
+                L('M-20 -12q4 -5 9 -4M2 -20q5 -2 9 1M14 -8q5 -2 10 1M-10 0q5 -3 10 0', 1.4, 0.45),
+            ) +
+            pt(
+              'e0',
+              -38,
+              4,
+              [
+                [-14, -4],
+                [2, -7],
+                [-6, 3],
+                [12, 2],
+              ]
+                .map(([x, y]) => O(x, y, 8, '#dd8a3c', 1.5, 6.4) + O(x - 1, y - 1.4, 3.6, '#f0b565', 0.8, 2.4))
+                .join(''),
+            ) +
+            pt(
+              'e2',
+              38,
+              3,
+              [
+                [-12, 1, -34],
+                [-2, -5, 8],
+                [10, 1, 46],
+                [2, 5, 88],
+              ]
+                .map(([x, y, r]) =>
+                  at(x, y, 1, P('M0 7C-8 2 -7 -8 0 -13C7 -8 8 2 0 7Z', '#7f9c50', 1.5) + L('M0 5V-9', 1, 0.6), r),
+                )
+                .join(''),
+            ) +
+            // the cutlery lies in the plane of the plate
+            `<g transform="scale(1 .4)">${
+              lie(
+                'fk',
+                -124,
+                'M0 -9H24Q34 -9 38 -3.4L108 -5Q115 -4 115 0T108 5L38 3.4Q34 9 24 9H0V5H19V1.8H0V-1.8H19V-5H0Z',
+              ) + lie('kn', 124, 'M0 4Q5 -9 24 -9H58V-4.6L108 -6Q115 -5 115 -.6T108 5L58 3.4V4.6Z')
+            }</g>`,
+        ) +
+        pt('cup', 322, 262, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 6, 2, 0.8), 0, 1.7, 0) +
+        pt('hd', 400, 252, paw(c, 'flat', 1), 0, 1.4, 0)
+      );
+    },
     move(g, p) {
-      g('a', { s: span(p, 0.04, 0.12), o: span(p, 0.04, 0.1) - span(p, 0.4, 0.46) });
-      g('fk', { o: span(p, 0.16, 0.26), y: -14 * (1 - span(p, 0.16, 0.28)) });
-      const b = span(p, 0.44, 0.7),
-        d = span(p, 0.56, 0.82);
-      g('pl', { x: -190 * b, o: 1 - 0.4 * b });
-      g('cup', { x: lerp(240, 0, d), o: span(p, 0.54, 0.58) });
-      g('b', { s: span(p, 0.82, 0.9), o: span(p, 0.82, 0.88) });
+      [0, 1, 2].forEach((i) => {
+        const k = span(p, 0.06 + i * 0.13, 0.15 + i * 0.13);
+        g('e' + i, { s: Math.max(0.01, 1 - k), o: k < 1 ? 1 : 0 });
+      });
+      const done = span(p, 0.42, 0.52),
+        b = span(p, 0.5, 0.64),
+        d = span(p, 0.54, 0.8),
+        off = span(p, 0.87, 1);
+      g('fk', { x: 118 * done, y: -18 * done, r: -68 * done });
+      g('kn', { x: -112 * done, y: 26 * done, r: -68 * done });
+      g('pl', { x: -72 * b });
+      g('cup', { x: lerp(236, 0, d), o: span(p, 0.53, 0.56) });
+      g('hd', { x: lerp(236, 0, d) + 180 * off, y: -10 * Math.sin(off * Math.PI), o: d > 0 ? 1 : 0 });
     },
   },
 
@@ -2688,40 +2791,85 @@ export const ACT = {
       });
     },
   },
+  // the café closes. h: at that hour; day: on that day of the week; dusk: it gets dark meanwhile
   shut: {
-    t: 5,
-    still: 0.85,
-    bg: 'street',
-    draw: (c, o) =>
-      at(
-        240,
-        300,
-        1,
-        P('M-116 0V-236Q0 -262 116 -236V0Z', '#8a5636', 2.4) +
-          P('M-94 -16V-214Q0 -234 94 -214V-16Z', '#a97046', 2) +
-          P('M-76 -96V-196Q0 -212 76 -196V-96Z', '#f8e0a0', 2) +
-          L('M0 -204V-96M-76 -148H76', 5, 1) +
-          O(84, -66, 6, GOLD, 1.6),
-      ) +
-      clock('k', 422, 60, 32) +
-      pt('wn', 240, 152, F('M-74 -48Q0 -62 74 -48V48H-74Z', '#26304a', 0.82), 0, 1, 0) +
-      pt(
-        'sg',
-        240,
-        128,
-        L('M-44 34L0 0L44 34', 3, 1) +
-          pt('op', 0, 52, P('M-62 -20H62V20H-62Z', '#fbf1d8', 2.2) + words(0, 9, 'OPEN', 25, '#3f7a4a')) +
-          pt('cl', 0, 52, P('M-62 -20H62V20H-62Z', '#a5382b', 2.2) + words(0, 9, 'CLOSED', 22, '#fbf1d8'), 0, 1, 0),
-      ),
-    move(g, p) {
-      g('km', { r: 720 * span(p, 0, 0.6) });
-      g('kh', { r: 200 + 60 * span(p, 0, 0.6) });
-      const a = span(p, 0.5, 0.6),
-        b = span(p, 0.6, 0.7);
+    t: 5.5,
+    still: 0.95,
+    bg: 'front',
+    draw: (c, o) => {
+      const col = ['#8a5636', '#5f6f56', '#4f6473', '#8f4d3a'][c.seed % 4],
+        page = (d, n) =>
+          P('M-38 0H38V72H-38Z', '#fffaf0', 1.9) +
+          P('M-38 0H38V17H-38Z', c.A[0], 1.9) +
+          words(0, 53, d, 27, n ? '#a5382b' : INK);
+      return (
+        at(
+          284,
+          283,
+          1,
+          P('M-72 0V-226H72V0Z', mix(col, '#2a160b', 0.32), 2.2) +
+            P('M-61 -2V-215H61V-2Z', col, 1.9) +
+            F('M-61 -2V-215H-54V-2Z', '#ffe9c0', 0.22) +
+            P('M-46 -94V-201H46V-94Z', '#f8dc98', 1.9) +
+            F('M-20 -201H2L-24 -94H-46Z', '#fffaf0', 0.4) +
+            P('M-46 -17V-79H46V-17Z', mix(col, '#2a160b', 0.18), 1.6) +
+            P('M-36 -27V-69H36V-27Z', mix(col, '#ffe9c0', 0.08), 1.2) +
+            P('M49 -106H57V-72H49Z', '#c99a4a', 1.2) +
+            O(53, -82, 4.6, GOLD, 1.5),
+        ) +
+        pt('wn', 0, 0, F('M32 94H188V212H32ZM238 82H330V189H238Z', '#26304a', 0.8), 0, 1, 0) +
+        L('M32 126H188M110 94V212', 5.4, 0.9) +
+        L('M32 126H188M110 94V212', 3.4, 1, '#f3e7cb') +
+        at(0, 0, 0.5, awning(c)) +
+        // the evening leaves the two lit panes free
+        (o.dusk
+          ? pt(
+              'dk',
+              0,
+              0,
+              '<path d="M0 0H480V300H0ZM32 101V212H188V101ZM238 82V189H330V82Z" fill="#1b2546" fill-rule="evenodd"/>',
+              0,
+              1,
+              0,
+            )
+          : '') +
+        (o.day
+          ? at(418, 58, 1, F('M-34 4H44V80H-34Z', '#2a160b', 0.16)) +
+            at(418, 56, 1, page(o.day, 1)) +
+            pt('d1', 418, 56, page(o.d1 || 'SAT')) +
+            pt('d0', 418, 56, page(o.d0 || 'FRI')) +
+            at(418, 56, 1, P('M-42 -9H42V3H-42Z', '#8a5636', 1.8) + O(0, -13, 3.6, GOLD, 1.3))
+          : F('M388 104A34 34 0 0 0 458 104V112A36 36 0 0 1 388 112Z', '#2a160b', 0.16) + clock('k', 418, 98, 34)) +
+        pt(
+          'sg',
+          284,
+          90,
+          L('M-38 30L0 0L38 30', 2.4, 1) +
+            O(0, 0, 3, GOLD, 1.2) +
+            pt('op', 0, 46, P('M-50 -18H50V18H-50Z', '#fbf1d8', 2) + words(0, 7.5, 'OPEN', 21, '#3f7a4a')) +
+            pt('cl', 0, 46, P('M-50 -18H50V18H-50Z', '#a5382b', 2) + words(0, 7, 'CLOSED', 19, '#fbf1d8'), 0, 1, 0),
+        )
+      );
+    },
+    move(g, p, c, o) {
+      const h = o.h ?? 21,
+        u = span(p, 0, 0.6);
+      g('km', { r: 720 * u });
+      g('kh', { r: 30 * (h - 2 + 2 * u) });
+      [
+        ['d0', 0.06, 0.3],
+        ['d1', 0.34, 0.58],
+      ].forEach(([n, a, b]) => {
+        const k = span(p, a, b);
+        g(n, { r: 30 * k, x: 26 * k, y: 200 * k * k, o: 1 - span(p, b - 0.07, b) });
+      });
+      g('dk', { o: 0.5 * u });
+      const a = span(p, 0.6, 0.68),
+        b = span(p, 0.68, 0.76);
       g('op', { w: Math.max(0.01, 1 - a), o: a < 1 ? 1 : 0 });
       g('cl', { w: Math.max(0.01, b), o: a >= 1 ? 1 : 0 });
-      g('sg', { r: wob(p, 5) * 6 * blip(p, 0.55, 0.95) });
-      g('wn', { o: span(p, 0.66, 0.84) });
+      g('sg', { r: wob(p, 5) * 6 * blip(p, 0.64, 0.98) });
+      g('wn', { o: span(p, 0.78, 0.92) });
     },
   },
   farm: {

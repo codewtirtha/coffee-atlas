@@ -588,7 +588,7 @@
     "Early hours": ["day"],
     "No tipping": ["notip"],
     "Respect sā": ["quiet", {"bell": 1}],
-    "Sunday closure": ["shut"],
+    "Sunday closure": ["shut", {"day": "SUN"}],
     "Try Samoan": ["greet", {"w": "Fa’amolemole"}]
   },
   "fk": {"Pacific Agri-Innovate Competition": ["cup"], "Teuila Festival Barista Competition": ["cup", {"v": 1}]},

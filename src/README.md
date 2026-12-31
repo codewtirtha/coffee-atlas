@@ -119,7 +119,7 @@ If the player has moved on in the meantime, the counter `token` has changed and 
 | File                 | What it does                                                                                  |
 | -------------------- | --------------------------------------------------------------------------------------------- |
 | `custom-scenes.js`   | The stage: the painted room or view, the people, the pot, the cup and the border of a country |
-| `home-rooms.js`      | The room behind a scene at home: a kitchen, or a simple house with the fire on the floor      |
+| `home-rooms.js`      | The room behind a scene at home: a kitchen or a simple house; and the front of a closed café  |
 | `gestures.js`        | About eighty gestures, each a drawing and its movement                                        |
 | `festival-scenes.js` | Fairs, competitions, music, parades                                                           |
 | `scene-cards.js`     | The small moving scenes on the cards, drawn when they come into view                          |

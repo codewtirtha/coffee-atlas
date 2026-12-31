@@ -1,6 +1,6 @@
 // The room behind a scene at home: a kitchen with a worktop, or a simple house where the fire burns on
 // the floor. Both are drawn like tinted engravings, pale and lit from the right, so that the people
-// and the things in front stand out. The walls come from the houses of the country today (c.h), the
+// and the things in front stand out. And the front of a small café, for the day on which it is closed. The walls come from the houses of the country today (c.h), the
 // view from its climate, the cloth and the tiles from its craft border.
 // The box is 960 x 640. The worktop begins at 450, the floor at 460. Whoever cooks stands near x 430.
 import { rng } from '../engine/core.js';
@@ -301,34 +301,24 @@ const herb = (c) =>
     .join('') +
   L('M0 -30L-10 -42M0 -30L-4 -50M0 -30L6 -50M0 -30L12 -42', 1.4, 0.45);
 
-// ---- a simple house: posts, a roof one can see from below, and the open door
-export function hut(c) {
-  const id = ids(c, 'h'),
-    r = rng(c.seed + 47),
-    A = c.A,
-    m = c.h?.w || '',
+// ---- walls: what they are made of, their colour, and how that looks. h: a house from data/ages
+const walls = (h) => {
+  const m = h?.w || '',
+    own = /^#[0-9a-f]{6}$/i.test(h?.c || ''),
     kind = /bamboo|leaf|reed/.test(m)
       ? 'cane'
       : /log|plank/.test(m)
         ? 'board'
         : /mud|turf|coral|felt/.test(m)
           ? 'clay'
-          : 'lime',
-    thatch = kind === 'cane' || kind === 'clay',
-    wall = {
-      cane: '#dcbf86',
-      board: '#c99d6a',
-      clay: /^#[0-9a-f]{6}$/i.test(c.h?.c || '') ? mix(c.h.c, '#d2a878', 0.55) : '#cfa474',
-      lime: '#e9dab6',
-    }[kind];
-  const x = 640,
-    y = 112,
-    w = 196,
-    h = 372;
-  const post = (X, a, b, t = 15) =>
-    P(`M${X - t / 2} ${a}H${X + t / 2}L${X + t / 2 + 1} ${b}H${X - t / 2 - 1}Z`, '#94693f', 1.8) +
-    L(`M${X - 2} ${a + 14}V${b - 20}M${X + 3} ${a + 40}V${b - 70}`, 1.1, 0.4);
-  const skin = {
+          : 'lime';
+  return [
+    kind,
+    { cane: '#dcbf86', board: '#c99d6a', clay: own ? mix(h.c, '#d2a878', 0.55) : '#cfa474', lime: '#e9dab6' }[kind],
+  ];
+};
+const cladding = (kind, wall, r, A) =>
+  ({
     cane: () =>
       N(44, (i) => P(`M${i * 22} 60H${i * 22 + 21}V640H${i * 22}Z`, i % 3 ? wall : dk(wall, 0.07), 1, 0.35)) +
       L(
@@ -398,7 +388,23 @@ export function hut(c) {
           0.1,
         );
       }),
-  }[kind]();
+  })[kind]();
+
+// ---- a simple house: posts, a roof one can see from below, and the open door
+export function hut(c) {
+  const id = ids(c, 'h'),
+    r = rng(c.seed + 47),
+    A = c.A,
+    [kind, wall] = walls(c.h),
+    thatch = kind === 'cane' || kind === 'clay';
+  const x = 640,
+    y = 112,
+    w = 196,
+    h = 372;
+  const post = (X, a, b, t = 15) =>
+    P(`M${X - t / 2} ${a}H${X + t / 2}L${X + t / 2 + 1} ${b}H${X - t / 2 - 1}Z`, '#94693f', 1.8) +
+    L(`M${X - 2} ${a + 14}V${b - 20}M${X + 3} ${a + 40}V${b - 70}`, 1.1, 0.4);
+  const skin = cladding(kind, wall, r, A);
   const roof = thatch
     ? `<rect width="960" height="104" fill="url(#${id('r')})"/>` +
       L(
@@ -478,5 +484,141 @@ export function hut(c) {
     post(x + w + 4, y - 8, 660) +
     P(`M${x - 22} ${y - 16}H${x + w + 22}V${y}H${x - 22}Z`, '#9a6e42', 1.8) +
     L(`M${x - 10} ${y - 9}H${x + w * 0.5}M${x + w * 0.6} ${y - 7}H${x + w + 10}`, 1.1, 0.4)
+  );
+}
+
+// the awning over the window of the café. The gesture draws it, because the lights go out behind it
+export const awning = (c, n = 9) =>
+  F('M52 108H388V122H50Z', '#2a160b', 0.12) +
+  N(n, (i) => {
+    const s = 336 / n,
+      t = 384 / n,
+      a = 52 + i * s,
+      b = 28 + i * t;
+    return P(
+      `M${q(a)} 108H${q(a + s)}L${q(b + t)} 178a${q(t / 2)} ${q(t / 3)} 0 0 1 ${q(-t)} 0Z`,
+      i % 2 ? '#fbf1d8' : lt(c.A[0], 0.08),
+      2.8,
+      0.95,
+    );
+  }) +
+  F('M52 109H388L391 121H49Z', '#fffaf0', 0.25);
+// ---- the front of a small café, seen from across the street. The gesture "shut" adds the door between x
+// 424 and 712, the awning, the clock or the calendar at 836, 196 and the light that goes out
+export function front(c) {
+  const id = ids(c, 'f'),
+    r = rng(c.seed + 61),
+    A = c.A,
+    h0 = c.s || c.h,
+    [kind, plain] = walls(h0),
+    wall = kind !== 'clay' && /^#[0-9a-f]{6}$/i.test(h0?.c || '') ? lt(h0.c, 0.16) : plain,
+    board0 = dk(mix(A[0], '#7a4a2c', 0.3), 0.1),
+    tint = [lt(A[1], 0.36), '#d9a868', lt(A[0], 0.4), '#aeb694', '#efe2c2'],
+    leaf = mix(c.hills[2], '#568a4e', 0.6);
+  const x = 64,
+    y = 188,
+    w = 312,
+    h = 236,
+    cy = y + 142; // the rod of the half curtain
+  return (
+    `<defs>${ramp(
+      id('w'),
+      [
+        [0, lt(wall, 0.2)],
+        [0.55, wall],
+        [1, dk(wall, 0.16)],
+      ],
+      'x2="1" y2=".3"',
+    )}${ramp(id('i'), [
+      [0, '#fff0c4'],
+      [1, '#e2a75a'],
+    ])}${ramp(id('s'), [
+      [0, '#2a160b', 0.42],
+      [1, '#2a160b', 0],
+    ])}${glow(id('l'), x + w * 0.52, y + 58, 150, '#fffbe6', 0.95)}<clipPath id="${id('c')}"><path d="M${x} ${y}h${w}v${h}h${-w}Z"/></clipPath></defs>` +
+    `<rect width="960" height="640" fill="url(#${id('w')})"/>` +
+    cladding(kind, wall, r, A) +
+    `<rect width="960" height="640" fill="url(#${id('w')})" opacity="${kind === 'board' || kind === 'cane' ? 0.4 : 0.15}"/>` +
+    // the foot of the wall, the pavement and the step
+    P('M-6 480H966V568H-6Z', '#c3ad86', 2.6) +
+    L(`M0 524H960${N(9, (i) => `M${60 + i * 112} 482V523M${112 + i * 112} 525V566`)}`, 1.8, 0.4) +
+    P('M-6 566H966V650H-6Z', '#dac79f', 2.6) +
+    L('M150 568L120 640M390 568L374 640M620 568L634 640M836 568L876 640', 1.8, 0.35) +
+    F('M-6 568H966V582H-6Z', '#2a160b', 0.16) +
+    P('M400 556H736V582H400Z', '#ece0c0', 2.6) +
+    // under the edge of the roof
+    P('M-6 -6H966V14H-6Z', dk(wall, 0.34), 2.6) +
+    `<rect y="14" width="960" height="60" fill="url(#${id('s')})"/>` +
+    // the window: a lit room, a shelf, and a half curtain with the country's own border
+    `<g clip-path="url(#${id('c')})"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${id('i')})"/>` +
+    L(`M${x + w * 0.52} ${y}V${y + 34}`, 3, 0.8) +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="url(#${id('l')})"/>` +
+    P(
+      `M${x + w * 0.52 - 30} ${y + 58}Q${x + w * 0.52 - 24} ${y + 34} ${x + w * 0.52} ${y + 32}T${x + w * 0.52 + 30} ${y + 58}Z`,
+      lt(A[1], 0.1),
+      2.4,
+    ) +
+    board(x + 14, y + 118, w - 28) +
+    [
+      [44, 0, 26, 36],
+      [76, 1, 24, 30],
+      [212, 3, 26, 38],
+      [244, 2, 24, 30],
+    ]
+      .map(([X, i, a, b]) => at(x + X, y + 118, 1, jar(tint[i], a, b)))
+      .join('') +
+    at(x + 118, y + 118, 0.9, jug('#c98a56')) +
+    at(x + 280, y + 118, 0.8, bowls(A)) +
+    P(`M${x - 4} ${cy}H${x + w + 4}V${y + h + 6}H${x - 4}Z`, lt(A[0], 0.62), 2.2) +
+    `<g opacity=".9">${Signs.strip(c.iso, w + 8, 26, { x: x - 4, y: y + h - 44 })}</g>` +
+    L(
+      N(11, (i) => `M${q(x + 14 + i * 28.5)} ${cy + 4}q${i % 2 ? 5 : -5} 40 0 ${h - 148}`),
+      2,
+      0.34,
+    ) +
+    F(`M${x} ${y}h${w}v60h${-w}Z`, `url(#${id('s')})`) +
+    F(`M${x + 34} ${y + h}L${x + 128} ${y}H${x + 176}L${x + 82} ${y + h}Z`, '#fffaf0', 0.2) +
+    '</g>' +
+    L(`M${x} ${cy}H${x + w}`, 5, 0.85, '#8a6238') +
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${INK}" stroke-opacity=".9" stroke-width="21"/><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="#f3e7cb" stroke-width="15"/>` +
+    P(`M${x - 26} ${y + h + 10}H${x + w + 26}V${y + h + 28}H${x - 26}Z`, '#f6ebd0', 2.6) +
+    // the board with the word for coffee
+    F('M46 56H722V110H46Z', '#2a160b', 0.2) +
+    P('M40 46H716V101H40Z', board0, 3) +
+    L('M49 54H707V93H49Z', 2, 0.6, '#f1d79c') +
+    `<text x="378" y="87" text-anchor="middle" font-family="Georgia,'Noto Serif',serif" font-weight="700" font-size="38" letter-spacing="3" fill="#fbf1d8">${String(
+      c.word || 'Café',
+    )
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')}</text>` +
+    // a plant in a clay pot
+    `<ellipse cx="846" cy="590" rx="66" ry="10" fill="#2a160b" opacity=".2"/>` +
+    [
+      [-46, 104, 54],
+      [46, 100, 54],
+      [-30, 140, 66],
+      [32, 142, 66],
+      [-12, 172, 74],
+      [14, 168, 72],
+      [-58, 70, 44],
+      [60, 66, 44],
+      [0, 122, 62],
+    ]
+      .map(([X, Y, z], i) => {
+        const a = Math.atan2(X, Y) * 57.3;
+        return (
+          L(
+            `M838 520Q${q(838 + X * 0.3)} ${q(520 - Y * 0.6)} ${q(838 + X)} ${q(520 - Y + z * 0.4)}`,
+            3,
+            0.7,
+            dk(leaf, 0.2),
+          ) +
+          `<g transform="translate(${q(838 + X)} ${q(520 - Y + z * 0.4)}) rotate(${q(a)})">${P(`M0 0C${q(-z * 0.42)} ${q(-z * 0.3)} ${q(-z * 0.3)} ${q(-z * 0.8)} 0 ${-z}C${q(z * 0.3)} ${q(-z * 0.8)} ${q(z * 0.42)} ${q(-z * 0.3)} 0 0Z`, i % 2 ? lt(leaf, 0.14) : dk(leaf, 0.06), 2.4)}${L(`M0 -2V${q(-z * 0.86)}`, 1.6, 0.4)}</g>`
+        );
+      })
+      .join('') +
+    P('M798 520H878L866 590H810Z', '#c47d50', 2.8) +
+    P('M790 508H886V526H790Z', '#d59263', 2.8) +
+    F('M804 528L814 588H824L816 528Z', '#fff0d0', 0.3)
   );
 }

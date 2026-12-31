@@ -473,7 +473,7 @@
   },
   "acts": {
     "Coffee-shop sociability": ["talk"],
-    "Friday pause": ["shut"],
+    "Friday pause": ["shut", {"h": 12}],
     "No tipping": ["notip"],
     "Ramadan restraint": ["night"],
     "Right-hand seniority": ["right"]

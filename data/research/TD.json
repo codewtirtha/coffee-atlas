@@ -331,7 +331,7 @@
     ]
   },
   "acts": {
-    "Abéché 21:00 closing": ["shut"],
+    "Abéché 21:00 closing": ["shut", {"h": 21, "dusk": 1}],
     "Capital café range": ["region"],
     "Daily coffee habit": ["day"],
     "Spiced guest coffee": ["accept"],

@@ -393,7 +393,7 @@ function light() {
       [0.45, '#fbedcb', 0.16],
       [1, '#2a160b', 0.3],
     ])
-  }<radialGradient id="rm-edge" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#2a160b" stop-opacity="0"/><stop offset="1" stop-color="#2a160b" stop-opacity=".34"/></radialGradient></defs></svg>`;
+  }<radialGradient id="rm-glow"><stop stop-color="#e8f5ff" stop-opacity=".8"/><stop offset=".45" stop-color="#e8f5ff" stop-opacity=".3"/><stop offset="1" stop-color="#e8f5ff" stop-opacity="0"/></radialGradient><radialGradient id="rm-edge" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#2a160b" stop-opacity="0"/><stop offset="1" stop-color="#2a160b" stop-opacity=".34"/></radialGradient></defs></svg>`;
   document.body.prepend(e);
 }
 // the shade that a thing throws on the table around its foot
@@ -510,17 +510,20 @@ const SIGN = {
 };
 export const icon = (k, c = '#a5382b', s = 1) =>
   `<g transform="scale(${s})" fill="${/yes|no|ask|dots/.test(k) ? c : '#fbf1d8'}" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">${SIGN[k]}</g>`;
-// a speech bubble whose tail points at x,y. t: words, or '*heart' for a small sign
+// a speech bubble whose tail points at x,y. t: words, or '*heart' for a small sign. Close to an edge of
+// the picture the box slides along, so that no word is cut off
 export function bubble(n, x, y, t, side = 1, c = INK) {
   const I = t[0] === '*',
     L2 = I ? [] : break2(t),
     T = L2.length > 1 && y < 104 && wide(t) < 14.2 ? [t] : L2,
-    s = I ? 0 : Math.min(19, 210 / Math.max(6, ...T.map(wide))),
+    s = I ? 0 : Math.min(19, 210 / Math.max(6, ...T.map(wide)), (y - 36) / (T.length * 1.2)),
     w = I ? 50 : Math.max(46, Math.max(...T.map(wide)) * s + 28),
     h = I ? 42 : T.length * s * 1.2 + 16,
     a = side > 0 ? 14 : -w - 14,
-    l = a,
-    r = a + w,
+    l = a + Math.min(Math.max(0, 6 - x - a), 474 - x - a - w),
+    r = l + w,
+    [near, far] = side > 0 ? [l, r] : [r, l],
+    foot = side * Math.min(12, side * near + 12), // where the box meets the tail
     b = -16,
     e = b - h;
   return pt(
@@ -528,13 +531,13 @@ export function bubble(n, x, y, t, side = 1, c = INK) {
     x,
     y,
     P(
-      `M0 0Q${side * 12} ${-6} ${side * 18} ${b}H${side > 0 ? r - 12 : l + 12}Q${side > 0 ? r : l} ${b} ${side > 0 ? r : l} ${b - 12}V${e + 12}Q${side > 0 ? r : l} ${e} ${side > 0 ? r - 12 : l + 12} ${e}H${side > 0 ? l + 12 : r - 12}Q${side > 0 ? l : r} ${e} ${side > 0 ? l : r} ${e + 12}V${b - 12}Q${side > 0 ? l : r} ${b} ${side * 26 - side * 14} ${b}Q${side * 6} ${-8} 0 0Z`,
+      `M0 0Q${side * 12} -6 ${side * 18} ${b}H${q(far - side * 12)}Q${q(far)} ${b} ${q(far)} ${b - 12}V${q(e + 12)}Q${q(far)} ${q(e)} ${q(far - side * 12)} ${q(e)}H${q(near + side * 12)}Q${q(near)} ${q(e)} ${q(near)} ${q(e + 12)}V${b - 12}Q${q(near)} ${b} ${q(foot)} ${b}H${side * 12}Q${side * 6} -8 0 0Z`,
       '#fffaf0',
       1.9,
     ) +
       (I
-        ? `<g transform="translate(${a + w / 2} ${b - h / 2})">${icon(t.slice(1), c === INK ? '#a5382b' : c)}</g>`
-        : T.map((z, i) => words(a + w / 2, e + 8 + s * (i * 1.2 + 0.92), z, q(s), c)).join('')),
+        ? `<g transform="translate(${q(l + w / 2)} ${q(b - h / 2)})">${icon(t.slice(1), c === INK ? '#a5382b' : c)}</g>`
+        : T.map((z, i) => words(l + w / 2, e + 8 + s * (i * 1.2 + 0.92), z, q(s), c)).join('')),
     0,
     1,
     0,
@@ -554,8 +557,25 @@ export const coin = (x, y, r = 12) =>
   O(x, y + 3, r, '#a97a2c', 1.3, r * 0.42) +
   O(x, y, r, '#e0b154', 1.5, r * 0.42) +
   O(x, y, r * 0.62, '#f3d58c', 0.9, r * 0.24);
-export const clock = (n, x, y, r = 26) =>
+// how: 'hang' from above, 'stand' on a table, or nothing for a clock on a wall
+export const clock = (n, x, y, r = 26, how = '') =>
   `<g transform="translate(${x} ${y})">${
+    (how === 'hang'
+      ? P(`M-2.4 ${-y - 4}H2.4V${-r - 5}H-2.4Z`, '#8a6238', 1.3) +
+        P(`M-13 ${-r + 5}Q-9 ${-r - 9} 0 ${-r - 9}T13 ${-r + 5}Z`, '#a97a2c', 1.8)
+      : how === 'stand'
+        ? P(
+            `M${q(-r * 0.62)} ${q(r * 0.6)}L${q(-r * 0.8)} ${r + 7}H${q(-r * 0.46)}L${q(-r * 0.2)} ${q(r * 0.8)}Z`,
+            '#a97a2c',
+            1.6,
+          ) +
+          P(
+            `M${q(r * 0.62)} ${q(r * 0.6)}L${q(r * 0.8)} ${r + 7}H${q(r * 0.46)}L${q(r * 0.2)} ${q(r * 0.8)}Z`,
+            '#a97a2c',
+            1.6,
+          ) +
+          `<circle cy="${-r - 5}" r="5.5" fill="none" stroke="${INK}" stroke-width="4.6"/><circle cy="${-r - 5}" r="5.5" fill="none" stroke="#d3a04a" stroke-width="2"/>`
+        : '') +
     O(0, 0, r, '#c99a4a', 2) +
     O(0, 0, r * 0.84, '#fbf3df', 1.4) +
     L(
@@ -656,7 +676,7 @@ function place(c, k) {
         .map((f) => fir(...f))
         .join('');
   } else if (k !== 'cafe') {
-    s = Home[k === 'hut' ? 'hut' : 'kitchen']({ ...c, sky: SKY[c.b], hills: HILL[c.b] });
+    s = (Home[k] || Home.kitchen)({ ...c, sky: SKY[c.b], hills: HILL[c.b], word: k === 'front' && sign(c.d) });
   } else {
     s = Rooms.wall({
       kind: 'cafe',
