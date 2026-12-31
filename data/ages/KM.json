@@ -1,0 +1,433 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "dress", "c": "#efe4c9", "n": "L", "f": "bare"},
+      "m": {"g": "gown", "c": "#f6f0e1", "p": "embr", "n": "L", "h": "skull", "e": "#6b2f2f", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "",
+          "Market woman: a satin dress with puffed sleeves and a pagne casually knotted over it; bright cloth, loose everyday cut.",
+          "B",
+          [43]
+        ],
+        "m": [
+          "Nkandu",
+          "A long white robe for daily wear, with a small embroidered kofia; plain cotton, ankle-length cut.",
+          "B",
+          [42]
+        ],
+        "h": [
+          "Nyumba",
+          "A modest two-room timber frame with braided coconut-frond walls, a peaked thatched roof, few small openings and a courtyard; brown fronds, dark wood.",
+          "B",
+          [42]
+        ]
+      }
+    },
+    "1960": {
+      "w": {"g": "boubou", "c": "#ccd2b3", "n": "L", "f": "sandal", "x": [["shawl", "#f6f0e1"]]},
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "p": "embr",
+        "n": "L",
+        "h": "skull",
+        "e": "#6b2f2f",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "coral",
+        "c": "#ead9b4",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "shutter",
+        "x": ["orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Boubou",
+          "Loose ankle-length everyday dress, with a red-and-white patterned shiromani wrapped over the body and a leso covering the hair; flat sandals.",
+          "B",
+          [42, 45]
+        ],
+        "m": [
+          "Nkandu",
+          "Loose white ankle-length cotton robe with a small embroidered kofia; short hair, a plain beard, and simple sandals.",
+          "B",
+          [42, 45]
+        ],
+        "h": [
+          "Nyumba",
+          "Small one-storey timber-frame dwelling, coconut-frond thatch over roof and sides, a plain doorway and few small openings; brown fronds against pale limewashed stone.",
+          "B",
+          [44]
+        ],
+        "s": [
+          "Duka",
+          "One-storey shopfront on a narrow old-town lane, pale coral-lime stone walls, carved dark timber door and small wooden shutters beneath a low thatched roof.",
+          "B",
+          [44]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#c4452f",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#c4452f",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "f": "sandal",
+        "x": [["shawl", "#e3cf9f"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#eae0c8",
+        "p": "embr",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "skull",
+        "e": "#6b2f2f",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "rect", "w": "tin", "c": "#aab0ae", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "wide",
+        "x": ["awn", "tab", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Chiromani",
+          "Printed cotton wrap skirt with a matching blouse; a bright rectangular leso lies over the shoulders and covers the head, hair tucked beneath; simple flat sandals and small earrings.",
+          "B",
+          [48, 45]
+        ],
+        "m": [
+          "Kandu",
+          "Loose, light cotton long tunic, usually white with modest collar embroidery, over trousers; embroidered cylindrical kofia, short hair, a neat beard, and simple sandals.",
+          "B",
+          [49, 45]
+        ],
+        "h": [
+          "Maison en tôle",
+          "Compact, low one-storey dwelling with corrugated-metal walls and roof, a plain door and small windows, in dull silver-grey sheet metal.",
+          "B",
+          [47]
+        ],
+        "s": [
+          "MoCafe",
+          "Low concrete café front, pale rendered walls, flat roof, glazed door and windows, and an outdoor terrace; a plain shade awning and small electric lamp complete the frontage.",
+          "C",
+          [46]
+        ],
+        "l": [
+          "Camion bâché",
+          "Small four-wheeled goods truck, about 3–10 tonnes, with a white cab, dark rubber wheels and canvas-covered load.",
+          "B",
+          [50, 51]
+        ],
+        "b": ["", "Small inter-island cargo vessel and port barge.", "B", [50, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "forest",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d9b72",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "plant"}, {"g": "point"}],
+      "th": ["seeds", "branch", "specimen"],
+      "sky": "day",
+      "snd": ["birds", "insects", "leaves", "paper"],
+      "nm": "Humblot 412 collection locality, Grande Comore",
+      "say": {
+        "p": [
+          "Humblot 412 collection locality, Grande Comore",
+          "Upland humid evergreen forest, dense green canopy and dark volcanic ground; a tall coffee tree rises among forest growth.",
+          "B",
+          [25]
+        ],
+        "t": [
+          "Coffea humblotiana",
+          "Tree to 25 m, gray fissured bark, pointed smooth narrow leaves, black obovate furrowed fruits about 1.5 cm, seeds over 1 cm; naturally caffeine-free leaves and seeds. A leafy twig fits a strapped wood-and-cardboard plant press.",
+          "B",
+          [26, 27]
+        ],
+        "x": [0, "1885; type locality: Grande Comore.", [25]]
+      }
+    },
+    "1": {
+      "who": [{"g": "pour", "h": "basket", "r": "worker"}, {"g": "point", "h": "basket", "r": "carrier"}],
+      "th": ["basket"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["beans", "paper", "wind", "birds"],
+      "wd": "Sté de la Grande-Comore, Humblot et Cie",
+      "at": [-11.81, 43.269],
+      "say": {"x": [0, "1902; report spells the port Salismani, now Salimani.", [28, 29]]}
+    },
+    "2": {
+      "in": "office",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "mansard",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "wide",
+        "x": ["bal"],
+        "z": "m"
+      },
+      "who": [{"g": "write", "h": "pen"}, {"g": "serve"}],
+      "th": ["ink"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["pen", "paper", "wheels"],
+      "nm": "Les Annales coloniales, Paris",
+      "wd": "AVANTAGES ÉCONOMIQUES DES COMORES",
+      "o": "FR",
+      "at": [48.867, 2.328],
+      "say": {
+        "p": [
+          "Les Annales coloniales, Paris",
+          "Office at 34 rue du Mont-Thabor, in a typical five-storey stone frontage, tall sash windows and wrought-iron balconies, street-level entry, slate mansard roof; attached façades crowd both sides above the paved street.",
+          "B",
+          [30, 31]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [
+        {"g": "hoe", "h": "hoe", "r": "worker"},
+        {"g": "point", "h": "basket", "r": "companion"},
+        {"g": "write", "h": "pen"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "wrapskirt",
+        "d": "#cbbfd0",
+        "n": "L",
+        "f": "bare",
+        "x": [["shawl", "#f6f0e1"]]
+      },
+      "th": ["hoe", "basket", "shrub"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "water", "leaves"],
+      "nm": "Palais Mawana, Bambao Mtsanga",
+      "at": [-12.285, 44.514],
+      "say": {
+        "p": [
+          "Palais Mawana, Bambao Mtsanga",
+          "On a rise in the coastal plain, facing the sea inside a broad park; a long two-storey limewashed stone house with dark wooden doors, shuttered windows and low roof; palms behind, coffee rows and volcanic ground to either side.",
+          "C",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Two local workers, under requisitioned labor pressure, not enslaved: a man hoes around seedlings while a woman carries a shallow basket; he wears an ankle-length white cotton nkandu, close-fitting cap and bare feet.",
+          "B",
+          [33, 34]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d7470",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "lattice",
+        "z": "s",
+        "x": ["stp"]
+      },
+      "q": 1,
+      "who": [
+        {"g": "point", "h": "branch", "r": "picker"},
+        {"g": "lift", "h": "basket", "r": "carrier"},
+        {"g": "hoe", "h": "blade"}
+      ],
+      "no": ["flag"],
+      "th": ["basket", "hoe"],
+      "sky": "dawn",
+      "snd": ["leaves", "paper", "chairs", "surf"],
+      "nm": "Palais Darini, Bambao Mtsanga",
+      "at": [-12.285, 44.514],
+      "say": {
+        "p": [
+          "Palais Darini, Bambao Mtsanga",
+          "On a hill above the seaside plain, within a broad park; a tall, plain, two-storey volcanic-stone façade, small screened windows, outside steps to the upper door and a low roof; coffee rows descend the green slope.",
+          "B",
+          [36, 37]
+        ],
+        "x": [0, "Bambao coffee was planted before 1912; 25 July 1912 was annexation.", [37, 38]]
+      }
+    },
+    "6": {
+      "who": [{"g": "lift", "h": "scroll"}, {"g": "wave", "r": "crowd"}],
+      "no": ["flag"],
+      "th": ["scroll", "microphone", "crane"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["clap", "steps", "paper"],
+      "at": [-11.704, 43.253],
+      "say": {
+        "t": [
+          "Chamber proclamation",
+          "A plain wooden lectern and desks. Raise the 1963 green Comorian flag, with a white crescent at the upper hoist and four ascending white stars.",
+          "B",
+          [38, 39]
+        ],
+        "x": [0, "The unilateral declaration was in Moroni on 6 July 1975.", [38, 39]]
+      }
+    },
+    "7": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d7470",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "plant", "r": "picker"}, {"g": "point", "r": "adviser"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#2f2b30",
+        "p": "stripe",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "q": "stripe",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#2f2b30",
+        "f": "bare"
+      },
+      "th": ["basket", "branch", "certificate"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "steps", "hoe"],
+      "nm": "Hambu, Grande Comore (cocoa-growing area)",
+      "say": {
+        "p": [
+          "Hambu, Grande Comore (cocoa-growing area)",
+          "An open hillside garden on dark volcanic ground, cocoa trees rising above a mixed agricultural clearing; cultivated slopes and tree cover behind.",
+          "B",
+          [40, 1]
+        ],
+        "w": [
+          "",
+          "Coffee and cocoa farmers gather with agricultural experts to plan the revival. Women fieldworkers wear headwraps or black headscarves, patterned or striped blouses and skirts, often barefoot, one with a long-handled hoe.",
+          "B",
+          [1, 41]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1885, 1912, "flag-of-france", "Flag of France", 0],
+    [1966, 1975, "flag-of-france", "Flag of France", 0],
+    [1966, 1975, "flag-of-the-comoros-19631975", "Comorian territorial flag (1963–1975)", 0],
+    [1975, 1975, "flag-of-the-comoros-19751978", "Flag of the State of the Comoros (1975–1978)", 1],
+    [2000, 2001, "flag-of-the-comoros-19962001", "Federal Islamic Republic of the Comoros", 0],
+    [2001, 9999, "flag-of-the-comoros", "Union of the Comoros", 0]
+  ],
+  "far": {
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

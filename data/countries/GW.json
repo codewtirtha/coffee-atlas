@@ -1,0 +1,444 @@
+{
+  "iso": "GW",
+  "name": "Guinea-Bissau",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "small",
+  "culture": "Guinea-Bissau’s coffee culture blends West African and Portuguese influences, with coffee often consumed sweet and served in cafés, hotels and street settings. Café Touba, a Senegalese spiced coffee linked to the Mouride brotherhood, became the country’s most popular coffee drink after previously being relatively unknown. Instant coffee remains common, while urban cafés also serve Portuguese-style espresso drinks. Coffee is part of everyday hospitality, though tea and juices are also widely consumed.",
+  "cultureSrc": "https://en.wikipedia.org/wiki/Caf%C3%A9_Touba",
+  "growing": "No national production figure or year was found in opened sources; coffee is described as a small-scale crop in rural areas such as Gabú and Cacheu.",
+  "growingSrc": "https://www.javawithoutborders.com/guinea-bissau-coffee/",
+  "capital": "Bissau",
+  "lang": "pt-PT",
+  "top": 169,
+  "beans": [
+    {
+      "n": "Coffea arabica",
+      "sp": "Coffea arabica",
+      "where": "Guinea-Bissau",
+      "note": "Listed as an introduced cultivated drink crop of little economic importance",
+      "src": "https://mdpi-res.com/d_attachment/sustainability/sustainability-10-03408/article_deploy/sustainability-10-03408.pdf?version=1537867606",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {
+      "n": "Coffea liberica",
+      "sp": "Coffea liberica",
+      "where": "Northern Guinea-Bissau",
+      "note": "Cultivated for its coffee seeds and described as probably autochthonous in West Africa",
+      "src": "https://repository.naturalis.nl/pub/526088/BLUM2008053001001.pdf",
+      "shape": "liberica"
+    },
+    {
+      "n": "Robusta coffee",
+      "sp": "Coffea canephora",
+      "where": "Gabú and Cacheu",
+      "note": "Described as grown on small family farms alongside Arabica",
+      "src": "https://www.javawithoutborders.com/guinea-bissau-coffee/",
+      "shape": "robusta"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:northern-coffee-area-guinea-bissau",
+      "n": "Northern coffee area",
+      "x": -2.828,
+      "y": 1.409,
+      "area": "Oio, Cacheu and Biombo administrative regions",
+      "harvest": "January fruiting recorded",
+      "months": [1],
+      "near": "Cacheu",
+      "lat": 12.27444,
+      "lon": -16.16528,
+      "src": "https://repository.naturalis.nl/pub/526088/BLUM2008053001001.pdf"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:gw-ba7b54ae",
+      "n": "Café Touba",
+      "ing": "About 80% coffee beans and 20% grains of Selim, with optional cloves and sugar",
+      "how": "Roast the beans and Selim together, grind them to powder, then brew through a filter like drip coffee and serve hot, usually sweet",
+      "src": "https://en.wikipedia.org/wiki/Caf%C3%A9_Touba"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Filter brewer",
+      "use": "Brews café Touba like drip coffee",
+      "src": "https://en.wikipedia.org/wiki/Caf%C3%A9_Touba",
+      "std": "Drip coffee machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Moka pot",
+      "use": "Makes espresso-style coffee at a Gabú street vendor",
+      "src": "https://en.wikivoyage.org/wiki/Gab%C3%BA",
+      "m": "moka"
+    },
+    {
+      "n": "Hot-water flask with instant coffee sachets",
+      "use": "A Bubaque guesthouse served coffee as a flask of hot water with Nescafé sachets for guests to mix.",
+      "src": "https://trailingivy.substack.com/p/island-life-in-the-bijagos",
+      "std": "Thermos flask",
+      "m": "thermos"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Makes expresso and milk drinks in Bissau hotels and cafés.",
+      "src": "https://www.javawithoutborders.com/guinea-bissau-coffee/",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:gw-pastelaria_imperio-bissau",
+      "n": "Pastelaria Império",
+      "city": "Bissau",
+      "kind": "Hotel pastry café (pastelaria)",
+      "t": "cafe",
+      "why": "Busy Portuguese-style hotel bakery café on a national heroes’ square.",
+      "order": "coffee and croissant",
+      "addr": "Praça dos Heróis Nacionais",
+      "x": -1.136,
+      "y": 0.177,
+      "lat": 11.86248,
+      "lon": -15.58414,
+      "prec": "venue",
+      "hours": "07:00–00:00 daily",
+      "said": "The covered terrace is crowded each morning with expatriates and businessmen enjoying pastries.",
+      "saidSrc": "https://www.petitfute.co.uk/v53126-bissau/c1169-s-amuser-sortir/c182-bar-cafe/c191-bar-d-hotel/2072723-pastelaria-imperio.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.862477%2C-15.584141",
+      "src": "https://www.petitfute.co.uk/v53126-bissau/c1169-s-amuser-sortir/c182-bar-cafe/c191-bar-d-hotel/2072723-pastelaria-imperio.html"
+    },
+    {
+      "id": "venue:gw-bate_papo-bissau",
+      "n": "Bate Papo",
+      "city": "Bissau",
+      "kind": "breakfast café",
+      "t": "cafe",
+      "why": "Breakfast café whose name means conversation, making it a social pastry stop.",
+      "order": "breakfast pastry and coffee",
+      "addr": "Rua Eduardo Mondlane",
+      "x": -1.149,
+      "y": 0.158,
+      "lat": 11.85613,
+      "lon": -15.58865,
+      "prec": "venue",
+      "hours": "07:00–16:00 daily; Sunday until 12:00",
+      "said": "Known for pastries and breakfast in a pleasant air-conditioned room.",
+      "saidSrc": "https://www.petitfute.com/v53126-bissau/c1165-restaurants/c1031-cuisines-du-monde/352821-bate-papo.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.856128%2C-15.588653",
+      "src": "https://www.petitfute.com/v53126-bissau/c1165-restaurants/c1031-cuisines-du-monde/352821-bate-papo.html"
+    },
+    {
+      "id": "venue:gw-real_italian_coffee_from_a_pot-gabu",
+      "n": "Real Italian Coffee From A Pot",
+      "city": "Gabú",
+      "kind": "street coffee vendor",
+      "t": "street",
+      "why": "Unusual eastern-city street espresso made with a moka pot rather than instant coffee.",
+      "order": "small or normal moka-pot espresso",
+      "addr": "Unnamed Road",
+      "x": 2.846,
+      "y": 1.417,
+      "lat": 12.27696,
+      "lon": -14.21833,
+      "prec": "venue",
+      "reach": "Three-hour drive from Bissau",
+      "said": "The vendor makes moka-pot coffee that is much better than the usual instant coffee.",
+      "saidSrc": "https://en.wikivoyage.org/wiki/Gab%C3%BA",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.276962%2C-14.218328",
+      "src": "https://en.wikivoyage.org/wiki/Gab%C3%BA"
+    },
+    {
+      "id": "venue:gw-ponto_d_encontro-bissau",
+      "n": "Ponto D'Encontro",
+      "city": "Bissau",
+      "kind": "traditional café",
+      "t": "heritage",
+      "why": "Central traditional café known as a social meeting point for locals and expatriates.",
+      "order": "coffee or fresh fruit juice",
+      "addr": "Rua Djassi",
+      "x": -1.142,
+      "y": 0.164,
+      "lat": 11.85818,
+      "lon": -15.58613,
+      "prec": "street",
+      "hours": "Closed Saturdays",
+      "said": "A popular meeting spot where locals and expatriates chat over coffee, with excellent pastries and low prices.",
+      "saidSrc": "https://www.petitfute.co.uk/v53126-bissau/c1169-s-amuser-sortir/c182-bar-cafe/2073322-ponto-d-encontro.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ponto%20D%27Encontro%2C%20Rua%20Djassi%2C%20Guinea-Bissau",
+      "src": "https://www.petitfute.co.uk/v53126-bissau/c1169-s-amuser-sortir/c182-bar-cafe/2073322-ponto-d-encontro.html"
+    },
+    {
+      "id": "venue:gw-cafe_at_the_centre_culturel_franco_bissa-bissau",
+      "n": "Cafe at the Centre Culturel Franco-Bissao-Guinéen",
+      "city": "Bissau",
+      "kind": "cultural centre cafe",
+      "t": "heritage",
+      "why": "Small cafe inside the Franco-Guinean cultural centre, beside its library, gallery and performance space.",
+      "order": "Coffee with a breakfast sandwich",
+      "x": -1.175,
+      "y": 0.18,
+      "lat": 11.86357,
+      "lon": -15.59767,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20at%20the%20Centre%20Culturel%20Franco-Bissao-Guin%C3%A9en%2C%20Bissau%2C%20Guinea-Bissau",
+      "src": "https://www.lonelyplanet.com/pois/1011628"
+    },
+    {
+      "id": "venue:gw-coffee_sellers_at_bissau_port-bissau",
+      "n": "Coffee sellers at Bissau port",
+      "city": "Bissau",
+      "kind": "street vendor",
+      "t": "street",
+      "why": "Travellers can pick up coffee and fried dough at the port before boarding pirogues to the Bijagós.",
+      "order": "Coffee with fried dough",
+      "addr": "Port of Bissau, pirogue departure",
+      "x": -1.175,
+      "y": 0.18,
+      "lat": 11.86357,
+      "lon": -15.59767,
+      "prec": "city",
+      "said": "A traveller bought coffee and something like doughnuts here before boarding the pirogue; no further detail given.",
+      "saidSrc": "https://trailingivy.substack.com/p/island-life-in-the-bijagos",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20sellers%20at%20Bissau%20port%2C%20Port%20of%20Bissau%2C%20pirogue%20departure%2C%20Guinea-Bissau",
+      "src": "https://trailingivy.substack.com/p/island-life-in-the-bijagos"
+    },
+    {
+      "id": "venue:gw-guine_doce-bissau",
+      "n": "Guiné Doce",
+      "city": "Bissau",
+      "kind": "coffee restaurant",
+      "t": "cafe",
+      "why": "Small patio coffee spot noted for espresso rather than only instant coffee.",
+      "order": "espresso or coffee with a ham and cheese croissant",
+      "addr": "Rua 1",
+      "x": -1.124,
+      "y": 0.164,
+      "lat": 11.85824,
+      "lon": -15.57989,
+      "prec": "venue",
+      "said": "It serves high-quality espresso and coffee with snacks in a small patio setting.",
+      "saidSrc": "https://exa.ai/library/place/0fpylgwmm8v",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.858237%2C-15.579891",
+      "src": "https://exa.ai/library/place/0fpylgwmm8v"
+    },
+    {
+      "id": "venue:gw-praca_de_cacheu-cacheu",
+      "n": "Praça de Cacheu",
+      "city": "Cacheu",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Coffee stop in historic Cacheu, a former capital and slave-trade port.",
+      "order": "local coffee blend and homemade pastries",
+      "addr": "7RFM+872",
+      "x": -2.832,
+      "y": 1.406,
+      "lat": 12.27326,
+      "lon": -16.16686,
+      "prec": "venue",
+      "said": "A warm Cacheu spot for local coffee, afternoon conversation and homemade pastries.",
+      "saidSrc": "https://evendo.com/locations/guinea-bissau/canchungo/shop/praca-de-cacheu",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.273262%2C-16.166859",
+      "src": "https://evendo.com/locations/guinea-bissau/canchungo/shop/praca-de-cacheu"
+    },
+    {
+      "id": "venue:gw-cafe_baiana-bissau",
+      "n": "Café Baiana",
+      "city": "Bissau",
+      "kind": "terrace café",
+      "t": "cafe",
+      "why": "Central square-side terrace café with a relaxed people-watching setting.",
+      "order": "coffee with milk",
+      "addr": "Praça Che Guevara",
+      "x": -1.134,
+      "y": 0.17,
+      "lat": 11.86013,
+      "lon": -15.58354,
+      "prec": "street",
+      "hours": "8:00–23:30 daily",
+      "said": "The ultra-central planted terrace is the highlight, offering a calm place to watch daily capital life.",
+      "saidSrc": "https://www.petitfute.co.uk/v53126-bissau/c1165-restaurants/c1031-cuisines-du-monde/352815-cafe-baiana.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Baiana%2C%20Pra%C3%A7a%20Che%20Guevara%2C%20Guinea-Bissau",
+      "src": "https://www.petitfute.co.uk/v53126-bissau/c1165-restaurants/c1031-cuisines-du-monde/352815-cafe-baiana.html"
+    },
+    {
+      "id": "venue:gw-corisco_cafe_at_hotel_ceiba-bissau",
+      "n": "Corisco Café at Hotel Ceiba",
+      "city": "Bissau",
+      "kind": "hotel café",
+      "t": "cafe",
+      "why": "Coffee venue in the tallest and most prestigious building in Guinea-Bissau.",
+      "order": "coffee, snacks or tapas",
+      "addr": "Avda. Francisco Mendes, s/n",
+      "x": -1.133,
+      "y": 0.173,
+      "lat": 11.86132,
+      "lon": -15.58305,
+      "prec": "city",
+      "hours": "07:00–22:00",
+      "web": "https://ceibabissau.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Corisco%20Caf%C3%A9%20at%20Hotel%20Ceiba%2C%20Avda.%20Francisco%20Mendes%2C%20s/n%2C%20Guinea-Bissau",
+      "src": "https://ceibabissau.com/"
+    },
+    {
+      "id": "venue:gw-wefa_hotel_cafe-bubaque",
+      "n": "Wefa Hotel cafe",
+      "city": "Bubaque",
+      "kind": "hotel cafe",
+      "t": "cafe",
+      "why": "Beachfront hotel on Bubaque with an on-site cafe where coffee is served, a rare listed option in the Bijagós islands.",
+      "addr": "Praia Bruce",
+      "x": -1.867,
+      "y": -1.549,
+      "lat": 11.28333,
+      "lon": -15.83333,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Wefa%20Hotel%20cafe%2C%20Praia%20Bruce%2C%20Guinea-Bissau",
+      "src": "https://www.expedia.com.au/Bubaque-Hotels-Wefa-Hotel.h45737552.Hotel-Reviews"
+    }
+  ],
+  "towns": [
+    ["Bissau", -1.175, 0.18, 439704],
+    ["Gabú", 2.835, 1.426, 49371],
+    ["Cacheu", -2.828, 1.409, 10490],
+    ["Bubaque", -1.867, -1.549, 9244]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.11], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Post-meal espresso",
+      "d": "In Bissau hotels and restaurants, a short espresso is a familiar meal-end pause.",
+      "src": "https://www.javawithoutborders.com/coffee-in-guinea-bissau/"
+    },
+    {
+      "n": "Tea vs coffee",
+      "d": "Long sweet chá dominates extended gatherings, while coffee suits shorter breaks.",
+      "src": "https://www.javawithoutborders.com/coffee-in-guinea-bissau/"
+    },
+    {
+      "n": "Urban formality",
+      "d": "Espresso machines cluster in Bissau; homes and smaller towns rely more on instant coffee.",
+      "src": "https://www.javawithoutborders.com/coffee-in-guinea-bissau/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Americano at Hotel Ceiba",
+      "p": "1,500 XOF",
+      "y": 2025,
+      "city": "Bissau",
+      "src": "http://silinenmekanlar.blogspot.com/2025/10/bissau-28.html"
+    },
+    {
+      "n": "Coffee with milk at Café Baiana",
+      "p": "600 FCFA",
+      "city": "Bissau",
+      "src": "https://www.petitfute.co.uk/v53126-bissau/c1165-restaurants/c1031-cuisines-du-monde/352815-cafe-baiana.html"
+    },
+    {
+      "n": "Espresso at La Rosa",
+      "p": "500 XOF",
+      "y": 2025,
+      "city": "Bissau",
+      "src": "http://silinenmekanlar.blogspot.com/2025/09/bissau-4.html"
+    },
+    {
+      "n": "Espresso at O Bistro",
+      "p": "700 XOF",
+      "y": 2025,
+      "city": "Bissau",
+      "src": "http://silinenmekanlar.blogspot.com/2025/10/bissau-28.html"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Delta Cafés",
+      "city": "Campo Maior",
+      "d": "Heritage Portuguese brand exporting beans, ground, soluble and capsule coffee to Guinea-Bissau.",
+      "web": "https://gruponabeiro.com",
+      "src": "https://www.portugalbusinessontheway.com/wp-content/uploads/2026/02/AEP_Gulfood26-Novadelta.pdf"
+    },
+    {
+      "n": "Ponto D'Encontro",
+      "city": "Bissau",
+      "d": "Traditional café known for coffee, pastries and low prices; buy a café expresso.",
+      "src": "https://www.petitfute.co.uk/v53126-bissau/c1169-s-amuser-sortir/c182-bar-cafe/2073322-ponto-d-encontro.html"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee plant recorded",
+      "y": "1911",
+      "s": 1911,
+      "d": "A 1911 colonial reference says the coffee plant is found in Portuguese Guinea, while groundnuts and rice remain the main cultivated crops.",
+      "src": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Portuguese_Guinea"
+    },
+    {
+      "n": "Coffee absent from leading exports",
+      "y": "1914",
+      "s": 1914,
+      "d": "The Economist lists rubber, mankurra and palm nuts as Portuguese Guinea's principal exports, showing coffee was not a leading colonial export.",
+      "src": "https://jimclifford.ca/the_economist_1908_1925/a/1914-10-31/p789-colonies-of-portugal-i.html"
+    },
+    {
+      "n": "Portuguese Guinea listed as non-exporter",
+      "y": "1930",
+      "s": 1930,
+      "d": "A Portuguese colonial coffee survey says Guinea, the Indies and Macau were the only Portuguese colonies not exporting coffee.",
+      "src": "https://hdl.handle.net/10400.5/16730"
+    },
+    {
+      "n": "Delta brand founded",
+      "y": "1961",
+      "s": 1961,
+      "d": "Delta Cafés was founded in Campo Maior, Portugal.",
+      "src": "https://deltacafes.com/historia"
+    },
+    {
+      "n": "Small modern production recorded",
+      "y": "2022",
+      "s": 2022,
+      "d": "FAO-derived figures cited by the origin page report about 738 tonnes of green coffee, after years around 500-760 tonnes.",
+      "src": "https://www.javawithoutborders.com/guinea-bissau-coffee/"
+    },
+    {
+      "n": "Small national harvest",
+      "y": "2022",
+      "s": 2022,
+      "d": "FAO-derived data reported about 738 tonnes of green coffee output.",
+      "src": "https://www.javawithoutborders.com/guinea-bissau-coffee/"
+    },
+    {
+      "n": "Portugal dominates imports",
+      "y": "2024",
+      "s": 2024,
+      "d": "Trading-partner records show about 13,982 kg of coffee imported, with Portugal supplying nearly all of it.",
+      "src": "https://www.javawithoutborders.com/guinea-bissau-coffee/"
+    },
+    {
+      "n": "Portuguese import dominance",
+      "y": "2024",
+      "s": 2024,
+      "d": "Portugal exported roughly 13,893 kg of coffee to Guinea-Bissau.",
+      "src": "https://www.javawithoutborders.com/guinea-bissau-coffee/"
+    }
+  ],
+  "ritual": {"k": "touba", "recipe": "recipe:gw-ba7b54ae"}
+}

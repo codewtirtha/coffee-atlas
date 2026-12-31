@@ -1,0 +1,425 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#e6d8b8",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#bccbca",
+        "q": "print",
+        "n": "L",
+        "r": "bun",
+        "f": "bare",
+        "x": [["beads", "#3f8450"]]
+      },
+      "m": {"g": "bare", "c": "#b7c6b0", "l": "sarong", "d": "#dccaa4", "n": "L", "s": "n", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Sulu",
+          "A long cotton wrap skirt with a plain loose blouse, in undyed or lightly printed cloth; hair gathered, head uncovered, barefoot, with small qato bracelets and an itaube necklace.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "Sulu",
+          "A plain cotton length wrapped and hitched at the waist, falling to the knee; ordinary working wear could be shirtless. Short-cropped hair, no beard, bare feet, no hat.",
+          "B",
+          [56, 57]
+        ],
+        "h": [
+          "Vale",
+          "A modest one-room rectangular house on a raised stone-and-earth mound, timber posts and woven-reed walls, steep overlapping grass or palm thatch, two doors and no windows; natural brown walls, straw-brown roof.",
+          "B",
+          [52, 53]
+        ],
+        "l": ["Horse-drawn trolley", "A two-wheeled cargo wagon with a timber bed and iron-rimmed wheels.", "B", [58, 59]],
+        "b": ["Coastal sailing vessel", "A small wooden sailing craft.", "B", [58, 59]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "wrapskirt", "d": "#8a3f78", "q": "print", "n": "L", "s": "s", "f": "bare"},
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "sarong", "d": "#b7c6b0", "n": "L", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Blouse",
+          "Light short-sleeved cotton blouse with a bright printed cotton sulu wrapped long; hair tied back, bareheaded, barefoot or in plastic flip-flops, little jewellery.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "",
+          "Safari shirt with pleats and breast pockets, sulu vakataga, short hair, bareheaded, clean-shaven, polished sandals.",
+          "B",
+          [63]
+        ],
+        "h": [
+          "Bure",
+          "A one-room, raised house on boulders and earth, with hardwood posts, woven reed or bamboo walls and a high four-sided pandanus-thatched roof; small doorway, natural brown materials, modest family size.",
+          "B",
+          [60, 52]
+        ],
+        "l": ["Lorry", "Two-axle road freight truck with a painted cab, metal cargo bed and rubber tyres.", "B", [64, 65]],
+        "b": ["", "Inter-island cargo ship.", "B", [64, 65]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#b83a5a",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "f": "sandal"
+      },
+      "m": {"g": "tee", "c": "#50719a", "l": "trouser", "d": "#8a6a4a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "l"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "A light short-sleeved cotton blouse over a bright printed wraparound sulu; uncovered head, hair tied back, flat plastic flip-flops, little jewellery.",
+          "B",
+          [61]
+        ],
+        "m": [
+          "Trousers (tarausese)",
+          "A T-shirt with jeans, short hair, bareheaded and clean-shaven; plastic flip-flops or sandals.",
+          "B",
+          [61, 67]
+        ],
+        "h": [
+          "Vale tudei",
+          "A modest family bungalow, with concrete-block or timber walls, a simple corrugated-metal roof, rectangular door and windows, and plain light-painted walls.",
+          "B",
+          [52, 66]
+        ],
+        "l": [
+          "Truck",
+          "Ten-wheel freight lorry for road haulage, with rubber tyres and operator-dependent paint.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["", "Inter-island cargo vessel linking Fiji’s islands.", "B", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "r": "worker"}, {"g": "point", "h": "branch"}],
+      "th": ["pot", "branch", "tins"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "water", "rain"],
+      "nm": "Alpha Estate, Taveuni",
+      "at": [-16.82, 179.95],
+      "say": {
+        "p": [
+          "Alpha Estate, Taveuni",
+          "Dark-green coffee shrubs cover a sloping red-brown loam and scoria hillside; infection thins the foliage to bare twigs. By 1885 the coffee had been uprooted for tea.",
+          "C",
+          [28, 29]
+        ],
+        "t": [
+          "Hemileia vastatrix",
+          "Pale-yellow pinspots above, powdery orange lesions beneath. Spores spread by air and rain. A later tin-mixture trial in Fiji failed.",
+          "B",
+          [30, 31]
+        ],
+        "x": [0, "Fiji report: 1879; some tables give 1878.", [31, 32]]
+      }
+    },
+    "1": {
+      "who": [{"g": "plant", "r": "worker"}, {"g": "lift", "h": "box", "r": "planter"}, {"g": "point"}],
+      "th": ["seedling", "pulper", "packets", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["surf", "water", "chairs", "leaves"]
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d7470",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "z": "l"
+      },
+      "who": [
+        {"g": "pick", "h": "branch", "w": 0, "r": "picker"},
+        {"g": "lift", "h": "basket", "w": 0, "r": "carrier"},
+        {"g": "rake", "w": 0}
+      ],
+      "sex": "m",
+      "no": ["rows"],
+      "th": ["basket", "branch", "hoe"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Alpha Estate, Taveuni",
+      "at": [-16.838, -179.95],
+      "say": {
+        "p": [
+          "Alpha Estate, Taveuni",
+          "Coffee rows occupied cleared volcanic ground beneath retained shade trees; a wooden pulping and drying house stood near the broad manager’s residence.",
+          "B",
+          [29, 33]
+        ],
+        "w": [
+          "",
+          "A recruited Pacific Islander under plantation contract, gathering ripe cherries into a basket. An adult man in a light cotton shirt, knee-length sulu, uncovered curly hair and bare feet.",
+          "B",
+          [29, 34]
+        ],
+        "t": [
+          "Fiji Liberian coffee",
+          "Dark-green shrubs, about 28 inches at 20 months, topped at 3½ feet and spaced six feet each way; hand-pick cherries into a woven basket. Wooden pulping and drying sheds.",
+          "B",
+          [33, 29]
+        ],
+        "x": [0, "1882; Taveuni (historical spelling: Taviuni).", [29, 35]]
+      }
+    },
+    "4": {
+      "out": "road",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "branch", "r": "picker"},
+        {"g": "pour", "h": "scoop", "r": "roaster"},
+        {"g": "pour", "h": "box", "r": "operator"}
+      ],
+      "pw": {"g": "tee", "c": "#dccaa4", "l": "wrapskirt", "d": "#b7c6b0", "n": "K", "s": "s", "f": "bare"},
+      "pm": {"g": "tee", "c": "#bccbca", "l": "shorts", "d": "#8a6a4a", "s": "s", "f": "bare"},
+      "no": ["rows"],
+      "th": ["basket", "branch", "bottle", "packets"],
+      "sky": "grey",
+      "snd": ["leaves", "birds", "beans", "machine"],
+      "nm": "Valley Road family house, Sigatoka",
+      "sg": "Bula Coffee",
+      "at": [-18.166, 177.469],
+      "say": {
+        "p": [
+          "Valley Road family house, Sigatoka",
+          "A modest single-storey village home, timber walls under a silver corrugated-iron roof, front door and louvered windows; packed yard with trees at either side. The small roaster sits on the floor inside.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "One villager hand-picks wild ripe cherries; one family member sorts and roasts the first small harvest. Cotton T-shirts, knee-length shorts or sulu, sandals or bare feet, uncovered hair.",
+          "B",
+          [36, 37]
+        ],
+        "x": [0, "2011; Sigatoka Valley, Fiji.", [36, 37]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "r": "grower"}, {"g": "point", "h": "scroll"}],
+      "th": ["book", "branch", "seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["wind", "water", "leaves", "beans"],
+      "nm": "Bula Coffee’s Viti Levu farms, Sigatoka",
+      "say": {
+        "p": [
+          "Bula Coffee’s Viti Levu farms, Sigatoka",
+          "One-storey, roughly 6m-wide timber-frame farmhouse, wood-and-tin walls, shallow corrugated-iron roof, one door, small windows, bare earth; stripped coffee growth and shade trees to either side.",
+          "B",
+          [38, 36]
+        ],
+        "t": [
+          "Bula Coffee’s Viti Levu groves",
+          "Wild coffee trees, upright woody stems and leafy crowns up to 8–10m; Winston stripped leaves and felled shade trees; corrugated-iron sheets tore from nearby farm homes.",
+          "B",
+          [38, 39]
+        ],
+        "x": [0, "2016, Tropical Cyclone Winston.", [38, 36]]
+      }
+    },
+    "6": {
+      "in": "store",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "tin",
+        "c": "#aab0ae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}],
+      "no": ["roaster"],
+      "th": ["bottle", "packets", "cups"],
+      "sky": "day",
+      "snd": ["fire", "steam", "machine", "wheels"],
+      "nm": "WHL Business Warehouse, Nadi",
+      "sg": "SPCC",
+      "at": [-17.779, 177.455],
+      "say": {
+        "p": [
+          "WHL Business Warehouse, Nadi",
+          "Unit 1 in a broad single-storey industrial bay, corrugated-metal walls and shallow pitched roof, loading door and glazed café entrance, muted gray cladding, neighboring bays, concrete forecourt.",
+          "C",
+          [40]
+        ],
+        "t": [
+          "SPCC’s roaster",
+          "Small commercial drum roaster on steel frame, top hopper, horizontal rotating drum, front sampling port and cooling tray; beside it, hand-high sealed 200g flexible pouch, muted kraft and cream, no brand.",
+          "C",
+          [40, 41]
+        ]
+      }
+    },
+    "7": {
+      "who": [{"g": "walk"}, {"g": "rake", "h": "rake", "r": "worker"}],
+      "th": ["drying", "horse", "sack"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["birds", "surf", "beans", "grinder"],
+      "wd": "Fijian made”; “Fijian grown",
+      "at": [-18.166, 177.469],
+      "say": {"x": [1, "April 8, 2022; Sigatoka. ONA Coffee Fiji came later, in 2025.", [43, 36]]}
+    },
+    "8": {
+      "who": [{"g": "lift", "h": "cup", "r": "minister"}, {"g": "drink", "h": "cup"}],
+      "no": ["roaster"],
+      "th": ["cups", "grinder2", "seedling"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["voices", "cups", "grinder", "surf"],
+      "sg": "ONA Coffee Fiji",
+      "at": [-17.332, 178.208],
+      "say": {"x": [0, "23 May 2025; DuaDua Beach Resort, Volivoli, Rakiraki.", [44, 45]]}
+    },
+    "9": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "d": "#b0493a",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "student"}, {"g": "point"}],
+      "no": ["rows"],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "voices", "insects", "hoe"],
+      "nm": "Ra High School Agricultural Training Area, Nalawa, Ra",
+      "at": [-17.519, 178.245],
+      "say": {
+        "p": [
+          "Ra High School Agricultural Training Area, Nalawa, Ra",
+          "A broad, open plot before a long, single-storey school wing; pale concrete-block walls, corrugated-metal roof, shaded louvered windows and doors; grass verge left, worked brown soil right, packed earth underfoot.",
+          "C",
+          [46, 47]
+        ],
+        "t": [
+          "Coffee seedling",
+          "A young, slender green plant with paired oval leaves, about knee-high beside a student, set upright in loose soil beside a narrow watering line; the new trial plot sparse, not mature.",
+          "C",
+          [46, 48]
+        ],
+        "x": [1, "October 2025, Ra High School at Nalawa, not the May ONA launch at Duadua Resort.", [46, 49]]
+      }
+    }
+  },
+  "f": [
+    [1877, 1883, "flag-of-fiji-1877-1883", "Flag of the Colony of Fiji", 2.2],
+    [1970, 9999, "flag-of-fiji", "National flag of Fiji", 0],
+    [2000, 9999, "flag-of-fiji", "Flag of Fiji", 0]
+  ]
+}

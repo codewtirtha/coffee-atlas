@@ -1,0 +1,201 @@
+{
+  "ages": {
+    "2000": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#6d93b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "m"
+      },
+      "say": {
+        "h": [
+          "Fale",
+          "Usually one or two storeys, concrete or timber walls, corrugated-metal roof; doors and windows often open, some houses raised on posts, with blue or green paint.",
+          "A",
+          [40, 41]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "drink", "h": "cup", "r": "guest"}, {"g": "serve", "h": "pot", "r": "keeper"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a6a4a", "n": "K", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "shorts", "d": "#6f6558", "s": "s", "f": "sandal"},
+      "no": ["espresso"],
+      "th": ["pot", "tray", "cake"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["cups", "birds"],
+      "nm": "L’s Lodge, Funafuti",
+      "at": [-8.521, 179.196],
+      "say": {
+        "p": [
+          "L’s Lodge, Funafuti",
+          "A compact, low one-storey lodge, timber or cement-sheet walls, corrugated-metal roof, front door and open windows on hard coral ground; inside, a shared living room with sofa and television opens toward a simple kitchen and dining table.",
+          "B",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "One travelling guest sits for breakfast; the lodge keeper brings the plunger coffee and food, serving as host.",
+          "B",
+          [29, 31]
+        ],
+        "t": [
+          "Plunger pot",
+          "Clear glass French press, metal mesh plunger and dark handle, about mug-high; a ceramic cup and small tray beside toast, eggs and bacon on the table.",
+          "B",
+          [29]
+        ]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "serve", "w": 1}, {"g": "lift", "h": "cup", "w": 1, "r": "guest"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a6a4a", "n": "K", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "shorts", "d": "#6f6558", "s": "s", "f": "sandal"},
+      "sex": "w",
+      "th": ["cups"],
+      "sky": "late",
+      "snd": ["cups", "voices"],
+      "nm": "Avarau Café, Funafuti",
+      "sg": "Avarau Café",
+      "at": [-8.521, 179.196],
+      "say": {
+        "p": [
+          "Avarau Café, Funafuti",
+          "A small one-bay local eating house, one storey, painted timber or cement-block walls, corrugated-metal roof, a plain door and open window, on hard coral ground; inside, a simple counter, washable floor, table and plastic chairs.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "One woman proprietor, Marriane, cooks and serves a small party of visiting diners; guests sit and eat while she carries plates.",
+          "B",
+          [32, 33]
+        ]
+      }
+    },
+    "2": {
+      "who": [{"g": "write", "h": "pen", "r": "drinker"}, {"g": "write", "h": "pen", "r": "writer"}],
+      "th": ["sugar", "ink", "cups", "letter"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["cups", "type", "voices", "paper"]
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#aab0ae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "worker"}, {"g": "serve"}, {"g": "serve"}],
+      "th": ["crane"],
+      "l_b": {"k": "box"},
+      "sky": "day",
+      "snd": ["machine", "surf", "gulls"],
+      "nm": "Funafuti Port, Funafuti",
+      "at": [-8.503, 179.196],
+      "say": {
+        "p": [
+          "Funafuti Port, Funafuti",
+          "Low, broad, single-storey cargo warehouse, about 1,000 m², galvanised corrugated walls and roof, loading openings, flat access and concrete floor; paved container yard, wharf and lagoon beside it.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Funafuti freight container",
+          "Long rectangular ribbed steel box with corner fittings and end doors; coffee travels as ordinary container cargo, lowered by the ship’s crane and shifted by forklifts across the paved wharf.",
+          "B",
+          [34]
+        ]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "box", "r": "porter"}, {"g": "write", "h": "pen", "r": "officer"}, {"g": "point"}],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#6f6558", "s": "s", "f": "boot"},
+      "no": ["crane"],
+      "th": ["crate"],
+      "l_b": {"k": "row"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["machine", "chairs", "steps"],
+      "nm": "Funafuti International Port, Funafuti",
+      "at": [-8.503, 179.196],
+      "say": {
+        "p": [
+          "Funafuti International Port, Funafuti",
+          "One-storey cargo shed, broad rectangular frontage, about 1,000 m² inside; galvanized corrugated walls and roof, metal-grey, wide sliding cargo door and small high windows.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "A hand crew of casual labourers unstuff containers; one port shipping officer records manifests and schedules forklifts. Workers in hard hats, high-visibility vests, work clothes, gloves and safety boots.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Funafuti Port freight container",
+          "Common 20-ft ribbed-steel box, rectangular, double end doors, about 6 m long and person-high; shipboard crane lowers it, forklift moves it over paved yard. A regional cargo vessel carries mixed imports, including coffee.",
+          "B",
+          [38, 4]
+        ],
+        "x": [0, "2025, Tuvalu: FAO investment priorities were poultry and taro; coffee is an import.", [36, 38]]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-tuvalu", "Tuvalu national flag", 0]]
+}

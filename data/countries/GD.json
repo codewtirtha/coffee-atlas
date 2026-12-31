@@ -1,0 +1,759 @@
+{
+  "iso": "GD",
+  "name": "Grenada",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "yes",
+  "culture": "Coffee reached Grenada under French rule in the 18th century and was once a leading export before hurricanes and the rise of nutmeg and cocoa pushed it into a small highland niche. Today family farms grow mainly arabica on the central slopes, and the island's daily drink is often spiced cocoa tea rather than coffee. A small artisan roaster now supplies specialty espresso drinks in St. George's.",
+  "cultureSrc": "https://paxtonhouse.co.uk/wp-content/uploads/2026/05/Learning-Resource-1-Food-Paxton-House-and-the-Caribbean-2026-1.pdf",
+  "growing": "About 364 metric tons of green coffee in 2023 (FAO data), grown on small family farms mainly in Saint George's and the Grand Etang highlands.",
+  "growingSrc": "https://www.tridge.com/tridge-woods/green-coffee-bean/GD",
+  "capital": "St. George's",
+  "lang": "en-GB",
+  "top": 659,
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Saint George's / Grand Etang highlands",
+      "note": "Hand-picked, grown at high altitude on family farms; the dominant species",
+      "src": "https://www.javawwithoutborders.com/grenada-coffee/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Grenada upland farms; government farms and mixed stands.",
+      "note": "Planting was encouraged after the 1955 hurricane as hedge plants and wind-breaks.",
+      "src": "https://repositorio.cepal.org/server/api/core/bitstreams/ea2ddb2c-a324-4b5f-bb34-66184d748785/content",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabica propagation stock",
+      "sp": "Coffea arabica",
+      "where": "Mirabeau Agricultural Station, St Andrew.",
+      "note": "Beans were bought from Jamaica and propagation was underway at Mirabeau Agricultural Station.",
+      "src": "https://repositorio.cepal.org/server/api/core/bitstreams/ea2ddb2c-a324-4b5f-bb34-66184d748785/content",
+      "shape": "arabica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:belmont-estate-grenada",
+      "n": "Belmont Estate",
+      "area": "Belmont, near Hermitage, St Patrick.",
+      "alt": "Estate in the rolling hills of northern Grenada",
+      "proc": "Historically coffee and sugar cane; today visitors see cocoa fermentation and drying.",
+      "vars": "Not named for current production.",
+      "cup": "The estate's visitor focus is chocolate and farm food.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "Open Sunday to Friday, roughly 8 am to 5 pm, closed Saturdays; book the Classic or Tree-to-Bar tour.",
+      "src": "https://www.mtparnassusinn.com/belmont-estate/",
+      "rough": 1
+    },
+    {
+      "id": "region:central-highlands-grand-etang-grenada",
+      "n": "Central Highlands / Grand Etang",
+      "area": "Grand Etang area spanning St Patrick and St Andrew; near Grand Etang Lake and Mount St Catherine.",
+      "alt": "Up to 840 m on the island's highest ridge",
+      "hi": 840,
+      "harvest": "October to February, the relatively dry picking window.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed processing is described as common",
+      "vars": "Robusta was also planted after 1955.",
+      "cup": "Washed-style cup described as clean and bright, with tangerine and grapefruit notes.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "Combine with Grand Etang Lake, Annandale Falls and island tours from St George's or Grand Anse.",
+      "src": "https://ownerowner-coffee.com/blog/grenada-grand-etang/",
+      "rough": 1
+    },
+    {
+      "id": "region:grand-marquis-coffee-quarter-grenada",
+      "n": "Grand Marquis coffee quarter",
+      "area": "Eastern St Andrew from Grand Marquis toward Rivière du Crochu and the interior.",
+      "alt": "Plantations recorded up the hills",
+      "vars": "Many large and small coffee plantations recorded in 1763; cultivar not named.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "Explore St Andrew's interior villages and pair with Grenville's market and historic architecture.",
+      "src": "https://wikigrenada.com/wiki/THE_GRENADA_HANDBOOK_AND_DIRECTORY_1946",
+      "rough": 1
+    },
+    {
+      "id": "region:highland-mixed-crop-farms-grenada",
+      "n": "Highland mixed-crop farms",
+      "area": "Island upland farms, especially in the central and eastern highlands.",
+      "alt": "High-altitude traditional crop in mixed stands",
+      "proc": "Government bought berries from farmers, dried or on the tree, for the Mirabeau and Grenville chain.",
+      "vars": "Traditional high-altitude coffee in mixed stands with nutmeg; robusta after 1955.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "Visit working estates and plantation tours in the interior, particularly around St Andrew and St Patrick.",
+      "src": "https://repositorio.cepal.org/server/api/core/bitstreams/ea2ddb2c-a324-4b5f-bb34-66184d748785/content",
+      "rough": 1
+    },
+    {
+      "id": "region:mirabeau-grenville-processing-corridor-grenada",
+      "n": "Mirabeau–Grenville processing corridor",
+      "x": -0.29,
+      "y": -2.273,
+      "area": "Mirabeau and nearby Grenville in St Andrew.",
+      "alt": "Hulling plant at Mirabeau, a locality recorded at about 128 m.",
+      "lo": 128,
+      "hi": 128,
+      "proc": "Government hulling plant at Mirabeau; roasting, grinding and packaging at Grenville until the 1976 fire.",
+      "vars": "Robusta plantings were encouraged after 1955; arabica propagation was planned from Jamaican beans.",
+      "near": "Grenville",
+      "lat": 12.12278,
+      "lon": -61.62498,
+      "visit": "Approach via Grenville, the parish capital, and pair with the Saturday market and east-coast villages.",
+      "src": "https://mapcarta.com/19505868"
+    },
+    {
+      "id": "region:merin-st-david-coffee-quarter-grenada",
+      "n": "Mérin / St David coffee quarter",
+      "area": "South-eastern St David from Rivière de Chemin to Rivière du Crochu.",
+      "alt": "Plantations recorded up the hills",
+      "vars": "Some considerable coffee plantations recorded in 1763; cultivar not named.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "Use St David's spice gardens and former estate land as the visitor entry point.",
+      "src": "https://wikigrenada.com/wiki/THE_GRENADA_HANDBOOK_AND_DIRECTORY_1946",
+      "rough": 1
+    },
+    {
+      "id": "region:sauteurs-levera-coffee-quarter-grenada",
+      "n": "Sauteurs / Levera coffee quarter",
+      "x": -0.51,
+      "y": -0.76,
+      "area": "St Patrick from Rivière Antoine to Rivière de Duquens, including Sauteurs and Levera.",
+      "alt": "Northern parish without high mountains in the 1763 description.",
+      "vars": "Several large coffee plantations recorded in 1763; cultivar not named.",
+      "near": "Sauteurs",
+      "lat": 12.21833,
+      "lon": -61.63917,
+      "visit": "Stop in Sauteurs and pair with Belmont Estate or Grand Etang on a northern estate day.",
+      "src": "https://wikigrenada.com/wiki/THE_GRENADA_HANDBOOK_AND_DIRECTORY_1946"
+    },
+    {
+      "id": "region:st-andrew-east-highlands-grenada",
+      "n": "St Andrew East Highlands",
+      "x": -0.29,
+      "y": -2.273,
+      "area": "Eastern St Andrew around Grenville, Mirabeau, Paraclete, Munich, Mount Horne and Crochu.",
+      "alt": "Mirabeau sits at about 128 m; historic plantations rose about 1.8 miles up the hills.",
+      "lo": 128,
+      "hi": 128,
+      "harvest": "October to February is the island's dry picking window",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Historic hulling at Mirabeau and roasting at Grenville",
+      "vars": "Coffee estates recorded in the 1700s; cultivar not named.",
+      "near": "Grenville",
+      "lat": 12.12278,
+      "lon": -61.62498,
+      "visit": "Visit Grenville market, Mount Carmel Falls, Grand Etang trails and working cocoa or spice estates nearby.",
+      "src": "https://grenadanationaltrust.org/st-andrew-2/"
+    },
+    {
+      "id": "region:st-david-south-east-grenada",
+      "n": "St David South-East",
+      "x": -2.154,
+      "y": -2.123,
+      "area": "South-eastern St David, the 'spice parish', around Grand Roy and inland hill farms.",
+      "alt": "Plantations were set about 1.8 miles up the hills",
+      "vars": "Considerable coffee plantations recorded; cultivar not named.",
+      "near": "Grand Roy",
+      "lat": 12.1322,
+      "lon": -61.74537,
+      "visit": "Visit Laura Herb and Spice Garden on former estate land for guided nutmeg, cinnamon and cocoa explanations.",
+      "src": "https://wikigrenada.com/wiki/THE_GRENADA_HANDBOOK_AND_DIRECTORY_1946"
+    },
+    {
+      "id": "region:st-george-south-grenada",
+      "n": "St George South",
+      "area": "Southern St George around St George's, Grand Anse and Point Saline.",
+      "alt": "The south coast includes lowland areas and some hillside farms.",
+      "proc": "Imported beans are roasted locally",
+      "vars": "Not named; the parish had many coffee plantations in the 1763 survey.",
+      "cup": "Local roasters emphasize fresh blends and drinks rather than a single farm cup profile.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "Try coffee bars and roasters in St George's and Grand Anse, including Spice Isle Coffee locations.",
+      "src": "https://www.javawithoutborders.com/grenada-coffee/",
+      "rough": 1
+    },
+    {
+      "id": "region:st-john-west-grenada",
+      "n": "St John West",
+      "x": -1.91,
+      "y": -1.61,
+      "area": "Western St John around Gouyave, Palmiste, Woodford and Dougaldston.",
+      "alt": "Mountainous west coast; the 1763 survey described the heights as cold and difficult.",
+      "vars": "Three or four coffee or cocoa plantations were considered important in 1763.",
+      "near": "Gouyave",
+      "lat": 12.16462,
+      "lon": -61.72965,
+      "visit": "Visit Dougaldston Estate near Gouyave and the Gouyave nutmeg processing station when open.",
+      "src": "https://land.gd/historic-estates-to-visit-grenada"
+    },
+    {
+      "id": "region:st-mark-north-west-grenada",
+      "n": "St Mark North-West",
+      "x": -0.51,
+      "y": -0.76,
+      "area": "North-western St Mark around Sauteurs' western neighbour and hill farms toward St John.",
+      "alt": "Small mountainous parish; coffee plantations were not highlighted in the 1763 survey.",
+      "vars": "Not named in the source.",
+      "near": "Sauteurs",
+      "lat": 12.21833,
+      "lon": -61.63917,
+      "visit": "Use as a short stop between St Patrick and St John; check local farm or estate openings before travelling.",
+      "src": "https://wikigrenada.com/wiki/THE_GRENADA_HANDBOOK_AND_DIRECTORY_1946"
+    },
+    {
+      "id": "region:st-patrick-north-grenada",
+      "n": "St Patrick North",
+      "x": -0.51,
+      "y": -0.76,
+      "area": "Northern St Patrick around Sauteurs, Victoria, Hermitage and Belmont.",
+      "alt": "The parish includes northern hills and the route toward the central highlands.",
+      "vars": "Not named; the estate first grew coffee and sugar cane under French rule.",
+      "cup": "Belmont is now best known for cocoa and chocolate.",
+      "near": "Sauteurs",
+      "lat": 12.21833,
+      "lon": -61.63917,
+      "visit": "Book Belmont Estate tours, including the Classic Tour and Tree-to-Bar experience, then continue to Sauteurs or Grand Etang.",
+      "src": "https://theatlasodyssey.com/destinations/belmont-estate/"
+    },
+    {
+      "id": "region:volcanic-highland-small-farms-grenada",
+      "n": "Volcanic highland small farms",
+      "area": "Mountainous interior farms associated with Grenada's highland coffee narrative.",
+      "alt": "Highland volcanic setting",
+      "harvest": "Ripe cherries are hand-picked",
+      "proc": "Washed processing with 12–24 hour wet fermentation in wooden tanks.",
+      "vars": "Heirloom Arabica; no named cultivar given.",
+      "cup": "Bright tangerine and zesty grapefruit, clean and vibrant with light roasting.",
+      "near": "St. George's",
+      "lat": 12.05288,
+      "lon": -61.75226,
+      "visit": "The page suggests visiting family-run estates such as Belmont to see processing heritage.",
+      "src": "https://homebaristaguide.com/blog/citrus-forward-notes-of-grenadas-spice-island-coffee/",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:gd-a0eacdbe",
+      "n": "Grenadian Cocoa Tea",
+      "ing": "1/2 cup grated local cocoa ball, 4 cups water, 1 cinnamon stick, 1 bay leaf, grated nutmeg, 1/4 cup sugar, 1/4 cup condensed milk (optional)",
+      "how": "Boil water with cinnamon, bay and nutmeg; add grated cocoa and simmer ~10 min; sweeten, add condensed milk, strain and serve.",
+      "src": "https://spintheglobeofficial.com/recipe/grenadian-cocoa-tea"
+    },
+    {
+      "id": "recipe:gd-4bb680a4",
+      "n": "Red Eye",
+      "ing": "Brewed coffee plus one or more espresso shots.",
+      "how": "Add an espresso shot (Red Eye) or two (Black Eye) to a cup of brewed coffee.",
+      "src": "https://www.karibites.com/restaurants/mocha_spoke_gd"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press",
+      "use": "Manual brewing of local coffee at the roastery bar",
+      "src": "https://vymaps.com/GD/Spice-Isle-Coffee-Company-315779/",
+      "m": "press"
+    },
+    {
+      "n": "Moka pot",
+      "use": "Stovetop brewing of coffee, sold and used at Spice Isle",
+      "src": "https://vymaps.com/GD/Spice-Isle-Coffee-Company-315779/",
+      "m": "moka"
+    },
+    {
+      "n": "Cocoa grater",
+      "use": "Grates cocoa balls into hot spiced water to brew cocoa tea",
+      "src": "https://spintheglobeofficial.com/recipe/grenadian-cocoa-tea",
+      "m": "handmill",
+      "l": "grater"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:gd-belmont_estate-st_patrick",
+      "n": "Belmont Estate",
+      "city": "St. Patrick",
+      "kind": "Historic 17th-century working estate",
+      "t": "farm",
+      "why": "17th-century plantation that first grew coffee and sugar, now a working agri-tourism estate",
+      "order": "Estate café coffee or cocoa; classic tour",
+      "addr": "Belmont, St. Patrick (road between Hermitage and Tivoli)",
+      "x": -0.319,
+      "y": -1.441,
+      "lat": 12.1753,
+      "lon": -61.62686,
+      "prec": "venue",
+      "hours": "Sun-Fri 8am-4pm/5pm, closed Sat",
+      "web": "https://www.belmontestate.net/",
+      "reach": "From St. George's via Grand Etang Forest to Grenville, then toward Sauteurs via Hermitage; or bus 6 to Grenville then bus 9 to Hermitage",
+      "said": "Guests value the peaceful grounds, warm staff and informative tree-to-bar tour.",
+      "saidSrc": "https://exa.ai/library/place/lc5cmkj74hb",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.175305%2C-61.62686",
+      "src": "https://www.belmontestate.net/"
+    },
+    {
+      "id": "venue:gd-house_of_chocolate-st_george_s",
+      "n": "House of Chocolate",
+      "city": "St. George's",
+      "kind": "Chocolate mini-museum & café",
+      "t": "museum",
+      "why": "Free bean-to-bar demonstrations plus the island's signature cocoa tea in a compact museum",
+      "order": "Grenada cocoa tea (hot or iced) and a mocha",
+      "addr": "10 Young Street",
+      "x": -2.272,
+      "y": -3.414,
+      "lat": 12.05071,
+      "lon": -61.75296,
+      "prec": "venue",
+      "hours": "Mon-Sat 9am-5pm, closed Sun",
+      "web": "https://houseofchocolategnd.com/",
+      "reach": "On foot from the Carenage cruise terminal and Market Square, next to the National Museum",
+      "said": "A gem with bean-to-bar demos, café treats and a great cup of coffee.",
+      "saidSrc": "https://www.tripadvisor.co.nz/Attraction_Review-g147296-d9855568-Reviews-House_of_Chocolate-St_George_s_Saint_George_Parish_Grenada.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.050714%2C-61.752958",
+      "src": "https://houseofchocolategnd.com/"
+    },
+    {
+      "id": "venue:gd-mocha_spoke-grand_anse",
+      "n": "Mocha Spoke",
+      "city": "Grand Anse",
+      "kind": "Cycle-themed café",
+      "t": "cafe",
+      "why": "Bike-themed café inside the repurposed shipping-container park",
+      "order": "Grenada spiced latte and a panini",
+      "addr": "Container Park, University Drive, True Blue",
+      "x": -2.551,
+      "y": -4.174,
+      "lat": 12.0027,
+      "lon": -61.7709,
+      "prec": "venue",
+      "hours": "Daily 8am-8pm",
+      "web": "https://mochaspoke.com/",
+      "reach": "Container Park near Spiceland Mall, Grand Anse",
+      "bus": "University Campus (290 m)",
+      "said": "Visitors praise the spiced latte and paninis in the shared Container Park setting.",
+      "saidSrc": "https://www.tripadvisor.ca/ShowUserReviews-g1182535-d16658216-r944566737-Mocha_Spoke-Grand_Anse_South_Coast_Saint_George_Parish_Grenada.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.002696%2C-61.770905",
+      "src": "https://www.containerparkgrenada.com/new-vendors"
+    },
+    {
+      "id": "venue:gd-rituals_coffee_house-st_george_s",
+      "n": "Rituals Coffee House",
+      "city": "St. George's",
+      "kind": "Coffee house / food truck",
+      "t": "street",
+      "why": "Tented outdoor coffee spot in the university courtyard",
+      "order": "Espresso drinks, smoothies or a bagel",
+      "addr": "Founders Library Courtyard, True Blue",
+      "x": -2.595,
+      "y": -4.251,
+      "lat": 11.99783,
+      "lon": -61.77375,
+      "prec": "venue",
+      "hours": "Daily 7am-7pm",
+      "web": "https://www.facebook.com/Rituals-Coffeehouse-SGU-Founders-Library-Courtyard-1420570094725694/posts",
+      "reach": "Founders Library courtyard, True Blue",
+      "bus": "University Campus (420 m)",
+      "said": "Stylish tented outdoor seating with affordable, friendly service.",
+      "saidSrc": "https://exa.ai/library/place/gh8ht1w35sj",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.997828%2C-61.773753",
+      "src": "https://dotryvisit.com/st-george-s/p/rituals-coffee-house-zcwf"
+    },
+    {
+      "id": "venue:gd-spice_isle_coffee_company-st_george_s",
+      "n": "Spice Isle Coffee Company",
+      "city": "St. George's",
+      "kind": "Artisan roastery & café",
+      "t": "roastery",
+      "why": "Grenada's only artisan roaster; husband-wife team roasts weekly in-house",
+      "order": "Flat white or a bag of the made-in-Grenada blend",
+      "addr": "Tanteen Terrese / GIDC Industrial Park #8, Frequente",
+      "x": -2.147,
+      "y": -3.427,
+      "lat": 12.04992,
+      "lon": -61.74487,
+      "prec": "venue",
+      "hours": "Mon-Fri 8am-3pm",
+      "web": "http://grenadacoffee.com/",
+      "reach": "Off the road to the airport on Maurice Bishop Hwy, in Frequente Industrial Park",
+      "said": "Guests call it the best coffee on the island, with friendly owners who explain the roasting.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g147296-d8649239-Reviews-Spice_Isle_Coffee-St_George_s_Saint_George_Parish_Grenada.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.049923%2C-61.744868",
+      "src": "https://grenadacoffee.com/contact"
+    },
+    {
+      "id": "venue:gd-tri_island_chocolate_factory-st_george_s",
+      "n": "Tri-Island Chocolate Factory",
+      "city": "St. George's",
+      "kind": "Chocolate factory & café",
+      "t": "cafe",
+      "why": "Factory-café where visitors blend their own cocoa tea and chocolate bars",
+      "order": "Traditional coffee or cocoa tea, plus a make-your-own bar",
+      "addr": "Spice Basket, Beaulieu, St. George's",
+      "x": -1.915,
+      "y": -3.034,
+      "lat": 12.07471,
+      "lon": -61.72988,
+      "prec": "venue",
+      "hours": "Mon-Sat 9am-4pm, closed Sun",
+      "web": "https://triisland.com/",
+      "reach": "Lower Lucas Street and H A Blaze Street junction",
+      "bus": "Beaulieu (140 m)",
+      "said": "Guests enjoy making their own chocolate bar while a cold or warm drink is served.",
+      "saidSrc": "https://exa.ai/library/place/spg4pqlx95x",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.074709%2C-61.729883",
+      "src": "https://triisland.com/"
+    },
+    {
+      "id": "venue:gd-crayfish_bay_organic_estate-st_mark",
+      "n": "Crayfish Bay Organic Estate",
+      "city": "St. Mark",
+      "kind": "200-year-old organic farm",
+      "t": "farm",
+      "why": "Remote organic estate with a 200-year-old cast-iron bridge; call-ahead farm visits",
+      "order": "Cocoa tea and chocolate tasting on the verandah",
+      "addr": "Non Pareil, Victoria, St. Mark",
+      "x": -1.303,
+      "y": -0.87,
+      "lat": 12.2114,
+      "lon": -61.69042,
+      "prec": "venue",
+      "hours": "8am-4pm Mon-Fri",
+      "web": "http://crayfishbayorganicchocolate.com/",
+      "reach": "High in the coastal hills of St. Mark, call ahead to arrange a visit",
+      "said": "A dishevelled, intense-eyed farmer leads a machete walk through shade-grown cocoa and coffee.",
+      "saidSrc": "https://www.cooksister.com/2019/07/exploring-grenadas-tree-bar-cocoa-estates.html",
+      "caution": "Latest dated sign that it is open is from 2020",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.211398%2C-61.690424",
+      "src": "https://www.cooksister.com/2019/07/exploring-grenadas-tree-bar-cocoa-estates.html"
+    },
+    {
+      "id": "venue:gd-knife_fork-st_george_s",
+      "n": "Knife & Fork",
+      "city": "St. George's",
+      "kind": "Café-bistro",
+      "t": "cafe",
+      "why": "Marina and mall café-bistros serving daily coffee in tourist areas",
+      "order": "Espresso or flat white at the marina counter",
+      "addr": "Port Louis Marina / Spiceland Mall, Grand Anse",
+      "x": -2.224,
+      "y": -3.51,
+      "lat": 12.04463,
+      "lon": -61.74983,
+      "prec": "venue",
+      "hours": "Marina 8:00-22:00; mall 8:00-17:00, Sun closed",
+      "web": "https://www.knifeandforkgrenada.com/",
+      "reach": "Port Louis Marina, Grand Anse",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.044627%2C-61.74983",
+      "src": "https://www.knifeandforkgrenada.com/"
+    },
+    {
+      "id": "venue:gd-spice_isle_coffee_emporium-st_george_s_grand_an",
+      "n": "Spice Isle Coffee Emporium",
+      "city": "St. George's (Grand Anse)",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "First retail bar of the island's only roaster, opened 2025",
+      "order": "Grenada spice latte or freshly roasted beans to take home",
+      "addr": "Galleria Mall, Grand Anse Main Rd",
+      "x": -2.316,
+      "y": -3.804,
+      "lat": 12.02606,
+      "lon": -61.75577,
+      "prec": "venue",
+      "hours": "Mon-Sat 8:00-16:00; Sun closed",
+      "web": "https://www.spiceislecoffee.com/",
+      "reach": "Inside Galleria Mall, Grand Anse",
+      "bus": "Grand Anse (50 m)",
+      "said": "Cozy mall counter where every bean is roasted in-house, ideal for a quick flat white.",
+      "saidSrc": "https://novovibe.com/en/grenada/grand-anse/breakfast-and-brunch/spice-isle-coffee-emporium",
+      "g": "B",
+      "since": 2025,
+      "map": "https://www.google.com/maps/search/?api=1&query=12.026057%2C-61.755768",
+      "src": "https://novovibe.com/en/grenada/grand-anse/breakfast-and-brunch/spice-isle-coffee-emporium"
+    },
+    {
+      "id": "venue:gd-le_papillion_cafe-st_george_s",
+      "n": "Le Papillion Café",
+      "city": "St. George's",
+      "kind": "French-style breakfast café",
+      "t": "cafe",
+      "why": "Quiet French-style café with a pool-view gazebo near Grand Anse beach",
+      "order": "Cappuccino with a breakfast platter",
+      "addr": "Grand Anse",
+      "x": -2.316,
+      "y": -3.397,
+      "lat": 12.05176,
+      "lon": -61.75581,
+      "prec": "address",
+      "hours": "Daily 7am-2pm",
+      "web": "http://lepapillion.restaurantwebx.com/",
+      "reach": "On a flower-lined street near the Siesta Hotel, Grand Anse",
+      "said": "Guests praise the hot, promptly served cappuccino in a serene gazebo setting.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/557847/best-family-restaurants-in-grenada",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.051762%2C-61.755812",
+      "src": "https://wanderlog.com/list/geoCategory/557847/best-family-restaurants-in-grenada"
+    }
+  ],
+  "towns": [
+    ["Saint George's", -2.261, -3.38, 7500],
+    ["Grand Anse", -2.551, -4.174, 0],
+    ["Island-wide", -2.261, -3.38, 0],
+    ["St. Mark", -1.303, -0.87, 0],
+    ["St. Patrick", -0.319, -1.441, 0],
+    ["True Blue", -2.261, -3.38, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 81.0],
+      ["2015", 69.0],
+      ["2016", 71.0],
+      ["2017", 13.0],
+      ["2018", 14.0],
+      ["2019", 20.0],
+      ["2020", 52.0],
+      ["2021", 92.0],
+      ["2022", 116.0],
+      ["2023", 86.0]
+    ],
+    "per_capita_consumption": [["2019", 0.17], ["2020", 0.46], ["2021", 0.81], ["2022", 1.02]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Cash-first, EC dollars",
+      "d": "Bills in EC$; US$ at fixed EC$2.70 to US$1; many small places are cash only.",
+      "src": "https://travel.gd/eating-out-grenada-what-visitors-should-know"
+    },
+    {
+      "n": "Counter ordering",
+      "d": "At cookshops and snackettes you order at the counter, choose eat-in or a box, and pay on the spot.",
+      "src": "https://travel.gd/eating-out-grenada-what-visitors-should-know"
+    },
+    {
+      "n": "Greet before ordering",
+      "d": "Say 'good morning' or 'good afternoon' before ordering; launching straight in comes across as rude.",
+      "src": "https://travel.gd/eating-out-grenada-what-visitors-should-know"
+    }
+  ],
+  "words": [
+    {
+      "n": "Red Eye",
+      "d": "Brewed coffee plus one (Red Eye) or two (Black Eye) espresso shots.",
+      "use": "Order a coffee shot-boosted brew.",
+      "src": "https://www.karibites.com/restaurants/mocha_spoke_gd"
+    },
+    {
+      "n": "Snackette",
+      "d": "A small snack bar or takeaway counter.",
+      "use": "Grab quick coffee at a takeaway counter.",
+      "src": "https://travel.gd/eating-out-grenada-what-visitors-should-know"
+    },
+    {
+      "n": "Tea",
+      "d": "Any hot drink, incl. cocoa tea and herbal bush tea.",
+      "use": "Locals use it broadly for hot beverages.",
+      "src": "https://travel.gd/eating-out-grenada-what-visitors-should-know"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Flavours of Grenada Festival",
+      "d": "Food & beverage festival with the 'Battle of the Flavours' culinary and mixology competition; 2020 edition ran May 21–24.",
+      "when": "May",
+      "m": 5,
+      "city": "St. George's",
+      "x": -2.261,
+      "y": -3.38,
+      "src": "https://www.flavoursofgrenada.gd/festival/"
+    },
+    {
+      "n": "Grenada Chocolate Festival",
+      "d": "Six-day cocoa/cacao festival founded 2014; 2026 ran May 22–27 at True Blue Bay, with tastings and tree-to-bar workshops.",
+      "when": "May",
+      "m": 5,
+      "city": "True Blue (St. George's)",
+      "x": -2.261,
+      "y": -3.38,
+      "src": "https://thecaribbeanedit.com/grenada-chocolate-festival-2026/"
+    },
+    {
+      "n": "International Coffee Day",
+      "d": "Observed Oct 1; cafés run tastings, workshops and barista competitions.",
+      "when": "October",
+      "m": 10,
+      "city": "Island-wide (St. George's)",
+      "x": -2.261,
+      "y": -3.38,
+      "src": "https://dayspedia.com/gd/calendar/holiday/500/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "EC$11.83",
+      "y": 2026,
+      "city": "St. George's",
+      "src": "https://www.numbeo.com/cost-of-living/in/St-George%27s"
+    },
+    {
+      "n": "Cold Brew Coffee",
+      "p": "EC$8.00",
+      "y": 2026,
+      "city": "True Blue (St. George's)",
+      "src": "https://www.karibites.com/restaurants/mocha_spoke_gd"
+    },
+    {
+      "n": "Espresso",
+      "p": "EC$7.00",
+      "y": 2026,
+      "city": "St. George's",
+      "src": "https://www.karibites.com/restaurants/mocha_spoke_gd"
+    },
+    {
+      "n": "Latte (2 shots)",
+      "p": "EC$10.00",
+      "y": 2026,
+      "city": "True Blue (St. George's)",
+      "src": "https://www.karibites.com/restaurants/mocha_spoke_gd"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Belmont Estate",
+      "city": "St. Patrick",
+      "d": "17th-century coffee-and-cocoa estate; café plus organic cocoa balls, cocoa powder and single-estate chocolate.",
+      "web": "https://belmontestategrenada.com/",
+      "src": "https://belmontestategrenada.com/our-history/"
+    },
+    {
+      "n": "Mocha Spoke",
+      "city": "True Blue (St. George's)",
+      "d": "Café at St. George's University campus; espresso drinks, cold brew, nitro and signature Sweet Grenada Latte.",
+      "web": "https://www.karibites.com/restaurants/mocha_spoke_gd",
+      "src": "https://www.karibites.com/restaurants/mocha_spoke_gd"
+    },
+    {
+      "n": "One Stop Coffee Shop",
+      "city": "St. George's",
+      "d": "Coffee shop with espresso, latte, cappuccino, mocha and local cocoa tea.",
+      "web": "https://yogofood.royoorders.com/vendor/one-stop-coffee-shop",
+      "src": "https://yogofood.royoorders.com/vendor/one-stop-coffee-shop"
+    },
+    {
+      "n": "Spice Isle Coffee Company",
+      "city": "St. George's",
+      "d": "Grenada's first/only artisan roaster (Frequente Industrial Park); buy House Blend, Grand Etang French Roast, Grand Anse and spiced 1-lb bags, ~US$22.95.",
+      "web": "https://grenadacoffee.com/",
+      "src": "https://grenadacoffee.com/"
+    },
+    {
+      "n": "Spice Isle Coffee Emporium",
+      "city": "Grand Anse (St. George's)",
+      "d": "Galleria Mall bar/market; buy fresh-roasted whole bean or ground, incl. Forever Nutmeg and Rum Ba-Ba.",
+      "web": "https://www.spicegrenada.org",
+      "src": "https://www.spicegrenada.org/product-page/100-pure-organic-artisan-fresh-premium-coffee-made-in-grenada"
+    }
+  ],
+  "history": [
+    {
+      "n": "Belmont Estate coffee plantation",
+      "y": "1696",
+      "s": 1696,
+      "d": "Belmont Estate dates to the late 1600s; one of 81 plantations with coffee and sugarcane as main crops; now agritourism.",
+      "src": "https://belmontestategrenada.com/our-history/"
+    },
+    {
+      "n": "Coffee introduced",
+      "y": "1714",
+      "s": 1714,
+      "d": "Coffee and cocoa were introduced to the island in 1714 under French rule.",
+      "src": "https://web.archive.org/web/20190713004756/https:/www.gov.gd/historical_facts.html"
+    },
+    {
+      "n": "Coffee-tree census",
+      "y": "1753",
+      "s": 1753,
+      "d": "A 1753 census recorded 2,725,600 coffee trees among the colony's plantations.",
+      "src": "https://wikigrenada.com/wiki/THE_GRENADA_HANDBOOK_AND_DIRECTORY_1946"
+    },
+    {
+      "n": "Coffee plantation sale",
+      "y": "1771",
+      "s": 1771,
+      "d": "Two coffee plantations, Richmond (160 acres) and Digue (104 acres) in St. Andrew, sold for £21,600 with 74 enslaved workers.",
+      "src": "https://bedsarchives.bedford.gov.uk/ExploreYourArchive/Explore-the-World/Caribbean/GrenadaCoffeePlantation1771.aspx"
+    },
+    {
+      "n": "Small-holder dominance",
+      "y": "1772",
+      "s": 1772,
+      "d": "A 1772 report found nearly 80% of Grenada's coffee plantations under 200 acres, mostly small enterprises.",
+      "src": "https://www.librarycompany.org/Economics/2014conference/papers/PEAES%20--%202014%20Conf%20--%20McDonald%20ppr.pdf"
+    },
+    {
+      "n": "Late colonial coffee boom",
+      "y": "1780s",
+      "s": 1780,
+      "d": "Paxton House notes Grenada produced around 1 million cwt of coffee by the late 1780s, making it a leading exporter after sugar and rum.",
+      "src": "https://paxtonhouse.co.uk/wp-content/uploads/2026/05/Learning-Resource-1-Food-Paxton-House-and-the-Caribbean-2026-1.pdf"
+    },
+    {
+      "n": "Botanic Garden coffee drive",
+      "y": "1892",
+      "s": 1892,
+      "d": "Botanic Garden chief G.W. Smith raised over 40,000 Hybrid Mocha coffee plants to encourage cultivation.",
+      "src": "https://www2.calmview.co.uk/kew/calmview/Record.aspx?id=DC%2F214%2F336&src=CalmView.Catalog"
+    },
+    {
+      "n": "Hurricane Janet",
+      "y": "1955",
+      "s": 1955,
+      "d": "Hurricane Janet prompted planting of robusta coffee as hedge plants and wind-breaks.",
+      "src": "https://repositorio.cepal.org/server/api/core/bitstreams/ea2ddb2c-a324-4b5f-bb34-66184d748785/content"
+    },
+    {
+      "n": "Mid-level production",
+      "y": "1970",
+      "s": 1970,
+      "d": "Output reached 30,000–40,000 lb a year, much from government farms, with hulling at Mirabeau and roasting at Grenville.",
+      "src": "https://repositorio.cepal.org/server/api/core/bitstreams/ea2ddb2c-a324-4b5f-bb34-66184d748785/content"
+    },
+    {
+      "n": "Grenville factory fire",
+      "y": "1976",
+      "s": 1976,
+      "d": "The Grenville roasting, grinding and packaging factory was destroyed by fire.",
+      "src": "https://repositorio.cepal.org/server/api/core/bitstreams/ea2ddb2c-a324-4b5f-bb34-66184d748785/content"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:gd-4bb680a4"}
+}

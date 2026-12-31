@@ -1,0 +1,784 @@
+{
+  "iso": "GY",
+  "name": "Guyana",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "yes",
+  "culture": "Coffee reached Guyana with Dutch settlers in the early 18th century, alongside sugar and cocoa, making it among the New World's first producers. Arabica Typica was original, but leaf rust pushed farmers to Liberica by the 1920s, now concentrated on the Pomeroon River. Output peaked around 1,560 t in 1980, then collapsed as sugar drew farmers away; the state is now rebuilding production. Today Guyanese often drink sweetened, milk-heavy or instant coffee, with a growing specialty scene.",
+  "cultureSrc": "https://pomeroonfoods.com/history/",
+  "growing": "151 tonnes of green coffee in 2024 (FAOSTAT), ranked ~64th of 78; grown mainly in the Pomeroon, plus Moruca, Hosororo and Canals Polder, with new plantings in Region 1 (Barima-Waini). Historic peak was 1,560 t in 1980.",
+  "growingSrc": "https://beanesis.com/origins/guyana/",
+  "capital": "Georgetown",
+  "lang": "en-GB",
+  "top": 1373,
+  "intro": {"year": "1721", "sort": 1721, "frm": "suriname"},
+  "beans": [
+    {
+      "n": "Liberica (Pomeroon)",
+      "sp": "Coffea liberica",
+      "where": "Pomeroon River (Region 2)",
+      "note": "The signature landrace, introduced early 20th c. to replace rust-hit Arabica; larger bean adapted to tannin-rich Pomeroon soils; <1% of world supply.",
+      "src": "https://pomeroonfoods.com/history/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Arabica Typica",
+      "sp": "Coffea arabica",
+      "where": "Historic British Guiana plantations",
+      "note": "The original variety planted by Dutch settlers in the early 18th century, later displaced by leaf rust.",
+      "src": "https://pomeroonfoods.com/history/",
+      "shape": "typica"
+    },
+    {
+      "n": "Arabica (Esperanza, Marsellesa, Catigua, Obata)",
+      "sp": "Coffea arabica",
+      "where": "Region 1 (Barima-Waini)",
+      "note": "New Arabica lines planned for highland trials in Paramakatoi, Mabaruma, Kairuni and Moruca (Region 1).",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Moruca, Region 1",
+      "note": "Planned for the Santa Rosa ground-coffee project in the Moruca sub-region, Region 1.",
+      "src": "https://guyanatimesgy.com/10m-ground-coffee-project-launched-at-santa-rosa/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Wakapau / Wakapoa local Liberica landrace",
+      "sp": "Coffea liberica",
+      "where": "Wakapau / Wakapoa, Region 2",
+      "note": "Local landrace plants acquired from Wakapoa and used for conservation; household growers supply local processors.",
+      "src": "https://narei.org.gy/wp-content/uploads/2026/08/Annual-Report-2025.pdf",
+      "shape": "liberica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:canals-polder-guyana",
+      "n": "Canals Polder",
+      "area": "Canals Polder, coastal Guyana",
+      "proc": "Shade-grown permanent crop, often with citrus",
+      "vars": "Historic coffee crop on pegasse soils",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Historic main cultivation area with Moruca and Pomeroon",
+      "src": "https://sidalc.net/search/Record/KOHA-OAI-BVE%3A79591",
+      "rough": 1
+    },
+    {
+      "id": "region:charity-guyana",
+      "n": "Charity",
+      "area": "Essequibo Coast, Region 2",
+      "alt": "5–20 m",
+      "lo": 20,
+      "hi": 20,
+      "proc": "Nursery supply point for coffee seedlings",
+      "vars": "Liberica seedlings",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Reach by ferry to Supenaam, road to Charity; boat trips start from Charity wharf",
+      "src": "https://ownerowner-coffee.com/blog/guyana-pomeroon/",
+      "rough": 1
+    },
+    {
+      "id": "region:ebini-guyana",
+      "n": "Ebini",
+      "area": "Region 8 intermediate savannahs",
+      "proc": "Germplasm plot for coffee and cocoa accessions",
+      "vars": "Coffee accessions",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Field research unit gene bank",
+      "src": "https://narei.org.gy/wp-content/uploads/2026/08/Annual-Report-2025.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:hosororo-guyana",
+      "n": "Hosororo",
+      "area": "Region 1",
+      "proc": "Seedling multiplication and future sowing point",
+      "vars": "Liberica",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Named coffee area alongside Pomeroon and Moruca",
+      "src": "https://narei.org.gy/wp-content/uploads/2026/08/Annual-Report-2025.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:kairuni-guyana",
+      "n": "Kairuni",
+      "area": "Region 7/8 highland trial area",
+      "alt": "At least 1,000 m needed for Arabica trials",
+      "lo": 1000,
+      "proc": "Planned Arabica trial site",
+      "vars": "Arabica trial varieties",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Named in NAREI trial locations",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:liliendaal-processing-centre-guyana",
+      "n": "Liliendaal processing centre",
+      "x": 1.044,
+      "y": 2.532,
+      "area": "Liliendaal, East Coast Demerara",
+      "proc": "Upstream wet processing near river; roasting, grinding, packaging at factory",
+      "vars": "Liberica; Arabica bought for blends",
+      "cup": "Rich aroma, natural sweetness, smooth finish",
+      "near": "Liliendaal, East Coast Demerara",
+      "lat": 6.81692,
+      "lon": -58.12585,
+      "visit": "Factory visit point for roasting and packaging; contact APFI at Liliendaal",
+      "src": "https://pomeroonfoods.com/factory/"
+    },
+    {
+      "id": "region:mabaruma-guyana",
+      "n": "Mabaruma",
+      "x": -1.094,
+      "y": 4.338,
+      "area": "Region 1",
+      "alt": "At least 1,000 m needed for Arabica trials",
+      "lo": 1000,
+      "proc": "Trial planting and seed distribution",
+      "vars": "Arabica and Liberica",
+      "near": "Mabaruma",
+      "lat": 8.20377,
+      "lon": -59.78117,
+      "visit": "Regional town receiving coffee plants across 32 Region 1 villages",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf"
+    },
+    {
+      "id": "region:mon-repos-guyana",
+      "n": "Mon Repos",
+      "area": "Region 1 research station",
+      "proc": "Nursery and germplasm plot for coffee selections",
+      "vars": "Liberica accessions",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Research nursery receiving seeds from Wakapau and CATIE",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:moruca-santa-rosa-guyana",
+      "n": "Moruca / Santa Rosa",
+      "area": "Sub-Region One / Region 1, Moruca",
+      "proc": "Seedlings to be planted, reaped and processed for local and export markets",
+      "vars": "Coffee seedlings; Robusta allocated in 2018 project",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Village nursery project with 15 farmers and about 12,000 seedlings",
+      "src": "https://moaa.gov.gy/ground-coffee-project-applauded-tremendous-benefits-for-the-region/2223/2019/",
+      "rough": 1
+    },
+    {
+      "id": "region:moruca-highland-trials-guyana",
+      "n": "Moruca highland trials",
+      "area": "Region 1/9 highland trial area",
+      "alt": "At least 1,000 m needed for Arabica trials",
+      "lo": 1000,
+      "proc": "Planned Arabica trial site",
+      "vars": "Arabica trial varieties",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Replicating trial plantings with 10,000 seeds",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:paramakatoi-guyana",
+      "n": "Paramakatoi",
+      "area": "Region 8",
+      "alt": "At least 1,000 m needed for Arabica trials",
+      "lo": 1000,
+      "proc": "Trial planting for highland Arabica",
+      "vars": "Arabica trial varieties",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Village welcomed seed sowing; access via Region 8 interior",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:pomeroon-river-valley-guyana",
+      "n": "Pomeroon River valley",
+      "x": 0.43,
+      "y": 3.291,
+      "area": "Pomeroon River, Region 2; Charity gateway",
+      "alt": "10–80 m lowland coast",
+      "lo": 10,
+      "hi": 80,
+      "proc": "Washed/wet: wash, pulp, ferment, dry, hull",
+      "vars": "Liberica",
+      "cup": "Woody, dark chocolate, dark cherry, smoky, heavy body",
+      "near": "Pomeroon",
+      "lat": 7.4,
+      "lon": -58.6,
+      "visit": "Hire a boat at Charity landing for river farm visits; Monday market day is busiest",
+      "src": "https://ownerowner-coffee.com/blog/guyana-pomeroon/"
+    },
+    {
+      "id": "region:timehri-guyana",
+      "n": "Timehri",
+      "area": "Region 4 coastland distribution area",
+      "proc": "Seed sowing point in revitalization programme",
+      "vars": "Liberica",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "Named among coffee seed distribution locations",
+      "src": "https://narei.org.gy/wp-content/uploads/2024/12/AReport-2023.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:wakapau-guyana",
+      "n": "Wakapau",
+      "area": "Region 2, 35 miles from Charity then 15 miles inland",
+      "proc": "Household coffee production supplying local processors",
+      "vars": "Liberica landrace",
+      "near": "Georgetown",
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "visit": "River access by boat; around 2,000 residents and about 300 farmers",
+      "src": "https://www.stabroeknews.com/2023-05-19/business/wakapau-farmers-agro-processors-seeking-to-raise-their-game/",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:gy-751a58f8",
+      "n": "Café Brûlot",
+      "ing": "3 tsp brown sugar, 1 cinnamon stick, 5 cloves, lemon & orange peel, 2 lemon slices, 1 orange slice, 1/2 orange liqueur, 1/4 cup brandy, 3 cups brewed coffee",
+      "how": "Heat sugar, spices and peels until dissolved; add fruit and liqueurs; ignite a ladle of the mixture and flame into the pan; add coffee, heat and serve in demitasse cups garnished with peel. Makes 6.",
+      "src": "https://www.guyanesepride.com/recipe-details.php?id=788"
+    },
+    {
+      "id": "recipe:gy-ee1a9ec0",
+      "n": "Coffee cocoa tea",
+      "ing": "Instant coffee, cocoa ball, cinnamon, coconut milk, nutmeg, vanilla and condensed milk.",
+      "how": "Boil water with cinnamon and cocoa, add instant coffee, simmer, then season and sweeten.",
+      "src": "https://www.nestlerecipescaribbean.com/recipes/coffee-cocoa-tea"
+    },
+    {
+      "id": "recipe:gy-4c866bea",
+      "n": "Coffee-tea",
+      "ing": "Instant coffee, hot water, sugar and fresh, evaporated or condensed milk.",
+      "how": "Dissolve granules in hot water, then add sugar and chosen milk to taste.",
+      "src": "https://www.stabroeknews.com/2007/10/06/the-scene/tastes-like-home-29/"
+    },
+    {
+      "id": "recipe:gy-ede0736c",
+      "n": "Frappuccino",
+      "ing": "Blended coffee, flavouring, ice and whipped cream.",
+      "how": "Blend coffee with flavouring and ice, then top with whipped cream.",
+      "src": "https://www.java.gy/menu"
+    },
+    {
+      "id": "recipe:gy-4f5c83e0",
+      "n": "Latte",
+      "ing": "Espresso, steamed milk and optional flavour syrup.",
+      "how": "Combine espresso with creamy steamed milk and add a chosen flavour.",
+      "src": "https://www.java.gy/menu"
+    },
+    {
+      "id": "recipe:gy-d9e9b624",
+      "n": "Mauby (traditional bark drink)",
+      "ing": "1/2 oz mauby bark, 1 cinnamon stick, 3 cloves, 1/2 navel orange, 3 cups brown sugar, 1 gallon water",
+      "how": "Boil bark, cinnamon, cloves and orange in 4 cups water 15 min; steep overnight; strain, add remaining water and sugar; rest 2-3 days; aerate by pouring from height and serve over ice.",
+      "src": "https://metemgee.com/aunty-ritas-mauby/"
+    },
+    {
+      "id": "recipe:gy-f619f406",
+      "n": "Mochaccino",
+      "ing": "Espresso, dark chocolate, foamed milk and whipped cream.",
+      "how": "Pull espresso, combine with chocolate and creamy foamed milk, top with whipped cream.",
+      "src": "https://www.java.gy/menu"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press",
+      "use": "Main local brewing method; Amy's grinds to a coarse French-Press coarseness and distributes the devices with coffee.",
+      "src": "https://pomeroonfoods.com/offers/",
+      "m": "press"
+    },
+    {
+      "n": "Pour-over percolator",
+      "use": "Reusable ceramic pour-over percolator sold in Amy's Pomeroon Coffee gift box for drip brewing.",
+      "src": "https://pomeroonfoods.com/",
+      "std": "Percolator",
+      "m": "percolator"
+    },
+    {
+      "n": "Demitasse cup",
+      "use": "Small cup used to serve flamed Café Brûlot.",
+      "src": "https://www.guyanesepride.com/recipe-details.php?id=788",
+      "std": "Demitasse / espresso cup",
+      "m": "demitasse"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:gy-java_coffee_bar-georgetown",
+      "n": "Java Coffee Bar",
+      "city": "Georgetown",
+      "kind": "coffee bar",
+      "t": "cafe",
+      "why": "One of the few Georgetown spots making true espresso, set on a quiet side street away from the bustle.",
+      "order": "Real brewed coffee or espresso",
+      "addr": "80 Duncan Street, Newtown Kitty",
+      "x": 1.019,
+      "y": 2.525,
+      "lat": 6.81144,
+      "lon": -58.14524,
+      "prec": "venue",
+      "hours": "Mon-Sat 8am-6pm, Sun 9am-5pm",
+      "web": "https://www.java.gy/",
+      "said": "A solo visitor found it a quiet, friendly workspace with good coffee, rare in Georgetown.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g294078-d10532769-Reviews-Java_Coffee_Bar-Georgetown_Demerara_Mahaica.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.811444%2C-58.145239",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g294078-d10532769-Reviews-Java_Coffee_Bar-Georgetown_Demerara_Mahaica.html"
+    },
+    {
+      "id": "venue:gy-kiskadee_coffee-georgetown",
+      "n": "Kiskadee Coffee",
+      "city": "Georgetown",
+      "kind": "specialty roaster/café",
+      "t": "roastery",
+      "why": "One of the few Georgetown cafés serving Guyanese-grown coffee by the cup rather than imported beans.",
+      "order": "Espresso, latte or their Guyanese-grown coffee by the cup",
+      "addr": "Lot 14 North Road & Wellington Streets",
+      "x": 0.997,
+      "y": 2.526,
+      "lat": 6.8122,
+      "lon": -58.16186,
+      "prec": "venue",
+      "hours": "Mon-Sat 7am-4pm, Sun closed",
+      "web": "https://www.guyanesecoffee.com/",
+      "said": "A visitor found the coffee amazing, with beans sourced from many unique places and great quality.",
+      "saidSrc": "https://novovibe.com/en/guyana/georgetown/breakfast-and-brunch/kiskadee-coffee",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.812195%2C-58.161859",
+      "src": "https://www.guyanesecoffee.com/"
+    },
+    {
+      "id": "venue:gy-oasis_cafe-georgetown",
+      "n": "Oasis Cafe",
+      "city": "Georgetown",
+      "kind": "café",
+      "t": "cafe",
+      "why": "Long-established Georgetown café near St George's Cathedral with a wide pastry and coffee menu.",
+      "order": "Latte, cappuccino or iced coffee with pine-tart",
+      "addr": "125 Carmichael Street",
+      "x": 0.996,
+      "y": 2.53,
+      "lat": 6.81508,
+      "lon": -58.16278,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30am-midnight, Sat-Sun 8am-midnight",
+      "web": "https://www.oasiscafegy.com",
+      "said": "A guest called it the best place in Georgetown for coffee, praising the AC and comfortable atmosphere.",
+      "saidSrc": "https://vymaps.com/GY/Oasis-Cafe-321531/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.815076%2C-58.162779",
+      "src": "https://stabroeknews.com/2021/10/11/news/guyana/oasis-celebrates-16th-anniversary"
+    },
+    {
+      "id": "venue:gy-the_coffee_bean_cafe_eatery-georgetown",
+      "n": "The Coffee Bean Cafe & Eatery",
+      "city": "Georgetown",
+      "kind": "café & eatery",
+      "t": "cafe",
+      "why": "Independent café open since 2010 near the cathedral, a long-running Georgetown coffee institution.",
+      "order": "Macchiato or cappuccino plus full breakfast",
+      "addr": "133 Church Street South, Cummingsburg",
+      "x": 0.996,
+      "y": 2.527,
+      "lat": 6.8131,
+      "lon": -58.16297,
+      "prec": "address",
+      "hours": "Mon-Fri 7:30am-6pm, Sat 8am-6pm",
+      "web": "https://www.thecoffeebeangy.com",
+      "said": "A longtime local called it the only place for good coffee in town and noted it is still going with friendly service.",
+      "saidSrc": "https://www.tripadvisor.in/Restaurant_Review-g294078-d3257120-Reviews-The_Coffee_Bean_Cafe_Eatery-Georgetown_Demerara_Mahaica.html",
+      "g": "B",
+      "since": 2010,
+      "map": "https://www.google.com/maps/search/?api=1&query=6.813101%2C-58.162968",
+      "src": "https://www.tripadvisor.in/Restaurant_Review-g294078-d3257120-Reviews-The_Coffee_Bean_Cafe_Eatery-Georgetown_Demerara_Mahaica.html"
+    },
+    {
+      "id": "venue:gy-amy_s_pomeroon_foods_apfi-liliendaal",
+      "n": "Amy's Pomeroon Foods (APFI)",
+      "city": "Liliendaal, East Coast Demerara",
+      "kind": "roastery & farm origin",
+      "t": "farm",
+      "why": "The roastery behind Pomeroon Liberica, the country's signature rare variety, where cherries are processed and packaged.",
+      "order": "Amy's Pomeroon Liberica coffee (Regular & Mocha)",
+      "addr": "South Railway Embankment (Project Dawn Compound), Liliendaal, E.C.D.",
+      "x": 1.044,
+      "y": 2.532,
+      "lat": 6.81692,
+      "lon": -58.12585,
+      "prec": "city",
+      "web": "https://pomeroonfoods.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Amy%27s%20Pomeroon%20Foods%20%28APFI%29%2C%20South%20Railway%20Embankment%20%28Project%20Dawn%20Compound%29%2C%20Liliendaal%2C%20E.C.D.%2C%20Guyana",
+      "src": "https://pomeroonfoods.com/offers/"
+    },
+    {
+      "id": "venue:gy-cafe_bellvana-georgetown",
+      "n": "Café Bellvana",
+      "city": "Georgetown",
+      "kind": "Café & restaurant",
+      "t": "cafe",
+      "why": "Owner-run café that worked with its roasters on a roast suited to Guyanese tastes; also serves local breakfasts",
+      "order": "Coffee with eggs and fried plantain",
+      "addr": "64 Middle Street, South Cummingsburg",
+      "x": 1.006,
+      "y": 2.516,
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Bellvana%2C%2064%20Middle%20Street%2C%20South%20Cummingsburg%2C%20Guyana",
+      "src": "https://guyanachronicle.com/2026/05/10/a-mothers-recipe-for-survival-and-success/"
+    },
+    {
+      "id": "venue:gy-wakapow_cafe-three_friends",
+      "n": "Wakapow Café",
+      "city": "Three Friends, Pomeroon-Supenaam (Region 2)",
+      "kind": "community café",
+      "t": "cafe",
+      "why": "A small community café in the coffee-growing Pomeroon-Supenaam region, outside the capital.",
+      "order": "Signature coffee blend and pastries",
+      "addr": "6G97+HG3, Three Friends",
+      "x": 0.577,
+      "y": 3.055,
+      "lat": 7.21889,
+      "lon": -58.4862,
+      "prec": "venue",
+      "hours": "Every day 8am-7:30pm",
+      "said": "Described as a cozy spot where delicious coffee meets community spirit, ideal to recharge after exploring.",
+      "saidSrc": "https://evendo.com/locations/guyana/pomeroon-supenaam/restaurant/wakapow-cafe",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.218887%2C-58.486203",
+      "src": "https://evendo.com/locations/guyana/pomeroon-supenaam/restaurant/wakapow-cafe"
+    },
+    {
+      "id": "venue:gy-deja_brew-georgetown",
+      "n": "Déjà Brew",
+      "city": "Georgetown",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Started by a Guyanese owner who wanted better coffee at home; a sister café later opened in Queens, New York",
+      "order": "Handcrafted espresso, Cassava Eggs Benny, Steak and Eggs",
+      "addr": "143 Fifth Street, Alberttown",
+      "x": 1.006,
+      "y": 2.516,
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "prec": "city",
+      "hours": "Mon-Sat 7:30am-6pm; closed Sun",
+      "web": "https://www.facebook.com/dejabrewgy",
+      "said": "Locally owned specialty cafe built around seriously good coffee and all-day comfort food; a guest called the steak the best in Guyana.",
+      "saidSrc": "https://www.lacaribenanews.com/guyanese-foodies-in-for-a-weekend-treat-as-deja-brew-cafe-launches-limited-brunch-experience/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=D%C3%A9j%C3%A0%20Brew%2C%20143%20Fifth%20Street%2C%20Alberttown%2C%20Guyana",
+      "src": "https://www.caribbeanlife.com/from-guyana-to-queens-suraj-sooroojballie-redefines-the-cafe-experience"
+    },
+    {
+      "id": "venue:gy-love_and_latte-georgetown",
+      "n": "Love and Latte",
+      "city": "Georgetown",
+      "kind": "Independent café",
+      "t": "cafe",
+      "why": "Sibling-run café pouring coffee that includes beans from Mabaruma in the North West District",
+      "order": "Coffee with pepper pot or cassava bread",
+      "addr": "Royal Orchid Mall, Track JW, Mandela Avenue",
+      "x": 1.006,
+      "y": 2.516,
+      "lat": 6.80448,
+      "lon": -58.15527,
+      "prec": "city",
+      "hours": "Tue-Fri 7:30am-4:30pm; Sat-Sun 9am-5pm; closed Mon",
+      "web": "https://www.instagram.com/loveandlattegy",
+      "said": "Cozy Mandela Avenue cafe with indoor seating and two outdoor areas, serving coffee, pastries and breakfast; work-friendly with laptops welcome.",
+      "saidSrc": "https://thirddesk.co/guyana/georgetown-guyana/love-and-latte",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Love%20and%20Latte%2C%20Royal%20Orchid%20Mall%2C%20Track%20JW%2C%20Mandela%20Avenue%2C%20Guyana",
+      "src": "https://guyanachronicle.com/2024/10/11/love-and-latte-from-the-heart-to-the-cup/"
+    },
+    {
+      "id": "venue:gy-upper_pomeroon_coffee_factory_peter_s-pomeroon",
+      "n": "Upper Pomeroon Coffee Factory (Peter's)",
+      "city": "Pomeroon",
+      "kind": "Liberica coffee farm/factory visit",
+      "t": "farm",
+      "why": "Small coffee factory on the Pomeroon River, reached by speedboat, where the owner showed visitors the processing line.",
+      "addr": "Upper Pomeroon (Charity river area), Region 2",
+      "x": 0.43,
+      "y": 3.291,
+      "lat": 7.4,
+      "lon": -58.6,
+      "prec": "city",
+      "reach": "By speedboat up the Pomeroon River from Lake Mainstay Resort to Charity, first stop at the factory",
+      "said": "Owner Peter welcomed visitors, walked the small dark-brown-and-peach factory, explained the production line and gave samples of his finished product.",
+      "saidSrc": "https://lakemainstayonline.com/upper-pomeroon/",
+      "caution": "Visit account is undated; arrange through local boat operators and confirm first.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Upper%20Pomeroon%20Coffee%20Factory%20%28Peter%27s%29%2C%20Upper%20Pomeroon%20%28Charity%20river%20area%29%2C%20Region%202%2C%20Guyana",
+      "src": "https://lakemainstayonline.com/upper-pomeroon/"
+    }
+  ],
+  "towns": [
+    ["Georgetown", 1.006, 2.516, 235017],
+    ["Anna Regina", 0.582, 3.116, 12448],
+    ["Pomeroon", 0.43, 3.291, 6000],
+    ["East Coast Demerara", 0.43, 3.291, 0],
+    ["Liliendaal", 1.044, 2.532, 0],
+    ["Three Friends", 0.577, 3.055, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 330.0],
+      ["2015", 457.0],
+      ["2016", 538.0],
+      ["2017", 565.0],
+      ["2018", 1010.0],
+      ["2019", 1121.0],
+      ["2020", 1221.0],
+      ["2021", 1145.0],
+      ["2022", 1717.0],
+      ["2023", 2221.0]
+    ],
+    "per_capita_consumption": [["2019", 0.69], ["2020", 0.69], ["2021", 0.51], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Greet first",
+      "d": "Open with a greeting before asking for coffee; skipping it can read as rude at a shop counter.",
+      "src": "https://592hub.com/blog/guyanese-greetings-responses.html"
+    }
+  ],
+  "words": [
+    {
+      "n": "Coffee-tea",
+      "d": "Hot coffee drink, distinguished from leaf tea in Guyanese usage.",
+      "use": "Use at home or casually to mean a hot coffee cup, not a teabag.",
+      "src": "https://www.stabroeknews.com/2007/10/06/the-scene/tastes-like-home-29/"
+    },
+    {
+      "n": "Tea-tea",
+      "d": "Actual leaf tea, used to avoid confusion with coffee or cocoa drinks.",
+      "use": "Use when you want true tea rather than coffee, Milo or cocoa.",
+      "src": "https://www.stabroeknews.com/2007/10/06/the-scene/tastes-like-home-29/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Amy’s Coffee Tasting Exercise",
+      "d": "Ministry-of-Agriculture sampling event for premium local Pomeroon coffee.",
+      "when": "June 2016",
+      "m": 6,
+      "city": "East Coast Demerara",
+      "x": 0.43,
+      "y": 3.291,
+      "src": "https://dpi.gov.gy/amys-pomeroon-foods-inc-conducts-coffee-tasting-exercise-at-agriculture-ministry-as-new-agro-processing-company-expresses-its-confidence-in-guyanas-economy/"
+    },
+    {
+      "n": "Business Expo at Sophia",
+      "d": "Weekend business expo where Amy’s Pomeroon Coffee was displayed and sold.",
+      "when": "December 2015",
+      "m": 12,
+      "city": "Georgetown",
+      "x": 1.006,
+      "y": 2.516,
+      "src": "https://www.stabroeknews.com/2015/12/04/business/local-coffee-impresses-weekend-business-expo/"
+    },
+    {
+      "n": "Essequibo Agro Trade Expo",
+      "d": "Regional trade expo with agricultural exhibitors, including Amy’s Pomeroon Coffee.",
+      "when": "April 2017",
+      "m": 4,
+      "city": "Anna Regina",
+      "x": 0.582,
+      "y": 3.116,
+      "src": "https://dpi.gov.gy/govt-will-work-with-region-two-to-make-it-a-more-competitive-producer-exporter-minister-gaskin/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Amy’s Pomeroon Coffee 250g",
+      "p": "GYD 1,400",
+      "y": 2015,
+      "city": "Georgetown",
+      "src": "https://www.stabroeknews.com/2015/12/04/business/local-coffee-impresses-weekend-business-expo/"
+    },
+    {
+      "n": "Amy’s Pomeroon Coffee 500g",
+      "p": "GYD 2,500",
+      "y": 2015,
+      "city": "Georgetown",
+      "src": "https://www.stabroeknews.com/2015/12/04/business/local-coffee-impresses-weekend-business-expo/"
+    },
+    {"n": "Java Coffee Bar cappuccino, 12 oz", "p": "GYD 900", "city": "Georgetown", "src": "https://www.java.gy/menu"},
+    {
+      "n": "Kiskadee cappuccino",
+      "p": "GYD 1,000",
+      "city": "Georgetown",
+      "src": "https://coffee-buddy.com/gy/georgetown/kiskadee-coffee/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Amy’s Pomeroon Foods",
+      "city": "Liliendaal",
+      "d": "Buy French-press ground Liberica, mocha blend, whole beans or green beans.",
+      "web": "https://pomeroonfoods.com/",
+      "src": "https://pomeroonfoods.com/offers/"
+    },
+    {
+      "n": "Guyana Marketing Corporation shop",
+      "city": "Georgetown",
+      "d": "Buy 250g or 500g Amy’s Pomeroon mocha-flavoured coffee.",
+      "web": "https://newgmc.gov.gy/product/amys-pomeroon-coffee/",
+      "src": "https://newgmc.gov.gy/product/amys-pomeroon-coffee/"
+    },
+    {
+      "n": "Guyana Rainforest Coffee",
+      "city": "Toronto",
+      "d": "Buy 250g medium, espresso, mocha or blend packs for export.",
+      "web": "https://www.guyanacoffee.ca/",
+      "src": "https://www.guyanacoffee.ca/"
+    },
+    {
+      "n": "Java Coffee Bar",
+      "city": "Georgetown",
+      "d": "Order signature mochaccino, latte or cappuccino.",
+      "web": "https://www.java.gy/",
+      "src": "https://www.java.gy/menu"
+    },
+    {
+      "n": "Kiskadee Coffee",
+      "city": "Georgetown",
+      "d": "Buy freshly roasted beans and try locally inspired espresso drinks.",
+      "web": "https://www.guyanesecoffee.com/",
+      "src": "https://www.guyanesecoffee.com/"
+    },
+    {
+      "n": "Oasis Café",
+      "city": "Georgetown",
+      "d": "Try cappuccino and café-style coffee with baked goods.",
+      "src": "https://guyanatimesgy.com/after-16-years-oasis-cafes-still-an-extension-of-our-living-room/"
+    },
+    {
+      "n": "Puro Fairtrade Coffee",
+      "city": "Pomeroon",
+      "d": "Buy roasted blends from its Fairtrade roastery.",
+      "web": "https://purocoffeeguyana.com/coffee/",
+      "src": "https://purocoffeeguyana.com/coffee/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee cultivated in British Guiana from 1721",
+      "y": "1721",
+      "s": 1721,
+      "d": "Coffee cultivation in the colony is dated to this year after introduction from what is now Suriname, with Dutch inland and coastland plantations.",
+      "src": "https://www.guyanatimesinternational.com/history-of-coffee-in-british-guiana/"
+    },
+    {
+      "n": "Colonial introduction",
+      "y": "1721",
+      "s": 1721,
+      "d": "Dutch settlers introduced Arabica Typica coffee to Berbice, Demerara and Essequibo.",
+      "src": "https://pomeroonfoods.com/history/"
+    },
+    {
+      "n": "First planting in the future British Guiana area",
+      "y": "1752",
+      "s": 1752,
+      "d": "William H. Ukers records that no planting had yet occurred in what was then the Dutch-held colony until this year.",
+      "src": "https://www.guyanatimesinternational.com/history-of-coffee-in-british-guiana/"
+    },
+    {
+      "n": "First export cited",
+      "y": "1753",
+      "s": 1753,
+      "d": "Berbice exported 66,067 pounds, marking early New World coffee trade from the colonies.",
+      "src": "https://guyanatimesgy.com/govt-working-to-re-ignite-coffee-expand-coconut-industries-in-pomeroon/"
+    },
+    {
+      "n": "Export peak",
+      "y": "1810",
+      "s": 1810,
+      "d": "British Guiana exported over 22 million pounds, among the world’s largest suppliers then.",
+      "src": "https://www.guyanatimesinternational.com/history-of-coffee-in-british-guiana/"
+    },
+    {
+      "n": "Peak export year",
+      "y": "1810",
+      "s": 1810,
+      "d": "Exports from Demerara and Berbice ports exceeded 22,000,000 pounds, making the colony one of the world’s largest coffee exporters.",
+      "src": "https://www.guyanatimesinternational.com/history-of-coffee-in-british-guiana/"
+    },
+    {
+      "n": "Last major export revival peak",
+      "y": "1914",
+      "s": 1914,
+      "d": "After long decline, exports reached 238,767 pounds before the trade never again approached early-19th-century volumes.",
+      "src": "https://www.guyanatimesinternational.com/history-of-coffee-in-british-guiana/"
+    },
+    {
+      "n": "Liberica evaluation",
+      "y": "1924",
+      "s": 1924,
+      "d": "Liberica was judged preferable after Arabica leaf-rust concerns and spread through Pomeroon.",
+      "src": "https://pomeroonfoods.com/history/"
+    },
+    {
+      "n": "Liberica evaluation in British Guiana",
+      "y": "1924",
+      "s": 1924,
+      "d": "British Guiana evaluated Arabica and Liberica; Liberica was deemed preferential and then cultivated throughout the Pomeroon.",
+      "src": "https://pomeroonfoods.com/history/"
+    },
+    {
+      "n": "Modern revival",
+      "y": "2015",
+      "s": 2015,
+      "d": "Amy’s Pomeroon Foods began commercial wet-process, roasting and packaging locally.",
+      "src": "https://www.stabroeknews.com/2015/12/04/business/local-coffee-impresses-weekend-business-expo/"
+    },
+    {
+      "n": "National reignite push",
+      "y": "2023",
+      "s": 2023,
+      "d": "Government promoted large-scale revival of Pomeroon Liberica for export markets.",
+      "src": "https://guyanatimesgy.com/govt-working-to-re-ignite-coffee-expand-coconut-industries-in-pomeroon/"
+    },
+    {
+      "n": "Coffee and cocoa revitalization programme",
+      "y": "2024",
+      "s": 2024,
+      "d": "NAREI, with IICA and CATIE, began importing new Liberica accessions and Arabica cultivars to restart production across regions.",
+      "src": "https://narei.org.gy/wp-content/uploads/2025/05/Annual-Report-2024.pdf"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:gy-4c866bea"}
+}

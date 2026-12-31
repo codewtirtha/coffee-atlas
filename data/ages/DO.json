@@ -1,0 +1,690 @@
+{
+  "ages": {
+    "1700": {
+      "m": {"g": "shirt", "c": "#e3cf9f", "l": "breeches", "d": "#6f6558"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "schooner"},
+      "say": {
+        "m": [
+          "Camisa and calzones",
+          "A simple field shirt and breeches, the recorded working clothes of colonial Santo Domingo.",
+          "B",
+          [74]
+        ],
+        "h": [
+          "Bohío",
+          "A modest wooden hut with walls of wood and a roof of palm leaves, plain natural timber and dry palm tones.",
+          "A",
+          [73]
+        ],
+        "l": ["Mula", "A pack mule with palm-leaf árganas slung on both flanks.", "B", [52, 75]],
+        "b": ["", "Small coastal sailing vessel.", "B", [52, 75]]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#ece1c8", "n": "M", "h": "headwrap", "e": "#dccaa4", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "baggy",
+        "d": "#eae0c8",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "palm",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "palm",
+        "c": "#b08a55",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#5f4230"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Vestido",
+          "A loose, broad cotton work dress below the knees, plain pale cloth; hair tied back beneath a simple headcloth, bare feet, no jewellery.",
+          "B",
+          [52, 55]
+        ],
+        "m": [
+          "Calzones",
+          "Loose light cotton trousers with a plain coleta shirt, woven yarey-palm hat; short hair, clean-shaven, bare feet, no ornament.",
+          "B",
+          [52, 55]
+        ],
+        "h": [
+          "Bohío",
+          "Small, one-storey rectangle with palm-board walls, a yagua or palm-leaf roof and packed-earth floor; doorway and small unglazed openings, in unpainted brown materials.",
+          "B",
+          [55, 73]
+        ],
+        "s": [
+          "Pulpería",
+          "Low, one-storey rectangular shop, palm-board walls and a yagua or palm-leaf roof; broad doorway and shuttered counter opening, with a simple oil lamp, natural tawny-brown materials.",
+          "B",
+          [55, 73]
+        ],
+        "l": [
+          "Mula",
+          "Dark-brown pack mule with a simple saddle and two woven serones, one at each side, carrying produce.",
+          "B",
+          [76, 54]
+        ],
+        "b": ["", "Small coastal sailing boat serving Barahona’s port.", "B", [76, 54]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#bccbca", "n": "M", "h": "felt", "e": "#3b3a40", "r": "bun", "x": [["vest", "#5f6672"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "palm",
+        "c": "#b08a55",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal", "orn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Camisero",
+          "A modest cotton dress with a fitted bodice and gathered, long skirt; a hat was worn when going out.",
+          "B",
+          [81, 62]
+        ],
+        "h": [
+          "Bohío",
+          "A small, single-room rectangular dwelling of horizontal palm boards, with a thatched cana or yagua roof; door and window arrangements varied, and the kitchen stood outside.",
+          "B",
+          [79, 80]
+        ],
+        "s": [
+          "La Cafetera",
+          "A café in a colonial row house on Calle El Conde, with three metal balconies, woven Art Nouveau grilles and corner figures; the façade is set directly on the street.",
+          "B",
+          [77, 78]
+        ],
+        "l": ["Recua", "A mule bearing paired árganas (palm-leaf panniers) for coffee and other goods.", "B", [82, 52]],
+        "b": ["", "Coastal cargo vessel.", "B", [82, 52]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#5f6672",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "polo", "c": "#efe4c9", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "palm",
+        "c": "#b08a55",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "louvre",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["sign", "tab", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Everyday outfit",
+          "Blusa of light cotton or rayon, with a colorful skirt or trousers; uncovered head, dark hair simply tied back, flat sandals and small earrings.",
+          "B",
+          [86]
+        ],
+        "m": [
+          "Everyday outfit",
+          "Polo shirt or short-sleeved camisa de botones with jeans or chinos; bareheaded, short hair, clean-shaven, and casual shoes.",
+          "B",
+          [86]
+        ],
+        "h": [
+          "Bohío campesino",
+          "Small, rectangular, one-storey home with horizontal palm boards, a corrugated zinc roof, wooden louvered windows and vivid paint; the kitchen stands outside.",
+          "A",
+          [84, 85]
+        ],
+        "s": [
+          "Casa Paco’s",
+          "Street-level café front with a sign over the entrance and a terrace; inside, white-tiled walls, red and yellow neon, a counter and tables.",
+          "A",
+          [83]
+        ],
+        "l": ["Camión de carga", "Road freight truck with a cab and cargo body, black tires.", "A", [87, 88]],
+        "b": ["Barco portacontenedores", "Large steel cargo ship carrying stacked containers.", "A", [87, 88]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "h": "pot", "r": "sailor"}, {"g": "lift", "r": "planter"}, {"g": "point"}],
+      "th": ["pot"],
+      "sky": "day",
+      "wx": ["haze", "wet"],
+      "snd": ["surf", "ship", "chairs", "water"],
+      "say": {"x": [1, "1715 is disputed; Dominican introduction is placed c.1735 via Dondon to Panzo.", [30, 31]]}
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "palm",
+        "c": "#b08a55",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "pour"}],
+      "th": ["seedling", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "insects"],
+      "nm": "Loma de Panzo, Neiba, Bahoruco",
+      "say": {
+        "p": [
+          "Loma de Panzo, Neiba, Bahoruco",
+          "A steep Sierra de Neyba slope with a small coffee clearing; a low, one-storey palm-board bohío, steep yagua roof, single doorway and small unglazed openings; bare soil, shade tree on left, scrub and descending ground on right.",
+          "C",
+          [32, 33]
+        ],
+        "x": [1, "C.1735 at Loma de Panzo, Neiba—not a proven Barahona site.", [30, 34]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "r": "worker"},
+        {"g": "hoe", "h": "hoe", "r": "companion"},
+        {"g": "point", "h": "plant", "r": "planter"}
+      ],
+      "no": ["flag"],
+      "th": ["seedling", "hoe", "basket", "mule"],
+      "l_l": {"k": "horsecart", "c": "#7a4a2e"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "insects"],
+      "nm": "Loma de Panzo, Neiba",
+      "at": [18.5, -71.417],
+      "say": {
+        "p": [
+          "Loma de Panzo, Neiba",
+          "Narrow, single-storey bohío, mud-brown wattle walls, palm-thatch roof, one open door and a small unglazed window; uneven earth yard, cleared coffee slope in front, shade trees left and scrub forest right.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Arabica coffee",
+          "Knee-high nursery seedlings in straight rows about six feet apart; flat-bladed iron hoe on a wood shaft; forearm-wide wicker basket carries plants, no cherries yet; small pack mule with rope halter, no cart.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "1735: Spanish Santo Domingo; Loma de Panzo near Neiba.", [35, 39]]
+      }
+    },
+    "3": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "l"
+      },
+      "fr": 1,
+      "q": 1,
+      "who": [
+        {"g": "serve", "h": "sack", "r": "porter"},
+        {"g": "weigh", "r": "clerk"},
+        {"g": "pour", "h": "scoop", "r": "trader"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "skirt",
+        "d": "#345f9c",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#e0b848"
+      },
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#eae0c8", "h": "straw", "e": "#dcbd7c", "f": "sandal"},
+      "no": ["flag"],
+      "th": ["sack", "mule", "scale", "tent"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "sky": "grey",
+      "snd": ["steps", "sack", "paper", "chairs"],
+      "nm": "Baní marketplace, Baní",
+      "at": [18.28, -70.332],
+      "say": {
+        "p": [
+          "Baní marketplace, Baní",
+          "Open earth square, low one-storey timber stalls beneath palm awnings, unpainted boards and broad open fronts; coffee sacks under shade, shops to the left, trees to the right, packed dirt underfoot.",
+          "C",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Free market porters and traders; slavery had been abolished under Haitian rule. Porters carry sacks, a clerk weighs and records, women bargain.",
+          "C",
+          [42, 43]
+        ],
+        "t": [
+          "Coffee sacks, Baní",
+          "Tan coarse-woven bags, waist-high and tied, plain; a wood-and-iron beam balance beside them; rope pack-saddle secures sacks on a mule, train or lorry.",
+          "C",
+          [40, 44]
+        ],
+        "x": [0, "1840: Haitian-administered Santo Domingo; Baní and San Cristóbal.", [40, 45]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "point", "w": 0, "r": "boatman"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "h": "straw", "e": "#dcbd7c"},
+      "sex": "m",
+      "th": ["sack", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["steps", "ship", "water", "market"],
+      "nm": "Ozama embarkadero, Santo Domingo",
+      "at": [18.476, -69.884],
+      "say": {
+        "p": [
+          "Ozama embarkadero, Santo Domingo",
+          "A low, one-storey row of plastered, whitewashed stone customs rooms, with tiled roofs and rectangular openings; an open cargo shelter stood between it and the rough dock, a fenced yard inland, packed-earth riverbank underfoot.",
+          "B",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "Two men work a dugout: one lands the coffee load, the other paddles. Each wears a loose light cotton shirt, dark cotton trousers, straw hat and no shoes; short dark hair; one grips the sack, the other a wooden paddle.",
+          "B",
+          [47, 48]
+        ],
+        "x": [1, "It opened in 1897.", [49, 50]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "s"
+      },
+      "who": [{"g": "walk", "w": 0, "r": "muleteer"}, {"g": "lift", "h": "sack", "w": 0, "r": "porter"}],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#5f6672", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["sack", "basket", "mule", "crate"],
+      "l_b": {"k": "paddle"},
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["hooves", "ship", "chairs", "water"],
+      "nm": "Puerto Plata harbor, Puerto Plata",
+      "at": [19.798, -70.694],
+      "say": {
+        "p": [
+          "Puerto Plata harbor, Puerto Plata",
+          "A low timber landing before an open bay; narrow, poorly paved streets run down from the hills, lined with wooden two-storey merchant houses, upper balconies, doors and windows; Isabel de Torres rises inland, sandy shore at the water.",
+          "B",
+          [51, 50]
+        ],
+        "w": [
+          "",
+          "Two men unload and tally coffee: a muleteer leads the pack animal while a porter takes its load toward the vessel. Both wear loose cotton shirts, trousers, straw hats and bare feet; short dark hair.",
+          "B",
+          [52, 48]
+        ],
+        "t": [
+          "Coffee sack",
+          "Coarse woven fiber, tied top, knee-to-waist high; paired palm-leaf panniers ride a mule; a small wooden lighter with oars ferries sacks to a wooden sailing schooner, low hull, mast, spars and canvas, rail at a man's chest.",
+          "B",
+          [52, 50]
+        ],
+        "x": [1, "Coffee was already reported exported in 1870; 1872 is not the start. It opened in 1897.", [53, 50]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}, {"g": "point", "w": 0}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["sack", "scale", "ledger"],
+      "l_b": {"k": "schooner"},
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "snd": ["sack", "steps", "pen", "surf"],
+      "nm": "Puerto de Barahona, Barahona",
+      "wd": "hermosos cafetales que ya comienzan a rendir",
+      "at": [18.208, -71.1],
+      "say": {
+        "p": [
+          "Puerto de Barahona, Barahona",
+          "Low, broad, one-storey timber customs shed beside an open-sided enramada; rough plank walls, palm-thatch roof, wide loading doorway, few shuttered windows, weathered brown wood.",
+          "C",
+          [54, 32]
+        ],
+        "w": [
+          "",
+          "Porters lift coffee sacks while customs clerks tally them; men wear coarse, faded cotton shirts and patched dark trousers, yarey-palm hats over short dark hair, mostly bare feet; the tally clerk holds a ledger and pencil.",
+          "C",
+          [55, 56]
+        ],
+        "t": [
+          "Café en grano",
+          "Coarse-fibre sacks, squat and bulging, hand-stitched, tan, torso-sized; a wooden beam balance with iron weights, a two-wheel handcart, and a small coastal sailing schooner offshore.",
+          "C",
+          [57]
+        ],
+        "x": [0, "1897 records coffee-land expansion; Barahona's port closure was decreed 29 October 1897.", [32, 54]]
+      }
+    },
+    "7": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "u": "stone",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "shutter",
+        "d": "#b0493a",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "weigh", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "h": "straw", "e": "#dcbd7c"},
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["scale"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "train", "c": "#3a3634"},
+      "sky": "day",
+      "snd": ["wheels", "beans", "cups", "sack"],
+      "nm": "Puerto Plata harbour, San Felipe de Puerto Plata",
+      "at": [19.793, -70.688],
+      "say": {
+        "p": [
+          "Puerto Plata harbour, San Felipe de Puerto Plata",
+          "Low, wide, one-storey timber customs warehouse, plank walls, pitched metal roof, paired loading doors and shuttered windows, pale pastel paint; rail siding left, wharf and Atlantic right, packed earth and stone ground.",
+          "C",
+          [50]
+        ],
+        "w": [
+          "",
+          "Porters shoulder sacks toward the quay; clerks tally and mark the lot. Men wear light cotton shirts, long dark trousers, straw hats over short hair, leather work shoes; clerks hold tally books and pencils.",
+          "C",
+          [58, 56]
+        ],
+        "t": [
+          "Café Cibao",
+          "Bulging oblong jute sacks with stitched ends, coarse tan cloth, about waist-high beside an adult; a platform balance, timber handcart, rail freight wagon at the wharf, and small steamship offshore.",
+          "C",
+          [58, 59]
+        ],
+        "x": [
+          0,
+          "1942 decree concerns classification/control; types dated 1946 by INTEC, 1956 by D.O. Café Barahona.",
+          [60, 61]
+        ]
+      }
+    },
+    "8": {
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "founder"},
+        {"g": "pour", "h": "scoop", "w": 0, "r": "partner"},
+        {"g": "serve", "h": "sack", "w": 0, "r": "porter"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a5a38"},
+      "sex": "m",
+      "th": ["sack", "ledger", "scale", "pan"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "beans", "sack", "birds"],
+      "sg": "INDUBAN",
+      "at": [18.28, -70.332],
+      "say": {
+        "w": [
+          "Several founders",
+          "Manuel Perelló, Francisco Abreu Medina and fellow businessmen arrange the green-coffee trade over papers.",
+          "C",
+          [40, 62]
+        ],
+        "t": [
+          "Green coffee sacks",
+          "Waist-high, bulging tan jute tied at the neck; beside them, a cloth-bound ruled ledger and a squat iron balance with two hanging metal pans, both about waist-high on a table, plus a small sample of green beans.",
+          "C",
+          [40, 63]
+        ],
+        "x": [
+          1,
+          "Baní, Valdesia—not Santo Domingo; it moved to the capital in 1949. The business began in green-coffee trade.",
+          [40, 63]
+        ]
+      }
+    },
+    "9": {
+      "out": "farm",
+      "who": [{"g": "write", "h": "pen"}, {"g": "lift", "h": "pot", "w": 0}, {"g": "serve", "h": "sack", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["jacket", "#433f49"], ["tie", "#7a2f2a"]]
+      },
+      "no": ["trophy"],
+      "th": ["scroll", "ink", "sack"],
+      "sky": "day",
+      "snd": ["pen", "paper", "machine", "street"],
+      "nm": "Café Barahona slopes, Sierra de Bahoruco, Barahona",
+      "wd": "REGLAMENTO No. 2173",
+      "at": [18.209, -71.1],
+      "say": {
+        "p": [
+          "Café Barahona slopes, Sierra de Bahoruco, Barahona",
+          "Broad, broken green mountainsides, steep ridges and coffee shrubs beneath taller shade trees; narrow reddish paths cross uneven ground, with the coastward valley beyond.",
+          "B",
+          [64, 65]
+        ],
+        "w": [
+          "",
+          "One president signs Decree 2173; this is a legal act. The official wears a dark tropical-weight suit, white cotton shirt, tie, trousers and polished shoes; short combed hair, hat off indoors.",
+          "C",
+          [66, 67]
+        ],
+        "t": [
+          "Decree 2173",
+          "A cream portrait-format regulation sheet with black print and ink signature, about forearm-high; beside it, green export beans in a rough tan, top-tied jute sack, waist-high. The decree, is the legal instrument.",
+          "C",
+          [66]
+        ],
+        "x": [0, "1956; decree dated 20 October, signed 19 October in Ciudad Trujillo.", [66, 68]]
+      }
+    },
+    "10": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "tiny",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "cup", "w": 0}, {"g": "point", "h": "branch", "w": 0}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#7c5a44", "s": "s", "f": "boot"},
+      "sex": "m",
+      "th": ["crate", "branch"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Café Samir, Mahoma, Rancho Arriba",
+      "at": [18.715, -70.462],
+      "say": {
+        "p": [
+          "Café Samir, Mahoma, Rancho Arriba",
+          "The presentation on sloping coffee-finca grounds beneath shade trees; a low, broad, single-storey masonry farm shed, dull metal gable roof, wide doorway, small windows, and coffee rows on both sides over bare earth.",
+          "B",
+          [69, 70]
+        ],
+        "w": [
+          "Nine IDIAF researchers",
+          "José Miguel Romero del Valle explains while eight colleagues stand beside him. IDIAF director Eladio Arnaud Santana and INDOCAFÉ director Leónidas Batista preside; producer Samuel Baltensperger and institutional guests listen.",
+          "B",
+          [69]
+        ],
+        "t": [
+          "Caribe and Catidiaf 21",
+          "Two compact, medium-height coffee shrubs, 2.20–2.48 m and 2.12–2.64 m tall; dark-green elliptical leaves, small on Caribe and medium on Catidiaf; red oval cherries, medium and large respectively.",
+          "B",
+          [71, 72]
+        ],
+        "x": [1, "Catidiaf 21, not Caridiaf 21.", [69, 72]]
+      }
+    }
+  },
+  "f": [
+    [1715, 1785, "flag-of-new-spain", "Spanish Crown, Cross of Burgundy", 0],
+    [1785, 1795, "flag-of-spain-1785-1873-and-1875-1931", "Spanish flag of Santo Domingo", 0],
+    [1795, 1809, "flag-of-france", "French flag of Santo Domingo", 0],
+    [1809, 1821, "bandera-de-espana-1808-1813", "Spanish flag under Joseph Bonaparte", 0],
+    [1821, 1822, "flag-of-spanish-haiti", "Spanish Haiti flag", 0],
+    [1822, 1840, "flag-of-haiti-18201849-18591964", "Haitian flag", 0],
+    [1860, 1861, "flag-of-the-dominican-first-republic", "Dominican First Republic", 0],
+    [1861, 1865, "flag-of-spain-1785-1873-and-1875-1931", "Spanish flag", 0],
+    [1863, 1897, "flag-of-the-dominican-republic", "Dominican Republic", 0],
+    [1942, 1956, "flag-of-the-dominican-republic", "Dominican national flag", 0],
+    [2000, 9999, "flag-of-the-dominican-republic", "Dominican Republic National Flag", 0]
+  ]
+}

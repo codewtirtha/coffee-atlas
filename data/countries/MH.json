@@ -1,0 +1,569 @@
+{
+  "iso": "MH",
+  "name": "Marshall Islands",
+  "region": "Oceania",
+  "sub": "Micronesia",
+  "grows": "no",
+  "culture": "Coffee reached the Marshall Islands through American influence and now plays a central role in daily social life, though it is almost entirely imported. Instant coffee dominates outer-atoll households, made with boiling water and condensed milk, while Majuro has a growing café scene serving espresso drinks.",
+  "cultureSrc": "https://fiestaforks.com/marshall-islands/",
+  "growing": "The Marshall Islands does not grow coffee; consumption relies on imported beans, with only small home/backyard plantings. No national production figure exists.",
+  "growingSrc": "https://fiestaforks.com/marshall-islands/",
+  "capital": "Majuro",
+  "lang": "en-GB",
+  "top": 193,
+  "recipes": [
+    {
+      "id": "recipe:mh-7a3cd5ab",
+      "n": "Hazelnut latte",
+      "ing": "Espresso, milk, hazelnut flavor.",
+      "how": "Prepare as a creamy flavored latte.",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    },
+    {
+      "id": "recipe:mh-18af3ecb",
+      "n": "Marshallese instant coffee with condensed milk",
+      "ing": "1-2 tbsp instant coffee, 1-2 tbsp sweetened condensed milk, boiling water",
+      "how": "Dissolve instant coffee and condensed milk in a cup, then top with boiling water and stir.",
+      "src": "https://fiestaforks.com/marshall-islands/"
+    },
+    {
+      "id": "recipe:mh-ea8f9eec",
+      "n": "Wūjae-style instant coffee",
+      "ing": "Instant coffee, boiling water, sugar or coconut sap.",
+      "how": "Dissolve instant coffee in boiling water and sweeten generously.",
+      "src": "https://scholarworks.uark.edu/etd/2825"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Boiling water / kettle",
+      "use": "Prepares instant coffee by dissolving granules with hot water",
+      "src": "https://fiestaforks.com/marshall-islands/",
+      "std": "Kettle",
+      "m": "kettle"
+    },
+    {
+      "n": "Cup/glass",
+      "use": "Serving vessel for the sweetened instant coffee",
+      "src": "https://fiestaforks.com/marshall-islands/",
+      "std": "Cup, mug or glass",
+      "m": "mug"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Espresso, cappuccino and latte drinks, as served at True Value Coffee Shop inside a Majuro variety store",
+      "src": "https://marshallislandspocketguide.com/the-food-guide-to-majuro-places-to-eat-food-tours",
+      "m": "espresso"
+    },
+    {
+      "n": "Fire",
+      "use": "Light a fire to heat water for coffee.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm",
+      "std": "Open fire or stove",
+      "m": "brazier",
+      "l": "fire"
+    },
+    {
+      "n": "Stove",
+      "use": "Heat coffee or water while drinking around it.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm",
+      "std": "Open fire or stove",
+      "m": "brazier",
+      "l": "fire"
+    },
+    {
+      "n": "Cup",
+      "use": "Hold and drink coffee; kabkab means use a cup.",
+      "src": "https://marshallese.org/lesson-48-i-am-partying-you-are-coffeeing/",
+      "std": "Cup, mug or glass",
+      "m": "mug"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mh-akia_cafe-majuro",
+      "n": "Akia Cafe",
+      "city": "Majuro",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Lagoon-side café in Rairik with extended evening hours",
+      "order": "Coffee and light meal",
+      "addr": "Lagoon Rd, Rairik, 96960",
+      "x": 1.864,
+      "y": -1.388,
+      "lat": 7.06891,
+      "lon": 171.28269,
+      "prec": "venue",
+      "hours": "Most days 8am-8pm; some days close 1pm",
+      "web": "https://m.facebook.com/pages/category/Restaurant/AKIA-Caf%C3%A9-Harrys-Bar-827274370704939/",
+      "said": "A visitor unexpectedly enjoyed the airport café, finding the fried-chicken wrap juicy and satisfying.",
+      "saidSrc": "https://mjcc.biz/wordpress/?cat=58&paged=4",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.06891%2C171.282688",
+      "src": "https://marshallislandspocketguide.com/airports-in-the-marshall-islands-where-can-you-fly-to-in-the-marshall-islands"
+    },
+    {
+      "id": "venue:mh-annie_s_bakery-majuro",
+      "n": "Annie's Bakery",
+      "city": "Majuro",
+      "kind": "Café-bakery",
+      "t": "cafe",
+      "why": "Extensive espresso menu and rare non-sweet baguettes in Majuro",
+      "order": "Espresso or Pistachio Latte with fresh baguette",
+      "addr": "Delap MIR Local Market, Delap, 96960",
+      "x": 4.318,
+      "y": -0.919,
+      "lat": 7.08589,
+      "lon": 171.37229,
+      "prec": "venue",
+      "hours": "Mon-Fri 8am-6pm, Sat 9am-6pm, Sun closed",
+      "reach": "At the western end of the Marshall Islands Resort, Delap",
+      "said": "A small, nice café with good coffee and pastries, right next to the resort.",
+      "saidSrc": "https://www.roadto197.com/2025/09/18/trip-report-marshall-islands/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.085891%2C171.372292",
+      "src": "https://marshallislandspocketguide.com/the-food-guide-to-majuro-places-to-eat-food-tours"
+    },
+    {
+      "id": "venue:mh-dar_coffee_corner-majuro",
+      "n": "DAR Coffee Corner",
+      "city": "Majuro",
+      "kind": "Diner café",
+      "t": "cafe",
+      "why": "Old-school diner open 40+ years with eclectic Marshallese and American menu",
+      "order": "Spanish Omelette with coffee",
+      "addr": "495F+W4F, Uliga Back Road",
+      "x": 4.326,
+      "y": -0.26,
+      "lat": 7.10976,
+      "lon": 171.37257,
+      "prec": "venue",
+      "hours": "Mon-Sat 6am-6pm, Sun 6am-3pm",
+      "web": "http://www.infomarshallislands.com/dar-cafe/",
+      "reach": "On the backroad of Uliga",
+      "said": "Reasonably priced diner fare and some of the best coffee on the island; great for local gossip.",
+      "saidSrc": "https://en.wikivoyage.org/wiki/Majuro",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.109764%2C171.372572",
+      "src": "https://marshallislandspocketguide.com/the-food-guide-to-majuro-places-to-eat-food-tours"
+    },
+    {
+      "id": "venue:mh-lazy_jays_cafe-majuro",
+      "n": "Lazy Jays Café",
+      "city": "Majuro",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Dedicated café with specialty coffee, rare in Majuro",
+      "order": "Matcha drink or hot latte",
+      "addr": "P.O. Box 890, 96960, Dalap-Uliga-Dorrit",
+      "x": 4.054,
+      "y": -0.966,
+      "lat": 7.08419,
+      "lon": 171.36265,
+      "prec": "venue",
+      "web": "https://lazy-jays.com/",
+      "said": "A Japanese resident found it clean and tasty, with well-balanced matcha drinks and friendly staff, though hours varied.",
+      "saidSrc": "https://marshallislands.jp/2021/02/08/lazy-jays-cafe/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.084186%2C171.362652",
+      "src": "https://www.javawithoutborders.com/marshall-islands-coffee/"
+    },
+    {
+      "id": "venue:mh-true_value_coffee_shop-majuro",
+      "n": "True Value Coffee Shop",
+      "city": "Majuro",
+      "kind": "Variety-store coffee shop",
+      "t": "cafe",
+      "why": "Barista-style espresso hidden inside a hardware store, surprising locals' favourite",
+      "order": "Hazelnut latte or cappuccino",
+      "addr": "671 Delap Road, Delap-Uliga-Djarrit",
+      "x": 2.419,
+      "y": -1.373,
+      "lat": 7.06947,
+      "lon": 171.30294,
+      "prec": "address",
+      "hours": "Mon-Sat 8am-5:30pm",
+      "reach": "Inside a hardware and sewing store on Delap Road",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.069472%2C171.302936",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    },
+    {
+      "id": "venue:mh-island_cafe-majuro",
+      "n": "Island Cafe",
+      "city": "Majuro",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Small air-conditioned café serving milk coffees and cappuccino, with light snacks for breakfast and lunch",
+      "order": "Cappuccino; tuna sandwich",
+      "addr": "Delap-Uliga-Djarrit, Majuro 96960",
+      "x": 4.335,
+      "y": -0.925,
+      "lat": 7.08567,
+      "lon": 171.37289,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30 am–4:30 pm; closed weekends",
+      "said": "A July 2024 visitor found the coffee consistently good and the staff friendly in a small, pleasant, well-attended room.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g301393-d28113524-Reviews-Island_Cafe-Majuro.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.0856732%2C171.3728946",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g301393-d28113524-Reviews-Island_Cafe-Majuro.html"
+    },
+    {
+      "id": "venue:mh-sunrise_bakery-ebeye",
+      "n": "Sunrise Bakery",
+      "city": "Ebeye",
+      "kind": "Bakery coffee stop",
+      "t": "cafe",
+      "why": "Ebeye bakery pairing coffee with donuts, scones and coconut coolers.",
+      "order": "Coffee, coconut cooler, donut or scone",
+      "addr": "Kwajalein",
+      "x": -3.511,
+      "y": -1.568,
+      "lat": 8.73117,
+      "lon": 167.73975,
+      "prec": "venue",
+      "hours": "Tue–Thu 6 am–2 pm; Fri 6 am–2 pm and 5–9 pm; Sat–Sun 6 am–2 pm and 5–10 pm; Mon 5–9 pm",
+      "reach": "Near the Dining Facility and the Exchange",
+      "said": "Visitors describe friendly staff, fresh baked goods and coffee.",
+      "saidSrc": "https://exa.ai/library/place/lnxqv6618mb",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.731172%2C167.739747",
+      "src": "https://exa.ai/library/place/lnxqv6618mb"
+    },
+    {
+      "id": "venue:mh-yokwe_grab_n_go-majuro",
+      "n": "Yokwe Grab 'n Go",
+      "city": "Majuro",
+      "kind": "Local takeaway",
+      "t": "cafe",
+      "why": "Authentic local breakfast spot pairing instant coffee with boiled eggs and doughnuts",
+      "order": "Boiled eggs with coffee and tōñut",
+      "addr": "Lagoon Road, Batkan",
+      "x": 4.083,
+      "y": -0.97,
+      "lat": 7.08405,
+      "lon": 171.36369,
+      "prec": "street",
+      "hours": "Mon-Thu & Sun 6am-2pm; Fri-Sat 6am-6pm",
+      "reach": "Approximately 1.3 km west of Kramer Dock",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Yokwe%20Grab%20%27n%20Go%2C%20Lagoon%20Road%2C%20Batkan%2C%20Marshall%20Islands",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    },
+    {
+      "id": "venue:mh-janu_s_sweet_haven-ebeye",
+      "n": "Janu's Sweet Haven",
+      "city": "Ebeye",
+      "kind": "Sweet shop and coffee counter",
+      "t": "cafe",
+      "why": "Small Ebeye ordering-window spot noted for iced lattes and shakes.",
+      "order": "Iced latte or milkshake",
+      "addr": "Main road near Hotel Ebeye",
+      "lat": 8.78028,
+      "lon": 167.73722,
+      "prec": "city",
+      "reach": "Off main road, right from dock, near Hotel Ebeye; follow the alley to the ordering window on the left",
+      "caution": "The compendium authors did not eat there; the entry comes from a local map",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Janu%27s%20Sweet%20Haven%2C%20Main%20road%20near%20Hotel%20Ebeye%2C%20Marshall%20Islands",
+      "src": "https://svsoggypaws.com/files/Marshall%20Islands%20Compendium.pdf"
+    },
+    {
+      "id": "venue:mh-spartan_treats_eats-kwajalein",
+      "n": "Spartan Treats & Eats",
+      "city": "Kwajalein",
+      "kind": "Pop-up student coffee shop",
+      "t": "street",
+      "why": "Student-run pop-up that turns a high-school room into a coffee shop.",
+      "order": "Latte with specialty cold foam and bacon cheddar scone",
+      "addr": "Kwajalein High School Multi-Purpose Room",
+      "lat": 8.72,
+      "lon": 167.73167,
+      "prec": "city",
+      "hours": "Typically last Saturday of the month, 6:45–7:45 am",
+      "reach": "Located in the High School MP Room",
+      "caution": "Monthly student pop-up inside a US Army installation; visitor access is restricted and it may have ended with the school year",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Spartan%20Treats%20%26%20Eats%2C%20Kwajalein%20High%20School%20Multi-Purpose%20Room%2C%20Marshall%20Islands",
+      "src": "https://www.dvidshub.net/publication/issues/73839"
+    },
+    {
+      "id": "venue:mh-andrew_s_mon_ka_donut-majuro",
+      "n": "Andrew's Mon ka'Donut",
+      "city": "Majuro",
+      "kind": "Donut-and-coffee shop",
+      "t": "cafe",
+      "why": "Early-opening neighborhood coffee stop built around fresh donuts.",
+      "order": "Classic espresso or island-flavored coffee with a donut",
+      "addr": "39QG+2RX, Delap-Uliga-Djarrit",
+      "x": 4.537,
+      "y": -0.814,
+      "lat": 7.08971,
+      "lon": 171.38027,
+      "prec": "city",
+      "hours": "Every day 6 am–6:30 pm",
+      "caution": "Only an automatic directory listing supports this entry",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Andrew%27s%20Mon%20ka%27Donut%2C%2039QG%2B2RX%2C%20Delap-Uliga-Djarrit%2C%20Marshall%20Islands",
+      "src": "https://evendo.com/locations/marshall-islands/majuro/restaurant/andrew-s-mon-ka-donut"
+    },
+    {
+      "id": "venue:mh-chit_chat-majuro",
+      "n": "Chit Chat",
+      "city": "Majuro",
+      "kind": "Hotel-ground-floor café",
+      "t": "cafe",
+      "why": "Listed under coffee and meals on the Uliga back road",
+      "order": "Coffee",
+      "addr": "Uliga back road",
+      "x": 4.537,
+      "y": -0.814,
+      "lat": 7.08971,
+      "lon": 171.38027,
+      "prec": "city",
+      "caution": "Only an undated embassy tourism page supports it",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Chit%20Chat%2C%20Uliga%20back%20road%2C%20Marshall%20Islands",
+      "src": "https://www.rmiembassytw.com/tourism-2"
+    },
+    {
+      "id": "venue:mh-flame_tree-majuro",
+      "n": "Flame Tree",
+      "city": "Majuro",
+      "kind": "Bar-restaurant coffee stop",
+      "t": "cafe",
+      "why": "Large-terrace Delap spot mixing coffee, karaoke, pool tables and pizza.",
+      "order": "Coffee",
+      "addr": "Delap",
+      "x": 4.537,
+      "y": -0.814,
+      "lat": 7.08971,
+      "lon": 171.38027,
+      "prec": "city",
+      "caution": "Listed for coffee by an undated embassy page; no dated sign of opening found",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Flame%20Tree%2C%20Delap%2C%20Marshall%20Islands",
+      "src": "https://www.infomarshallislands.com/?p=2360"
+    },
+    {
+      "id": "venue:mh-la_bojie-ebeye",
+      "n": "La Bojie",
+      "city": "Ebeye",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "The only cafe on Ebeye, close to the ferry terminal.",
+      "addr": "Road heading north from ferry terminal, about 200 m on left",
+      "lat": 8.78028,
+      "lon": 167.73722,
+      "prec": "city",
+      "reach": "About 200 m north from the ferry terminal, before the health center on the right",
+      "caution": "Wikivoyage calls it the only cafe on Ebeye but does not mention coffee; undated",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=La%20Bojie%2C%20Road%20heading%20north%20from%20ferry%20terminal%2C%20about%20200%20m%20on%20left%2C%20Marshall%20Islands",
+      "src": "https://en.wikivoyage.org/wiki/Ebeye"
+    },
+    {
+      "id": "venue:mh-starbox_cafe-majuro",
+      "n": "Starbox Café",
+      "city": "Majuro",
+      "kind": "Neighborhood café",
+      "t": "cafe",
+      "why": "Small community café noted for coffee, pastries and local events.",
+      "order": "Specialty coffee blend and morning pastry",
+      "addr": "39VH+VV8, Delap-Uliga-Djarrit",
+      "x": 4.537,
+      "y": -0.814,
+      "lat": 7.08971,
+      "lon": 171.38027,
+      "prec": "city",
+      "caution": "Only an automatic directory listing supports this entry",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Starbox%20Caf%C3%A9%2C%2039VH%2BVV8%2C%20Delap-Uliga-Djarrit%2C%20Marshall%20Islands",
+      "src": "https://evendo.com/locations/marshall-islands/majuro/restaurant/starbox-cafe"
+    },
+    {
+      "id": "venue:mh-sunrise_bakery-kwajalein",
+      "n": "Sunrise Bakery",
+      "city": "Kwajalein",
+      "kind": "Bakery-café on US Army garrison",
+      "t": "cafe",
+      "why": "Kwajalein island's bakery, serving coffee and specialty coffee drinks with pastries and bread",
+      "lat": 8.72,
+      "lon": 167.73167,
+      "prec": "city",
+      "caution": "Latest dated sign that it is open is from 2014",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sunrise%20Bakery%2C%20Kwajalein%2C%20Marshall%20Islands",
+      "src": "https://api.army.mil/e2/c/downloads/396011.pdf"
+    }
+  ],
+  "towns": [["Majuro", 4.537, -0.814, 25400]],
+  "num": {"per_capita_consumption": [["2019", 0.66], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Coffee socializing",
+      "d": "Kọpe names both coffee and the social act of drinking it while talking.",
+      "src": "https://scholarworks.uark.edu/etd/2825"
+    },
+    {
+      "n": "Coffee with food",
+      "d": "Majuro cafés pair coffee with breakfast, lunch, sandwiches and baked goods.",
+      "src": "https://www.javawithoutborders.com/marshall-islands-coffee/"
+    },
+    {
+      "n": "Outer-atoll simplicity",
+      "d": "Outer atolls favor shelf-stable instant coffee because ship supplies can be delayed.",
+      "src": "https://www.javawithoutborders.com/marshall-islands-coffee/"
+    },
+    {
+      "n": "Sweet coffee",
+      "d": "Sweeteners such as sugar or coconut sap commonly accompany instant coffee.",
+      "src": "https://scholarworks.uark.edu/etd/2825"
+    }
+  ],
+  "words": [
+    {
+      "n": "aebōjbōj",
+      "d": "Less sweet or not sweet enough.",
+      "use": "Comment on a coffee’s sweetness.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm"
+    },
+    {
+      "n": "bar jidik tok kọpe",
+      "d": "A little more coffee.",
+      "use": "Ask for another small pour.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm"
+    },
+    {
+      "n": "bwebwenato",
+      "d": "Sitting around drinking coffee and talking.",
+      "use": "Names the social coffee moment.",
+      "src": "https://scholarworks.uark.edu/etd/2825"
+    },
+    {
+      "n": "idaak",
+      "d": "Drink.",
+      "use": "Used with kọpe for drinking coffee.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm"
+    },
+    {
+      "n": "jukwa",
+      "d": "Sugar.",
+      "use": "Ask whether sugar was added or request it.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm"
+    },
+    {
+      "n": "kabkab",
+      "d": "Use a cup.",
+      "use": "Refer to taking or using a coffee cup.",
+      "src": "https://marshallese.org/lesson-48-i-am-partying-you-are-coffeeing/"
+    },
+    {
+      "n": "kattu",
+      "d": "Dip food.",
+      "use": "Describes dipping bread in coffee.",
+      "src": "https://ling.lll.hawaii.edu/dicts/MOD/concfiles/coneng-coffee.htm"
+    },
+    {
+      "n": "kọpe",
+      "d": "Coffee; also the verb to drink coffee.",
+      "use": "Basic word for ordering or talking about coffee.",
+      "src": "https://marshallese.org/lesson-48-i-am-partying-you-are-coffeeing/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino, regular",
+      "p": "$4.33",
+      "y": 2026,
+      "city": "Majuro",
+      "src": "https://www.numbeo.com/cost-of-living/in/Majuro-Marshall-Islands"
+    },
+    {
+      "n": "Specialty coffee at Lazy Jays",
+      "p": "$5",
+      "y": 2021,
+      "city": "Majuro",
+      "src": "https://thehusk.substack.com/p/jasmine-henry-lazy-jays-marshall-islands"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Annie’s Bakery",
+      "city": "Majuro",
+      "d": "Espresso, pistachio or salted-caramel latte with baked goods.",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    },
+    {
+      "n": "DAR Coffee Corner",
+      "city": "Majuro",
+      "d": "Old-school diner coffee with omelettes, noodles and local sides.",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    },
+    {
+      "n": "Island Café",
+      "city": "Majuro",
+      "d": "Iced Majuro Mocha and coffee with breakfast or lunch.",
+      "src": "https://www.javawithoutborders.com/marshall-islands-coffee/"
+    },
+    {
+      "n": "Kopiko",
+      "d": "Popular instant-coffee brand for simple atoll households.",
+      "src": "https://scholarworks.uark.edu/etd/2825"
+    },
+    {
+      "n": "Lazy Jays Café",
+      "city": "Majuro",
+      "d": "Espresso drinks, smoothies, milkshakes and café merch.",
+      "web": "https://lazyjayscafe.com",
+      "src": "https://thehusk.substack.com/p/jasmine-henry-lazy-jays-marshall-islands"
+    },
+    {
+      "n": "True Value Coffee Shop",
+      "city": "Majuro",
+      "d": "Barista-style espresso, cappuccino, mocha and hazelnut latte.",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    }
+  ],
+  "history": [
+    {
+      "n": "American coffee rationing",
+      "y": "1945",
+      "s": 1945,
+      "d": "U.S. military rations introduced coffee during the WWII-era American administration.",
+      "src": "https://scholarworks.uark.edu/etd/2825"
+    },
+    {
+      "n": "OCIT café listing",
+      "y": "2019",
+      "s": 2019,
+      "d": "Official OCIT guide listed Island Café and DAR Coffee Corner under coffee and meals.",
+      "src": "https://marshallislands.jp/wp-content/uploads/2019/12/OCIT.pdf"
+    },
+    {
+      "n": "Lazy Jays opens",
+      "y": "2021",
+      "s": 2021,
+      "d": "Marshallese-owned Lazy Jays Café opened in Majuro, pioneering local specialty coffee.",
+      "src": "https://thehusk.substack.com/p/jasmine-henry-lazy-jays-marshall-islands"
+    },
+    {
+      "n": "Annie’s Bakery opens",
+      "y": "2024",
+      "s": 2024,
+      "d": "Annie’s Bakery opened in Majuro, adding creative latte and bakery coffee service.",
+      "src": "https://marshallislandspocketguide.com/best-restaurants-in-majuro-the-marshall-islands"
+    },
+    {
+      "n": "U.S. coffee exports",
+      "y": "2024",
+      "s": 2024,
+      "d": "U.S. coffee exports to the Marshall Islands totaled about 2,339 kg, worth roughly $29,700.",
+      "src": "https://www.javawithoutborders.com/marshall-islands-coffee/"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:mh-18af3ecb"}
+}

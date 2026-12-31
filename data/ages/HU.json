@@ -1,0 +1,300 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "veil",
+        "e": "#ebe0c5",
+        "r": "braid",
+        "x": [["apron", "#ebe0c5"]]
+      },
+      "m": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#8a5a38", "h": "felt", "e": "#8a5a38", "b": 2},
+      "l": {"k": "oxcart", "c": "#d9cdb8", "n": 4},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Női viselet",
+          "White linen ing; separate fitted magyar váll with angular neckline and front clasps over a full wool szoknya; plain kötény, linen veil over braided hair, leather shoes, little jewellery.",
+          "B",
+          [53, 54]
+        ],
+        "m": [
+          "Férfi viselet",
+          "Linen ing with loose sleeves; fitted dolmány and mente, narrow wool trousers tucked into leather csizma, felt kalpag; short hair, moustache and beard, plain belt.",
+          "B",
+          [55, 54]
+        ],
+        "l": ["Szekér", "Four-wheeled wooden wagon, ox-drawn, carrying trade goods.", "B", [56, 57]],
+        "b": ["", "Danube: Wooden cargo boat.", "B", [56, 57]]
+      }
+    },
+    "1700": {
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "b": {"k": "barge", "w": 1},
+      "t": ["pot", "c", "#b4c89a"],
+      "say": {"b": ["", "Danube cargo boat, slowly horse-towed.", "B", [58, 59]]}
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "knit",
+        "e": "#dbb79c",
+        "r": "long",
+        "f": "boot",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plank",
+        "c": "#6d93b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "d": "#f3ead6",
+        "a": "#6d93b0",
+        "x": ["awn", "tab"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da", "t": "#a5382b"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "",
+          "Kötött sapka over loose hair; dark wool kabát and scarf over a cream knit pulóver, straight blue farmer, dark tights and black flat ankle boots; small earrings, little other jewelry.",
+          "B",
+          [64, 65]
+        ],
+        "h": [
+          "Társasház",
+          "A mid-rise Budapest apartment block of pale, insulated concrete panels or brick, with repeated rectangular windows, a flat roof and compact flats stacked behind a shared entrance.",
+          "B",
+          [62, 63]
+        ],
+        "s": [
+          "Cookie Beacon",
+          "Ground-floor café on a blue corner frontage, with tall glass windows, white double doors, a blue awning, chalkboard coffee list and festoon lights; white parasols shade pavement tables.",
+          "A",
+          [61]
+        ],
+        "l": [
+          "Nyergesvontató",
+          "White cab pulling a long covered semi-trailer on black wheels, carrying pallet freight.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["Duna-teherhajó", "Low steel cargo barge, often pushed in a convoy.", "B", [66, 67]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "sack", "r": "merchant"}, {"g": "weigh", "h": "scoop", "r": "clerk"}, {"g": "point"}],
+      "th": ["sack", "scale"],
+      "sky": "day",
+      "snd": ["water", "chairs", "ship", "sack"],
+      "at": [47.5, 19.04],
+      "say": {"x": [0, "1579 Bechram/Behrám shipment is commonly cited; a Buda coffeehouse is also dated c.1580.", [13, 36]]}
+    },
+    "1": {
+      "who": [{"g": "pour", "h": "cezve"}, {"g": "drink", "h": "cup", "r": "customer"}, {"g": "serve"}],
+      "no": ["espresso"],
+      "th": ["cezve", "fire", "tray", "chairs"],
+      "sky": "day",
+      "snd": ["fire", "cups", "voices"],
+      "at": [47.488, 19.057],
+      "say": {
+        "t": [
+          "Cezve",
+          "Small long-handled copper pot over charcoal; tiny ceramic fincan in fitted cup-holders, carried on a wooden tray. A low board holds a pipe; guests sit on wall benches, with no espresso machine or modern glassware.",
+          "C",
+          [37, 38]
+        ],
+        "x": [
+          1,
+          "1714 is the first known post-reconquest Pest coffee-maker/house-owner record, not a secure opening date.",
+          [39, 40]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "pour", "h": "cezve", "w": 0, "r": "seller"},
+        {"g": "lift", "h": "cup", "w": 0},
+        {"g": "point", "h": "pot", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#433f49", "h": "fur", "e": "#5a4434", "f": "boot"},
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["cezve", "fire", "money", "cups", "sack"],
+      "sky": "dawn",
+      "snd": ["steps", "voices", "cups", "type"],
+      "nm": "Balázs’s Coffee House, Pest",
+      "at": [47.492, 19.053],
+      "say": {
+        "p": [
+          "Balázs’s Coffee House, Pest",
+          "A narrow, low one-storey shop-house with pale plastered walls, pitched red-tile roof, timber door between two shuttered windows; packed-earth lane, river landing to the left, close-set houses to the right.",
+          "C",
+          [39, 40]
+        ],
+        "w": [
+          "Three male coffee-makers",
+          "Balázs and Reschfellner complain; Bellieno sells the cup cheaper. They wear linen shirts, dark wool dolmány and mente, close wool trousers, leather boots, fur caps, tied-back hair; one carries an ibrik and cup tray.",
+          "C",
+          [41, 42]
+        ],
+        "t": [
+          "Hungarian coffee-pot",
+          "A ca.1740 type, silver body on an oval wooden foot, tower-like outline, curved spout with hinged lid, about 23 cm high; copper ibrik, charcoal brazier, cups and a small bean sack beside it.",
+          "B",
+          [43, 44]
+        ],
+        "x": [
+          1,
+          "Pest coffee-price competition is dated 1729 in later accounts; the detailed council petition is dated 1737.",
+          [41, 39]
+        ]
+      }
+    },
+    "3": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["orn", "twr", "ver"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "w": 0},
+        {"g": "write", "h": "pen", "w": 0, "r": "magistrate"},
+        {"g": "point", "h": "cup", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#8a5a38", "h": "fur", "e": "#5a4434", "f": "boot"},
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["scroll", "ink", "ledger", "cups"],
+      "sky": "grey",
+      "snd": ["paper", "pen", "voices", "cups"],
+      "nm": "Old Pest Town Hall, Pest",
+      "at": [47.492, 19.053],
+      "say": {
+        "p": [
+          "Old Pest Town Hall, Pest",
+          "Broad, low one-storey Baroque frontage; pale plastered walls, red-tile pitched roof, central timber door, spaced sash windows; clock tower with open gallery above; parish church behind, Piarist house adjoining, trampled earth square.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "Three coffee-makers—two petitioners and Bellieno, the cheaper seller—face Pest’s magistrates; elected burghers submit the complaint and the council answers.",
+          "C",
+          [39, 42]
+        ],
+        "t": [
+          "Petition and council protocol",
+          "Folded pale paper folio in dark ink, feather quill, open bound register on a wooden table; pages are hand-high beside a seated official.",
+          "B",
+          [39]
+        ],
+        "x": [1, "13 May 1737: the council response plans a coffee-makers’ guild, not a fixed-price decree.", [39, 47]]
+      }
+    },
+    "4": {
+      "in": "home",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [
+        {"g": "serve", "h": "cup"},
+        {"g": "point", "h": "pot", "r": "commissioner"},
+        {"g": "write", "h": "pen", "r": "clerk"}
+      ],
+      "no": ["espresso"],
+      "th": ["crate", "scroll", "ink", "pulper", "ledger", "stamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "type", "cups"],
+      "nm": "Chief officer’s house, Pest",
+      "at": [47.5, 19.1],
+      "say": {
+        "p": [
+          "Chief officer’s house, Pest",
+          "A modest one-storey town house, plastered masonry, pitched tile roof, central wooden door and regularly spaced windows; close-set neighboring houses flank a cobbled street.",
+          "B",
+          [39, 48]
+        ],
+        "t": [
+          "Guild chest",
+          "Rectangular, inlaid hardwood coffer, about knee-high, with two or three ornamental keys, a secret lock and concealed drawers; it holds the privilege charter, papers and dues. The parchment charter has a red wax seal.",
+          "B",
+          [39]
+        ],
+        "x": [0, "Pest, free royal city in 1796; now part of Budapest.", [39, 49]]
+      }
+    },
+    "5": {
+      "in": "hall",
+      "b": {"n": 1, "p": "rect", "w": "tin", "c": "#a9a8a2", "r": "flat", "i": 1, "o": "wide", "z": "l"},
+      "who": [{"g": "pour", "h": "kettle"}, {"g": "drink", "h": "cup", "r": "judge"}, {"g": "lift", "h": "medal"}],
+      "th": ["kettle", "crate", "filter", "medal", "cups"],
+      "sky": "day",
+      "snd": ["steam", "water", "cups", "voices"],
+      "nm": "Hungexpo Budapest Fair Center, Budapest (Halls G, F, Building 25)",
+      "at": [47.494, 19.122],
+      "say": {
+        "p": [
+          "Hungexpo Budapest Fair Center, Budapest (Halls G, F, Building 25)",
+          "Halls 72 × 130 m and 49 × 75 m, single-storey concrete-framed exhibition boxes, high flat roofs, gray metal walls, glazed entrances, loading doors, paved apron and other pavilions alongside.",
+          "C",
+          [50]
+        ],
+        "x": [0, "Budapest, Hungary; 13–15 June 2017; five competitions.", [50, 51]]
+      }
+    }
+  },
+  "f": [
+    [1430, 1806, "banner-of-the-holy-roman-emperor-with-haloes-1400-1806", "Holy Roman Emperor’s banner", 1],
+    [1714, 1796, "flag-of-the-habsburg-monarchy", "Black-and-yellow flag of the Habsburg Monarchy", 0],
+    [1957, 9999, "flag-of-hungary", "National tricolour", 0]
+  ]
+}

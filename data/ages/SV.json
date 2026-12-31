@@ -1,0 +1,527 @@
+{
+  "ages": {
+    "1700": {
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#bf9160",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "s": [
+          "Portal de tienda",
+          "Una planta, muros de adobe, tejado de teja rojiza; puerta y postigos de madera, pequeñas ventanas y corredor abierto a la plaza bajo alero sostenido por postes; farol de aceite.",
+          "C",
+          [56, 57]
+        ]
+      }
+    },
+    "1850": {
+      "m": {
+        "g": "shirt",
+        "c": "#e6d8b8",
+        "l": "trouser",
+        "d": "#e6d8b8",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#80593c", "l": "sack"},
+      "b": {"k": "launch"},
+      "say": {
+        "m": [
+          "",
+          "Camisa and loose pantalón of unbleached cotton; broad-brimmed palm sombrero, cropped hair, usually clean-shaven, barefoot.",
+          "C",
+          [32, 59]
+        ],
+        "h": [
+          "Casa de adobe",
+          "One storey, thick earth-block walls, a thatch or clay-tile roof, small wood-framed openings, earth-colored walls, compact family dwelling.",
+          "B",
+          [32, 58]
+        ],
+        "l": [
+          "Carreta de bueyes",
+          "Two solid wooden wheels, unpainted timber bed, pulled by brown oxen and loaded with coffee sacks.",
+          "B",
+          [29, 60]
+        ],
+        "b": ["", "Rowed wooden launch.", "B", [29, 60]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "M",
+        "h": "kerchief",
+        "e": "#b7c6b0",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a5a38", "h": "straw", "e": "#dcbd7c"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Blusa and falda",
+          "Practical skirt and top for work, with a cotton headscarf and sandals; plain everyday dress.",
+          "B",
+          [62]
+        ],
+        "m": [
+          "Campesino",
+          "Long-sleeved shirt, trousers, leather belt, palm hat and work shoes; bright contrasting shirt and trouser colours.",
+          "B",
+          [63]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Small, one-storey 5-by-6-m rectangle; thick earth-brick walls, few openings on two walls, timber roof with metal sheets and clay tiles or thatch, earth-brown.",
+          "B",
+          [61]
+        ],
+        "l": ["Ferrocarril", "Narrow-gauge steam freight train on the Santa Ana–San Salvador–Acajutla line.", "A", [64, 65]],
+        "b": ["Vapor", "Regular steamships carrying coffee from Pacific ports.", "A", [64, 65]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "dress",
+        "c": "#3f8450",
+        "p": "print",
+        "n": "M",
+        "s": "s",
+        "h": "kerchief",
+        "e": "#433f49",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#bf9160",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Vestido de algodón",
+          "Simple printed dress, or loose blusa y falda; cotton pañuelo, dark hair tied back with a soft fringe, open sandals and small earrings.",
+          "B",
+          [67, 68]
+        ],
+        "m": [
+          "Camisa and jeans",
+          "Plain cotton shirt, long trousers, broad-brimmed straw sombrero, short dark hair, clean-shaven face, sturdy leather or rubber-soled shoes.",
+          "B",
+          [62, 67]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Small one-storey rural home, about 5 × 6 m, thick brown adobe-brick walls, timber roof frame with red clay tiles, small wooden-framed windows and door.",
+          "B",
+          [61, 66]
+        ],
+        "l": [
+          "Camión de carga",
+          "Common eight-ton road lorry, cab and cargo bed on dark multiple wheels, painted cab and work-worn body.",
+          "B",
+          [69, 70]
+        ],
+        "b": ["", "Cargo ship serving Acajutla.", "B", [69, 70]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "x": ["orn"], "z": "m", "sh": 1},
+      "l": {"k": "pickup", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "h": [
+          "Casa",
+          "Usually one or two storeys, with concrete-block or mixed-concrete walls and a corrugated metal-sheet roof; plain door and windows, compact rooms, often a simple painted finish.",
+          "B",
+          [73, 74]
+        ],
+        "s": [
+          "Café Casa Bou",
+          "Three-storey Art Nouveau frontage with floral moldings and a metal skylight; tall stained-glass windows glow above the ground-floor coffee bar and entrance.",
+          "A",
+          [71, 72]
+        ],
+        "l": ["Pick-up", "Four-wheeled, open-bed utility truck carrying sacks or crates, commonly white.", "B", [75]],
+        "b": ["", "Pacific cargo ship serving Acajutla.", "B", [75]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "h": "box", "r": "carrier"}, {"g": "plant", "r": "grower"}],
+      "th": ["packets", "seeds", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["birds", "hooves", "paper", "hoe"],
+      "at": [13.923, -89.846],
+      "say": {"x": [0, "1740; Ahuachapán, El Salvador.", [27, 28]]}
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "weigh", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#e6d8b8",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "bare",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["scale", "sack"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["sack", "chairs", "water", "gulls"],
+      "nm": "Acajutla customs warehouse, Acajutla",
+      "at": [13.59, -89.83],
+      "say": {
+        "p": [
+          "Acajutla customs warehouse, Acajutla",
+          "Broad one-storey storehouse, pale limewashed walls, clay-tile gabled roof, wide double cargo doors, small barred windows; wooden wharf and sea left, customs yard and road right, packed sand underfoot.",
+          "C",
+          [29]
+        ],
+        "w": [
+          "",
+          "Three men: two porters shoulder 60-kilogram sacks; a clerk notes weights. Porters wear straw hats, short hair, unbleached cotton shirts and trousers, bare feet.",
+          "C",
+          [29, 27]
+        ],
+        "t": [
+          "Acajutla wharf",
+          "Plain coarse-fibre 60-kilogram sacks, torso-high; hanging beam scale, two-wheel handcart, open wooden rowing launch; a Pacific Mail steamer, the 1,200-ton Salvador, with long hull, one funnel and two masts, dwarfs a worker.",
+          "B",
+          [29, 27]
+        ],
+        "x": [0, "1864; Acajutla, El Salvador.", [29, 27]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}],
+      "pm": {"g": "shirt", "c": "#e6d8b8", "l": "trouser", "d": "#5f6672", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["crane", "sack", "trophy"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "snd": ["sack", "ship", "chairs", "surf"],
+      "nm": "Acajutla coffee warehouses, Acajutla",
+      "say": {
+        "p": [
+          "Acajutla coffee warehouses, Acajutla",
+          "Long, low one-storey timber sheds, pale walls, corrugated roofs, broad loading doors, few high windows; flat sandy shore, iron pier and rails to the left, Pacific and anchored steamers to the right.",
+          "C",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Porters move sacks to a tally clerk; lighter crew carry them seaward. Men wear unbleached-calico shirts and trousers, straw hats, bare feet; hair hidden under brims; hands grip sacks or a ledger.",
+          "B",
+          [32, 33]
+        ],
+        "x": [1, "Acajutla rather than the later expanded port (CEPA 1952; main pier 1961).", [30, 34]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "fr": 1,
+      "who": [{"g": "walk", "h": "branch", "r": "grower"}, {"g": "read", "h": "ledger"}],
+      "pm": {"g": "shirt", "c": "#e6d8b8", "l": "trouser", "d": "#5f6672", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "th": ["branch", "seeds", "basket"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Finca San Rafael coffee plot, Palo de Campana, Santa Ana",
+      "say": {
+        "p": [
+          "Finca San Rafael coffee plot, Palo de Campana, Santa Ana",
+          "At 4,400 feet on the highland slope; the roughly three-quarter-manzana variety garden had become coffee rows, with nursery paths among taller Bourbon bushes.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Farm cultivators inspect the compact Bourbon among taller coffee rows; unbleached-cotton shirts and trousers, straw hats, bare feet, hair beneath brims; hands part leaves to inspect a branch and hold seed.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Pacas coffee shrub",
+          "Short, compact Bourbon, lateral branches spreading at 45°, closely spaced nodes, abundant dark-green leaves, red cherries, waist-low beside an adult; a shallow woven seed basket at its base.",
+          "B",
+          [35, 37]
+        ],
+        "x": [
+          1,
+          "WCR gives 1949 discovery; family testimony describes recognition in 1956. ISIC pedigree selection began in 1960.",
+          [35, 36]
+        ]
+      }
+    },
+    "6": {
+      "who": [{"g": "serve", "r": "researcher"}, {"g": "point", "h": "branch"}, {"g": "write", "h": "pen"}],
+      "th": ["certificate", "branch"],
+      "sky": "dawn",
+      "snd": ["leaves", "paper", "birds", "steps"],
+      "at": [13.677, -89.283],
+      "say": {"x": [0, "1958; ISIC, Santa Tecla.", [38, 39]]}
+    },
+    "7": {
+      "in": "office",
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "secretary"},
+        {"g": "write", "h": "pen", "r": "president"},
+        {"g": "serve", "h": "scroll", "r": "secretary"}
+      ],
+      "no": ["sack"],
+      "th": ["scroll", "typewriter", "ink"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "pen", "voices"],
+      "wd": "LEY DEL CONSEJO SALVADOREÑO DEL CAFÉ",
+      "at": [13.706, -89.2],
+      "say": {
+        "t": [
+          "Decree 353",
+          "A typed legal act on upright white paper, black text in close lines and signature names at the foot, held above a table.",
+          "B",
+          [40]
+        ],
+        "x": [0, "19 October 1989; enacted at Salón Azul, San Salvador; statutory domicile Santa Tecla.", [40, 41]]
+      }
+    },
+    "8": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "lava",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "drink", "h": "cup", "w": 1, "r": "grower"}, {"g": "write", "h": "pen"}, {"g": "lift", "h": "sack"}],
+      "pw": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s"},
+      "pm": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s"},
+      "th": ["trophy", "cups", "sack", "shrub"],
+      "sky": "day",
+      "snd": ["cups", "voices", "pen", "sack"],
+      "nm": "Finca Kilimanjaro, Santa Ana",
+      "at": [13.85, -89.63],
+      "say": {
+        "p": [
+          "Finca Kilimanjaro, Santa Ana",
+          "A narrow, one-storey farmhouse with pale rendered walls, red tile roof, timber door and paired windows fronts a steep volcanic slope; waist-high coffee bushes grow under tall fruit shade trees, with cypress and copalchí windbreaks, dark earth and a dirt approach.",
+          "C",
+          [42, 43]
+        ],
+        "w": [
+          "",
+          "One first-place grower stands with her sample; 25 international jurors, women and men, cup and score; 31 coffees win overall. The grower wears jeans, cotton T-shirt, tied-back hair and flat shoes.",
+          "C",
+          [44, 45]
+        ],
+        "t": [
+          "Cup of Excellence auction prize",
+          "An 18-bag green-Arabica lot, 2,700 pounds, packed in coarse brown jute sacks with tied necks, each roughly person-waist high; small white ceramic cupping cups and spoons hold the tasting samples.",
+          "C",
+          [44, 45]
+        ],
+        "x": [0, "2003, El Salvador inaugural Cup of Excellence.", [45, 46]]
+      }
+    },
+    "9": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "concrete",
+        "c": "#6b5138",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "pot", "r": "grower"}, {"g": "rake"}, {"g": "hoe", "h": "blade"}],
+      "th": ["scale", "hoe", "sack"],
+      "sky": "day",
+      "snd": ["machine", "leaves", "birds"],
+      "nm": "Finca Tanzania, Santa Ana",
+      "wd": "roya del café",
+      "at": [13.85, -89.63],
+      "say": {
+        "p": [
+          "Finca Tanzania, Santa Ana",
+          "A narrow, one-storey open-sided mill shed has a pitched corrugated-metal roof on posts and low concrete walls, without doors or windows.",
+          "C",
+          [47, 42]
+        ],
+        "t": [
+          "Coffee leaf rust (Hemileia vastatrix)",
+          "Flat leaves bear pale-yellow upper spots and millimetre-scale dusty orange patches beneath; wind carries spores. It attacks leaves, not stems or cherries; leaves blacken and fall.",
+          "B",
+          [48, 49]
+        ],
+        "x": [0, "2013/14 crop year.", [50, 6]]
+      }
+    },
+    "10": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "branch", "w": 1, "r": "grower"}, {"g": "rake", "w": 1, "r": "operator"}],
+      "pw": {"g": "dress", "c": "#4b6fa0", "n": "M", "s": "s", "h": "bonnet", "e": "#b59cc4"},
+      "sex": "w",
+      "th": ["branch", "pot", "hoe", "sack"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "machine", "birds"],
+      "nm": "Tamanique coffee fields, La Libertad",
+      "at": [13.597, -89.418],
+      "say": {
+        "p": [
+          "Tamanique coffee fields, La Libertad",
+          "Front a one-storey rural adobe house, roughly 5 × 6 m, with ochre earthen walls, dark timber door, few windows, tiled or corrugated-metal roof; coffee bushes flank it on packed earth.",
+          "C",
+          [51, 52]
+        ],
+        "w": [
+          "",
+          "One woman grower inspects a leaf at the row edge. She wears a faded blue cotton work shirt, dark trousers, lilac cap, tied-back hair and rubber-soled shoes; she holds the leaf and a hand basket.",
+          "C",
+          [51, 53]
+        ],
+        "t": [
+          "Hemileia vastatrix",
+          "Small pale-yellow upper-leaf flecks; orange-yellow to red-orange powdery patches below, widening and browning at center; leaves fall, leaving bare twigs and fewer, smaller cherries.",
+          "C",
+          [54, 55]
+        ],
+        "x": [0, "2013/14 crop, El Salvador.", [54, 55]]
+      }
+    }
+  },
+  "f": [
+    [1701, 1760, "flag-of-spain-17011760", "Spanish royal flag over the Mayor’s Office of San Salvador", 1],
+    [1855, 1865, "flag-of-el-salvador-1839-1865", "Salvadoran national flag", 0],
+    [1865, 1865, "flag-of-el-salvador-april-1865", "April 1865 flag", 0],
+    [1865, 1869, "flag-of-el-salvador-june-1865", "June 1865 flag", 0],
+    [1869, 1873, "flag-of-el-salvador-1869-1873", "Salvadoran national flag", 0],
+    [1873, 1875, "flag-of-el-salvador-1873-1875", "Salvadoran national flag", 0],
+    [1912, 9999, "flag-of-el-salvador", "National and state flag", 1],
+    [1912, 9999, "civil-ensign-of-el-salvador", "Civil ensign with motto", 4],
+    [1912, 9999, "civil-flag-of-el-salvador", "Civil flag", 1],
+    [1922, 9999, "flag-of-el-salvador", "National flag of El Salvador", 0],
+    [2000, 9999, "flag-of-el-salvador", "National flag of El Salvador", 0]
+  ]
+}

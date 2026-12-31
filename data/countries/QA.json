@@ -1,0 +1,613 @@
+{
+  "iso": "QA",
+  "name": "Qatar",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "no",
+  "culture": "Qatari coffee culture centers on gahwa, a lightly roasted, cardamom-spiced Arabica poured from a dallah into tiny handleless finjan cups and served with dates as the core gesture of hospitality in the majlis. Qatar joined the 2015 UNESCO inscription of Arabic coffee as intangible cultural heritage. The word 'coffee' itself derives from Arabic gahwa. Since the 2010s a specialty third-wave scene has grown in Msheireb, The Pearl and Lusail, coexisting with the traditional karak tea of everyday kaftheeriyas.",
+  "cultureSrc": "https://www.cafeography.com/qatar",
+  "growing": "Qatar does not commercially grow coffee; its arid climate and saline groundwater make cultivation unviable, so supply is almost entirely imports. In 2024 it imported 1,917 tonnes of green beans (worth US$10.7m, nearly half from Ethiopia) plus 1,775 tonnes of roasted coffee, per UN Comtrade data via the World Bank.",
+  "growingSrc": "https://www.cafeography.com/qatar",
+  "capital": "Doha",
+  "lang": "ar-SA",
+  "top": 75,
+  "recipes": [
+    {
+      "id": "recipe:qa-69bc2278",
+      "n": "Cold brew on tap",
+      "ing": "Espresso, cold brew, water.",
+      "how": "Cold brew is kept on tap and poured over ice for a slow-brewed iced coffee.",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "id": "recipe:qa-3d176873",
+      "n": "Flat White karak",
+      "ing": "Cardamom and saffron-spiced milk tea base.",
+      "how": "Served as part of Flat White’s local menu alongside espresso and filter coffee.",
+      "src": "https://standartmag.com/blogs/library/from-qatar-to-the-world-a-decade-of-flat-white"
+    },
+    {
+      "id": "recipe:qa-ef213e18",
+      "n": "Iced Spanish latte",
+      "ing": "Rotated guest single-origin espresso, water, ice.",
+      "how": "Baristas pull espresso and serve it as iced specialty drinks at a Pearl waterfront café.",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "id": "recipe:qa-976dbd0f",
+      "n": "Karak",
+      "ing": "Tea leaves, canned milk, sugar, cardamom, sometimes saffron.",
+      "how": "Boil into a sweet, strong milky tea and serve hot from kaftheeriya stalls.",
+      "src": "https://www.cafeography.com/qatar"
+    },
+    {
+      "id": "recipe:qa-a05f4e0a",
+      "n": "Local specialty espresso",
+      "ing": "Light-roast or signature espresso beans, water.",
+      "how": "Roasted locally for espresso; served as hand-brewed or machine espresso in Msheireb.",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "id": "recipe:qa-28876da3",
+      "n": "Qahwa Qatariya (Qatari cardamom & saffron coffee)",
+      "ing": "750ml water; 3 tbsp lightly roasted Arabica, coarsely ground; 8–10 green cardamom pods crushed; 10–15 saffron threads bloomed in 1 tbsp warm water; optional 1 tsp rose water; served with dates",
+      "how": "Bloom saffron 5 min. Simmer water in a dallah, add coffee and cardamom, keep at a bare simmer 10–15 min (never a hard boil). Add saffron, simmer 3–5 min, rest 2 min, strain into the serving dallah, stir in rose water off heat. Pour a third into finjan with dates.",
+      "src": "https://world.food/recipes/qatar/qahwa-qatariya"
+    },
+    {
+      "id": "recipe:qa-f1104d5c",
+      "n": "Traditional Arabic (gahwa) coffee",
+      "ing": "3 cups water; 3 tbsp coarsely ground Arabic coffee; 1 tbsp cardamom (or to taste); optional 5–6 cloves; pinch saffron; optional 1 tsp rose water",
+      "how": "Boil water in a dallah, add coffee and ground cardamom, boil 10–12 min. Add crushed cardamom/cloves, boil 5 min. Let grounds settle a minute, strain into a pre-heated thermos with rose water and saffron, seep 5–10 min. Serve unsweetened with dates.",
+      "src": "https://www.qatarfriendshipfund.org/en/media/news/22"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Dallah (mizal dallah)",
+      "use": "Long-spouted pot the brewed coffee is poured and served from",
+      "src": "https://www.moc.gov.qa/en/inventory/arabic-coffee/",
+      "std": "Dallah",
+      "m": "dallah"
+    },
+    {
+      "n": "Fannajeen (finjan cups)",
+      "use": "Small handleless cups the coffee is served in, filled a third",
+      "src": "https://www.moc.gov.qa/en/inventory/arabic-coffee/",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Al-Mahmas (roasting pan/spoon)",
+      "use": "Roasting raw coffee beans over a flame",
+      "src": "https://www.moc.gov.qa/en/inventory/arabic-coffee/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "mihmas"
+    },
+    {
+      "n": "Al-Hawan (mortar and pestle)",
+      "use": "Grinding roasted beans and cardamom",
+      "src": "https://www.moc.gov.qa/en/inventory/arabic-coffee/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "hawan"
+    },
+    {
+      "n": "Al-Bayz / Al-Leef (strainer)",
+      "use": "Palm-woven sieve fitted in the dallah spout to strain grounds",
+      "src": "https://www.moc.gov.qa/en/inventory/arabic-coffee/",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "palmfilter"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:qa-savant_cafe-doha",
+      "n": "Savant Café",
+      "city": "Doha",
+      "kind": "Gallery-style café",
+      "t": "museum",
+      "why": "Locally owned, gallery-style café on historic 'electricity street' serving both modern and dallah gahwa",
+      "order": "Spanish latte plus Arabic coffee served from a dallah",
+      "addr": "Al Kahraba Street, Msheireb Downtown",
+      "x": 1.891,
+      "y": -0.447,
+      "lat": 25.28682,
+      "lon": 51.52473,
+      "prec": "venue",
+      "hours": "Early morning to late evening (check Instagram)",
+      "web": "https://savant.qa",
+      "reach": "Msheireb metro station (Red/Gold/Green interchange), then a short walk on Al Kahraba Street",
+      "rail": "Sahat Al-Masjid (90 m)",
+      "said": "Locally owned gallery café balancing specialty espresso with Arabic coffee from a dallah, praised for breakfast.",
+      "saidSrc": "https://qatarunseen.com/places/savant-cafe-msheireb/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=25.286816%2C51.524726",
+      "src": "https://qatarunseen.com/places/savant-cafe-msheireb/"
+    },
+    {
+      "id": "venue:qa-arabica_msheireb-doha",
+      "n": "% Arabica Msheireb",
+      "city": "Doha",
+      "kind": "Specialty chain café",
+      "t": "cafe",
+      "why": "First outpost of the Kyoto-born specialty chain in Msheireb's regenerated heritage quarter",
+      "order": "Espresso or pour-over; espresso soft serve",
+      "addr": "Msheireb Downtown Doha",
+      "x": 1.896,
+      "y": -0.472,
+      "lat": 25.28282,
+      "lon": 51.52558,
+      "prec": "address",
+      "hours": "Daily 7am–2am (Time Out 2024)",
+      "reach": "Msheireb Downtown, near Barahat Msheireb",
+      "rail": "Msheireb (0 m)",
+      "said": "The Kyoto-born chain keeps design minimal so the high-quality coffee does the talking.",
+      "saidSrc": "https://www.timeoutdoha.com/food-drink/top-coffee-shops-in-doha",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=25.282817%2C51.525577",
+      "src": "https://www.timeoutdoha.com/food-drink/top-coffee-shops-in-doha"
+    },
+    {
+      "id": "venue:qa-cafe_875-doha",
+      "n": "Café 875",
+      "city": "Doha",
+      "kind": "Heritage majlis café in a museum",
+      "t": "museum",
+      "why": "Café inside the National Museum of Qatar offering a genuine majlis seating experience with coffee",
+      "order": "Gahwa served with traditional majlis low cushion seating",
+      "addr": "Museum Park Street, National Museum of Qatar",
+      "x": 2.018,
+      "y": -0.75,
+      "lat": 25.23747,
+      "lon": 51.54735,
+      "prec": "address",
+      "reach": "Inside the National Museum of Qatar on Museum Park Street",
+      "said": "Rooted in Qatari practice, it lets guests experience traditional low-lying majlis cushion seating.",
+      "saidSrc": "https://www.iloveqatar.net/dining/reviews/top-5-traditional-cafes-in-qatar",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=25.237475%2C51.547353",
+      "src": "https://www.iloveqatar.net/dining/reviews/top-5-traditional-cafes-in-qatar"
+    },
+    {
+      "id": "venue:qa-athr_cafe-doha",
+      "n": "Athr Café",
+      "city": "Doha",
+      "kind": "Heritage courtyard café",
+      "t": "heritage",
+      "why": "Quiet private courtyard inside historic Souq Waqif, one of the souq's hidden spots for proper gahwa",
+      "order": "Traditional gahwa with balaleet, plus Arabic coffee tiramisu",
+      "addr": "Perfume lanes, Souq Waqif",
+      "x": 1.799,
+      "y": -0.3,
+      "lat": 25.31088,
+      "lon": 51.50818,
+      "prec": "city",
+      "hours": "Mornings; may close for a midday break (check Instagram)",
+      "web": "https://www.instagram.com/athr.cafe",
+      "reach": "Souq Waqif station on the Gold Line is closest; walk into the perfume lanes and search 'Athr Cafe Souq Waqif'",
+      "said": "A secret courtyard with a fountain and heritage décor, serving properly traditional Qatari coffee amid the market bustle.",
+      "saidSrc": "https://qatarunseen.com/places/athr-cafe-souq-waqif/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Athr%20Caf%C3%A9%2C%20Perfume%20lanes%2C%20Souq%20Waqif%2C%20Qatar",
+      "src": "https://qatarunseen.com/places/athr-cafe-souq-waqif/"
+    },
+    {
+      "id": "venue:qa-embrace_doha_cultural_house-al_wakrah",
+      "n": "Embrace Doha Cultural House",
+      "city": "Al Wakrah",
+      "kind": "Traditional coffee ceremony venue",
+      "t": "heritage",
+      "why": "Cultural house in Al Wakrah hosting hands-on traditional Qatari coffee ceremonies in a nomadic majlis",
+      "order": "Traditional majlis gahwa ceremony with spice tasting",
+      "addr": "157 Al Wakrah Souq, Al Wakrah",
+      "x": 2.319,
+      "y": -1.246,
+      "lat": 25.15666,
+      "lon": 51.60132,
+      "prec": "city",
+      "hours": "Monthly scheduled events (check embracedoha.com)",
+      "web": "https://embracedoha.com",
+      "reach": "About 20 minutes south of Doha, in the laneways of Souq Al Wakrah",
+      "said": "A one-hour ceremony teaching the history, trade routes and majlis etiquette of Qatari coffee in a traditional setting.",
+      "saidSrc": "https://stopover.qa/activities/11468/747203/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Embrace%20Doha%20Cultural%20House%2C%20157%20Al%20Wakrah%20Souq%2C%20Al%20Wakrah%2C%20Qatar",
+      "src": "https://stopover.qa/activities/11468/747203/"
+    },
+    {
+      "id": "venue:qa-karak_mahil-doha",
+      "n": "Karak Mahil",
+      "city": "Doha",
+      "kind": "Karak café with skyline view",
+      "t": "cafe",
+      "why": "Everyday karak counter inside MIA Park with a direct West Bay skyline panorama",
+      "order": "Karak (spiced cardamom milk tea) with the West Bay skyline view",
+      "addr": "MIA Park, Doha Corniche",
+      "x": 1.799,
+      "y": -0.3,
+      "lat": 25.31088,
+      "lon": 51.50818,
+      "prec": "city",
+      "hours": "Daily 8am–1am (Time Out 2024)",
+      "reach": "MIA Park beside the Museum of Islamic Art on the Corniche",
+      "said": "An unbeatable spot in MIA Park for karak with a full view of the West Bay skyline.",
+      "saidSrc": "https://www.timeoutdoha.com/food-drink/top-coffee-shops-in-doha",
+      "caution": "A tea counter more than a coffee place",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Karak%20Mahil%2C%20MIA%20Park%2C%20Doha%20Corniche%2C%20Qatar",
+      "src": "https://www.timeoutdoha.com/food-drink/top-coffee-shops-in-doha"
+    },
+    {
+      "id": "venue:qa-koob_specialty_coffee_roastery-ar_rayyan",
+      "n": "KOOB Specialty Coffee & Roastery",
+      "city": "Ar Rayyan",
+      "kind": "Specialty roastery-café",
+      "t": "roastery",
+      "why": "In-house roastery in Ar Rayyan outside the capital, brewing single-origin and unusual lattes",
+      "order": "Flat white with a single-origin Ethiopian pour-over",
+      "addr": "Furousiya Street, Ar Rayyan",
+      "x": 1.464,
+      "y": -0.376,
+      "lat": 25.29854,
+      "lon": 51.44784,
+      "prec": "street",
+      "hours": "Open 24 hours (listed)",
+      "web": "https://instagram.com/koob.qa",
+      "rail": "Al Shaqab (1110 m)",
+      "said": "A hidden gem for coffee nerds; the in-house roasted single-origin Ethiopian flat white was bright and fruity with no bitterness.",
+      "saidSrc": "https://wanderlog.com/place/details/10509774/koob-specialty-coffee--roastery",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=KOOB%20Specialty%20Coffee%20%26%20Roastery%2C%20Furousiya%20Street%2C%20Ar%20Rayyan%2C%20Qatar",
+      "src": "https://wanderlog.com/place/details/10509774/koob-specialty-coffee--roastery"
+    },
+    {
+      "id": "venue:qa-al_shurfa_arabic_lounge-doha",
+      "n": "Al Shurfa Arabic Lounge",
+      "city": "Doha",
+      "kind": "Arabic lounge with souq view",
+      "t": "cafe",
+      "why": "Arabic lounge in a Souq Waqif boutique hotel with a terrace view of the old market and Spiral Mosque",
+      "order": "Arabic coffee on the terrace overlooking Souq Waqif",
+      "addr": "Al Jomrok Boutique Hotel, Souq Waqif",
+      "x": 1.799,
+      "y": -0.3,
+      "lat": 25.31088,
+      "lon": 51.50818,
+      "prec": "city",
+      "hours": "Daily 12pm–11pm (Time Out 2024)",
+      "reach": "Inside Al Jomrok Boutique Hotel at Souq Waqif, terrace faces the souq and Spiral Mosque",
+      "said": "Coffee served with an amazing terrace view over Souq Waqif and out to the Spiral Mosque.",
+      "saidSrc": "https://www.timeoutdoha.com/food-drink/top-coffee-shops-in-doha",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Al%20Shurfa%20Arabic%20Lounge%2C%20Al%20Jomrok%20Boutique%20Hotel%2C%20Souq%20Waqif%2C%20Qatar",
+      "src": "https://www.timeoutdoha.com/food-drink/top-coffee-shops-in-doha"
+    },
+    {
+      "id": "venue:qa-flat_white_specialty_coffee_the_gate_mal-doha",
+      "n": "Flat White Specialty Coffee – The Gate Mall",
+      "city": "Doha",
+      "kind": "Specialty café (first SCA-certified in Qatar)",
+      "t": "cafe",
+      "why": "Qatar's first third-wave café and first SCA-certified shop, a scene pioneer since 2012",
+      "order": "Signature flat white or El Majhool date-cinnamon latte",
+      "addr": "Ground floor, The Gate Mall",
+      "x": 1.799,
+      "y": -0.3,
+      "lat": 25.31088,
+      "lon": 51.50818,
+      "prec": "city",
+      "hours": "Daily 6:30am–11pm (Fri split around prayer)",
+      "web": "http://www.flatwhite.qa/",
+      "reach": "The Gate Mall, West Bay",
+      "said": "Qatar's first SCA-certified café; the specialty flat white was smooth, flavorful and expertly prepared.",
+      "saidSrc": "https://wanderlog.com/place/details/1514504/flat-white-specialty-coffee",
+      "g": "C",
+      "since": 2012,
+      "map": "https://www.google.com/maps/search/?api=1&query=Flat%20White%20Specialty%20Coffee%20%E2%80%93%20The%20Gate%20Mall%2C%20Ground%20floor%2C%20The%20Gate%20Mall%2C%20Qatar",
+      "src": "https://wanderlog.com/place/details/1514504/flat-white-specialty-coffee"
+    },
+    {
+      "id": "venue:qa-nomad_coffee-doha",
+      "n": "NOMAD Coffee",
+      "city": "Doha",
+      "kind": "Independent specialty bar",
+      "t": "cafe",
+      "why": "Qatari-founded independent spot in a Souq Waqif underpass focusing on rare Yemeni Mokha beans",
+      "order": "Yemeni Mokha V60 or the cardamom-cinnamon NOMAD Signature",
+      "addr": "Underpass linking Souq Waqif and Msheireb Downtown",
+      "x": 1.799,
+      "y": -0.3,
+      "lat": 25.31088,
+      "lon": 51.50818,
+      "prec": "city",
+      "web": "https://instagram.com/nomad.qa",
+      "reach": "Underpass connecting Souq Waqif to Msheireb Downtown",
+      "said": "A tiny Qatari-founded bar most people walk past, spotlighting Yemeni beans from the port of Mokha.",
+      "saidSrc": "https://remembrew.com/cities/doha/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=NOMAD%20Coffee%2C%20Underpass%20linking%20Souq%20Waqif%20and%20Msheireb%20Downtown%2C%20Qatar",
+      "src": "https://remembrew.com/cities/doha/"
+    }
+  ],
+  "towns": [
+    ["Doha", 1.926, -0.456, 344939],
+    ["Ar Rayyān", 1.334, -0.417, 272465],
+    ["Al Wakrah", 2.33, -1.155, 26436],
+    ["Industrial Area", 1.926, -0.456, 0],
+    ["Msheireb", 1.926, -0.456, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 2621.0],
+      ["2015", 3320.0],
+      ["2016", 4502.0],
+      ["2017", 5690.0],
+      ["2018", 5829.0],
+      ["2019", 4951.0],
+      ["2020", 4571.0],
+      ["2021", 4734.0],
+      ["2022", 6538.0],
+      ["2023", 6281.0]
+    ],
+    "per_capita_consumption": [["2019", 1.75], ["2020", 1.7], ["2021", 1.81], ["2022", 2.45]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Accept first cup",
+      "d": "Refusing an offered cup can read as impolite or signal a serious request, so accept at least the first small serving.",
+      "src": "https://www.qatartourism.com/en/news-and-media/press-releases/qntc-reveals-10-surprising-facts-about-arabic-coffee"
+    },
+    {
+      "n": "Dates with coffee",
+      "d": "Sweet dates are the standard accompaniment, balancing unsweetened gahwa and completing the hospitality gesture.",
+      "src": "https://www.qna.org.qa/en/News-Area/News/2022-11/12/0039-qatar-2022-arabic-coffee-highlights-qatari-generosity"
+    },
+    {
+      "n": "Right-hand service",
+      "d": "Receive and sip the finjaan with the right hand; the right-hand rule is a default in Qatari coffee service.",
+      "src": "https://33travels.com/useful-arabic-phrases-for-tourists-in-qatar/"
+    },
+    {
+      "n": "Senior-first pour",
+      "d": "The host holds the dallah in the left hand and offers cups with the right, serving elders or senior guests first.",
+      "src": "https://marhaba.qa/inside-the-majlis/"
+    },
+    {
+      "n": "Shake to decline",
+      "d": "A gently shaken or tilted empty cup means “no more”; leaving it untouched invites repeated refills.",
+      "src": "https://www.qna.org.qa/en/News-Area/News/2022-11/12/0039-qatar-2022-arabic-coffee-highlights-qatari-generosity"
+    },
+    {
+      "n": "Small partial fill",
+      "d": "Cups are kept small and only partly filled; overfilling can be read as inhospitable or a hint that the guest should leave.",
+      "src": "https://www.qatartourism.com/en/news-and-media/press-releases/qntc-reveals-10-surprising-facts-about-arabic-coffee"
+    }
+  ],
+  "words": [
+    {
+      "n": "Abi wahid karak",
+      "d": "“I want one karak, please.”",
+      "use": "Order the local spiced milk tea at stalls.",
+      "src": "https://33travels.com/useful-arabic-phrases-for-tourists-in-qatar/"
+    },
+    {
+      "n": "Al-hisaab",
+      "d": "“The bill, please.”",
+      "use": "Ask to pay at sit-down coffee shops.",
+      "src": "https://33travels.com/useful-arabic-phrases-for-tourists-in-qatar/"
+    },
+    {
+      "n": "Bidoon sukkar",
+      "d": "“Without sugar.”",
+      "use": "Order karak or other drinks less sweet.",
+      "src": "https://33travels.com/useful-arabic-phrases-for-tourists-in-qatar/"
+    },
+    {
+      "n": "Dallah",
+      "d": "Traditional long-spouted coffee pot.",
+      "use": "Recognise the vessel used for pouring Arabic coffee.",
+      "src": "https://www.qna.org.qa/en/News-Area/News/2022-11/12/0039-qatar-2022-arabic-coffee-highlights-qatari-generosity"
+    },
+    {
+      "n": "Finjan",
+      "d": "Small handleless coffee cup.",
+      "use": "Ask for a finjan when ordering small-cup coffee.",
+      "src": "https://www.qatartourism.com/en/news-and-media/press-releases/qntc-reveals-10-surprising-facts-about-arabic-coffee"
+    },
+    {
+      "n": "Gahwa",
+      "d": "Gulf-dialect word for coffee, pronounced with a hard g.",
+      "use": "Use for coffee in homes, cafés and souqs.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    },
+    {
+      "n": "Kafaak",
+      "d": "“Enough; you are generous.”",
+      "use": "Politely decline another cup.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    },
+    {
+      "n": "Shukran, bas la",
+      "d": "“Thank you, but no.”",
+      "use": "Decline another coffee or food offering softly.",
+      "src": "https://33travels.com/useful-arabic-phrases-for-tourists-in-qatar/"
+    },
+    {
+      "n": "Tafaddal",
+      "d": "“Here you go” or “after you.”",
+      "use": "Acknowledge a cup being offered or handed to you.",
+      "src": "https://33travels.com/useful-arabic-phrases-for-tourists-in-qatar/"
+    },
+    {
+      "n": "Tigahwah",
+      "d": "“Would you like coffee?” as a hospitality offer.",
+      "use": "Respond to the host’s coffee question.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Coffee, Tea & Chocolate Festival",
+      "d": "Tenth edition at Al Bidda Park with 35–40 coffee, tea and chocolate kiosks plus restaurants.",
+      "when": "December 2025",
+      "m": 12,
+      "city": "Doha",
+      "x": 1.926,
+      "y": -0.456,
+      "src": "https://www.qatarliving.com/en/event/coffee-tea-chocolate-festival-2025"
+    },
+    {
+      "n": "Qatar World Coffee Expo",
+      "d": "Trade show at QNCC with Roaster Village and national barista, latte art and cup-tasters championships.",
+      "when": "January 2025",
+      "m": 1,
+      "city": "Doha",
+      "x": 1.926,
+      "y": -0.456,
+      "src": "https://qatarworldcoffee.org/"
+    },
+    {
+      "n": "Qatari AeroPress Championship",
+      "d": "Official national AeroPress competition; competitor registration is 300 Qatari riyals.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Doha",
+      "x": 1.926,
+      "y": -0.456,
+      "src": "https://worldaeropresschampionship.com/pages/2026-national-championships"
+    },
+    {
+      "n": "Tegahwa Coffee & Chocolate Exhibition",
+      "d": "Third edition at Galleria Al Hazm, with specialty roasters, coffee tastings, equipment and chocolate.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Doha",
+      "x": 1.926,
+      "y": -0.456,
+      "src": "https://www.qatarliving.com/en/article/tegahwa-coffee-chocolate-exhibition-al-hazm-visitor-guide"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Arabic Coffee Light Roast, 5 kg from Doha Roasted Bean Wholesale",
+      "p": "QR320",
+      "y": 2026,
+      "city": "Doha",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "n": "Chemex pour-over at Flat White",
+      "p": "QR26",
+      "y": 2018,
+      "city": "Doha",
+      "src": "https://www.cafeography.com/qatar"
+    },
+    {
+      "n": "Karak at kaftheeriya stalls",
+      "p": "QR1",
+      "y": 2022,
+      "city": "Doha",
+      "src": "https://www.cafeography.com/qatar"
+    },
+    {
+      "n": "Rwanda Nyamasheke Honey, 250 g from Corniche Craft Roasters",
+      "p": "QR90",
+      "y": 2026,
+      "city": "Doha",
+      "src": "https://qa.coffee/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Al Bidda Roasters",
+      "city": "Industrial Area, Doha",
+      "d": "Buy direct-source specialty espresso from Ethiopia, Yemen and Colombia.",
+      "web": "https://qa.coffee/business/al-bidda-roasters",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "n": "Corniche Craft Roasters",
+      "city": "Doha",
+      "d": "Buy Rwanda Nyamasheke Honey or Corniche Signature Espresso.",
+      "web": "https://qa.coffee/",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "n": "Dallah & Bean Specialty Coffee",
+      "city": "Msheireb, Doha",
+      "d": "Buy single-origin espresso and traditional Qatari gahwa pairings.",
+      "web": "https://qa.coffee/business/dallah-bean",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "n": "Desert Rose Roasting Co.",
+      "city": "Doha",
+      "d": "Buy Brazil Cerrado Dark roast.",
+      "web": "https://qa.coffee/",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "n": "Doha Roasted Bean Wholesale",
+      "city": "Doha",
+      "d": "Buy 5 kg Arabic Coffee Light Roast for traditional home gahwa.",
+      "web": "https://qa.coffee/",
+      "src": "https://qa.coffee/"
+    },
+    {
+      "n": "Flat White / Honoroast",
+      "city": "Doha",
+      "d": "Buy micro-roasted espresso and filter beans behind Qatar’s specialty café pioneer.",
+      "web": "https://honoroast.qa",
+      "src": "https://standartmag.com/blogs/library/from-qatar-to-the-world-a-decade-of-flat-white"
+    }
+  ],
+  "history": [
+    {
+      "n": "Ethiopian origin and Yemen transfer",
+      "y": "15th century",
+      "s": 1400,
+      "d": "Qatari account traces coffee discovery to Ethiopia’s Kaffa region, with cultivation later moving to Yemen.",
+      "src": "https://www.qna.org.qa/en/News-Area/News/2022-11/12/0039-qatar-2022-arabic-coffee-highlights-qatari-generosity"
+    },
+    {
+      "n": "Flat White opens",
+      "y": "2012",
+      "s": 2012,
+      "d": "Flat White opened in Doha as an early specialty “hipster” café, helping launch Doha’s modern coffee scene.",
+      "src": "https://standartmag.com/blogs/library/from-qatar-to-the-world-a-decade-of-flat-white"
+    },
+    {
+      "n": "UNESCO intangible heritage listing",
+      "y": "2015",
+      "s": 2015,
+      "d": "Arabic coffee was inscribed with the majlis on UNESCO’s Representative List of Intangible Cultural Heritage.",
+      "src": "https://www.qna.org.qa/en/News-Area/News/2022-11/12/0039-qatar-2022-arabic-coffee-highlights-qatari-generosity"
+    },
+    {
+      "n": "Honoroast micro-roastery opens",
+      "y": "2019",
+      "s": 2019,
+      "d": "Flat White opened Honoroast, a micro-roastery supplying its cafés and building direct farm relationships.",
+      "src": "https://standartmag.com/blogs/library/from-qatar-to-the-world-a-decade-of-flat-white"
+    },
+    {
+      "n": "National coffee import volume",
+      "y": "2024",
+      "s": 2024,
+      "d": "Qatar imported 1,917 tonnes of green coffee and 1,775 tonnes of roasted coffee, showing its dual traditional and specialty market.",
+      "src": "https://www.cafeography.com/qatar"
+    },
+    {
+      "n": "Qatar World Coffee Expo",
+      "y": "2025",
+      "s": 2025,
+      "d": "Qatar World Coffee Expo ran at QNCC with national barista, latte art and cup-tasters championships.",
+      "src": "https://qatarworldcoffee.org/"
+    }
+  ],
+  "ritual": {"k": "dallah", "recipe": "recipe:qa-28876da3"}
+}

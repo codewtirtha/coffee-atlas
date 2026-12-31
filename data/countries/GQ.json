@@ -1,0 +1,718 @@
+{
+  "iso": "GQ",
+  "name": "Equatorial Guinea",
+  "region": "Africa",
+  "sub": "Middle Africa",
+  "grows": "yes",
+  "culture": "Coffee was a colonial pillar of the Spanish economy alongside cocoa and timber, with plantations worked by contract labourers from Nigeria, Liberia and Cameroon. After 1968 independence production collapsed under the Macías Nguema regime, leaving smallholder robusta among Fang farmers in Río Muni. Urban coffee culture blends Spanish habits—café con leche, cortado—with local strong, sweet robusta. Coffee is a social, hospitable drink, often shared and heavily sugared.",
+  "cultureSrc": "https://beanesis.com/origins/equatorial-guinea/",
+  "growing": "FAOSTAT records 4,034 t of green coffee in 2024 (FAO estimate) from 10,981 ha, ~100% robusta; Río Muni mainland accounts for about 80% of the crop, with the rest on Bioko.",
+  "growingSrc": "https://beanesis.com/origins/equatorial-guinea/",
+  "capital": "Ciudad de la Paz",
+  "lang": "es-ES",
+  "top": 1399,
+  "beans": [
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Río Muni",
+      "note": "Dominant species; smallholder and old plantations along Río Muni roads (Niefang, Ebebiyin, Evinayong, Mongomo)",
+      "src": "https://hdl.handle.net/10637/6164",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Río Muni",
+      "note": "Historically planted alongside robusta on the mainland",
+      "src": "https://hdl.handle.net/10637/6164",
+      "shape": "liberica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "where": "Equatorial Guinea",
+      "note": "Listed among main varieties for this rare origin.",
+      "src": "https://im-co.com/equatorial_guinea",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Equatorial Guinea",
+      "note": "Listed among main varieties for this rare origin.",
+      "src": "https://im-co.com/equatorial_guinea",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:afanngi-equatorial-guinea",
+      "n": "Afanngi",
+      "area": "Continental Río Muni",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html",
+      "rough": 1
+    },
+    {
+      "id": "region:anizok-equatorial-guinea",
+      "n": "Añizok",
+      "area": "Continental Río Muni",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html",
+      "rough": 1
+    },
+    {
+      "id": "region:bata-hinterland-equatorial-guinea",
+      "n": "Bata hinterland",
+      "x": -2.439,
+      "y": 0.978,
+      "area": "Bata and northern Río Muni forest zone",
+      "alt": "300–700 m",
+      "lo": 300,
+      "hi": 700,
+      "harvest": "October–December and June–August",
+      "months": [6, 7, 8, 10, 11, 12],
+      "proc": "Wet-processed and sun-dried at Bata facility",
+      "vars": "Robusta",
+      "cup": "Bitter, mild acidity, slight tobacco; strong espresso style",
+      "near": "Bata",
+      "lat": 1.86391,
+      "lon": 9.76582,
+      "visit": "Visit via Bata, the mainland transport hub; export route uses Douala, Cameroon.",
+      "src": "https://exportready.africa/african-exporter-directories/top-fresh-produce-exporters-equatorial-guinea/"
+    },
+    {
+      "id": "region:bioko-island-equatorial-guinea",
+      "n": "Bioko Island",
+      "area": "Bioko Island",
+      "alt": "300–700 m",
+      "lo": 300,
+      "hi": 700,
+      "harvest": "October–December and June–August",
+      "months": [6, 7, 8, 10, 11, 12],
+      "proc": "Almost entirely natural; some washed",
+      "vars": "Catimor, Bourbon",
+      "cup": "Sweet, warm; caramel, milk chocolate, nuts, cane sugar, light citrus",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "visit": "No established farm-visit route stated; coffee is a rare origin in tasting sets.",
+      "src": "https://im-co.com/equatorial_guinea",
+      "rough": 1
+    },
+    {
+      "id": "region:ebibeying-equatorial-guinea",
+      "n": "Ebibeying",
+      "x": 4.188,
+      "y": 2.2,
+      "area": "Continental coffee-priority zone",
+      "vars": "Local varieties",
+      "near": "Ebebiyin",
+      "lat": 2.15218,
+      "lon": 11.33013,
+      "src": "https://embassyofequatorialguinea.guineainfomarket.com/wp-content/uploads/2015/07/Equatorial-Guinea-Investment-Guide-2015.pdf"
+    },
+    {
+      "id": "region:ekowong-equatorial-guinea",
+      "n": "Ekowong",
+      "area": "Continental Río Muni",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html",
+      "rough": 1
+    },
+    {
+      "id": "region:lucas-obama-menang-equatorial-guinea",
+      "n": "Lucas Obama / Menang",
+      "area": "Continental Río Muni",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html",
+      "rough": 1
+    },
+    {
+      "id": "region:mikomeseng-equatorial-guinea",
+      "n": "Mikomeseng",
+      "x": 1.151,
+      "y": 2.131,
+      "area": "Northern Río Muni",
+      "harvest": "October–December and June–August",
+      "months": [6, 7, 8, 10, 11, 12],
+      "vars": "Robusta",
+      "cup": "Bitter, mild acidity, slight tobacco",
+      "near": "Mikomeseng",
+      "lat": 2.13609,
+      "lon": 10.61322,
+      "visit": "Reachable from Bata port, the nearby export route for green coffee.",
+      "src": "https://www.omwani.com/post/equatorial-guinea-coffee-production-guide"
+    },
+    {
+      "id": "region:mongomo-equatorial-guinea",
+      "n": "Mongomo",
+      "x": 4.118,
+      "y": -0.024,
+      "area": "Continental Río Muni",
+      "near": "Mongomo",
+      "lat": 1.62742,
+      "lon": 11.31346,
+      "visit": "Mongomo also hosts a hospitality and cuisine school.",
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html"
+    },
+    {
+      "id": "region:mvuba-equatorial-guinea",
+      "n": "Mvuba",
+      "area": "Continental Río Muni",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "visit": "Historic seedling site; no visitor facilities stated.",
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html",
+      "rough": 1
+    },
+    {
+      "id": "region:niefang-equatorial-guinea",
+      "n": "Niefang",
+      "area": "Continental coffee-priority zone",
+      "vars": "Local varieties",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "visit": "Government investment zone; no visitor facilities stated.",
+      "src": "https://embassyofequatorialguinea.guineainfomarket.com/wp-content/uploads/2015/07/Equatorial-Guinea-Investment-Guide-2015.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:nkue-equatorial-guinea",
+      "n": "Nkué",
+      "area": "Continental Río Muni",
+      "near": "Ciudad de la Paz",
+      "lat": 1.5925,
+      "lon": 10.82361,
+      "visit": "Historic introduction point; no visitor facilities stated.",
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html",
+      "rough": 1
+    },
+    {
+      "id": "region:nsok-nsomo-equatorial-guinea",
+      "n": "Nsok Nsomo",
+      "x": 3.918,
+      "y": -2.134,
+      "area": "Continental coffee-priority zone",
+      "vars": "Local varieties",
+      "near": "Nsok",
+      "lat": 1.12985,
+      "lon": 11.26603,
+      "src": "https://embassyofequatorialguinea.guineainfomarket.com/wp-content/uploads/2015/07/Equatorial-Guinea-Investment-Guide-2015.pdf"
+    },
+    {
+      "id": "region:wele-nzas-equatorial-guinea",
+      "n": "Wele-Nzas",
+      "x": 2.523,
+      "y": -1.426,
+      "area": "Wele-Nzas Province, interior forest zone",
+      "proc": "Forest-origin, organic-by-default",
+      "vars": "Robusta",
+      "near": "Wele-Nzas (Aconibe)",
+      "lat": 1.29683,
+      "lon": 10.93691,
+      "visit": "Cooperative area; no visitor facilities stated.",
+      "src": "https://exportready.africa/african-exporter-directories/top-fresh-produce-exporters-equatorial-guinea/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:gq-44721cf1",
+      "n": "Café con Leche",
+      "ing": "Strong coffee or espresso shot plus fresh, evaporated or condensed milk; sugar to taste",
+      "how": "Mix coffee with milk to a creamy balance; add more milk on request",
+      "src": "https://saigatours.com/details/africa/equatorial-guinea/food-and-drink"
+    },
+    {
+      "id": "recipe:gq-59b8f9a3",
+      "n": "Strong coffee with condensed milk",
+      "ing": "Strong locally grown coffee and condensed milk.",
+      "how": "Brew a bold cup and sweeten it with condensed milk, as in the urban breakfast habit.",
+      "src": "https://eathealthy365.com/the-cultural-meaning-of-breakfast-in-equatorial-guinea"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Moka pot",
+      "use": "Stovetop coffee maker sold by a Malabo household shop (AJM Home, Paraíso)",
+      "src": "https://ajm-grupo-malabo.com/en/paraiso/cocina-y-menaje/cafeteras-italianas/",
+      "m": "moka"
+    },
+    {
+      "n": "Melitta paper filters",
+      "use": "Sold in Malabo for filtered coffee brewing.",
+      "src": "https://ajm-grupo-malabo.com/en/catalogo/cafe/",
+      "std": "Paper filter",
+      "m": "v60"
+    },
+    {
+      "n": "Espresso capsules",
+      "use": "Used in Malabo homes and businesses for quick espresso-style cups.",
+      "src": "https://ecua-market.com/en/marcas/lavazza",
+      "std": "Capsule machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Nescafé Dolce Gusto capsules",
+      "use": "Retail capsule option for cappuccino-style drinks.",
+      "src": "https://ajm-grupo-malabo.com/en/catalogo/cafe/",
+      "std": "Capsule machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Instant-coffee sachets",
+      "use": "Pre-measured 2-in-1 or 3-in-1 mixes for hot water.",
+      "src": "https://ajm-grupo-malabo.com/en/catalogo/cafe/",
+      "m": "sachet"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:gq-cafe_malabo-malabo",
+      "n": "Café Malabo",
+      "city": "Malabo",
+      "kind": "café, restaurant and live-music lounge",
+      "t": "cafe",
+      "why": "Stylish multi-use café, restaurant and concert space drawing locals and expats",
+      "order": "Cappuccino or café bombón",
+      "addr": "QQ4H+43V, Bird of Independence, Malabo",
+      "x": 0.189,
+      "y": -3.399,
+      "lat": 3.75539,
+      "lon": 8.77781,
+      "prec": "venue",
+      "web": "https://instagram.com/cafemalaboloungebar",
+      "reach": "Central Malabo, near the Independence monument",
+      "said": "A guest called it some of the best coffee and food in Malabo, still excellent in Feb 2025.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-malabo-malabo-gKPQQMRDTom",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=3.755393%2C8.777812",
+      "src": "https://www.postcard.inc/places/cafe-malabo-malabo-gKPQQMRDTom"
+    },
+    {
+      "id": "venue:gq-cafe_malabo_sampaka-malabo",
+      "n": "Café Malabo Sampaka",
+      "city": "Malabo",
+      "kind": "resort-style café, bar and club",
+      "t": "cafe",
+      "why": "Resort venue with pools, gym and events near the historic Sampaka estate",
+      "order": "Coffee or a poolside cocktail",
+      "addr": "Zaragoza de Sampoca, Malabo",
+      "x": 0.123,
+      "y": -3.479,
+      "lat": 3.71946,
+      "lon": 8.74808,
+      "prec": "venue",
+      "web": "https://instagram.com/cafe_malabo_sampaka",
+      "reach": "Free street parking in the Sampoca district",
+      "said": "A visitor said Malabo deserved such a high-quality spot, praising the pools and elegant bar.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-malabo-sampaka-malabo-XrKvJnzrk7P",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=3.719458%2C8.748085",
+      "src": "https://www.postcard.inc/places/cafe-malabo-sampaka-malabo-XrKvJnzrk7P"
+    },
+    {
+      "id": "venue:gq-finca_sampaka-malabo",
+      "n": "Finca Sampaka",
+      "city": "Malabo",
+      "kind": "historic coffee & cocoa estate",
+      "t": "farm",
+      "why": "Historic 1906 cacao and coffee estate run by CAMASA, still producing coffee beans on site",
+      "order": "Estate-grown coffee beans and chocolate from the onsite shop",
+      "addr": "Km 7 Road to Luba, Malabo",
+      "x": 0.122,
+      "y": -3.488,
+      "lat": 3.71516,
+      "lon": 8.74756,
+      "prec": "venue",
+      "web": "https://www.fincasampaka.com/",
+      "reach": "Taxi or tour pickup along the road to Luba from Malabo",
+      "said": "Visitors toured the 120-year-old farm, sampling coffee and chocolate with a third-generation guide (Feb 2026).",
+      "saidSrc": "https://www.tripadvisor.com.sg/ShowUserReviews-g294438-d19896625-r1050295554-Finca_Sampaka-Malabo_Bioko_Island.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=3.715164%2C8.747562",
+      "src": "https://www.fincasampaka.com/en/contact"
+    },
+    {
+      "id": "venue:gq-guinea_bucks_cafe-bata",
+      "n": "Guinea Bucks Cafe",
+      "city": "Bata",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Playfully named Lebanese-run café in mainland Bata, the country's second city",
+      "order": "Coffee, cappuccino or a cake",
+      "addr": "Centro Comercial EGTC, Bata",
+      "x": -2.43,
+      "y": 0.997,
+      "lat": 1.86851,
+      "lon": 9.76801,
+      "prec": "venue",
+      "hours": "8 AM–10 PM daily",
+      "web": "http://www.egtc.com/",
+      "reach": "Fly to Bata from Malabo; inside the EGTC shopping centre",
+      "said": "A Bata city guide recommends it for a quick, decent coffee near the supermarket.",
+      "saidSrc": "https://www.saigatours.com/article/City-guide-to-Bata-Equatorial-Guinea",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.868509%2C9.768014",
+      "src": "https://www.petitfute.co.uk/v72618-bata/c1169-s-amuser-sortir/c182-bar-cafe/1592237-guineabucks.html"
+    },
+    {
+      "id": "venue:gq-mokka-bata",
+      "n": "MOKKA",
+      "city": "Bata",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Seafront Bata coffee shop on the seafront promenade (P.º Marítimo)",
+      "order": "Coffee and a crema volteada (caramel custard)",
+      "addr": "VQ98+8GW, P.º Marítimo de Bata",
+      "x": -2.437,
+      "y": 0.997,
+      "lat": 1.86836,
+      "lon": 9.76633,
+      "prec": "venue",
+      "hours": "7:00-21:00 (Sun 9:00-21:00)",
+      "reach": "On the Bata seafront promenade",
+      "said": "Reviewers note good food and a relaxing seaside atmosphere with friendly service.",
+      "saidSrc": "https://exa.ai/library/place/5tx37c2wp5g",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.868362%2C9.766328",
+      "src": "https://exa.ai/library/place/5tx37c2wp5g"
+    },
+    {
+      "id": "venue:gq-cafe_kristania_by_georgina-malabo",
+      "n": "Café Kristania By Georgina",
+      "city": "Malabo",
+      "kind": "café/bistrot",
+      "t": "cafe",
+      "why": "Quiet, classic central-Malabo café praised for high-quality coffee",
+      "order": "Coffee and fresh morning pastries",
+      "addr": "Calle Rey Bonkoro, Malabo",
+      "x": 0.181,
+      "y": -3.429,
+      "lat": 3.74188,
+      "lon": 8.77407,
+      "prec": "city",
+      "hours": "7:30 AM–10:00 PM daily",
+      "reach": "Street parking; central Malabo",
+      "said": "A traveller called it one of the best, cleanest coffee shops in the region, visiting 2–3 times a day (Jul 2023).",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g294438-d23754620-Reviews-Cafe_Kristania_By_Georgina-Malabo_Bioko_Island.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Kristania%20By%20Georgina%2C%20Calle%20Rey%20Bonkoro%2C%20Malabo%2C%20Equatorial%20Guinea",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g294438-d23754620-Reviews-Cafe_Kristania_By_Georgina-Malabo_Bioko_Island.html"
+    },
+    {
+      "id": "venue:gq-tamara_patisserie-malabo",
+      "n": "Tamara Patisserie",
+      "city": "Malabo",
+      "kind": "Patisserie café",
+      "t": "cafe",
+      "why": "Patisserie that Tripadvisor classes as a café, also serving pizza and barbecue",
+      "x": 0.198,
+      "y": -3.398,
+      "lat": 3.75578,
+      "lon": 8.78166,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tamara%20Patisserie%2C%20Malabo%2C%20Equatorial%20Guinea",
+      "src": "https://www.tripadvisor.es/Restaurant_Review-g294438-d15667273-Reviews-Tamara_Patisserie-Malabo_Bioko_Island.html"
+    },
+    {
+      "id": "venue:gq-afrojazz_lounge_cafe-malabo",
+      "n": "AfroJazz Lounge & Cafe",
+      "city": "Malabo",
+      "kind": "cultural café",
+      "t": "heritage",
+      "why": "Historic cultural café in Barrio Semu associated with jazz and creative events.",
+      "addr": "Barrio Semu, Malabo",
+      "x": 0.198,
+      "y": -3.398,
+      "lat": 3.75578,
+      "lon": 8.78166,
+      "prec": "city",
+      "web": "https://www.facebook.com/afrojazzloungecafe/",
+      "said": "The press recommends it for jazz, quality culture, good atmosphere and refined culinary taste.",
+      "saidSrc": "https://www.africanidad.com/2017/11/ven-al-afrojazz-lounge-cafe-en-malabo_14.html",
+      "caution": "Latest dated sign that it is open is from 2017; Newest page found is from 2017; may have closed. Check before going",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=AfroJazz%20Lounge%20%26%20Cafe%2C%20Barrio%20Semu%2C%20Malabo%2C%20Equatorial%20Guinea",
+      "src": "https://www.africanidad.com/2017/11/ven-al-afrojazz-lounge-cafe-en-malabo_14.html"
+    },
+    {
+      "id": "venue:gq-cafeteria_del_centro_cultural_de_espana_-malabo",
+      "n": "Cafetería del Centro Cultural de España en Malabo",
+      "city": "Malabo",
+      "kind": "Cultural centre bar-cafeteria",
+      "t": "heritage",
+      "why": "Ground-floor bar-cafeteria inside the Spanish Cultural Centre, a long-running venue for concerts, film and exhibitions",
+      "addr": "Ctra. del Aeropuerto, km 0",
+      "x": 0.198,
+      "y": -3.398,
+      "lat": 3.75578,
+      "lon": 8.78166,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa%20del%20Centro%20Cultural%20de%20Espa%C3%B1a%20en%20Malabo%2C%20Ctra.%20del%20Aeropuerto%2C%20km%200%2C%20Equatorial%20Guinea",
+      "src": "https://ccemalabo.aecid.es/documents/d/cc-malabo/plan-de-centro-2023-cce-malabo_guinea-ecuatorial"
+    },
+    {
+      "id": "venue:gq-delice_de_france-malabo",
+      "n": "Délice de France",
+      "city": "Malabo",
+      "kind": "Bakery café",
+      "t": "cafe",
+      "why": "Lebanese-owned breakfast spot praised for its coffee, croissants and pains au chocolat, with a terrace and air-conditioned room",
+      "order": "Coffee with a croissant or pain au chocolat",
+      "x": 0.198,
+      "y": -3.398,
+      "lat": 3.75578,
+      "lon": 8.78166,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=D%C3%A9lice%20de%20France%2C%20Malabo%2C%20Equatorial%20Guinea",
+      "src": "https://www.lonelyplanet.com/pois/1554232"
+    },
+    {
+      "id": "venue:gq-lucy_s_ethiopian_restaurant-malabo",
+      "n": "Lucy's Ethiopian Restaurant",
+      "city": "Malabo",
+      "kind": "Ethiopian restaurant serving coffee",
+      "t": "cafe",
+      "why": "Ethiopian restaurant where visitors single out the hand-prepared coffee, served with a small ritual",
+      "order": "Coffee",
+      "x": 0.198,
+      "y": -3.398,
+      "lat": 3.75578,
+      "lon": 8.78166,
+      "prec": "city",
+      "said": "One diner called it the best coffee in Malabo and said they went back every week for it",
+      "saidSrc": "https://www.tripadvisor.es/Restaurant_Review-g294438-d13103274-Reviews-Lucy_s_Ethiopian_Restaurant-Malabo_Bioko_Island.html",
+      "caution": "Latest dated sign that it is open is from 2019",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Lucy%27s%20Ethiopian%20Restaurant%2C%20Malabo%2C%20Equatorial%20Guinea",
+      "src": "https://www.tripadvisor.es/Restaurant_Review-g294438-d13103274-Reviews-Lucy_s_Ethiopian_Restaurant-Malabo_Bioko_Island.html"
+    },
+    {
+      "id": "venue:gq-pasteleria_next_to_bar_central-bata",
+      "n": "Pastelería next to Bar Central",
+      "city": "Bata",
+      "kind": "Pastry shop",
+      "t": "cafe",
+      "why": "Pastry shop run by the same Lebanese family as Bar Central, recommended for pastries and coffee",
+      "order": "Coffee and pastries",
+      "addr": "Next door to Bar Central, at a crossroads",
+      "x": -2.439,
+      "y": 0.978,
+      "lat": 1.86391,
+      "lon": 9.76582,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Pasteler%C3%ADa%20next%20to%20Bar%20Central%2C%20Next%20door%20to%20Bar%20Central%2C%20at%20a%20crossroads%2C%20Equatorial%20Guinea",
+      "src": "https://www.lonelyplanet.com/pois/1554324"
+    },
+    {
+      "id": "venue:gq-restaurante_manila_cafeteria_manila-bata",
+      "n": "Restaurante Manila / Cafetería Manila",
+      "city": "Bata",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "Seafront café-restaurant in Bata with chill-out area, pool, terrace and African-European menu.",
+      "addr": "Edificio Terraza San Miguel, Paseo Marítimo s/n, Ukomba, Bata",
+      "x": -2.439,
+      "y": 0.978,
+      "lat": 1.86391,
+      "lon": 9.76582,
+      "prec": "city",
+      "web": "https://www.restaurantemanila.com/",
+      "reach": "On Bata’s Paseo Marítimo in the Terraza San Miguel building.",
+      "caution": "No recent evidence it is open",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Manila%20/%20Cafeter%C3%ADa%20Manila%2C%20Edificio%20Terraza%20San%20Miguel%2C%20Paseo%20Mar%C3%ADtimo%20s/n%2C%20Ukomba%2C%20Bata%2C%20Equatorial%20Guinea",
+      "src": "https://www.restaurantemanila.com/"
+    }
+  ],
+  "towns": [["Bata", -2.439, 0.978, 173046], ["Malabo", 0.198, -3.398, 155963]],
+  "customs": [
+    {
+      "n": "Bioko–mainland split",
+      "d": "Malabo leans Spanish and international, while Río Muni keeps more traditional, household-style food and drink habits.",
+      "src": "https://eathealthy365.com/the-cultural-meaning-of-breakfast-in-equatorial-guinea/"
+    },
+    {
+      "n": "Broad café meaning",
+      "d": "A café can be a restaurant, bakery or bar rather than a specialist coffee shop.",
+      "src": "https://www.javawithoutborders.com/equatorial-guinea-coffee/"
+    },
+    {
+      "n": "Household drinking",
+      "d": "In rural areas coffee is more likely drunk at home than in cafés, shared as part of a communal morning meal.",
+      "src": "https://www.javawithoutborders.com/coffee-in-equatorial-guinea/"
+    },
+    {
+      "n": "Spanish café habit",
+      "d": "Urban Malabo and Bata use Spanish café terms, with coffee ordered at breakfast, after lunch or during meetings as hospitality.",
+      "src": "https://www.javawithoutborders.com/equatorial-guinea-coffee/"
+    },
+    {
+      "n": "Strong and sweet cup",
+      "d": "Coffee is often strong and sweetened, commonly with sugar or condensed milk, especially at breakfast.",
+      "src": "https://eathealthy365.com/the-cultural-meaning-of-breakfast-in-equatorial-guinea/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Cafetería",
+      "d": "A broader Spanish-style coffee, breakfast and snack place.",
+      "use": "Look for coffee alongside meals rather than a specialist roastery.",
+      "src": "https://www.javawithoutborders.com/equatorial-guinea-coffee/"
+    },
+    {
+      "n": "Cappuccino",
+      "d": "Espresso-based drink with steamed milk and foam.",
+      "use": "Order in upscale Malabo cafés or hotels.",
+      "src": "https://www.javawithoutborders.com/equatorial-guinea-coffee/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "IACCTW",
+      "d": "Intra-African coffee and cocoa trade week with tastings, workshops and trade meetings.",
+      "when": "September 2024",
+      "m": 9,
+      "city": "Djibloho",
+      "src": "https://www.comunicaffe.com/connect-grow-shaping-the-future-of-coffee-and-cocoa-in-africas-premier-trade-week/"
+    },
+    {
+      "n": "IACCW",
+      "d": "Coffee and Chocolate Week at Grand Hotel Djibloho with competitions, cupping and roasting workshops.",
+      "when": "October 2023",
+      "m": 10,
+      "city": "Djibloho",
+      "src": "https://tr2storage.blob.core.windows.net/activities/COFFEE_AND_CHOCOLATE_WEEK_2023-_BROCHURE__ced-1-7AIMGsXLlSWAOMD1j5hpHCY2.pdf"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Café Malabo",
+      "p": "CFA 2,000",
+      "y": 2024,
+      "city": "Malabo",
+      "src": "https://www.taste2travel.com/equatorial-guinea-travel-guide/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Bonka",
+      "city": "Malabo",
+      "d": "Naturally roasted coffee beans available through Malabo retail.",
+      "web": "https://ajm-grupo-malabo.com/en/catalogo/cafe/",
+      "src": "https://ajm-grupo-malabo.com/en/catalogo/cafe/"
+    },
+    {
+      "n": "Finca Sampaka / CAMASA",
+      "city": "Malabo",
+      "d": "Buy estate-grown coffee from the historic Bioko farm shop.",
+      "web": "https://www.fincasampaka.com/en",
+      "src": "https://www.fincasampaka.com/en/productos"
+    },
+    {
+      "n": "Lavazza",
+      "city": "Malabo",
+      "d": "Whole bean, ground coffee and espresso capsules stocked in Malabo.",
+      "web": "https://ecua-market.com/en/marcas/lavazza",
+      "src": "https://ecua-market.com/en/marcas/lavazza"
+    },
+    {
+      "n": "MTG S.A. / Nkom Ngan",
+      "city": "Bata",
+      "d": "Buy San Clemente-MbaAyan coffee, an Equatoguinean-made brand.",
+      "src": "https://www.guineaecuatorialpress.com/noticias/bazar_diplomatico_2024_en_la_sede_de_la_onu"
+    }
+  ],
+  "history": [
+    {
+      "n": "Banapá mission farm",
+      "y": "1884",
+      "s": 1884,
+      "d": "Catholic mission farm at Banapá on Bioko included coffee among its experimental crops.",
+      "src": "http://fernandoelafricano.blogspot.com/2019/11/labor-agricola-en-guinea-parte-2.html"
+    },
+    {
+      "n": "1930s mainland expansion",
+      "y": "1930s",
+      "s": 1930,
+      "d": "Continental smallholders began commercial coffee cultivation, spreading through Río Muni.",
+      "src": "https://www.tabakalera.eus/en/cocoa-coffee-and-wood-spanish-colonisation-equatorial-guinea/"
+    },
+    {
+      "n": "Peak production",
+      "y": "1967",
+      "s": 1967,
+      "d": "FAOSTAT series records 8,700 tonnes, the peak year in the table.",
+      "src": "https://www.atlasbig.com/equatorial-guinea/coffee-production"
+    },
+    {
+      "n": "Independence and collapse",
+      "y": "1968",
+      "s": 1968,
+      "d": "Independence ended the colonial plantation system; production and exports then collapsed.",
+      "src": "https://beanesis.com/origins/equatorial-guinea/"
+    },
+    {
+      "n": "Post-independence production fall",
+      "y": "1978",
+      "s": 1978,
+      "d": "Recorded output fell to about 500 tonnes after forced labour transfers and mismanagement.",
+      "src": "https://www.omwani.com/post/equatorial-guinea-coffee-production-guide"
+    },
+    {
+      "n": "Late-1990s collapse",
+      "y": "1998",
+      "s": 1998,
+      "d": "Officially recorded output collapsed from 147 tonnes in 1994 to 13 tonnes in 1998, per an IMF assessment cited locally.",
+      "src": "https://www.javawithoutborders.com/equatorial-guinea-coffee/"
+    },
+    {
+      "n": "Late-1990s recovery estimate",
+      "y": "1999",
+      "s": 1999,
+      "d": "Estimated production recovered to about 4,000 tonnes under large inefficient plantations.",
+      "src": "https://www.omwani.com/post/equatorial-guinea-coffee-production-guide"
+    },
+    {
+      "n": "Modern small-scale output",
+      "y": "2020",
+      "s": 2020,
+      "d": "Output was recorded at about 4,187 tonnes, with much of it not entering official export channels.",
+      "src": "https://www.omwani.com/post/equatorial-guinea-coffee-production-guide"
+    },
+    {
+      "n": "Coffee reactivation seminar",
+      "y": "2021",
+      "s": 2021,
+      "d": "MTG S.A. sponsored a six-hour coffee-farming training seminar for continental growers with the Río Muni Chamber of Commerce.",
+      "src": "https://www.guineaecuatorialpress.com/noticias/iniciativa_de_la_camara_de_comercio_de_iniciativa_de_la_camara_de_comercio_de_rio_muni"
+    },
+    {
+      "n": "Modern output",
+      "y": "2024",
+      "s": 2024,
+      "d": "FAOSTAT data show production at 4,034 tonnes, far below plantation-era scale but still active.",
+      "src": "https://www.atlasbig.com/equatorial-guinea/coffee-production"
+    }
+  ],
+  "ritual": {"k": "moka", "recipe": "recipe:gq-59b8f9a3"}
+}

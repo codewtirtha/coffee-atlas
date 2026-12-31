@@ -1,0 +1,513 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "blouse", "c": "#e3cf9f", "l": "wrapskirt", "d": "#efe4c9", "n": "L", "r": "bun"},
+      "m": {"g": "shirt", "c": "#f6f0e1", "l": "sarong", "d": "#dbb79c", "n": "L"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#5f5a58", "b": "buffalo"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Sinh",
+          "A cotton tube skirt to the ankles and a long-sleeved blouse; hair gathered in a knot at the back, bareheaded; simple buffalo- or cowhide shoes with plant-fibre straps.",
+          "B",
+          [55, 56]
+        ],
+        "m": [
+          "Pha hang",
+          "An unseamed lower-body cloth wrapped and tucked behind, with a loose white collarless shirt with long, wide sleeves; simple hide shoes with plant-fibre straps.",
+          "B",
+          [55]
+        ],
+        "h": [
+          "Lao wooden house",
+          "A small, single-storey home raised on stilts, with wood or plaited-bamboo walls and a thatched roof; natural brown.",
+          "B",
+          [54]
+        ],
+        "s": ["Covered market (talat)", "Two brick pavilions with tiled floors and market tables, built in 1912.", "A", [53]],
+        "l": ["Buffalo cart", "A wooden cart carrying goods, drawn by a water buffalo.", "B", [57, 58]],
+        "b": ["", "Mekong: Canoe and river steamer.", "B", [57, 58]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "p": "stripe",
+        "l": "wrapskirt",
+        "d": "#2f2b30",
+        "n": "L",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "shorts", "d": "#8a7560", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#80593c", "l": "sack"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Sinh",
+          "Ankle-length tube skirt, homewoven black silk with maroon stripes and gold bands; long-sleeved blouse, hair in a back bun, bareheaded, simple sandals and little visible jewellery.",
+          "B",
+          [61, 55]
+        ],
+        "m": [
+          "Pha hang",
+          "A broad handwoven cloth folded between the legs as loose short trousers, with a roomy collarless shirt; bareheaded, short dark hair, clean-shaven, simple sandals.",
+          "B",
+          [55, 42]
+        ],
+        "h": [
+          "Heuan",
+          "A modest one-storey house lifted on timber piles, with plank or woven-bamboo walls, a steep thatch roof, small openings, ladder and front veranda; natural brown wood and pale thatch.",
+          "B",
+          [59, 60]
+        ],
+        "s": [
+          "Auberge du Pirate",
+          "A low raised timber-and-bamboo inn, one storey on piles, with a steep thatched roof, open front veranda, wooden door and sparse openings; unpainted brown boards and pale thatch.",
+          "B",
+          [31, 59]
+        ],
+        "b": ["Pirogue", "A narrow wooden dugout on the Mekong.", "C", [58, 36]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#433f49",
+        "l": "wrapskirt",
+        "d": "#433f49",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "m"
+      },
+      "l": {"k": "tarp", "c": "#41658a"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Sinh",
+          "A plain dark blouse over a machine-made cotton sinh, ankle-length with a woven patterned hem; black hair in a bun, bareheaded, rubber sandals, little jewellery.",
+          "B",
+          [63, 54]
+        ],
+        "h": [
+          "Heuan",
+          "A 5–8 by 7–12 metre wooden house on 1–2.5-metre stilts, with a porch, woven-bamboo or plank walls, slatted openings, and a steep corrugated-metal roof; unpainted brown wood.",
+          "B",
+          [62]
+        ],
+        "l": ["Truck", "A three-axle cargo lorry with a high-sided bed and canvas-covered load, dusty paint.", "B", [36, 64]],
+        "b": ["Mekong", "A shallow-draft self-propelled cargo barge.", "B", [36, 64]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#dbb79c", "l": "wrapskirt", "d": "#cbbfd0", "n": "L", "s": "s"},
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44", "s": "s"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": 1,
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "b": 1,
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "d": "#b0493a",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Sinh",
+          "An ankle-length cotton tube skirt, wrapped at the waist, with a simple T-shirt for market work.",
+          "A",
+          [67]
+        ],
+        "m": ["Western-style work clothes", "A short-sleeved shirt with trousers, common everyday city wear.", "B", [68]],
+        "h": [
+          "Heuan Lao",
+          "A raised village house with bamboo walls and a steep roof; newer Bolaven homes may have corrugated-tin roofing.",
+          "A",
+          [66]
+        ],
+        "s": [
+          "Dam Dam",
+          "A restored 1958 shophouse, with a white-painted brick front and red-framed door and windows.",
+          "A",
+          [65]
+        ],
+        "l": ["Japanese 12-wheel cargo truck", "Aging, second-hand freight lorry.", "B", [69, 70]],
+        "b": ["", "Mekong cargo barge.", "B", [69, 70]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [
+        {"g": "plant", "h": "plant", "r": "officer"},
+        {"g": "plant", "h": "plant", "w": 0},
+        {"g": "serve", "h": "box", "r": "carrier"}
+      ],
+      "no": ["rows"],
+      "th": ["seedling", "crate"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "birds", "voices"],
+      "at": [15.45, 106.38],
+      "say": {
+        "x": [
+          1,
+          "Earliest trials probably 1913; 1915 is often repeated; plantation claims cluster around 1920–25.",
+          [27, 28]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "lift", "h": "plant", "r": "settler"}, {"g": "point", "w": 0}],
+      "no": ["rows"],
+      "th": ["seedling", "basket"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["hoe", "sack", "leaves", "birds"],
+      "at": [15.13, 106.22],
+      "say": {"x": [1, "First plantations often dated c.1920; a 1939 account says cultivation began c.1925.", [29, 28]]}
+    },
+    "3": {
+      "who": [{"g": "plant", "h": "plant"}, {"g": "walk"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["hoe", "paper", "leaves", "birds"],
+      "at": [15.18, 106.228],
+      "say": {"x": [0, "1930; Ban Itou, historic km 42.", [29, 30]]}
+    },
+    "4": {
+      "out": "farm",
+      "who": [{"g": "point", "h": "pot", "r": "grower"}, {"g": "lift", "h": "branch"}, {"g": "walk", "h": "branch"}],
+      "no": ["tins"],
+      "th": ["branch"],
+      "sky": "dawn",
+      "snd": ["steps", "wind", "leaves", "birds"],
+      "nm": "Bolaven Arabica plots, Paksong",
+      "at": [15.18, 106.228],
+      "say": {
+        "p": [
+          "Bolaven Arabica plots, Paksong",
+          "Healthy green Bourbon–Typica rows on rolling red-soil slopes; after the 1949 frost, blackened, leafless crowns and gaps, followed from 1950 by gradual replanting with hardier Robusta.",
+          "B",
+          [27, 31]
+        ],
+        "t": [
+          "Coffee leaf rust, Hemileia vastatrix",
+          "Pale-yellow upper-leaf spots; powdery orange undersides, 3–20 mm, older centers brown; leaves fall, stems die back, cherries stay tiny and black.",
+          "B",
+          [32, 33]
+        ],
+        "x": [0, "Great Frost dated 1949; Robusta replacement gradual from 1950.", [27, 34]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "x": ["ver", "stilt", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "r": "farmer"}, {"g": "lift", "h": "basket", "w": 1}, {"g": "point", "h": "branch"}],
+      "pw": {"g": "blouse", "c": "#b7c6b0", "l": "wrapskirt", "d": "#433f49", "n": "L", "x": [["jacket", "#5f6672"]]},
+      "th": ["branch", "seedling", "basket"],
+      "sky": "dawn",
+      "wx": ["mist"],
+      "snd": ["leaves", "hoe", "birds", "voices"],
+      "nm": "Bolaven coffee gardens, Paksong",
+      "at": [15.18, 106.238],
+      "say": {
+        "p": [
+          "Bolaven coffee gardens, Paksong",
+          "A roughly five-metre-wide, single-storey Laven house stood on timber piles, with woven-bamboo walls, a brown thatch roof, open porch and dark doorway; unglazed openings faced the yard, coffee bushes stood left, shade trees right, over red earth.",
+          "C",
+          [35, 36]
+        ],
+        "w": [
+          "Laven coffee growers turn to food plots",
+          "The woman hoes; the man inspects rusted stems. She wears a handwoven dark cotton sinh, blouse and sua xê jacket, tied hair, bare head and feet, hoe in hand.",
+          "C",
+          [37, 38]
+        ],
+        "t": [
+          "Rust and frost on Typica",
+          "Branching coffee bushes, about a person high, carry yellow spots above, orange powder beneath and brown centres; infected leaves drop, leaving bare twigs, while cold-burned leaves darken.",
+          "C",
+          [29, 39]
+        ],
+        "x": [
+          1,
+          "1949 Great Frost; broader Bolaven damage and replacement from about 1950. Catimor was not introduced until 1990–94.",
+          [29, 40]
+        ]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "weigh", "h": "sack", "r": "farmer"}, {"g": "serve"}, {"g": "serve", "h": "ledger", "r": "clerk"}],
+      "pw": {"g": "blouse", "c": "#efe4c9", "l": "wrapskirt", "d": "#433f49", "n": "L", "x": [["jacket", "#8a6a4a"]]},
+      "pm": {"g": "shirt", "c": "#36487a", "l": "shorts", "d": "#8a7560", "s": "s"},
+      "th": ["scale", "sack", "ledger"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["beans", "cups", "paper"],
+      "nm": "Sahakone coffee-collection point, Paksong",
+      "at": [15.18, 106.238],
+      "say": {
+        "p": [
+          "Sahakone coffee-collection point, Paksong",
+          "A modest, roughly five-metre-wide, raised one-storey store with woven-bamboo walls, brown thatch roof, broad front opening and unglazed window gaps; coffee plots flank its packed red-earth yard.",
+          "C",
+          [40, 36]
+        ],
+        "w": [
+          "",
+          "Coffee growers bring crop to a Sahakone collector, who weighs sacks, records deliveries and issues coupons or goods. The woman wears a handwoven dark cotton sinh, blouse and sua xê jacket, tied hair, bare head and feet.",
+          "C",
+          [40, 37]
+        ],
+        "x": [
+          1,
+          "Bolaven cooperative/state-farm conversions from 1978; eastern coffee trading/production coops by 1979, not 1975 itself.",
+          [29, 35]
+        ]
+      }
+    },
+    "7": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "point"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#36487a",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "no": ["roaster"],
+      "th": ["seedling", "tray", "hoe", "tins"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "insects"],
+      "nm": "Ban Itou Coffee Experimental Station, Pakxong",
+      "say": {
+        "p": [
+          "Ban Itou Coffee Experimental Station, Pakxong",
+          "About 7 m wide, one storey on short posts; brown timber and woven-board walls, dull-silver corrugated gable roof, dark front door, open windows; seedling beds flank the building, bare packed earth underfoot, wooded slope beyond.",
+          "C",
+          [34, 41]
+        ],
+        "w": [
+          "Two project specialists",
+          "Both wear pale cotton long-sleeved shirts, indigo trousers, broad-brimmed hats and rubber sandals; short hair; one carries a notebook, the other a seedling tray.",
+          "C",
+          [41, 42]
+        ],
+        "t": [
+          "Catimor",
+          "Dwarf Arabica seedling, short bushy outline, paired pointed oval green leaves, knee-high beside a person, in a dark nursery sleeve. A hand hoe has an iron blade and wood haft; a galvanized watering can is dull silver, shin-high.",
+          "C",
+          [34, 43]
+        ]
+      }
+    },
+    "8": {
+      "who": [{"g": "pour", "h": "scoop", "w": 0, "r": "roaster"}, {"g": "pour", "h": "scoop", "w": 0, "r": "roaster"}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s", "f": "sandal"},
+      "sex": "m",
+      "no": ["roaster"],
+      "th": ["bottle", "fire"],
+      "sky": "late",
+      "snd": ["beans", "machine", "fire"],
+      "sg": "Lao Mountain",
+      "say": {
+        "w": [
+          "",
+          "One roaster tends the home machine, pouring beans and watching the drum. He wears a loose pale-cotton shirt, dark trousers and rubber sandals, short hair, uncovered head; he holds a wooden scoop.",
+          "C",
+          [44, 42]
+        ],
+        "x": [0, "Home start in 2001; Vientiane operation later.", [44, 45]]
+      }
+    },
+    "9": {
+      "in": "hall",
+      "who": [
+        {"g": "drink", "h": "cup", "r": "judge", "s": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44"}},
+        {"g": "write", "h": "pen", "r": "judge", "s": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44"}}
+      ],
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44"},
+      "th": ["cups", "letter", "games"],
+      "sky": "day",
+      "snd": ["cups", "steam", "pen", "rain"],
+      "say": {
+        "w": [
+          "",
+          "A qualified panel at three remote country stations cups and scores coded Arabica and Robusta samples; growers remain offsite, with no shared guest crowd.",
+          "C",
+          [46, 47]
+        ],
+        "t": [
+          "CQI cupping set",
+          "Roasted winning samples in identical 207–266 mL ceramic or glass cups with lids, metal spoons, coded cards and score sheets; cups are hand-sized.",
+          "C",
+          [47, 48]
+        ]
+      }
+    },
+    "10": {
+      "who": [{"g": "wave", "w": 1, "r": "buyer"}, {"g": "serve", "w": 1}, {"g": "write", "h": "pen", "w": 1, "r": "clerk"}],
+      "pw": {"g": "blouse", "c": "#dbb79c", "l": "trouser", "d": "#8a7560", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#433f49"},
+      "sex": "w",
+      "th": ["computer", "scale", "sack"],
+      "sky": "day",
+      "snd": ["paper", "voices", "chairs", "birds"],
+      "at": [15.467, 107.267],
+      "say": {
+        "w": [
+          "",
+          "30 participants, including 17 women; Dakcheung producers offer lots and negotiate with representatives of Phetsavang, Gangkae and Sisouk.",
+          "B",
+          [49, 50]
+        ],
+        "t": [
+          "Dakcheung coffee lots",
+          "Five tonnes sold to Sisouk at 69,000 kip/kg; 42 tonnes remained for other buyers. Green beans in 60-kg woven sacks beside sample trays, a tabletop scale and bid sheet.",
+          "B",
+          [49, 51]
+        ],
+        "x": [1, "Dakcheung group bidding; Sisouk, not Sinouk.", [49, 52]]
+      }
+    }
+  },
+  "f": [
+    [1893, 1945, "flag-of-french-indochina", "French Indochina Union flag", 0],
+    [1893, 1953, "flag-of-laos-1893-1952", "French protectorate flag of Laos", 0],
+    [1893, 1953, "flag-of-france-17941815-18301958", "French Tricolour", 0],
+    [1920, 1945, "flag-of-france", "French Tricolour", 0],
+    [1920, 1945, "flag-of-laos-1893-1952", "French Protectorate flag of Laos", 0],
+    [1945, 1946, "flag-of-laos", "Lao Issara flag", 0],
+    [1946, 1950, "flag-of-france", "French Tricolour", 0],
+    [1946, 1950, "flag-of-laos-1893-1952", "French Protectorate flag of Laos", 0],
+    [1975, 1993, "flag-of-laos", "National flag of Laos", 0],
+    [2000, 9999, "flag-of-laos", "National flag of Laos", 0]
+  ]
+}

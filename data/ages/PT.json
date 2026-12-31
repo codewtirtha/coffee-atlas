@@ -1,0 +1,750 @@
+{
+  "ages": {
+    "1700": {
+      "m": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#433f49", "h": "tricorn", "e": "#433f49", "r": "crop"},
+      "h": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "l"
+      },
+      "s": {
+        "n": 4,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "arch",
+        "x": ["arc", "sign", "lamp", "noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "b": {"k": "row"},
+      "say": {
+        "m": [
+          "",
+          "Working man: linen camisa, plain dark wool colete and jaqueta, close-fitting knee-length calções, wool stockings and leather shoes; a dark capa and broad-brimmed or cocked hat, short natural hair, usually clean-shaven.",
+          "B",
+          [72, 73]
+        ],
+        "h": [
+          "Prédio pombalino",
+          "A three- or four-storey urban dwelling, pale masonry façade, tiled pitched roof, regular upper windows and balconies with plain stone frames, iron rails, and a larger shop opening below.",
+          "B",
+          [70, 71]
+        ],
+        "s": [
+          "Casa da Neve",
+          "One ground-floor shop beneath the northeast arcade, in a multi-storey stone-fronted square; several doors and windows with curved stone lintels, an oil lamp, and a painted sign.",
+          "B",
+          [39, 69]
+        ],
+        "l": [
+          "Mule",
+          "Sturdy brown or grey pack animal with panniers or bundled loads across a simple saddle.",
+          "B",
+          [74, 75]
+        ],
+        "b": ["", "Tejo cargo barca, a low wooden river boat carrying goods between the banks and Lisbon.", "B", [74, 75]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#433f49",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ccd2b3",
+        "x": [["shawl", "#cbbfd0"], ["apron", "#dbb79c"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#433f49",
+        "b": 1,
+        "f": "boot",
+        "x": [["jacket", "#2f2b30"], ["vest", "#433f49"], ["sash", "#2f2b30"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "schooner"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Mulher saloia",
+          "Cotton lenço over hair tucked up beneath it; plain long-sleeved blouse, dark full saia over underskirts, work apron and wool shawl; stockings, sturdy leather shoes, small earrings.",
+          "B",
+          [80, 81]
+        ],
+        "m": [
+          "Saloio",
+          "Broad-brimmed dark hat; coarse pale shirt, dark wool waistcoat and short jacket, black waist sash, loose dark trousers; short hair, moustache, sturdy leather boots or wooden clogs.",
+          "B",
+          [82, 83]
+        ],
+        "h": [
+          "Vila operária",
+          "Small attached one- or two-storey home, plastered masonry walls, tiled roof, plain street door and windows, about 60 m², pale limewashed façade.",
+          "B",
+          [78, 79]
+        ],
+        "s": [
+          "A Brasileira",
+          "Narrow two-storey shopfront, arched cement façade with inset windows and polychrome decoration, three double doors, Parisian detailing.",
+          "B",
+          [76, 77]
+        ],
+        "l": [
+          "Comboio de mercadorias",
+          "Coal-black steam locomotive on iron wheels hauling dark freight wagons.",
+          "B",
+          [84, 85]
+        ],
+        "b": ["", "Barco de carga do Tejo.", "B", [84, 85]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a6a4a", "n": "M", "s": "s", "r": "bun"},
+      "m": {
+        "g": "jumper",
+        "c": "#8a5a38",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "cap",
+        "e": "#3b3a40",
+        "m": 1,
+        "r": "crop",
+        "x": [["jacket", "#6f6558"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "plaster", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "s"},
+      "s": {"n": 6, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["orn"], "z": "l", "sh": 1},
+      "say": {
+        "w": [
+          "Blusa and saia",
+          "A plain cotton blouse with a modest calf-length skirt, stockings and low leather shoes; hair simply pinned, uncovered head, little jewellery. Conservative everyday dress.",
+          "B",
+          [91, 92]
+        ],
+        "m": [
+          "Camisa and calças",
+          "A plain collared shirt, straight corduroy or cotton trousers, practical jacket or pullover, low leather shoes; short hair, usually clean-shaven, bareheaded or in a simple cap.",
+          "B",
+          [93]
+        ],
+        "h": [
+          "Prédio de habitação",
+          "A modern Lisbon apartment block, about five storeys, with repeated window rows and a plain rendered façade; flat-fronted collective housing stood beside smaller houses.",
+          "B",
+          [89, 90]
+        ],
+        "s": [
+          "Café Nicola",
+          "Street-level café in a six-storey Pombaline block with mansard; lowered neoclassical pediment frames the entrance, marble columns flank iron-and-glass door and display windows.",
+          "B",
+          [88]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#8d7c68",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "lava",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "x": ["chi"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "flat",
+        "o": "arch",
+        "x": ["sign", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da", "t": "#41658a"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Calças de ganga",
+          "Muted cotton T-shirt, straight blue jeans; bare head, hair tied back; low white sneakers, small stud earrings, and a light jacket for cooler hours.",
+          "B",
+          [97, 98]
+        ],
+        "m": [
+          "Calças de ganga",
+          "Plain cotton T-shirt, dark straight-cut jeans, bare head, short hair, clean-shaven face, low white trainers; a light jacket for cooler weather.",
+          "B",
+          [99, 100]
+        ],
+        "h": [
+          "Casa de pedra da Fajã",
+          "Compact two-storey basalt-masonry house, whitewashed wall faces, few small openings with dark-stone surrounds, steep two- or four-pitched reddish ceramic-tile roof, stout cylindrical chimney.",
+          "B",
+          [95, 96]
+        ],
+        "s": [
+          "Café A Brasileira",
+          "Narrow two-level frontage, polychrome arched cement façade with inset windows; three double doors, central entrance broadest, ornate metal fittings and a coffee-drinker relief beneath the sign.",
+          "B",
+          [77, 94]
+        ],
+        "l": [
+          "Camião articulado",
+          "White tractor cab, black rubber tires, blue-gray curtain-sided trailer.",
+          "B",
+          [101, 102]
+        ],
+        "b": ["Navio cargueiro", "Steel-hulled container ship with stacked rectangular boxes.", "B", [101, 102]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "q": 1,
+      "who": [{"g": "serve", "h": "basket", "w": 0}, {"g": "point", "h": "plant", "w": 0}, {"g": "point", "w": 0}],
+      "pw": {"g": "blouse", "c": "#5c5650", "l": "skirt", "d": "#8a6a4a", "n": "L"},
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "x": [["frock", "#7c5a44"], ["vest", "#ebe0c5"]]
+      },
+      "sex": "m",
+      "th": ["basket", "seedling", "branch", "kettle", "seeds"],
+      "l_b": {"k": "canoe"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["river", "birds", "voices"],
+      "nm": "Port of Belém, Belém",
+      "o": "BR",
+      "at": [-1.456, -48.504],
+      "say": {
+        "p": [
+          "Port of Belém, Belém",
+          "An open landing on the Guajará, shallow water against an earthen shore; low rivercraft flank the landing.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Palheta returns with his expedition crew and hands more than 1,000 coffee fruits and five plants to Belém’s councilmen for distribution. His later petition sought enslaved people and forced Indigenous labour.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Palheta’s flotilla",
+          "Four open chalupas, each carrying 30–50 men, and five narrow pirogues; low-sided, pointed wooden hulls, paddled, dark natural timber, gunwales near a standing person’s hip.",
+          "B",
+          [34]
+        ],
+        "x": [0, "1727 arrival in Pará; handover at Belém.", [34, 36]]
+      }
+    },
+    "1": {
+      "in": "works",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc"],
+        "z": "s"
+      },
+      "who": [{"g": "point"}, {"g": "pour", "h": "pot", "r": "worker"}, {"g": "point", "h": "lamp"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a", "x": [["frock", "#8a7560"], ["vest", "#ebe0c5"]]},
+      "no": ["espresso"],
+      "th": ["handmill", "crate", "lamp", "pot", "cups"],
+      "sky": "dusk",
+      "wx": ["wet"],
+      "snd": ["chairs", "grinder", "cups"],
+      "nm": "Casa da Neve, Lisbon",
+      "sg": "Casa da Neve",
+      "wd": "Casa da Neve",
+      "at": [38.709, -9.136],
+      "say": {
+        "p": [
+          "Casa da Neve, Lisbon",
+          "One narrow shop bay beneath the northeast stone arcade, in a three-storey Pombaline block; pale masonry, tiled roof, timber door and shuttered openings; matching arcades and shop bays continue on both sides; stone paving underfoot.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "Two proprietors",
+          "Julião Pereira de Castro and Policarmo open the shop to guests. He wears a wool coat, waistcoat, linen shirt, knee breeches, stockings, buckled shoes and tied hair.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "Hand coffee mill",
+          "A small dark wooden box with iron crank and top hopper, counter-high beside a person; a lidded, three-footed copper cafeteira with handle and spout stands beside it, forearm-high, pouring into a small white glazed cup.",
+          "C",
+          [41, 42]
+        ],
+        "x": [0, "Opened 7 January 1782; Martinho da Arcada name dates to 1845.", [39, 43]]
+      }
+    },
+    "2": {
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point", "h": "pot", "r": "porter"}, {"g": "shake"}],
+      "th": ["sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["surf", "ship", "chairs", "sack"],
+      "at": [37.735, -25.664]
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "clerk"}, {"g": "weigh", "h": "scroll"}],
+      "th": ["scale", "packets"],
+      "sky": "day",
+      "snd": ["beans", "grinder", "paper", "wheels"],
+      "nm": "A Brasileira, Rua Garrett 120–122, Lisbon",
+      "sg": "Brasileira",
+      "wd": "A Brazileira",
+      "at": [38.711, -9.142],
+      "say": {
+        "p": [
+          "A Brasileira, Rua Garrett 120–122, Lisbon",
+          "Former shirtmaker’s ground-floor shop in a masonry city block, three storefront openings with glazed display bays and a door; upper-storey windows, neighboring shops, sloping cobbled street.",
+          "C",
+          [45, 46]
+        ],
+        "x": [1, "19 November 1905, rather than 4 November. Pessoa’s bronze and the bica came later.", [45, 46]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "cone",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "d": "#7d9b72",
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "plant", "r": "officer"}, {"g": "serve", "r": "farmer"}, {"g": "plant"}],
+      "th": ["seedling", "sack"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "steps", "birds"],
+      "nm": "Terceira Agricultural Development Service, Vinha Brava, Angra do Heroísmo",
+      "at": [38.658, -27.223],
+      "say": {
+        "p": [
+          "Terceira Agricultural Development Service, Vinha Brava, Angra do Heroísmo",
+          "Low, single-storey basalt-masonry office, pale limewashed walls, red half-round tile roof, green door and small paired windows; gravel forecourt, fields beyond.",
+          "C",
+          [47, 48]
+        ],
+        "t": [
+          "Caturra and Yellow Bourbon seedlings",
+          "Young leafy Arabica plants, each in a small black flexible nursery bag.",
+          "C",
+          [47]
+        ]
+      }
+    },
+    "5": {
+      "who": [{"g": "lift", "h": "plant", "r": "grower"}, {"g": "read", "h": "ledger"}, {"g": "point"}],
+      "th": ["seedling", "ledger"],
+      "sky": "day",
+      "snd": ["paper", "steps", "leaves", "voices"]
+    },
+    "6": {
+      "in": "works",
+      "who": [{"g": "point", "h": "filter", "r": "trainer"}, {"g": "pour", "h": "scoop"}],
+      "no": ["rows"],
+      "th": ["espresso", "grinder2", "packets", "bottle"],
+      "sky": "day",
+      "snd": ["grinder", "beans", "machine", "steam"],
+      "sg": "Academia do Café",
+      "wd": "Academia do Café",
+      "at": [38.748, -9.172],
+      "say": {"x": [0, "December 2011; Sandra Azevedo; Lisbon.", [50, 51]]}
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "lava",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "grower"}, {"g": "point", "h": "pot"}],
+      "th": ["ledger", "cups", "basket"],
+      "sky": "grey",
+      "snd": ["paper", "beans", "type", "steps"],
+      "nm": "Casa do Capitão, Angra do Heroísmo",
+      "sg": "APAC",
+      "at": [38.658, -27.212],
+      "say": {
+        "p": [
+          "Casa do Capitão, Angra do Heroísmo",
+          "Compact historic residence with tower-like masses, limewashed walls, dark volcanic-stone trim and arched courtyard entry; upper windows beneath a tiled roof, colorful old-town façades close to either side, paved street.",
+          "B",
+          [52, 53]
+        ],
+        "x": [
+          1,
+          "2015; Associação dos Produtores Açorianos de Café; Angra do Heroísmo. Processing machinery arrived in 2019.",
+          [52, 53]
+        ]
+      }
+    },
+    "8": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "w": 0}, {"g": "crank", "w": 0}, {"g": "point", "h": "pot", "w": 0, "r": "roaster"}],
+      "pm": {"g": "tunic", "c": "#cbbfd0", "l": "trouser", "d": "#8a6a4a", "x": [["apron", "#433f49"]]},
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["roaster", "bottle", "cups"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "wheels", "beans"],
+      "nm": "Fábrica Coffee Roasters, Lisbon",
+      "sg": "Fábrica Coffee Roasters",
+      "wd": "Best Beans. Great Coffee",
+      "at": [38.718, -9.142],
+      "say": {
+        "p": [
+          "Fábrica Coffee Roasters, Lisbon",
+          "Rua das Portas de Santo Antão 136, a narrow street-front café in the continuous shop-house row; a raised, railed patio with two-person tables projects onto the pavement.",
+          "B",
+          [54, 55]
+        ],
+        "w": [
+          "",
+          "Barista Kirill grinds, pulls espresso and serves. Stanislav handles a sack of green beans.",
+          "C",
+          [55, 54]
+        ],
+        "x": [
+          1,
+          "2015; original site: Rua das Portas de Santo Antão 136, not the later Rua das Flores roastery. Green beans arrive in sacks.",
+          [55, 54]
+        ]
+      }
+    },
+    "9": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "filter", "w": 0, "r": "barista"}, {"g": "serve", "r": "visitor"}, {"g": "serve"}],
+      "pw": {"g": "dress", "c": "#dbb79c", "n": "M", "f": "sneak", "x": [["jacket", "#eae0c8"], ["apron", "#ccd2b3"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#50719a",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["apron", "#dccaa4"]]
+      },
+      "no": ["rows"],
+      "th": ["espresso", "drum"],
+      "sky": "dusk",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Fábrica L and XL, LX Factory, Lisbon",
+      "wd": "Lisbon Coffee Fest",
+      "at": [38.703, -9.178],
+      "say": {
+        "p": [
+          "Fábrica L and XL, LX Factory, Lisbon",
+          "Two broad former textile-and-print halls in Alcântara’s 23,000-m² industrial complex; tall factory openings, brick-and-iron walls, high roofs and exposed trusses over hard floors; two stages and rows of exhibitor stands divide the wide interiors.",
+          "B",
+          [56, 57]
+        ],
+        "w": [
+          "A slice of the three-day crowd",
+          "Baristas compete, exhibitors brew samples, visitors taste, presenters teach, and DJs and bands perform; overall, more than 6,000 visitors came to 49 exhibitors.",
+          "C",
+          [58, 59]
+        ]
+      }
+    },
+    "10": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "lift", "h": "cup", "r": "technician"},
+        {"g": "point", "h": "pot", "r": "grower"},
+        {"g": "serve", "h": "pen"}
+      ],
+      "th": ["book", "crate", "branch", "ink", "cups"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "pen", "wind"],
+      "nm": "APAC headquarters, Angra do Heroísmo",
+      "at": [38.658, -27.212],
+      "say": {
+        "p": [
+          "APAC headquarters, Angra do Heroísmo",
+          "A two-storey, five-bay masonry town house, pale plaster, red-tile pitched roof, timber door and sash windows, iron balcony; colorful adjoining fronts, basalt-paved street.",
+          "B",
+          [53, 61]
+        ],
+        "t": [
+          "Technical survey report",
+          "A slim, letter-size paper booklet with ruled tables, black print and card cover, held at chest height; beside it, a coffee branch with ripe berries and a small tasting cup and spoon.",
+          "B",
+          [62, 63]
+        ],
+        "x": [0, "APAC survey began in 2019 across the Azores; headquarters at Angra do Heroísmo.", [64, 62]]
+      }
+    },
+    "11": {
+      "in": "works",
+      "who": [
+        {"g": "serve", "h": "box", "r": "executive"},
+        {"g": "pour", "h": "cup", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "guest"}
+      ],
+      "th": ["packets", "cups"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "clap"],
+      "at": [38.722, -9.139],
+      "say": {"x": [0, "Public Lisbon launch: 9 October 2023; Delta timeline places the milestone in 2024.", [65, 66]]}
+    }
+  },
+  "f": [
+    [1727, 1816, "flag-of-portugal-1707-1816", "Royal flag of Portugal", 1],
+    [
+      1816,
+      1826,
+      "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+      "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+      0
+    ],
+    [1826, 1834, "flag-of-portugal-1826-1834", "Portuguese royal flag (Miguelist use)", 1],
+    [1830, 1910, "flag-of-portugal-18301910", "National flag of the Kingdom of Portugal", 0],
+    [1911, 9999, "flag-of-portugal-official", "National flag of Portugal", 0],
+    [2000, 9999, "flag-of-portugal", "National Flag of Portugal", 0]
+  ],
+  "far": {
+    "BR": {
+      "n": "Brazil",
+      "r": "Americas",
+      "s": "South America",
+      "l": "pt",
+      "la": -12.099,
+      "g": "yes",
+      "f": [
+        [1727, 1816, "flag-of-the-princes-of-brazil", "Flag of the Principality of Brazil", 0],
+        [
+          1816,
+          1820,
+          "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+          "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+          0
+        ],
+        [1853, 1889, "flag-of-brazil-1853-1889", "Flag of the Empire of Brazil", 0],
+        [1889, 1960, "flag-of-brazil-18891960", "Bandeira do Brasil", 0],
+        [1968, 1992, "flag-of-brazil-1968-1992", "National Flag of Brazil (23 stars)", 0],
+        [2000, 2026, "flag-of-brazil", "Bandeira Nacional do Brasil", 0]
+      ],
+      "ages": {
+        "1700": {
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "trouser",
+            "d": "#7c5a44",
+            "h": "felt",
+            "e": "#6b5a45",
+            "r": "long",
+            "f": "bare"
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "hip",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "z": "s"
+          },
+          "l": {"k": "mule", "c": "#7a4a2e", "l": "basket"},
+          "b": {"k": "sloop"},
+          "say": {
+            "m": [
+              "",
+              "Large felt chapéu, coarse cotton shirt and straight trousers; long hair tied back, bare feet.",
+              "B",
+              [
+                "https://martaiansen.blogspot.com/2012/05/o-vestuario-de-trabalhadores-livres-no.html",
+                "https://historiahoje.com/brasil-colonia-homens-poder-e-moda"
+              ]
+            ],
+            "h": [
+              "Casa de taipa",
+              "A small, single-storey dwelling with thick rammed-earth walls, few openings, and a broad two- or four-slope roof; plain wood doors and shutters.",
+              "B",
+              [
+                "https://www.ifch.unicamp.br/eha/atas/2010/marcelo_gaudio_augusto.pdf",
+                "https://revistas.udelar.edu.uy/OJS/index.php/msiacot/article/download/2898/2500"
+              ]
+            ],
+            "l": [
+              "Muar cargueiro",
+              "Bay-brown mule with panniers slung on both sides, loaded with merchandise.",
+              "B",
+              [
+                "https://repositorio.ufgd.edu.br/jspui/bitstream/prefix/3071/1/transportes-e-formacao-regional-contribuicoes-a-historia-do-transporte-no-brasil-alcides-goularti-filho-e-paulo-roberto-cimo-queiroz-orgs.pdf",
+                "https://revistas.usp.br/revhistoria/pt_BR/article/download/34874/37610/0"
+              ]
+            ],
+            "b": [
+              "",
+              "Navio à vela from Santos, with a wooden hull and canvas sails.",
+              "B",
+              [
+                "https://repositorio.ufgd.edu.br/jspui/bitstream/prefix/3071/1/transportes-e-formacao-regional-contribuicoes-a-historia-do-transporte-no-brasil-alcides-goularti-filho-e-paulo-roberto-cimo-queiroz-orgs.pdf",
+                "https://revistas.usp.br/revhistoria/pt_BR/article/download/34874/37610/0"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

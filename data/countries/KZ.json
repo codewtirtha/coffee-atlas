@@ -1,0 +1,526 @@
+{
+  "iso": "KZ",
+  "name": "Kazakhstan",
+  "region": "Asia",
+  "sub": "Central Asia",
+  "grows": "no",
+  "culture": "Kazakhstan is historically a tea-drinking nation under Russian influence; coffee arrived via Silk Road traders and later Soviet instant tins. Post-1991 growth fueled chains, while Almaty and Astana now host local roasters and specialty cafés.",
+  "cultureSrc": "https://perfectdailygrind.com/2023/06/kazakhstan-specialty-coffee/",
+  "growing": "Kazakhstan grows no coffee commercially; in 2024 it imported about 3,600 tonnes of green and roasted coffee.",
+  "growingSrc": "https://www.cafeography.com/kazakhstan",
+  "capital": "Nur-Sultan",
+  "lang": "kk-KZ",
+  "top": 3247,
+  "recipes": [
+    {
+      "id": "recipe:kz-aa55c6c0",
+      "n": "Camelchino",
+      "ing": "Espresso and natural camel milk",
+      "how": "Prepare as a milk-based espresso drink at TARY",
+      "src": "https://sandyqgroup.com/en/blog/camelchino-camel-milk-coffee/"
+    },
+    {
+      "id": "recipe:kz-8fed6d93",
+      "n": "Coffee with kurt",
+      "ing": "50 ml espresso and salted kurt",
+      "how": "Add kurt to espresso for a savoury finish",
+      "src": "https://sandyqgroup.com/en/menu-tary/"
+    },
+    {
+      "id": "recipe:kz-5d63ee4f",
+      "n": "Talkan latte",
+      "ing": "Espresso, steamed milk and ground talkan",
+      "how": "Make a milk drink with roasted millet powder",
+      "src": "https://sandyqgroup.com/en/menu-tary/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Kese",
+      "use": "Wide cup or piala for serving hot drinks",
+      "src": "https://enesaj.pl/2016/07/historia-herbaty-w-kazachstanie-czesc-3/",
+      "std": "Cup, mug or glass",
+      "m": "finjan",
+      "l": "piala"
+    },
+    {
+      "n": "Akkuman",
+      "use": "Brewing kettle for hot drinks",
+      "src": "https://enesaj.pl/2016/07/historia-herbaty-w-kazachstanie-czesc-3/",
+      "m": "samovar"
+    },
+    {
+      "n": "Samovar",
+      "use": "Heats water for pouring",
+      "src": "https://enesaj.pl/2016/07/historia-herbaty-w-kazachstanie-czesc-3/",
+      "m": "samovar"
+    },
+    {
+      "n": "V60",
+      "use": "Pour-over brewing at home and cafés",
+      "src": "https://perfectdailygrind.com/2023/06/kazakhstan-specialty-coffee/",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "AeroPress",
+      "use": "Portable press brewing",
+      "src": "https://perfectdailygrind.com/2023/06/kazakhstan-specialty-coffee/",
+      "m": "aeropress"
+    },
+    {
+      "n": "Cezve",
+      "use": "Traditional pot for boiled coffee",
+      "src": "https://coffeedash.com/almaty/",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:kz-tereze-almaty",
+      "n": "Tereze",
+      "city": "Almaty",
+      "kind": "Design café",
+      "t": "cafe",
+      "why": "NAAW-Studio interiors in a 1950s building plus regional signature drinks.",
+      "order": "Espresso tonic with pomegranate and almond",
+      "addr": "60 Zhibek Zholy Street",
+      "x": 2.726,
+      "y": -1.576,
+      "lat": 43.26212,
+      "lon": 76.95166,
+      "prec": "venue",
+      "reach": "Inside a 1950s apartment building",
+      "rail": "Zhibek Zholy (490 m)",
+      "bus": "City Polyclinic №1 (190 m)",
+      "said": "A visitor loved the colourful apartment-style décor and balanced signature drink.",
+      "saidSrc": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.262121%2C76.951664",
+      "src": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html"
+    },
+    {
+      "id": "venue:kz-born_brave_coffee_roasters-almaty",
+      "n": "Born Brave Coffee Roasters",
+      "city": "Almaty",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Small roastery with award-winning baristas and rare experimental lots.",
+      "order": "Anaerobic natural Ethiopian pour-over",
+      "addr": "37 Shevchenko Street",
+      "x": 2.727,
+      "y": -1.582,
+      "lat": 43.24697,
+      "lon": 76.9505,
+      "prec": "address",
+      "reach": "Golden Quarter",
+      "rail": "Abay (520 m)",
+      "bus": "Kunaev (20 m)",
+      "said": "A visitor called the pourover excellent and the rare freezer collection impressive.",
+      "saidSrc": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.246968%2C76.950496",
+      "src": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html"
+    },
+    {
+      "id": "venue:kz-cbrb_astana-astana",
+      "n": "CBRB Astana",
+      "city": "Astana",
+      "kind": "Open roastery café",
+      "t": "roastery",
+      "why": "Open coffee factory where roasting, pipes and sand brewing are visible.",
+      "order": "Sand-brewed DUNE coffee",
+      "addr": "st. Turkestan, 16/3",
+      "x": 1.078,
+      "y": 1.167,
+      "lat": 51.10598,
+      "lon": 71.42457,
+      "prec": "address",
+      "web": "https://coffeeboom.kz/",
+      "rail": "Astana Arena (1090 m)",
+      "bus": "ЖК Коркем-2 (320 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=51.105985%2C71.424569",
+      "src": "https://coffeeboom.kz/en/formats/cbrb/"
+    },
+    {
+      "id": "venue:kz-coffee_roots-almaty",
+      "n": "Coffee Roots",
+      "city": "Almaty",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "In-house roaster combined with a popular pizza neighbour.",
+      "order": "Anaerobic natural Colombian V60",
+      "addr": "138 Bogenbai Batyr Street",
+      "x": 2.724,
+      "y": -1.58,
+      "lat": 43.25224,
+      "lon": 76.93977,
+      "prec": "address",
+      "reach": "Shared space with Make Love Pizza",
+      "rail": "Almaly (590 m)",
+      "bus": "Karasai Batyr (140 m)",
+      "said": "A visitor found the V60 juicy and the bright café ideal for coffee and pizza.",
+      "saidSrc": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.252238%2C76.939769",
+      "src": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html"
+    },
+    {
+      "id": "venue:kz-coffeeshop_by_massimo_coffee_roasters-almaty",
+      "n": "Coffeeshop by Massimo Coffee Roasters",
+      "city": "Almaty",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Flagship roastery café with a Q-grader team and rare-lot brew bar.",
+      "order": "Washed Kenyan hand-brew",
+      "addr": "77 Kurmangazy Street",
+      "x": 2.723,
+      "y": -1.583,
+      "lat": 43.24424,
+      "lon": 76.93721,
+      "prec": "address",
+      "reach": "South side of city centre, Golden Square",
+      "rail": "Baikonur (760 m)",
+      "bus": "Shevchenko (100 m)",
+      "said": "A visitor praised the cavern-like interior and winey, blackcurrant Kenyan pour-over.",
+      "saidSrc": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.244237%2C76.937208",
+      "src": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html"
+    },
+    {
+      "id": "venue:kz-cbrb_karaganda-karaganda",
+      "n": "CBRB Karaganda",
+      "city": "Karaganda",
+      "kind": "Open roastery café",
+      "t": "roastery",
+      "why": "Coal-region open café built around handcrafting and visible bean handling.",
+      "order": "Sand-brewed DUNE coffee",
+      "addr": "Stepnoy-2 district, 2/2",
+      "x": 1.783,
+      "y": 0.51,
+      "lat": 49.17673,
+      "lon": 74.18113,
+      "prec": "city",
+      "web": "https://coffeeboom.kz/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=CBRB%20Karaganda%2C%20Stepnoy-2%20district%2C%202/2%2C%20Kazakhstan",
+      "src": "https://coffeeboom.kz/en/formats/cbrb/"
+    },
+    {
+      "id": "venue:kz-cbrb_kostanay-kostanay",
+      "n": "CBRB Kostanay",
+      "city": "Kostanay",
+      "kind": "Open roastery café",
+      "t": "roastery",
+      "why": "City’s first fully open roasting area and art space.",
+      "order": "Open-roastery coffee",
+      "addr": "Tauelsizdik street, 48",
+      "x": -0.865,
+      "y": 1.508,
+      "lat": 52.06156,
+      "lon": 62.93727,
+      "prec": "city",
+      "web": "https://coffeeboom.kz/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=CBRB%20Kostanay%2C%20Tauelsizdik%20street%2C%2048%2C%20Kazakhstan",
+      "src": "https://coffeeboom.kz/en/formats/cbrb/"
+    },
+    {
+      "id": "venue:kz-tary_akmeshit-astana",
+      "n": "TARY Akmeshit",
+      "city": "Astana",
+      "kind": "Ethno coffee shop",
+      "t": "cafe",
+      "why": "Round-the-clock ethno café serving kurt, talkan, kumys and wild-herb teas.",
+      "order": "Coffee with kurt or talkan latte",
+      "addr": "ulica Akmeshit, 1/3",
+      "x": 1.079,
+      "y": 1.175,
+      "lat": 51.12828,
+      "lon": 71.43047,
+      "prec": "city",
+      "hours": "24 hours",
+      "web": "https://sandyqgroup.com/tary",
+      "reach": "Zarechne district, near exit to Turgun Avenue",
+      "said": "Guests praise the cosy hall, baristas and signature Tary tea, though waits can be long.",
+      "saidSrc": "https://astanews.kz/mesta/kofejnya-tary-ulicza-akmeshit-astana/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=TARY%20Akmeshit%2C%20ulica%20Akmeshit%2C%201/3%2C%20Kazakhstan",
+      "src": "https://astanews.kz/mesta/kofejnya-tary-ulicza-akmeshit-astana/"
+    },
+    {
+      "id": "venue:kz-tary_kolsay-kolsai_lake",
+      "n": "TARY Kolsay",
+      "city": "Kolsai Lake, Almaty Region",
+      "kind": "Scenic ethno café",
+      "t": "cafe",
+      "why": "Mountain-lake setting with camelccino and balcony views over emerald water.",
+      "order": "Camelccino with lake view",
+      "addr": "Ultarakova Street, 5a, Sati village",
+      "x": 2.716,
+      "y": -1.581,
+      "lat": 43.25249,
+      "lon": 76.9115,
+      "prec": "city",
+      "web": "https://sandyqgroup.com/tary",
+      "reach": "Tour to Kolsai Lake; sit on balcony or arched-window floor",
+      "said": "A traveller found the camel-milk cappuccino well balanced and the lake view striking.",
+      "saidSrc": "https://www.doubleskinnymacchiato.com/2026/11/best-specialty-coffee-shops-almaty-kazakhstan.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=TARY%20Kolsay%2C%20Ultarakova%20Street%2C%205a%2C%20Sati%20village%2C%20Kazakhstan",
+      "src": "https://2gis.kz/almaty/branches/70000001063134360"
+    },
+    {
+      "id": "venue:kz-tary_sarajshyk-astana",
+      "n": "TARY Sarajshyk",
+      "city": "Astana",
+      "kind": "Ethno coffee shop",
+      "t": "cafe",
+      "why": "Only Astana TARY address described as open all day, with prayer room.",
+      "order": "Akt soup with coffee or herbal tea",
+      "addr": "ulica Sarajshyk, 34/3",
+      "x": 1.079,
+      "y": 1.175,
+      "lat": 51.12828,
+      "lon": 71.43047,
+      "prec": "city",
+      "hours": "24 hours",
+      "web": "https://sandyqgroup.com/tary",
+      "reach": "Left bank, in the same building as Sandyq restaurant",
+      "said": "Visitors call the ethno interior museum-like and highlight its ak sorpa and library.",
+      "saidSrc": "https://astanews.kz/mesta/kofejnya-tary-ulicza-sarajshyk-astana/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=TARY%20Sarajshyk%2C%20ulica%20Sarajshyk%2C%2034/3%2C%20Kazakhstan",
+      "src": "https://astanews.kz/mesta/kofejnya-tary-ulicza-sarajshyk-astana/"
+    }
+  ],
+  "towns": [
+    ["Almaty", 2.716, -1.581, 1977011],
+    ["Astana", 1.081, 1.195, 1544142],
+    ["Shymkent", 0.774, -2.09, 1200000],
+    ["Karagandy", 1.506, 0.716, 497777],
+    ["Aktau", -4.122, -1.195, 147443],
+    ["Karaganda", 1.783, 0.51, 0],
+    ["Kolsai Lake", 2.716, -1.581, 0],
+    ["Kostanay", -0.865, 1.508, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 7860.0],
+      ["2015", 7666.0],
+      ["2016", 7438.0],
+      ["2017", 10955.0],
+      ["2018", 12373.0],
+      ["2019", 14724.0],
+      ["2020", 11952.0],
+      ["2021", 10859.0],
+      ["2022", 15585.0],
+      ["2023", 20674.0]
+    ],
+    "per_capita_consumption": [["2019", 0.7], ["2020", 0.57], ["2021", 0.51], ["2022", 0.76]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Almaty sit-down culture",
+      "d": "Almaty emphasizes seated cafés, leisurely breakfasts and a wider specialty offering.",
+      "src": "https://alataucitybank.kz/business/osim/articles/chem-otlichayutsya-kofeynye-predpochteniya-astany-almaty-zapada-i-regionov-mnenie-pavla-serikova"
+    },
+    {
+      "n": "Astana express habit",
+      "d": "Astana favors fast express formats near offices, with coffee grabbed between meetings.",
+      "src": "https://alataucitybank.kz/business/osim/articles/chem-otlichayutsya-kofeynye-predpochteniya-astany-almaty-zapada-i-regionov-mnenie-pavla-serikova"
+    },
+    {
+      "n": "Coffee with milk",
+      "d": "Kazakh coffee is commonly taken with milk, mirroring the country’s milk-tea tradition.",
+      "src": "https://perfectdailygrind.com/2023/06/kazakhstan-specialty-coffee/"
+    },
+    {
+      "n": "Festive instant-coffee tin",
+      "d": "Soviet-era instant coffee in branded tins was displayed on festive tables as a status item.",
+      "src": "https://www.caravan.kz/society/pochemu-v-kazahstane-ljubjat-chaj-s-molokom-i-pri-chem-tut-himiki-iz-belgii/"
+    },
+    {
+      "n": "Paper-cup strolling",
+      "d": "City drinkers increasingly walk with paper-cup lattes and iced coffee as a casual urban habit.",
+      "src": "https://www.caravan.kz/society/pochemu-v-kazahstane-ljubjat-chaj-s-molokom-i-pri-chem-tut-himiki-iz-belgii/"
+    },
+    {
+      "n": "Western specialty shift",
+      "d": "Aktau, Atyrau and Aqtobe have rapidly grown filter, alternative brewing and specialty projects.",
+      "src": "https://alataucitybank.kz/business/osim/articles/chem-otlichayutsya-kofeynye-predpochteniya-astany-almaty-zapada-i-regionov-mnenie-pavla-serikova"
+    }
+  ],
+  "words": [
+    {
+      "n": "Maghan bir kofe kerek, ötinemin (Маған бір кофе керек, өтінемін)",
+      "d": "I’d like one coffee, please.",
+      "use": "Polite Kazakh order in an Almaty café.",
+      "src": "https://lingofly.ai/english/kk/phrasebook/d-cafe/"
+    },
+    {
+      "n": "Maghan süt qosylghan kofe bolsa (Маған сүт қосылған кофе болса)",
+      "d": "I’d like a coffee with milk.",
+      "use": "Kazakh phrase for ordering milky coffee.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENKK/ENKK031.HTM"
+    },
+    {
+      "n": "Qantpen (Қантпен)",
+      "d": "With sugar, please.",
+      "use": "Add sugar to a coffee order.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENKK/ENKK031.HTM"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Astana Coffee Expo",
+      "d": "Three-day industry exhibition for roasters, baristas, equipment and coffee suppliers.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Astana",
+      "x": 1.081,
+      "y": 1.195,
+      "src": "https://shanger.kz/en/posts/post-1788715905714"
+    },
+    {
+      "n": "Qazaqstan Coffee Festival",
+      "d": "Market, cuppings, masterclasses and a professional Kazakh barista championship.",
+      "when": "May 2025",
+      "m": 5,
+      "city": "Almaty",
+      "x": 2.716,
+      "y": -1.581,
+      "src": "https://qazaqstancoffeefestival.kz/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Classic espresso",
+      "p": "about $1.70",
+      "y": 2024,
+      "city": "Astana and Almaty",
+      "src": "https://kz.kursiv.media/en/2025-02-17/engk-yeri-kazakhstans-coffee-craze-gets-pricey-espresso-costs-up-16/"
+    },
+    {
+      "n": "Latte",
+      "p": "about $2.50",
+      "y": 2024,
+      "city": "Astana and Almaty",
+      "src": "https://kz.kursiv.media/en/2025-02-17/engk-yeri-kazakhstans-coffee-craze-gets-pricey-espresso-costs-up-16/"
+    },
+    {
+      "n": "Roaster entry-price coffee per kg",
+      "p": "average ₸10,000",
+      "y": 2025,
+      "city": "Kazakhstan",
+      "src": "https://backend.qahwaworld.com/who-roasts-coffee-in-kazakhstan-poster-research/"
+    },
+    {
+      "n": "Seventy Coffee Brazil Cerrado, 250 g",
+      "p": "4,000 KZT",
+      "y": 2026,
+      "city": "Almaty",
+      "src": "https://seventycoffee.kz/llm-info"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "AKKU Coffee Roasters",
+      "city": "Almaty",
+      "d": "Buy filter-brewing beans and its new farm-specific coffee lines.",
+      "src": "https://shanger.kz/en/posts/post-1788715905714"
+    },
+    {
+      "n": "Bowler Coffee Roasters",
+      "city": "Almaty",
+      "d": "Foreign-founded specialty roaster; buy fresh roasted specialty beans.",
+      "src": "https://stir-tea-coffee.com/features/in-tea-loving-kazakhstan-a-coffee-culture-grows/"
+    },
+    {
+      "n": "JumpingGoat Coffee",
+      "city": "Almaty",
+      "d": "Local specialty roaster; buy roasted beans for café or home brewing.",
+      "src": "https://stir-tea-coffee.com/features/in-tea-loving-kazakhstan-a-coffee-culture-grows/"
+    },
+    {
+      "n": "Master Coffee Roasters",
+      "city": "Astana and Almaty",
+      "d": "Buy retail roasted beans and its café blends.",
+      "src": "https://backend.qahwaworld.com/who-roasts-coffee-in-kazakhstan-poster-research/"
+    },
+    {
+      "n": "Quality Cups",
+      "city": "Almaty",
+      "d": "Buy freshly roasted, ground and capsule coffee made in Kazakhstan.",
+      "src": "https://shanger.kz/en/posts/post-1788715905714"
+    },
+    {
+      "n": "Serikov Coffee Company",
+      "city": "Karaganda",
+      "d": "Early Kazakh roaster; buy its roasted beans and café-style blends.",
+      "src": "https://the-steppe.com/business/lyubit-lyudey-i-lyubit-kofe-kak-razvivaetsya-kofeynyy-biznes-i-kultura-kofe-v-kazahstane"
+    },
+    {
+      "n": "Seventy Coffee",
+      "city": "Almaty",
+      "d": "Buy 100% Arabica espresso, filter lots and drip bags.",
+      "web": "https://seventycoffee.kz/",
+      "src": "https://seventycoffee.kz/llm-info"
+    },
+    {
+      "n": "Vanilla Coffee Shop",
+      "city": "Almaty",
+      "d": "Kazakh-founded roaster and café brand; buy its roasted coffee.",
+      "src": "https://the-steppe.com/business/lyubit-lyudey-i-lyubit-kofe-kak-razvivaetsya-kofeynyy-biznes-i-kultura-kofe-v-kazahstane"
+    }
+  ],
+  "history": [
+    {
+      "n": "Early Shymkent coffeeshop",
+      "y": "1997",
+      "s": 1997,
+      "d": "Elena Kharitidi opened an early imported-machine coffee bar in Shymkent.",
+      "src": "https://stir-tea-coffee.com/features/in-tea-loving-kazakhstan-a-coffee-culture-grows/"
+    },
+    {
+      "n": "First specialty roaster",
+      "y": "2009",
+      "s": 2009,
+      "d": "Serikov Coffee Company began one of Kazakhstan’s first professional local roasting operations in Karaganda.",
+      "src": "https://the-steppe.com/business/lyubit-lyudey-i-lyubit-kofe-kak-razvivaetsya-kofeynyy-biznes-i-kultura-kofe-v-kazahstane"
+    },
+    {
+      "n": "Traveler’s Coffee entry",
+      "y": "2011",
+      "s": 2011,
+      "d": "Traveler’s Coffee entered the Kazakh market.",
+      "src": "https://stir-tea-coffee.com/features/in-tea-loving-kazakhstan-a-coffee-culture-grows/"
+    },
+    {
+      "n": "Costa Coffee entry",
+      "y": "2012",
+      "s": 2012,
+      "d": "Costa Coffee opened in Kazakhstan.",
+      "src": "https://stir-tea-coffee.com/features/in-tea-loving-kazakhstan-a-coffee-culture-grows/"
+    },
+    {
+      "n": "Spectre Coffee launch",
+      "y": "2015",
+      "s": 2015,
+      "d": "Spectre Coffee began roasting and running a shop, retail store and barista training centre.",
+      "src": "https://kz.kursiv.media/en/2025-02-17/engk-yeri-kazakhstans-coffee-craze-gets-pricey-espresso-costs-up-16/"
+    },
+    {
+      "n": "Starbucks entry",
+      "y": "2015",
+      "s": 2015,
+      "d": "Starbucks entered the country, marking the arrival of a major global chain.",
+      "src": "https://stir-tea-coffee.com/features/in-tea-loving-kazakhstan-a-coffee-culture-grows/"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:kz-8fed6d93"}
+}

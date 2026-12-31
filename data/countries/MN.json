@@ -1,0 +1,543 @@
+{
+  "iso": "MN",
+  "name": "Mongolia",
+  "region": "Asia",
+  "sub": "Eastern Asia",
+  "grows": "no",
+  "culture": "Historically a milk-tea (suutei tsai) nation, Mongolia's coffee culture is recent and import-driven, centered in Ulaanbaatar. Young urbanites and specialty roasters have grown the scene since the 2010s, blending international café trends with nomadic ger settings.",
+  "cultureSrc": "https://stir-tea-coffee.com/features/frigid-mongolia-warms-to-coffee/",
+  "growing": "Mongolia grows no coffee (FAO records zero green-coffee production); the market is 100% import-dependent, with roughly 1,100 tons imported in 2025.",
+  "growingSrc": "https://www.ibicrossborder.com/upload/ai_report/en/pdf/20260719003701-cf1f52388e.pdf",
+  "capital": "Ulaanbaatar",
+  "lang": "mn-MN",
+  "top": 2959,
+  "recipes": [
+    {
+      "id": "recipe:mn-572a66f7",
+      "n": "Doubleshot Coffee",
+      "ing": "Espresso, hot chocolate, coconut syrup, heavy cream.",
+      "how": "Combine and serve as a special hot coffee drink.",
+      "src": "https://www.modernnomads.mn/menu-viewer-doubleshot"
+    },
+    {
+      "id": "recipe:mn-9c9a5385",
+      "n": "Irish Coffee",
+      "ing": "Whiskey, espresso, cream.",
+      "how": "Combine as a hot coffee cocktail.",
+      "src": "https://www.modernnomads.mn/menu-viewer-doubleshot"
+    },
+    {
+      "id": "recipe:mn-90521c5f",
+      "n": "Mexican Coffee",
+      "ing": "Espresso, tequila, coffee liquor, milk.",
+      "how": "Combine as a hot spiced-coffee style special.",
+      "src": "https://www.modernnomads.mn/menu-viewer-doubleshot"
+    },
+    {
+      "id": "recipe:mn-c7367293",
+      "n": "Potala Coffee",
+      "ing": "Coffee and shar tos, Mongolian butter.",
+      "how": "Served as Potala Coffee with a slightly grainy buttered texture.",
+      "src": "https://note.com/eri_voyage/n/n94e2b4bca9de?hl=en"
+    },
+    {
+      "id": "recipe:mn-08fb011b",
+      "n": "Shierchi / Yvlik coffee",
+      "ing": "About 5 g deep-roasted beans per person, ground to powder; boiled water; optional spices",
+      "how": "Grind beans, add powder and boiled water with spices in the Yvlik steel pot; over low fire, remove just before boiling, add a little water, and repeat three times, then let grounds settle and pour",
+      "src": "https://www.coffeesearch.net/coffee44465.html"
+    },
+    {
+      "id": "recipe:mn-c8c6bfaa",
+      "n": "Traditional Mongolian coffee (Ulamjlalyn Mongol kofe)",
+      "ing": "About 2 tablespoons ground coffee (medium-fine) per cup of water; milk and sugar optional",
+      "how": "Boil water, steep the ground coffee in a cloth or paper filter in the boiling water for several minutes, remove the filter, pour into cups, add milk/sugar to taste",
+      "src": "https://coffee.webador.ie/all-about-coffee/asia/mongolian-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Yvlik",
+      "use": "Steel pot with long handles used to brew traditional Shierchi coffee, simmered three times",
+      "src": "https://www.coffeesearch.net/coffee44465.html",
+      "m": "cezve",
+      "l": "briki"
+    },
+    {
+      "n": "Tsaagan buu",
+      "use": "Small handleless cup for serving traditional coffee",
+      "src": "https://coffee.webador.ie/all-about-coffee/asia/mongolian-coffee",
+      "m": "finjan",
+      "l": "piala"
+    },
+    {
+      "n": "Kazan",
+      "use": "Large kettle/pot used for brewing Mongolian milk tea and coffee over fire",
+      "src": "http://teamoty.com/chay-po-mongolski/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "kazan"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mn-cohi_haus-ulaanbaatar",
+      "n": "Cōhi Haus",
+      "city": "Ulaanbaatar",
+      "kind": "Slow coffee bar",
+      "t": "cafe",
+      "why": "No espresso machines; offers rare sand-brewed Turkish coffee and siphon",
+      "order": "Sand-brewed Turkish coffee or siphon brew",
+      "addr": "Seoul Street, building 31, 2nd khoroo",
+      "x": 0.826,
+      "y": 0.462,
+      "lat": 47.91319,
+      "lon": 106.90931,
+      "prec": "venue",
+      "hours": "Mon–Fri 08:00–19:00, Sat–Sun 09:00–19:00",
+      "rail": "Дунд гол ᠳᠤᠮᠳᠠ ᠭᠣᠣᠯ (610 m)",
+      "bus": "Хүнсний 20 (350 m)",
+      "said": "A manual-brewing bar with no espresso machines, where the slow bar itself is part of the experience.",
+      "saidSrc": "https://heymongolia.com/places/cohi-haus",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.913188%2C106.909313",
+      "src": "https://heymongolia.com/places/cohi-haus"
+    },
+    {
+      "id": "venue:mn-ortoo_coffee_shop-kharkhorin",
+      "n": "Ortoo Coffee Shop",
+      "city": "Kharkhorin",
+      "kind": "Monastery-area coffee shop",
+      "t": "cafe",
+      "why": "Freshly roasted specialty coffee at historic Erdene Zuu Monastery in Kharkhorin",
+      "order": "Espresso, banana cake or chocolate brownie",
+      "addr": "Erdenezuu Monastery, Kharkhorin 62101",
+      "x": -0.402,
+      "y": 0.13,
+      "lat": 47.19751,
+      "lon": 102.84151,
+      "prec": "venue",
+      "hours": "Daily 07:00–22:00",
+      "said": "A small food-court shop behind Erdene Zuu's souvenir shops with great coffee, clean toilets and warm hospitality.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g778615-d33122856-Reviews-Ortoo_Coffee_Shop-Kharkhorin_Ovorkhangai_Province.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.197514%2C102.84151",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g778615-d33122856-Reviews-Ortoo_Coffee_Shop-Kharkhorin_Ovorkhangai_Province.html"
+    },
+    {
+      "id": "venue:mn-ubean_coffee_house_roasterie-ulaanbaatar",
+      "n": "UBean Coffee House & Roasterie",
+      "city": "Ulaanbaatar",
+      "kind": "Coffee roasterie & bakery",
+      "t": "roastery",
+      "why": "Local roasterie-cum-bakery in a cultural center across from the night market",
+      "order": "House-roasted coffee or a chocolate chip cookie",
+      "addr": "Nam Yan Ju St, Mongol NamYanJu Cultural Center, 2nd Floor",
+      "x": 0.836,
+      "y": 0.461,
+      "lat": 47.90995,
+      "lon": 106.94294,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30–21:00, Sat 9:00–20:00, Sun 11:00–19:00",
+      "web": "https://www.ubean.mn/",
+      "rail": "Dundgol (970 m)",
+      "bus": "Night Plaza (70 m)",
+      "said": "A cozy roastery with friendly young owners, high-quality coffee, good value and weekend open-mic events.",
+      "saidSrc": "https://exa.ai/library/place/kvpp0wjjwqc",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.909945%2C106.942938",
+      "src": "https://thirddesk.co/mongolia/ulaanbaatar/ubean-coffee-house-and-roasterie"
+    },
+    {
+      "id": "venue:mn-uruhan_coffee_shop-ulaanbaatar",
+      "n": "Uruhan Coffee Shop",
+      "city": "Ulaanbaatar",
+      "kind": "Ger coffee shop",
+      "t": "cafe",
+      "why": "Coffee served inside a traditional Mongolian ger, evoking nomadic life",
+      "order": "Uruhan Hot Coffee or honey milk",
+      "addr": "WW73+83M, SBD - 4 khoroo",
+      "x": 0.824,
+      "y": 0.462,
+      "lat": 47.91334,
+      "lon": 106.90267,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:00–21:00, Sat–Sun 8:00–21:00",
+      "web": "http://www.uruhancoffee.shop/",
+      "rail": "Дунд гол ᠳᠤᠮᠳᠠ ᠭᠣᠣᠯ (860 m)",
+      "bus": "Aeroflot (120 m)",
+      "said": "A nomadic ger café with flavorful coffee and honey milk, peaceful interior and a sunny outdoor deck.",
+      "saidSrc": "https://exa.ai/library/place/02x55pjy85x",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.913338%2C106.902672",
+      "src": "https://www.uruhancoffee.shop/en/feedback"
+    },
+    {
+      "id": "venue:mn-roc_caffeine_bar_root_of_coffea-ulaanbaatar",
+      "n": "ROC Caffeine Bar (Root of Coffea)",
+      "city": "Ulaanbaatar",
+      "kind": "Specialty roaster & bar",
+      "t": "roastery",
+      "why": "Mongolia's homegrown roaster with a visible roasting room and SCA-featured branding",
+      "order": "Flat white (praised), AeroPress or siphon",
+      "addr": "VWP6+PCP, HUD - 11 khoroo",
+      "x": 0.827,
+      "y": 0.451,
+      "lat": 47.88684,
+      "lon": 106.91108,
+      "prec": "venue",
+      "hours": "Daily 07:00–20:00",
+      "web": "http://roc.mn/",
+      "bus": "ХААИС (30 m)",
+      "said": "A glassed-in roasting room where guests watch seasonal Latin American and African beans being roasted.",
+      "saidSrc": "https://worldcoffeemap.com/reviews/ulaanbaatar/roc-caffeine-bar",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.886837%2C106.911078",
+      "src": "https://worldcoffeemap.com/reviews/ulaanbaatar/roc-caffeine-bar"
+    },
+    {
+      "id": "venue:mn-science_cafe-darkhan_buural",
+      "n": "Science Café",
+      "city": "Darkhan (Buural)",
+      "kind": "Science-themed café",
+      "t": "cafe",
+      "why": "Unusual café-cum-science-museum in an old campus courtyard outside central Ulaanbaatar",
+      "order": "Americano or a specialty tea",
+      "addr": "FX5F+735, former university campus",
+      "x": 0.528,
+      "y": 1.147,
+      "lat": 49.45814,
+      "lon": 105.97273,
+      "prec": "venue",
+      "hours": "Daily 09:00–20:00",
+      "web": "https://sciencecafe.mn/",
+      "said": "An unusual, cozy café at the end of an old university campus where visitors can try hands-on science exhibits.",
+      "saidSrc": "https://exa.ai/library/place/xtkc204kqr4",
+      "caution": "Listed in Darkhan but described as outside central Ulaanbaatar",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=49.458137%2C105.972734",
+      "src": "https://heymongolia.com/places/science-cafe-darkhan"
+    },
+    {
+      "id": "venue:mn-mingo_coffee_house-darkhan",
+      "n": "MINGO Coffee House",
+      "city": "Darkhan",
+      "kind": "Coffee house",
+      "t": "cafe",
+      "why": "The standout coffee house in northern Darkhan, hosting events and live performances",
+      "order": "Latte and a cake",
+      "addr": "Ground floor of the Grand Yaak hotel, Darkhan road",
+      "x": 0.517,
+      "y": 1.162,
+      "lat": 49.49224,
+      "lon": 105.93616,
+      "prec": "city",
+      "hours": "Daily 07:00–22:00",
+      "said": "Darkhan's best-known, long-running café in a hotel ground floor, busy and loved by locals, students and visitors.",
+      "saidSrc": "https://heymongolia.com/places/mingo-coffee-house",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=MINGO%20Coffee%20House%2C%20Ground%20floor%20of%20the%20Grand%20Yaak%20hotel%2C%20Darkhan%20road%2C%20Mongolia",
+      "src": "https://heymongolia.com/places/mingo-coffee-house"
+    },
+    {
+      "id": "venue:mn-potala_coffee_shop-ulaanbaatar",
+      "n": "Potala Coffee Shop",
+      "city": "Ulaanbaatar",
+      "kind": "Tibetan-themed café",
+      "t": "cafe",
+      "why": "Tibetan Buddhist décor near Gandantegchinlen Monastery with panoramic 11th-floor views",
+      "order": "Chai latte, butter coffee or tsampa cake",
+      "addr": "Road in front of Tuul Restaurant / 16, BGD - 2 khoroo",
+      "local": "Туул рестораны урдуурх зам / 16, BGD - 2 khoroo",
+      "x": 0.828,
+      "y": 0.465,
+      "lat": 47.91847,
+      "lon": 106.9177,
+      "prec": "city",
+      "hours": "Open till 21:00",
+      "said": "11th-floor Tibetan-themed café with city and Gandan Monastery views, prayer flags and a peaceful vibe.",
+      "saidSrc": "https://wanderboat.ai/restaurants/mongolia/ulaanbaatar/potala-coffee-shop/MIY_PW1rRemWYjlCTyawAA",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Potala%20Coffee%20Shop%2C%20Road%20in%20front%20of%20Tuul%20Restaurant%20/%2016%2C%20BGD%20-%202%20khoroo%2C%20Mongolia",
+      "src": "https://wanderboat.ai/restaurants/mongolia/ulaanbaatar/potala-coffee-shop/MIY_PW1rRemWYjlCTyawAA"
+    },
+    {
+      "id": "venue:mn-zaya_s_coffee_roastery-erdenet",
+      "n": "Zaya's Coffee Roastery",
+      "city": "Erdenet",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Rare in-house roastery café outside the capital in Erdenet",
+      "order": "Filter coffee from their own roast",
+      "addr": "Central Erdenet",
+      "x": -0.034,
+      "y": 0.948,
+      "lat": 49.02761,
+      "lon": 104.04439,
+      "prec": "city",
+      "hours": "Mon–Fri 07:00–20:00, Sat–Sun 08:00–20:00",
+      "said": "A cosy Erdenet café that roasts its own beans, rare outside the capital, a road-trip stop for filter coffee.",
+      "saidSrc": "https://heymongolia.com/places/zaya-s-coffee-roastery",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Zaya%27s%20Coffee%20Roastery%2C%20Central%20Erdenet%2C%20Mongolia",
+      "src": "https://heymongolia.com/places/zaya-s-coffee-roastery"
+    },
+    {
+      "id": "venue:mn-peaberry_coffee_house-ulaanbaatar",
+      "n": "PeaBerry Coffee House",
+      "city": "Ulaanbaatar",
+      "kind": "Specialty coffee house & roasterie",
+      "t": "roastery",
+      "why": "Small specialty roasterie in the city center with fresh-roast beans and siphon brewing",
+      "order": "Flat white, Tanzanian drip or siphon Brazil",
+      "addr": "Seoul street, Exquisite Center, Sukhbaatar district, 3rd khoroo",
+      "x": 0.825,
+      "y": 0.463,
+      "lat": 47.91356,
+      "lon": 106.90606,
+      "prec": "street",
+      "hours": "Daily 09:00–22:00",
+      "rail": "Дунд гол ᠳᠤᠮᠳᠠ ᠭᠣᠣᠯ (730 m)",
+      "bus": "Улсын их дэлгүүр (310 m)",
+      "said": "A small central specialty roasterie praised for a solid flat white and freshly roasted beans, with siphon service.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g293956-d7615116-Reviews-PeaBerry_Coffee_House-Ulaanbaatar.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=PeaBerry%20Coffee%20House%2C%20Seoul%20street%2C%20Exquisite%20Center%2C%20Sukhbaatar%20district%2C%203rd%20khoroo%2C%20Mongolia",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g293956-d7615116-Reviews-PeaBerry_Coffee_House-Ulaanbaatar.html"
+    }
+  ],
+  "towns": [
+    ["Ulan Bator", 0.818, 0.46, 844818],
+    ["Erdenet", -0.023, 0.95, 97814],
+    ["Darhan", 0.513, 1.159, 83883],
+    ["Kharkhorin", -0.411, 0.128, 8977]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1449.0],
+      ["2015", 1558.0],
+      ["2016", 1622.0],
+      ["2017", 1907.0],
+      ["2018", 1953.0],
+      ["2019", 2141.0],
+      ["2020", 5342.0],
+      ["2021", 3308.0],
+      ["2022", 3881.0],
+      ["2023", 3389.0]
+    ],
+    "per_capita_consumption": [["2019", 0.65], ["2020", 1.59], ["2021", 0.97], ["2022", 1.12]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Ask before sweetening",
+      "d": "Some shops automatically add milk or sugar; ask for additions only if wanted.",
+      "src": "https://www.ubpost.mn/a/11295"
+    },
+    {
+      "n": "Elder-first",
+      "d": "Do not start drinking hot coffee before the eldest person at the table has begun theirs.",
+      "src": "https://www.sublearn.com/learn/mn/phrases/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD-%D0%BA%D0%BE%D1%84%D0%B5"
+    },
+    {
+      "n": "Favour hot",
+      "d": "Hot drinks are preferred even in summer; ice-cold coffee can be avoided for bodily balance.",
+      "src": "https://www.sublearn.com/learn/mn/phrases/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD-%D0%BA%D0%BE%D1%84%D0%B5"
+    },
+    {
+      "n": "Two-hand serving",
+      "d": "Offer or receive a coffee cup with both hands, or the right hand supported by the left, as a sign of respect.",
+      "src": "https://www.sublearn.com/learn/mn/phrases/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD-%D0%BA%D0%BE%D1%84%D0%B5"
+    }
+  ],
+  "words": [
+    {
+      "n": "Neg kofe ögööch (Нэг кофе өгөөч)",
+      "d": "One cup of coffee, please.",
+      "use": "Basic café order.",
+      "src": "https://hangulhada.com/en/mn/lessons/mission-cafe-order/"
+    },
+    {
+      "n": "Tootsoogoo khiie (Тооцоогоо хийе)",
+      "d": "I'll pay / bill, please.",
+      "use": "Ask to pay.",
+      "src": "https://hangulhada.com/en/mn/lessons/mission-cafe-order/"
+    },
+    {
+      "n": "avch yavna (авч явна)",
+      "d": "To go.",
+      "use": "Ask for takeaway.",
+      "src": "https://hangulhada.com/en/mn/lessons/mission-cafe-order/"
+    },
+    {
+      "n": "avya (авъя)",
+      "d": "I'll take it.",
+      "use": "Standard ordering verb, as in neg kofe avya (нэг кофе авъя, I will take one coffee).",
+      "src": "https://www.sublearn.com/learn/mn/phrases/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD-%D0%BA%D0%BE%D1%84%D0%B5"
+    },
+    {
+      "n": "khaluun kofe (халуун кофе)",
+      "d": "Hot coffee.",
+      "use": "Ask for a hot drink.",
+      "src": "https://www.sublearn.com/learn/mn/phrases/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD-%D0%BA%D0%BE%D1%84%D0%B5"
+    },
+    {
+      "n": "möstei (мөстэй)",
+      "d": "With ice / iced.",
+      "use": "Specify an iced coffee.",
+      "src": "https://hangulhada.com/en/mn/lessons/mission-cafe-order/"
+    },
+    {
+      "n": "süütei kofe (сүүтэй кофе)",
+      "d": "Coffee with milk.",
+      "use": "Order a milky coffee.",
+      "src": "https://www.sublearn.com/learn/mn/phrases/%D1%85%D0%B0%D0%BB%D1%83%D1%83%D0%BD-%D0%BA%D0%BE%D1%84%D0%B5"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Kofe Naadgai 2026",
+      "d": "Jack's Coffee competition day at Misheel Expo, with category entries.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Ulaanbaatar",
+      "x": 0.818,
+      "y": 0.46,
+      "src": "https://jacks.coffee/naadgai/register/"
+    },
+    {
+      "n": "Mongolian Barista Championship at Resto Expo",
+      "d": "National barista championship held during Resto Expo; 22 finalists competed for prizes.",
+      "when": "September 2018",
+      "m": 9,
+      "city": "Ulaanbaatar",
+      "x": 0.818,
+      "y": 0.46,
+      "src": "https://news.mn/r/2003302/"
+    },
+    {
+      "n": "Origin Mongolian Barista Championship 2026",
+      "d": "Second annual Origin Mongolian Barista Championship, with top five finalists and roasting showcase.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Ulaanbaatar",
+      "x": 0.818,
+      "y": 0.46,
+      "src": "https://unread.today/c/insight-origin"
+    },
+    {
+      "n": "Specialty Coffee Fest 2026",
+      "d": "Specialty-coffee festival with champion masterclass, tastings, latte-art workshop and roasting demo.",
+      "when": "May 2026",
+      "m": 5,
+      "city": "Ulaanbaatar",
+      "x": 0.818,
+      "y": 0.46,
+      "src": "https://specialtycoffee.mn/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Americano at UBean",
+      "p": "₮7,900",
+      "y": 2026,
+      "city": "Ulaanbaatar",
+      "src": "https://www.ubean.mn/menu/coffee/"
+    },
+    {
+      "n": "Doubleshot Coffee special",
+      "p": "₮17,900",
+      "y": 2026,
+      "city": "Ulaanbaatar",
+      "src": "https://www.modernnomads.mn/menu-viewer-doubleshot"
+    },
+    {
+      "n": "Jack's Wildcat espresso blend beans",
+      "p": "₮34,000",
+      "y": 2026,
+      "city": "Ulaanbaatar",
+      "src": "https://jacks.coffee/"
+    },
+    {
+      "n": "Typical café coffee range",
+      "p": "₮8,000–15,000",
+      "y": 2026,
+      "city": "Ulaanbaatar",
+      "src": "https://meanwhileinmongolia.com/coffee-shops-ulaanbaatar/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Caffe Bene",
+      "city": "Ulaanbaatar",
+      "d": "Buy small-batch roasted house beans and drip-bag coffee.",
+      "web": "https://caffebene.mn/en",
+      "src": "https://caffebene.mn/en/brand/history"
+    },
+    {
+      "n": "Caffe Fonte",
+      "city": "Ulaanbaatar",
+      "d": "Buy locally roasted retail beans from the Fonte label.",
+      "src": "https://www.ebrd.com/home/news-and-events/news/2023/a-world-in-every-cup-exploring-coffee-cultures-from-ebrd-regions.html"
+    },
+    {
+      "n": "Jack's Coffee",
+      "city": "Ulaanbaatar",
+      "d": "Buy Wildcat espresso blend, Brazil single origin and drip bags.",
+      "web": "https://jacks.coffee/",
+      "src": "https://jacks.coffee/"
+    },
+    {
+      "n": "ROC",
+      "city": "Ulaanbaatar",
+      "d": "Buy single-origin Brazil, Colombia, Ethiopia, Tanzania, Honduras beans.",
+      "web": "https://roc.mn/en",
+      "src": "https://roc.mn/en/brand"
+    },
+    {
+      "n": "UBean",
+      "city": "Ulaanbaatar",
+      "d": "Order espresso, cold brew, orange espresso and frozen lattes.",
+      "web": "https://www.ubean.mn/",
+      "src": "https://www.ubean.mn/menu/coffee/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Caffe Bene enters Mongolia",
+      "y": "2013",
+      "s": 2013,
+      "d": "Caffe Bene expanded into Mongolia, joining a fast-growing Ulaanbaatar café market.",
+      "src": "https://caffebene.mn/en/brand/history"
+    },
+    {
+      "n": "Jack's Coffee opens",
+      "y": "2013",
+      "s": 2013,
+      "d": "Jack's Coffee began serving hand-brewed coffee as Ulaanbaatar's café culture expanded.",
+      "src": "https://jacks.coffee/about/"
+    },
+    {
+      "n": "ROC roastery-café opens",
+      "y": "2016",
+      "s": 2016,
+      "d": "ROC opened its first branch and roastery in Zaisan, Ulaanbaatar.",
+      "src": "https://roc.mn/en/about"
+    },
+    {
+      "n": "Caffe Bene roastery online",
+      "y": "2017",
+      "s": 2017,
+      "d": "Caffe Bene commissioned what it called Mongolia's largest coffee roastery.",
+      "src": "https://caffebene.mn/en/brand/history"
+    },
+    {
+      "n": "Caffe Fonte launched",
+      "y": "2023",
+      "s": 2023,
+      "d": "Caffe Bene introduced Caffe Fonte, a national coffee-shop and retail coffee brand.",
+      "src": "https://www.ebrd.com/home/news-and-events/news/2023/a-world-in-every-cup-exploring-coffee-cultures-from-ebrd-regions.html"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:mn-c8c6bfaa"}
+}

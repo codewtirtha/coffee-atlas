@@ -1,0 +1,513 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "gown",
+        "c": "#2f2b30",
+        "n": "L",
+        "l": "trouser",
+        "d": "#e3cf9f",
+        "h": "veil",
+        "e": "#2f2b30",
+        "r": "braids",
+        "x": [["cloak", "#2f2b30"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "baggy",
+        "d": "#8a7560",
+        "h": "turban",
+        "e": "#ccd2b3",
+        "b": 2,
+        "x": [["shawl", "#dccaa4"]]
+      },
+      "h": {"n": 1, "p": "court", "w": "mudbrick", "c": "#bf9160", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "dome",
+        "o": "tiny",
+        "x": ["lamp", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#d0ab74", "l": "bale"},
+      "b": {"k": "row"},
+      "t": ["pot", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Pirahan",
+          "Plain cotton shift beneath a fitted, long-sleeved qaba and narrow trousers; for work the skirt is raised. Outside: a chador covers her head and body; hair in braids, flat leather shoes, little visible jewellery.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Pīrāhan",
+          "Plain cotton collarless shirt under a short fitted qaba, tied with a narrow shawl; loose shalvar tapering at the ankles, cotton turban over the hair, trimmed beard, and simple leather shoes.",
+          "B",
+          [67, 66]
+        ],
+        "h": [
+          "Khaneh",
+          "Low courtyard house, thick brown mud-brick walls and flat earthen roof; a plain street wall with a small entrance, little outward glazing, and rooms opening inward onto the courtyard.",
+          "B",
+          [63, 64]
+        ],
+        "s": [
+          "Qahva-khaneh",
+          "One-storey brick-and-masonry room, vaulted roof, broad bazaar entrance and side alcoves; red-brown brick, glass lamps hanging inside from the roof.",
+          "B",
+          [61, 62]
+        ],
+        "l": ["Dromedary camel", "Sandy-coated pack animal with a woven pack saddle and paired bales.", "B", [68, 69]],
+        "b": ["Persian Gulf", "Small local cargo craft ferrying goods between shore and larger ships.", "B", [68, 69]]
+      }
+    },
+    "1850": {
+      "w": {"g": "gown", "c": "#433f49", "p": "embr", "n": "L", "h": "veil", "e": "#2f2b30", "x": [["cloak", "#2f2b30"]]},
+      "m": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#8a7560", "b": 2, "x": [["sash", "#2f2b30"]]},
+      "h": {"n": 1, "p": "court", "w": "mudbrick", "c": "#b0835a", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {"n": 1, "p": "row", "w": "mud", "c": "#b0835a", "r": "flat", "o": "tiny", "x": ["noawn"], "z": "s", "sh": 1},
+      "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "",
+          "Qajar woman: pirahan and short open arkhalig over shalvar and a long pleated skirt; dark chador and chaghchoor outdoors, hair covered, flat embroidered shoes, little visible jewellery.",
+          "B",
+          [73, 35]
+        ],
+        "m": [
+          "",
+          "Qajar man: pirahan and loose shalvar beneath a long qaba, wrapped with a sash; black brimless kolāh-e Qājār, dark hair, moustache and short beard, plain leather shoes.",
+          "B",
+          [74, 75]
+        ],
+        "h": [
+          "Khāna",
+          "Modest inward-facing, one-storey courtyard house; mud-brick walls in earth tones, flat timber-beamed roof, rooms around the yard, and small rectangular windows.",
+          "B",
+          [72, 64]
+        ],
+        "s": [
+          "Qahva-khāna",
+          "Plain, low, one-storey street front; simple brick-and-earth walls, flat roof, narrow timber door, few small openings, no awning, and a small oil lamp against tan walls.",
+          "C",
+          [71]
+        ],
+        "l": ["Camel", "Tawny one-humped pack camel with padded saddle and paired cloth loads.", "B", [76, 77]],
+        "b": ["", "Karun river cargo boat.", "B", [76, 77]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#8a3f78",
+        "p": "print",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "h": "kerchief",
+        "e": "#eae0c8",
+        "f": "sneak"
+      },
+      "m": {"g": "polo", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "b": 2, "f": "sneak"},
+      "h": {"n": 5, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#7d9b72",
+        "o": "wide",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Roosari",
+          "Light scarf draped loosely, some hair showing; colorful mid-thigh manteau over a shirt and jeans, trainers or flats, small everyday jewellery.",
+          "A",
+          [81, 82]
+        ],
+        "m": [
+          "Pirāhan and shalvār",
+          "Short-sleeved shirt or polo, long trousers or jeans, belt; bareheaded, short hair, close-trimmed beard, dark trainers or plain shoes.",
+          "B",
+          [83, 84]
+        ],
+        "h": [
+          "Āpartemān",
+          "Mid-rise family apartment block, brick-faced, with stacked windows and balconies; pale brick mixed with gray concrete or glass, a flat roof.",
+          "A",
+          [79, 80]
+        ],
+        "s": [
+          "Sade Café",
+          "Compact street-level front, glazed folding windows opening onto the pavement, long counter behind them; green glazed-tile bar and white stone, glass globe lamps, outside tables beneath a fabric awning.",
+          "A",
+          [78]
+        ],
+        "l": [
+          "Kāmiyun-e tak",
+          "White-cab, two-axle six-wheel freight truck, short-sided load bed and canvas cover, black tires.",
+          "B",
+          [85, 86]
+        ],
+        "b": ["", "Container ship serving Persian Gulf ports.", "B", [85, 86]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [
+        {
+          "g": "write",
+          "h": "pen",
+          "w": 0,
+          "r": "physician",
+          "s": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#f6f0e1", "x": [["sash", "#5f6672"]]}
+        },
+        {"g": "write", "h": "pen", "w": 0},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#f6f0e1", "x": [["sash", "#5f6672"]]},
+      "sex": "m",
+      "th": ["book", "ink"],
+      "sky": "day",
+      "snd": ["pen", "paper", "leaves", "birds"],
+      "say": {
+        "w": [
+          "",
+          "One male physician writes seated on a floor cushion, reed pen in hand: white cotton pirahan, ankle-length trousers, blue-green silk qaba and bright outer robe under a narrow sash; red twelve-gored taj wrapped in white mandil, shaved head with short queue, pointed flat leather shoes.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Setta zaruriyya ṭebbīya",
+          "Small Persian paper codex, folded leaves in a flat-spined goatskin flap binding. A reed qalam, ceramic inkwell and ink rag rest by his knee; he writes with the paper on his thigh.",
+          "C",
+          [36, 37]
+        ]
+      }
+    },
+    "1": {
+      "out": "square",
+      "b": {
+        "n": 8,
+        "p": "block",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "dome",
+        "o": "arch",
+        "x": ["bal", "arc", "lamp"],
+        "z": "l"
+      },
+      "who": [
+        {
+          "g": "pour",
+          "h": "tray",
+          "w": 0,
+          "r": "server",
+          "s": {
+            "g": "shirt",
+            "c": "#dbb79c",
+            "l": "trouser",
+            "d": "#8a7560",
+            "h": "turban",
+            "e": "#ccd2b3",
+            "b": 1,
+            "f": "sandal",
+            "x": [["sash", "#5f6672"]]
+          }
+        },
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "lamp", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "breeches",
+        "d": "#433f49",
+        "h": "turban",
+        "e": "#ccd2b3",
+        "b": 1,
+        "f": "sandal",
+        "x": [["vest", "#433f49"], ["cloak", "#433f49"], ["sash", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["tray", "pot", "lamp", "cake"],
+      "sky": "dusk",
+      "snd": ["water", "cups", "river", "voices"],
+      "nm": "ʿĀli Qāpu Palace, Isfahan",
+      "at": [32.657, 51.677],
+      "say": {
+        "p": [
+          "ʿĀli Qāpu Palace, Isfahan",
+          "Five storeys above a vaulted gate, upper reception chamber and open balcony on eighteen wooden columns; the palace faces the square’s west side, opposite two-storey arcaded shops.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "Three men: Cunaeus and secretary Speelman sit as Dutch guests; a royal coffee-master serves. Cunaeus wears the shah’s silk cloak over a dark European doublet, breeches, hose, brimmed hat and leather shoes.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Royal coffee kit",
+          "Blackened qarā-āftābah, a squat spouted ewer for brewing; qahveh-dān, a slender gold, silver or copper serving vessel, stands on a broad tray.",
+          "B",
+          [36, 42]
+        ],
+        "x": [0, "1652 audience during the 1651–52 mission.", [38, 43]]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {"n": 1, "p": "row", "w": "coral", "c": "#ead9b4", "r": "flat", "o": "sash", "z": "s"},
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "pour", "w": 0, "r": "clerk"}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#8a5a38", "b": 2, "f": "sandal", "x": [["sash", "#8a5a38"]]},
+      "sex": "m",
+      "th": ["sack", "scale", "crate"],
+      "l_b": {"k": "barge", "w": 1},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "snd": ["surf", "water", "sack", "voices"],
+      "nm": "Bushire Port, Bushehr",
+      "at": [28.926, 50.851],
+      "say": {
+        "p": [
+          "Bushire Port, Bushehr",
+          "Broad, low one-storey warehouse, pale coral stone in gypsum mortar, flat vented roof, timber loading door, high narrow windows; anchorage and lighter boats left, caravansary and bazaar right, packed sand.",
+          "C",
+          [44, 45]
+        ],
+        "w": [
+          "",
+          "Male porters carry sacks; a clerk weighs and tallies, traders inspect. They wear small caps with wrapped cotton cloth, cotton shirts, loose trousers, rope sashes and leather sandals; hair mostly covered, short dark beards.",
+          "C",
+          [46]
+        ],
+        "t": [
+          "Java/Mocha coffee cargo",
+          "Coarse brown woven sacks, tied mouths, waist-high beside a man; iron-beam balance, two pans on a waist-high stand; long, low planked lighter, pointed ends and oars, gunwale at a person’s chest; ships anchor offshore.",
+          "C",
+          [47, 44]
+        ],
+        "x": [0, "1866 eyewitness: tea ordinary; transition underway around 1850.", [36, 44]]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "reed",
+        "c": "#d3ae66",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "hoe", "h": "hoe", "r": "farmer"}, {"g": "plant", "h": "plant", "w": 1}],
+      "pw": {
+        "g": "kameez",
+        "c": "#d9912f",
+        "p": "print",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "h": "kerchief",
+        "e": "#2f2b30",
+        "f": "bare",
+        "x": [["shawl", "#f6f0e1"], ["sash", "#8a6a4a"]]
+      },
+      "pm": {
+        "g": "tunic",
+        "c": "#4b6fa0",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "round",
+        "e": "#4a3b2f",
+        "x": [["vest", "#6f6558"], ["sash", "#8a5a38"]]
+      },
+      "th": ["seedling", "hoe", "basket"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "paper", "birds"],
+      "nm": "Experimental tea plot, Lahijan",
+      "at": [37.204, 50.005],
+      "say": {
+        "p": [
+          "Experimental tea plot, Lahijan",
+          "Steep Alborz foothill above rice valleys; narrow raised timber farmhouse, mud-and-straw walls, hipped thatch roof, wooden door, small windows and veranda; orchard left, silkworm nursery used for processing right, damp earth and drying patch.",
+          "B",
+          [48, 49]
+        ],
+        "w": [
+          "",
+          "Two Russian experts instruct local growers; men prepare soil and plant Assam seedlings, women carry or set plants by hand. Man: blue cotton tunic, light trousers, waistcoat, felt cap, sash, leather shoes.",
+          "B",
+          [48, 50]
+        ],
+        "t": [
+          "Assam tea seedlings",
+          "Green Camellia assamica, low leafy starts in loose rows; long wooden-handled spade with iron blade, broad woven baskets; one ox, shoulder-high beside a worker.",
+          "B",
+          [48, 50]
+        ],
+        "x": [0, "1901 first garden at Sheikhanvar; 1902 experimental plot near Lahijan.", [48, 51]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {"n": 1, "p": "rect", "w": "plank", "c": "#dcc393", "r": "flat", "o": "sash", "z": "l"},
+      "who": [{"g": "plant", "w": 0, "r": "loader"}, {"g": "read", "h": "ledger", "w": 0}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#4b6fa0", "f": "sandal"},
+      "sex": "m",
+      "th": ["sack", "crate", "crane"],
+      "l_b": {"k": "dhow", "c": "#41658a"},
+      "l_l": {"k": "truck", "c": "#7a5236"},
+      "sky": "night",
+      "snd": ["water", "ship", "chairs", "sack"],
+      "nm": "Deira Wharfage, Dubai",
+      "o": "AE",
+      "at": [25.257, 55.318],
+      "say": {
+        "p": [
+          "Deira Wharfage, Dubai",
+          "A long, low row of sand-brown trading fronts, shallow shop bays and shaded doors; the old souks stand behind, with concrete quay underfoot and timber dhows along the water.",
+          "B",
+          [52, 53]
+        ],
+        "w": [
+          "",
+          "Three men: one Indian laborer unloads a sack; two Iranian sailors hoist cargo into the dhow hold. They wear plain work shirts and trousers, one in blue overalls, with short hair, uncovered heads and sturdy sandals.",
+          "B",
+          [54, 55]
+        ],
+        "t": [
+          "Kashti",
+          "Low-sitting timber cargo dhow, long hull, curved raised bow, flat deck, stern cabin and diesel motor, blue-and-white paint; coffee in coarse brown jute sacks, about 60 kg each and torso-sized, with crates, ropes, nets and small quay cranes.",
+          "B",
+          [56, 57]
+        ],
+        "x": [1, "2010; Dubai (UAE) to Bandar Abbas (Iran), not Tehran.", [58, 54]]
+      }
+    }
+  },
+  "f": [
+    [
+      1524,
+      1576,
+      "naval-flag-of-persia-according-to-encyclopedia-britannica-1771",
+      "Safavid flag under Shah Tahmasp I, green with sheep and sun",
+      0
+    ],
+    [1576, 1732, "safavid-flag", "Safavid flag after Ismail II, green with lion and sun", 0],
+    [1896, 1907, "early-20th-century-qajar-flag", "Qajar state flag", 1],
+    [2000, 9999, "flag-of-iran", "Flag of the Islamic Republic of Iran", 0]
+  ],
+  "far": {
+    "AE": {
+      "n": "United Arab Emirates",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 23.466,
+      "g": "no",
+      "f": [[2000, 2026, "flag-of-the-united-arab-emirates", "Flag of the United Arab Emirates", 0]],
+      "ages": {
+        "2000": {
+          "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "keffiyeh", "e": "#f6f0e1", "k": 0},
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "arch",
+            "x": ["orn"],
+            "z": "l"
+          },
+          "s": {
+            "n": 1,
+            "p": "court",
+            "w": "concrete",
+            "c": "#ecd9b4",
+            "r": "flat",
+            "o": "sash",
+            "x": ["lamp", "yard"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#567f4d"},
+          "b": {"k": "box"},
+          "say": {
+            "m": [
+              "Kandura",
+              "Loose, ankle-length white cotton robe; white ghutra on the head secured by a black agal, with a collarless neckline and small tassel.",
+              "A",
+              [
+                "https://www.dubai.ae/living/sports-culture/clothing",
+                "https://arabmarkettrends.com/emirati-clothing-guide-uae-traditional-dress"
+              ]
+            ],
+            "h": [
+              "Villa",
+              "Detached, usually two-storey, on a closed plot; large glazed windows framed by shallow arches or pilasters, with marble, face-brick or ceramic-tile cladding.",
+              "B",
+              [
+                "https://link.springer.com/article/10.1186/s40410-021-00146-x",
+                "https://cityterritoryarchitecture.springeropen.com/articles/10.1186/s40410-021-00146-x"
+              ]
+            ],
+            "s": [
+              "Maqha",
+              "Courtyard café in a plaza; raw textured concrete walls, an open minimalist bar and cone-shaped wall lamps; white and light-wood café palette, with outdoor seating.",
+              "A",
+              [
+                "https://morecoffeeplease.com/abu-dhabi/propaganda-coffee-house",
+                "https://www.saadiyatisland.ae/dine/coffee-architecture"
+              ]
+            ],
+            "l": [
+              "Dry-van truck",
+              "Road lorry with an enclosed box trailer and rubber tires.",
+              "B",
+              [
+                "https://www.maersk.com/local-information/imea/uae/local-solutions/inland-services",
+                "https://www.reportsinsights.com/quants/research/freight-trucking-market/uae"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Large seagoing cargo vessel carrying containers.",
+              "B",
+              [
+                "https://www.maersk.com/local-information/imea/uae/local-solutions/inland-services",
+                "https://www.reportsinsights.com/quants/research/freight-trucking-market/uae"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

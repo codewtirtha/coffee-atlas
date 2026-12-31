@@ -1,0 +1,406 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "r": "bun",
+        "x": [["apron", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#48464a",
+        "h": "round",
+        "e": "#4a3b2f",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#d9b679",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "i": 1,
+        "o": "shutter",
+        "x": ["sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "handcart"},
+      "b": {"k": "row"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Working woman: white linen chemise, high-waisted plain cotton skirt, short casaquin and practical apron; linen bonnet over pinned hair, wool stockings and plain leather shoes, without conspicuous jewellery.",
+          "B",
+          [46, 47]
+        ],
+        "m": [
+          "",
+          "Working man: white linen shirt, dark anthracite woollen knee-breeches and blue Schibb jacket; knitted stockings and sturdy leather shoes, with a plain work cap over short hair.",
+          "B",
+          [46]
+        ],
+        "h": [
+          "Stadthaus",
+          "A compact two-storey masonry house, steep slate roof, street door and tall rectangular windows in sandstone surrounds; pale rendered walls, with a plain, symmetrical front.",
+          "B",
+          [44, 45]
+        ],
+        "s": [
+          "Café italien",
+          "A narrow two-storey Rue Chimay townhouse front, with a street-level door, upper rectangular windows, masonry walls and a steep slate roof; pale plaster and dark timber shutters, with a simple projecting sign.",
+          "B",
+          [7, 44]
+        ],
+        "l": [
+          "Farm cart",
+          "A wooden, animal-drawn goods cart with solid wooden wheels, carrying sacks or produce; brown timber, with a horse team.",
+          "C",
+          [48, 49]
+        ],
+        "b": ["", "Moselle: A low wooden cargo boat.", "C", [48, 49]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "skirt", "d": "#433f49", "n": "M", "x": [["apron", "#ccd2b3"]]},
+      "m": {
+        "g": "tunic",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "cap",
+        "e": "#8a5a38",
+        "r": "crop",
+        "x": [["jacket", "#5f6672"]]
+      },
+      "say": {
+        "w": [
+          "Halette",
+          "For field work, a linen or cotton blouse, plain dark wool skirt and work apron; the sun-shading halette covers tied-back hair, with stockings and sturdy leather shoes; little jewellery.",
+          "B",
+          [51, 47]
+        ],
+        "m": [
+          "Schipp",
+          "A loose, long linen work shirt over sturdy dark trousers, with a plain work jacket; short hair, a cloth cap, clean-shaven face and leather lace-up shoes.",
+          "B",
+          [51]
+        ]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "wide",
+        "d": "#b0493a",
+        "x": ["tab"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#567f4d", "l": "container"},
+      "b": {"k": "barge"},
+      "say": {
+        "h": ["", "Maison unifamiliale.", "B", [54, 55]],
+        "s": ["Café", "A ground-floor coffee shop with large glass street windows.", "A", [52, 53]],
+        "l": [
+          "Tracteur routier avec semi-remorque",
+          "A large articulated lorry carrying freight on rubber tyres, commonly hauling steel or containers.",
+          "A",
+          [56, 57]
+        ],
+        "b": ["Péniche automotrice", "A long cargo vessel on the Moselle, up to 135 m.", "A", [56, 57]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "sack", "r": "seller"}, {"g": "serve", "r": "grocer"}],
+      "no": ["espresso"],
+      "th": ["scale", "sack"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "snd": ["hooves", "wheels", "chairs", "market"],
+      "nm": "Weekly market, Luxembourg City",
+      "at": [49.612, 6.132],
+      "say": {
+        "p": [
+          "Weekly market, Luxembourg City",
+          "An open market lane in the fortified town, framed by attached two- and three-storey masonry houses with steep tiled roofs and narrow timber-shuttered windows; traders’ stalls stand to either side, cobbles underfoot.",
+          "B",
+          [29, 30]
+        ],
+        "x": [1, "18th century; 1816 marks the first Café italien, not coffee’s arrival.", [31, 32]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "i": 1,
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "lift", "h": "pot", "r": "server"}, {"g": "serve", "h": "cup", "r": "guest"}, {"g": "walk", "r": "keeper"}],
+      "no": ["espresso"],
+      "th": ["tray", "pot", "chairs"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "fire", "chairs"],
+      "nm": "Café italien, rue Chimay, Luxembourg City",
+      "at": [49.612, 6.132],
+      "say": {
+        "p": [
+          "Café italien, rue Chimay, Luxembourg City",
+          "A narrow two-storey townhouse in a continuous row; pale masonry, steep dark-tiled roof, timber door, small shuttered windows, adjoining fronts left and right, cobbled ground.",
+          "B",
+          [31, 33]
+        ],
+        "x": [0, "1816; Joachim Tedesco; rue Chimay.", [31, 34]]
+      }
+    },
+    "2": {
+      "who": [{"g": "lift", "h": "sack", "r": "roaster"}, {"g": "point", "h": "scoop", "r": "packer"}],
+      "th": ["roaster", "bottle", "sack", "tray", "scale", "crate"],
+      "sky": "grey",
+      "snd": ["fire", "water", "machine", "beans"],
+      "sg": "Maison Santos",
+      "wd": "Maison Santos",
+      "at": [49.611, 6.127],
+      "say": {
+        "t": [
+          "Probat Perfekt-type",
+          "Horizontal iron drum over a firebox, exposed gear-and-belt drive turns the drum, beans empty into a front cooling tray with stirring arms; chest-high.",
+          "B",
+          [35, 36]
+        ],
+        "x": [0, "1928, Luxembourg City.", [37]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "roaster"}, {"g": "point", "h": "scroll", "r": "packer"}],
+      "th": ["sack", "packets", "bottle"],
+      "sky": "day",
+      "snd": ["fire", "steam", "beans", "paper"],
+      "sg": "Leesch",
+      "wd": "Torréfaction Leesch",
+      "at": [49.601, 6.132],
+      "say": {"x": [1, "1930, not 1928; rue de Strasbourg, Luxembourg-Gare.", [38, 39]]}
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "brick",
+        "c": "#e3bd62",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "shopkeeper"}],
+      "no": ["roaster"],
+      "th": ["bottle", "scale", "packets"],
+      "sky": "grey",
+      "snd": ["beans", "cups", "paper", "fire"],
+      "nm": "Knopes’s colonial-goods grocery, Athus, Belgium",
+      "sg": "Knopes",
+      "o": "BE",
+      "at": [49.565, 5.837],
+      "say": {
+        "p": [
+          "Knopes’s colonial-goods grocery, Athus, Belgium",
+          "A narrow two-bay, three-storey street house, yellow-brick upper walls with concrete trim, tiled pitched roof; broad shop window beside a glazed door, attached houses left and right, stone pavement and cobbled road, small rear workroom.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Probat-type drum roaster",
+          "Iron body on a waist-high frame, horizontal cylinder, hopper, flue and cooling tray; side wheel turns the drum over heat; beans go into a hand-sized folded brown paper packet.",
+          "B",
+          [40, 42]
+        ],
+        "x": [1, "1936; rue de Rodange, Athus, Belgium—not Luxembourg. Luxembourg roasting came later.", [40, 43]]
+      }
+    }
+  },
+  "f": [
+    [1700, 1701, "flag-of-cross-of-burgundy", "Spanish Netherlands (Cross of Burgundy)", 0],
+    [1701, 1711, "royal-standard-of-the-king-of-france", "Kingdom of France", 0],
+    [1711, 1713, "electoral-standard-of-bavaria-1623-1806", "Electorate of Bavaria", 0],
+    [1814, 1815, "royal-flag-of-france-during-the-bourbon-restoration", "Kingdom of France (Bourbon Restoration)", 0],
+    [1848, 1940, "flag-of-luxembourg-1-2", "Luxembourg flag", 0],
+    [2000, 9999, "flag-of-luxembourg", "Luxembourg national flag", 0],
+    [2007, 9999, "civil-ensign-of-luxembourg", "Roude Léiw, civil flag (and inland-waterway/aviation ensign)", 3]
+  ],
+  "far": {
+    "BE": {
+      "n": "Belgium",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 50.785,
+      "g": "no",
+      "f": [
+        [1831, 9999, "flag-of-belgium", "Flag of Belgium", 0],
+        [1880, 1908, "flag-of-belgium", "National flag of Belgium", 0],
+        [2000, 9999, "flag-of-belgium", "National flag of Belgium", 0]
+      ],
+      "ages": {
+        "1920": {
+          "w": {"g": "dress", "c": "#e3cf9f", "n": "M", "h": "felt", "e": "#6b5a45", "r": "bun", "f": "sandal"},
+          "m": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#4b6fa0",
+            "h": "felt",
+            "e": "#433f49",
+            "r": "crop",
+            "x": [["jacket", "#4b6fa0"]]
+          },
+          "h": {
+            "n": 3,
+            "p": "row",
+            "w": "brick",
+            "c": "#9a5238",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#f0e2c2",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["ver"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "oxcart", "c": "#8a6547", "n": 4, "l": "crate"},
+          "b": {"k": "barge"},
+          "t": [null, "c", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "Robe évasée in cotton, fitted at the waist with a below-knee skirt, or a high-neck blouse and skirt; small hat, short or pinned-up hair, heeled sandals or pumps, gloves and modest jewellery.",
+              "B",
+              ["https://www.fashioningbelgium.com/post/belgian-fashion-in-the-fifties-the-era-of-elegance"]
+            ],
+            "m": [
+              "Costume",
+              "A grey, brown or blue suit over a plain white shirt and tie, leather shoes; a dark felt hat, short neatly combed hair and either clean-shaven cheeks or a fine moustache.",
+              "B",
+              ["https://www.fashioningbelgium.com/post/belgian-fashion-in-the-fifties-the-era-of-elegance"]
+            ],
+            "h": [
+              "Maison bruxelloise",
+              "A narrow attached row house, usually two to three storeys, with a street door, tall windows, pitched roof and rear garden; red-brown brick with pale stone trim.",
+              "B",
+              [
+                "https://api.pageplace.de/preview/DT0400.9783035628791_A50831843/preview-9783035628791_A50831843.pdf",
+                "https://www.researchgate.net/publication/368356143_Brussels_Housing_Atlas_of_Residential_Building_Types"
+              ]
+            ],
+            "s": [
+              "Le Cirio",
+              "Street-level café frontage beneath the 1909 shopfront, with a simplified glazed canopy braced by exterior tie-rods, installed in 1953.",
+              "B",
+              [
+                "https://patrimoine.brussels/liens/publications-numeriques/versions-pdf/articles-de-la-revue-bruxelles-patrimoines/numero-34/article-34-8/at_download/file"
+              ]
+            ],
+            "l": [
+              "SNCB goods wagon",
+              "Covered rectangular box wagon, four iron wheels, dark brown body.",
+              "B",
+              [
+                "https://doc.statbel.fgov.be/publications/S400.A2/S400.A2F_Eco_belge_1958.pdf",
+                "https://documents1.worldbank.org/curated/en/753671468201279351/pdf/Belgium-Ports-and-Waterways-Project.pdf"
+              ]
+            ],
+            "b": [
+              "Péniche",
+              "Long, low steel canal barge with a boxy hull and small cabin.",
+              "B",
+              [
+                "https://doc.statbel.fgov.be/publications/S400.A2/S400.A2F_Eco_belge_1958.pdf",
+                "https://documents1.worldbank.org/curated/en/753671468201279351/pdf/Belgium-Ports-and-Waterways-Project.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

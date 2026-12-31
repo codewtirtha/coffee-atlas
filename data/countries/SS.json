@@ -1,0 +1,688 @@
+{
+  "iso": "SS",
+  "name": "South Sudan",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "South Sudan shares an East African coffee ceremony: green beans are roasted, ground, spiced and boiled in a jebena. Coffee is a hospitality drink, often served sweet and spiced in tiny cups. Conflict disrupted production, so much coffee is imported or home-roasted.",
+  "cultureSrc": "https://perfectdailygrind.com/2022/06/a-guide-to-south-sudan-coffee-sector/",
+  "growing": "Domestic production was estimated at about 1,000 tons in the late 1980s; first export was 1.8 metric tons in 2013. Main areas are Equatoria, especially Yei, Nzara, Yambio and Imatong, plus wild Boma Plateau arabica.",
+  "growingSrc": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+  "capital": "Juba",
+  "lang": "ar-SA",
+  "top": 1512,
+  "beans": [
+    {
+      "n": "Rume Sudan",
+      "sp": "Arabica",
+      "where": "Boma Plateau",
+      "note": "Wild Boma Plateau arabica landrace, preserved and used as gene stock.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+      "shape": "arabica"
+    },
+    {
+      "n": "Barbuk Sudan",
+      "sp": "Arabica",
+      "where": "Boma Plateau",
+      "note": "Wild Boma Plateau arabica landrace collected historically from Barbuk.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Robusta",
+      "where": "Equatoria",
+      "note": "Common cultivated commercial species, especially in Yei County and Equatoria.",
+      "src": "https://perfectdailygrind.com/2022/06/a-guide-to-south-sudan-coffee-sector/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Excelsa",
+      "sp": "Liberica",
+      "where": "Western Equatoria",
+      "note": "Introduced in 2021 to Nzara and Yambio; reclassified as a liberica variety.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Wild Arabica",
+      "sp": "Coffea arabica",
+      "where": "Boma Plateau; Rumit and Ngelecho",
+      "note": "Genetically distinct from Ethiopian arabica; found on Boma Plateau and valued for conservation.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full",
+      "shape": "arabica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Equatoria and higher areas",
+      "note": "Named as an arabica variety grown in South Sudan’s small origin.",
+      "src": "https://keithlyons.org/coffee-origins/south-sudan",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Equatoria and higher areas",
+      "note": "Named as an arabica variety grown in South Sudan’s small origin.",
+      "src": "https://keithlyons.org/coffee-origins/south-sudan",
+      "shape": "typica"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:boma-plateau-south-sudan",
+      "n": "Boma Plateau",
+      "x": 1.126,
+      "y": -1.236,
+      "area": "Upper Boma, Jonglei State; Rumit/Zoch, Kaiwa, Jonglei and Bayen villages; Rumit and Ngelecho forests.",
+      "alt": "1,200-2,200 m; Barbuk about 1,350 m and Rume about 1,250 m.",
+      "lo": 1200,
+      "hi": 2200,
+      "vars": "Wild arabica.",
+      "near": "Jonglei (Bor)",
+      "lat": 6.20593,
+      "lon": 31.55633,
+      "visit": "Remote forest plateau; access has been blocked by habitat loss and conflict, so visits are research-grade rather than tourism.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full"
+    },
+    {
+      "id": "region:imatong-mountains-south-sudan",
+      "n": "Imatong Mountains",
+      "area": "Imatong Mountains near Mount Kinyeti, South Sudan’s highest peak, close to the Ugandan border.",
+      "vars": "Arabica at higher elevations.",
+      "near": "Juba",
+      "lat": 4.85165,
+      "lon": 31.58247,
+      "visit": "Inaccessible highland area; no visitor route is described, only emerging specialty interest.",
+      "src": "https://keithlyons.org/coffee-encyclopedia/south-sudan-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:kajo-keji-south-sudan",
+      "n": "Kajo-Keji",
+      "area": "Southern-border green belt in Equatoria.",
+      "near": "Juba",
+      "lat": 4.85165,
+      "lon": 31.58247,
+      "visit": "Remote forest-fragment and smallholder plots; no visitor facilities are described.",
+      "src": "https://keithlyons.org/coffee-encyclopedia/south-sudan-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:laimana-central-equatoria-south-sudan",
+      "n": "Laimana / Central Equatoria",
+      "x": 1.148,
+      "y": -2.25,
+      "area": "Lainya, Central Equatoria; a cooperative area with rich soil and rainfall.",
+      "harvest": "October-February is the general South Sudan harvest window.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed and natural methods are used across South Sudan’s small sector.",
+      "vars": "Arabica alongside commercial lowland coffee.",
+      "near": "Central Equatoria (Juba)",
+      "lat": 4.85165,
+      "lon": 31.58247,
+      "visit": "Smallholder cooperative area; access is difficult because of poor roads and insecurity.",
+      "src": "https://hallakafferosteri.com/en/blogg/kaffe-fran-sydsudan-arabicas-ursprung-historia-smak-halla-kafferosteri"
+    },
+    {
+      "id": "region:maridi-south-sudan",
+      "n": "Maridi",
+      "x": -0.429,
+      "y": -2.203,
+      "area": "Maridi, Central Equatoria.",
+      "harvest": "October-February.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed and sun-dried natural.",
+      "vars": "Arabica.",
+      "cup": "General origin profile: honey, cane sugar, citrus, dark berries, stone fruit and jasmine.",
+      "near": "Maridi",
+      "lat": 4.91667,
+      "lon": 29.46944,
+      "visit": "Part of the cooperative-building area in Central Equatoria; field access requires local arrangements.",
+      "src": "https://hallakafferosteri.com/en/blogg/kaffe-fran-sydsudan-arabicas-ursprung-historia-smak-halla-kafferosteri"
+    },
+    {
+      "id": "region:morobo-south-sudan",
+      "n": "Morobo",
+      "area": "Southern-border green belt in Equatoria.",
+      "near": "Juba",
+      "lat": 4.85165,
+      "lon": 31.58247,
+      "visit": "Remote forest-fragment and smallholder plots; no visitor facilities are described.",
+      "src": "https://keithlyons.org/coffee-encyclopedia/south-sudan-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:nzara-yambio-south-sudan",
+      "n": "Nzara-Yambio",
+      "x": -1.233,
+      "y": -2.46,
+      "area": "Nzara and Yambio Counties, Western Equatoria State; ETC model farm and outgrower network.",
+      "alt": "600 m asl for the Equatoria Coffee lot.",
+      "lo": 600,
+      "hi": 600,
+      "harvest": "December 2024-April 2025 for the featured lot.",
+      "months": [4, 12],
+      "proc": "Anaerobic whole-cherry fermentation for 48-64 hours, then pulped and dried; wet and dry mills in Nzara.",
+      "vars": "Arabica trials were run in 2018; the featured export lot is the Excelsa type.",
+      "cup": "Anaerobic lot: chamomile, green apple, honey and pecan; score 82.25.",
+      "near": "Yambio",
+      "lat": 4.57083,
+      "lon": 28.39417,
+      "visit": "ETC says coffee enthusiasts are welcome to visit in Nzara; the farm has a washing station and dry mill.",
+      "src": "https://greencoffeecollective.com/en-ch/products/equatoria-excelsa-anaerobic"
+    },
+    {
+      "id": "region:rumit-ngelecho-wild-forest-south-sudan",
+      "n": "Rumit-Ngelecho wild forest",
+      "area": "Rumit and Ngelecho, on and beside the Boma escarpment near Barbuk.",
+      "alt": "About 1,350 m.",
+      "lo": 1350,
+      "hi": 1350,
+      "vars": "Wild arabica landraces.",
+      "near": "Juba",
+      "lat": 4.85165,
+      "lon": 31.58247,
+      "visit": "Former research sites in degraded forest; no ordinary visitor infrastructure is described.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full",
+      "rough": 1
+    },
+    {
+      "id": "region:yei-suluja-south-sudan",
+      "n": "Yei / Suluja",
+      "x": 0.472,
+      "y": -2.819,
+      "area": "Southwestern Yei County, near the DRC and Uganda borders; Suluja is the revitalised coffee area.",
+      "harvest": "October-February is the general South Sudan harvest window.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural sun-drying historically; six wet mills were built for washed coffee, though conflict disrupted operations after 2016.",
+      "vars": "Arabica in a lowland commercial area.",
+      "cup": "Robusta is described as aromatic, mild, woody and balanced.",
+      "near": "Yei",
+      "lat": 4.09444,
+      "lon": 30.67639,
+      "visit": "Reachable only as a field visit to cooperatives and wet mills; security and infrastructure make travel difficult.",
+      "src": "https://perfectdailygrind.com/2022/06/a-guide-to-south-sudan-coffee-sector/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ss-3a765a68",
+      "n": "Cinnamon-flavoured coffee",
+      "ing": "Coffee grounds plus cinnamon, cardamom, cloves, ginger and pepper.",
+      "how": "Boil ground coffee with water, add spices as it boils, serve sweet in small cups.",
+      "src": "https://sky-clad.blogspot.com/2019/04/south-sudan-south-sudanese-coffee.html?m=0"
+    },
+    {
+      "id": "recipe:ss-ca62e950",
+      "n": "Guhwah",
+      "ing": "Green coffee beans, water, cardamom, black pepper, ground ginger, sugar to taste.",
+      "how": "Roast beans over fire, grind with pestle and mortar, add spices, boil in a jebena, strain and pour into small cups.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide"
+    },
+    {
+      "id": "recipe:ss-6547cd80",
+      "n": "Strong ginger coffee",
+      "ing": "Coffee grounds plus ginger and spices such as cloves, cardamom and pepper.",
+      "how": "Roast beans, grind them, boil with water, add spices at boiling point, then pour into tiny cups.",
+      "src": "https://sky-clad.blogspot.com/2019/04/south-sudan-south-sudanese-coffee.html?m=0"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Jebena",
+      "use": "Clay or tin long-spout pot for boiling and serving guhwah.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+      "m": "jebena",
+      "l": "jabana"
+    },
+    {
+      "n": "Pestle and mortar",
+      "use": "Grinds roasted coffee beans before brewing.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Small handleless cups",
+      "use": "Serve small portions of strained coffee.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Roasting pan",
+      "use": "Roasts green beans over an open flame.",
+      "src": "https://perfectdailygrind.com/2022/06/a-guide-to-south-sudan-coffee-sector/",
+      "m": "pan"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ss-connect_coffee-juba",
+      "n": "Connect Coffee",
+      "city": "Juba",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Newer Juba location noted for maintaining high coffee quality and a rare chemex option.",
+      "order": "Chemex brew",
+      "addr": "VJ55+3FJ, Hai Jalaba",
+      "x": 1.168,
+      "y": -2.245,
+      "lat": 4.85771,
+      "lon": 31.60864,
+      "prec": "venue",
+      "hours": "Daily 7 AM-8 PM",
+      "said": "A visitor calls it honestly the best coffee in town.",
+      "saidSrc": "https://downtownbizindex.com/biz/connect-coffee-eda79c",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.857712%2C31.608641",
+      "src": "https://downtownbizindex.com/biz/connect-coffee-eda79c"
+    },
+    {
+      "id": "venue:ss-connect_coffee_roasters_juba-juba",
+      "n": "Connect Coffee Roasters Juba",
+      "city": "Juba",
+      "kind": "Specialty roastery and cafe",
+      "t": "roastery",
+      "why": "Specialty roastery promoting locally grown coffee with espresso, pour-over and retail beans.",
+      "order": "Iced vanilla café latte or self-roasted espresso",
+      "addr": "Kololo, Airport Road Goshen House Building, Ground Floor",
+      "x": 1.149,
+      "y": -2.248,
+      "lat": 4.85401,
+      "lon": 31.58324,
+      "prec": "venue",
+      "hours": "Daily 7:00 AM-7:00 PM",
+      "said": "Visitor called it the only place in Juba serving real coffee during a business trip.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g776943-d23460646-Reviews-Connect_Coffee_Roasters_Juba-Juba_Central_Equatoria_State.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.854012%2C31.583236",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g776943-d23460646-Reviews-Connect_Coffee_Roasters_Juba-Juba_Central_Equatoria_State.html"
+    },
+    {
+      "id": "venue:ss-notos_coffee_house-juba",
+      "n": "Notos Coffee House",
+      "city": "Juba",
+      "kind": "Coffee house",
+      "t": "cafe",
+      "why": "Relaxed, accessible Kololo spot known for excellent service and affordable prices.",
+      "order": "Coffee and low-priced food",
+      "addr": "KCB Kololo Juba",
+      "x": 1.149,
+      "y": -2.248,
+      "lat": 4.85411,
+      "lon": 31.58376,
+      "prec": "venue",
+      "hours": "Mon-Sat 8 AM-9 PM; Sun 9 AM-9 PM",
+      "web": "http://unmiss.unmissions.org",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.854113%2C31.583755",
+      "src": "https://eabd.co.ke/business/notos-cafe/"
+    },
+    {
+      "id": "venue:ss-inhouse_coffee_shop-juba",
+      "n": "inHouse coffee shop",
+      "city": "Juba",
+      "kind": "Cafe and bakery",
+      "t": "cafe",
+      "why": "Cozy cafe-bakery with indoor/outdoor seating and occasional local popup market.",
+      "order": "Espresso with cake or brunch",
+      "addr": "VJ72+Q4M",
+      "x": 1.162,
+      "y": -2.24,
+      "lat": 4.86446,
+      "lon": 31.6003,
+      "prec": "venue",
+      "hours": "Daily 7 AM-8 PM",
+      "said": "A visitor notes they also have a proper espresso machine.",
+      "saidSrc": "https://downtownbizindex.com/biz/inhouse-coffee-shop-7bbd37",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.864462%2C31.600297",
+      "src": "https://downtownbizindex.com/biz/inhouse-coffee-shop-7bbd37"
+    },
+    {
+      "id": "venue:ss-alwail_cafe-tir",
+      "n": "Alwail Cafe",
+      "city": "Tir",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Remote Upper Nile coffee shop, far from Juba, with 24-hour listing.",
+      "order": "Coffee or brunch",
+      "addr": "GG44+P2H",
+      "x": 1.813,
+      "y": 1.99,
+      "lat": 10.50681,
+      "lon": 32.50511,
+      "prec": "venue",
+      "hours": "Open 24 hours daily",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=10.506812%2C32.505109",
+      "src": "https://exa.ai/library/place/dwfs5zwhfxp"
+    },
+    {
+      "id": "venue:ss-aweil_grand_hotel-aweil",
+      "n": "Aweil Grand Hotel",
+      "city": "Aweil",
+      "kind": "Hotel restaurant and bar",
+      "t": "cafe",
+      "why": "Large Aweil compound with garden, thatched sky bar and affordable drinks.",
+      "order": "Coffee at the sky bar or restaurant",
+      "addr": "Ministry Road No. 2",
+      "x": -1.956,
+      "y": 0.691,
+      "lat": 8.77222,
+      "lon": 27.40271,
+      "prec": "venue",
+      "hours": "Daily 6:30 AM-11:45 PM",
+      "web": "http://aweilgrandhotel.com/",
+      "rail": "Aweil (1500 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.772216%2C27.402706",
+      "src": "https://exa.ai/library/place/rgktq5mfmwb"
+    },
+    {
+      "id": "venue:ss-harmony_coffee-wau",
+      "n": "Harmony Coffee",
+      "city": "Wau",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "One of the few listed coffee venues in Wau, a major non-capital city.",
+      "order": "Coffee",
+      "addr": "PX6M+5XP",
+      "x": -1.529,
+      "y": -0.107,
+      "lat": 7.71046,
+      "lon": 27.98495,
+      "prec": "venue",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.710463%2C27.984953",
+      "src": "https://exa.ai/library/place/w946b3ybhqh"
+    },
+    {
+      "id": "venue:ss-town_realers-aweil",
+      "n": "TOWN REALERS",
+      "city": "Aweil",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Rare listed coffee shop outside Juba, in Aweil, with around-the-clock hours.",
+      "order": "Coffee",
+      "addr": "QC63+3CC",
+      "x": -1.955,
+      "y": 0.682,
+      "lat": 8.76019,
+      "lon": 27.40352,
+      "prec": "venue",
+      "hours": "Open 24 hours daily",
+      "rail": "Aweil (970 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.760188%2C27.403516",
+      "src": "https://exa.ai/library/place/86b78rzw5r2"
+    },
+    {
+      "id": "venue:ss-unmiss_cafe-makwai",
+      "n": "UNMISS Cafe",
+      "city": "Makwai",
+      "kind": "UN mission cafe",
+      "t": "cafe",
+      "why": "Unusual NGO/UN compound setting with pleasant atmosphere and good hygiene.",
+      "order": "Brunch and coffee",
+      "addr": "Q94P+XVH, Oeil near Forest Road",
+      "x": -1.967,
+      "y": 0.68,
+      "lat": 8.75744,
+      "lon": 27.38723,
+      "prec": "venue",
+      "reach": "Inside the UNMISS area near Forest Road, as stated by the source.",
+      "rail": "Aweil (930 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.757437%2C27.387234",
+      "src": "https://exa.ai/library/place/gcc0hn0kglb"
+    },
+    {
+      "id": "venue:ss-zoey_s_coffee_juba-juba",
+      "n": "Zoey's Coffee Juba",
+      "city": "Juba",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Corner cafe with window bench seating, suited to morning coffee and people-watching.",
+      "order": "Milk coffee or fruit smoothie",
+      "addr": "Juba, Hai Malakal",
+      "x": 1.166,
+      "y": -2.26,
+      "lat": 4.83797,
+      "lon": 31.60557,
+      "prec": "venue",
+      "hours": "Daily 7 AM-8 PM",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.837972%2C31.605571",
+      "src": "https://exa.ai/library/place/r67fzwq4pjm"
+    }
+  ],
+  "towns": [
+    ["Juba", 1.148, -2.25, 450000],
+    ["Yei", 0.472, -2.819, 260720],
+    ["Wau", -1.525, -0.114, 127384],
+    ["Aweil", -1.964, 0.683, 38745],
+    ["Makwai", -1.967, 0.68, 0],
+    ["Nzara and Yambio", -1.233, -2.46, 0],
+    ["Tir", 1.813, 1.99, 0]
+  ],
+  "customs": [
+    {
+      "n": "Home roasting",
+      "d": "Households often buy green beans, roast them in a pan over flame, grind them by hand, then boil with spices for home consumption.",
+      "src": "https://perfectdailygrind.com/2022/06/a-guide-to-south-sudan-coffee-sector/"
+    },
+    {
+      "n": "Jebena serving",
+      "d": "Traditional brew is shared in tiny handleless cups after being poured from a long-spouted jebena; expect a strong, sweet, spiced cup.",
+      "src": "https://sky-clad.blogspot.com/2019/04/south-sudan-south-sudanese-coffee.html?m=0"
+    },
+    {
+      "n": "Sugar on the side",
+      "d": "Coffee is usually served sweet; travellers can ask for sugar separately rather than accepting a heavily sweetened cup.",
+      "src": "https://en.wikivoyage.org/wiki/South_Sudan"
+    }
+  ],
+  "words": [
+    {
+      "n": "Sukar bara",
+      "d": "Serve sugar separately.",
+      "use": "Say this when ordering sweet coffee if you want less sugar.",
+      "src": "https://en.wikivoyage.org/wiki/South_Sudan"
+    },
+    {
+      "n": "amulu bun",
+      "d": "To make or do; ‘make coffee’ in phrase ‘amulu bun’.",
+      "use": "Use when discussing preparing coffee.",
+      "src": "https://mylittlewordland.com/course/298678/juba-arabic"
+    },
+    {
+      "n": "ashribu",
+      "d": "To drink.",
+      "use": "Use in simple drink requests or conversation.",
+      "src": "https://mylittlewordland.com/course/298678/juba-arabic"
+    },
+    {
+      "n": "bon / kahwa",
+      "d": "Coffee in local Arabic usage.",
+      "use": "Order a small cup of spiced coffee at a stall.",
+      "src": "https://sky-clad.blogspot.com/2019/04/south-sudan-south-sudanese-coffee.html?m=0"
+    },
+    {
+      "n": "bun",
+      "d": "Coffee in Juba Arabic.",
+      "use": "Use to ask for or talk about coffee.",
+      "src": "https://mylittlewordland.com/course/298678/juba-arabic"
+    },
+    {
+      "n": "sukur",
+      "d": "Sugar.",
+      "use": "Use to specify sugar when ordering.",
+      "src": "https://mylittlewordland.com/course/298678/juba-arabic"
+    }
+  ],
+  "fests": [
+    {
+      "n": "South Sudan International AgroFood Expo",
+      "d": "Five-day agricultural expo at Freedom Hall featuring South Sudanese producers and trade links.",
+      "when": "January 2026",
+      "m": 1,
+      "city": "Juba",
+      "x": 1.148,
+      "y": -2.25,
+      "src": "https://orientexpos.com/event/agro-food-exhibition/"
+    },
+    {
+      "n": "Yei Agricultural Show",
+      "d": "Three-day farming show with coffee and tea stands where producers pour small cups and sell beans by the bag.",
+      "when": "January 2027",
+      "m": 1,
+      "city": "Yei",
+      "x": 0.472,
+      "y": -2.819,
+      "src": "https://www.takeyourbackpack.com/backpacking-in-south-sudan/visit-yei-agricultural-show/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Ginger-flavoured coffee cup",
+      "p": "100 SSP",
+      "y": 2019,
+      "city": "Renk",
+      "src": "https://en.wikivoyage.org/wiki/South_Sudan"
+    },
+    {
+      "n": "Green coffee per kg",
+      "p": "$3–$13 USD",
+      "y": 2023,
+      "city": "South Sudan",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide"
+    },
+    {
+      "n": "Street kahwa/bon cup",
+      "p": "100 SSP",
+      "y": 2019,
+      "city": "Juba",
+      "src": "https://sky-clad.blogspot.com/2019/04/south-sudan-south-sudanese-coffee.html?m=0"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Aaman Coffee",
+      "city": "Juba",
+      "d": "Premium green beans for roasters and cafés; buy unroasted beans for home roasting.",
+      "web": "https://aamancoffee.com/",
+      "src": "https://aamancoffee.com/"
+    },
+    {
+      "n": "Connect Coffee Roasters Juba",
+      "city": "Juba",
+      "d": "Self-roasted local beans and specialty espresso; ask for South Sudanese coffee beans when available.",
+      "web": "https://www.tripadvisor.com/Restaurant_Review-g776943-d23460646-Reviews-Connect_Coffee_Roasters_Juba-Juba_Central_Equatoria_State.html",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g776943-d23460646-Reviews-Connect_Coffee_Roasters_Juba-Juba_Central_Equatoria_State.html"
+    },
+    {
+      "n": "Equatoria via Shiloh Coffee Roasters",
+      "city": "Nzara and Yambio",
+      "d": "Excelsa single-origin, anaerobic honey process; buy 250g or 1kg bag for apple, honey and chamomile notes.",
+      "web": "https://indiecoffeeclub.co.uk/coffees/shiloh-coffee-roasters-south-sudan-equatoria/",
+      "src": "https://indiecoffeeclub.co.uk/coffees/shiloh-coffee-roasters-south-sudan-equatoria/"
+    },
+    {
+      "n": "Nespresso Suluja ti South Sudan",
+      "city": "Yei",
+      "d": "Heritage limited-edition Robusta capsule from Yei cooperatives; buy the Suluja capsule where stocked.",
+      "web": "https://www.nestle-esar.com/stories/resilience-south-sudan-coffee-farmers",
+      "src": "https://www.nestle-esar.com/stories/resilience-south-sudan-coffee-farmers"
+    }
+  ],
+  "history": [
+    {
+      "n": "First recorded Boma Plateau Arabica",
+      "y": "1929",
+      "s": 1929,
+      "d": "A. Chevalier recorded wild Arabica on the Boma Plateau while the area was Anglo-Egyptian Sudan.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide"
+    },
+    {
+      "n": "First recorded Boma wild arabica",
+      "y": "1929",
+      "s": 1929,
+      "d": "A. Chevalier first recorded wild Coffea arabica on the Boma Plateau while the area was Anglo-Egyptian Sudan.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full"
+    },
+    {
+      "n": "Equatorial robusta plantations",
+      "y": "1932",
+      "s": 1932,
+      "d": "Robusta plantations were first established in the Equatorial region by the Haggar family, using contract farming for their agribusiness.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide"
+    },
+    {
+      "n": "Robusta plantations begin",
+      "y": "1932",
+      "s": 1932,
+      "d": "Haggar family established Robusta plantations in the Equatorial region.",
+      "src": "https://www.omwani.com/post/south-sudan-coffee-production-sourcing-guide"
+    },
+    {
+      "n": "Boma seed-collection expedition",
+      "y": "1941",
+      "s": 1941,
+      "d": "A. S. Thomas collected seed from Barbuk and Rume on the Boma Plateau and sent it to East African research stations.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full"
+    },
+    {
+      "n": "Boma Plateau field survey",
+      "y": "2012",
+      "s": 2012,
+      "d": "Researchers sampled wild and cultivated Boma arabica from April 9-12, finding it genetically distinct from Ethiopian populations.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full"
+    },
+    {
+      "n": "First coffee export",
+      "y": "2013",
+      "s": 2013,
+      "d": "1.8 metric tons of green bean coffee were airfreighted to Nespresso, South Sudan's first coffee export and first non-oil export to Europe.",
+      "src": "https://www.technoserve.org/blog/setting-benchmarks-in-south-sudans-coffee-industry/"
+    },
+    {
+      "n": "First national coffee export",
+      "y": "2015",
+      "s": 2015,
+      "d": "South Sudan made its first coffee export, ending decades of isolation from international markets.",
+      "src": "https://quantumroasters.co.uk/products/south-sudan-nzara-and-yambio-county"
+    },
+    {
+      "n": "Nespresso Suluja launch",
+      "y": "2015",
+      "s": 2015,
+      "d": "Grand Cru Suluja ti South Sudan capsules launched in France, making Nespresso the first roaster selling South Sudanese coffee abroad.",
+      "src": "https://www.nestle-esar.com/stories/resilience-south-sudan-coffee-farmers"
+    },
+    {
+      "n": "Boma centre-of-origin validation",
+      "y": "2021",
+      "s": 2021,
+      "d": "A Frontiers study validated the Boma Plateau as a centre of origin for Coffea arabica, genetically separate from Ethiopia.",
+      "src": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.761611/full"
+    }
+  ],
+  "ritual": {"k": "jebena", "recipe": "recipe:ss-ca62e950"}
+}

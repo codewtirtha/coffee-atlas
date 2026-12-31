@@ -1,0 +1,440 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#a5553c",
+        "r": "front",
+        "m": "tile",
+        "t": "#a9a8a2",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "h": [
+          "Rīgas nams",
+          "Narrow two-storey masonry townhouse on a tight plot, gable end to street, steep tiled roof, small leaded windows and dark timber door; brick-red walls, gray roof.",
+          "B",
+          [46, 47]
+        ],
+        "l": ["Rati", "A brown, horse-drawn wooden four-wheel wagon carrying sacks or barrels.", "B", [48, 49]],
+        "b": ["Daugava barge", "A long, flat-bottomed timber hull, sculled, with cargo under a tent cover.", "B", [48, 49]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#dccaa4",
+        "r": "bun",
+        "x": [["jacket", "#7c5a44"], ["apron", "#b7c6b0"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "u": "brick",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 4,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn", "lamp", "orn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#7a5236"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Blūze un svārki",
+          "Light linen blouse, long-sleeved cotton top, long gathered dark skirt with narrow bands at the hem, work apron and fitted wool jacket; plain headscarf over pinned hair, black flat shoes, small silver sakta.",
+          "B",
+          [53, 54]
+        ],
+        "h": [
+          "Koka nams",
+          "A modest one-storey timber dwelling, three mezzanine windows beneath the eaves, plank-clad walls on a low brick base, gabled roof, rectangular door and windows, pale painted boards with dark frames.",
+          "B",
+          [51, 52]
+        ],
+        "s": [
+          "Kafejnīca",
+          "Frank’s 1869 café-restaurant occupied the ground floor of a large Neo-Renaissance house; multi-storey plastered front, tall rectangular door and windows, a pitched tiled roof, plain awning and iron hanging lamp, pale walls with dark trim.",
+          "C",
+          [50]
+        ],
+        "l": [
+          "Rīgas–Daugavpils kravas vilciens",
+          "Steam locomotive with iron wheels hauling brown wooden freight wagons.",
+          "B",
+          [55, 56]
+        ],
+        "b": ["Daugavas laiva", "Small wooden cargo boat carrying firewood, food or hay.", "B", [55, 56]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "dress",
+        "c": "#bccbca",
+        "n": "K",
+        "s": "s",
+        "h": "kerchief",
+        "e": "#eae0c8",
+        "m": 1,
+        "r": "curl",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "panel", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["ver", "bal"], "z": "s"},
+      "s": {
+        "n": 4,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "sash",
+        "x": ["sign", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#46403c", "d": 1},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Kleita",
+          "Practical knee-length krimplēna dress, straight or slightly flared, long sleeves, solid or small-print cloth; uncovered short hair, light headscarf outdoors, low leather shoes, small earrings.",
+          "B",
+          [59, 60]
+        ],
+        "h": [
+          "Dzīvokļu māja",
+          "Five-storey prefabricated concrete-panel block, flat roof, repeated rectangular windows and narrow balconies or loggias, plain grey panels, several stairwells.",
+          "B",
+          [58]
+        ],
+        "s": [
+          "Pērle",
+          "Ground-floor café in the 1957 rounded-corner block; multi-storey façade with horizontal bands, broad shop windows and a street-level sign above the storefront entrance, plain light masonry, no projecting awning.",
+          "A",
+          [57]
+        ],
+        "l": [
+          "Kravas vilciens",
+          "Broad-gauge freight train with steel wagons behind a Soviet locomotive, dark red-brown.",
+          "B",
+          [61, 62]
+        ],
+        "b": ["Kravas liellaiva", "Low steel barge towed by a tug on the Daugava or coastal waters.", "B", [61, 62]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "knit",
+        "e": "#ccd2b3",
+        "m": 1,
+        "f": "boot",
+        "x": [["jacket", "#7c5a44"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#5f6672",
+        "r": "crop",
+        "f": "boot",
+        "x": [["frock", "#8a6a4a"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "panel", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Sievietes ikdienas drēbes",
+          "Wool hat, long coat over a knit džemperis and cotton blouse; dark straight-leg džinsi, warm socks, leather ankle boots, scarf and gloves; hair uncovered, little jewellery.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Vīrieša ikdienas drēbes",
+          "Knitted cepure, practical coat, cotton krekls beneath a wool džemperis, dark denim džinsi, socks and leather lace-up boots; short hair, clean-shaven.",
+          "B",
+          [65, 67]
+        ],
+        "h": [
+          "Daudzdzīvokļu nams",
+          "A typical city dwelling is a multi-apartment block of concrete panels, medium-large, with pale-grey walls, repeated rectangular windows and a flat roof.",
+          "B",
+          [63, 64]
+        ],
+        "s": [
+          "KALVE Stabu",
+          "Street-level glass shopfront with an orange-framed door and KALVE sign above; outdoor tables stand beside it.",
+          "A",
+          [4]
+        ],
+        "l": [
+          "Kravas auto",
+          "Articulated curtain-sided lorry with a white tractor cab, long rectangular trailer and black wheels.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["", "Ro-Pax ferry on Baltic routes.", "B", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#9a6b41",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "box", "r": "sailor"}, {"g": "point", "r": "merchant"}, {"g": "point"}],
+      "th": ["packets"],
+      "l_b": {"k": "row"},
+      "sky": "grey",
+      "snd": ["water", "ship", "chairs", "voices"],
+      "nm": "Daugava Quay, Riga",
+      "at": [56.947, 24.103],
+      "say": {
+        "p": [
+          "Daugava Quay, Riga",
+          "The 17th-century landing was a long timber revetment, a pale wall of horizontal logs with repeated ramps; shallow water kept sea-going vessels offshore, so a small boat brought cargo in.",
+          "B",
+          [22, 23]
+        ],
+        "t": [
+          "Dutch fluit",
+          "A long, shallow-draft timber merchant hull, blunt bow and pear-shaped sides narrowing to a slim deck; three masts, square sails fore and main, lateen mizzen.",
+          "B",
+          [24, 22]
+        ],
+        "x": [0, "1694 Riga arrival; broader Latvian coffee import predates it in Courland.", [22, 25]]
+      }
+    },
+    "1": {
+      "in": "works",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "crank", "r": "worker"}, {"g": "point", "h": "scoop", "r": "packer"}],
+      "no": ["packets"],
+      "th": ["roaster", "money", "tray", "tins"],
+      "sky": "day",
+      "snd": ["fire", "beans", "type"],
+      "nm": "Riegert’s first workshop, Riga",
+      "at": [56.95, 24.105],
+      "say": {
+        "p": [
+          "Riegert’s first workshop, Riga",
+          "Laima’s history places the 1870 business at Kalēju iela 56; inside, a simple roasting-and-packing hall. The unified Zaļā iela factory dates from 1876.",
+          "C",
+          [26, 27]
+        ],
+        "x": [0, "1870: first Riegert works at Kalēju iela 56; unified Zaļā iela factory opened in 1876.", [26, 28]]
+      }
+    },
+    "2": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "pour", "h": "sack", "r": "operator"},
+        {"g": "serve", "h": "box", "r": "packer"},
+        {"g": "point", "h": "pot", "r": "roaster"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "cap",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "no": ["tins"],
+      "th": ["roaster", "grinder2", "bottle", "sack", "crate", "drum"],
+      "sky": "grey",
+      "snd": ["machine", "beans"],
+      "nm": "Liepājas cukurfabrika, Liepāja",
+      "wd": "Liepājas cukurfabrikas šķīstošās kafijas cehā",
+      "at": [56.545, 21.05],
+      "say": {
+        "p": [
+          "Liepājas cukurfabrika, Liepāja",
+          "Grīzupes iela 2 beside the Karosta canal; a long, low one-storey brick hall with tall multi-pane windows, pitched roof and loading door, connected process ranges on both sides, a gravel yard and rail spur.",
+          "C",
+          [29, 30]
+        ],
+        "w": [
+          "The planned 80-person line crew",
+          "Technicians tune controls, operators watch the process, packers load 100 g tins. Gray-blue cotton work jackets and trousers or coveralls, cloth caps, tucked hair, leather boots and work gloves.",
+          "C",
+          [31]
+        ],
+        "t": [
+          "Danish-made soluble-coffee line",
+          "Roaster, grinder, extraction vessels and tall spray-drying tower; the roaster drum turns. Product tin: hand-sized 100 g tinplate cylinder, flat lid, silver body with a simple blue-red paper band.",
+          "C",
+          [31, 32]
+        ]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "walk", "h": "filter", "r": "barista"}, {"g": "serve", "h": "cup", "r": "server"}],
+      "no": ["roaster"],
+      "th": ["espresso", "bottle", "letter"],
+      "sky": "dawn",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "All Cappuccino, Riga",
+      "sg": "All Cappuccino",
+      "wd": "All Cappuccino",
+      "at": [56.958, 24.111],
+      "say": {
+        "p": [
+          "All Cappuccino, Riga",
+          "Ground-floor café at Antonijas iela 11 in a narrow, five-storey masonry street block; pale plaster, tall sash windows, dark pitched roof, glazed café door and windows, adjoining historic façades, paved sidewalk and asphalt road.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Commercial two-group espresso machine",
+          "Stainless-steel cabinet, boiler, brew groups, portafilters, pressure gauge and steam wand; pump cycles, no drum turns. White porcelain demitasse and lidded paper takeaway cup, palm-sized.",
+          "C",
+          [36, 3]
+        ],
+        "x": [1, "The Vīlandes branch came later.", [34, 3]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "b": {"n": 6, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "m"},
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}],
+      "th": ["tray", "bottle"],
+      "sky": "grey",
+      "snd": ["fire", "steam", "machine", "wheels"],
+      "nm": "Rocket Bean Roastery, Riga",
+      "sg": "Rocket Bean Roastery",
+      "at": [56.964, 24.132],
+      "say": {
+        "p": [
+          "Rocket Bean Roastery, Riga",
+          "Miera iela 29/31, a converted sock factory; six-storey prewar brick frontage, rows of rectangular windows, flat roof and street-level entrance; paved street in front, Laima chocolate factory opposite.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "2013 first roasts; Miera iela 29/31, Riga.", [39, 40]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "w": "brick", "c": "#ad6246", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "pour", "h": "scoop", "r": "founder"}, {"g": "read", "h": "ledger", "r": "founder"}],
+      "no": ["packets", "tins"],
+      "th": ["tray", "bottle"],
+      "sky": "day",
+      "snd": ["machine", "grinder", "beans", "paper"],
+      "nm": "Gatis's garage, Riga",
+      "sg": "KALVE",
+      "say": {
+        "p": [
+          "Gatis's garage, Riga",
+          "A typical Latvian garage-cooperative bay, one storey, pale sand-lime-brick walls, broad gray vehicle door, small side window and flat roof; hardstanding and narrow grass strips between neighboring bays.",
+          "B",
+          [41, 42]
+        ],
+        "x": [0, "2017; Gatis and Raimonds, kitchen then garage in Riga.", [43, 44]]
+      }
+    }
+  },
+  "f": [
+    [1621, 1710, "flag-of-sweden", "Swedish crown flag", 0],
+    [1858, 1883, "flag-of-russia-18581883", "State flag of the Russian Empire", 1],
+    [1923, 1991, "flag-of-the-soviet-union", "Flag of the Soviet Union", 0],
+    [
+      1953,
+      1990,
+      "flag-of-the-latvian-soviet-socialist-republic-19531990-reverse",
+      "Flag of the Latvian Soviet Socialist Republic",
+      0
+    ],
+    [2000, 2026, "flag-of-latvia", "Latvian national flag", 0]
+  ]
+}

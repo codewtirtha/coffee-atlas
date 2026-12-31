@@ -1,0 +1,384 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccca4",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#e0b848",
+        "x": [["apron", "#f6f0e1"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "round",
+        "e": "#8a5a38",
+        "b": 2,
+        "x": [["sash", "#8a5a38"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["ver", "arc", "lamp", "yard"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Košula",
+          "Long loose linen or hemp shirt; wool skirt and apron; white or yellow kerchief covering the hair; knitted stockings and leather opanci. Plain workday layers, little ornament.",
+          "C",
+          [49, 50]
+        ],
+        "m": [
+          "Košula",
+          "Full linen shirt, narrow-calf trousers, broad sash and leather belt; sleeveless white wool džube with dark braid, knitted stockings, leather opanci and round lambswool cap; short beard.",
+          "C",
+          [51, 52]
+        ],
+        "h": [
+          "Chardaklija",
+          "Compact two-storey house, rough stone ground floor, timber-framed upper storey, open wooden chardak, small shuttered windows, pitched clay-tile roof, pale limewashed walls.",
+          "C",
+          [47, 48]
+        ],
+        "s": [
+          "Kapan Han",
+          "Two-storey stone caravan inn around a courtyard, broad arched entry and arcaded gallery, small square windows, a pitched tile roof, dark wooden shutters and a hanging oil lamp.",
+          "C",
+          [45, 46]
+        ]
+      }
+    },
+    "1920": {
+      "m": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "cap",
+        "e": "#3b3a40",
+        "b": 1,
+        "x": [["jacket", "#7c5a44"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsecart", "c": "#7a4a2e", "l": "sack"},
+      "b": {"k": "launch"},
+      "say": {
+        "m": [
+          "Košula",
+          "A light cotton shirt, dark straight wool trousers, plain jacket, felt cap, short hair, neat moustache and leather shoes.",
+          "B",
+          [20, 57]
+        ],
+        "h": [
+          "Chardaklia",
+          "Two storeys, stone ground floor and timber-frame upper floor, open wooden chardak porch, small windows, clay-tile roof, pale limewashed walls; a modest family house.",
+          "B",
+          [55, 56]
+        ],
+        "s": [
+          "Kafana",
+          "A two-storey inn front, stone and brick below with a simple upper storey, broad street door, small shuttered windows, tiled roof and hanging lamp; pale limewashed walls, dark timber.",
+          "B",
+          [53, 54]
+        ],
+        "l": ["Konjska kola", "A horse in harness pulling a wooden cart loaded with sacks and produce.", "B", [58, 59]],
+        "b": ["", "A small wooden fishing boat on Lake Ohrid.", "B", [58, 59]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#5f6672",
+        "r": "long",
+        "x": [["cardigan", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "jumper", "c": "#efe4c9", "l": "trouser", "d": "#8a6a4a", "r": "crop", "b": 2, "f": "sneak"},
+      "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#41658a"},
+      "say": {
+        "w": [
+          "",
+          "Маичка (maichka) or blouse, a light cardigan, straight trousers or фармерки (farmerki), in cotton jersey or denim, muted colours; uncovered head, loose shoulder-length hair, flat патики (patiki), small earrings.",
+          "B",
+          [63, 64]
+        ],
+        "m": [
+          "",
+          "Маичка (maichka) or open-collar shirt, cotton jersey or woven cloth, blue фармерки (farmerki), trainers; bare head, short hair, clean-shaven or close-trimmed beard.",
+          "B",
+          [65, 66]
+        ],
+        "h": [
+          "Станбена зграда (stambena zgrada)",
+          "A multi-storey apartment block, pale rendered walls, flat roof, rows of rectangular windows and projecting balconies; several storeys high.",
+          "B",
+          [61, 62]
+        ],
+        "s": [
+          "OUD",
+          "Ground-floor café front with glazed door, small red canopy, rustic timber interior visible through the glass, and black chairs and low tables outside.",
+          "A",
+          [60]
+        ],
+        "l": [
+          "Tautliner lorry",
+          "Articulated tractor with a curtain-sided semi-trailer for pallet freight, typically five axles and ten wheels.",
+          "B",
+          [67, 68]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "dome",
+        "o": "arch",
+        "x": ["dom", "ver", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "sack", "r": "carrier"}, {"g": "point", "r": "keeper"}],
+      "no": ["espresso"],
+      "th": ["mule", "sack"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "sky": "day",
+      "snd": ["hooves", "ship", "chairs", "sack"],
+      "nm": "Kurshumli An (Muezzin Hodja’s Inn), Skopje",
+      "at": [42.003, 21.437],
+      "say": {
+        "p": [
+          "Kurshumli An (Muezzin Hodja’s Inn), Skopje",
+          "A broad, square two-storey block of cut stone and brick; bazaar-side entrance beneath a projecting porch and dome, above small lead-roofed pyramidal domes. Arches surround the fountain court; the stable yard lies north.",
+          "B",
+          [30, 31]
+        ]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "who": [{"g": "lift", "h": "tray", "r": "server"}, {"g": "lift", "h": "cup", "r": "guest"}, {"g": "serve"}],
+      "no": ["espresso"],
+      "th": ["cezve", "fire", "tray", "games", "chairs"],
+      "sky": "late",
+      "snd": ["voices", "cups", "type", "fire"],
+      "at": [42.003, 21.437],
+      "say": {
+        "t": [
+          "Cezve",
+          "Copper, long-handled with a left spout, on a charcoal brazier; small handleless cups sit in brass or copper zarf holders on a tray. A backgammon board and pieces rest beside the divan.",
+          "C",
+          [34, 35]
+        ],
+        "x": [0, "Skopje, 1660 (city setting).", [36, 33]]
+      }
+    },
+    "2": {
+      "in": "home",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "u": "stone",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["bay"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "w": 0}, {"g": "point", "h": "pot", "w": 0}],
+      "th": ["fire", "tray"],
+      "sky": "day",
+      "snd": ["beans", "fire"],
+      "nm": "Su family home, Ohrid",
+      "say": {
+        "p": [
+          "Su family home, Ohrid",
+          "A narrow three-storey house, stone ground floor, whitewashed projecting upper floors, dark timber-framed windows and wooden door, low hipped tile roof; neighboring houses crowd both sides of the tight sloping lane; a small kitchen room opens behind the work area.",
+          "B",
+          [37, 38]
+        ]
+      }
+    },
+    "3": {
+      "in": "hall",
+      "b": {"n": 8, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "wave", "r": "chairperson"},
+        {"g": "point", "h": "pot", "r": "delegate"},
+        {"g": "serve", "h": "scroll", "r": "member"}
+      ],
+      "th": ["chairs", "letter"],
+      "sky": "day",
+      "snd": ["voices", "paper", "clap"],
+      "nm": "JW Marriott Absheron Baku, Baku",
+      "wd": "Turkish coffee culture and tradition",
+      "o": "AZ",
+      "at": [40.374, 49.857],
+      "say": {
+        "p": [
+          "JW Marriott Absheron Baku, Baku",
+          "Broad 23-storey tower over a podium, reflective glass and pale cast-stone façade, flat roof, repeated windows and glazed ground-floor entrance; Azadliq Square at its front, boulevard and Caspian side beyond, paved plaza underfoot; a daylight conference hall inside.",
+          "B",
+          [39, 40]
+        ],
+        "x": [1, "Turkey’s Turkish coffee tradition was inscribed in Baku, not Skopje.", [41, 39]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "b": {"n": 3, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "serve", "h": "cup", "r": "server"}],
+      "no": ["roaster"],
+      "th": ["bottle", "tray"],
+      "sky": "day",
+      "snd": ["beans", "machine", "grinder", "cups"],
+      "nm": "SU Roastery, Diamond Mall, Skopje",
+      "sg": "SU Roastery",
+      "at": [41.991, 21.428],
+      "say": {
+        "p": [
+          "SU Roastery, Diamond Mall, Skopje",
+          "A ground-floor unit in a large, three-storey modern mall. Its broad glazed entrance and doors onto Gourmet Avenue, restaurant units to each side, smooth indoor floor; clean lines, concrete-toned surfaces, metal and glass inside.",
+          "C",
+          [42, 43]
+        ],
+        "x": [0, "SU Roastery, Skopje; opened winter 2024.", [37, 42]]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-north-macedonia", "National flag of North Macedonia", 0]],
+  "far": {
+    "AZ": {
+      "n": "Azerbaijan",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "az",
+      "la": 40.402,
+      "g": "no",
+      "f": [
+        [1501, 1524, "safavid-flag", "Safavid state flag", 1],
+        [1524, 1576, "flag-of-shah-tahmasp-i", "Flag of Shah Tahmasp I", 0],
+        [1576, 1600, "safavid-flag", "Safavid state flag", 1],
+        [1578, 1600, "flag-of-the-ottoman-empire", "Ottoman Empire flag", 0],
+        [2000, 2026, "flag-of-azerbaijan", "State Flag of the Republic of Azerbaijan", 1]
+      ],
+      "ages": {
+        "2000": {
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "flat",
+            "o": "wide",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "say": {
+            "s": [
+              "Qəhvəxana",
+              "Stone-columned glass shopfront, green sign beside the entrance, tall avenue-facing windows; a contemporary neighbourhood café frontage.",
+              "B",
+              ["https://www.makan.rest/en/venues/sera-coffee-mx4e1v00"]
+            ],
+            "l": [
+              "Yük maşını",
+              "White-cab box lorry with a rectangular cargo body and black road wheels.",
+              "B",
+              [
+                "https://stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf",
+                "https://ereforms.gov.az/en/media/xeberler/azerbaycanin-neqliyyat-sektoru-2021-2025-ci-iller-uzre-kompleks-tehlilin-neticeleri-aciqlanib-2906"
+              ]
+            ],
+            "b": [
+              "Caspian cargo ship",
+              "Long steel hull and low cargo deck.",
+              "B",
+              [
+                "https://stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf",
+                "https://ereforms.gov.az/en/media/xeberler/azerbaycanin-neqliyyat-sektoru-2021-2025-ci-iller-uzre-kompleks-tehlilin-neticeleri-aciqlanib-2906"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

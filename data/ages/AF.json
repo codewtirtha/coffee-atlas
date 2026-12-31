@@ -1,0 +1,218 @@
+{
+  "ages": {
+    "2000": {
+      "w": {"g": "gown", "c": "#dccaa4", "n": "L", "l": "trouser", "d": "#bccbca", "h": "hijab", "e": "#dbb79c"},
+      "m": {"g": "tunic", "c": "#b7c6b0", "l": "baggy", "d": "#8a7560", "h": "skull", "e": "#8d7c68", "b": 2, "f": "sandal"},
+      "h": {"n": 2, "p": "rect", "w": "brick", "c": "#a9a8a2", "r": "flat", "o": "wide", "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "flat",
+        "o": "shutter",
+        "x": ["sign", "lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Abāya",
+          "Loose ankle-length robe over full trousers, hijab covering the hair and a face veil or mask; muted dark or jewel tones, hair tucked away, flat practical shoes and little visible jewellery.",
+          "B",
+          [36, 37]
+        ],
+        "m": [
+          "Perāhan-tunbān",
+          "Loose knee-length shirt and wide drawstring trousers, often with a sleeveless sadri; muted cotton shades, pakol or Kandahari cap, short hair, beard and plain shoes or leather sandals.",
+          "B",
+          [38, 37]
+        ],
+        "h": [
+          "Khāna",
+          "Compact urban house, usually one or two storeys, concrete or fired-brick walls, flat roof, metal-framed glass windows and a plain cream, grey or white finish.",
+          "B",
+          [34, 35]
+        ],
+        "s": [
+          "Kāfe",
+          "Low street-front shop, brick-faced walls, flat roof, glazed door and display window, bright yellow sign; a metal shutter closes the opening, with a small electric lamp above and no awning.",
+          "C",
+          [28, 21]
+        ],
+        "l": [
+          "Lōri",
+          "Medium road-freight truck, boxy cab, cargo bed, four or more rubber wheels, dusty pale paint.",
+          "B",
+          [39, 40]
+        ],
+        "b": [
+          "River barge",
+          "Low cargo craft on the Amu Darya or Panj, used only in limited river transport.",
+          "B",
+          [39, 40]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "m"},
+      "who": [{"g": "pour", "h": "cup", "w": 0, "r": "vendor"}, {"g": "walk", "w": 0, "r": "customer"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "skull",
+        "e": "#f3ead6",
+        "f": "sandal",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "no": ["cups"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "snd": ["cups", "steam", "steps", "market"],
+      "nm": "Mazar-i-Sharif bazaar street",
+      "at": [36.7, 67.117],
+      "say": {
+        "p": [
+          "Mazar-i-Sharif bazaar street",
+          "An open curbside trading spot; low masonry shopfronts with flat roofs and street-facing doors and display openings flank a paved commercial lane, with market stalls on both sides.",
+          "B",
+          [24, 25]
+        ],
+        "w": [
+          "",
+          "One adult male vendor leans over the cart to pour; one male customer waits and accepts a cup. The vendor wears a loose cotton perahan-tunban, dark waistcoat, Uzbek-style skullcap and rubber sandals.",
+          "B",
+          [24, 26]
+        ]
+      }
+    },
+    "1": {
+      "out": "road",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "founder"}, {"g": "read", "h": "ledger", "r": "customer"}, {"g": "point"}],
+      "th": ["cups", "letter"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "paper", "street"],
+      "nm": "ICafe, Shahr-e Naw, Kabul",
+      "sg": "iCafe",
+      "wd": "iCafe",
+      "at": [34.534, 69.172],
+      "say": {
+        "p": [
+          "ICafe, Shahr-e Naw, Kabul",
+          "A brick-walled street café on the neighborhood’s main road, with a street-level glass entrance and roof deck above; handmade wood tables sit inside, cushions furnish the deck, and traffic fills the paved street.",
+          "B",
+          [28, 29]
+        ],
+        "x": [0, "Kabul, opened in early April 2017.", [28, 29]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "q": 1,
+      "who": [
+        {"g": "serve", "h": "scoop", "w": 0, "r": "barista"},
+        {"g": "walk", "w": 0, "r": "customer"},
+        {"g": "walk", "w": 0}
+      ],
+      "sex": "m",
+      "th": ["kettle", "cups"],
+      "sky": "day",
+      "snd": ["steam", "street", "steps"],
+      "nm": "Sharyari’s coffee-cart pitch, Kabul",
+      "wd": "Starbucks",
+      "at": [34.555, 69.207],
+      "say": {
+        "p": [
+          "Sharyari’s coffee-cart pitch, Kabul",
+          "The cart stands at street level among vendors, traffic and blast walls, on the busy roadside.",
+          "A",
+          [27]
+        ],
+        "w": [
+          "",
+          "One barista works the cart; several customers queue, and a taxi driver orders from his car. Men wear loose perahan tunban, some sleeveless sadri, plain pakol and leather sandals; the barista holds a kettle, customers paper cups.",
+          "B",
+          [27, 21]
+        ]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "f": 1, "w": "stone", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "cup", "r": "keeper"},
+        {"g": "read", "h": "ledger", "r": "guest"},
+        {"g": "serve", "r": "server"}
+      ],
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#8a7560", "x": [["jacket", "#8a6a4a"]]},
+      "th": ["book", "espresso", "tray"],
+      "sky": "day",
+      "snd": ["cups", "paper", "voices"],
+      "nm": "Café Book Timeout, Kabul",
+      "at": [34.555, 69.207],
+      "say": {
+        "p": [
+          "Café Book Timeout, Kabul",
+          "Inside, book shelves, small tables and chairs, warm lamps and a hard floor, without a hearth.",
+          "C",
+          [31, 21]
+        ],
+        "w": [
+          "",
+          "Several guests browse, read and talk; the keeper manages the books and guides readers to a quiet corner, while a server brings drinks and snacks.",
+          "B",
+          [31, 21]
+        ],
+        "t": [
+          "Café Book Timeout",
+          "Compact stainless espresso machine, upright body, portafilter and steam wand; small ceramic handled cups and saucers, water tumblers and a metal tray; books, fresh juice and snacks on wooden tables.",
+          "C",
+          [31, 21]
+        ]
+      }
+    }
+  },
+  "f": [
+    [2002, 2002, "flag-of-afghanistan-20022004", "Transitional Administration tricolour, white emblem", 0],
+    [
+      2002,
+      2004,
+      "flag-of-afghanistan-20022004-variant-with-golden-arms",
+      "Transitional Administration tricolour, golden emblem",
+      0
+    ],
+    [2004, 2013, "flag-of-afghanistan-20042013", "Islamic Republic tricolour", 0],
+    [2013, 2021, "flag-of-afghanistan-20132021", "Islamic Republic tricolour", 0]
+  ]
+}

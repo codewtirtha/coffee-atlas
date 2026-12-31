@@ -1,0 +1,328 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "gown",
+        "c": "#4b6fa0",
+        "n": "L",
+        "l": "trouser",
+        "d": "#bccbca",
+        "h": "veil",
+        "e": "#dbb79c",
+        "m": 1,
+        "f": "boot"
+      },
+      "m": {
+        "g": "gown",
+        "c": "#5f6672",
+        "n": "L",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 2, "p": "row", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "f": 1,
+        "w": "stone",
+        "c": "#dfcaa0",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "lattice",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "donkey", "c": "#857465", "l": "basket"},
+      "b": {"k": "felucca"},
+      "say": {
+        "w": [
+          "Thob",
+          "Plain blue or white wide-sleeved cotton gown over loose sirwāl trousers; outdoors a large izār wrap and bukhnuq veil cover her hair, with leather khuff boots and simple green-glass rings.",
+          "B",
+          [52, 53]
+        ],
+        "m": [
+          "Qamīṣ",
+          "Plain linen or cotton shirt beneath a loose thob and ankle-length sirwāl; white cloth turban over a cap, hair covered, short beard, red leather slippers open at the heel, no ornament.",
+          "B",
+          [52, 54]
+        ],
+        "h": [
+          "Bayt",
+          "A modest two-storey brick house on a narrow lane, with a plain wooden entrance, few street-facing openings, inward windows around a small courtyard, pale limewashed walls and a flat roof.",
+          "C",
+          [50, 51]
+        ],
+        "s": [
+          "Qahwa",
+          "A reused ground-floor dukkān or market stall, one storey, opening directly onto the lane; plain masonry, a broad open front screened with dark wood lattice, few street windows, flat roof, small oil lamp, dusty beige plaster.",
+          "C",
+          [48, 49]
+        ],
+        "l": ["Donkey", "Small gray-brown pack animal with a simple woven pannier load.", "C", [55, 56]],
+        "b": ["", "Nile cargo boat, low wooden hull with a sail.", "C", [55, 56]]
+      }
+    },
+    "1700": {
+      "w": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "veil", "e": "#2f2b30", "f": "boot"},
+      "m": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#5f6672", "h": "fez", "e": "#a5382b", "b": 2, "f": "bare"},
+      "h": {"n": 2, "p": "court", "w": "plaster", "c": "#dfd0b0", "r": "flat", "o": "lattice", "z": "m"},
+      "s": {"n": 3, "p": "row", "w": "plaster", "c": "#efe6d2", "r": "dome", "o": "sash", "z": "l", "sh": 1},
+      "l": {"k": "camel", "c": "#c79a5e", "l": "sack"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Thob",
+          "Plain white cotton or linen drawers under a blue cotton or linen shirt; outdoors, a loose gown, coarse black crape face veil and dark-blue muslin or linen head wrap; hair covered, mid-calf boots, little visible ornament.",
+          "B",
+          [53, 58]
+        ],
+        "m": [
+          "Qamis",
+          "A full indigo-blue cotton or linen shirt, with a close white or brown felt cap or old tarboosh; hair covered, short beard, simple leather shoes or bare feet.",
+          "B",
+          [59, 60]
+        ],
+        "h": [
+          "Bayt",
+          "A two- or three-storey home entered from a side lane through a bent passage into an enclosed court; rooms face inward, with projecting wooden mashrabiyya lattice windows, no glass, and a roof terrace.",
+          "B",
+          [50, 57]
+        ],
+        "s": [
+          "Bayt qahwa",
+          "A ground-floor hānūt in a row, shallow and vaulted, about 1.5 metres wide and 2–4 metres deep, with one broad street doorway and no other opening.",
+          "A",
+          [48]
+        ],
+        "l": [
+          "Camel",
+          "A one-humped pack camel, led in a caravan and loaded with sacks, commonly carrying about 250 kilograms.",
+          "B",
+          [33, 61]
+        ],
+        "b": ["", "Nile djerme, a locally developed river vessel.", "B", [33, 61]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "h": "hijab", "e": "#eae0c8"},
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#ece1c8", "s": "s", "r": "crop", "b": 2, "f": "sneak"},
+      "h": {"n": 7, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "o": "wide", "z": "l"},
+      "s": {"n": 3, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["noawn"], "z": "s", "sh": 1},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Hijab",
+          "A light scarf covers the hair and neck; loose long-sleeved blouse over wide trousers or a long skirt, light cotton in muted colors, flat shoes; hair covered, small practical jewelry.",
+          "C",
+          [65, 66]
+        ],
+        "m": [
+          "Qamīṣ and bantalūn",
+          "Short-sleeved cotton shirt with long lightweight trousers, usually pale or neutral; short dark hair, clean-shaven or a close beard, ordinary leather or canvas shoes.",
+          "C",
+          [67, 65]
+        ],
+        "h": [
+          "ʿImāra",
+          "Family apartment block, commonly five to seven storeys; reinforced-concrete frame, red-brick walls, rectangular windows, unfinished flat roof with exposed rebar; brick red and concrete grey.",
+          "B",
+          [63, 64]
+        ],
+        "s": [
+          "Ahwa baladi",
+          "One low, street-level room with an open front, pale plastered walls and flat roof.",
+          "C",
+          [26, 62]
+        ],
+        "l": [
+          "Six-wheel goods lorry",
+          "Cab and cargo body on six road wheels, used for city and intercity loads.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["Cargo ship", "Steel vessel carrying containers or bulk goods through Egyptian seaports.", "B", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "i": -1,
+        "o": "arch",
+        "x": ["arc", "col", "twr", "ver", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "sack", "w": 0, "r": "student"}, {"g": "serve", "h": "cup", "w": 0, "r": "sufi"}],
+      "sex": "m",
+      "th": ["sack", "camel", "cups"],
+      "l_l": {"k": "camel", "c": "#c79a5e", "l": "sack"},
+      "sky": "dawn",
+      "snd": ["steps", "type"],
+      "nm": "Al-Azhar Mosque, Cairo",
+      "at": [30.046, 31.263],
+      "say": {
+        "p": [
+          "Al-Azhar Mosque, Cairo",
+          "Broad, single-storey stone mosque around an open courtyard; arcaded porticoes on three sides, columned prayer hall, west portal beneath al-Ghuri’s double-finial minaret, low rooflines and open court.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Yemeni Sufi students bring coffee; al-Azhar students receive and pass a bowl during dhikr. Men wear pale linen qamis, blue cotton sirwal, a plain wool qiba’a, white turban over a cap, hair covered, leather slippers.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "Hejaz pilgrim caravan",
+          "Tawny one-humped dromedary in side view, wood-and-leather pack saddle, rope lashings, woven-fibre coffee sack; the camel stands taller than a man.",
+          "C",
+          [35, 36]
+        ],
+        "x": [0, "Early 1500s: Yemeni Sufis brought coffee to al-Azhar.", [37, 38]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "dome", "o": "tiny", "z": "l"},
+      "who": [
+        {"g": "lift", "h": "tray", "w": 0, "r": "server"},
+        {"g": "pour", "h": "pot", "w": 0, "r": "keeper"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "sex": "m",
+      "th": ["pot", "tray", "fire", "games"],
+      "sky": "day",
+      "snd": ["fire", "steps", "type", "voices"],
+      "nm": "Khan al-Khalili quarter, Cairo",
+      "at": [30.047, 31.262],
+      "say": {
+        "p": [
+          "Khan al-Khalili quarter, Cairo",
+          "Ground-floor shop, 1.5 m wide and 2–4 m deep, vaulted ceiling, plain masonry, one broad open door and no other street opening; neighboring shops form a row. Inside: rush mats, low bench, wood counter, clay hearth, oil lamp.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "Male guests sit and drink; the keeper tends the charcoal hearth; a server carries bowls. Men wear pale cotton qamis, blue sirwal, a long plain qiba’a, white turban over a cap, hair covered, leather shoes.",
+          "B",
+          [41, 2]
+        ],
+        "t": [
+          "Coffee pot",
+          "Small rounded earthenware vessel with narrow neck and pouring lip beside a charcoal brazier; deep little clay bowls, plain wooden tray and a backgammon board.",
+          "B",
+          [39, 42]
+        ],
+        "x": [1, "1555 is not the earliest named-café record: Barakat near Khan al-Khalili is attested in 1559.", [43, 44]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "stone", "c": "#eddfc0", "r": "dome", "o": "tiny", "z": "s"},
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "server"},
+        {"g": "pour", "w": 0, "r": "keeper"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#5f6672",
+        "n": "L",
+        "l": "baggy",
+        "d": "#dccaa4",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#8a5a38"]]
+      },
+      "sex": "m",
+      "no": ["cups"],
+      "th": ["kettle", "fire", "tray", "pipe", "chairs"],
+      "sky": "dusk",
+      "snd": ["voices", "cups", "fire", "steam"],
+      "nm": "Bayt qahwa, Cairo",
+      "at": [30.044, 31.236],
+      "say": {
+        "p": [
+          "Bayt qahwa, Cairo",
+          "A narrow ground-floor shop bay, about 1.5 m wide and 2–4 m deep, in a row beneath upper rooms; pale plastered masonry, shallow vault, broad street doorway, no window.",
+          "B",
+          [43, 39]
+        ],
+        "w": [
+          "",
+          "A few male guests sit and sip; one keeper minds the hearth, one server carries cups. Head to foot: white wrapped turban over cap, covered hair; linen shirt, loose trousers, plain wool kaftan and sash, leather slippers.",
+          "C",
+          [39, 34]
+        ],
+        "t": [
+          "Bakraǧ",
+          "Squat copper boiler with handle, heated at the hearth; ibrīq: small long-necked pouring pot. Finjān: tiny handleless porcelain or local earthenware cup in copper zarf; ṣiniyya: shallow copper tray.",
+          "B",
+          [43, 39]
+        ]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {"n": 1, "p": "court", "w": "mud", "c": "#b0835a", "r": "flat", "o": "lattice", "x": ["yard"], "z": "l"},
+      "who": [
+        {"g": "read", "h": "branch", "r": "researcher"},
+        {"g": "plant", "r": "assistant"},
+        {"g": "pour", "h": "box", "r": "gardener"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "x": [["vest", "#7c5a44"]]
+      },
+      "th": ["seeds"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["birds", "water", "river", "pen"],
+      "nm": "Institut d’Égypte garden, Cairo",
+      "at": [30.044, 31.236],
+      "say": {
+        "p": [
+          "Institut d’Égypte garden, Cairo",
+          "An enclosed garden beside the Institute’s Mamluk-palace headquarters, with earth plots and shade trees; the pale masonry palace stands behind, its courtyard frontage pierced by arched doors and screened windows beneath a flat roof.",
+          "C",
+          [45, 46]
+        ],
+        "w": [
+          "A small French working party",
+          "One savant inspects a coffee plant, another records it, and a gardener tends the bed. Some expedition scholars wore green uniform coats.",
+          "B",
+          [45, 47]
+        ],
+        "x": [0, "Chabrol’s 1798–1801 survey: Cairo about 1,200; Old Cairo 50; Bulaq 100.", [43, 39]]
+      }
+    }
+  },
+  "f": [
+    [1517, 1650, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire flag", 0],
+    [1793, 1844, "flag-of-egypt-1793-1844", "Flag of Ottoman Egypt", 0],
+    [1798, 1801, "flag-of-france-1794-1815", "French First Republic", 0],
+    [2000, 9999, "flag-of-egypt", "Egyptian national flag", 0]
+  ]
+}

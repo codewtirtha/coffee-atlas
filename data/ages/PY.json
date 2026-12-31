@@ -1,0 +1,418 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "wrap", "c": "#dccaa4", "s": "n", "h": "kerchief", "e": "#ccd2b3", "f": "bare"},
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#6f6558", "h": "felt", "e": "#3b3a40", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "lattice",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Typoi",
+          "Low-necked cotton chemise with a lace-embroidered yoke, white cotton skirt ending above the ankles, and a cotton cloth wrapped over head and shoulders; barefoot.",
+          "A",
+          [52, 53]
+        ],
+        "m": [
+          "Camisa and trousers",
+          "Thin cotton shirt and trousers, with a broad-brimmed handmade hat; barefoot.",
+          "A",
+          [54]
+        ],
+        "h": [
+          "Rancho de estaqueo",
+          "Compact, one-storey timber-and-bamboo frame, stick lattice packed with mud, steep palm-thatch roof; wooden door, small openings, earth-brown walls.",
+          "B",
+          [50, 51]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#eae0c8",
+        "n": "M",
+        "s": "s",
+        "f": "sandal",
+        "x": [["shawl", "#bccbca"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#ece1c8",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "m": 1,
+        "r": "crop"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "d": "#4f6d4a",
+        "x": ["awn", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Blusa y pollera",
+          "Light cotton short-sleeved blouse, plain calf-length skirt, rebozo over the shoulders, dark hair tied back, flat sandals and small earrings.",
+          "B",
+          [58]
+        ],
+        "m": [
+          "Camisa y pantalón",
+          "Pale short-sleeved cotton shirt, straight dark trousers and a plain belt; short hair, clean-shaven, leather shoes and a straw hat for field work.",
+          "B",
+          [58]
+        ],
+        "h": [
+          "Casa de ladrillo",
+          "Compact one-storey rectangle, brick walls with pale stucco, pitched red clay-tile roof, shaded front gallery, timber door and shuttered windows.",
+          "B",
+          [56, 57]
+        ],
+        "s": [
+          "Bar Rex Te Tex",
+          "One-storey brick-and-stucco front, shallow tiled roof, wide timber door, tall shuttered windows, canvas awning, simple wall lamp; pale ochre walls and dark green shutters.",
+          "C",
+          [55, 56]
+        ],
+        "l": [
+          "Camión de carga",
+          "Medium two-axle open-bed lorry with wooden sides and a dusty dark cab, carrying sacks.",
+          "B",
+          [59, 60]
+        ],
+        "b": ["", "Barge or small freighter on the Paraguay–Paraná rivers.", "B", [59, 60]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "f": "sandal"},
+      "m": {"g": "polo", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "x": ["ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Mujer",
+          "Fitted remera or light blouse, straight jeans or light trousers, sandals or sneakers; everyday city dress is casual, with shorts uncommon.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "Hombre",
+          "Light collared button-up shirt or short-sleeved polo, straight casual trousers or jeans, and sneakers; a breathable long-sleeved shirt is common for sun.",
+          "B",
+          [64, 66]
+        ],
+        "h": [
+          "Casa con galería",
+          "A compact, single-storey 60–80 m² family home, with red-brown brick walls, a pitched clay-tile roof, door and window openings, and a shaded open gallery beside a backyard.",
+          "B",
+          [62, 63]
+        ],
+        "s": [
+          "Café Consulado",
+          "Small café at the rear of a commercial gallery; an open passage has tables, a glass window, an exposed brick wall and displayed art; the entrance is inside, not directly on the street.",
+          "B",
+          [61, 30]
+        ],
+        "l": [
+          "Camión semirremolque",
+          "Road tractor hauling a box or curtain-sided trailer on multiple axles.",
+          "B",
+          [67, 68]
+        ],
+        "b": ["", "Convoy of barcazas pushed by a remolcador on the Paraguay–Paraná waterway.", "B", [67, 68]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "leaves"],
+      "at": [-25.233, -57.25],
+      "say": {"x": [1, "1870 is the war’s end; Ybirai had coffee by 1861, Altos planting is reported in 1881.", [3, 34]]}
+    },
+    "1": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "leaves"],
+      "at": [-25.233, -57.25],
+      "say": {
+        "x": [
+          0,
+          "Family history dates Altos coffee planting to 1881; German settlement there is dated 1879/80 or 1883.",
+          [3, 35]
+        ]
+      }
+    },
+    "2": {
+      "in": "office",
+      "who": [
+        {"g": "write", "h": "pen", "r": "clerk"},
+        {"g": "read", "h": "ledger", "r": "clerk"},
+        {"g": "serve", "h": "ledger"}
+      ],
+      "th": ["ink", "ledger"],
+      "sky": "day",
+      "snd": ["pen", "paper", "wheels"],
+      "at": [-25.264, -57.576],
+      "say": {"x": [0, "1889; Paraguay: 83,966 coffee trees; plantations near Asunción and Limpio.", [36]]}
+    },
+    "3": {
+      "who": [
+        {"g": "lift", "h": "sack", "r": "grower"},
+        {"g": "write", "h": "pen", "r": "clerk"},
+        {"g": "serve", "h": "sack", "r": "grower"}
+      ],
+      "th": ["sack", "ledger"],
+      "sky": "day",
+      "snd": ["sack", "pen", "birds", "machine"]
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "pour", "h": "basket", "r": "carrier"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal"
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#8a7560",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal"
+      },
+      "th": ["basket", "branch", "drying"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "beans", "wheels"],
+      "nm": "Amambay coffee estate, Pedro Juan Caballero",
+      "say": {
+        "p": [
+          "Amambay coffee estate, Pedro Juan Caballero",
+          "A gentle red-earth rise holds straight coffee rows and scattered trees; a low, one-storey timber shed with plank walls and a corrugated roof faces a packed-earth drying yard, sacks and a wooden ox cart beside it.",
+          "C",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Amambay received 137 Japanese contract-migrant families for coffee work in 1956; conditions were harsh.",
+          "C",
+          [39, 40]
+        ]
+      }
+    },
+    "5": {
+      "in": "works",
+      "who": [{"g": "crank", "r": "roaster"}, {"g": "point", "h": "scoop", "r": "seller"}],
+      "th": ["roaster", "cups"],
+      "sky": "day",
+      "snd": ["machine", "beans", "fire", "cups"],
+      "sg": "Café Mayo",
+      "wd": "EL SABOR QUE NO CAMBIA",
+      "at": [-25.286, -57.647],
+      "say": {"x": [1, "1966, Café Mayo, Asunción. Instant coffee and espresso capsules came later.", [41, 42]]}
+    },
+    "6": {
+      "in": "press",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "editor"}, {"g": "point", "h": "scroll", "w": 0, "r": "printer"}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "sex": "m",
+      "th": ["book", "ink", "typewriter", "lamp"],
+      "sky": "grey",
+      "snd": ["type", "press", "paper"],
+      "nm": "ABC Color, Asunción",
+      "at": [-25.287, -57.636],
+      "say": {
+        "p": [
+          "ABC Color, Asunción",
+          "A modest one-storey print shop, one narrow bay wide, pale plastered masonry, shallow corrugated roof, broad metal door, two high windows; bare pavement and paper bundles by the entrance.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "One male compositor bends over the copy, marking figures. He wears a pale cotton button shirt, sleeves rolled, dark high-waisted trousers, belt, black leather shoes; short combed hair, no hat; he holds a pencil.",
+          "C",
+          [43, 44]
+        ],
+        "t": [
+          "ABC Color’s issue",
+          "Folded tabloid, roughly forearm-wide, unbound cream paper, offset black ink with color; Spanish text in tight columns around a small acreage table. A typewriter, pencil, wooden desk, and metal-shaded lamp stand beside it.",
+          "B",
+          [43, 45]
+        ]
+      }
+    },
+    "8": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "who": [
+        {"g": "pour", "h": "kettle", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "point", "h": "filter"}
+      ],
+      "pw": {"g": "blouse", "c": "#ece1c8", "l": "trouser", "d": "#8a6a4a", "s": "s", "x": [["apron", "#433f49"]]},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#8a7560", "s": "s", "x": [["apron", "#433f49"]]},
+      "th": ["filter", "kettle", "letter", "tray"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["steam", "cups", "voices"],
+      "nm": "Mary’s Coffee House, Asunción",
+      "sg": "Mary’s Coffee House",
+      "wd": "El café es un bálsamo para el alma",
+      "at": [-25.288, -57.579],
+      "say": {
+        "p": [
+          "Mary’s Coffee House, Asunción",
+          "Low one-storey shop on Lillo near Malutín, pale plaster walls, flat parapet roof, glass front door and broad window; low neighboring fronts, pavement and asphalt outside; inside, home-like counter, wood tables and chairs, pendant lights, tiled floor.",
+          "B",
+          [46, 47]
+        ],
+        "w": [
+          "Four",
+          "Mary prepares coffee, Silvia keeps the counter, a woman and a man sit as guests. Mary wears a pale cotton blouse, dark apron, trousers and flats, tied-back hair; Silvia a blouse, skirt and flats.",
+          "C",
+          [47, 46]
+        ],
+        "t": [
+          "Chemex",
+          "Clear glass pour-over cone with narrow waist, wooden collar and cord; a slender kettle, paper filter, white ceramic cups and saucers, tray, printed menu and napkins on small wooden tables; Colombian beans are brewed at the table.",
+          "C",
+          [46, 47]
+        ]
+      }
+    },
+    "9": {
+      "in": "works",
+      "who": [{"g": "lift", "h": "scoop", "r": "founder"}, {"g": "rake", "h": "scoop", "r": "partner"}],
+      "th": ["sieve", "sack", "bottle"],
+      "sky": "day",
+      "snd": ["beans", "machine", "steam"],
+      "sg": "Café Guarania",
+      "at": [-25.307, -57.502],
+      "say": {"x": [1, "Luque, not Asunción. Retail sales began in 2019.", [48, 2]]}
+    },
+    "10": {
+      "who": [
+        {"g": "point", "h": "scoop", "r": "founder"},
+        {"g": "weigh", "h": "box", "r": "partner"},
+        {"g": "point", "h": "pot", "r": "roaster"}
+      ],
+      "th": ["sieve", "scale", "packets", "roaster", "bottle"],
+      "sky": "day",
+      "snd": ["beans", "machine", "steam", "paper"],
+      "sg": "Café Guarania",
+      "at": [-25.307, -57.502],
+      "say": {"x": [1, "Luque, not Asunción.", [48, 49]]}
+    }
+  },
+  "f": [
+    [1842, 1954, "flag-of-paraguay-1842-1954", "Flag of the Republic of Paraguay (obverse and reverse)", 0],
+    [1960, 1969, "flag-of-paraguay-1957-1970", "Flag of Paraguay", 0],
+    [1970, 1974, "flag-of-paraguay-1970-2013", "Flag of Paraguay", 0],
+    [2000, 2013, "flag-of-paraguay-19902013", "Paraguayan national flag, former version", 0],
+    [2013, 9999, "flag-of-paraguay", "Flag of the Republic of Paraguay", 0]
+  ]
+}

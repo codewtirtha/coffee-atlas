@@ -1,0 +1,907 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#7a4a2e", "l": "basket"},
+      "b": {"k": "schooner"},
+      "say": {
+        "h": [
+          "Shtëpi",
+          "Modest detached low house, stone lower walls with timber facing, small windows, tiled roof, grey stone and dark brown wood.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Han",
+          "One-storey timber-fronted inn beside the wooden çarshija, plain walls, tiled roof, street-facing doorway and small shuttered opening, dark timber against pale plaster.",
+          "B",
+          [50, 51]
+        ],
+        "l": ["Kalë", "Small hardy bay pack horse with a plain saddle and paired baskets.", "B", [54, 55]],
+        "b": ["", "Small Adriatic coastal sailing boat.", "B", [54, 55]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "kameez",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "r": "braid",
+        "f": "sandal",
+        "x": [["vest", "#433f49"], ["apron", "#dbb79c"], ["sash", "#8a6a4a"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "sarong",
+        "d": "#ebe0c5",
+        "n": "K",
+        "h": "round",
+        "e": "#f6f0e1",
+        "b": 2,
+        "f": "sandal",
+        "x": [["vest", "#8a7560"], ["sash", "#5f6672"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#6fa08c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["lamp", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#857465", "l": "sack"},
+      "b": {"k": "row"},
+      "t": ["cezve", "h", "#5a8fb0"],
+      "say": {
+        "w": [
+          "Këmishë",
+          "Long white linen shirt, dark wool xhoke waistcoat, plain apron and full pleated wool skirt, tied with a woven sash; braided hair beneath a white headscarf, leather opinga, little jewellery.",
+          "B",
+          [60, 61]
+        ],
+        "m": [
+          "Këmishë",
+          "Loose white linen shirt, coarse white linen fustanella to the knees, plain wool jelek and woven sash, wool socks, leather opinga; short hair, trimmed beard, white felt cap.",
+          "B",
+          [60, 43]
+        ],
+        "h": [
+          "Shtëpi",
+          "A compact two-storey stone house, whitewashed, with a red clay-tile roof, wooden door and many regularly spaced windows; the upper floor opens onto a çardak.",
+          "B",
+          [58, 59]
+        ],
+        "s": [
+          "Kahvehane",
+          "A small, single-storey bazaar-side room; brightly painted and ornamented, with stone walls, a tiled roof, wooden door, shuttered windows and an oil lamp beside the entrance.",
+          "B",
+          [56, 57]
+        ],
+        "l": [
+          "Mule",
+          "Brown-grey pack mule with a padded saddle and paired woven baskets tied across its back, carrying sacks.",
+          "B",
+          [62, 56]
+        ],
+        "b": ["", "Small wooden river boat on the Osum.", "B", [62, 56]]
+      }
+    },
+    "1960": {
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#7a8a72", "t": "#8a8d8c"},
+      "b": {"k": "freighter"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "h": [
+          "Pallat",
+          "A compact family flat in a plain postwar apartment block, gray concrete walls, flat roof, repeated rectangular windows and small balconies; pale, weathered exterior.",
+          "B",
+          [65]
+        ],
+        "s": [
+          "Kafe",
+          "A one-storey roadside shack, plain pale walls beneath a shallow roof; simple door, small bare windows, no awning, a single lamp, plastic tables and chairs set outside and in.",
+          "B",
+          [46]
+        ],
+        "l": [
+          "Skoda",
+          "An aging, boxy eight-ton lorry with six road wheels, a dusty gray-green cab and open cargo bed.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["", "Small coastal cargo vessel serving the ports.", "B", [66, 67]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#a99c86",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "polo",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#6d93b0", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "t": ["moka", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Veshje e përditshme",
+          "Bareheaded, hair simply tied back; a neutral cotton T-shirt, blue jeans, white low sneakers, and small earrings, with a light jacket in cool weather.",
+          "B",
+          [70]
+        ],
+        "m": [
+          "Veshje e përditshme",
+          "Bareheaded, short hair, clean-shaven; a plain polo shirt under a lightweight jacket, blue jeans and dark sneakers, in a neat city-casual cut.",
+          "B",
+          [71]
+        ],
+        "h": [
+          "Banesë",
+          "A single- or two-family home, often two or three floors, with contemporary concrete construction, varied finishes and window openings; some newer rural examples have corrugated-sheet roofs.",
+          "B",
+          [69]
+        ],
+        "s": [
+          "Kafene",
+          "Street-level café front with a broad glass façade and sliding panels; a counter visible inside, deep-blue walls, copper-coloured ceiling mesh, LED lighting, and a partly outdoor seating area.",
+          "B",
+          [68]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "who": [
+        {"g": "lift", "h": "pot", "r": "server"},
+        {"g": "drink", "h": "cup", "r": "customer"},
+        {"g": "point", "h": "pot", "r": "keeper"}
+      ],
+      "no": ["espresso"],
+      "th": ["fire", "pot", "cups"],
+      "sky": "grey",
+      "snd": ["voices", "cups", "steps", "water"],
+      "o": "IT",
+      "at": [45.441, 12.316],
+      "say": {"x": [1, "Venice; 1645 is not secure, first recorded coffee shop in 1683.", [28, 29]]}
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "pour", "h": "pot", "w": 0, "r": "keeper"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "merchant"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a", "x": [["vest", "#6f6558"], ["cloak", "#6f6558"]]},
+      "sex": "m",
+      "no": ["espresso", "tent"],
+      "th": ["pot", "tray"],
+      "sky": "day",
+      "snd": ["cups", "voices", "steps"],
+      "nm": "St Michael's churchyard, London",
+      "wd": "at the Signe of his own Head",
+      "o": "GB",
+      "at": [51.513, -0.086],
+      "say": {
+        "p": [
+          "St Michael's churchyard, London",
+          "A tiny timber coffee shack below the church spire, in a narrow medieval lane; plank walls, lean-to roof and open serving front. Inside: a rough counter and bare boards.",
+          "B",
+          [30]
+        ],
+        "w": [
+          "",
+          "Several male merchants pause to drink and talk; one keeper-server handles the coffee. Men wear linen shirts, short doublets, loose knee breeches, stockings, leather shoes and plain cloaks.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Copper coffee pot",
+          "Hand-sized, with a high domed conical lid, spout and handle; plain copper or tin. Small handleless earthenware coffee bowl, a shallow tray and rough wooden table. The drink is boiled and served hot.",
+          "B",
+          [32, 33]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "s"
+      },
+      "who": [{"g": "walk", "h": "tray", "w": 0, "r": "waiter"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}],
+      "pw": {"g": "gown", "c": "#b7c6b0", "n": "L", "h": "kerchief", "e": "#e3cf9f", "x": [["sash", "#6f6558"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "long",
+        "x": [["frock", "#433f49"], ["vest", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pot", "tray", "lamp"],
+      "sky": "day",
+      "snd": ["voices", "market", "cups"],
+      "nm": "Foire Saint-Germain, Paris",
+      "o": "FR",
+      "at": [48.851, 2.333],
+      "say": {
+        "p": [
+          "Foire Saint-Germain, Paris",
+          "A narrow, one-bay booth beneath a canvas tent, its serving opening facing the crowd. It stands on open fairground inside the walls, stalls beside it and packed earth below.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Pascal tends the booth; Turkish waiter boys carry cups on trays through the crowd; fairgoers buy and drink. Men wear linen shirts, dark wool justaucorps, waistcoats, breeches, stockings, leather shoes, felt hats and wigs.",
+          "B",
+          [34, 36]
+        ],
+        "t": [
+          "Coffeepot",
+          "A large round-bellied metal jug with handle, warmed over a small lamp; palm-sized ceramic cups ride on a flat hand-carried tray. Each is small against the server.",
+          "C",
+          [34]
+        ],
+        "x": [
+          0,
+          "1672; Pascal, Armenian seller, first sold publicly at the Saint-Germain fair, then moved to Quai de l’École.",
+          [37, 35]
+        ]
+      }
+    },
+    "3": {
+      "out": "camp",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pick", "h": "sack"}, {"g": "point"}, {"g": "point", "h": "scoop"}],
+      "th": ["sack"],
+      "sky": "grey",
+      "snd": ["steps", "beans"],
+      "nm": "Abandoned Ottoman camp outside Vienna",
+      "o": "AT",
+      "at": [48.208, 16.372],
+      "say": {
+        "p": [
+          "Abandoned Ottoman camp outside Vienna",
+          "Sacks lie on churned ground, with the damaged walled city behind—narrow two- and three-storey houses, some taller four-storey fronts, steep roofs, barricaded upper windows, broken paving and obstructed streets.",
+          "B",
+          [38, 39]
+        ],
+        "x": [
+          1,
+          "1683; Johannes Deodat (Diodato) received Vienna’s first public coffee-serving privilege in 1685. Kolschitzky’s 1683 coffeehouse founding is a later legend.",
+          [40, 41]
+        ]
+      }
+    },
+    "4": {
+      "who": [
+        {
+          "g": "write",
+          "h": "pen",
+          "w": 0,
+          "r": "poet",
+          "s": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "sarong",
+            "d": "#f6f0e1",
+            "n": "L",
+            "h": "round",
+            "e": "#8a5a38",
+            "x": [["vest", "#2f4568"], ["sash", "#d0a040"]]
+          }
+        },
+        {"g": "read", "h": "ledger", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "sarong",
+        "d": "#f6f0e1",
+        "n": "L",
+        "h": "round",
+        "e": "#8a5a38",
+        "x": [["vest", "#2f4568"], ["sash", "#d0a040"]]
+      },
+      "sex": "m",
+      "th": ["book", "ink", "lamp"],
+      "sky": "dusk",
+      "snd": ["pen", "paper", "street", "voices"],
+      "at": [40.619, 20.781],
+      "say": {
+        "w": [
+          "",
+          "One elderly male poet, seated and leaning over the page, reed pen in hand: white shirt, broad white fustanella, dark-blue imported-cloth jelek and sleeves with gold braid, sash, felt cap, leather shoes, short grey hair.",
+          "C",
+          [42, 43]
+        ],
+        "t": [
+          "Muçi Zade’s coffee poem",
+          "Small paper manuscript, 17 four-line stanzas in Arabic-derived script, black ink, plain unillustrated pages; reed pen and inkpot beside a low wooden writing board and oil lamp, all hand-sized against the writer.",
+          "C",
+          [42, 44]
+        ],
+        "x": [0, "1725; Muçi Zade; Korçë manuscript findspot.", [42, 45]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "filter", "r": "barista"}, {"g": "lift", "h": "cup", "r": "customer"}],
+      "th": ["espresso", "letter", "bottle"],
+      "sky": "day",
+      "snd": ["machine", "steam", "cups", "street"],
+      "nm": "Dëshmorët e Kombit Boulevard, Tirana",
+      "wd": "FAEMA",
+      "at": [41.322, 19.82],
+      "say": {
+        "p": [
+          "Dëshmorët e Kombit Boulevard, Tirana",
+          "Small one-storey café shack, narrow plain frontage and simple roof; espresso machine inside, plastic chairs and a few tables on the pavement outside, boulevard buildings beyond.",
+          "B",
+          [46]
+        ],
+        "t": [
+          "FAEMA E91",
+          "Waist-high, counter-long metal casing with rounded low profile, cup-warming top, lit boiler-pressure display, front group heads and portafilters, side steam wand; barista locks handle, brews under pressure, then steams milk.",
+          "B",
+          [47, 48]
+        ],
+        "x": [0, "1991; espresso adoption began in Albania in the early 1990s.", [47, 6]]
+      }
+    }
+  },
+  "f": [
+    [1386, 1797, "flag-of-republic-of-venice-1659-1675", "Republic of Venice at Butrint", 0],
+    [1453, 1844, "flag-of-the-ottoman-empire-1453-1844", "Ottoman Empire", 0],
+    [1645, 1683, "flag-of-the-ottoman-empire", "Ottoman Empire", 0],
+    [1946, 1992, "flag-of-albania-19461992", "Flag of the People’s Socialist Republic of Albania", 0],
+    [2000, 2002, "flag-of-albania-1992-2002", "Flag of Albania (1992-2002)", 0],
+    [2002, 9999, "flag-of-albania", "Flag of Albania", 0]
+  ],
+  "far": {
+    "IT": {
+      "n": "Italy",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "it",
+      "la": 44.732,
+      "g": "trial",
+      "f": [
+        [697, 1797, "flag-of-the-republic-of-venice", "Republic of Venice", 0],
+        [1160, 1805, "flag-of-lucca", "Republic of Lucca", 0],
+        [1177, 1797, "flag-of-the-republic-of-venice", "Banner of Saint Mark", 1],
+        [1545, 1731, "flag-of-the-duchy-of-parma", "Duchy of Parma and Piacenza", 0],
+        [1569, 1737, "flag-of-the-grand-duchy-of-tuscany-medici-period", "Grand Duchy of Tuscany (Medici)", 0],
+        [1861, 1946, "flag-of-italy-18611946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [1861, 1946, "flag-of-italy-1861-1946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [
+          1861,
+          1946,
+          "flag-of-italy-1861-1946-crowned",
+          "Kingdom of Italy state flag, tricolour with crowned Savoy shield",
+          1
+        ],
+        [1925, 1946, "flag-of-italy-18611946", "Kingdom of Italy state flag with crowned Savoy arms", 1],
+        [2000, 9999, "flag-of-italy", "Italian Tricolour", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "skirt", "d": "#7c5a44", "n": "L", "x": [["vest", "#433f49"]]},
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "breeches",
+            "d": "#7c5a44",
+            "h": "round",
+            "e": "#3b3a40",
+            "r": "long",
+            "b": 2,
+            "x": [["cloak", "#6f6558"]]
+          },
+          "h": {
+            "n": 3,
+            "p": "row",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "z": "s"
+          },
+          "l": {"k": "porter", "l": "head"},
+          "b": {"k": "barge", "w": 1},
+          "say": {
+            "w": [
+              "Popolana",
+              "Fazzuol, a white linen cloth over head and shoulders; dark wool bodice and long skirt, plain low shoes; hair covered, little jewellery.",
+              "B",
+              [
+                "https://historywalksvenice.com/translation/abito-lessico-veneto",
+                "https://mda-arte.blogspot.com/2015/02/nobilta-e-miseria-negli-abiti-veneziani.html"
+              ]
+            ],
+            "m": [
+              "Popolano",
+              "Plain giubba and brache, short mantle, simple cap, long hair and beard, close hose and sturdy leather shoes.",
+              "B",
+              [
+                "https://mlnv.org/news/il-600-la-societa-veneziana-a-quel-tempo",
+                "https://archive.org/details/veniceitsindivi00browgoog"
+              ]
+            ],
+            "h": [
+              "Casa da affitto",
+              "A narrow attached three-storey dwelling, pale plaster over masonry, red-tile pitched roof, small rectangular windows and a plain timber door.",
+              "B",
+              [
+                "https://www.persee.fr/doc/mefr_1123-9891_2008_num_120_1_10510",
+                "https://radar.gsa.ac.uk/7254/7/Ch22%20GG_%20%28002%29.pdf"
+              ]
+            ],
+            "l": [
+              "Bastazo",
+              "Porter with a head-pad and loaded wicker basket, walking goods through the streets.",
+              "B",
+              [
+                "https://eprints.bbk.ac.uk/id/eprint/15225/1/15225.pdf",
+                "https://pure.uva.nl/ws/files/4398950/52783_gelder_maartje.pdf"
+              ]
+            ],
+            "b": [
+              "Burchio",
+              "Broad, low wooden cargo barge on the canals.",
+              "B",
+              [
+                "https://eprints.bbk.ac.uk/id/eprint/15225/1/15225.pdf",
+                "https://pure.uva.nl/ws/files/4398950/52783_gelder_maartje.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {
+            "g": "blouse",
+            "c": "#ebe0c5",
+            "l": "skirt",
+            "d": "#4b6fa0",
+            "n": "L",
+            "h": "kerchief",
+            "e": "#dccaa4",
+            "r": "bun",
+            "x": [["vest", "#8a6a4a"], ["apron", "#4b6fa0"], ["neck", "#efe4c9"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#8a6a4a",
+            "h": "felt",
+            "e": "#3b3a40",
+            "r": "long",
+            "b": 2,
+            "x": [["frock", "#8a7560"], ["vest", "#6f6558"], ["neck", "#dbb79c"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "row",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "step",
+            "m": "tile",
+            "t": "#6b5138",
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 2,
+            "p": "rect",
+            "f": 1,
+            "w": "brick",
+            "c": "#dfd0b0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["sign"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "horse", "c": "#7a4a2e", "l": "sack"},
+          "b": {"k": "barge", "w": 1},
+          "t": ["pot", "h", "#b8794a"],
+          "say": {
+            "w": [
+              "",
+              "Undyed linen shift, wool stays, fitted waistcoat and full wool petticoat, coarse blue apron, linen coif over pinned hair and neck kerchief; knitted stockings, leather shoes and wooden pattens.",
+              "B",
+              [
+                "https://oxoniensia.org/volumes/2009/allison.pdf",
+                "https://www.cuttersguide.com/pdf/References/Danae%20Tankard%20-%20Clothing%20in%2017th-Century%20Provincial%20England-Bloomsbury%20Visual%20Arts%20%282020%29.pdf"
+              ]
+            ],
+            "m": [
+              "",
+              "Linen shirt and falling band, wool coat and waistcoat over knee breeches; wool stockings, garters, leather shoes and a broad felt hat; natural hair, short beard, plain brown or blue cloth.",
+              "B",
+              [
+                "https://www.cuttersguide.com/pdf/References/Danae%20Tankard%20-%20Clothing%20in%2017th-Century%20Provincial%20England-Bloomsbury%20Visual%20Arts%20%282020%29.pdf",
+                "https://costumehistorian.blogspot.com/2026/03/a-hidden-garment-englishmens-waistcoats.html"
+              ]
+            ],
+            "h": [
+              "Town house",
+              "A small two-storey dwelling of pale flint rubble with red-brick dressings and plat-band, crow-stepped gable, mullioned windows, attic dormers and a dark tiled roof.",
+              "B",
+              [
+                "https://ebin.pub/houses-and-society-in-norwich-1350-1660-urban-buildings-in-an-age-of-transition-1783275545-9781783275540.html"
+              ]
+            ],
+            "s": [
+              "Coffee-house",
+              "A two-storey brick-fronted shop beneath a pitched tiled roof, with a street door, small casement windows and a hanging sign painted with the keeper’s head.",
+              "B",
+              [
+                "https://www.intoxicatingspaces.org/2020/02/11/ground-level-exploring-londons-historical-coffeehouses",
+                "https://historicengland.org.uk/images-books/publications/dlsg-town-houses/heag102-domestic2-town-houses-lsg"
+              ]
+            ],
+            "l": [
+              "Packhorse",
+              "Sturdy bay horse under a pack-saddle, carrying sacks or parcels in panniers.",
+              "B",
+              [
+                "https://victorianweb.org//authors/macaulay/transportation.html",
+                "https://en.wikisource.org/wiki/A_History_of_Inland_Transport_and_Communication_in_England/Chapter_13"
+              ]
+            ],
+            "b": [
+              "Thames lighter",
+              "Broad timber cargo boat for bulky goods.",
+              "B",
+              [
+                "https://victorianweb.org//authors/macaulay/transportation.html",
+                "https://en.wikisource.org/wiki/A_History_of_Inland_Transport_and_Communication_in_England/Chapter_13"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {
+            "g": "blouse",
+            "c": "#f6f0e1",
+            "l": "skirt",
+            "d": "#8a7560",
+            "n": "L",
+            "h": "bonnet",
+            "e": "#ebe0c5",
+            "r": "bun",
+            "x": [["apron", "#dbb79c"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#7c5a44",
+            "h": "felt",
+            "e": "#4a3b2f",
+            "b": 2,
+            "f": "clog",
+            "x": [["jacket", "#6f6558"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "row",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#ecd9b4",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["awn", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "mule", "c": "#857465", "l": "basket"},
+          "b": {"k": "galleon"},
+          "t": ["pot", "c", "#b8794a"],
+          "say": {
+            "w": [
+              "Chemise",
+              "White coarse linen; dark serge corps and cotte, a plain work jupe and apron, wool stockings, white linen coiffe over pinned hair, sturdy leather shoes; little or no jewellery.",
+              "B",
+              [
+                "https://books.openedition.org/pur/7402?lang=fr",
+                "https://dumas.ccsd.cnrs.fr/dumas-05660930v1/file/2025MEMART01_SEGOUIN_Megan.pdf"
+              ]
+            ],
+            "m": [
+              "",
+              "Chemise of coarse linen, dark wool pourpoint or short jacket, loose hauts-de-chausses, wool stockings and sturdy leather shoes or clogs; plain felt hat or bonnet, short hair, moustache, no full beard.",
+              "B",
+              [
+                "https://books.openedition.org/pur/7402?lang=fr",
+                "https://dumas.ccsd.cnrs.fr/dumas-05660930v1/file/2025MEMART01_SEGOUIN_Megan.pdf"
+              ]
+            ],
+            "h": [
+              "Maison marseillaise",
+              "Narrow two-storey urban house, pale stone walls, tiled pitched roof, small rectangular street windows with wooden shutters, and a plain ground-floor doorway; tightly joined to its neighbors.",
+              "B",
+              ["https://journals.openedition.org/lectures/20683", "https://books.openedition.org/pup/27058?lang=fr"]
+            ],
+            "s": [
+              "Café",
+              "Modest open-air échoppe by the Loge, on the communal house’s ground floor; a small timber counter beneath a canvas awning, with an open serving front and a hanging oil lamp.",
+              "C",
+              ["https://books.openedition.org/iremam/1191", "https://patrimoine-medical.univ-amu.fr/articles.htm"]
+            ],
+            "l": [
+              "Mulet",
+              "Sturdy grey-brown pack mule with a simple blanket and panniers.",
+              "C",
+              [
+                "https://www.etudesheraultaises.fr/publi/les-etats-du-languedoc-et-la-construction-du-canal-royal-des-deux-mers-ou-canal-du-midi-1661-1681",
+                "https://www.academie-medecine.fr/wp-content/uploads/2016/11/P.1709-1720.pdf"
+              ]
+            ],
+            "b": [
+              "Barque de commerce",
+              "Low wooden Mediterranean cargo boat under sail.",
+              "C",
+              [
+                "https://www.etudesheraultaises.fr/publi/les-etats-du-languedoc-et-la-construction-du-canal-royal-des-deux-mers-ou-canal-du-midi-1661-1681",
+                "https://www.academie-medecine.fr/wp-content/uploads/2016/11/P.1709-1720.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "AT": {
+      "n": "Austria",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "de",
+      "la": 47.519,
+      "g": "no",
+      "f": [
+        [1645, 1685, "flag-of-austria-12301934-19452000", "Flag of the Archduchy of Austria (red-white-red)", 0],
+        [
+          1685,
+          1685,
+          "austrian-ensign-1685-1740",
+          "Austrian ensign (black double-headed eagle and Austrian shield on gold",
+          3
+        ],
+        [1720, 1806, "flag-of-the-habsburg-monarchy", "Habsburg Monarchy civil flag, black and yellow", 1],
+        [1749, 1786, "merchant-flag-of-the-archduchy-of-austria", "Archduchy of Austria merchant flag", 4],
+        [1804, 1808, "flag-of-the-habsburg-monarchy", "Austrian Empire flag, black and yellow", 0],
+        [2000, 9999, "flag-of-austria", "Flag of the Republic of Austria", 0],
+        [2000, 9999, "flag-of-austria-state", "Federal service flag of Austria", 0]
+      ],
+      "ages": {
+        "0": {
+          "h": {
+            "n": 4,
+            "p": "row",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "front",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "row",
+            "w": "plaster",
+            "c": "#ecd9b4",
+            "r": "front",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s",
+            "sh": 1
+          },
+          "say": {
+            "h": [
+              "Bürgerhaus",
+              "A narrow, attached stone-and-plaster town house, commonly three or four storeys, small rectangular windows, steep tiled gable roof; pale limewashed walls with restrained stone trim.",
+              "B",
+              ["https://utheses.univie.ac.at/detail/48569", "http://www.geschichtewiki.wien.gv.at/B%C3%BCrgerhaus"]
+            ],
+            "s": [
+              "Hachenbergisches Haus",
+              "Deodat served coffee from his street-front home on the Haarmarkt; a narrow, tall, plastered Bürgerhaus with a steep gabled roof, small-paned windows and a plain ground-floor doorway, no projecting café awning.",
+              "C",
+              ["http://www.geschichtewiki.wien.gv.at/Kaffee", "https://utheses.univie.ac.at/detail/48569"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "iso": "PW",
+  "name": "Palau",
+  "region": "Oceania",
+  "sub": "Micronesia",
+  "grows": "no",
+  "culture": "Coffee is called kohi and entered Palau through Japanese contact. Consumption relies on imported instant or café-brewed coffee, not domestic production. Sweet condensed-milk coffee shows Filipino and Japanese influences. Koror cafés serve daily work and tourism, while betel nut remains the deeper stimulant tradition.",
+  "cultureSrc": "https://fiestaforks.com/palau/",
+  "growing": "FAOSTAT's 2024 green-coffee production table has no series for Palau, and a 2024 Pacific trade report lists no coffee export data for the country.",
+  "growingSrc": "https://api.agentdatahub.de/tables/f.world-crop-production-by-country.coffee.production/OCEANIA",
+  "capital": "Melekeok",
+  "lang": "en-GB",
+  "top": 156,
+  "recipes": [
+    {
+      "id": "recipe:pw-1e2dea16",
+      "n": "Palauan-style sweet instant coffee",
+      "ing": "Instant coffee, hot water, condensed milk; quantities not specified by source",
+      "how": "Dissolve instant coffee in hot water and sweeten with condensed milk, a common Palauan style.",
+      "src": "https://fiestaforks.com/palau/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "ongead",
+      "use": "Palauan word for kettle used in coffee preparation",
+      "src": "https://www.tekinged.com/index.php?p=kohi",
+      "std": "Kettle",
+      "m": "kettle"
+    },
+    {
+      "n": "ongead er a kohi",
+      "use": "Palauan expression for coffee pot",
+      "src": "https://www.tekinged.com/index.php?p=kohi",
+      "std": "Kettle",
+      "m": "kettle"
+    },
+    {
+      "n": "Kettle (ongead)",
+      "use": "Palauan word for the kettle used to boil water for coffee",
+      "src": "https://tekinged.com/?p=kohi.",
+      "std": "Kettle",
+      "m": "kettle"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Makes espresso drinks in Koror cafés and resorts; pumps/grinders need imported parts",
+      "src": "https://www.javawithoutborders.com/coffee-in-palau/",
+      "m": "espresso"
+    },
+    {
+      "n": "Cup (kor)",
+      "use": "Cups used to drink; a coffee pot is 'ongead er a kohi'",
+      "src": "https://tekinged.com/?p=kohi.",
+      "std": "Cup, mug or glass",
+      "m": "mug"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:pw-best_coffee_donut_house-koror",
+      "n": "Best Coffee & Donut House",
+      "city": "Koror",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Budget donut-and-coffee counter with rental rooms nearby, suited to quick local breakfasts.",
+      "order": "Coffee donut, pigs in a blanket, coffee",
+      "addr": "8FVH+7Q4",
+      "x": 0.353,
+      "y": -1.099,
+      "lat": 7.34314,
+      "lon": 134.47945,
+      "prec": "venue",
+      "hours": "Mon-Fri 6 AM-5 PM; Sat 6 AM-3 PM; Sun closed",
+      "web": "https://facebook.com/217583261911685",
+      "reach": "Off the main drag on a side road; use the plus code.",
+      "bus": "BBI Shuttle Bus Stop (380 m)",
+      "said": "A cheap early-morning bakery where pastries are ready to go and staff are friendly.",
+      "saidSrc": "https://wanderlog.com/place/details/3409743/best-coffee--donut-house-room-cheap",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.343137%2C134.479453",
+      "src": "https://pristineparadisepalau.com/experience/best-coffee-donut-house"
+    },
+    {
+      "id": "venue:pw-blue_buff_cafe_gift-koror",
+      "n": "Blue Buff Cafe & Gift",
+      "city": "Koror",
+      "kind": "café and gift shop",
+      "t": "cafe",
+      "why": "Hotel-based café pairing coffee and cake with distinctive local souvenirs.",
+      "order": "Coffee, ice cream, cake",
+      "addr": "Sea Passion Hotel, 96940",
+      "x": 0.187,
+      "y": -1.13,
+      "lat": 7.33897,
+      "lon": 134.45694,
+      "prec": "venue",
+      "hours": "Mon-Tue 11 AM-9 PM; Wed-Sun 8 AM-10 PM",
+      "reach": "Inside Sea Passion Hotel in Echang Hamlet.",
+      "said": "A cozy souvenir café with high-quality drinks, fast internet and a relaxing atmosphere.",
+      "saidSrc": "https://exa.ai/library/place/49ygb6tz3y6",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.338967%2C134.456938",
+      "src": "https://www.tripadvisor.com/Hotel_Review-g294136-d1486785-Reviews-or20-Sea_Passion_Hotel-Koror_Koror_Island.html"
+    },
+    {
+      "id": "venue:pw-cafe_rur-koror",
+      "n": "Cafe Rur",
+      "city": "Koror",
+      "kind": "café and gift shop",
+      "t": "cafe",
+      "why": "Café built around locally made souvenirs and Palauan craft, not just drinks.",
+      "order": "Hazelnut coffee, coconut-milk shaved ice, cheesecake",
+      "addr": "8FRG+QWW, Main St",
+      "x": 0.34,
+      "y": -1.108,
+      "lat": 7.34202,
+      "lon": 134.47757,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30 AM-6 PM; Sat 9 AM-6 PM; Sun 10 AM-6 PM",
+      "web": "https://facebook.com/rurgiftshop/",
+      "reach": "Main Street, across from the Post Office.",
+      "bus": "BBI Shuttle Bus Stop (180 m)",
+      "said": "A hidden Japanese-style café beside a gift shop, ideal for a calm afternoon coffee.",
+      "saidSrc": "https://wanderlog.com/place/details/10658044/rur-gift-shop--cafe",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.34202%2C134.477571",
+      "src": "https://pristineparadisepalau.com/experience/rur-giftshop-and-cafe"
+    },
+    {
+      "id": "venue:pw-coffee_berry-koror",
+      "n": "Coffee Berry",
+      "city": "Koror",
+      "kind": "café",
+      "t": "cafe",
+      "why": "Long-running central café known for coffee, waffles and reliable internet for travelers.",
+      "order": "Coffee, Belgian waffles, bulgogi",
+      "addr": "ikelau koror palau 96940",
+      "x": 0.349,
+      "y": -1.108,
+      "lat": 7.34197,
+      "lon": 134.47879,
+      "prec": "venue",
+      "hours": "Daily 7 AM-6 PM",
+      "web": "https://facebook.com/208860093331761",
+      "reach": "Main Street near Surangels supermarket.",
+      "bus": "BBI Shuttle Bus Stop (310 m)",
+      "said": "A homey central café praised for friendly service, fast WiFi and one of the better coffees on Palau.",
+      "saidSrc": "https://wanderlog.com/place/details/2905208/coffee-berry",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.341973%2C134.478788",
+      "src": "https://pristineparadisepalau.com/experience/coffeeberry"
+    },
+    {
+      "id": "venue:pw-cro_fe-koror",
+      "n": "Cro.Fe",
+      "city": "Koror",
+      "kind": "café",
+      "t": "cafe",
+      "why": "Modern bright upper-floor café offering a quieter specialty-feel break in downtown Koror.",
+      "order": "Espresso, specialty tea, cheesecake",
+      "addr": "2nd floor RT building, Madalaii, 96940",
+      "x": 0.318,
+      "y": -1.102,
+      "lat": 7.34277,
+      "lon": 134.47472,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30 AM-6 PM; Sat-Sun 9 AM-5 PM",
+      "reach": "Second floor of RT Building, above Bank of Guam.",
+      "bus": "BBI Shuttle Bus Stop (150 m)",
+      "said": "Quiet high-end café with well-crafted espresso, comfortable seating, WiFi and afternoon food discounts.",
+      "saidSrc": "https://exa.ai/library/place/r92nkjh3jxk",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.342775%2C134.474718",
+      "src": "https://pristineparadisepalau.com/experience/cro-fe-palau/"
+    },
+    {
+      "id": "venue:pw-kramer_s_cafe-koror",
+      "n": "Kramer's Cafe",
+      "city": "Koror",
+      "kind": "waterfront restaurant",
+      "t": "cafe",
+      "why": "Historic-sounding waterfront restaurant with balcony views and improvised fresh coffee service.",
+      "order": "Fresh-ground pressed coffee, fish dinner",
+      "addr": "1 Pirates Cove, Koror, 96940",
+      "x": 0.193,
+      "y": -1.164,
+      "lat": 7.33447,
+      "lon": 134.45775,
+      "prec": "venue",
+      "hours": "Mon-Fri 10:00-14:00 and 17:00-22:00; Sat 17:00-22:00; Sun closed",
+      "web": "http://www.facebook.com/pages/Kramers-Bar-Restaurant/239107699469868",
+      "reach": "Waterfront building at Pirates Cove, second floor.",
+      "said": "A waterfront dinner spot where the owner made fresh-ground pressed coffee for a guest.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294136-d2165095-Reviews-Kramer_s_Cafe-Koror_Koror_Island.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.334471%2C134.45775",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294136-d2165095-Reviews-Kramer_s_Cafe-Koror_Koror_Island.html"
+    },
+    {
+      "id": "venue:pw-mae_s_kitchen-koror",
+      "n": "Mae's Kitchen",
+      "city": "Koror",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Small bakery-café combining coffee with fresh waffles and pastries in a relaxed setting.",
+      "order": "Espresso, waffles, fresh pastries",
+      "addr": "9F36+F5R",
+      "x": 0.213,
+      "y": -1.02,
+      "lat": 7.35374,
+      "lon": 134.46039,
+      "prec": "venue",
+      "hours": "Daily 7 AM-7 PM",
+      "reach": "Use plus code 9F36+F5R in Meyungs Hamlet.",
+      "said": "Cozy bakery-café with fast service, welcoming staff and varied pastries.",
+      "saidSrc": "https://exa.ai/library/place/jdnbkfhhtzn",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.353737%2C134.460391",
+      "src": "https://pristineparadisepalau.com/experience/maes-kitchen"
+    },
+    {
+      "id": "venue:pw-starfish_gift_n_cafe_shop-koror",
+      "n": "STaRFISH Gift n Cafe Shop",
+      "city": "Koror",
+      "kind": "coffee shop and gift shop",
+      "t": "cafe",
+      "why": "Creative espresso-focused café combined with a small Palau history gift shop.",
+      "order": "Handmade espresso-based drinks, treats",
+      "addr": "lebuu streetPW Koror Dngeronger, 96940",
+      "x": 0.346,
+      "y": -1.1,
+      "lat": 7.34302,
+      "lon": 134.47845,
+      "prec": "venue",
+      "hours": "Daily 8:30 AM-6:30 PM",
+      "web": "https://www.facebook.com/STARFISHGiftnCafeShop",
+      "reach": "Lebuu Street in Dngeronger, Koror.",
+      "bus": "BBI Shuttle Bus Stop (270 m)",
+      "said": "A cozy coffee shop with creative espresso drinks, local souvenirs and historical books.",
+      "saidSrc": "https://exa.ai/library/place/hx4j5kys8r0",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.343022%2C134.478454",
+      "src": "https://chowpalautour.com/palau-spots/7366/"
+    },
+    {
+      "id": "venue:pw-rock_island_cafe-koror",
+      "n": "Rock Island Cafe",
+      "city": "Koror",
+      "kind": "diner",
+      "t": "cafe",
+      "why": "Long-standing island diner famous for early breakfasts and freshly brewed coffee.",
+      "order": "Freshly brewed coffee, cake, breakfast",
+      "addr": "8FR9+MQR, Main St",
+      "x": 0.279,
+      "y": -1.11,
+      "lat": 7.34174,
+      "lon": 134.46939,
+      "prec": "venue",
+      "hours": "Sun 8 AM-9 PM; Mon-Thu 9 AM-9 PM; Fri 9 AM-5 PM; Sat 6-9 PM",
+      "web": "https://www.facebook.com/rockislandcafe.palau",
+      "reach": "Main Street, near the tourism office area.",
+      "said": "A nostalgic American-diner style café with big portions, friendly staff and bakery cakes.",
+      "saidSrc": "https://wanderlog.com/place/details/2808833/rock-island-cafe",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.341738%2C134.469391",
+      "src": "https://wanderlog.com/place/details/2808833/rock-island-cafe"
+    },
+    {
+      "id": "venue:pw-orange_beach_cafe-peleliu",
+      "n": "Orange Beach Café",
+      "city": "Peleliu",
+      "kind": "island café",
+      "t": "cafe",
+      "why": "One of the few reliable kitchens in Kloulklubed, named for the nearby 1944 landing beach.",
+      "addr": "Kloulklubed, Peleliu",
+      "x": -0.7,
+      "y": -4.405,
+      "lat": 6.89966,
+      "lon": 134.33699,
+      "prec": "city",
+      "reach": "Call ahead before visiting this small-island café.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Orange%20Beach%20Caf%C3%A9%2C%20Kloulklubed%2C%20Peleliu%2C%20Palau",
+      "src": "https://novovibe.com/en/palau/peleliu/lunch-and-dinner/orange-beach-cafe"
+    }
+  ],
+  "towns": [["Koror", 0.308, -1.124, 14000], ["Peleliu", -1.302, -3.344, 0]],
+  "customs": [
+    {
+      "n": "Iced-first habit",
+      "d": "Hot-humid year-round, so chilled iced and blended drinks dominate after midday.",
+      "src": "https://www.javawithoutborders.com/coffee-in-palau/"
+    },
+    {
+      "n": "Sweet instant everyday",
+      "d": "Sweet instant coffee with condensed milk is the everyday habit; betel-nut (buuch) chewing is the parallel stimulant culture.",
+      "src": "https://fiestaforks.com/palau/"
+    }
+  ],
+  "words": [
+    {
+      "n": "ilumel",
+      "d": "Drink; beverage",
+      "use": "General word for a beverage",
+      "src": "https://tekinged.com/?p=kohi."
+    },
+    {
+      "n": "imelem el kohi",
+      "d": "Your drink or cup of coffee",
+      "use": "Referring to your cup of coffee",
+      "src": "https://tekinged.com/?p=kohi."
+    },
+    {
+      "n": "kohi",
+      "d": "Coffee, borrowed from Japanese",
+      "use": "Base word to order coffee",
+      "src": "https://tekinged.com/?p=kohi."
+    },
+    {
+      "n": "kohi a ilumel",
+      "d": "Coffee as a drink/beverage",
+      "use": "Specifying coffee as a drink",
+      "src": "https://tekinged.com/?p=kohi."
+    }
+  ],
+  "fests": [
+    {
+      "n": "Bake and Brew",
+      "d": "First-ever Palau bake-and-brew with hot and cold coffee brewing contests at Palau Royal Resort.",
+      "when": "October 2007",
+      "m": 10,
+      "city": "Koror",
+      "x": 0.308,
+      "y": -1.124,
+      "src": "http://palauadventures.blogspot.com/2007/09/afternoons-delight-of-cakes-and-coffee.html"
+    }
+  ],
+  "prices": [
+    {"n": "Café Latte (hot/iced)", "p": "$5.00", "city": "Koror", "src": "https://elilaipalau.com/menu-drink"},
+    {"n": "Cappuccino (hot)", "p": "$6.00", "city": "Koror", "src": "https://elilaipalau.com/menu-drink"},
+    {"n": "Coffee (hot/iced)", "p": "$3.00", "city": "Koror", "src": "https://elilaipalau.com/menu-drink"},
+    {"n": "Espresso (hot)", "p": "$4.00", "city": "Koror", "src": "https://elilaipalau.com/menu-drink"}
+  ],
+  "roasters": [
+    {
+      "n": "Abai Coffee House",
+      "city": "Koror",
+      "d": "Dedicated Koror café serving residents and visitors",
+      "src": "https://www.javawithoutborders.com/coffee-in-palau/"
+    },
+    {
+      "n": "Best Coffee & Donut House",
+      "city": "Koror",
+      "d": "Locally owned coffee, donuts and bento since 2000",
+      "src": "https://islandtimes.org/donut-house-donates-to-pcs/"
+    },
+    {
+      "n": "Coffee Berry",
+      "city": "Koror",
+      "d": "Main-Street café; uses LaBuzza beans, coffee, brunch and Wi-Fi",
+      "src": "https://www.javawithoutborders.com/coffee-in-palau/"
+    },
+    {
+      "n": "Cro.fe",
+      "city": "Koror",
+      "d": "Specialty coffee, pastries and teas above Bank of Guam",
+      "src": "https://pristineparadisepalau.com/experience/cro-fe-palau/"
+    },
+    {
+      "n": "Okemii Deli Cafe",
+      "city": "Babeldaob",
+      "d": "Ocean-view beach café; cheaper coffee and local food",
+      "src": "https://tripsoda.com/article/727"
+    },
+    {
+      "n": "RUR Gift Shop & Cafe",
+      "city": "Koror",
+      "d": "Fresh-ground coffee and signature coconut-milk shaved ice",
+      "src": "https://tripsoda.com/article/727"
+    }
+  ],
+  "history": [
+    {
+      "n": "Donut House opens",
+      "y": "2000",
+      "s": 2000,
+      "d": "Best Coffee & Donut House (Marino Bells and Nancy Wong) opens in Koror.",
+      "src": "https://islandtimes.org/donut-house-donates-to-pcs/"
+    },
+    {
+      "n": "First Bake and Brew",
+      "y": "2007",
+      "s": 2007,
+      "d": "First-ever Bake and Brew coffee/cake contest held by BTA, Palau Visitors Authority and Palau Community College.",
+      "src": "http://palauadventures.blogspot.com/2007/09/afternoons-delight-of-cakes-and-coffee.html"
+    },
+    {
+      "n": "Coffee export proposal",
+      "y": "2013",
+      "s": 2013,
+      "d": "Jackson M. Henry proposes coffee as a new Palau export from Babeldaob plantations.",
+      "src": "https://alekokau.wordpress.com/2013/05/26/coffee-can-be-palaus-new-premier-export/"
+    },
+    {
+      "n": "Cro.fe opens",
+      "y": "2023",
+      "s": 2023,
+      "d": "Cro.fe café soft-opens on Koror's Main Street next to Palau Community College.",
+      "src": "https://mbjguam.com/business-boom-plenty-variety-coming-palau"
+    },
+    {
+      "n": "2024 import records",
+      "y": "2024",
+      "s": 2024,
+      "d": "Taiwan reports shipping ~1,132 kg of roasted coffee to Palau, the largest identified supplier.",
+      "src": "https://www.javawithoutborders.com/coffee-in-palau/"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:pw-1e2dea16"}
+}

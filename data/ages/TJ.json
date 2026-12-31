@@ -1,0 +1,261 @@
+{
+  "ages": {
+    "2000": {
+      "w": {"g": "dress", "c": "#dbb79c", "n": "M", "s": "s", "h": "kerchief", "e": "#efe4c9"},
+      "m": {"g": "jumper", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "r": "crop", "x": [["jacket", "#5f6672"]]},
+      "h": {"n": 1, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "i": -1, "o": "wide", "z": "l"},
+      "l": {"k": "tarp", "c": "#41658a"},
+      "say": {
+        "w": [
+          "Kurta",
+          "A bright printed cotton or poplin dress, straight or yoke-seamed, with tapered loose pocha trousers; a small triangular rumol covers tied hair, with ordinary factory-made shoes and little ornament.",
+          "B",
+          [41, 42]
+        ],
+        "m": [
+          "Urban clothes",
+          "Plain shirt, straight trousers or jeans, and a light sweater or jacket; ordinary factory-made shoes, usually bareheaded, with short hair and a clean-shaven face.",
+          "B",
+          [43, 44]
+        ],
+        "h": [
+          "Хона",
+          "A modest one- or two-storey home, rectangular, with block or stone walls, simple glazed windows, a low roof and light plaster; many families also live in multistorey apartments.",
+          "B",
+          [39, 40]
+        ],
+        "l": [
+          "Грузовой автомобиль",
+          "A covered road-freight lorry with cab, load bed and rubber wheels, carrying market goods.",
+          "B",
+          [45, 46]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["tab"], "z": "l"},
+      "who": [{"g": "lift", "h": "filter", "r": "barista"}, {"g": "serve", "h": "tray", "r": "server"}],
+      "no": ["roaster"],
+      "th": ["espresso", "tray", "grinder2"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Segafredo Zanetti Espresso, Dushanbe",
+      "sg": "Segafredo Dushanbe",
+      "wd": "Segafredo Zanetti Espresso",
+      "at": [38.581, 68.787],
+      "say": {
+        "p": [
+          "Segafredo Zanetti Espresso, Dushanbe",
+          "A street-level shop bay in a central block, pale plaster walls, flat roofline, broad glass window and door, flanking storefronts, paved sidewalk and avenue trees. Inside: counter, small tables, chairs.",
+          "B",
+          [27, 28]
+        ],
+        "x": [0, "December 2008, Dushanbe.", [27, 28]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "who": [
+        {"g": "pick", "h": "ledger", "r": "keeper"},
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "serve", "h": "cup", "r": "guest"}
+      ],
+      "th": ["ledger", "tray"],
+      "sky": "day",
+      "snd": ["cups", "voices", "chairs", "grinder"],
+      "wd": "Mazza",
+      "say": {"x": [0, "First opened July 2015; gallery followed late 2016.", [29, 30]]}
+    },
+    "2": {
+      "in": "cafe",
+      "b": {"n": 3, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "who": [
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "serve", "h": "tray", "r": "server"},
+        {"g": "point", "h": "pot", "r": "visitor"}
+      ],
+      "th": ["tray"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "music"],
+      "nm": "Second Mazza art café, Dushanbe",
+      "sg": "Second Mazza art café",
+      "at": [38.569, 68.793],
+      "say": {
+        "p": [
+          "Second Mazza art café, Dushanbe",
+          "Rudaki Avenue 32; a ground-floor shop bay in a commercial block, pale plaster, flat roof, glazed door, wide windows and paved sidewalk; neighboring shopfronts.",
+          "C",
+          [29, 2]
+        ]
+      }
+    },
+    "3": {
+      "in": "works",
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "worker"},
+        {"g": "point", "h": "scoop", "r": "operator"},
+        {"g": "lift", "h": "box", "r": "packer"}
+      ],
+      "th": ["sack", "roaster", "packets", "chairs"],
+      "sky": "day",
+      "snd": ["machine", "wheels", "beans"],
+      "at": [38.557, 68.83]
+    },
+    "4": {
+      "in": "store",
+      "b": {"n": 8, "p": "block", "w": "plaster", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "m"},
+      "who": [{"g": "point", "h": "pot", "r": "trader"}, {"g": "read", "h": "ledger"}],
+      "th": ["computer", "scroll", "shrub", "sack"],
+      "sky": "day",
+      "snd": ["type", "street"],
+      "nm": "ICE Futures U.S., New York",
+      "wd": "Coffee “C” Futures",
+      "o": "US",
+      "at": [40.763, -73.979],
+      "say": {
+        "p": [
+          "",
+          "ICE Futures U.S., New York: its 2024 office was on the seventh floor at 1345 Avenue of the Americas, a 50-storey Midtown office tower with floor-to-ceiling windows; an office tower.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "Coffee C",
+          "Electronic quote screen, symbol KC, 37,500-pound contract; separate physical delivery was green Arabica in origin-marked, origin-standard bags of natural fibre such as jute, burlap or sisal, held at licensed warehouses serving named ports.",
+          "A",
+          [35, 36]
+        ],
+        "x": [1, "17 December 2024, New York—not a Dushanbe shipment.", [35, 6]]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-tajikistan", "State Flag of Tajikistan", 1]],
+  "far": {
+    "US": {
+      "n": "United States",
+      "r": "Americas",
+      "s": "Northern America",
+      "l": "en",
+      "la": 39.538,
+      "g": "yes",
+      "f": [
+        [1825, 1836, "flag-of-the-united-states-1822-1836", "24-star flag of the United States", 0],
+        [1836, 1836, "flag-of-the-united-states-1836-1837", "25-star flag of the United States", 0],
+        [1850, 1851, "flag-of-the-united-states-18481851", "30-star United States flag", 0],
+        [1851, 1858, "flag-of-the-united-states-18511858", "31-star United States flag", 0],
+        [1858, 1859, "flag-of-the-united-states-18581859", "32-star United States flag", 0],
+        [1859, 1861, "flag-of-the-united-states-18591861", "33-star United States flag", 0],
+        [1861, 1863, "flag-of-the-united-states-18611863", "34-star United States flag", 0],
+        [1863, 1865, "flag-of-the-united-states-18631865", "35-star United States flag", 0],
+        [1865, 1867, "flag-of-the-united-states-18651867", "36-star United States flag", 0],
+        [1867, 1877, "flag-of-the-united-states-18671877", "37-star United States flag", 0],
+        [1877, 1890, "flag-of-the-united-states-18771890", "38-star United States flag", 0],
+        [1890, 1891, "flag-of-the-united-states-18901891", "43-star United States flag", 0],
+        [1891, 1896, "flag-of-the-united-states-18911896", "44-star United States flag", 0],
+        [1896, 1908, "flag-of-the-united-states-18961908", "45-star United States flag", 0],
+        [1898, 1959, "flag-of-hawaii", "Hawaiian territorial flag", 0],
+        [1908, 1911, "flag-of-the-united-states-19081912", "46-star United States flag", 0],
+        [1912, 1959, "flag-of-the-united-states-1912-1959", "United States 48-star flag", 0],
+        [1960, 9999, "flag-of-the-united-states-ddd-f-416e-specifications", "50-star United States flag", 0],
+        [2000, 2026, "flag-of-the-united-states", "Flag of the United States", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#ccd2b3",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#433f49",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#433f49"]]
+          },
+          "h": {"n": 5, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "i": -1, "o": "wide", "z": "l"},
+          "s": {
+            "n": 4,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#dfd0b0",
+            "r": "flat",
+            "o": "wide",
+            "a": "#7d9b72",
+            "x": ["sign"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "",
+              "Bareheaded, dark hair tied back; cotton T-shirt or relaxed button shirt, light plain jacket, straight blue jeans, low white sneakers, small stud earrings.",
+              "B",
+              [
+                "https://joannagoddard.substack.com/p/nyc-street-style",
+                "https://youlookfab.com/2026/09/30/thoughts-on-nyc-street-style"
+              ]
+            ],
+            "m": [
+              "",
+              "Bareheaded, short hair, clean-shaven; plain cotton T-shirt under a dark jacket, straight dark-blue jeans, white leather sneakers.",
+              "B",
+              [
+                "https://celebrityjacket.com/blog/new-york-street-style-men",
+                "https://capsulewardrobe.ai/capsule-wardrobe/cities/new-york/men"
+              ]
+            ],
+            "h": [
+              "Apartment building",
+              "The common city home is in a multi-unit block, often six or more households; brick or masonry walls in red, tan, or brown, repeated rectangular windows, and a flat or low-slope roof.",
+              "B",
+              [
+                "https://chpcny.org/visualization/housing-stock-visualization",
+                "https://cooperatornews.com/article/surface-101"
+              ]
+            ],
+            "s": [
+              "Coffee shop",
+              "One ground-floor storefront bay in a multi-storey street block, broad glass windows and glazed door, simple sign, black or dark-green canvas awning, warm window light; often red or brown brick surrounds.",
+              "B",
+              [
+                "https://www.nyc.gov/assets/sbs/downloads/pdf/neighborhoods/storefront-guide.pdf",
+                "https://ny.eater.com/maps/coffee-bars-west-village"
+              ]
+            ],
+            "l": [
+              "Medium delivery truck",
+              "White cab, enclosed rectangular box body, black rubber tires.",
+              "B",
+              [
+                "https://www.nyc.gov/html/dot/downloads/pdf/truck-network-redesign-report.pdf",
+                "https://edc.nyc/sites/default/files/2025-10/NYCEDC-Blue-Highways-Action-Plan_10-31-2025.pdf"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Large steel vessel with stacked rectangular freight containers.",
+              "B",
+              [
+                "https://www.nyc.gov/html/dot/downloads/pdf/truck-network-redesign-report.pdf",
+                "https://edc.nyc/sites/default/files/2025-10/NYCEDC-Blue-Highways-Action-Plan_10-31-2025.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

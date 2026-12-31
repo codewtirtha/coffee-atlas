@@ -1,0 +1,627 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "d": "#96693f",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "bamboo",
+        "c": "#96693f",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#5f4230", "l": "bale"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Bohío",
+          "Small, one-storey timber-and-cane house with mud-daubed walls, a palm-leaf roof, open doorway and unglazed openings; natural dark-brown frame, earth-brown walls, straw-tan roof.",
+          "B",
+          [63, 65]
+        ],
+        "s": [
+          "Tiendita",
+          "One-storey, open-fronted shop in a palm-roofed bohío; rough cane-and-timber walls, plank door and counter, one unglazed opening, broad palm eave, iron-and-glass oil lamp; unpainted brown and straw-tan.",
+          "B",
+          [63, 64]
+        ],
+        "l": ["Pack mule", "Sturdy dark-brown mule with leather aparejo and two tied cargo bundles.", "B", [66, 67]],
+        "b": ["Bongo", "Long, low cedar-plank riverboat, poled by its crew.", "B", [66, 67]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#eae0c8",
+        "q": "print",
+        "n": "L",
+        "s": "n",
+        "r": "braid",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#2f4568", "h": "felt", "e": "#8a5a38", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "shutter",
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8", "n": 4, "l": "sack"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Pollerón de diario",
+          "A light cotton floral skirt with a full hem, white sleeveless blouse with broad ruffles over the bust; hair braided back, bareheaded, simple leather sandals, no jewellery.",
+          "B",
+          [69, 70]
+        ],
+        "m": [
+          "Coleta",
+          "A loose, straight, coarse-cotton work shirt with long sleeves and closed cuffs, dark-blue chino trousers, woven junco hat and leather cutarras; short hair, clean-shaven.",
+          "B",
+          [71, 72]
+        ],
+        "h": [
+          "Casa de madera",
+          "A modest single-storey timber house with a pitched zinc roof, plank walls, a plain door and small shuttered windows; brown wood, with pale limewashed trim.",
+          "B",
+          [40, 68]
+        ],
+        "l": [
+          "Carreta de bueyes",
+          "A brown wooden, four-wheeled freight cart with coffee sacks, pulled by a yoked pair.",
+          "B",
+          [73, 74]
+        ],
+        "b": ["", "Bongo or chata on the waterways.", "B", [73, 74]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "skirt",
+        "d": "#3f8450",
+        "q": "print",
+        "n": "L",
+        "f": "sandal",
+        "x": [["apron", "#efe4c9"]]
+      },
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#2f4568", "h": "felt", "e": "#8a5a38", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Blusa and pollerón de zaraza",
+          "Plain cotton blouse with a full, long printed skirt and work apron; hair tied back, bare head, simple leather sandals, little or no jewellery.",
+          "B",
+          [76, 77]
+        ],
+        "m": [
+          "Coleta",
+          "Loose, sturdy cotton work shirt with long sleeves and a straight hem, dark-blue chino trousers, natural-fibre junco hat, leather cutarras; short hair, usually clean-shaven.",
+          "B",
+          [78, 79]
+        ],
+        "h": [
+          "Casa de madera",
+          "Small one-storey home, brown plank walls, a steep corrugated-metal roof with broad eaves, a wooden door and shuttered windows.",
+          "B",
+          [40, 75]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#8a3f78",
+        "p": "print",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "concrete",
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+      "say": {
+        "w": [
+          "",
+          "Capri pants or jeans, a colorful short-sleeved blusa, bareheaded, hair clipped back or in a ponytail, flat sandals and small earrings.",
+          "B",
+          [82]
+        ],
+        "m": [
+          "",
+          "Cotton T-shirt or polo, blue jeans or chinos, bareheaded, short hair, usually clean-shaven, with sneakers or sandals.",
+          "B",
+          [83, 82]
+        ],
+        "h": [
+          "Casa de bloque",
+          "Modest, rectangular one-storey home of concrete block, cement floor and corrugated-metal roof, with a plain door and windows and pale-painted walls.",
+          "B",
+          [81]
+        ],
+        "s": [
+          "Café Coca-Cola",
+          "Street-level café with two formal doors; its former cowboy-style windows were closed in a 1981 renovation, on a busy Central Avenue commercial frontage.",
+          "B",
+          [80]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#b83a5a", "p": "print", "l": "trouser", "d": "#50719a", "s": "s", "f": "sandal"},
+      "m": {"g": "polo", "c": "#433f49", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "lamp", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#567f4d", "l": "container"},
+      "b": {"k": "box"},
+      "t": ["dripmachine", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Colorful short-sleeved blouse or fitted top, stretch jeans or capri trousers, sometimes rhinestones; hair slicked back in a clip or ponytail under a toothed headband; flat shoes or sandals.",
+          "A",
+          [82]
+        ],
+        "m": [
+          "Polo",
+          "Short-sleeved collared shirt, dark-wash blue jeans, sneakers or sandals; uncovered head, short dark hair, usually clean-shaven.",
+          "B",
+          [82]
+        ],
+        "h": [
+          "Casa de bloque",
+          "Modest one-storey rectangle, pale-painted concrete-block walls, corrugated zinc roof, simple door and metal-framed windows.",
+          "B",
+          [85, 86]
+        ],
+        "s": [
+          "Café Unido",
+          "Street-level café in a blue corner building, with a broad glass door and windows, a flat roof edge, simple sign and warm exterior lamps.",
+          "B",
+          [84]
+        ],
+        "l": [
+          "Cabezal Freightliner amarillo",
+          "Tractor cab pulling a container semitrailer on many black wheels.",
+          "B",
+          [87, 88]
+        ],
+        "b": ["Buque portacontenedores", "High-sided steel ship carrying stacked containers.", "B", [87, 88]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "arch",
+        "x": ["arc"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "lift", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}, {"g": "point", "w": 0}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "f": "bare"},
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["barrel", "ledger"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["water", "ship", "chairs", "sack"],
+      "nm": "Real Aduana de Portobelo, Portobelo",
+      "at": [9.554, -79.656],
+      "say": {
+        "p": [
+          "Real Aduana de Portobelo, Portobelo",
+          "A broad, two-storey stone-and-lime block with two arcaded fronts, pale limewash, timber beams and a low tiled roof; the bay lies north, the plaza south, and the building stands on beach fill.",
+          "B",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "Ship’s hands bring the barrel; porters take it to a customs clerk for registration. Portobelo’s maritime economy used enslaved labor.",
+          "B",
+          [35, 33]
+        ],
+        "t": [
+          "French-Caribbean merchant navío",
+          "Wooden three-masted hull, square sails, raised bow and stern; one brown, staved, hoop-bound barrel of coffee beans, about waist-high beside a person, passed hand to hand. A mid-size merchant silhouette.",
+          "C",
+          [35, 36]
+        ],
+        "x": [1, "1742: Portobelo, not the later city of Colón.", [35, 33]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "arch",
+        "x": ["arc"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [
+        {"g": "weigh", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "f": "bare"},
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["scale", "sack", "shrub", "book"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "snd": ["surf", "ship", "chairs", "cups"],
+      "nm": "Real Aduana de Portobelo, Portobelo",
+      "at": [9.554, -79.656],
+      "say": {
+        "p": [
+          "Real Aduana de Portobelo, Portobelo",
+          "The rebuilt, broad two-storey stone-and-lime customs house has two arcaded fronts, pale limewash, timber beams and a low tiled roof; bay north, plaza south, foundations on beach fill.",
+          "B",
+          [37, 33]
+        ],
+        "w": [
+          "",
+          "Porters carry the coffee to a customs clerk, who checks and records it; traders wait by the landing. Portobelo’s maritime economy used enslaved labor.",
+          "B",
+          [37, 38]
+        ],
+        "t": [
+          "Cartagena merchant navío",
+          "Wooden, three-masted, square-rigged, raised stern and broad hold; the 25-pound arabica lot in a small coarse-cloth sack, hand-carried to a beam balance.",
+          "C",
+          [37, 36]
+        ],
+        "x": [1, "16 March 1780; Cartagena to Portobelo, not Colón city.", [37, 33]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#d3ae66",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "walk", "r": "carrier"}, {"g": "serve"}],
+      "th": ["basket", "branch"],
+      "sky": "dawn",
+      "wx": ["mist", "wet"],
+      "snd": ["leaves", "paper", "beans", "steps"],
+      "nm": "Finca de J. R. Thomas, Alto Lino, Boquete",
+      "at": [8.798, -82.433],
+      "say": {
+        "p": [
+          "",
+          "Finca de J. R. Thomas, Alto Lino, Boquete: The plot climbs a steep path onto a broad terrace, with Arabica shrubs among retained shade trees.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "Coffea arabica",
+          "Compact waist-high shrubs with glossy oval leaves and red cherries, in loose rows beneath shade trees; pickers pluck by hand into open wooden cajones or woven motetes, then carry them to a drying patch.",
+          "B",
+          [39, 41]
+        ],
+        "x": [
+          1,
+          "Morales's local account gives about 1884; MIDA says 1894; Morales's 1907 account dates Thomas's arrival 1895 and farm work 1896. Chaveta tokens began in 1903.",
+          [42, 39]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "crank", "r": "roaster"}, {"g": "point", "r": "seller"}],
+      "no": ["tins"],
+      "th": ["roaster", "pot", "grinder2", "money", "newspaper"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["beans", "grinder", "type", "train"],
+      "nm": "Café Durán, Gorgona, Canal Zone",
+      "say": {
+        "p": [
+          "Café Durán, Gorgona, Canal Zone",
+          "The business began there in 1907, not Panama City in 1905. A narrow one-storey timber bodega, plank walls, pitched roof, street door and shuttered windows, packed-earth forecourt, neighboring shopfronts; roaster and grinder inside.",
+          "C",
+          [43, 44]
+        ],
+        "t": [
+          "Small coffee pot",
+          "A hand-held blackened metal roaster, lifted and stirred over heat. After the later Calle 16 move, small newspaper-paper cuartillos held ground coffee—folded printed sheets, palm-sized, no tin.",
+          "C",
+          [44, 43]
+        ],
+        "x": [0, "1907; Café Durán; Gorgona first, Panama City later.", [42, 43]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "pour", "h": "branch", "w": 0, "r": "worker"}, {"g": "rake", "h": "rake", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f1e8d2", "l": "trouser", "d": "#2f4568", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["bottle", "basket", "branch", "drying", "sack"],
+      "sky": "day",
+      "snd": ["birds"],
+      "nm": "J. R. Thomas’s coffee farm, Alto Lino, Boquete",
+      "wd": "Ley 20",
+      "at": [8.798, -82.433],
+      "say": {
+        "p": [
+          "",
+          "J. R. Thomas’s coffee farm, Alto Lino, Boquete: a narrow, one-storey plank shed with a steep corrugated-metal roof, broad double door and two shuttered windows; unpainted brown boards, drying cloths on bare earth left, coffee shrubs right.",
+          "C",
+          [40, 45]
+        ],
+        "w": [
+          "",
+          "Two men: one feeds cherries to the pulper, one rakes beans on cloth. Each wears a coarse off-white cotton work shirt, dark-blue rough trousers, junco-straw hat, short dark hair, and cutarras or bare feet.",
+          "C",
+          [46, 40]
+        ],
+        "t": [
+          "Hand coffee pulper",
+          "Waist-high wooden frame, iron toothed drum, top hopper and side crank; the crank turns the drum, separating pulp into a lower chute. Pulped beans dry on cloth, then go in a knee-high coarse jute sack, tied at the mouth.",
+          "C",
+          [47, 45]
+        ],
+        "x": [0, "Boquete district: 17 January 1911 law; first officials installed 11 April.", [40, 42]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "serve", "h": "ledger", "w": 0, "r": "clerk"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#2f4568", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["sack", "scale", "ledger"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "snd": ["sack", "paper", "cups", "train"],
+      "nm": "Puerto Pedregal, David",
+      "at": [8.36, -82.44],
+      "say": {
+        "p": [
+          "Puerto Pedregal, David",
+          "A low, narrow estuary pier beside a one-storey timber cargo shed; unpainted brown plank walls, shallow tin roof, broad sliding doors, small shuttered windows; muddy ground, water left, rail siding and road right.",
+          "C",
+          [48, 49]
+        ],
+        "w": [
+          "",
+          "Three men: porter shoulders a sack, clerk writes the shipment entry, railway hand waits by the wagon. They wear coarse cotton shirts, dark-blue work trousers, junco-straw hats, short dark hair, cutarras or bare feet.",
+          "C",
+          [46, 49]
+        ],
+        "t": [
+          "Finca Lérida coffee sacks",
+          "Coarse jute, waist-high rectangles, stitched mouths and a chalk tally; beam scale and two-wheel handcart; open freight wagon behind a small steam locomotive, with a coastal steamer at the shallow landing.",
+          "C",
+          [50, 48]
+        ],
+        "x": [0, "1929, Finca Lérida, Boquete; shipment to Germany.", [50, 51]]
+      }
+    },
+    "6": {
+      "who": [{"g": "lift", "h": "cup"}, {"g": "pour", "h": "kettle", "r": "server"}, {"g": "point"}],
+      "pw": {"g": "dress", "c": "#f6f0e1", "p": "embr", "n": "M", "r": "braid", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#2f2b30", "f": "sandal"},
+      "th": ["cups", "kettle", "drum"],
+      "sky": "day",
+      "snd": ["music", "voices", "cups", "steam"],
+      "wd": "Primer Festival del Café",
+      "at": [8.78, -82.433],
+      "say": {
+        "w": [
+          "",
+          "Two pageant figures—a queen and princess—stand on the dais; committee members arrange the display as townspeople watch.",
+          "B",
+          [52, 53]
+        ],
+        "x": [0, "April 8–11, 1950; Boquete.", [52, 54]]
+      }
+    },
+    "7": {
+      "in": "works",
+      "who": [{"g": "serve", "r": "grower"}, {"g": "crank", "r": "judge"}, {"g": "write", "h": "pen"}],
+      "no": ["roaster", "tins"],
+      "th": ["kettle", "cups", "letter"],
+      "sky": "day",
+      "snd": ["steam", "water", "cups"],
+      "wd": "Best of Panama",
+      "at": [8.78, -82.433],
+      "say": {
+        "t": [
+          "Blind-cupping table",
+          "Rows of small ceramic bowls, coarsely ground beans, hot-water kettle, rinse cups, deep spoons and score sheets; judges smell, pour and taste.",
+          "B",
+          [55, 56]
+        ],
+        "x": [1, "SCAP formed 1996; first BOP disputed: 1996 or 1999, not securely 1998.", [57, 58]]
+      }
+    },
+    "8": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b0493a",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "drink", "h": "cup", "r": "judge"},
+        {"g": "write", "h": "pen"},
+        {"g": "pour", "h": "cup", "r": "assistant"}
+      ],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["cups", "water", "pen"],
+      "nm": "Best of Panama cupping farmhouse, Boquete",
+      "at": [8.78, -82.441],
+      "say": {
+        "p": [
+          "Best of Panama cupping farmhouse, Boquete",
+          "Broad, single-storey timber front; dark-brown boards, steep rust-red corrugated roof, central wood door, paired windows and a deep veranda. It stands on green sloping ground, with the valley beyond.",
+          "B",
+          [59, 60]
+        ],
+        "x": [0, "2004; Hacienda La Esmeralda, Jaramillo lot; Boquete, Chiriquí, Panama.", [61, 62]]
+      }
+    }
+  },
+  "f": [
+    [1742, 1760, "flag-of-spain-17011760", "Spanish Empire, Bourbon royal flag", 1],
+    [1742, 1780, "flag-of-cross-of-burgundy", "Cross of Burgundy, Spanish military flag", 0],
+    [1760, 1780, "flag-of-spain-17601785", "Spanish Empire, Bourbon royal flag", 1],
+    [1886, 1903, "flag-of-colombia", "Flag of Colombia", 0],
+    [1903, 1911, "flag-of-panama", "Flag of Panama", 0],
+    [1903, 1911, "flag-of-panama-canal-zone", "Flag of the Panama Canal Zone", 0],
+    [1925, 9999, "flag-of-panama", "National flag of Panama", 0],
+    [1929, 1950, "flag-of-panama-1925-2017", "Flag of Panama", 0],
+    [1929, 1950, "panama-canal-zone-flag", "Flag of the Panama Canal Zone", 0],
+    [1929, 1950, "flag-of-the-united-states-1912-1959", "Flag of the United States", 0],
+    [2000, 9999, "flag-of-panama", "National flag of Panama", 0]
+  ]
+}

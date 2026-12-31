@@ -1,0 +1,573 @@
+{
+  "iso": "SC",
+  "name": "Seychelles",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "no",
+  "culture": "Coffee arrived with French-era settlers around 1770, first grown on Ste Anne, likely as Arabica, and became part of plantation life under slavery. Early Seychellois households roasted beans in cast-iron pots, sometimes flavouring them with reglisse and kaspyant seeds, then ground them in a wooden mortar. Coffee was traditionally drip-brewed in a two-tier utensil called a lagreg and drunk black with plenty of sugar, mostly in the morning. By the 1920s local output was insufficient, imports rose, and modern Seychelles relies mainly on imported or blended coffee such as Seycafe.",
+  "cultureSrc": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee",
+  "growing": "Seychelles no longer has meaningful commercial coffee production; it imports coffee for domestic needs. Historically coffee was grown on Mahé and Ste Anne, especially Liberica from the late 1800s and early Arabica from around 1770. No current production figure is stated in the opened sources; a 1925 import value of R61,839 shows dependence on imports.",
+  "growingSrc": "https://www.omwani.com/post/seychelles-coffee-an-agricultural-shift",
+  "capital": "Victoria",
+  "lang": "fr-FR",
+  "top": 656,
+  "intro": {"year": "1770", "sort": 1770, "frm": "mauritius"},
+  "beans": [
+    {
+      "n": "Coffea arabica",
+      "sp": "Arabica",
+      "where": "Ste Anne",
+      "note": "Early cultivated species introduced with settlers from Ile de France around 1770.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {
+      "n": "Liberica",
+      "sp": "Liberica",
+      "where": "Mahé estates",
+      "note": "Historically important Seychelles coffee species, introduced in the early 1880s and grown on estates in the early 1900s.",
+      "src": "https://www.omwani.com/post/seychelles-coffee-an-agricultural-shift",
+      "shape": "liberica"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:sc-21583b8f",
+      "n": "Americano",
+      "ing": "Espresso diluted with hot water",
+      "how": "A longer black coffee from an espresso base, available in modern Victoria and tourist-hub cafés.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "id": "recipe:sc-a3922e68",
+      "n": "Café créole",
+      "ing": "Robust blend beans, roasted darker; sugar to taste",
+      "how": "Steeped a bit longer in a stovetop pot for an intense, dark traditional brew, served hot and strong.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "id": "recipe:sc-6151ab0c",
+      "n": "Café filtré (filter coffee)",
+      "ing": "Ground coffee, hot water, sugar; milk optional on the side",
+      "how": "Brewed by pouring hot water over grounds through a filter/drip or French press; served black with sugar and milk offered separately.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "id": "recipe:sc-3acd9705",
+      "n": "Coconut milk latte",
+      "ing": "Espresso plus fresh coconut milk made daily from local coconuts",
+      "how": "Espresso base with fresh, thin coconut milk added for a less-sweet latte; served iced at north-coast beach cafés.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "id": "recipe:sc-01aeaa44",
+      "n": "Nescafé with milk and sugar",
+      "ing": "Instant soluble coffee (Nescafé), hot water, sugar, milk",
+      "how": "Granules dissolved in hot water, served with sugar and often milk; the everyday home drink.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "id": "recipe:sc-d8d08e7c",
+      "n": "Seycafe blend",
+      "ing": "Coffee bean blend from Brazil, Colombia, Ethiopia and Tanzania; water; optional sugar or milk. Quantities are not specified in the source.",
+      "how": "Use Seycafe as beans, capsules or ground coffee according to the chosen brewer; prepare as a standard brewed or espresso-style cup. It is a local domestic blend rather than homegrown Seychelles coffee.",
+      "src": "https://www.omwani.com/post/seychelles-coffee-an-agricultural-shift"
+    },
+    {
+      "id": "recipe:sc-9f6bbae5",
+      "n": "Traditional Seychellois lagreg coffee",
+      "ing": "Roasted coffee beans; historically reglisse and kaspyant seeds as flavourants; sugar to serve. Quantities are not specified in the source.",
+      "how": "Dry ripe beans, roast them in a large cast-iron pot over an open fire, grind with a heavy pestle in a wooden mortar, then drip-brew in a lagreg by pouring boiling water over grounds and draining through a perforated chamber. Serve black with generous sugar.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Lagreg",
+      "use": "Traditional two-level drip coffeemaker with perforated upper chamber and spout.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee",
+      "std": "Cloth filter (coffee sock)",
+      "m": "percolator",
+      "l": "lagreg"
+    },
+    {
+      "n": "Mortar and pestle",
+      "use": "Heavy wooden mortar, often from takamaka or casuarina, used to grind roasted beans.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Cast-iron roasting pot",
+      "use": "Large pot used to roast coffee beans over an open fire.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "kazan"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:sc-wildflour_cafe-victoria",
+      "n": "Wildflour Café",
+      "city": "Victoria",
+      "kind": "Botanical garden café",
+      "t": "cafe",
+      "why": "Café set inside Seychelles' National Botanical Gardens arboretum.",
+      "order": "Coffee, fresh juice or cake of the day",
+      "addr": "Victoria Botanical Gardens, Mont Fleuri",
+      "x": -1.293,
+      "y": -3.253,
+      "lat": -4.63028,
+      "lon": 55.45302,
+      "prec": "address",
+      "bus": "NCC (230 m)",
+      "said": "A couple called the garden café a welcoming hidden gem with warmly served, delicious food.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g298572-d4945091-Reviews-News_Cafe-Victoria_Mahe_Island.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-4.630284%2C55.453015",
+      "src": "https://masonstravel.com/wp-content/uploads/2025/08/MasonsTravel_Seychelles-Restaurant-guide-2025-English_compressed.pdf"
+    },
+    {
+      "id": "venue:sc-national_museum_of_history-victoria",
+      "n": "National Museum of History",
+      "city": "Victoria",
+      "kind": "Museum coffee-heritage venue",
+      "t": "museum",
+      "why": "National heritage venue presenting Seychelles' historic coffee culture.",
+      "order": "Museum coffee-heritage activity",
+      "addr": "Independence Ave, Victoria",
+      "x": -1.297,
+      "y": -3.186,
+      "lat": -4.62344,
+      "lon": 55.45257,
+      "prec": "venue",
+      "web": "http://www.seychellesnationalmuseums.org/",
+      "bus": "Quincy Super (290 m)",
+      "said": "The museum hosted a nostalgic presentation on Seychelles' homegrown coffee and traditional preparation.",
+      "saidSrc": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-4.623441%2C55.452571",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "id": "venue:sc-lansiv_cafe-victoria",
+      "n": "Lansiv Café",
+      "city": "Victoria",
+      "kind": "Museum-ground café",
+      "t": "museum",
+      "why": "Open-air city-centre café beside the National Museum and Victoria clock tower.",
+      "order": "Latte or cappuccino",
+      "addr": "Victoria, near National Museum of History",
+      "x": -1.299,
+      "y": -3.183,
+      "lat": -4.62321,
+      "lon": 55.45236,
+      "prec": "city",
+      "hours": "Mon-Sat 7:30AM-6:30PM; Sunday closed",
+      "said": "A visitor enjoyed a well-prepared coffee on the terrace near the clock tower.",
+      "saidSrc": "https://www.tripadvisor.in/Restaurant_Review-g298572-d23380432-Reviews-Lansiv_cafe-Victoria_Mahe_Island.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Lansiv%20Caf%C3%A9%2C%20Victoria%2C%20near%20National%20Museum%20of%20History%2C%20Seychelles",
+      "src": "https://www.tripadvisor.in/Restaurant_Review-g298572-d23380432-Reviews-Lansiv_cafe-Victoria_Mahe_Island.html"
+    },
+    {
+      "id": "venue:sc-news_cafe-victoria",
+      "n": "News Cafe",
+      "city": "Victoria",
+      "kind": "Upper-floor city café",
+      "t": "cafe",
+      "why": "Quiet elevated café overlooking Victoria's Albert Street market bustle.",
+      "order": "Iced cappuccino or coffee with cake",
+      "addr": "Albert Street Trinity House, Victoria",
+      "x": -1.299,
+      "y": -3.183,
+      "lat": -4.62321,
+      "lon": 55.45236,
+      "prec": "city",
+      "said": "A couple called it a good first-floor coffee spot with a street-viewing perspective.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g298572-d4945091-Reviews-News_Cafe-Victoria_Mahe_Island.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=News%20Cafe%2C%20Albert%20Street%20Trinity%20House%2C%20Victoria%2C%20Seychelles",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g298572-d4945091-Reviews-News_Cafe-Victoria_Mahe_Island.html"
+    },
+    {
+      "id": "venue:sc-the_station_seychelles-mahe",
+      "n": "The Station Seychelles",
+      "city": "Mahé",
+      "kind": "Mountain café and boutique hotel",
+      "t": "cafe",
+      "why": "Former radio station beneath Morne Seychellois with panoramic café views.",
+      "order": "Coffee and coconut water",
+      "addr": "Sans Souci Road, Mahé",
+      "x": -0.907,
+      "y": -3.775,
+      "lat": -4.68379,
+      "lon": 55.49264,
+      "prec": "city",
+      "web": "https://www.thestationseychelles.com",
+      "reach": "Rental car is most convenient; local buses also stop nearby.",
+      "said": "Visitors found it a calm mountain stop with island views after a hike, so inviting they stayed longer.",
+      "saidSrc": "https://www.milujemeseychely.cz/en/blog/the-station-seychelles-copolia-trail",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Station%20Seychelles%2C%20Sans%20Souci%20Road%2C%20Mah%C3%A9%2C%20Seychelles",
+      "src": "https://www.milujemeseychely.cz/en/blog/the-station-seychelles-copolia-trail"
+    },
+    {
+      "id": "venue:sc-cafe_des_iles-victoria",
+      "n": "Café Des Iles",
+      "city": "Victoria",
+      "kind": "Specialty roastery",
+      "t": "roastery",
+      "why": "Seychelles' dedicated specialty coffee roastery, roasting sourced African beans on-island.",
+      "order": "Specialty coffee or Paradiz Blend",
+      "addr": "Providence, Mahé",
+      "x": -1.299,
+      "y": -3.183,
+      "lat": -4.62321,
+      "lon": 55.45236,
+      "prec": "city",
+      "web": "https://cafedesiles.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Des%20Iles%2C%20Providence%2C%20Mah%C3%A9%2C%20Seychelles",
+      "src": "https://jobo.sc/employers/cafe-des-iles/"
+    },
+    {
+      "id": "venue:sc-cafe_eden-victoria",
+      "n": "Café Eden",
+      "city": "Victoria",
+      "kind": "Marina café",
+      "t": "cafe",
+      "why": "Panoramic Eden Island marina views with specialty coffee and local Sharks ice cream.",
+      "order": "Specialty coffee and local ice cream",
+      "addr": "Angel Fish Bayside Marina, Eden Island, Mahé",
+      "x": -1.299,
+      "y": -3.183,
+      "lat": -4.62321,
+      "lon": 55.45236,
+      "prec": "city",
+      "said": "The café is described as a warm, peaceful marina-side spot for coffee, tea and light meals.",
+      "saidSrc": "https://www.insideseychelles.com/the-magic-of-cafe-eden/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Eden%2C%20Angel%20Fish%20Bayside%20Marina%2C%20Eden%20Island%2C%20Mah%C3%A9%2C%20Seychelles",
+      "src": "https://www.insideseychelles.com/the-magic-of-cafe-eden/"
+    },
+    {
+      "id": "venue:sc-double_click_cafe-victoria",
+      "n": "Double Click Cafe",
+      "city": "Victoria",
+      "kind": "Retro café and internet café",
+      "t": "cafe",
+      "why": "Compact 1990s-style café with a DVD collection and nomad-friendly internet corner.",
+      "order": "Cappuccino, guava smoothie or pumpkin spiced latte",
+      "addr": "Palm St, Victoria",
+      "x": -1.299,
+      "y": -3.183,
+      "lat": -4.62321,
+      "lon": 55.45236,
+      "prec": "city",
+      "hours": "Mon-Sat 7:30AM-8PM; Sun 9AM-6PM",
+      "web": "https://www.doubleclickseychelles.com/doubleclick-cafe/",
+      "said": "A guest calls it a hidden retro gem with friendly staff, comfortable air conditioning and good coffee.",
+      "saidSrc": "https://wanderlog.com/place/details/2801338/double-click-cafe",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Double%20Click%20Cafe%2C%20Palm%20St%2C%20Victoria%2C%20Seychelles",
+      "src": "https://wanderlog.com/place/details/2801338/double-click-cafe"
+    },
+    {
+      "id": "venue:sc-jardin_du_roi_spice_garden-anse_royale",
+      "n": "Jardin du Roi Spice Garden",
+      "city": "Anse Royale",
+      "kind": "Historic spice garden and café",
+      "t": "heritage",
+      "why": "Historic 18th-century spice plantation where coffee and cocoa are displayed among cinnamon and vanilla.",
+      "order": "Coffee with plantation-view meal",
+      "addr": "Above Anse Royale, Mahé",
+      "x": -0.738,
+      "y": -4.328,
+      "lat": -4.74038,
+      "lon": 55.51,
+      "prec": "city",
+      "hours": "Daily 10AM-5:30PM",
+      "reach": "Take Les Cannelles route behind Anse Royale, then Sweet Escoot Road left after 1 km.",
+      "said": "Visitors experience a steep forest road leading to a working spice estate with coast views.",
+      "saidSrc": "https://www.seyvillas.com/en/guide/islands/mahe/mahe-south",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Jardin%20du%20Roi%20Spice%20Garden%2C%20Above%20Anse%20Royale%2C%20Mah%C3%A9%2C%20Seychelles",
+      "src": "https://www.seyvillas.com/en/guide/islands/mahe/mahe-south"
+    },
+    {
+      "id": "venue:sc-le_rendezvous_cafeteria-victoria",
+      "n": "Le Rendezvous Cafeteria",
+      "city": "Victoria",
+      "kind": "Local cafeteria",
+      "t": "cafe",
+      "why": "Cozy balcony cafeteria next to Victoria's Hindu temple.",
+      "order": "Coffee and smoothie",
+      "addr": "Quincy St, Victoria",
+      "x": -1.299,
+      "y": -3.183,
+      "lat": -4.62321,
+      "lon": 55.45236,
+      "prec": "city",
+      "hours": "Mon-Sat 9:00-17:00; Sun closed",
+      "web": "https://m.facebook.com/lerendezvouscafeteria/",
+      "said": "A guest praised the terrace view of the Hindu temple and good Lavazza coffee.",
+      "saidSrc": "https://wanderlog.com/place/details/2801350/le-rendezvous-cafeteria",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Rendezvous%20Cafeteria%2C%20Quincy%20St%2C%20Victoria%2C%20Seychelles",
+      "src": "https://wanderlog.com/place/details/2801350/le-rendezvous-cafeteria"
+    }
+  ],
+  "towns": [["Victoria", -1.274, -3.152, 22881], ["Beau Vallon", -1.516, -3.161, 4142], ["Anse Royale", -0.673, -4.259, 3818]],
+  "num": {
+    "imports": [
+      ["2014", 144.0],
+      ["2015", 195.0],
+      ["2016", 193.0],
+      ["2017", 225.0],
+      ["2018", 224.0],
+      ["2019", 240.0],
+      ["2020", 154.0],
+      ["2021", 263.0],
+      ["2022", 300.0],
+      ["2023", 412.0]
+    ],
+    "per_capita_consumption": [["2019", 2.5], ["2020", 1.58], ["2021", 2.68], ["2022", 3.03]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Harvest-season timing",
+      "d": "Fresh beans appear Nov-Jan; specialty prep concentrates in Victoria and Mahé's north coast, while many spots default to instant or basic espresso.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "n": "Leisurely morning ritual",
+      "d": "Coffee is a slow morning ritual or afternoon refreshment, often paired with banana fritters or breadfruit chips; no one rushes you.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "n": "Order café créole, go early",
+      "d": "Ask for 'café créole' for a stronger, darker, traditionally prepared brew; go to small takeaways early (6-7am) for the freshest treats.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Round up, don't insist on tip",
+      "d": "Tipping isn't mandatory but rounding up the bill is a common, appreciated practice at local shops and cafés.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Social, communal coffee",
+      "d": "Families, neighbours and friends gather over a strong cup in local shops and markets; chatting with the vendor is expected.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Sweet, black coffee",
+      "d": "Most people drink coffee black but with a generous amount of sugar; children traditionally got the weaker second or third brew.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café créole",
+      "d": "Creole coffee — a stronger, darker roast prepared traditionally",
+      "use": "Request for a bold traditional brew",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Café noir / café filtre",
+      "d": "Black / filter coffee",
+      "use": "Order a plain brewed coffee",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "n": "Dous",
+      "d": "Sweet",
+      "use": "Ask for extra sugar",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Kafe",
+      "d": "Coffee in Kreol Seselwa",
+      "use": "Say it to order any coffee",
+      "src": "https://worldschoolbooks.com/seychellois-creole-travel-phrasebook/"
+    },
+    {
+      "n": "Konbyen sa?",
+      "d": "\"How much is this?\"",
+      "use": "Ask the price of your coffee",
+      "src": "https://worldschoolbooks.com/seychellois-creole-travel-phrasebook/"
+    },
+    {
+      "n": "Mersi",
+      "d": "Thank you",
+      "use": "End of your coffee order",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Mon ti a kontan…",
+      "d": "\"I would like…\"",
+      "use": "Polite way to place an order",
+      "src": "https://worldschoolbooks.com/seychellois-creole-travel-phrasebook/"
+    },
+    {
+      "n": "Nescafé",
+      "d": "Generic term for instant soluble coffee",
+      "use": "Order the everyday instant coffee",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "n": "Seycafe",
+      "d": "The STC house blend of Brazil, Colombia, Ethiopia and Tanzania",
+      "use": "Order the most widely available local blend",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "n": "Takeaway",
+      "d": "A small local coffee-and-pastry shop",
+      "use": "Where locals grab morning coffee and pastries",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Local Food Fest / Agricultural and Food Show",
+      "d": "Local Food Fest, part of the Agricultural and Food Show on National Day weekend, with a culinary competition.",
+      "when": "June 2025",
+      "m": 6,
+      "city": "Mahé (Roche Caïman)",
+      "x": -1.274,
+      "y": -3.152,
+      "src": "https://tourism.gov.sc/?p=8694"
+    },
+    {
+      "n": "National Agricultural Fair – Best Coffee",
+      "d": "Seychelles National Agricultural Fair; a local producer won the Best Coffee award.",
+      "when": "2019",
+      "city": "Mahé",
+      "x": -1.274,
+      "y": -3.152,
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise"
+    },
+    {
+      "n": "Valorisation of Coffee",
+      "d": "National Museum 'Valorisation of Coffee' event revisiting homegrown coffee heritage via SNICHA.",
+      "when": "August 2023",
+      "m": 8,
+      "city": "Victoria",
+      "x": -1.274,
+      "y": -3.152,
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Black Parrot coffee blends (Vallée de Mai, Fond Ferdinand, Aldabra Decaf)",
+      "p": "₨250 each",
+      "y": 2026,
+      "city": "Mahé",
+      "src": "https://www.blackparrot.co/"
+    },
+    {
+      "n": "Café coffee (local shop to café)",
+      "p": "SCR 15 to 40-60",
+      "y": 2025,
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/coffee-creole-treats-a-morning-ritual-in-the-seychelles/"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "≈5.2 € (~65 SCR)",
+      "y": 2026,
+      "city": "Victoria (Mahé)",
+      "src": "https://www.combien-coute.net/cappuccino/seychelles/"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "≈4.6 €",
+      "y": 2026,
+      "city": "Beau Vallon",
+      "src": "https://www.combien-coute.net/cappuccino/seychelles/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Black Parrot Co",
+      "city": "Mahé",
+      "d": "Local roaster; buy island-named blends — Vallée de Mai, Fond Ferdinand, Aldabra Decaf — plus Colombian and Paradise Blend (₨250).",
+      "web": "https://www.blackparrot.co/",
+      "src": "https://www.blackparrot.co/"
+    },
+    {
+      "n": "Café des Îles",
+      "city": "Victoria, Mahé",
+      "d": "Seychelles' only dedicated specialty roastery; buy the Paradiz Blend and SCA-scored (82-90+) African specialty coffees, roasted on-island.",
+      "web": "https://cafedesiles.com/",
+      "src": "https://cafedesiles.com/"
+    },
+    {
+      "n": "Seycafe (Seychelles Trading Company)",
+      "city": "Victoria (all STC outlets)",
+      "d": "STC house blend of Brazil, Colombia, Ethiopia and Tanzania; buy beans, capsules, espresso and filter coffee.",
+      "src": "https://www.seychellesnewsagency.com/public/articles/6687/New+coffee+launched+by+Seychelles+Trading+Company"
+    },
+    {
+      "n": "Takamaka Bay Coffee",
+      "city": "Mahé",
+      "d": "One of the few local roasters of Seychellois beans; light roast preserving tropical fruit notes — call ahead, stock is inconsistent.",
+      "src": "https://islandhopperguides.com/seychelles/seychelles-dining/seychelles-coffee-culture-from-bean-to-cup-in-paradise/"
+    },
+    {
+      "n": "Tropicafe (Tropical Dream)",
+      "city": "Seychelles",
+      "d": "Tropical coffee brand produced in the Seychelles, called Tropical Dream.",
+      "src": "https://bunaa.de/en/seychelles/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced on Ste Anne",
+      "y": "1770",
+      "s": 1770,
+      "d": "Coffee (Coffea arabica) first grown on Ste Anne by settlers from Ile de France (Mauritius).",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "n": "Liberian coffee introduced",
+      "y": "1880s",
+      "s": 1880,
+      "d": "Liberian/Liberica coffee brought to the islands; estate owners later kept plantations for own consumption.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "n": "Coffee a main import",
+      "y": "1925",
+      "s": 1925,
+      "d": "Coffee became a principal import as local output fell short; 1925 imports totalled R61,839.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "n": "Bean price recorded",
+      "y": "1953",
+      "s": 1953,
+      "d": "Coffee beans cost R1.85 per pound; a labourer's basic salary was R22.",
+      "src": "https://www.nation.sc/articles/19171/once-upon-a-time-our-morning-coffee"
+    },
+    {
+      "n": "Seycafe launched by STC",
+      "y": "2017",
+      "s": 2017,
+      "d": "Seychelles Trading Company (STC) launched Seycafe, a Brazil/Colombia/Ethiopia/Tanzania blend in beans, capsules, espresso and filter.",
+      "src": "https://www.seychellesnewsagency.com/public/articles/6687/New+coffee+launched+by+Seychelles+Trading+Company"
+    },
+    {
+      "n": "Green-bean import for roasting",
+      "y": "2024",
+      "s": 2024,
+      "d": "Seychelles imported about 26,426 kg of green coffee, worth ~$166,500, for local roasting.",
+      "src": "https://www.javawithoutborders.com/seychelles-coffee/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:sc-9f6bbae5"}
+}

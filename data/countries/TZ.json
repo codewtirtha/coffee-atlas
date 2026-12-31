@@ -1,0 +1,972 @@
+{
+  "iso": "TZ",
+  "name": "Tanzania",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Coffee arrived with Arab, Omani and German traders; Swahili-coast 'kahawa' is spiced with cardamom and ginger, sold from brass dallah pots over charcoal. Northern Arabica grows on Kilimanjaro and Meru slopes, often shaded by bananas; ~90% of output is smallholder-grown.",
+  "cultureSrc": "https://coffeehq.app/preparations/tanzanian-street-kahawa",
+  "growing": "77,417 metric tons in 2024/25 (Ministry of Agriculture), ~1.35–1.4 million 60kg bags; Arabica in northern (Kilimanjaro, Arusha, Tanga, Iringa) and southern (Mbeya, Songwe, Ruvuma) highlands, Robusta in Kagera near Lake Victoria.",
+  "growingSrc": "https://www.kilimo.go.tz/uploads/documents/sw-1747227277-Agriculture%20Annual%20Report%202023%20-%202024%20compressed.pdf",
+  "capital": "Dodoma",
+  "lang": "sw-KE",
+  "top": 2452,
+  "tonnes": [81000, "2023/24"],
+  "intro": {"year": "1880s", "sort": 1889, "by": "Missionaries"},
+  "beans": [
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Kilimanjaro, Arusha, Mbeya",
+      "note": "Most historically significant and widely grown arabica in highlands",
+      "src": "https://kilimanjarobeans.com/blog/tanzania-coffee-varietals.html",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Kent",
+      "sp": "Coffea arabica",
+      "where": "Kilimanjaro, Arusha, Mbeya",
+      "note": "Indian-origin, disease-resistant, widely grown",
+      "src": "https://kilimanjarobeans.com/blog/tanzania-coffee-varietals.html",
+      "shape": "typica"
+    },
+    {
+      "n": "NY11 (Nyumbu 11)",
+      "sp": "Coffea arabica",
+      "where": "Kilimanjaro",
+      "note": "Tanzanian selection from Lyamungo research station, high-altitude",
+      "src": "https://kilimanjarobeans.com/blog/tanzania-coffee-varietals.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "SL28",
+      "sp": "Coffea arabica",
+      "where": "Kilimanjaro, Arusha",
+      "note": "Scott Laboratories origin first identified in Tanganyika; blackcurrant cup",
+      "src": "https://kilimanjarobeans.com/blog/tanzania-coffee-varietals.html",
+      "shape": "sl"
+    },
+    {
+      "n": "SL34",
+      "sp": "Coffea arabica",
+      "where": "Kilimanjaro, Mbeya",
+      "note": "French Mission Bourbon lineage, dark fruit cup",
+      "src": "https://kilimanjarobeans.com/blog/tanzania-coffee-varietals.html",
+      "shape": "sl"
+    },
+    {
+      "n": "Blue Mountain",
+      "sp": "Coffea arabica",
+      "where": "Mbeya, Mbinga",
+      "note": "Jamaican-origin, limited high-altitude quantities",
+      "src": "https://kilimanjarobeans.com/blog/tanzania-coffee-varietals.html",
+      "shape": "typica",
+      "par": [["selected from", "Typica"]]
+    },
+    {
+      "n": "N39 (traditional)",
+      "sp": "Coffea arabica",
+      "where": "National",
+      "note": "Traditional tall arabica; parent of improved N39-1 to N39-12 hybrids",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694516-Tanzania%20coffee%20curriculum%20Manual_June%202023%20Final%206.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "KP423 (traditional)",
+      "sp": "Coffea arabica",
+      "where": "National",
+      "note": "Traditional Kent-type arabica; parent of KP423-1 to KP423-3",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694516-Tanzania%20coffee%20curriculum%20Manual_June%202023%20Final%206.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "TaCRI 1F/3F/4F/6F",
+      "sp": "Coffea arabica",
+      "where": "National",
+      "note": "Improved compact arabica hybrids released 2013",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694516-Tanzania%20coffee%20curriculum%20Manual_June%202023%20Final%206.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Maruku1/Maruku2",
+      "sp": "Coffea canephora",
+      "where": "Kagera",
+      "note": "Coffee-wilt-resistant improved robusta released 2011",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694516-Tanzania%20coffee%20curriculum%20Manual_June%202023%20Final%206.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Bukoba1",
+      "sp": "Coffea canephora",
+      "where": "Kagera",
+      "note": "Coffee-wilt-resistant improved robusta released 2011",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694516-Tanzania%20coffee%20curriculum%20Manual_June%202023%20Final%206.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Muleba1",
+      "sp": "Coffea canephora",
+      "where": "Kagera",
+      "note": "Coffee-wilt-resistant improved robusta released 2011",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694516-Tanzania%20coffee%20curriculum%20Manual_June%202023%20Final%206.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Northern highlands",
+      "note": "Popular landrace variety named by local producers",
+      "src": "https://perfectdailygrind.com/2021/10/a-guide-to-tanzanian-coffee-production/",
+      "shape": "typica"
+    },
+    {
+      "n": "Nyassa",
+      "sp": "Coffea arabica",
+      "where": "Northern highlands",
+      "note": "Popular variety among local producers",
+      "src": "https://perfectdailygrind.com/2021/10/a-guide-to-tanzanian-coffee-production/",
+      "shape": "arabica"
+    },
+    {
+      "n": "K7",
+      "sp": "Arabica",
+      "where": "Throughout Tanzania",
+      "note": "Scott Labs selection released in 1936; rust- and CBD-tolerant, large beans, good high-altitude cup",
+      "src": "https://royalcoffee.com/blogs/blog/tanzania-export-review",
+      "shape": "arabica",
+      "par": [["selected from", "French Mission"]]
+    },
+    {
+      "n": "Ruiru-11",
+      "sp": "Arabica",
+      "where": "Tanzania",
+      "note": "Newer Kenyan hybrid grown in Tanzania",
+      "src": "https://royalcoffee.com/blogs/blog/tanzania-export-review",
+      "shape": "sl"
+    },
+    {
+      "n": "Batian",
+      "sp": "Arabica",
+      "where": "Tanzania",
+      "note": "Newer Kenyan hybrid grown in Tanzania",
+      "src": "https://royalcoffee.com/blogs/blog/tanzania-export-review",
+      "shape": "sl"
+    },
+    {
+      "n": "Arusha",
+      "sp": "Arabica",
+      "where": "Kilimanjaro, Arusha, Tarime, Kigoma, Ruvuma, Karatu/Ngorongoro and Mbeya/Mbozi",
+      "note": "Listed as a common Arabica variety on importer origin pages",
+      "src": "https://sucafina.com/emea/origins/tanzania",
+      "shape": "arabica",
+      "par": [["selected from", "Bourbon"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Arabica",
+      "where": "Karatu, Arusha",
+      "note": "Grown at Karatu estates such as Acacia Hills; scored 94 as espresso",
+      "src": "https://dailyextraction.com/world/tanzania/arusha/",
+      "shape": "geisha"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "Nyara", "shape": "arabica"},
+    {"n": "Ruiru 11", "shape": "sl"},
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {"n": "SL-34", "shape": "sl", "par": [["selected from", "Bourbon"], ["selected from", "French Mission"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:arusha-tanzania",
+      "n": "Arusha",
+      "x": 1.332,
+      "y": 2.174,
+      "area": "Karatu, Oldeani and Mount Meru",
+      "alt": "1,100–1,800m (3,600–5,900ft)",
+      "lo": 1100,
+      "hi": 1800,
+      "harvest": "July–December",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Washed",
+      "vars": "Kent, Bourbon, Typica, Typica/Nyara",
+      "cup": "Red currant, black cherry, dark chocolate, tangerine and flowers; vibrant acidity",
+      "near": "Arusha",
+      "lat": -3.36968,
+      "lon": 36.68808,
+      "visit": "Visit estates around Karatu and Oldeani on the Ngorongoro rim"
+    },
+    {
+      "id": "region:kagera-tanzania",
+      "n": "Kagera",
+      "x": -2.208,
+      "y": 3.65,
+      "area": "Bukoba, Karagwe, Kyerwa, Muleba and Misenyi by Lake Victoria",
+      "alt": "1,000–1,500 m",
+      "lo": 1000,
+      "hi": 1500,
+      "harvest": "May–October",
+      "months": [5, 6, 7, 8, 9, 10],
+      "proc": "Mainly natural for robusta; some washed",
+      "vars": "Clonal robusta, with some arabica in Ngara",
+      "cup": "Lemony floral at light roasts; semi-sweet chocolate and spice darker",
+      "near": "Bukoba",
+      "lat": -1.33167,
+      "lon": 31.81222,
+      "visit": "Visit TaCRI Maruku, AMCOS co-operatives and Bukoba’s soluble-coffee trade",
+      "src": "https://dailyextraction.com/world/tanzania/kagera/"
+    },
+    {
+      "id": "region:kagera-robusta-zone-tanzania",
+      "n": "Kagera robusta zone",
+      "x": -2.208,
+      "y": 3.65,
+      "area": "Kagera region on the shores of Lake Victoria",
+      "alt": "800–1,600 m",
+      "lo": 800,
+      "hi": 1600,
+      "harvest": "May–October in the west",
+      "months": [5, 6, 7, 8, 9, 10],
+      "proc": "Dry processing for natural robusta",
+      "vars": "Robusta",
+      "cup": "Medium acidity and body, spicy with chocolate aftertaste",
+      "near": "Kagera (Bukoba)",
+      "lat": -1.33167,
+      "lon": 31.81222,
+      "visit": "Attend Kagera auctions and visit Bukoba coffee and banana farms",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1719226707-Booklet%20-%20Coffee%20from%20Tanzania.pdf"
+    },
+    {
+      "id": "region:kigoma-tanzania",
+      "n": "Kigoma",
+      "x": -3.508,
+      "y": 1.331,
+      "area": "Kigoma region near Lake Tanganyika",
+      "alt": "1,100–1,700m (3,600–5,600ft)",
+      "lo": 1100,
+      "hi": 1700,
+      "harvest": "July–December",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Fully washed",
+      "vars": "Kent, Bourbon, Typica",
+      "cup": "Soft, sweet washed arabica; smaller volumes",
+      "near": "Kigoma",
+      "lat": -4.51266,
+      "lon": 30.00505,
+      "visit": "Smaller western origin; visit via Kigoma’s lake-side coffee districts"
+    },
+    {
+      "id": "region:kilimanjaro-tanzania",
+      "n": "Kilimanjaro",
+      "x": 1.864,
+      "y": 2.383,
+      "area": "Moshi, Mount Kilimanjaro and Mount Meru slopes",
+      "alt": "1,050–2,500m (3,500–8,100ft)",
+      "lo": 1050,
+      "hi": 2500,
+      "harvest": "July–December",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Washed, often Kenya-style with a second soak and raised-table drying",
+      "vars": "Kent, Bourbon, Typica, Typica/Nyara",
+      "cup": "Bright, sweet and relatively intense; berryish sweetness with lively acidity",
+      "near": "Moshi",
+      "lat": -3.07865,
+      "lon": 37.41986,
+      "visit": "Visit the Moshi auction, TaCRI Lyamungu near Moshi, and KNCU co-operatives"
+    },
+    {
+      "id": "region:mbeya-tanzania",
+      "n": "Mbeya",
+      "x": -1.089,
+      "y": -1.633,
+      "area": "Mbeya, Mbozi, Rungwe and Ileje",
+      "alt": "1,200–2,000m (3,900–6,600ft)",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "June–October",
+      "months": [6, 7, 8, 9, 10],
+      "proc": "Washed",
+      "vars": "Kent, Bourbon, Typica",
+      "cup": "Softer and more floral than northern coffees",
+      "near": "Mbeya",
+      "lat": -8.61312,
+      "lon": 33.3342,
+      "visit": "Visit TaCRI Mbimba station and central pulperies around Mbozi"
+    },
+    {
+      "id": "region:ngorongoro-ridge-estates-tanzania",
+      "n": "Ngorongoro Ridge estates",
+      "x": 0.462,
+      "y": 2.27,
+      "area": "Oldeani and Karatu on the rim of Ngorongoro Crater",
+      "alt": "1,600–1,850 m",
+      "lo": 1600,
+      "hi": 1850,
+      "harvest": "June through January depending on crop ripening",
+      "months": [1, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Wet process with fermentation and raised-bed drying",
+      "vars": "TACRI improved varieties alongside estate plantings",
+      "cup": "Complex cup from varied microclimates and varietals",
+      "near": "Ngorongoro",
+      "lat": -3.23973,
+      "lon": 35.48747,
+      "visit": "Visit Edelweiss, Ascona and Helgoland estates near Oldeani",
+      "src": "http://www.edelweisscoffee.com/farm.html"
+    },
+    {
+      "id": "region:northern-highlands-tanzania",
+      "n": "Northern Highlands",
+      "x": 1.329,
+      "y": 2.176,
+      "area": "Arusha, Mount Kilimanjaro, Mount Meru and Pare Range",
+      "alt": "1,250–1,400 m for parts of the northern highlands",
+      "lo": 1250,
+      "hi": 1400,
+      "harvest": "July–December in the north",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Washed",
+      "vars": "Arabica",
+      "cup": "Pleasant aroma, rich acidity and body, sweet balanced flavours",
+      "near": "Arusha",
+      "lat": -3.36667,
+      "lon": 36.68333,
+      "visit": "Combine coffee estate visits with Moshi, Arusha and Ngorongoro travel",
+      "src": "https://www.unido.org/sites/default/files/unido-publications/2026-05/TANZANIA_Value-Chain-Analysis-2025_web.pdf"
+    },
+    {
+      "id": "region:northern-zone-tanzania",
+      "n": "Northern zone",
+      "x": 1.329,
+      "y": 2.176,
+      "area": "Kilimanjaro, Arusha, Manyara and Tanga",
+      "alt": "1,500–2,200 m",
+      "lo": 1500,
+      "hi": 2200,
+      "harvest": "July–December",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Washed arabica",
+      "vars": "Arabica",
+      "cup": "Pleasant aroma, bright acidity and body, sweet balanced flavours",
+      "near": "Arusha",
+      "lat": -3.36667,
+      "lon": 36.68333,
+      "visit": "Join the Moshi auction or Kahawa Festival in Kilimanjaro",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1719226707-Booklet%20-%20Coffee%20from%20Tanzania.pdf"
+    },
+    {
+      "id": "region:ruvuma-tanzania",
+      "n": "Ruvuma",
+      "x": 0.579,
+      "y": -3.183,
+      "area": "Mbinga district between Lake Nyasa and Songea",
+      "alt": "1,200–1,800m (3,900–5,900ft)",
+      "lo": 1200,
+      "hi": 1800,
+      "harvest": "June–October",
+      "months": [6, 7, 8, 9, 10],
+      "proc": "Washed",
+      "vars": "Kent, Bourbon, Bourbon derivatives such as N5 and N39",
+      "cup": "Softer and more floral than northern coffees; full-bodied in AA lots",
+      "near": "Mbinga",
+      "lat": -10.74972,
+      "lon": 35.66169,
+      "visit": "Visit TaCRI Ugano station 13 km from Mbinga town"
+    },
+    {
+      "id": "region:southern-highlands-tanzania",
+      "n": "Southern Highlands",
+      "x": -1.005,
+      "y": -1.841,
+      "area": "Songwe, Ruvuma, Mbeya and Matengo Highlands",
+      "alt": "1,200–1,800 m in southern highlands",
+      "lo": 1200,
+      "hi": 1800,
+      "harvest": "July–December in the south",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Washed for most arabica",
+      "vars": "Arabica smallholder and estate plantings",
+      "cup": "Medium body, fine acidity, fruity and floral aromas",
+      "near": "Mbeya",
+      "lat": -8.9,
+      "lon": 33.45,
+      "visit": "Visit cooperative washing stations in Songwe, Ruvuma and Mbeya",
+      "src": "https://www.unido.org/sites/default/files/unido-publications/2026-05/TANZANIA_Value-Chain-Analysis-2025_web.pdf"
+    },
+    {
+      "id": "region:tarime-tanzania",
+      "n": "Tarime",
+      "x": -0.192,
+      "y": 3.607,
+      "area": "Tarime district, Mara region, near the Kenyan border",
+      "alt": "1,500–1,800m (4,900–5,900ft)",
+      "lo": 1500,
+      "hi": 1800,
+      "harvest": "July–December",
+      "months": [7, 8, 9, 10, 11, 12],
+      "proc": "Washed and natural",
+      "vars": "Kent, Bourbon, Typica, Robustas",
+      "cup": "Honey, black cherry, mango, jasmine and peach; juicy vibrant acidity",
+      "near": "Tarime",
+      "lat": -1.39879,
+      "lon": 34.58731,
+      "visit": "Visit smallholder farms and co-operative washing stations near Tarime"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:tz-abefbd6f",
+      "n": "Kahawa (Swahili black coffee)",
+      "ing": "4 tbsp ground coffee, 6 crushed green cardamom pods, 3 cups water, optional sugar",
+      "how": "Boil water with cardamom 3 min; stir in coffee, simmer 5 min; settle grounds; pour into small cups, sugar on side",
+      "src": "https://journeysandfood.com/recipes/tanzanian/kahawa/"
+    },
+    {
+      "id": "recipe:tz-b6db48fc",
+      "n": "Kahawa chungu (bitter spiced coffee)",
+      "ing": "60g dark-roast ground coffee, 1L water, 2 tbsp crushed cardamom, optional cloves/ginger/cinnamon",
+      "how": "Add coffee and cardamom to water; bring to boil, let rise and settle, repeat; rest 15 min; strain; serve unsweetened with kashata",
+      "src": "https://bakukitchen.com/kahawa-chungu/"
+    },
+    {
+      "id": "recipe:tz-1f9d8502",
+      "n": "Kahawa ya Tangawizi (ginger coffee)",
+      "ing": "4 tbsp ground coffee, 4 cups water, 2-inch fresh ginger pounded, 5 cardamom pods, optional sugar",
+      "how": "Simmer water with ginger and cardamom 5 min; add coffee, simmer 5 min; settle; pour into tiny handleless cups, serve very hot",
+      "src": "https://spintheglobeofficial.com/recipe/tanzanian-kahawa-ya-tangawizi"
+    },
+    {
+      "id": "recipe:tz-ec2bd0d1",
+      "n": "Peaberry spice pour-over",
+      "ing": "1.5–2 tbsp Tanzanian Peaberry grounds, 250 ml water, 1 cinnamon stick, 3–4 cloves, half orange zest, 1–2 tsp honey",
+      "how": "Place spices in pour-over, add grounds, bloom 30s then pour slowly 3–4 min, add honey, discard spices.",
+      "src": "https://safaripridecoffee.com/blogs/news/unwrapping-december-delights-with-a-tanzanian-peaberry-spice-pour-over-recipe"
+    },
+    {
+      "id": "recipe:tz-a679c211",
+      "n": "Zanzibar clove coffee",
+      "ing": "2 tbsp ground coffee, 1 cup water, 2 whole cloves, optional sugar/cinnamon/orange peel",
+      "how": "Bruise cloves; warm water, add cloves 1 min; add coffee, simmer 3–5 min; rest, strain; serve warm",
+      "src": "https://www.thedrinkjournal.com/journal/coffee-classics-zanzibar-clove-coffee-tanzania-zanzibar"
+    },
+    {
+      "id": "recipe:tz-308b973f",
+      "n": "Zanzibar spiced coffee",
+      "ing": "5 tbsp ground coffee, 750 ml water, 3 cardamom seeds, ½ tsp ground cardamom, ½ tsp ground ginger",
+      "how": "Boil water with cardamom seeds 10 min, add coffee and boil 5 min, add ground cardamom and ginger, strain unfiltered into 6 small cups, serve with areca nut.",
+      "src": "https://bunaa.de/en/tanzania/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Dallah (brass long-spouted pot)",
+      "use": "Boils and keeps spiced coffee hot; long spout holds back grounds when pouring",
+      "src": "https://coffeehq.app/preparations/tanzanian-street-kahawa",
+      "std": "Dallah",
+      "m": "dallah",
+      "l": "buli"
+    },
+    {
+      "n": "Charcoal brazier",
+      "use": "Portable heat source fixed under the pot, carried through streets all day",
+      "src": "https://coffeehq.app/preparations/tanzanian-street-kahawa",
+      "m": "brazier"
+    },
+    {
+      "n": "Handleless small cups (kikombe)",
+      "use": "Thimble-sized serving cups, rinsed between customers",
+      "src": "https://coffeehq.app/preparations/tanzanian-street-kahawa",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Fine sieve/strainer",
+      "use": "Strains grounds from boiled kahawa before serving",
+      "src": "https://www.swahilidelicacies.com/2021/02/02/kahawablack-coffee/",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:tz-baraka_coffee_farm-arusha",
+      "n": "Baraka Coffee Farm",
+      "city": "Arusha",
+      "kind": "Coffee farm / ceremony venue",
+      "t": "farm",
+      "why": "Family farm where you pick beans, roast, grind and brew your own cup with Masai staff and traditional songs",
+      "order": "Hands-on farm-to-mug coffee you roast, grind and brew yourself",
+      "addr": "Ngulelo Sokon 11, Arusha 2676",
+      "x": 1.362,
+      "y": 2.184,
+      "lat": -3.3555,
+      "lon": 36.72858,
+      "prec": "venue",
+      "reach": "Ask Baraka to arrange a driver; the road to the farm is an adventure",
+      "said": "A family-run farm-to-mug visit with songs, dancing and snacks; highly recommended.",
+      "saidSrc": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d26469306-Reviews-Baraka_Coffee_Farm-Arusha_Arusha_Region.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-3.3555%2C36.72858",
+      "src": "https://www.tripadvisor.co.uk/Restaurant_Review-g297913-d26469306-Reviews-Baraka_Coffee_Farm-Arusha_Arusha_Region.html"
+    },
+    {
+      "id": "venue:tz-union_cafe_kncu-moshi",
+      "n": "Union Café (KNCU)",
+      "city": "Moshi",
+      "kind": "Cooperative café / roaster",
+      "t": "farm",
+      "why": "Kilimanjaro Native Co-op Union café roasting and selling estate beans in Moshi",
+      "order": "Roasted Kilimanjaro beans; coffee brewed on site to sample before buying",
+      "addr": "Near Moshi bus station",
+      "x": 1.804,
+      "y": 2.184,
+      "lat": -3.35393,
+      "lon": 37.33879,
+      "prec": "venue",
+      "hours": "7:00 AM–10:00 PM on listed open days",
+      "web": "https://kncutanzania.com/",
+      "reach": "Not far from Moshi bus station",
+      "rail": "Moshi (860 m)",
+      "said": "A traveler said Union Cafe roasts beans on site and is where they always buy coffee.",
+      "saidSrc": "https://www.tripadvisor.co.uk/ShowTopic-g293747-i9226-k12178936-Buy_Tanzania_coffee_beans_in_Kilimanjaro_or_Arusha-Tanzania.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-3.353928%2C37.338787",
+      "src": "https://www.tripadvisor.co.uk/ShowTopic-g293747-i9226-k12178936-Buy_Tanzania_coffee_beans_in_Kilimanjaro_or_Arusha-Tanzania.html"
+    },
+    {
+      "id": "venue:tz-zanzibar_coffee_house_utengule-zanzibar",
+      "n": "Zanzibar Coffee House (Utengule)",
+      "city": "Zanzibar",
+      "kind": "Historic cafe / boutique hotel",
+      "t": "heritage",
+      "why": "1885 former wazir's Arabic house; beans from owner's Utengule Southern Highlands estate, roasted on site; 360° Stone Town rooftop",
+      "order": "Espresso, cappuccino, or 4-cup plunger; spice coffee with cardamom and cinnamon",
+      "addr": "Mkunazini 1563/64, Stone Town",
+      "x": 3.134,
+      "y": 0.136,
+      "lat": -6.16168,
+      "lon": 39.19219,
+      "prec": "venue",
+      "hours": "Cafe daily 8:30am–6pm; rooftop 11am–3pm",
+      "web": "https://www.utengule.com/zanzibar-coffee-house",
+      "reach": "10-minute walk from Zanzibar Port, near Mkunazini market; 20-min taxi from airport",
+      "bus": "Garden (360 m)",
+      "said": "Visitor called it brilliant with rooftop views and the best coffee they had in all of Tanzania.",
+      "saidSrc": "https://www.tripadvisor.com.au/Restaurant_Review-g488129-d1899217-Reviews-Zanzibar_Coffee_House_Cafe-Stone_Town_Zanzibar_City_Zanzibar_Island_Zanzibar_Arch.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-6.161681%2C39.192186",
+      "src": "https://www.utengule.com/zanzibar-coffee-house"
+    },
+    {
+      "id": "venue:tz-harakati_za_enzi-dar_es_salaam",
+      "n": "Harakati za Enzi",
+      "city": "Dar es Salaam",
+      "kind": "Specialty roastery & café",
+      "t": "roastery",
+      "why": "Youth-dignifying specialty roastery with community brew classes and named single-origin Tanzanian lots",
+      "order": "Single-origin Mirumbani (Kigoma), Nguvu (Kilimanjaro) or Amka (Southern Highlands)",
+      "addr": "Victoria, Dar es Salaam",
+      "x": 3.173,
+      "y": -0.313,
+      "lat": -6.77858,
+      "lon": 39.25257,
+      "prec": "address",
+      "hours": "Weekly Kahawa Pole Pole slow-cup hour Wednesdays 17:00",
+      "web": "https://www.harakatizaenzi.com/",
+      "reach": "Victoria neighbourhood; second café at Mbezi",
+      "bus": "Victoria (0 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-6.778578%2C39.252566",
+      "src": "https://www.harakatizaenzi.com/"
+    },
+    {
+      "id": "venue:tz-coffee_culture-arusha",
+      "n": "Coffee Culture",
+      "city": "Arusha",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Modern Afrocentric café at historic Clock Tower with locally roasted beans and all-day kitchen",
+      "order": "Flat white, cortado or signature mocha; cold brew",
+      "addr": "Joel Maeda Road, Clock Tower roundabout",
+      "x": 1.337,
+      "y": 2.172,
+      "lat": -3.37211,
+      "lon": 36.6943,
+      "prec": "venue",
+      "hours": "Daily 8am–9pm",
+      "web": "https://coffeeculturetz.com/",
+      "reach": "Right on the Clock Tower roundabout, central Arusha",
+      "bus": "Air Tanzania Kilimanjaro airport shuttles (330 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-3.37211%2C36.6943",
+      "src": "https://coffeeculturetz.com/"
+    },
+    {
+      "id": "venue:tz-msumbi_coffees-arusha",
+      "n": "Msumbi Coffees",
+      "city": "Arusha",
+      "kind": "Estate coffeeshop",
+      "t": "farm",
+      "why": "Southern Highlands estate (founded 2000) with its own Arusha shop grinding and selling its own beans",
+      "order": "Estate Arabica espresso or cappuccino, ground on site",
+      "addr": "TFA Shopping Complex, Sokoine Rd",
+      "x": 1.326,
+      "y": 2.17,
+      "lat": -3.37549,
+      "lon": 36.67955,
+      "prec": "venue",
+      "hours": "Mon–Sun 7:30am–6:30pm",
+      "web": "https://www.msumbicoffees.com/",
+      "reach": "Inside TFA shopping complex on Sokoine Road",
+      "said": "A jet-lagged visitor called the iced coffee and veggie sandwich excellent in a peaceful spot.",
+      "saidSrc": "https://wanderboat.ai/restaurants/tanzania/arusha/msumbi-coffees/bu6YKcsTR9SUmTCOxZBTkg",
+      "g": "B",
+      "since": 2000,
+      "map": "https://www.google.com/maps/search/?api=1&query=-3.375488%2C36.679547",
+      "src": "https://www.msumbicoffees.com/"
+    },
+    {
+      "id": "venue:tz-swahili_coffee_shop-zanzibar",
+      "n": "Swahili Coffee Shop",
+      "city": "Zanzibar",
+      "kind": "Specialty bean shop",
+      "t": "cafe",
+      "why": "Small shop supplying many Zanzibar retailers with freshly roasted, diverse Tanzanian coffees",
+      "order": "Freshly roasted Tanzanian beans, spice-infused Swahili coffee, peaberry lots",
+      "addr": "Dr Bulugu Gallery, Changa Bazaar St",
+      "x": 3.133,
+      "y": 0.136,
+      "lat": -6.16131,
+      "lon": 39.1912,
+      "prec": "venue",
+      "hours": "Reopens 9:30am",
+      "reach": "Changa Bazaar street, Kiponda area",
+      "bus": "Garden (450 m)",
+      "said": "A customer said owner Ahmed knows his coffee and it is Zanzibar's best bean source.",
+      "saidSrc": "https://wanderboat.ai/local-businesses/tanzania/kiponda/swahili-coffee-shop/iPaq5bQpTomUJXT02C02mQ",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-6.161313%2C39.191203",
+      "src": "https://wanderboat.ai/local-businesses/tanzania/kiponda/swahili-coffee-shop/iPaq5bQpTomUJXT02C02mQ"
+    },
+    {
+      "id": "venue:tz-arusha_coffee_lodge_burka_estate-arusha",
+      "n": "Arusha Coffee Lodge (Burka Estate)",
+      "city": "Arusha",
+      "kind": "Plantation lodge café",
+      "t": "farm",
+      "why": "Historic 1899 Burka Coffee Estate; vertically integrated, Rainforest Alliance certified, Kilimanjaro views",
+      "order": "Pour-over, espresso or cold brew with full farm traceability",
+      "addr": "Elewana, near Arusha Airport",
+      "x": 1.332,
+      "y": 2.174,
+      "lat": -3.36968,
+      "lon": 36.68808,
+      "prec": "city",
+      "hours": "Café open to day visitors",
+      "reach": "About 15 minutes from Arusha town / taxi from airport toward Kisongo",
+      "said": "A visitor called it the most serious coffee experience, a working estate that roasts before your eyes.",
+      "saidSrc": "https://reelovestanzania.com/rees-favorite-coffee-shops-in-arusha/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Arusha%20Coffee%20Lodge%20%28Burka%20Estate%29%2C%20Elewana%2C%20near%20Arusha%20Airport%2C%20Tanzania",
+      "src": "https://thebeastofafrica.co.tz/guides/best-cafes-in-arusha/"
+    },
+    {
+      "id": "venue:tz-koffeekat_westside_roasters-arusha",
+      "n": "KoffeeKat (WestSide Roasters)",
+      "city": "Arusha",
+      "kind": "Boutique farm + roastery",
+      "t": "farm",
+      "why": "Small shade-grown volcanic-soil farm in Meru foothills; 6kg roaster and 25-year master roaster; full seedling-to-cup experience",
+      "order": "Single-origin washed Arabica; personalised farm visit and cupping",
+      "addr": "14 Katambuga Rd, Endurance Estate, Ngaramtoni ya Chini",
+      "x": 1.332,
+      "y": 2.174,
+      "lat": -3.36968,
+      "lon": 36.68808,
+      "prec": "city",
+      "web": "https://koffeekat-tz.com/koffeekat/",
+      "reach": "West side of Arusha, foothills of Mount Meru",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=KoffeeKat%20%28WestSide%20Roasters%29%2C%2014%20Katambuga%20Rd%2C%20Endurance%20Estate%2C%20Ngaramtoni%20ya%20Chini%2C%20Tanzania",
+      "src": "https://koffeekat-tz.com/koffeekat/"
+    },
+    {
+      "id": "venue:tz-utengule_coffee_lodge-iringa_southern_high",
+      "n": "Utengule Coffee Lodge",
+      "city": "Iringa / Southern Highlands (near Rift Valley)",
+      "kind": "Coffee estate lodge",
+      "t": "farm",
+      "why": "300ha estate (coffee since 1919) at ~1,400m; 130ha of Bourbon; full tree-to-cup with Rift Valley views",
+      "order": "Estate-grown Bourbon Arabica from the on-site roastery",
+      "x": 0.455,
+      "y": -1.023,
+      "lat": -7.77427,
+      "lon": 35.48263,
+      "prec": "city",
+      "hours": "Lodge open to visitors",
+      "web": "https://www.utengule.com/",
+      "reach": "On the Utengule coffee estate overlooking the Rift Valley",
+      "g": "C",
+      "since": 1919,
+      "map": "https://www.google.com/maps/search/?api=1&query=Utengule%20Coffee%20Lodge%2C%20Iringa%20/%20Southern%20Highlands%20%28near%20Rift%20Valley%29%2C%20Tanzania",
+      "src": "https://www.utengule.com/"
+    }
+  ],
+  "towns": [
+    ["Dar es Salaam", 3.185, -0.346, 5383728],
+    ["Zanzibar", 3.138, 0.134, 709809],
+    ["Arusha", 1.329, 2.176, 617631],
+    ["Moshi", 1.8, 2.187, 221733],
+    ["Iringa", 0.611, -1.017, 202490]
+  ],
+  "num": {
+    "exports": [
+      ["2014", 43077.0],
+      ["2015", 42535.0],
+      ["2016", 54288.0],
+      ["2017", 39845.0],
+      ["2018", 51360.0],
+      ["2019", 64153.0],
+      ["2020", 48914.0],
+      ["2021", 54405.0],
+      ["2022", 54902.0],
+      ["2023", 60955.0]
+    ],
+    "imports": [
+      ["2014", 1090.0],
+      ["2015", 448.0],
+      ["2016", 299.0],
+      ["2017", 497.0],
+      ["2018", 208.0],
+      ["2019", 232.0],
+      ["2020", 838.0],
+      ["2021", 1827.0],
+      ["2022", 3388.0],
+      ["2023", 1909.0]
+    ],
+    "per_capita_consumption": [["2019", 0.1], ["2020", 0.1], ["2021", 0.05], ["2022", 0.0]],
+    "production": [["2020/21", 67500.0], ["2021/22", 72000.0], ["2022/23", 72000.0], ["2023/24", 81000.0]],
+    "robusta_production": [["2020/21", 31500.0], ["2021/22", 33000.0], ["2022/23", 33000.0], ["2023/24", 36000.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Coffee with kashata sweet",
+      "d": "Tanzanians commonly pair bitter black kahawa with kashata, a coconut or groundnut brittle eaten between sips.",
+      "src": "https://www.ke.tzembassy.go.tz/tanzania/people-and-culture"
+    },
+    {
+      "n": "Evening porch coffee",
+      "d": "Coffee is largely an evening drink, taken on the front porch while playing cards or bao, more than a morning habit.",
+      "src": "https://www.ke.tzembassy.go.tz/tanzania/people-and-culture"
+    },
+    {
+      "n": "Kijiweni round-robin treating",
+      "d": "At street-corner coffee gatherings people take turns buying a round for everyone, so strangers bond through casual treating.",
+      "src": "https://digthetea.com/en/2023/01/sayaka_ogawa_pt1/"
+    },
+    {
+      "n": "Right-hand serving, seniors first",
+      "d": "In Zanzibar barazas coffee is served and received with the right hand, never filled to the brim, and seniors are served first out of respect.",
+      "src": "https://gorrilabirderschoicesafaris.com/the-stone-town-coffee-drinking-barazas/"
+    },
+    {
+      "n": "Shared handleless cups, rinsed",
+      "d": "Street vendors keep one small handleless cup per customer, rinsing it between servings rather than replacing it.",
+      "src": "https://bunaa.de/en/tanzania/"
+    },
+    {
+      "n": "Small quick cup on the coast",
+      "d": "On the coast the tiny cup is deliberate: strong spiced kahawa is a quick social moment, not a long-sipped drink.",
+      "src": "https://bunaa.de/en/tanzania/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Kahawa",
+      "d": "Coffee, the general word for the drink.",
+      "use": "Basic noun when ordering or talking about coffee.",
+      "src": "https://www.swahili.academy/word.php?code=kahawa"
+    },
+    {
+      "n": "Kahawa bila sukari",
+      "d": "Coffee without sugar.",
+      "use": "Specify no sugar.",
+      "src": "https://www.swahili.academy/word.php?code=kahawa"
+    },
+    {
+      "n": "Kahawa nyeusi",
+      "d": "Black coffee.",
+      "use": "Order coffee without milk.",
+      "src": "https://www.swahili.academy/word.php?code=kahawa"
+    },
+    {
+      "n": "Kahawa ya moto",
+      "d": "Hot coffee.",
+      "use": "Ask for a hot brew.",
+      "src": "https://www.swahili.academy/word.php?code=kahawa"
+    },
+    {
+      "n": "Kahawa yenye maziwa",
+      "d": "Coffee with milk.",
+      "use": "Ask for coffee with milk.",
+      "src": "https://www.swahili.academy/word.php?code=kahawa"
+    },
+    {
+      "n": "Kijiwe",
+      "d": "A coffee stall or informal street-side gathering spot.",
+      "use": "Where locals drink and chat; the most authentic spot.",
+      "src": "https://eathealthy365.com/finding-local-alternatives-to-starbucks-in-tanzania/"
+    },
+    {
+      "n": "Kikombe cha kahawa",
+      "d": "A cup of coffee.",
+      "use": "Order a single cup.",
+      "src": "https://www.swahili.academy/word.php?code=kahawa"
+    },
+    {
+      "n": "Tanzanian Peaberry",
+      "d": "A naturally single, rounded bean with concentrated flavour.",
+      "use": "Ask for the prized single-origin peaberry.",
+      "src": "https://eathealthy365.com/finding-local-alternatives-to-starbucks-in-tanzania/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Kahawa Festival",
+      "d": "Three-day TCB festival with barista, cupping and roasting competitions at Tanganyika Coffee Curing.",
+      "when": "October",
+      "m": 10,
+      "city": "Moshi",
+      "x": 1.8,
+      "y": 2.187,
+      "src": "https://kahawafestival.co.tz/"
+    },
+    {
+      "n": "Taste of Harvest Tanzania Fine Coffee Competition",
+      "d": "AFCA and TCB fine coffee competition evaluating Arabica and Robusta lots.",
+      "when": "December 2024",
+      "m": 12,
+      "city": "Moshi",
+      "x": 1.8,
+      "y": 2.187,
+      "src": "https://www.coffee.go.tz/news/taste-of-harvest-tanzania-fine-coffee-competition-2024-2025"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Espresso-based drink in a formal café",
+      "p": "3,000–7,000 TZS",
+      "y": 2026,
+      "city": "Arusha / Dar es Salaam",
+      "src": "https://eathealthy365.com/finding-local-alternatives-to-starbucks-in-tanzania/"
+    },
+    {
+      "n": "Street kijiwe small cup black or ginger coffee",
+      "p": "500 TZS",
+      "y": 2026,
+      "city": "Dar es Salaam / Arusha",
+      "src": "https://eathealthy365.com/finding-local-alternatives-to-starbucks-in-tanzania/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Harakati za Enzi",
+      "city": "Dar es Salaam",
+      "d": "Single-origin Arabica 250g: Mirumbani (Kigoma), Nguvu (Kilimanjaro), Tunu (Karatu), Amka (Southern Highlands).",
+      "web": "https://www.harakatizaenzi.com/",
+      "src": "https://www.harakatizaenzi.com/"
+    },
+    {
+      "n": "SsoH Coffee",
+      "city": "Moshi",
+      "d": "Kilimanjaro AA and AA Dark, Ngila AA microlot, and drip bags.",
+      "web": "https://ssohcoffee.com/",
+      "src": "https://ssohcoffee.com/ssoh-beans/"
+    },
+    {
+      "n": "Utengule Coffee Roastery",
+      "city": "Dar es Salaam",
+      "d": "Rift Valley 100% Arabica, Zanzibar 75/25 blend, Tanzania Café, Africa's Wildest peaberry, Kifaru Robusta.",
+      "web": "https://www.utengule.com/",
+      "src": "https://www.utengule.com/roastery"
+    }
+  ],
+  "history": [
+    {
+      "n": "Arabica first grown at Kilema",
+      "y": "1880s",
+      "s": 1880,
+      "d": "Arabica was introduced by missionaries and first grown successfully on the slopes of Mount Kilimanjaro at the end of the 1880s.",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694047-Tanzania%20Coffee%20Board%20Annual%20Report%202022%20Version%2015.pdf"
+    },
+    {
+      "n": "Arabica introduction near Kilimanjaro",
+      "y": "1893",
+      "s": 1893,
+      "d": "Spiritan missionaries spread arabica on Mount Kilimanjaro’s slopes.",
+      "src": "https://royalcoffee.com/blogs/blog/vast-varied-tanzania-and-coffee-at-a-crossroads"
+    },
+    {
+      "n": "First African coffee cooperative",
+      "y": "1925",
+      "s": 1925,
+      "d": "Kilimanjaro farmers formed the first coffee cooperative in Africa, later the Kilimanjaro Native Coffee Board.",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694047-Tanzania%20Coffee%20Board%20Annual%20Report%202022%20Version%2015.pdf"
+    },
+    {
+      "n": "First farmer cooperative",
+      "y": "1925",
+      "s": 1925,
+      "d": "First Tanzanian coffee farmer cooperative was established.",
+      "src": "https://royalcoffee.com/blogs/blog/vast-varied-tanzania-and-coffee-at-a-crossroads"
+    },
+    {
+      "n": "German coffee protection laws",
+      "y": "1925",
+      "s": 1925,
+      "d": "German colonial government enacted laws to protect small farmers from unscrupulous traders.",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694047-Tanzania%20Coffee%20Board%20Annual%20Report%202022%20Version%2015.pdf"
+    },
+    {
+      "n": "Kilimanjaro Native Co-operative Union",
+      "y": "1933",
+      "s": 1933,
+      "d": "KNCU was registered, becoming a landmark early African coffee cooperative.",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694047-Tanzania%20Coffee%20Board%20Annual%20Report%202022%20Version%2015.pdf"
+    },
+    {
+      "n": "Estate nationalisation",
+      "y": "1973",
+      "s": 1973,
+      "d": "The government nationalised former large coffee estates.",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694047-Tanzania%20Coffee%20Board%20Annual%20Report%202022%20Version%2015.pdf"
+    },
+    {
+      "n": "Single-channel marketing",
+      "y": "1977",
+      "s": 1977,
+      "d": "Tanzania Coffee Authority became the sole buyer and seller for several years.",
+      "src": "https://royalcoffee.com/blogs/blog/vast-varied-tanzania-and-coffee-at-a-crossroads"
+    },
+    {
+      "n": "TaCRI and TCB formed",
+      "y": "2001",
+      "s": 2001,
+      "d": "TaCRI and TCB were created as the research and regulatory institutions.",
+      "src": "https://royalcoffee.com/blogs/blog/vast-varied-tanzania-and-coffee-at-a-crossroads"
+    },
+    {
+      "n": "Coffee reform placing crop in priority strategic list",
+      "y": "2018",
+      "s": 2018,
+      "d": "Government reforms confined smallholder coffee buying to cooperatives and AMCOS to protect farmers.",
+      "src": "https://www.coffee.go.tz/uploads/documents/sw-1720694047-Tanzania%20Coffee%20Board%20Annual%20Report%202022%20Version%2015.pdf"
+    }
+  ],
+  "ritual": {"k": "dallah", "recipe": "recipe:tz-abefbd6f"}
+}

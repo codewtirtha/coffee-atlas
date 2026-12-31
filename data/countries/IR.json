@@ -1,0 +1,565 @@
+{
+  "iso": "IR",
+  "name": "Iran",
+  "region": "Asia",
+  "sub": "Southern Asia",
+  "grows": "no",
+  "culture": "Coffee reached Iran via Ottoman and Arab networks in the 16th century, first appearing in Safavid Qazvin and Isfahan. Qahveh-khaneh became social centers for poetry, storytelling, music and public conversation before tea largely replaced coffee in the late 19th century. Today Iran is mainly a tea-drinking country, but old coffeehouses and modern specialty roasters preserve the older ceremonial and urban coffee culture.",
+  "cultureSrc": "https://www.iranicaonline.org/articles/coffeehouse-qahva-kana/",
+  "growing": "Iran records 0 thousand 60 kg bags of green coffee production in 2024; only small experimental plantings, notably around Chabahar, have been reported.",
+  "growingSrc": "https://www.indexmundi.com/agriculture/?commodity=green-coffee&country=ir&graph=production",
+  "capital": "Tehran",
+  "lang": "fa-IR",
+  "top": 2917,
+  "recipes": [
+    {
+      "id": "recipe:ir-6cdd900b",
+      "n": "Ceremonial Yazdi coffee",
+      "ing": "2-3 tbsp ground Arabica, 1/2 tsp cinnamon powder, 1/4 tsp ground cardamom, 1-2 tbsp rose water, optional sugar or rock candy, 1 cup water",
+      "how": "Boil water in a copper pot or dolche, add coffee and simmer for hours with charcoal pieces, strain, then sweeten and finish with rose water and cardamom.",
+      "src": "https://luyacoffee.com/yazdi-coffee/"
+    },
+    {
+      "id": "recipe:ir-2ccfdba2",
+      "n": "Khuzestan Arabic coffee",
+      "ing": "Coffee beans, water; sometimes spices such as clove are added before serving.",
+      "how": "Roast beans over charcoal, crush in a mortar, brew in a dalleh pot, and pour into small handleless cups.",
+      "src": "https://surfiran.com/mag/arabic-coffee-in-khuzestan/"
+    },
+    {
+      "id": "recipe:ir-acb8a38b",
+      "n": "Noushabad coffee",
+      "ing": "Coffee powder, sugar, water; rose water, cardamom and cinnamon aroma.",
+      "how": "Simmer in a copper vessel for hours, then allow it to steep until thick and sweet.",
+      "src": "https://journal.asi.org.ir/article_245981.html"
+    },
+    {
+      "id": "recipe:ir-db50d7a0",
+      "n": "Qahveh Yazdi / Persian Coffee",
+      "ing": "3 heaped tsp dark-roasted fine coffee, 3 cups cold water, 2-3 tsp rock candy or raw sugar, 1 tsp rose water, 3 crushed cardamom pods",
+      "how": "Combine water, coffee and sugar; bring to boil, reduce to lowest heat, add cardamom and simmer 1-2 hours; add rose water 5 minutes before serving in small cups.",
+      "src": "https://qhve.ir/en/recipes/persian-coffee/"
+    },
+    {
+      "id": "recipe:ir-234f5dc5",
+      "n": "Qajar-style sweet coffee",
+      "ing": "Per cup: 1 heaped spoon very fine coffee, 1-2 tsp sugar, cold water; optional pinch of cardamom",
+      "how": "Mix cold water, coffee and sugar in a cezve; heat gently without stirring, remove at first rise, repeat to build foam, then let grounds settle before serving.",
+      "src": "https://ghahvekhane.com/%D9%82%D9%87%D9%88%D9%87-%D9%82%D8%AC%D8%B1%DB%8C"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cezve / ibrik",
+      "use": "Small copper or metal pot used to boil fine-ground coffee with water and sugar.",
+      "src": "https://ghahvekhane.com/%D9%82%D9%87%D9%88%D9%87-%D9%82%D8%AC%D8%B1%DB%8C",
+      "m": "cezve"
+    },
+    {
+      "n": "Dolche",
+      "use": "Traditional Yazd coffee pot or vessel used for long simmering in ceremonial settings.",
+      "src": "https://luyacoffee.com/yazdi-coffee/",
+      "m": "olla",
+      "l": "copperpot"
+    },
+    {
+      "n": "Small ceramic or glass cups",
+      "use": "Serve small portions of thick, sweet traditional coffee.",
+      "src": "https://luyacoffee.com/yazdi-coffee/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    },
+    {
+      "n": "French press, Chemex, AeroPress, V60 and Clever",
+      "use": "Modern pour-over and immersion brewing tools offered at specialty cafés.",
+      "src": "https://robertocafe.ir/menu/",
+      "std": "AeroPress",
+      "m": "aeropress"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ir-sam_cafe_fereshteh-tehran",
+      "n": "Sam Café Fereshteh",
+      "city": "Tehran",
+      "kind": "Specialty roaster-café",
+      "t": "roastery",
+      "why": "Popular Tehran roaster-café selling beans and brewing kit alongside drinks.",
+      "order": "Iced americano, matcha, or freshly roasted single-origin beans",
+      "addr": "Sam Center, 106 Fereshteh St, first floor",
+      "x": -1.111,
+      "y": 1.466,
+      "lat": 35.7908,
+      "lon": 51.41978,
+      "prec": "venue",
+      "hours": "8:00-23:00",
+      "web": "https://samcoffeeroasters.com",
+      "rail": "Gheytariyeh (1410 m)",
+      "bus": "پایانه شهید افشار (110 m)",
+      "said": "Visitors praise skilled baristas, lively open kitchen, and prompt service, while noting higher prices.",
+      "saidSrc": "https://hamintour.com/mag/iran-travel/the-best-cafes-in-tehran-you-must-experience-locations/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.790804%2C51.419781",
+      "src": "https://hamintour.com/mag/iran-travel/the-best-cafes-in-tehran-you-must-experience-locations/"
+    },
+    {
+      "id": "venue:ir-hajj_ali_darvish_coffeehouse-tehran",
+      "n": "Hajj Ali Darvish Coffeehouse",
+      "city": "Tehran",
+      "kind": "Historic coffeehouse",
+      "t": "heritage",
+      "why": "Claimed as the world's smallest coffeehouse, surviving as a family-run heritage micro-space.",
+      "order": "Dem coffee, cherry tea, or the special 'kindness tea'",
+      "addr": "15 Khordad St, Bazzar-e Bozorg, after Imam Mosque entrance, No. 78",
+      "x": -1.113,
+      "y": 1.413,
+      "lat": 35.6793,
+      "lon": 51.41913,
+      "prec": "address",
+      "hours": "8:00-18:00, closed Friday and mourning days",
+      "reach": "Take metro to 15 Khordad, walk about 10 minutes through Grand Bazaar to the druggists' lane.",
+      "rail": "Panzdah-e Khordad (200 m)",
+      "bus": "بازار (240 m)",
+      "said": "The tiny national-heritage spot is praised for its warmth, stories, and intimate bazaar setting.",
+      "saidSrc": "https://www.triptoday.ir/the-smallest-coffee-house-in-the-world/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.679295%2C51.419128",
+      "src": "https://www.triptoday.ir/the-smallest-coffee-house-in-the-world/"
+    },
+    {
+      "id": "venue:ir-azadegan_tea_house-isfahan",
+      "n": "Azadegan Tea House",
+      "city": "Isfahan",
+      "kind": "Safavid-era tea and coffee house",
+      "t": "cafe",
+      "why": "Old Safavid-era gathering space preserving recitation and antique coffeehouse atmosphere.",
+      "order": "Coffee, Isfahan doogh, or goosfili sweets",
+      "addr": "Bazare Loafha, Kooche Chah Haj Mirza, Naghsh-e Jahan area",
+      "x": -1.051,
+      "y": -0.005,
+      "lat": 32.65975,
+      "lon": 51.67835,
+      "prec": "venue",
+      "hours": "7:00-23:00 daily",
+      "rail": "Imam Hossein Metro Station (860 m)",
+      "bus": "سپه (410 m)",
+      "said": "The guide highlights its antiques and historic role for ta'zieh, nakali and Shahnameh recitation.",
+      "saidSrc": "https://blog.snappfood.ir/best-collection-cafes-in-isfahan/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.659747%2C51.678351",
+      "src": "https://blog.snappfood.ir/best-collection-cafes-in-isfahan/"
+    },
+    {
+      "id": "venue:ir-cafe_museum-isfahan",
+      "n": "Cafe Museum",
+      "city": "Isfahan",
+      "kind": "Historic museum-style café",
+      "t": "museum",
+      "why": "Museum-style interior filled with antiques near Isfahan's main square.",
+      "order": "Coffee, mixed herbal drink, or a large cake",
+      "addr": "Seray Espadana, Naghsh-e Jahan Square area",
+      "x": -1.051,
+      "y": -0.006,
+      "lat": 32.65809,
+      "lon": 51.6787,
+      "prec": "venue",
+      "hours": "9:00-22:00 daily",
+      "web": "https://www.instagram.com/cafe_museum1396/",
+      "rail": "Imam Hossein Metro Station (870 m)",
+      "bus": "سپه (450 m)",
+      "said": "A visitor called it a cool, cozy refuge near Naqsh-e Jahan with good coffee and desserts.",
+      "saidSrc": "https://search.bertina.ir/place/mouze-k",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.658087%2C51.678703",
+      "src": "https://search.bertina.ir/place/mouze-k"
+    },
+    {
+      "id": "venue:ir-cafe_naderi-tehran",
+      "n": "Cafe Naderi",
+      "city": "Tehran",
+      "kind": "Historic café",
+      "t": "heritage",
+      "why": "One of Tehran's oldest cafés, long associated with writers and nostalgic city culture.",
+      "order": "Turkish coffee, cake, or chateaubriand",
+      "addr": "524 Jomhouri St, between Si-e-Tir and Istanbul Crossroad",
+      "x": -1.114,
+      "y": 1.421,
+      "lat": 35.69472,
+      "lon": 51.41682,
+      "prec": "venue",
+      "hours": "10:00-19:00",
+      "web": "https://www.instagram.com/nadericafe",
+      "reach": "Nearest metro is Ferdowsi Square, then a short walk.",
+      "rail": "Sa'di (710 m)",
+      "bus": "سفارت (140 m)",
+      "said": "A visitor said the nostalgic room, courtyard, coffee and cakes stood out despite mixed service.",
+      "saidSrc": "https://search.bertina.ir/place/nadri-b",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.694716%2C51.416818",
+      "src": "https://search.bertina.ir/place/nadri-b"
+    },
+    {
+      "id": "venue:ir-roberto_cafe-tehran",
+      "n": "Roberto Café",
+      "city": "Tehran",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Known for its own roastery and broad specialty brewing menu.",
+      "order": "Espresso, salted caramel French toast, or single-origin filter coffee",
+      "addr": "No. 4, Boustan 2 St, Pasdaran",
+      "x": -1.097,
+      "y": 1.452,
+      "lat": 35.76286,
+      "lon": 51.45757,
+      "prec": "venue",
+      "hours": "9:00-22:30",
+      "web": "https://robertocafe.ir",
+      "reach": "Enter Boustan 2 from Paydarfard street.",
+      "rail": "Shahid Zeyn-e-ddin (790 m)",
+      "bus": "Ahangaran (200 m)",
+      "said": "Reviewers praise its lively atmosphere, coffee and standout pastries, though it can be crowded.",
+      "saidSrc": "https://wanderlog.com/place/details/1337992/roberto-cafe",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.762862%2C51.457571",
+      "src": "https://wanderlog.com/place/details/1337992/roberto-cafe"
+    },
+    {
+      "id": "venue:ir-samarqand_cafe-kashan",
+      "n": "Samarqand Café",
+      "city": "Kashan",
+      "kind": "Bazaar café",
+      "t": "cafe",
+      "why": "Coffee spot tucked into a historic timcheh above a Safavid-era bazaar lane.",
+      "order": "Coffee or tea with the view of the bazaar below",
+      "addr": "Kashan Bazaar, Zirra khane / Timche-ye Sabavag, second floor",
+      "x": -1.126,
+      "y": 0.62,
+      "lat": 33.98765,
+      "lon": 51.44289,
+      "prec": "city",
+      "hours": "10:00-14:00 and 17:00-22:00",
+      "reach": "Inside the old covered Kashan bazaar, on the upper level of Timche-ye Sabavag.",
+      "said": "A visitor said the upper caravanserai view over Kashan bazaar felt like a unique time-trip.",
+      "saidSrc": "https://azno.space/space/26853",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Samarqand%20Caf%C3%A9%2C%20Kashan%20Bazaar%2C%20Zirra%20khane%20/%20Timche-ye%20Sabavag%2C%20second%20floor%2C%20Iran",
+      "src": "https://azno.space/space/26853"
+    },
+    {
+      "id": "venue:ir-ax_cafe-shiraz",
+      "n": "Ax Cafe",
+      "city": "Shiraz",
+      "kind": "Neighborhood café",
+      "t": "cafe",
+      "why": "Small highly rated Shiraz café noted for calm atmosphere and quality drinks.",
+      "order": "Specialty coffee or a quiet breakfast drink",
+      "addr": "Koocheh 17, Darband area",
+      "x": -0.727,
+      "y": -1.432,
+      "lat": 29.63211,
+      "lon": 52.55742,
+      "prec": "venue",
+      "hours": "7:00-22:30 daily",
+      "bus": "Abul Kalam Square (180 m)",
+      "said": "Reviewers describe it as cozy, quiet and memorable, with friendly staff and good coffee.",
+      "saidSrc": "https://wanderlog.com/place/details/1277607/ax-cafe",
+      "caution": "Listed in Shiraz but the address names an area of Tehran",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=29.632112%2C52.557422",
+      "src": "https://wanderlog.com/place/details/1277607/ax-cafe"
+    },
+    {
+      "id": "venue:ir-houger_cafe-isfahan",
+      "n": "Houger Cafe",
+      "city": "Isfahan",
+      "kind": "Historic Qajar mansion café",
+      "t": "heritage",
+      "why": "Café set inside a Qajar-era Dehdashti mansion with traditional courtyard atmosphere.",
+      "order": "Coffee, tea, or a small Persian lunch tray",
+      "addr": "Dead end Dehdashti, near Naghsh-e Jahan Square",
+      "x": -1.055,
+      "y": -0.004,
+      "lat": 32.66082,
+      "lon": 51.66824,
+      "prec": "venue",
+      "hours": "11:00-23:00 daily",
+      "web": "https://instagram.com/hougercafe",
+      "reach": "Near Darvazeh Dolat / Imam Hussein Square area.",
+      "rail": "Imam Hossein Metro Station (320 m)",
+      "bus": "طیب (230 m)",
+      "said": "Visitors value the old mansion, pond and antique mood, though some find prices high.",
+      "saidSrc": "https://wanderlog.com/place/details/1178915/houger-cafe",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.660822%2C51.668237",
+      "src": "https://wanderlog.com/place/details/1178915/houger-cafe"
+    },
+    {
+      "id": "venue:ir-yazd_art_house_cafe-yazd",
+      "n": "Yazd Art House Cafe",
+      "city": "Yazd",
+      "kind": "Rooftop art-house café",
+      "t": "cafe",
+      "why": "Traditional Yazd house with a famous rooftop view over the old city and windcatchers.",
+      "order": "Coffee, delnoosh juice, or traditional Yazdi dishes at sunset",
+      "addr": "Next to Chehel Mehrab mosque, Fahadan old city",
+      "x": 0.011,
+      "y": -0.372,
+      "lat": 31.90473,
+      "lon": 54.36899,
+      "prec": "venue",
+      "hours": "9:00-23:00; Friday 10:00-14:00 and 16:30-23:00",
+      "web": "https://instagram.com/yazd.arthouse?igshid=dwnxin5ve7dd",
+      "said": "A reviewer praised the rooftop view over Fahadan and called it a must-visit Yazd café.",
+      "saidSrc": "https://wanderlog.com/fa/place/details/287597/%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D9%86%D8%B1-%DB%8C%D8%B2%D8%AF",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.90473%2C54.368989",
+      "src": "https://wanderlog.com/fa/place/details/287597/%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D9%86%D8%B1-%DB%8C%D8%B2%D8%AF"
+    }
+  ],
+  "towns": [
+    ["Tehran", -1.112, 1.42, 7153309],
+    ["Isfahan", -1.052, -0.008, 1547164],
+    ["Shiraz", -0.738, -1.442, 1249942],
+    ["Hamadān", -2.242, 1.048, 528256],
+    ["Yazd", 0.011, -0.376, 477905],
+    ["Kashan", -1.132, 0.618, 304487]
+  ],
+  "customs": [
+    {
+      "n": "Cup meanings",
+      "d": "A second cup can mean enjoyment, while a third cup can indicate sworn brotherhood between host and guest.",
+      "src": "https://surfiran.com/mag/arabic-coffee-in-khuzestan/"
+    },
+    {
+      "n": "Cup-shake signal",
+      "d": "Shaking the cup left and right tells the saqhi that the guest has finished; putting it down can signal a request.",
+      "src": "https://surfiran.com/mag/arabic-coffee-in-khuzestan/"
+    },
+    {
+      "n": "Fal-e qahveh",
+      "d": "Coffee fortune-telling from inverted cup grounds is common; participating shows cultural respect even if not believed.",
+      "src": "https://nuenki.app/info/persian_coffee_culture"
+    },
+    {
+      "n": "Khuzestan cup holding",
+      "d": "In Khuzestan, guests hold the cup in the right hand and drink without setting it down; refills continue until they signal refusal.",
+      "src": "https://surfiran.com/mag/arabic-coffee-in-khuzestan/"
+    },
+    {
+      "n": "Ta’arof refusal",
+      "d": "Guests politely decline the first offer and accept on the second or third offer, showing appreciation of hospitality.",
+      "src": "https://nuenki.app/info/persian_coffee_culture"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bedune shekar",
+      "d": "Without sugar, please.",
+      "use": "Request an unsweetened drink.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Che pishnahādi dārid?",
+      "d": "What do you recommend?",
+      "use": "Ask a barista for a suggestion.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Fenjan",
+      "d": "A cup.",
+      "use": "Specify one cup or ask the price of a cup.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Ghahve",
+      "d": "Coffee; the standard word for coffee.",
+      "use": "Basic order in cafés and homes.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Ghahve ba shir",
+      "d": "Coffee with milk, please.",
+      "use": "Order a milky coffee.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Ghahve-ye talkh",
+      "d": "I want a black coffee.",
+      "use": "Order strong, unsweetened coffee.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Kam shirin",
+      "d": "Less sweet.",
+      "use": "Ask for reduced sugar in sweet Persian coffee.",
+      "src": "https://nuenki.app/info/persian_coffee_culture"
+    },
+    {
+      "n": "Menoo",
+      "d": "Menu.",
+      "use": "Ask to see the café menu.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    },
+    {
+      "n": "Qahveh-ye torki",
+      "d": "Turkish-style coffee.",
+      "use": "Order the common traditional preparation.",
+      "src": "https://nuenki.app/info/persian_coffee_culture"
+    },
+    {
+      "n": "Yek ghahve, lotfan",
+      "d": "One coffee, please.",
+      "use": "Simple, polite café order.",
+      "src": "https://getbookonline.com/persian-conversation-at-a-coffee-shop/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "2nd Iran Coffee & Café Festival",
+      "d": "Specialty coffee festival with Roaster Village, barista competitions, workshops and local/international brands.",
+      "when": "December 2025",
+      "m": 12,
+      "city": "Tehran",
+      "x": -1.112,
+      "y": 1.42,
+      "src": "https://irancoffeeexpo.com/the-most-prestigious-roaster-village-in-iran-at-the-2nd-iran-coffee-cafe-festival/"
+    },
+    {
+      "n": "Iran International Coffee Festival",
+      "d": "International coffee festival at Shahr-e Afghat, presenting roasters, tea sommeliers and barista competitions.",
+      "when": "September 2023",
+      "m": 9,
+      "city": "Tehran",
+      "x": -1.112,
+      "y": 1.42,
+      "src": "https://irancoffeefestival.com/"
+    },
+    {
+      "n": "Iran Mall Coffee Exhibition",
+      "d": "Iran Mall coffee exhibition with Roaster Village, cupping, latte-art competition and brewing challenges.",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Tehran",
+      "x": -1.112,
+      "y": 1.42,
+      "src": "https://mikoucoffee.com/namayeshgah-ghahve-iranmall-1404/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Espresso at Lamiz Coffee",
+      "p": "about 1.5 million rials",
+      "y": 2026,
+      "city": "Tehran",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Espresso at Roostar Café",
+      "p": "around 2.6 million rials",
+      "y": 2026,
+      "city": "Tehran",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Espresso at Sam Café",
+      "p": "close to 3 million rials",
+      "y": 2026,
+      "city": "Tehran",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Mikou 80% robusta eco-blend",
+      "p": "341,000 tomans",
+      "y": 2025,
+      "city": "Tehran",
+      "src": "https://mikoucoffee.com/namayeshgah-ghahve-iranmall-1404/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Bonmano",
+      "city": "Tehran",
+      "d": "Affordable packaged coffee; buy self-brew disposable sachets.",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Lamiz Coffee",
+      "city": "Tehran",
+      "d": "Mid-market roastery-café chain; buy packaged beans for home brewing.",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Mikou Coffee",
+      "city": "Tehran",
+      "d": "Retail coffee brand; buy 100% Arabica special blend or eco blends.",
+      "web": "https://www.mikoucoffee.com",
+      "src": "https://mikoucoffee.com/namayeshgah-ghahve-iranmall-1404/"
+    },
+    {
+      "n": "Mon Coffee Institute",
+      "city": "Hamedan",
+      "d": "Specialty roaster and education centre; buy roasted coffee and learn brewing.",
+      "web": "https://moncoffee.ir/",
+      "src": "https://perfectdailygrind.com/2025/04/exploring-iran-emerging-specialty-coffee-market/"
+    },
+    {
+      "n": "Raees Coffee",
+      "city": "Tehran",
+      "d": "Multibranch café brand; buy packaged coffee.",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Sam Café",
+      "city": "Tehran",
+      "d": "Specialty roastery-café; buy freshly roasted beans and café-style espresso.",
+      "web": "https://www.instagram.com/samcoffeeroasters/",
+      "src": "https://tehranbureau.com/qahveh-society/"
+    },
+    {
+      "n": "Talent Coffee Roastery",
+      "city": "Isfahan",
+      "d": "Specialty roastery; buy single-origin or specialty roasted beans.",
+      "web": "https://talentcoffee.ir/",
+      "src": "https://perfectdailygrind.com/2025/04/exploring-iran-emerging-specialty-coffee-market/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Persian references",
+      "y": "1537",
+      "s": 1537,
+      "d": "Earliest known Persian reference to coffee is by ’Emād-al-Dīn Maḥmūd Shīrāzī, focused on its medicinal properties.",
+      "src": "https://www.iranicaonline.org/articles/coffee-ar/"
+    },
+    {
+      "n": "Safavid court service",
+      "y": "1651",
+      "s": 1651,
+      "d": "Dutch ambassador Joan Cunaeus was served coffee at Safavid court, showing its ceremonial role.",
+      "src": "https://www.iranicaonline.org/articles/coffee-ar/"
+    },
+    {
+      "n": "Tea overtakes coffee",
+      "y": "1866",
+      "s": 1866,
+      "d": "Dutch traveler reported tea had become more popular than coffee, marking coffee’s decline in everyday use.",
+      "src": "https://www.iranicaonline.org/articles/coffee-ar/"
+    },
+    {
+      "n": "Gilan tea cultivation",
+      "y": "1902",
+      "s": 1902,
+      "d": "Tea cultivation began in Gilan, a decisive factor in coffee’s long-term displacement by tea.",
+      "src": "https://www.iranicaonline.org/articles/coffee-ar/"
+    },
+    {
+      "n": "Consumption surge",
+      "y": "2010",
+      "s": 2010,
+      "d": "Domestic coffee consumption per capita rose sharply, showing modern coffee’s rapid growth.",
+      "src": "https://perfectdailygrind.com/2025/04/exploring-iran-emerging-specialty-coffee-market/"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:ir-db50d7a0"}
+}

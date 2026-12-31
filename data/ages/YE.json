@@ -1,0 +1,682 @@
+{
+  "ages": {
+    "0": {
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "sarong",
+        "d": "#2f4568",
+        "n": "L",
+        "h": "turban",
+        "e": "#efe4c9",
+        "r": "long",
+        "b": 2,
+        "f": "sandal",
+        "x": [["frock", "#dccbaa"]]
+      },
+      "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#a9a8a2", "r": "flat", "o": "shutter", "z": "m"},
+      "l": {"k": "camel", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "m": [
+          "Fūṭa",
+          "Dark-blue wrapped loincloth, thick sheepskin coat with wool inward, cloth turban, long hair, shaved upper lip and small pointed chin beard; leather sandals.",
+          "B",
+          [66]
+        ],
+        "h": [
+          "Bayt",
+          "Tall, several-storey mountain house of local stone, flat roof, wooden-shuttered windows in deep openings, grey stone with pale lime trim.",
+          "C",
+          [29]
+        ],
+        "l": ["Camel", "Brown dromedary with pack saddle and paired coffee sacks.", "B", [57]],
+        "b": ["Jalba", "Small wooden sailing vessel.", "B", [57]]
+      }
+    },
+    "1700": {
+      "w": {"g": "gown", "c": "#36487a", "n": "L", "h": "veil", "e": "#f6f0e1", "f": "sandal"},
+      "h": {"n": 6, "p": "block", "w": "lava", "c": "#cf9a4e", "r": "flat", "o": "arch", "d": "#f3ead6", "z": "m"},
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "b": {"k": "row", "c": "#a5382b"},
+      "say": {
+        "w": [
+          "Ghamis",
+          "Loose indigo-dyed robe with wide sleeves; a printed sitarah covers head and body, with a red-and-white patterned maghmuq veil, hair covered, leather slippers and small silver ornaments.",
+          "B",
+          [71, 72]
+        ],
+        "h": [
+          "Bayt",
+          "Square-plan tower house, commonly five to eight storeys; basalt, tuffa and limestone below, ochre fired brick above, flat roof, arched alabaster windows and white gypsum trim.",
+          "B",
+          [69, 70]
+        ],
+        "s": [
+          "Suq stall",
+          "Single-storey market frontage on a raised stone or brick plinth, with an open front, counter and fretted wooden cupboard; flat-roofed, plain and small.",
+          "B",
+          [67, 68]
+        ],
+        "l": ["Camel", "Tawny dromedary carrying two bound coffee bales as a pack load.", "B", [73, 57]],
+        "b": ["Red Sea", "Small wooden lighter boats ferrying cargo between shore and larger anchored ships.", "B", [73, 57]]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#36487a", "p": "embr", "n": "L", "h": "kerchief", "e": "#cbbfd0", "f": "sandal"},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "l": "baggy", "d": "#b7c6b0", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "donkey", "c": "#857465", "l": "basket"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Ghamis",
+          "Long, loose dark indigo dress over loose trousers, often with coloured embroidery; hair under a wrapped headcloth, with a black sharshaf covering head and face outdoors; flat leather sandals, little visible jewellery.",
+          "B",
+          [74, 71]
+        ],
+        "m": [
+          "Saub",
+          "Loose, nearly ankle-length white cotton robe, sometimes brown or grey, over a kamis shirt and sirwal; smata folded and wrapped over short hair, moustache and beard; leather sandals, jambiya at the waist.",
+          "B",
+          [75]
+        ],
+        "h": [
+          "Bayt",
+          "Modest one- or two-storey home, usually reed and mud; plain earth-coloured walls, small openings, and a simple conical thatched roof; stone-and-whitewashed-brick houses were the more substantial exception.",
+          "B",
+          [50, 28]
+        ],
+        "s": [
+          "Miqhaya",
+          "Low, open-fronted shelter on poles, simple roof, one or two small proprietor’s cabins, charpoy beds; plain earth and timber tones, without a glazed shopfront.",
+          "B",
+          [57, 50]
+        ],
+        "l": ["Donkey", "Grey-brown pack animal with open panniers for loads on mountain tracks.", "B", [76, 77]],
+        "b": ["Dhow", "Wooden sailing cargo boat.", "B", [76, 77]]
+      }
+    },
+    "2000": {
+      "w": {"g": "gown", "c": "#2f2b30", "n": "L", "h": "straw", "e": "#dcbd7c", "x": [["cloak", "#2f2b30"]]},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "M", "l": "trouser", "d": "#bccbca", "f": "sandal"},
+      "h": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "flat", "o": "sash", "z": "s"},
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "t": ["pot", "c", "#5f7f5c"],
+      "say": {
+        "w": [
+          "Abaya",
+          "Loose black outer cloak over work clothes; dark head covering, with a broad straw sun hat while picking coffee; full-length silhouette.",
+          "A",
+          [79, 80]
+        ],
+        "m": [
+          "Thawb",
+          "White cotton or synthetic robe, slightly above the feet; a thin rectangular shumata or shaʿl wrapped on the head or shoulders, shirt and trousers beneath, jambiya at the waist, factory-made sandals.",
+          "B",
+          [75]
+        ],
+        "h": [
+          "Bayt",
+          "A small brick house on a mountain slope, its flat roof used to sun-dry harvested coffee; compact rural scale.",
+          "A",
+          [78]
+        ],
+        "l": [
+          "Small closed truck",
+          "Rented for carrying coffee from rural villages to towns over road routes.",
+          "A",
+          [81, 82]
+        ],
+        "b": ["Cargo ship", "Seagoing cargo vessel serving Yemen’s ports.", "A", [81, 82]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "square",
+      "b": {"n": 1, "p": "rect", "f": 1, "w": "mudbrick", "c": "#eddfc0", "r": "flat", "o": "tiny", "z": "s"},
+      "who": [{"g": "drink", "h": "cup"}, {"g": "shake", "h": "pot"}],
+      "th": ["seeds", "kettle", "cups"],
+      "sky": "night",
+      "snd": ["paper", "steps", "voices", "cups"],
+      "nm": "Tomb of al-Shadhili, Mokha",
+      "at": [13.318, 43.25],
+      "say": {
+        "p": [
+          "Tomb of al-Shadhili, Mokha",
+          "Low, one-storey square shrine, rough stone and mud-brick walls under pale limewash, flat timber-and-straw roof, one dark wooden door and small openings; reed huts on either side, sandy ground of the Red Sea plain.",
+          "C",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One Sufi shaykh, al-Shadhili, leads a devotional coffee gathering at the shrine; pale wrapped headcloth, dark hair mostly covered, ankle-length woollen sahala over a long tunic, leather shoes, holding a small cup.",
+          "C",
+          [30, 31]
+        ],
+        "t": [
+          "Coffee brew",
+          "Roasted coffee seeds steeped in hot water, a dark infusion in a small red-brown clay pot, poured into shallow hand-sized clay cups.",
+          "C",
+          [30, 32]
+        ],
+        "x": [1, "1418 is al-Shadhili’s reported death date, not a secure coffee-origin date.", [28, 32]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "mud", "c": "#b98a5a", "r": "flat", "o": "tiny", "z": "s"},
+      "who": [{"g": "drink", "h": "cup"}, {"g": "point", "r": "sufi"}],
+      "pw": {"g": "gown", "c": "#dbb79c", "n": "L", "h": "kerchief", "e": "#dbb79c"},
+      "pm": {"g": "gown", "c": "#5f6672", "n": "L", "h": "turban", "e": "#efe4c9"},
+      "th": ["seeds", "kettle", "cups"],
+      "sky": "night",
+      "snd": ["cups", "fire", "paper"],
+      "nm": "Aden Sufi prayer room, Aden",
+      "at": [12.777, 45.033],
+      "say": {
+        "p": [
+          "Aden Sufi prayer room, Aden",
+          "Low one-storey coastal prayer building of stone and mud brick, pale limewashed walls, flat timber roof, one wooden door and small openings; volcanic ridge behind, bare stony ground between room and harbor.",
+          "C",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "Al-Dhabhani and fellow Sufis use coffee during night devotion; wrapped headcloths, woollen sahala or plain long robes, long tunics, dark hair mostly covered, leather shoes; the jurist holds a small cup, others sit for prayer.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Coffee brew",
+          "Roasted coffee seeds steeped in hot water, dark-brown liquid in a small red-brown clay pot, poured into shallow hand-sized clay cups.",
+          "C",
+          [30, 35]
+        ]
+      }
+    },
+    "2": {
+      "in": "chapel",
+      "b": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "tiny", "z": "s"},
+      "who": [
+        {"g": "lift", "h": "pot", "w": 0},
+        {"g": "serve", "h": "cup", "w": 0},
+        {"g": "point", "h": "pot", "w": 0, "r": "leader"}
+      ],
+      "sex": "m",
+      "th": ["pot", "cups"],
+      "sky": "night",
+      "snd": ["steps"],
+      "nm": "Aden Sufi khanqah, Aden",
+      "at": [12.777, 45.033],
+      "say": {
+        "p": [
+          "Aden Sufi khanqah, Aden",
+          "A plain, low stone lodge with a flat roof, shaded doorway and small openings, among well-built stone houses, warehouses and neat palm-thatch huts; dark volcanic ground slopes toward the harbor.",
+          "B",
+          [36]
+        ],
+        "w": [
+          "",
+          "One jurist leads a circle of male Sufis in night remembrance. Men bind their heads; long woollen or embroidered hemp-silk garments fall over them, with boots or shoes. The leader ladles the drink; the others receive it.",
+          "B",
+          [32, 31]
+        ],
+        "t": [
+          "Qishr",
+          "Dried coffee husks infused with spices in a large, round-bellied red-clay vessel, open at the rim and knee-high beside a seated man; a small dipper rests at its mouth.",
+          "B",
+          [37, 38]
+        ],
+        "x": [1, "Aden, Yemen; the coffee account belongs earlier in the fifteenth century.", [39, 40]]
+      }
+    },
+    "3": {
+      "who": [{"g": "walk", "r": "pilgrim"}, {"g": "lift", "h": "sack", "r": "porter"}, {"g": "walk"}],
+      "th": ["camel"],
+      "l_l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "ship", "chairs", "steps"],
+      "o": "EG",
+      "at": [28.242, 33.622],
+      "say": {"x": [1, "Sinai, Egypt—not Yemen; Arnold von Harff visited in 1497.", [41, 42]]}
+    },
+    "4": {
+      "out": "farm",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#e6cfae", "r": "flat", "o": "tiny", "z": "l"},
+      "who": [{"g": "lift", "r": "mason"}, {"g": "write", "h": "pen"}],
+      "th": ["ink", "letter"],
+      "sky": "day",
+      "snd": ["pen", "chairs", "wind"],
+      "nm": "Taʿizz city wall, Taʿizz",
+      "at": [13.581, 44.008],
+      "say": {
+        "p": [
+          "Taʿizz city wall, Taʿizz",
+          "A long defensive wall with a gate opening, no roof or windows; the old city climbs the slope and Jabal Sabir rises behind it, over stony ground.",
+          "B",
+          [43, 44]
+        ],
+        "x": [1, "Mutahhar’s Taʿizz wall-work is the 1536 event. Ottoman control did not begin in 1536.", [45, 46]]
+      }
+    },
+    "5": {
+      "who": [{"g": "write", "h": "pen"}, {"g": "plant", "h": "plant"}],
+      "th": ["ink", "seedling", "letter"],
+      "sky": "day",
+      "snd": ["pen", "hoe", "birds", "river"],
+      "say": {"x": [1, "1543 is a retrospective chronicle date, not a contemporary cultivation record.", [47, 48]]}
+    },
+    "6": {
+      "out": "quay",
+      "b": {"n": 2, "p": "row", "f": 1, "w": "brick", "c": "#f7f0e0", "r": "flat", "o": "lattice", "x": ["awn"], "z": "s"},
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "serve", "w": 0, "r": "clerk"},
+        {"g": "point", "h": "pot", "w": 0, "r": "trader"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["sack", "camel", "scale", "ledger"],
+      "l_b": {"k": "row"},
+      "l_l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["ship", "chairs", "surf", "bell"],
+      "nm": "VOC hired house, Mokha",
+      "at": [13.317, 43.233],
+      "say": {
+        "p": [
+          "VOC hired house, Mokha",
+          "Narrow two-storey frontage, basalt footings, baked-brick upper walls under white lime plaster, flat roof, timber door, barred lower windows, small screened upper windows and awnings; low houses flank it; sand underfoot.",
+          "B",
+          [49, 28]
+        ],
+        "w": [
+          "",
+          "Porters carry the bales; customs clerks weigh and tally; Dutch traders inspect. Local men wear light cotton futa, loose white qamis, white headcloth over their hair, sandals and waist daggers.",
+          "C",
+          [49, 50]
+        ],
+        "t": [
+          "Coffee bales",
+          "Forty bulky, rectangular fiber-wrapped loads, roughly 100–150 kg each, paired on camels; a beam balance weighs them; two wooden Dutch sailing ships ride offshore, with masts and canvas sails, and small boats ferry the cargo in.",
+          "C",
+          [49, 51]
+        ],
+        "x": [0, "1628; al-Mukha (Mokha), Yemen.", [49, 51]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {"n": 2, "p": "row", "f": 1, "w": "brick", "c": "#f7f0e0", "r": "flat", "o": "lattice", "x": ["awn"], "z": "s"},
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "pour", "w": 0, "r": "clerk"},
+        {"g": "point", "w": 0, "r": "merchant"}
+      ],
+      "sex": "m",
+      "no": ["tins"],
+      "th": ["sack", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["steps", "cups", "ship", "chairs"],
+      "nm": "Mokha Customs House, Mokha",
+      "at": [13.317, 43.233],
+      "say": {
+        "p": [
+          "Mokha Customs House, Mokha",
+          "Narrow two-storey frontage, basalt footings, baked-brick upper walls under white lime plaster, flat roof, timber doors, barred lower windows, small screened upper windows and awnings; merchant houses flank it; sandy ground; entrance open for trade.",
+          "B",
+          [43, 28]
+        ],
+        "w": [
+          "Not a ration queue",
+          "Porters bring coffee to customs, clerks weigh it, and merchants exchange tallies. Local men wear loose light-cotton qamis, indigo futa, white wrapped headcloth, sandals and a jambiya at the waist; officials carry account books.",
+          "C",
+          [43, 28]
+        ],
+        "x": [0, "Mid-October 1635: the last Ottoman forces withdrew via Mokha.", [43, 28]]
+      }
+    },
+    "8": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "serve", "w": 0, "r": "pilgrim"}, {"g": "plant", "w": 0}],
+      "sex": "m",
+      "th": ["seeds"],
+      "sky": "dawn",
+      "wx": ["mist"],
+      "snd": ["birds", "wind", "steps"],
+      "nm": "Baba Budan Giri hermitage, Chikkamagaluru",
+      "o": "IN",
+      "at": [13.495, 75.758],
+      "say": {
+        "p": [
+          "Baba Budan Giri hermitage, Chikkamagaluru",
+          "Cave-mouth in a steep, rocky wooded slope; a dark opening cut into bare rock, no built façade, doors or windows; uneven earth before it, scrub and trees on both sides.",
+          "B",
+          [52, 53]
+        ],
+        "w": [
+          "",
+          "One male pilgrim carries and plants seven seeds alone. Plain white cotton dhoti and shoulder cloth, wrapped cotton headcloth; dark hair mostly covered, bare feet, seeds cupped in one hand.",
+          "C",
+          [53, 54]
+        ],
+        "x": [1, "Date conflicts: Coffee Board gives 1600; the 1670 date is also reported.", [52, 55]]
+      }
+    },
+    "9": {
+      "out": "beach",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "coral",
+        "c": "#f6eedc",
+        "r": "flat",
+        "o": "arch",
+        "x": ["orn", "twr"],
+        "z": "s"
+      },
+      "who": [{"g": "walk"}, {"g": "point", "r": "official"}],
+      "th": ["crane"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "chairs", "ship", "steps"],
+      "nm": "Mocha roadstead, al-Mukha (Yemen)",
+      "at": [13.318, 43.25],
+      "say": {
+        "p": [
+          "Mocha roadstead, al-Mukha (Yemen)",
+          "Crescent anchorage; whitewashed two-to-three-storey merchant houses with brick-and-coral walls, flat roofs, carved projecting wooden windows and arched doors; minarets rise behind; small boats and sand flank the quay.",
+          "B",
+          [56, 57]
+        ],
+        "x": [0, "Bourbon is Réunion; live coffee plants arrived at Saint-Paul in 1715.", [58, 53]]
+      }
+    },
+    "10": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "w": "mud", "c": "#a9a8a2", "r": "flat", "o": "shutter", "x": ["tab"], "z": "s"},
+      "who": [
+        {"g": "lift", "h": "sack", "w": 0, "r": "farmer"},
+        {"g": "crank", "w": 0, "r": "buyer"},
+        {"g": "rake", "h": "scoop", "w": 0}
+      ],
+      "pm": {"g": "gown", "c": "#ece1c8", "n": "L", "h": "turban", "e": "#e3cf9f", "f": "sandal"},
+      "sex": "m",
+      "th": ["quern", "sack"],
+      "sky": "day",
+      "snd": ["sack", "paper", "beans", "grinder"],
+      "nm": "Souq Bu’an, Bani Matar",
+      "sg": "Al-Hamdani",
+      "at": [15.2, 43.984],
+      "say": {
+        "p": [
+          "Souq Bu’an, Bani Matar",
+          "One low, narrow shopfront of grey local stone and mud, flat earth roof, timber door and small shuttered opening; market shops to either side, a stony lane and mountain terraces beyond.",
+          "C",
+          [59, 60]
+        ],
+        "w": [
+          "",
+          "Farmers bring dried coffee to an Al-Hamdani buyer, who receives and hand-cleans it. Men wear pale cotton thawbs over shirts and lower breeches, wrapped shal headcloths, curved jambiyas at the waist and sandals; sacks in hand.",
+          "B",
+          [59, 61]
+        ],
+        "t": [
+          "Al-Hamdani hand-quern",
+          "Two stone disks, lower fixed, upper turned by a short wooden handle; beside it, a rough tan woven sack of dried coffee, knee-high to a worker.",
+          "B",
+          [59, 61]
+        ],
+        "x": [
+          1,
+          "Company history dates the market-center start to 1918; an older profile says 1870; the place is Bani Matar, not Mocha.",
+          [59, 61]
+        ]
+      }
+    },
+    "11": {
+      "in": "cafe",
+      "b": {"n": 6, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "who": [
+        {"g": "wave", "h": "box", "w": 0},
+        {"g": "point", "h": "phone", "w": 0},
+        {"g": "lift", "h": "scroll", "w": 0, "r": "reporter"}
+      ],
+      "sex": "m",
+      "th": ["microphone", "crate", "computer", "camera"],
+      "sky": "day",
+      "snd": ["voices", "clap"],
+      "nm": "Saba (Taj Sheba) Hotel, Sana’a",
+      "at": [15.349, 44.206],
+      "say": {
+        "p": [
+          "Saba (Taj Sheba) Hotel, Sana’a",
+          "A six-storey city hotel with a broad, pale rendered front, repeated window bays and glazed entry; shops and offices nearby, paved street below; inside, a carpeted conference room with chairs and audio-visual equipment.",
+          "C",
+          [62, 63]
+        ],
+        "w": [
+          "",
+          "Over 400 cooperative representatives and exporters attend, with more than 15 media outlets. Speakers address the room; journalists film and photograph.",
+          "B",
+          [62, 64]
+        ],
+        "x": [0, "Sana’a hotel launch, 14 November 2021; first online auction held August 2022.", [64, 65]]
+      }
+    }
+  },
+  "f": [
+    [1538, 1635, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+    [1918, 1923, "flag-of-yemen-1918", "Kingdom of Yemen", 0],
+    [2000, 9999, "flag-of-yemen", "Republic of Yemen national flag", 0]
+  ],
+  "far": {
+    "EG": {
+      "n": "Egypt",
+      "r": "Africa",
+      "s": "Northern Africa",
+      "l": "ar",
+      "la": 26.186,
+      "g": "trial",
+      "f": [
+        [1517, 1650, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire flag", 0],
+        [1793, 1844, "flag-of-egypt-1793-1844", "Flag of Ottoman Egypt", 0],
+        [1798, 1801, "flag-of-france-1794-1815", "French First Republic", 0],
+        [2000, 9999, "flag-of-egypt", "Egyptian national flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {
+            "g": "gown",
+            "c": "#4b6fa0",
+            "n": "L",
+            "l": "trouser",
+            "d": "#bccbca",
+            "h": "veil",
+            "e": "#dbb79c",
+            "m": 1,
+            "f": "boot"
+          },
+          "m": {
+            "g": "gown",
+            "c": "#5f6672",
+            "n": "L",
+            "l": "baggy",
+            "d": "#f6f0e1",
+            "h": "turban",
+            "e": "#f6f0e1",
+            "b": 2,
+            "f": "sandal"
+          },
+          "h": {"n": 2, "p": "row", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+          "s": {
+            "n": 1,
+            "p": "stall",
+            "f": 1,
+            "w": "stone",
+            "c": "#dfcaa0",
+            "r": "shed",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "lattice",
+            "x": ["lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "donkey", "c": "#857465", "l": "basket"},
+          "b": {"k": "felucca"},
+          "say": {
+            "w": [
+              "Thob",
+              "Plain blue or white wide-sleeved cotton gown over loose sirwāl trousers; outdoors a large izār wrap and bukhnuq veil cover her hair, with leather khuff boots and simple green-glass rings.",
+              "B",
+              [
+                "https://rawi-publishing.com/articles/turbans_textiles?lang=en",
+                "https://lugatism.com/2024/04/28/female-attire-in-egypt-post-mamluk-16th-century"
+              ]
+            ],
+            "m": [
+              "Qamīṣ",
+              "Plain linen or cotton shirt beneath a loose thob and ankle-length sirwāl; white cloth turban over a cap, hair covered, short beard, red leather slippers open at the heel, no ornament.",
+              "B",
+              [
+                "https://rawi-publishing.com/articles/turbans_textiles?lang=en",
+                "https://ebin.pub/dress-and-dress-code-in-medieval-cairo-a-mamluk-obsession-9004684972-9789004684973.html"
+              ]
+            ],
+            "h": [
+              "Bayt",
+              "A modest two-storey brick house on a narrow lane, with a plain wooden entrance, few street-facing openings, inward windows around a small courtyard, pale limewashed walls and a flat roof.",
+              "C",
+              [
+                "https://s3.us-east-1.amazonaws.com/media.archnet.org/system/publications/contents/2632/original/DPC0101.pdf",
+                "https://books.openedition.org/iremam/3088?format=embed"
+              ]
+            ],
+            "s": [
+              "Qahwa",
+              "A reused ground-floor dukkān or market stall, one storey, opening directly onto the lane; plain masonry, a broad open front screened with dark wood lattice, few street windows, flat roof, small oil lamp, dusty beige plaster.",
+              "C",
+              [
+                "https://shs.cairn.info/article/CNRS_DESME_1997_01_0091?lang=fr",
+                "https://www.middleeasteye.net/opinion/egypt-cairo-coffehouses-real-found"
+              ]
+            ],
+            "l": [
+              "Donkey",
+              "Small gray-brown pack animal with a simple woven pannier load.",
+              "C",
+              [
+                "https://bmcr.brynmawr.edu/2007/2007.09.29",
+                "https://ims.leeds.ac.uk/wp-content/uploads/sites/29/2021/12/LMS1_2021_Murray-1.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Nile cargo boat, low wooden hull with a sail.",
+              "C",
+              [
+                "https://bmcr.brynmawr.edu/2007/2007.09.29",
+                "https://ims.leeds.ac.uk/wp-content/uploads/sites/29/2021/12/LMS1_2021_Murray-1.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "IN": {
+      "n": "India",
+      "r": "Asia",
+      "s": "Southern Asia",
+      "l": "hi",
+      "la": 22.687,
+      "g": "yes",
+      "f": [
+        [1799, 1950, "flag-of-kingdom-of-mysore", "Kingdom of Mysore flag", 0],
+        [1858, 1947, "flag-of-the-united-kingdom", "Union Flag of the United Kingdom", 0],
+        [1947, 9999, "flag-of-india", "National flag of India", 0],
+        [2000, 2026, "flag-of-india", "Indian National Flag (Tiranga)", 0]
+      ],
+      "ages": {
+        "0": {
+          "l": {"k": "ox", "c": "#b98f66", "l": "basket"},
+          "say": {
+            "l": [
+              "Pack bullock",
+              "A sturdy local ox with rope-tied panniers carrying grain or goods.",
+              "B",
+              [
+                "https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/1470/Artha_J_Social_Sci_1%282%29_2003_149-160.pdf?isAllowed=y&sequence=1",
+                "https://scholarlypublications.universiteitleiden.nl/access/item%3A2910409/view"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "ages": {
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#48464a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#6f6558"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#48464a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#41658a", "t": "#41658a"},
+      "say": {
+        "w": [
+          "Urban casualwear",
+          "Dark jeans, a light blouse or T-shirt, a short jacket and trainers; bareheaded, hair loose or tied back, small earrings.",
+          "B",
+          [43, 44]
+        ],
+        "m": [
+          "Urban casualwear",
+          "Dark jeans or trousers, a cotton T-shirt or shirt, a light jacket and trainers; bareheaded, short hair, usually clean-shaven.",
+          "B",
+          [43, 44]
+        ],
+        "h": [
+          "Батир",
+          "A modest family flat in a multi-storey block, with concrete or brick walls, pale plaster, rectangular glazed windows and a narrow projecting balcony.",
+          "B",
+          [41, 42]
+        ],
+        "s": [
+          "Flask Coffee",
+          "A white shipping-container front with a simple logo, joined to a glass “greenhouse” terrace by stained-glass doors; circular windows.",
+          "A",
+          [25, 40]
+        ],
+        "l": ["KamAZ", "A six-wheeled goods lorry with a blue cab and covered cargo bed.", "B", [45, 46]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "who": [
+        {"g": "pour", "h": "pot", "r": "keeper"},
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "serve", "h": "cup", "r": "guest"}
+      ],
+      "th": ["tray"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"]
+    },
+    "1": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "weigh", "h": "box", "r": "packer"}],
+      "th": ["bottle", "sack", "roaster", "scale", "packets"],
+      "sky": "day",
+      "snd": ["fire", "wheels", "machine", "grinder"],
+      "sg": "SIERRA Coffee",
+      "wd": "SIERRA Coffee",
+      "at": [42.875, 74.589],
+      "say": {"x": [0, "Bishkek Coffee Roasters roasting since 2011; SIERRA Manas opened May 2012.", [32, 33]]}
+    },
+    "2": {
+      "in": "office",
+      "b": {"n": 4, "p": "court", "w": "glass", "c": "#9fb6b8", "r": "flat", "o": "wide", "x": ["orn"], "z": "s"},
+      "who": [{"g": "lift", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "visitor"}],
+      "th": ["cups", "grinder2"],
+      "sky": "dusk",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Asia Mall, Bishkek",
+      "at": [42.856, 74.586],
+      "say": {
+        "p": [
+          "Asia Mall, Bishkek",
+          "Broad four-floor mall, metal-and-glass façade shaped in mountain peaks, openwork national ornament, turquoise and saffron panels, warm inner glow; glazed doors and shop windows below, open forecourt; small stage by the third-floor food court.",
+          "B",
+          [34, 35]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 4, "p": "court", "w": "glass", "c": "#9fb6b8", "r": "flat", "o": "wide", "x": ["orn"], "z": "s"},
+      "who": [{"g": "pour", "r": "barista"}, {"g": "drink", "h": "cup", "r": "visitor"}],
+      "th": ["crate", "espresso", "bottle", "grinder2"],
+      "sky": "dusk",
+      "snd": ["steam", "machine", "cups", "voices"],
+      "nm": "Asia Mall, Bishkek",
+      "at": [42.856, 74.586],
+      "say": {
+        "p": [
+          "Asia Mall, Bishkek",
+          "Broad four-floor mall, metal-and-glass façade shaped in mountain peaks, openwork national ornament, turquoise and saffron panels, warm inner glow; glazed ground-floor doors and windows, open forecourt; small stage by the third-floor food court.",
+          "B",
+          [36, 35]
+        ],
+        "t": [
+          "Latte-art counter",
+          "Chest-high black-and-steel espresso machine with group head, portafilter and steam wand; hopper grinder and cups; barista pours steamed milk into espresso.",
+          "C",
+          [36, 37]
+        ]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "who": [
+        {"g": "serve", "h": "filter", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "serve", "h": "tray", "r": "server"}
+      ],
+      "pw": {"g": "jumper", "c": "#efe4c9", "l": "trouser", "d": "#50719a", "f": "sneak"},
+      "pm": {"g": "jumper", "c": "#dbb79c", "l": "trouser", "d": "#50719a", "f": "sneak", "x": [["jacket", "#8a7560"]]},
+      "no": ["espresso"],
+      "th": ["grinder2", "tray"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Capito Café, Bishkek",
+      "sg": "Capito Café",
+      "at": [42.872, 74.592],
+      "say": {
+        "p": [
+          "Capito Café, Bishkek",
+          "Street-level storefront beneath residential floors; the 350 m² café spans two interior levels, with open bar, upper kitchen and terrace.",
+          "B",
+          [26]
+        ],
+        "w": [
+          "",
+          "Guests sit, talk or read with cups; the keeper handles the till, the barista serves. Women and men wear navy or charcoal coats or jackets over cotton shirts or knit sweaters, jeans or trousers, trainers.",
+          "B",
+          [1, 26]
+        ],
+        "t": [
+          "Espresso machine",
+          "Commercial La Spaziale, waist-high steel box with group heads, portafilters, steam wand and cup-warming top; grinder beside it. White ceramic cups and saucers, teaspoon, water glass, metal tray and coffee beans; each cup is hand-sized.",
+          "B",
+          [38, 7]
+        ],
+        "x": [
+          0,
+          "Bishkek, 2025: official count exceeds 280 coffeehouses; about 700 includes all venues serving coffee.",
+          [1, 38]
+        ]
+      }
+    }
+  },
+  "f": [
+    [2000, 2023, "flag-of-kyrgyzstan-19922023", "State flag of Kyrgyzstan, sun with curved rays", 1],
+    [2023, 2026, "flag-of-kyrgyzstan", "State flag of Kyrgyzstan, straight rays", 1],
+    [2026, 9999, "flag-of-kyrgyzstan", "State flag of Kyrgyzstan, amended tunduk design", 1]
+  ]
+}

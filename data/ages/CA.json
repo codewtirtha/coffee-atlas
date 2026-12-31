@@ -1,0 +1,334 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "dress", "c": "#d9c8a2", "n": "L", "h": "bonnet", "e": "#f6f0e1", "r": "bun", "x": [["apron", "#8d7c68"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#4b6fa0",
+        "r": "long",
+        "x": [["frock", "#7c5a44"], ["vest", "#d9c8a2"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#9a6b41",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#54403a", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["pot", "c", "#5a8fb0"],
+      "say": {
+        "w": [
+          "Short gown",
+          "Coarse homespun linen or linsey-woolsey over a linen shift, wool-linen petticoat and work apron; muted blue, brown or undyed cloth; white cap, hair pinned back, wool stockings, leather shoes, little jewellery.",
+          "B",
+          [55, 37]
+        ],
+        "m": [
+          "",
+          "Coarse linen work shirt, homespun wool waistcoat and short coat, straight trousers, wool stockings, leather shoes; subdued brown or blue cloth, plain felt hat, hair tied back, clean-shaven, no jewellery.",
+          "B",
+          [37]
+        ],
+        "h": [
+          "Log house",
+          "One storey, about 16 by 20 feet, squared timber logs with pale mortar chinking, shingle gable roof and loft; small windows, simple plank door, weathered brown wood.",
+          "B",
+          [53, 54]
+        ],
+        "s": [
+          "Toronto Coffee House",
+          "William Cooper’s two-storey wooden inn-tavern on Jarvis Street; plain timber frontage, shingled gable roof, central plank door, small sash windows and a simple wall lantern, in unpainted brown wood.",
+          "C",
+          [35, 52]
+        ],
+        "l": [
+          "Wooden farm wagon",
+          "Horse-drawn, four iron-rimmed wheels, plain dark wood, carrying sacks or barrels; rough, stump-strewn roads hindered loaded wagons.",
+          "C",
+          [56, 57]
+        ],
+        "b": ["Batteau", "Flat-bottomed, oared wooden freight boat on the Lake Ontario route.", "C", [56, 57]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "tee",
+        "c": "#4b6fa0",
+        "p": "check",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "long",
+        "f": "sneak",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#b7c6b0", "p": "check", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "l": {"k": "artic", "c": "#c8a04a", "t": "#efe9da"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "",
+          "Women's everyday wear: cotton plaid flannel shirt over a plain T-shirt, high-waisted straight medium-blue denim jeans, low white canvas sneakers; bare head, shoulder-length hair loose, small stud earrings, no other jewellery.",
+          "B",
+          [60, 61]
+        ],
+        "m": [
+          "",
+          "Men's everyday wear: short-sleeved cotton T-shirt beneath an open checked flannel shirt, straight medium-blue denim jeans, white-soled trainers; bare head, short hair, clean-shaven face, no visible jewellery.",
+          "B",
+          [62, 60]
+        ],
+        "l": [
+          "Class 8 semi",
+          "High-cab diesel tractor hauling a long box trailer on black rubber wheels, white or silver trailer with company lettering.",
+          "B",
+          [63]
+        ],
+        "b": ["", "Great Lakes freighter, long steel-hulled cargo ship with a boxy deckhouse and cranes.", "B", [63]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "h": "knit",
+        "e": "#efe4c9",
+        "f": "boot",
+        "x": [["jacket", "#433f49"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "h": "knit",
+        "e": "#dbb79c",
+        "b": 2,
+        "f": "boot",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "arch",
+        "x": ["sign", "tab"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#a5382b"},
+      "b": {"k": "barge"},
+      "t": ["dripmachine", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "T-shirt and jeans",
+          "White cotton crew-neck, straight blue denim jeans, dark hooded insulated parka, knit toque, hair tucked beneath it, wool socks, waterproof leather lace-up boots; small earrings.",
+          "B",
+          [67, 68]
+        ],
+        "m": [
+          "T-shirt and jeans",
+          "White cotton crew-neck under a grey fleece sweatshirt, straight blue denim, dark hooded insulated parka, knit toque, short hair, trimmed beard, wool socks, waterproof lace-up boots.",
+          "B",
+          [69, 68]
+        ],
+        "h": ["Detached house", "Low, one-storey bungalow; modest suburban size.", "A", [65, 66]],
+        "s": [
+          "Little Victories",
+          "Street-level arched brick storefront, high ceiling and large windows; gold lettering on the glass; folding wooden patio tables and chairs outside; exposed brick visible inside.",
+          "A",
+          [64]
+        ],
+        "l": ["Tractor-trailer", "Articulated road tractor and long box trailer on many black wheels.", "A", [70, 71]],
+        "b": ["Lake freighter", "Long cargo vessel on the Great Lakes–St. Lawrence Seaway.", "A", [70, 71]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "pot", "r": "server"},
+        {"g": "serve", "h": "pot", "r": "keeper"},
+        {"g": "drink", "h": "cup", "r": "guest"}
+      ],
+      "pw": {"g": "dress", "c": "#ebe0c5", "n": "L", "h": "bonnet", "e": "#f6f0e1", "r": "bun", "x": [["apron", "#f6f0e1"]]},
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#8a6a4a", "x": [["vest", "#433f49"]]},
+      "th": ["fire", "tray", "pot"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["fire", "water", "cups", "voices"],
+      "nm": "Toronto Coffee House, York",
+      "sg": "Toronto Coffee House",
+      "wd": "Toronto Coffee House",
+      "at": [43.654, -79.382],
+      "say": {
+        "p": [
+          "Toronto Coffee House, York",
+          "Likely a plain two-storey timber inn on Jarvis Street’s east side between King and Yonge, near the market; low pitched roof, simple street door and sash windows.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Keeper serves at the bar; a server carries cups; male and female guests sit at the table. Men wear white linen shirts, dark wool waistcoats and coats, trousers, stockings, black leather shoes, round hats, tied hair.",
+          "B",
+          [36, 37]
+        ],
+        "x": [0, "1801; York, Upper Canada (now Toronto).", [38, 35]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "x": ["sign"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "point", "h": "pot", "r": "worker"},
+        {"g": "lift", "h": "cup", "r": "customer"},
+        {"g": "point", "h": "coin", "r": "cashier"}
+      ],
+      "no": ["espresso"],
+      "th": ["samovar", "cups", "case", "money", "ledger"],
+      "sky": "day",
+      "snd": ["chairs", "bell", "steam", "cups"],
+      "nm": "First Tim Hortons, Hamilton",
+      "sg": "Tim Hortons",
+      "wd": "Tim Horton Donut Drive-In",
+      "at": [43.245, -79.819],
+      "say": {
+        "p": [
+          "First Tim Hortons, Hamilton",
+          "Compact, single-storey converted garage at Ottawa Street North and Dunsmure; low roof, plain frontage, street entrance and serving window, blue-and-yellow sign; paved corner outside.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "May 17, 1964; Hamilton, Ontario; 64 Ottawa St N at Dunsmure.", [41, 42]]
+      }
+    },
+    "2": {
+      "who": [{"g": "pour"}, {"g": "drink", "h": "cup", "r": "worker"}, {"g": "point", "h": "pot"}],
+      "no": ["espresso"],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["machine", "beans", "type", "cups"],
+      "sg": "Iced Capp",
+      "at": [43.447, -79.697]
+    },
+    "3": {
+      "in": "lab",
+      "b": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "flat", "o": "sash", "z": "l"},
+      "who": [
+        {"g": "write", "h": "pen", "r": "editor"},
+        {"g": "read", "h": "ledger", "r": "colleague"},
+        {"g": "point", "h": "pot"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#8a7560",
+        "x": [["jacket", "#6f6558"], ["cardigan", "#efe4c9"]]
+      },
+      "th": ["computer", "book", "sugar"],
+      "sky": "grey",
+      "snd": ["type", "water", "paper", "pen"],
+      "nm": "Oxford University Press Canada, Don Mills (Toronto)",
+      "wd": "Canadian Oxford Dictionary",
+      "at": [43.737, -79.343],
+      "say": {
+        "p": [
+          "Oxford University Press Canada, Don Mills (Toronto)",
+          "The broad, low modernist office complex at 70 Wynford Drive had brick-and-concrete walls, a flat roof and horizontal windows; recessed entrance, landscaped setback and paved drive, among other low office headquarters.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "Four lexicographers",
+          "One handles the “double-double” file, others compare citations and usage. Seated at desks in business-casual cotton blouses or collared shirts, cardigans or wool jackets, trousers or skirts, uncovered hair and leather shoes.",
+          "C",
+          [47, 48]
+        ],
+        "t": [
+          "Canadian Oxford Dictionary",
+          "Second-edition hardback, 7.5 × 10.5 inches, 1,888 pages, cut thumb-tabs, dense black dictionary columns on paper; open beside a desktop computer, database screen, proofs, ballpoint and desk, overhead fluorescent light; a thick volume beside its seated editor.",
+          "B",
+          [49, 50]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1801, 1965, "flag-of-the-united-kingdom-1-2", "Royal Union Flag (Union Jack)", 1],
+    [1964, 1965, "flag-of-the-united-kingdom", "Union Jack", 0],
+    [1964, 1965, "canadian-red-ensign-19571965", "Canadian Red Ensign", 4],
+    [1965, 1999, "flag-of-canada", "National Flag of Canada", 0],
+    [2000, 2026, "flag-of-canada", "National Flag of Canada (Maple Leaf)", 0]
+  ]
+}

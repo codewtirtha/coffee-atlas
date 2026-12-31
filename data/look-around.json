@@ -1,0 +1,1342 @@
+{
+  "AD": {
+    "cafe": "A bright modern room at street level: minimal décor, floor-to-ceiling windows and indoor seating. Some cafés also have seats upstairs and a terrace.",
+    "land": "Andorra la Vella fills the narrow Gran Valira valley, with steep peaks, a river and dense buildings, oak woods and fields below, and pines and alpine meadows above. Its coffee is imported.",
+    "c": {
+      "After-meal espresso": "At a café table after lunch, a diner lifts a small espresso. Andorra’s official food guide calls this cup essential."
+    },
+    "f": {
+      "Drop by Drop filter-coffee workshop": "At Av. Carlemany 75, a Coma barista pours through V60, Chemex or AeroPress while guests taste. Sessions start at noon, in the afternoon and in the early evening."
+    }
+  },
+  "AE": {
+    "cafe": "No two look alike. One is a pavilion of reflective glass around palms, with a sloping clay ceiling, a bronze bar and low seats. Another has concrete walls, grey terrazzo, pale wood, stools and a banquette.",
+    "land": "The coastal city has waterfront promenades, pale sand, green parks and a skyline beyond. Its coffee is imported.",
+    "s": {
+      "dress": [
+        0,
+        "home",
+        {"g": "gown", "c": "#f7f2e6", "s": "l", "h": "keffiyeh", "e": "#f7f2e6", "f": "sandal", "b": 1},
+        "dallah",
+        0
+      ]
+    }
+  },
+  "AF": {
+    "cafe": "Kabul’s cafés differ: tables of wood and glass, brick or wood-panelled walls and an open coffee bar. Some have green walls and wood trim.",
+    "dress": "A server in a Kabul restaurant works in a hijab and a white apron.",
+    "land": "Kabul lies in a high valley ringed by dry brown Hindu Kush ridges. Flat-roofed houses climb the slopes, with scattered pines, dusty streets and a hazy skyline.",
+    "s": {
+      "dress": [
+        1,
+        "bar",
+        {"g": "tunic", "c": "#4f6f80", "s": "l", "h": "hijab", "e": "#2f3d5c", "x": [["apron", "#f7f2e6"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "AG": {
+    "cafe": "Café Bella is a bright modern café with an air-conditioned dining lounge and an outdoor terrace, with island artwork nearby."
+  },
+  "AL": {
+    "cafe": "A compact room behind yellow street walls: one shared table, books and local art on the back wall, a pastry counter and brewing gear, and tables outside beneath the trees.",
+    "dress": "A café server may wear a shirt or polo with trousers, plus a waistcoat or an apron. Aprons can be fabric, denim or faux leather, sometimes with the café’s logo.",
+    "land": "Tirana’s broad, tree-lined streets meet a pedestrian square, with cafés at street level and colourful modernist façades around it. The coffee is imported.",
+    "c": {
+      "Sit and linger": "Customers sit at a café table over small coffee cups, talking for an hour or longer. The staff do not hurry them."
+    },
+    "s": {
+      "home": ["gas", "moka", ["cezve", "cup", "water"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#f3ead6", "s": "l", "x": [["vest", "#4a3a34"], ["apron", "#50719a"]]}, "none", 0]
+    }
+  },
+  "AM": {
+    "cafe": "Lumen in Yerevan has a white-tiled bar, a plywood bench and sofa, a round table and a sky-blue mezzanine. Conservatory in Dilijan has plants, broad floorboards, blue armchairs and yellow lamps.",
+    "s": {"home": ["gas", "cezve", ["drip", "mug"]]}
+  },
+  "AO": {
+    "cafe": "Café Matabicho has a glass entrance to the street with its name on it. Inside are tables, screens on ceiling and wall, glass display cases and framed pictures."
+  },
+  "AR": {
+    "home": "At home most people use a filter coffee maker or a moka pot; some use capsules. Many households make café con leche, usually sweetened.",
+    "f": {
+      "Día de los Cafés": "Across the city, customers sit in the historic cafés and chains that take part, for the coffee offer of the day."
+    },
+    "s": {"home": ["gas", "moka", ["drip", "sugar", "milk", "mug"]]}
+  },
+  "AT": {
+    "dress": "In a traditional Viennese coffeehouse, the server wears formal black and white, commonly a tuxedo over a white shirt.",
+    "land": "Salzburg’s Alter Markt is lined with old town houses, many with medieval cores. From the cafés by the Salzach, the Mönchsberg and Hohensalzburg Fortress rise beyond the river.",
+    "s": {
+      "home": ["none", "", ["auto", "caps", "cup"]],
+      "dress": [
+        0,
+        "floor",
+        {
+          "g": "shirt",
+          "c": "#fbf6ea",
+          "s": "l",
+          "l": "trouser",
+          "d": "#24222a",
+          "x": [["jacket", "#24222a"], ["tie", "#24222a"]]
+        },
+        "tray",
+        0
+      ]
+    }
+  },
+  "AU": {
+    "cafe": "One Melbourne café fills a converted warehouse: weathered blue front, red brick, tall timber roof beams, white tube lights, a black and timber counter, and a glass wall onto a courtyard.",
+    "craft": "Plain pandanus, coiled or plaited, in natural straw-brown with simple bands of brown or yellow.",
+    "s": {
+      "home": ["none", "", ["jar", "mug", "esp", "egr", "press"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#7d8f6a", "s": "s", "h": "felt", "e": "#a58a5c"}, "none", 0]
+    }
+  },
+  "AZ": {
+    "cafe": "One café in Ganja sits behind a red-brick front, with murals, coloured lanterns and pomegranate trees over the tables outside. A specialty café in Baku adds wooden details and potted plants.",
+    "home": "A home set: a hand grinder, a pour-over dripper, a scale, paper filters and a kettle with a thin spout. An Azerbaijani coffee specialist says many homes lack a machine.",
+    "dress": "A young barista in Baku works in an apron at the café counter.",
+    "c": {
+      "Göygöl walnut coffee": "At Pele Café near Hacıkənd, a visitor sits at an outdoor table with a cup of ləpəli, the local walnut coffee.",
+      "Morning drink": "At a morning table, a resident lifts a coffee cup. Later in the day, tea is more likely.",
+      "Polite ordering": "At the counter, a customer adds “zəhmət olmasa” to the order: “qəhvə, zəhmət olmasa”."
+    },
+    "s": {
+      "home": ["none", "", ["hand", "v60", "scale", "goose"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#6f8fa8", "s": "s", "x": [["apron", "#7a4a2e"]]}, "none", 0]
+    }
+  },
+  "BA": {
+    "dress": "A barista at a contemporary Sarajevo café wears a teal apron and holds a steel milk pitcher behind the counter.",
+    "c": {
+      "Gendered cups": "Long ago, men at business meetings used tiny, “eye-sized” fildžani for strong coffee. Women’s somewhat larger cups held weaker coffee or coffee with milk."
+    },
+    "s": {
+      "home": ["gas", "cezve", ["books", "cup", "cup"]],
+      "dress": [0, "bar", {"g": "tee", "c": "#4a4648", "s": "s", "x": [["apron", "#2f8a88"]]}, "jug", 0]
+    }
+  },
+  "BB": {
+    "dress": "At the counter, a server wears a shirt and an apron.",
+    "c": {
+      "Coffee comes with food": "A customer takes a cappuccino with a croissant or a full breakfast plate. Cafés serve coffee beside pastries and sandwiches."
+    },
+    "s": {"dress": [1, "bar", {"g": "shirt", "c": "#f3ead6", "s": "s", "x": [["apron", "#2f5b8a"]]}, "none", 0]}
+  },
+  "BD": {
+    "home": "A small home counter holds a simple drip brewer or a stovetop moka pot, with a kettle, grinder and mug.",
+    "s": {"home": ["gas", "moka", ["drip", "egr", "mug"]]}
+  },
+  "BE": {
+    "dress": "A café server may wear a white shirt, black trousers and black shoes, sometimes with a waistcoat or an apron.",
+    "land": "The historic centre of Brussels has paved streets, close-set brick and plaster fronts, stepped gables, and a mix of Gothic, classical and baroque. The coffee is imported.",
+    "f": {
+      "Belgian Coffee Championships": "In Leuven, nine competitors spent three days blending and roasting unknown coffees, with a small roaster, samples and cups for the judges."
+    },
+    "s": {
+      "home": ["none", "", ["drip", "cup", "auto"]],
+      "dress": [
+        0,
+        "floor",
+        {
+          "g": "shirt",
+          "c": "#fbf6ea",
+          "s": "l",
+          "l": "trouser",
+          "d": "#24222a",
+          "x": [["vest", "#24222a"], ["apron", "#24222a"]]
+        },
+        "tray",
+        0
+      ]
+    }
+  },
+  "BF": {
+    "cafe": "One café in Ouagadougou has a counter, tables and a shelf of board games.",
+    "f": {
+      "Koudou du Faso": "By day, visitors move among stalls of local food, tasting dishes and drinks. Producers and cooks present their products, and guests vote in the food categories."
+    },
+    "s": {"home": ["none", "", ["kettle", "jar", "sugar", "can", "cup"]]}
+  },
+  "BG": {
+    "dress": "At a kiosk in Sofia’s City Garden, the café server works in an apron.",
+    "land": "In Sofia, a broad paved boulevard is lined with chestnut trees, glass café terraces and old apartment blocks, with Vitosha Mountain closing the view to the south.",
+    "s": {"dress": [1, "bar", {"g": "tee", "c": "#c9b48a", "s": "s", "x": [["apron", "#4f6a4a"]]}, "none", 0]}
+  },
+  "BH": {
+    "dress": "",
+    "land": "In Manama, low shops line narrow, shaded souq alleys beneath wooden awnings, in honey-coloured stone and stucco, beside newer glass towers and tree-lined streets of villas. The coffee is imported."
+  },
+  "BI": {
+    "cafe": "One café in Bujumbura has two levels: a warm, bright room, a covered upstairs terrace with couches, and a large garden with leafy plants.",
+    "f": {
+      "Taste of Harvest Burundi": "In Bujumbura, producers, processors and cupping experts come together to judge coffee samples. In 2025 it ran from August 25 to September 5."
+    },
+    "s": {"dress": [0, "farm", {"g": "shirt", "c": "#efe6d2", "s": "l", "x": [["jacket", "#4a5160"]]}, "none", 0]}
+  },
+  "BJ": {
+    "land": "In the south, small family plots of coffee stand among cocoa and other crops on mostly flat ground, with gently rolling plains and hills farther south.",
+    "c": {
+      "Bon appétit": "A newcomer entering a small eatery calls a lilting greeting to diners already eating from their plates."
+    },
+    "s": {"home": ["none", "", ["kettle", "thermos", "cup", "sugar", "bread"]]}
+  },
+  "BN": {
+    "home": "",
+    "f": {
+      "Bandar Coffee Festival": "At Yayasan Sultan Haji Hassanal Bolkiah Complex, eight vendors offered traditional and modern coffee at weekends. The 2025 festival ran until December 28."
+    }
+  },
+  "BO": {
+    "cafe": "One specialty café in La Paz has two levels. Tall windows light a foyer lined with bookshelves, tables stand on old sewing-machine legs, and the shelves are made from bronze bed frames."
+  },
+  "BR": {"s": {"home": ["gas", "kettle", ["sock", "bag", "sugar", "thermos"]]}},
+  "BS": {
+    "cafe": "A small, casual bakery-café: bistro tables and chairs, murals and memorabilia, and a pastry cabinet. Some Nassau coffeehouses add a patio facing the sea.",
+    "land": "Nassau has low limestone blocks on the waterfront, balconies shading the shop walks and painted old façades, with the harbour and blue shallows nearby. Green beans are roasted on Nassau and Eleuthera.",
+    "s": {"dress": [1, "bar", {"g": "tee", "c": "#2f2d33", "s": "s", "x": [["apron", "#2f7a55"]]}, "none", 0]}
+  },
+  "BT": {
+    "dress": "A man works among the coffee plants in a dark uniform shirt, a woman among the leaves in a lilac T-shirt.",
+    "s": {"dress": [0, "farm", {"g": "shirt", "c": "#3f4a5c", "s": "l"}, "none", 0]}
+  },
+  "BY": {
+    "craft": "White linen with red-and-black geometric bands: diamonds, squares and checkerboards.",
+    "land": "Minsk has broad postwar avenues with monumental façades from the 1950s, the Svislach River and green parks. A restored pocket of low pastel houses and cobbled lanes sits by the water.",
+    "f": {
+      "PRO COFFEE": "Café tables hold signature coffee beside paired desserts. Ten cafés in Grodno are stops in the autumn event, which has 60 venues in six cities."
+    }
+  },
+  "BZ": {
+    "cafe": "One café in Placencia is built like a treehouse beside the main road, with seats inside and out, an upstairs porch facing the village street, and a book exchange.",
+    "land": "In Cayo’s Maya foothills, small coffee plots sit under shade trees beside cacao, banana and fruit trees. The farm rises on a green, wooded hill above San Antonio.",
+    "f": {
+      "Beach Side Coffee Class": "In a home on the Placencia beach front, a coffee table and cups stand against a yellow wall, and Rick tends his fire roaster. Sessions start at 9 a.m. or 2 p.m."
+    },
+    "s": {"home": ["gas", "pot", ["bag", "mug"]], "dress": [1, "farm", {"g": "tee", "c": "#c8713a", "s": "s"}, "none", 0]}
+  },
+  "CA": {
+    "cafe": "Independent cafés have exposed brick or painted walls, tables and benches of reclaimed wood, a compact espresso counter, pendant lamps and broad front windows. Some show the roaster behind glass.",
+    "home": "A kitchen counter holds a drip coffee maker and glass pot, with a mug and stored coffee close by. A kettle may share the worktop.",
+    "dress": "Behind a chain café’s counter: a solid black top, a full-length apron tied behind, a name tag and closed, slip-resistant shoes.",
+    "craft": "A woven basket from one region: coiled cedar root, with stepped red triangles against bands of black and sun-bleached white.",
+    "land": "Cafés fill city shopfronts, in blocks of brick or stone heritage buildings. Canada has no coffee plantations: its coffee is imported.",
+    "s": {
+      "home": ["none", "", ["kettle", "drip", "bag", "mug"]],
+      "dress": [
+        1,
+        "bar",
+        {"g": "tee", "c": "#24222a", "s": "s", "l": "trouser", "d": "#33313a", "x": [["apron", "#4a6a55"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "CD": {
+    "c": {
+      "Kawa for baraza and vigils": "People gathered at a baraza, or at a mourning vigil at night, ask who brought kawa, then share coffee together."
+    }
+  },
+  "CF": {
+    "cafe": "One café in Bangui has an air-conditioned room with a television, and a terrace facing the main road.",
+    "f": {
+      "Journée internationale du café": "At Mamadou Mbaïki market, a few women sell coffee powder at nearly bare tables. One year, no public event was planned for the day."
+    }
+  },
+  "CH": {
+    "c": {
+      "Dialect forms": "At a Zurich counter, a customer asks for “es Kafi”, and the barista serves it in a cup. In Bern or Basel, the customer says “en Kafi”."
+    },
+    "s": {"home": ["gas", "moka", ["caps", "esp", "press", "cup"]]}
+  },
+  "CI": {
+    "cafe": "One specialty shop in Abidjan has a high room with a glass front, spare industrial lines, a few seats, coffee gear on shelves and more seats outside.",
+    "craft": "Narrow strips of handwoven cotton are joined into cloth with geometric bands: blue and white, or cream cloth with mud-brown and indigo squares.",
+    "f": {
+      "Salon international du café": "The first Sicafé was planned at Caistab, with exhibitors, conferences, panels, business meetings and a contest for the best roaster."
+    }
+  },
+  "CL": {
+    "land": "Santiago’s coffee streets include cobbled lanes, five-storey heritage buildings with ironwork, low-rise café streets and nineteenth-century houses reused as cafés.",
+    "c": {
+      "Offer visitors a hot drink": "At home, a host offers a visiting friend a cup of coffee, then they talk around the table: a gesture of welcome.",
+      "Winter drinking": "On cold winter mornings, café customers order hot espresso, cappuccino or latte, and cafés sell more than usual."
+    },
+    "f": {"Barista Championship of Chile": "Eight baristas competed over three days, and Carlos Figueroa won."},
+    "s": {"home": ["gas", "kettle", ["jar", "mug"]]}
+  },
+  "CM": {"s": {"home": ["wood", "sauce", ["cup", "cup"]]}},
+  "CN": {
+    "cafe": "In Hong Kong, Sonne CAD fills an old two-storey tenement with a heavy timber door: old brick, a coffee counter and tall tables below, and seats by the windows upstairs.",
+    "home": "In one Yunnan coffee farmer’s brick farmhouse, a kitchen corner holds a rice cooker and a camping stove, and plastic stools ring a plain table. The coffee is roasted in the courtyard.",
+    "c": {"Rich milk/coconut preference": "At a café, one customer carries an Americano while another orders a milk coffee."},
+    "s": {"home": ["camp", "sauce", ["rice", "bag", "mug"]]}
+  },
+  "CO": {
+    "s": {
+      "home": ["gas", "pot", ["sock", "cup", "cup"]],
+      "dress": [
+        0,
+        "farm",
+        {"g": "shirt", "c": "#e9dcc0", "s": "l", "h": "straw", "e": "#ecdcae", "x": [["neck", "#a5382b"]], "f": "boot"},
+        "none",
+        0
+      ]
+    }
+  },
+  "CR": {
+    "cafe": "One restaurant on a coffee estate in Cartago has a covered terrace facing the lake. A specialty café in San José has floor-to-ceiling windows, geometric metalwork, chalkboard walls and a wooden bar.",
+    "s": {
+      "home": ["gas", "kettle", ["cone", "cup", "bread"]],
+      "dress": [
+        1,
+        "farm",
+        {
+          "g": "shirt",
+          "c": "#c9707a",
+          "s": "l",
+          "l": "trouser",
+          "d": "#4a5a6a",
+          "h": "straw",
+          "e": "#e4cf98",
+          "x": [["neck", "#41658a"]],
+          "f": "boot"
+        },
+        "none",
+        0
+      ]
+    }
+  },
+  "CU": {
+    "cafe": "Café Ciudad has an inner patio with plants in large clay jars, and oversized street photographs inside. Café Don Pepe sits in a garden shaded by trees.",
+    "s": {"home": ["gas", "moka", ["sugar", "cup", "cup"]]}
+  },
+  "CV": {
+    "cafe": "In Mindelo, one café is a broad room with a polished wooden floor and doors to the street. Another, in the market, has net curtains, wooden crates of books and hand-thrown pottery cups.",
+    "s": {"home": ["gas", "kettle", ["sock", "mug", "mug"]]}
+  },
+  "CY": {
+    "dress": "Baristas wear the shop’s own branded apron.",
+    "land": "The old town of Nicosia has narrow, curving lanes, sandstone buildings, wooden balconies and cobbled courtyards. Cyprus imports its coffee.",
+    "c": {
+      "Gendered habits": "At the kafeneio, men talk over coffee; at home, women gather around cups. This is a tendency, not true of every café today. The first women’s coffee shop opened in 2003."
+    },
+    "s": {
+      "home": ["gas", "cezve", ["cup", "water", "sugar"]],
+      "dress": [0, "bar", {"g": "tee", "c": "#efe6d2", "s": "s", "x": [["apron", "#3a5a7a"]]}, "none", 0]
+    }
+  },
+  "CZ": {
+    "cafe": "In Liberec, Jedno Kafe has broad windows to the street and a restrained Scandinavian look. In Pardubice, Café Bajer has walls of old advertisements, marble tables on cast iron and a courtyard under glass.",
+    "s": {
+      "home": ["gas", "moka", ["kettle", "press", "cup"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#8a9aa8", "s": "l", "x": [["apron", "#5a4636"]]}, "none", 0]
+    }
+  },
+  "DE": {
+    "cafe": "A classic coffeehouse has wood-panelled walls, curved Thonet chairs, corner benches, marble-topped tables and a glazed veranda.",
+    "home": "A coffee machine occupies the kitchen worktop. Bean-to-cup and filter machines are now about equally common.",
+    "land": "In Hamburg, cafés sit amid waterways, quays and historic warehouses. Bremen’s older centre has winding cobbled lanes and closely packed timber-frame houses, with small cafés along the streets.",
+    "s": {
+      "home": ["none", "", ["auto", "drip", "cup"]],
+      "dress": [1, "bar", {"g": "shirt", "c": "#d9d2c4", "s": "l", "x": [["apron", "#3f4a42"]]}, "none", 0]
+    }
+  },
+  "DJ": {
+    "cafe": "Villa Camille is a house from the 1950s with high ceilings, bright rooms, some walls of coral stone hung with art, and a shaded garden. Café Barbera is an air-conditioned room upstairs.",
+    "dress": "At a coffee circle in Obock the women wear dresses. One wore a yellow Afar dress that she had sewn herself.",
+    "craft": "Mats, baskets and trays of palm fibre, some in vivid colours, bright shalma cloth and bands of beadwork.",
+    "f": {
+      "Café Littéraire Barbera": "One evening in Barbera’s cafeteria in the industrial zone, poets, writers and young readers shared coffee, books and poems."
+    },
+    "s": {"dress": [1, "home", {"g": "dress", "c": "#e6b93c", "s": "s", "n": "L"}, "jebena", 0]}
+  },
+  "DK": {"s": {"home": ["none", "", ["bag", "drip", "cup"]]}},
+  "DO": {
+    "cafe": "One café in Santo Domingo has a wood-toned floor, white surfaces, a wavy textured wall, warm lights and six tables. It opens onto a terrace, with touches of red and green.",
+    "land": "Coffee plots around Arroyo Bonito lie high in Jarabacoa’s mountains among abundant vegetation. Farther southwest, coffee grows under shade trees on the slopes of Barahona’s Sierra de Bahoruco.",
+    "s": {"home": ["gas", "moka", ["cup", "cup", "sugar"]]}
+  },
+  "DZ": {
+    "cafe": "In the historic cafés of Algiers you find old copper utensils, faience and marble columns, and at Malakoff faded photographs of singers. Tlemçani has carpeted seats and a terrace by the water.",
+    "dress": "In an everyday café in Algiers, the server wears ordinary clothes instead of a uniform and can hardly be told from the guests.",
+    "land": "At Bouzeghaia in Chlef, a trial grew young coffee plants in a greenhouse. The region runs from the Mediterranean coast and the Dahra hills across the Chélif valley to the Ouarsenis mountains.",
+    "s": {
+      "home": ["gas", "cezve", ["sugar", "cup", "cup"]],
+      "dress": [0, "bar", {"g": "polo", "c": "#6f8fa8", "s": "s"}, "none", 0]
+    }
+  },
+  "EC": {
+    "s": {
+      "home": ["none", "", ["cup", "sugar", "milk", "bread"]],
+      "dress": [
+        0,
+        "farm",
+        {"g": "shirt", "c": "#e9dcc0", "s": "s", "h": "straw", "e": "#e4cf98", "x": [["vest", "#d9752e"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "EE": {
+    "cafe": "Cafés range from high-ceilinged historic halls with pastry counters to compact bakery rooms. At RØST, white tile, red brick and timber walls frame wooden tables, orange chairs and high stools by the window.",
+    "home": "On the worktop stands a small espresso machine with cups warming on top, and a grinder. The usual home brew is filter coffee, often strong and plain.",
+    "craft": "Wool skirts have vertical stripes, with fine contrasting lines framing broader bands. Colours vary by region and include red, blue, yellow and green.",
+    "land": "Tallinn’s Old Town has narrow cobbled lanes, old stone walls and towers, with colourful wooden houses in nearby Kalamaja. Pine woods and the Baltic shore lie at the city’s edge.",
+    "s": {"home": ["none", "", ["egr", "esp", "cup"]]}
+  },
+  "EG": {
+    "land": "At Qanater El-Khairia, a small experimental plot lies on flat, fertile ground by a branch of the Nile: young coffee shrubs beneath avocado trees, watered with mist.",
+    "s": {"home": ["gas", "cezve", ["bag", "sugar", "cup"]]}
+  },
+  "ER": {"s": {"home": ["coal", "pan", ["jebena", "cup", "water"]]}},
+  "ES": {
+    "cafe": "One café has a mirrored counter of wood and glass with pastries, and marble tables. Another has wooden furniture, seats in red upholstery, paintings and large windows to the street.",
+    "home": "On a kitchen worktop, a capsule machine and a cup are one common sight. Elsewhere a moka pot heats on the hob, or a filter machine brews.",
+    "craft": "Square floor tiles in a Madrid café, in a repeated checkerboard of burgundy and light ivory.",
+    "s": {"home": ["gas", "moka", ["caps", "cup", "drip"]]}
+  },
+  "ET": {
+    "cafe": "One shop in Hawassa has low seats and benches in a room with glass doors. A café in Addis has a large open room with long wooden tables, big windows, plants and seats outside.",
+    "s": {"home": ["coal", "pan", ["mortar", "jebena", "cup"]]}
+  },
+  "FI": {
+    "craft": "A woven cover on a dark ground, with symmetrical diamonds or checks and large stylised flowers in red, green, blue and white.",
+    "land": "Finns drink their coffee by the lakes and rolling hills around Lohja, in a forest clearing with a pot over an open fire, or in Helsinki’s narrow streets and the long park leading to the harbour.",
+    "s": {"home": ["none", "", ["drip", "mug", "press"]]}
+  },
+  "FJ": {
+    "craft": "Masi barkcloth has repeated geometric motifs in bands or blocks, commonly black and red-ochre or brown on white."
+  },
+  "FM": {
+    "craft": "Geometric stripes, zigzags or diamonds in red, brown and undyed fibre. On Pohnpei some designs belong to one family, so they are not copied here."
+  },
+  "FR": {"s": {"home": ["none", "", ["caps", "drip", "egr", "cup"]]}},
+  "GA": {
+    "f": {
+      "Concours international des cafés torréfiés à l’origine": "At the SIAL fair in Villepinte, the awards were presented at the Open Tasting Bar in Hall 8, from 4 to 6 p.m. CAISTAB’s director received the trophy."
+    }
+  },
+  "GB": {
+    "dress": "Behind the café counter: a plain or lightly branded T-shirt, a bib apron with pockets and dark trousers. Some add a cap or a beanie.",
+    "land": "In the UK, coffee grows only under glass: compact glossy shrubs, white flowers and cherry-like fruit, kept free of frost. The Eden Project in Cornwall grows it in its rainforest biome.",
+    "s": {
+      "home": ["none", "", ["kettle", "jar", "mug", "press"]],
+      "dress": [
+        0,
+        "bar",
+        {"g": "tee", "c": "#7f8a86", "s": "s", "l": "trouser", "d": "#2f2d33", "x": [["apron", "#4a4a3a"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "GD": {
+    "cafe": "Mocha Spoke sits in a roofed, open-air food park with shared tables among small food vendors, and a patio edged with tropical plants and bright umbrellas.",
+    "home": "An ordinary kitchen has a gas stove with four or six burners. Weekday coffee may be quick instant Nescafé, while locally ground coffee is also sold for home brewing.",
+    "f": {"Flavours of Grenada Festival": "The festival of May 21 to 24, 2020 was cancelled in person because of COVID-19."},
+    "s": {"home": ["gas", "kettle", ["jar", "bag", "mug"]]}
+  },
+  "GE": {
+    "land": "Batumi on the Black Sea has a palm-lined promenade, low historic blocks with carved balconies, newer glass towers, and mountains behind the coast. Georgia’s coffee is imported.",
+    "s": {"home": ["gas", "cezve", ["bag", "cup"]], "dress": [0, "bar", {"g": "tee", "c": "#33313a", "s": "s"}, "none", 0]}
+  },
+  "GH": {
+    "cafe": "Accra’s Theia Coffee House spills into a garden with trees and flowers. Inside is a room full of books and art, with few seats. Café Kwae is on the ground floor of the modern One Airport Square building.",
+    "home": "A compact kitchen corner: an electric kettle for the coffee water beside a stove or hotplate, cups on a small surface, cooking tools on wall racks and the rest in stackable containers.",
+    "land": "In Volta’s coffee belt, small plots climb humid hills near the Togo border. Coffee grows among cocoa, plantain and food crops under shade trees, with sunlight falling on red cherries.",
+    "s": {"home": ["gas", "sauce", ["kettle", "cup", "cup"]]}
+  },
+  "GM": {
+    "cafe": "One café in Banjul has a counter and display case, a menu on the wall, a yellow sofa, tables and chairs, and a terrace with potted plants.",
+    "c": {
+      "Street-corner spiced coffee": "A vendor sells sweetened, peppery Café Touba at a street corner. Many of the sellers come from Senegal."
+    },
+    "f": {
+      "WAFFEST 2026": "At GTHI in Kanifing, contests run from morning to evening. Cooking demonstrations and country exhibitions fill halls and grounds, with crowds in patterned clothes beneath flags and banners."
+    }
+  },
+  "GN": {"craft": "Cloth from the forest region can have dark abstract marks on a brown or yellow ground."},
+  "GQ": {
+    "cafe": "One café-restaurant in Malabo fills a building from the 1920s, with Italian furniture indoors and a terrace outside.",
+    "craft": "Printed cotton comes in many patterns, for example white with blue flowers. The common “fancy” cloth imitates wax prints.",
+    "f": {"IACCTW": "The trade week planned for 2024 was moved to Nairobi before it opened."}
+  },
+  "GR": {
+    "cafe": "An old-style kafeneio has woven chairs, round blue metal tables and a marble terrace. Inside are rooms full of antiques in a historic building, and the seats on the street face a pedestrian lane in Plaka.",
+    "land": "In the Plaka quarter of Athens, narrow lanes run between historic buildings, café tables line the pedestrian streets, and the Acropolis rises above the roofs. Greece imports its coffee.",
+    "s": {"home": ["gas", "cezve", ["cup", "bag", "sugar"]]}
+  },
+  "GT": {
+    "s": {
+      "home": ["gas", "sauce", ["strainer", "cup", "bread"]],
+      "dress": [1, "farm", {"g": "blouse", "c": "#a5382b", "s": "s", "p": "embr", "l": "wrapskirt", "d": "#2f3d5c"}, "none", 0]
+    }
+  },
+  "GW": {
+    "cafe": "Bissau has a courtyard café with seats in the open, and tables on the pavement at Ponto de Encontro.",
+    "craft": "Woven pano di pinti cloth with repeated checks of blue and orange."
+  },
+  "GY": {
+    "cafe": "One café in Georgetown has a small, clean room with a few tables and chairs, well spaced.",
+    "home": "An everyday cup is hot water with instant coffee from a jar or sachet, with milk and sugar nearby. Some homes use a drip maker or a French press.",
+    "craft": "Woven baskets use contrasting coloured fibres and geometric or animal motifs, among them diamonds and spider webs.",
+    "s": {"home": ["none", "", ["kettle", "jar", "milk", "sugar", "mug"]]}
+  },
+  "HN": {
+    "cafe": "A specialty café in the city has a room with tables and chairs, art on the wall, a service counter and a coffee machine. One shop also has a terrace.",
+    "f": {
+      "Cafexpo": "The daytime fair at Expocentro has an open exhibition hall, coffee stands and tasting tables. Baristas demonstrate brews while AeroPress, Filtrachito and Bandola contests run."
+    }
+  },
+  "HR": {
+    "cafe": "A café at street level opens onto a pavement terrace with small tables under umbrellas. One Zagreb coffee shop has pale-green walls, a wooden counter, red stools and yellow chairs at a shared table by the window.",
+    "dress": "A coffee instructor in Omiš wears a brown apron while pouring milk into a turquoise cup.",
+    "land": "Zagreb has a hilly old upper town with cobbled lanes and low façades above the broad streets, parks and squares of the lower town. Café terraces line the pedestrian streets.",
+    "s": {
+      "home": ["gas", "cezve", ["bag", "cup", "cup"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#efe6d2", "s": "s", "x": [["apron", "#7a4a2e"]]}, "turq", 0]
+    }
+  },
+  "HT": {"s": {"home": ["coal", "sauce", ["mortar", "sock", "cup"]]}},
+  "HU": {
+    "home": "A kotyogó, a moka pot, sits on the kitchen stove, and a small cup catches the brew. Capsule and automatic machines are also common.",
+    "dress": "Behind a Budapest café counter, a barista serves in a blue cap and apron.",
+    "land": "Budapest has dense streets and historic façades, with the Danube and its bridges between Buda and Pest. Café windows and terraces open onto the city. Hungary imports its coffee.",
+    "f": {
+      "Budapest Coffee Week": "A visitor carries a Coffee Passport from café to café, collecting stamps. Baristas serve drinks made only for that week, while cuppings and workshops happen across the city."
+    },
+    "s": {
+      "home": ["gas", "moka", ["cup", "caps"]],
+      "dress": [
+        0,
+        "bar",
+        {"g": "tee", "c": "#d9d2c4", "s": "s", "h": "visor", "e": "#2f5b8a", "x": [["apron", "#2f5b8a"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "ID": {
+    "home": "In one home in Semende, water is heated in a simple family kitchen. In Gayo, a pot warms over a wood fire while the grounds go into an orange glass on a small saucer.",
+    "craft": "Batik on a white ground, with repeated leaf tendrils and small circles, squares or diagonal lines in earthy brown and deep indigo.",
+    "s": {
+      "home": ["wood", "pot", ["bag", "glass"]],
+      "dress": [
+        1,
+        "farm",
+        {"g": "shirt", "c": "#8a4a5a", "s": "l", "l": "trouser", "d": "#4a5a6a", "h": "cone", "e": "#d9b978"},
+        "none",
+        0
+      ]
+    }
+  },
+  "IE": {
+    "cafe": "One specialty café in Dublin has whitewashed walls, a grey floor and broad windows, a counter with espresso gear and a cake case, and small tables beside high shared ones.",
+    "dress": "Behind the counter: a clean work uniform or apron, hair tied back and little jewellery.",
+    "land": "Green fields divided by stone walls and low hills lie alongside rows of low, brightly painted townhouses and shops. The coffee is imported.",
+    "s": {
+      "home": ["gas", "moka", ["milk", "mug"]],
+      "dress": [1, "bar", {"g": "shirt", "c": "#efe6d2", "s": "s", "x": [["apron", "#3f5a4a"]], "r": "bun"}, "none", 0]
+    }
+  },
+  "IL": {"s": {"home": ["gas", "moka", ["kettle", "bag", "cup"]]}},
+  "IN": {
+    "dress": "A woman who grows coffee in Araku works in a sari with an oversized shirt pulled over it to keep the mud off.",
+    "s": {
+      "home": ["gas", "kettle", ["inf", "milk", "sugar", "cup"]],
+      "dress": [1, "farm", {"g": "shirt", "c": "#7f9ab0", "s": "l", "l": "wrapskirt", "d": "#b8456a", "n": "L"}, "none", 0]
+    }
+  },
+  "IR": {
+    "cafe": "A Tehran café may fill an older house with a courtyard, plants, a blue-green tiled pond, rugs, wood furniture and exposed brick. Newer rooms show bare concrete and an open espresso counter.",
+    "home": "On a present-day kitchen counter stands a French press or a pour-over set. In many homes an espresso machine now stands beside the samovar.",
+    "craft": "White pottery with blue-green glaze and black flowers, fish, birds or checkerboards. Tilework also uses turquoise and cobalt in repeating geometry.",
+    "land": "Tehran is a dense plain of buildings and tree-lined avenues, with the Alborz mountains rising along its north edge. Parks and gardens break up the streets.",
+    "f": {
+      "Iran International Coffee Festival": "At Goftogo Park, brand booths filled the showroom floor, with cold-brew and barista battles and workshops on brewing and roasting."
+    },
+    "s": {"home": ["none", "", ["press", "v60", "samovar", "cup"]]}
+  },
+  "IS": {
+    "cafe": "Reykjavík’s Mokka has a narrow wood-panelled room, red carpet, booths and low copper lamps. Simbahöllin is a restored timber grocery that kept its old shelves and panelled walls.",
+    "home": "One Icelandic coffee lover’s kit at home: a hand grinder, a glass V60 dripper and carafe, a kettle and a scale.",
+    "land": "Reykjavík’s compact centre by the harbour has narrow crooked lanes, red, yellow and blue houses of corrugated iron, cafés in old warehouses, and Esja across the bay. The beans arrive from abroad.",
+    "f": {
+      "Nordic Barista Cup": "On the public day in 2009 at Hafnarhúsið, Nordic teams offered AeroPress, latte art, espresso, Irish coffee and cupping. Visitors tasted, and artworks made together went to auction."
+    },
+    "s": {"home": ["none", "", ["hand", "v60", "scale", "goose"]]}
+  },
+  "IT": {
+    "home": "A moka pot brews on the gas stove. Everyday coffee at home happens at the hob.",
+    "s": {"home": ["gas", "moka", ["cup", "cup"]]}
+  },
+  "JO": {
+    "land": "In Amman, pale stone buildings step up steep hills above narrow valleys, between the Jordan Valley and the eastern desert. Farther south, Wadi Rum’s sandstone peaks frame Bedouin camps."
+  },
+  "JP": {"s": {"home": ["none", "", ["egr", "v60", "goose", "cup"]]}},
+  "KE": {
+    "cafe": "On the Swahili coast, a maskani is a street-corner stall with low benches and a charcoal stove beside a tall brass or steel kettle. Tiny cups sit ready.",
+    "home": "In a coffee farmer’s kitchen near Karatina, Rose boils water over a fire for fresh coffee.",
+    "f": {
+      "Nairobi Coffee Fest": "At the Arboretum in 2018, visitors sampled coffee and watched hand-brew and latte-art workshops. Barista contests, a children’s corner and live music shared the grounds."
+    },
+    "s": {"home": ["wood", "sauce", ["bag", "mug"]]}
+  },
+  "KG": {
+    "cafe": "City cafés have light walls, bare concrete or a stainless-steel counter, movable tables and stools. Some have glassed terraces; larger rooms use dark wood, mixed chairs and touches of colour.",
+    "craft": "Diamonds, triangles and angular interlocking shapes repeat in red and blue, with white, brown or orange accents.",
+    "land": "Bishkek has broad, tree-lined boulevards, leafy parks and Soviet-era buildings, with the snow-capped Tian Shan visible beyond the city on clear days.",
+    "s": {"home": ["none", "", ["kettle", "jar", "mug"]]}
+  },
+  "KH": {
+    "dress": "In a coffee plot in Mondulkiri, a worker bends among leafy plants in a light hooded top, carrying a large blue sack.",
+    "craft": "A woven krama has a repeated grid of white, yellow, red and blue.",
+    "s": {
+      "home": ["gas", "sauce", ["sock", "can", "glass"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#c9d2d2", "s": "l"}, "blue", 0]
+    }
+  },
+  "KI": {
+    "home": "The cooking corner has a kerosene stove or a wood fire. Where wood is used, metal rods may rest across rocks or blocks, or over a hole in the sand.",
+    "c": {
+      "AUD cash": "At a South Tarawa café counter, a customer pays in Australian dollars as the server sets down the coffee. Cards work only in some places, so bring cash.",
+      "Outer-island simplicity": "At a guesthouse on an outer island, a host stirs instant coffee in a mug."
+    },
+    "s": {"home": ["wood", "kettle", ["mug"]]}
+  },
+  "KM": {
+    "cafe": "In Moroni, a small café may serve breakfast and conversation. One has seats indoors and on a terrace.",
+    "land": "Anjouan’s Tsembehou is a steep highland valley. Coffee plots climb green slopes beneath shade trees, mixed with cloves and vanilla. Some Comorian farms grow it beneath bananas and coconut palms.",
+    "f": {
+      "Dahari agricultural fair (foire agricole)": "In Mutsamudu, local growers set out their produce for direct sale as visitors browse the fair."
+    }
+  },
+  "KP": {
+    "cafe": "One café in Pyongyang has exposed brick, a wood-panelled wall, small plants, a chalkboard menu and booths by the window. Another has coloured lights and a counter in the centre.",
+    "dress": "A coffee server in Pyongyang wears a neat brown hat and apron while dripping coffee by hand for a customer.",
+    "s": {
+      "dress": [
+        1,
+        "bar",
+        {"g": "blouse", "c": "#f3ead6", "s": "s", "h": "visor", "e": "#6b4a2f", "x": [["apron", "#6b4a2f"]]},
+        "kettle",
+        0
+      ]
+    }
+  },
+  "KR": {
+    "home": "On the kitchen worktop, sticks of coffee mix sit beside a mug and a kettle. Tear one into the cup, add hot water and stir.",
+    "dress": "In Damyang, the grower Lim tends greenhouse coffee trees in a vest and a cowboy hat.",
+    "s": {
+      "home": ["none", "", ["kettle", "sticks", "mug"]],
+      "dress": [
+        0,
+        "farm",
+        {"g": "shirt", "c": "#8fa3b0", "s": "s", "h": "felt", "e": "#8a6a44", "x": [["vest", "#54604a"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "KZ": {
+    "cafe": "One Almaty café keeps its 1950s plasterwork, parquet, fireplace and old windows. TARY uses carpets, wooden ware and Kazakh household objects. At Kolsai, panoramic glass opens onto terraces.",
+    "dress": "One barista team in Almaty wears denim caps, bright polos and denim trousers.",
+    "s": {
+      "dress": [
+        0,
+        "bar",
+        {"g": "polo", "c": "#e0953a", "s": "s", "l": "trouser", "d": "#50719a", "h": "visor", "e": "#50719a"},
+        "none",
+        0
+      ]
+    }
+  },
+  "LA": {
+    "cafe": "Stands and family shops by the street are small, sometimes just a shed with benches. One open-sided wooden hut faces a pond; a coffee bar in Vientiane has bare concrete, timber and shared tables.",
+    "dress": ""
+  },
+  "LB": {
+    "land": "Beirut stands on a Mediterranean promontory with the curving Corniche, palms, sidewalk cafés and sellers with push-carts. Older streets meet newer high-rises. Lebanon imports its coffee.",
+    "s": {"home": ["gas", "cezve", ["cup", "cup", "water"]]}
+  },
+  "LC": {
+    "home": "At one home in Belle Helene, a De’Longhi machine makes the morning coffee from freshly roasted, peeled beans. Another resident uses a cafetière.",
+    "s": {"home": ["none", "", ["auto", "press", "mug"]]}
+  },
+  "LI": {
+    "cafe": "One Vaduz coffeehouse has leather sofas, pale armchairs and wooden tables. Its seats extend to a covered terrace and a green garden."
+  },
+  "LK": {
+    "cafe": "A rural kopi kade may be a small shop of wooden boards with an open front, a window counter and a plain seat outside. Larger ones are brick, open to the road, with goods on trestles.",
+    "dress": "At a coffee planting in Walapane, someone in a camouflage-print top holds a young coffee seedling.",
+    "s": {
+      "home": ["none", "", ["beans", "egr", "v60", "scale", "kettle"]],
+      "dress": [1, "farm", {"g": "shirt", "c": "#6f7f58", "s": "s", "p": "print"}, "plant", 0]
+    }
+  },
+  "LR": {
+    "cafe": "One café in Monrovia had an air-conditioned room for about 15 to 20 people, a chalkboard menu, colourful tie-dye pillows and printed table runners.",
+    "s": {"home": ["coal", "sauce", ["jar", "mug"]]}
+  },
+  "LS": {
+    "cafe": "In Maseru, Purple has wooden tables under soft lighting. Ouh La La has a shady garden with trees and small tables outside.",
+    "s": {"home": ["elec", "kettle", ["spice", "mug"]]}
+  },
+  "LT": {
+    "cafe": "One Vilnius café has a vintage checked floor, turquoise décor, projections on the wall, bright red seats and industrial lamps.",
+    "dress": "A barista in black stands behind a decorative wooden counter in Vilnius.",
+    "land": "Vilnius has varied Old Town buildings, cobbled streets, small businesses and street art. Nearby Bernardine Garden adds a green park and a fountain.",
+    "f": {
+      "Lietuvos kavos festivalis": "The next edition, on 3 April 2027, is at Compensa: over 25 Baltic exhibitors, tastings, brewing and latte-art finals, workshops, espresso and oat-drink bars, and a DJ."
+    },
+    "s": {
+      "home": ["gas", "kettle", ["hand", "v60", "cup"]],
+      "dress": [0, "bar", {"g": "tee", "c": "#24222a", "s": "s"}, "none", 0]
+    }
+  },
+  "LV": {
+    "c": {
+      "Milk preference": "A customer orders a latte or cappuccino, and the barista foams milk. Another chooses black coffee."
+    },
+    "s": {"home": ["none", "", ["mug", "press", "v60", "moka"]]}
+  },
+  "LY": {
+    "home": "The stovetop is the place: a small Turkish-style pot boils, is lifted and goes back to the burner. Tiny espresso cups wait nearby.",
+    "land": "Tripoli’s old medina has whitewashed narrow lanes, covered souks and courtyard houses beside the harbour. Outside its walls are newer streets and cafés. Libya imports its coffee.",
+    "s": {"home": ["gas", "cezve", ["cup", "cup"]]}
+  },
+  "MA": {
+    "dress": "In one mid-range café the waiter wears a white blouse fitted at the waist, with a small pocket for tips.",
+    "s": {"dress": [0, "floor", {"g": "shirt", "c": "#fbf6ea", "s": "l", "l": "trouser", "d": "#2f2d33"}, "tray", 0]}
+  },
+  "MC": {
+    "cafe": "A city café spills onto small pavement tables beneath brick arches. Indoors are pale wood, banquettes, hanging lights and a broad window to the street.",
+    "dress": "At Cova Palais de la Plage, the waiter serves coffee in an elegant bespoke tuxedo.",
+    "s": {
+      "dress": [
+        0,
+        "floor",
+        {
+          "g": "shirt",
+          "c": "#fbf6ea",
+          "s": "l",
+          "l": "trouser",
+          "d": "#24222a",
+          "x": [["jacket", "#24222a"], ["tie", "#24222a"]]
+        },
+        "tray",
+        0
+      ]
+    }
+  },
+  "MD": {
+    "craft": "Rugs carry diamonds, squares, triangles and rosettes, for example on black with red, green, orange, yellow-beige and pale blue.",
+    "land": "In Chișinău, coffee is drunk among cobbled café lanes, terraces and leafy streets, with preserved older buildings, classical façades and later modern blocks.",
+    "f": {
+      "Julius Meinl Barista Cup": "In Ștefan cel Mare Public Garden and MAIB Park from 10 a.m.: a live barista contest, latte-art demonstrations, coffee and tea."
+    }
+  },
+  "ME": {
+    "land": "In Herceg Novi, stone lanes and stairways climb from the Adriatic waterfront. Tiled roofs, palms and the water of the bay meet the steep hillside.",
+    "s": {"home": ["gas", "cezve", ["bag", "cup"]]}
+  },
+  "MG": {
+    "dress": "At harvest, women wear brightly coloured sarongs.",
+    "s": {
+      "home": ["wood", "pan", ["mortar", "sock", "pot"]],
+      "dress": [
+        1,
+        "farm",
+        {
+          "g": "blouse",
+          "c": "#f3ead6",
+          "s": "s",
+          "l": "sarong",
+          "d": "#d9752e",
+          "q": "print",
+          "n": "L",
+          "h": "straw",
+          "e": "#e4cf98"
+        },
+        "none",
+        0
+      ]
+    }
+  },
+  "MH": {
+    "cafe": "One Majuro coffee shop fills a beige building. Inside, bright white and wooden furniture stand beside breadfruit-leaf designs painted across the walls.",
+    "craft": "Fine pandanus mats are pale cream with black geometric borders of chevrons and diamonds. Older ones add reddish-brown bands."
+  },
+  "MK": {
+    "cafe": "One coffee shop in the Old Bazaar is only about 15 m², under an orange awning. Its door, small tables and chairs are turquoise, with an espresso machine and a shelf above it.",
+    "s": {"home": ["gas", "cezve", ["bag", "cup"]]}
+  },
+  "MM": {
+    "cafe": "A roadside tea shop has low tables, tiny chairs packed close at busy times, and snacks piled on the table. Coffee also appears in modern cafés.",
+    "land": "On the Shan plateau, coffee grows on green slopes among silver-oak and macadamia trees, and around Hopong the farms blend into lush forest. In Chin State, wooded ridges and deep gorges rise behind the farms.",
+    "f": {
+      "2026 Myanmar Coffee Festival": "Exhibitors display coffee beans and explain their products to visitors, who taste samples at the booths. The National Barista Championship shares the Yangon festival."
+    }
+  },
+  "MN": {
+    "cafe": "One hand-brew bar in Ulaanbaatar has a herringbone wood floor, a counter with stools, warm lamps, a woven wall hanging, lounge seats and potted plants by the window.",
+    "craft": "Felt or textile borders in blue, red and brown, with interlocking meanders and curved horn or cloud scrolls.",
+    "f": {
+      "Kofe Naadgai 2026": "At Misheel Expo on November 6, finalists prepare hand-brew coffee, latte art and signature drinks."
+    }
+  },
+  "MT": {
+    "dress": "At their espresso-bar door in Sliema, the baristas of COFFEE & strangers wear black T-shirts with the café’s name.",
+    "c": {
+      "Village café habit": "In a village parish square, older residents meet over coffee at a small café or band-club bar with simple tables, a television in the corner and low prices."
+    },
+    "s": {"dress": [0, "bar", {"g": "tee", "c": "#24222a", "s": "s"}, "none", 0]}
+  },
+  "MU": {"s": {"home": ["gas", "kettle", ["press", "bag", "cup"]]}},
+  "MW": {
+    "cafe": "At Ama Khofi, tables stand outdoors in the grounds of the Four Seasons garden centre, among leafy plants and trees that give shade.",
+    "home": "In one kitchen a pot stands on a small stove beside a smoky hearth, with screens of woven reed and baskets in a brick-walled room. In another, the morning coffee is poured through a tea strainer.",
+    "craft": "Traditional cloth mostly has stripes, sometimes checks. Old natural dyes give shades of brown.",
+    "s": {"home": ["wood", "sauce", ["strainer", "mug"]]}
+  },
+  "MX": {"s": {"home": ["gas", "olla", ["spice", "strainer", "cup"]]}},
+  "MY": {
+    "cafe": "An old-school kopitiam can be a long, narrow tiled shop: painted upper walls, round marble-topped tables, dark wooden chairs, ceiling fans, and old photographs or newspaper clippings on the walls.",
+    "dress": "A farmer adjusts a straw hat beside the coffee rows.",
+    "land": "In Sabah, farms sit in highland villages and Tenom’s green, rolling hills. In Sarawak, smallholders grow coffee under fruit trees, while Johor’s Liberica farms lie low.",
+    "s": {
+      "home": ["gas", "kettle", ["sock", "cup"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#5d7f9a", "s": "s", "h": "straw", "e": "#e4cf98"}, "none", 0]
+    }
+  },
+  "MZ": {
+    "cafe": "One Maputo café is white-tiled, with a round logo on the wall, hanging plants, coffee packets on shelves, a fish tank and wooden tables. In Vilanculos, tables stand in a garden shaded by large trees.",
+    "s": {"dress": [1, "farm", {"g": "tee", "c": "#d8c49a", "s": "s", "h": "visor", "e": "#c9b48a"}, "none", 0]}
+  },
+  "NA": {"s": {"dress": [1, "bar", {"g": "shirt", "c": "#b8332c", "s": "s"}, "none", 0]}},
+  "NE": {
+    "f": {
+      "NICATFEST": "At Palais du 29 Juillet, from 9 a.m.: coffee and tea exhibitions, tastings, workshops, business meetings and cultural performances."
+    }
+  },
+  "NG": {
+    "cafe": "Cafés range from rooms in warm wood to modern work cafés. One has live plants, murals and tie-dye upholstery, another a thatched hut, a timber deck and a terrace with red cushions and umbrellas.",
+    "s": {"home": ["gas", "sauce", ["strainer", "mug"]]}
+  },
+  "NI": {
+    "cafe": "",
+    "s": {
+      "home": ["wood", "pan", ["beans", "mug"]],
+      "dress": [0, "farm", {"g": "tee", "c": "#9a9c98", "s": "s", "h": "straw", "e": "#e4cf98"}, "none", 0]
+    }
+  },
+  "NL": {
+    "cafe": "One café in Middelburg has a small door in an eighteenth-century house, a plank floor, exposed beams and a stove. Bentwood chairs stand by bright windows facing the old fish market.",
+    "land": "A canal city: parallel waterways, bridges and streets beside historic façades and café terraces. The coffee comes from abroad.",
+    "s": {
+      "home": ["none", "", ["drip", "caps", "press", "egr", "cup"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#fbf6ea", "s": "l"}, "none", 0]
+    }
+  },
+  "NO": {
+    "cafe": "Oslo’s Stockfleths has a modern Nordic room with window seats facing a square. One tiny café in Bergen has stone walls, and seats outside beside a white wall on a cobbled lane.",
+    "home": "A filter coffee maker sits on the kitchen counter with a paper filter over its glass carafe; someone pours a mug. A press pot is common in the kitchen too.",
+    "c": {
+      "Morning coffee is central": "At breakfast, a Norwegian sits down with a mug of coffee beside the morning food, as 74 in 100 do."
+    },
+    "s": {
+      "home": ["none", "", ["drip", "mug", "press"]],
+      "dress": [
+        0,
+        "bar",
+        {"g": "shirt", "c": "#fbf6ea", "s": "l", "l": "trouser", "d": "#33425c", "x": [["apron", "#5a5a5c"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "NP": {
+    "cafe": "One coffee room in Patan has wooden tables on a balcony and an open kitchen. One Himalayan Java café has a bare cement floor, exposed metal roof supports, glass walls, bookshelves and mixed seats.",
+    "dress": "One grower wears a topi among the hillside coffee plants. Another works in a patterned cap and a dark vest.",
+    "s": {
+      "dress": [
+        0,
+        "farm",
+        {"g": "shirt", "c": "#c9b48a", "s": "s", "h": "skull", "e": "#a5382b", "x": [["vest", "#3f3d46"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "NR": {"craft": "Pale pandanus strips, tightly woven, with thin lines or borders of black or dark-brown hibiscus fibre."},
+  "NZ": {
+    "cafe": "In Christchurch some cafés have bare walls, concrete floors, wooden tables and black chairs; others sage-green walls, charcoal ceilings, timber floors and round lamps. C1 fills a former post office.",
+    "s": {"home": ["none", "", ["kettle", "press", "mug"]]}
+  },
+  "OM": {
+    "cafe": "In Birkat al Mouz, a restored mud-house café mixes bamboo chairs with modern furniture and looks out on palms and falaj channels. In Nizwa, cafés sit above souq shops, with rooftop seats facing the fort.",
+    "s": {"home": ["gas", "dallah", ["cup", "cup"]]}
+  },
+  "PA": {
+    "s": {"dress": [1, "farm", {"g": "hubbard", "c": "#c8443a", "s": "s", "p": "print", "n": "L", "f": "boot"}, "none", 0]}
+  },
+  "PE": {
+    "cafe": "One café in Chachapoyas fills an old colonial house: tall ceilings, wooden balconies, furniture of reclaimed wood, hanging plants, local art, a terrace and a reading corner.",
+    "home": "At breakfast, a small jar of dark coffee essence and cups sit on the table. Someone pours hot water into the cups, and each drinker adds essence to taste.",
+    "s": {
+      "home": ["none", "", ["essence", "kettle", "cup", "cup"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#c2a15e", "s": "l", "h": "felt", "e": "#7a5a38"}, "none", 0]
+    }
+  },
+  "PG": {
+    "cafe": "One Port Moresby café has an air-conditioned dining room and a garden deck with lounge chairs and hanging plants. A branch on the waterfront has seats facing the harbour.",
+    "craft": "The Goroka bilum is looped by hand, often in vivid acrylic, its patterns built from colour: black, milky white, brown, red and yellow.",
+    "s": {"home": ["wood", "kettle", ["jar", "mug"]]}
+  },
+  "PH": {
+    "cafe": "One coffee shop in Lipa has small round tables, a long couch and modern chairs, with bare Edison bulbs overhead.",
+    "dress": "In Bukidnon, a worker sorts coffee cherries in a blue patterned shirt and light trousers.",
+    "s": {
+      "home": ["none", "", ["kettle", "sticks", "mug"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#4f77a5", "s": "s", "p": "check", "l": "trouser", "d": "#d9d2c4"}, "none", 0]
+    }
+  },
+  "PK": {
+    "cafe": "One colourful café feels like a living room, with tables and sofas, large windows that let in daylight, and some seats outside on a shared shopping lane.",
+    "craft": "Ajrak cloth has repeating geometric blocks and a contrasting centre framed by borders, in indigo, red, white and black.",
+    "land": "In northern Khyber Pakhtunkhwa, the Kaghan Valley has steep, partly wooded slopes around the Kunhar River, with terraces and small coffee plots among orchards and food gardens."
+  },
+  "PL": {
+    "home": "On the counter stand a kettle and a glass or mug: some people still pour grounds into a glass. Today’s kitchens also have moka pots, espresso machines or capsules.",
+    "dress": "A café barista may wear a shirt, polo or T-shirt with a waist apron or a bib apron. The style follows the café.",
+    "land": "Łódź has a long straight street of 19th-century tenements and palaces, with former brick factories and narrow inner courtyards behind the façades. Coffee is drunk in cities, not grown in Polish fields.",
+    "c": {
+      "Strong coffee identity": "“Polish” coffee once meant a strong cup with rich cream, and “German” coffee a thin, weak brew."
+    },
+    "s": {
+      "home": ["none", "", ["kettle", "glass", "moka"]],
+      "dress": [1, "bar", {"g": "tee", "c": "#a5524a", "s": "s", "x": [["apron", "#efe6d2"]]}, "none", 0]
+    }
+  },
+  "PS": {
+    "cafe": "Old-town cafés fill historic stone buildings or courtyards. One upstairs café in Ramallah has white walls, turquoise windows, old film posters and a balcony; modern ones have wide windows and tiled floors.",
+    "land": "Hilltop villages stand above valleys, with clustered limestone houses and stone terraces of olives, figs and vines. In towns, narrow old alleys sit beside newer concrete blocks. The coffee is imported.",
+    "s": {"home": ["gas", "sauce", ["strainer", "thermos", "cup"]]}
+  },
+  "PT": {
+    "cafe": "Café Santa Cruz is a tall vaulted room with stained-glass windows, dark wood, marble-topped tables, leather chairs and wrought-iron chandeliers.",
+    "craft": "Square azulejo tiles repeat like a carpet or run along a border, in blue on white, or blue with green and yellow, sometimes with flowers.",
+    "c": {
+      "Drink on the spot": "At a neighbourhood pastelaria, customers sit at small tables with coffee and pastries, while a hurried local drinks a small espresso at the counter. Few carry a cup away."
+    }
+  },
+  "PW": {
+    "cafe": "In central Koror, a café may share a small shop with souvenirs. One has books, posters and other objects around the room.",
+    "land": "Babeldaob has rolling forested hills, mangroves along the coast and narrow palm-fringed beaches. Koror is the compact island town where cafés cluster along Main Street. The coffee is imported."
+  },
+  "PY": {
+    "cafe": "A small café in the city centre sits at the back of a gallery, with Paraguayan artworks on the walls and tables outside. Newer cafés may have large glass doors, a front counter and tables upstairs.",
+    "craft": "Fine Ao po’i cotton embroidery has small repeated plants and animals, for example in beige thread on green cloth."
+  },
+  "QA": {
+    "dress": "A barista at a Doha event wears a white shirt, black trousers and black shoes.",
+    "s": {"dress": [0, "bar", {"g": "shirt", "c": "#fbf6ea", "s": "l", "l": "trouser", "d": "#24222a"}, "none", 0]}
+  },
+  "RO": {
+    "cafe": "City specialty cafés have tables of wood and metal, an open bar, large bulbs, and plain brown, white or black with touches of green. Some have broad windows, handmade furniture and small plants.",
+    "land": "Bucharest’s Lipscani quarter has cobbled pedestrian lanes, café terraces and restored historic façades beside weathered ones. Romania imports its coffee.",
+    "s": {"home": ["none", "", ["egr", "kettle", "cup", "cup"]]}
+  },
+  "RS": {
+    "cafe": "An older kafana may have dark wood panels, a zinc bar, low wooden stools and old lamps. Newer cafés have concrete walls, white-tiled counters, pale stone tables, rattan shades and plants.",
+    "dress": "A Belgrade café team wears matching aprons.",
+    "land": "Belgrade’s old centre runs down cobbled streets toward Kalemegdan Park and its fortress, above the meeting of the Sava and the Danube. 19th-century façades and café gardens line the pedestrian streets.",
+    "s": {
+      "home": ["gas", "cezve", ["bag", "cup"]],
+      "dress": [1, "bar", {"g": "tee", "c": "#efe6d2", "s": "s", "x": [["apron", "#8a3a32"]]}, "none", 0]
+    }
+  },
+  "RU": {
+    "land": "In Moscow, low historic houses stand beside ponds. In St Petersburg, a park has a stone-vaulted grotto, with summer tables by the pond among the trees.",
+    "s": {"home": ["gas", "cezve", ["egr", "esp", "mug"]]}
+  },
+  "RW": {
+    "home": "In one home of coffee growers, a pot sits over an open fire. A wooden ladle turns the beans, a metal plate cools them, and a mortar and a mesh box grind and sieve them.",
+    "dress": "Pickers wear a salmon-coloured vest: its colour helps them tell which cherries are ripe.",
+    "c": {
+      "Café as third place": "At Kivu Noir, a pair meets on the balcony while laptop users sip espresso and latte. At Question Coffee, guests queue at the till."
+    },
+    "s": {
+      "home": ["wood", "sauce", ["mortar", "strainer", "beans"]],
+      "dress": [
+        1,
+        "farm",
+        {"g": "tee", "c": "#efe6d2", "s": "s", "h": "headwrap", "e": "#d3a548", "x": [["vest", "#e58a72"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "SA": {
+    "cafe": "At a heritage café in Jeddah, rooftop sofas are piled with colourful cushions among clay urns and carved wooden rails, with Al-Balad’s latticed windows and old buildings stretching toward the Red Sea.",
+    "dress": "At Al-Dayer, farmers wear a plain shirt, a wraparound wizrah, a belt and a headband of aromatic plants.",
+    "s": {
+      "home": ["none", "", ["esp", "egr", "bag", "cup"]],
+      "dress": [
+        0,
+        "farm",
+        {
+          "g": "shirt",
+          "c": "#efe6d2",
+          "s": "s",
+          "l": "sarong",
+          "d": "#4a6a5a",
+          "n": "M",
+          "h": "wreath",
+          "e": "#5f8a4a",
+          "x": [["sash", "#8a5a34"]],
+          "b": 1,
+          "f": "sandal"
+        },
+        "none",
+        0
+      ]
+    }
+  },
+  "SB": {
+    "craft": "Barkcloth differs by island: on Isabel it has indigo-blue designs, in the eastern Santa Cruz islands rectangular panels of fine hatched diamonds.",
+    "f": {
+      "SolChoc Cocoa & Chocolate Festival": "At the Coral Sea Resort, visitors tasted chocolate from plates patterned with cocoa pods, and the staff wore matching T-shirts. The family fair had chocolate stalls and live cooking."
+    }
+  },
+  "SC": {
+    "land": "Victoria’s tightly packed streets have painted stone and wooden houses, with steep mountain slopes at their edge and the coast nearby. The beans people buy are imported.",
+    "c": {
+      "Sweet, black coffee": "At home or in a small café, someone drinks a strong, sweet cup. In older days it was black, and children got the weaker second or third brew."
+    }
+  },
+  "SD": {
+    "dress": "A woman preparing coffee in Khartoum wears traditional Sudanese clothing.",
+    "c": {
+      "Eastern daily rounds": "In Kassala, people gather on small woven wooden stools as a server pours jabana flavoured with ginger. In the east, people drink it about four times a day."
+    },
+    "s": {"home": ["coal", "pan", ["mortar", "jebena", "cup"]], "dress": [1, "home", {}, "jebena", 0]}
+  },
+  "SE": {
+    "dress": "A barista wears a T-shirt, polo or shirt under a bib apron. Servers often wear a waist apron with pockets.",
+    "land": "Stockholm’s old centre has steep cobbled lanes, faded mustard and rust-coloured townhouses, small squares and waterways, with cafés among its streets and islands. The coffee is imported.",
+    "s": {
+      "home": ["none", "", ["drip", "mug"]],
+      "dress": [0, "bar", {"g": "tee", "c": "#5d7f9a", "s": "s", "x": [["apron", "#efe6d2"]]}, "none", 0]
+    }
+  },
+  "SG": {
+    "land": "Neighbourhood kopitiams and hawker stalls sit at street level under public housing. Older districts have narrow rows of shophouses, sheltered walkways and small planted streets.",
+    "c": {
+      "Traditional roast": "At a kopitiam today, the powder comes from a factory. The old batch took eight parts beans to two of sugar and margarine, with salt halfway and sugar last."
+    },
+    "s": {
+      "home": ["gas", "moka", ["kettle", "v60", "hand", "cup"]],
+      "dress": [0, "bar", {"g": "tee", "c": "#f3efe6", "s": "n"}, "none", 1]
+    }
+  },
+  "SI": {
+    "cafe": "Cafés spill onto the river embankments: small tables under umbrellas face the water and pastel façades. One room in Ljubljana has wood panels and high stools behind a discreet green front.",
+    "s": {"home": ["gas", "cezve", ["cup", "moka"]]}
+  },
+  "SK": {
+    "cafe": "A contemporary room may have wood, white walls and a few plants, with seats on a terrace. A café in Galanta castle has two lounges, vaulted ceilings, historic furniture and family portraits.",
+    "s": {"home": ["gas", "moka", ["kettle", "press", "cup"]]}
+  },
+  "SL": {"s": {"home": ["coal", "sauce", ["sticks", "mug"]]}},
+  "SM": {
+    "land": "Mount Titano’s steep crest is densely built: irregular streets wind between medieval stone walls and buildings toward three towers, while the slopes fall sharply away from the ridge."
+  },
+  "SN": {
+    "dress": "One coffee seller in Kaolack serves customers in a loose, wide Baay Lahat caftan.",
+    "land": "Dakar’s mostly flat ground carries busy streets and curbside stalls. In Casamance, leafy roads, palms and the Casamance River frame Ziguinchor. Coffee is drunk here, not grown.",
+    "s": {
+      "home": ["gas", "pan", ["strainer", "pot", "cup"]],
+      "dress": [0, "street", {"g": "boubou", "c": "#7a6a9a", "s": "s", "f": "sandal"}, "cup", 0]
+    }
+  },
+  "SO": {
+    "cafe": "One café in Mogadishu has white walls, ceilings and floors, plants, and cushions of Somali fabric. Another has broad arched windows and a counter made from reclaimed wood."
+  },
+  "SR": {
+    "cafe": "In Paramaribo, Coffee Mama is in a white wooden house with a balcony. Another café has a wooden counter and tables, art and flags on the walls, sofas and low tables."
+  },
+  "SS": {
+    "cafe": "A modern coffeehouse in the Nairobi style, with a room indoors and seats outside.",
+    "land": "In Western Equatoria, coffee farms lie in hilly country with dense forest toward the Imatong Mountains. Around Nzara, tall Excelsa trees stand above smaller, pruned coffee bushes.",
+    "f": {
+      "South Sudan International AgroFood Expo": "The five-day show at Freedom Hall brings local and international exhibitors together with farmers, vendors and investors. Its first edition was planned for 27 to 31 January 2026."
+    }
+  },
+  "ST": {
+    "cafe": "One room at Monte Café has blue wooden walls, wooden chairs and yellow-patterned tablecloths. Diogo Vaz has a bright, spare shop with green benches, and glass tables outside facing the sea.",
+    "dress": "At Roça Monte Café, the head of production wears a white cap and a yellow apron.",
+    "f": {
+      "Feira Agrícola Nacional": "One year the fair opened at 6 a.m. and filled three streets in a U around Patrice Lumumba Preparatory School: farm produce, fish, live animals, local foods and bands."
+    },
+    "s": {
+      "dress": [
+        0,
+        "bar",
+        {"g": "shirt", "c": "#e9e2d0", "s": "s", "h": "visor", "e": "#f3ead6", "x": [["apron", "#e0b63a"]]},
+        "none",
+        0
+      ]
+    }
+  },
+  "SV": {
+    "cafe": "One coffee lab in San Salvador has white walls, large windows and an open bar with flasks and burners. A small café in La Palma is in a white adobe house, with wooden furniture and floors of local stone.",
+    "home": "In an ordinary kitchen, a woman prepares the family’s quick cup with soluble coffee and the household’s usual measure of sugar.",
+    "s": {
+      "home": ["gas", "kettle", ["jar", "sugar", "mug"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#f7f2e6", "s": "s"}, "none", 0]
+    }
+  },
+  "SY": {
+    "land": "In Old Damascus, narrow lanes and a covered souq run past stone gates and shops. Holes in the market’s metal roof scatter spots of sunlight across black basalt paving. Syria imports its green coffee."
+  },
+  "SZ": {"s": {"home": ["wood", "sauce", ["jar", "mug"]]}},
+  "TG": {
+    "cafe": "One Kawa kiosk is green and white. A coffee bar in Lomé serves at a counter, with its roasting machine behind glass at the back.",
+    "s": {"home": ["gas", "kettle", ["jar", "can", "mug"]]}
+  },
+  "TH": {
+    "dress": "One Karen coffee farmer in the north wears a hand-painted T-shirt, an embroidered cotton shoulder bag, fisherman trousers and slides.",
+    "s": {
+      "home": ["none", "", ["kettle", "thermos", "jar", "drip", "mug"]],
+      "dress": [
+        0,
+        "farm",
+        {"g": "tee", "c": "#54707a", "s": "s", "l": "wide", "d": "#4a4a5c", "x": [["bag", "#a5382b"]], "f": "sandal"},
+        "none",
+        0
+      ]
+    }
+  },
+  "TJ": {
+    "dress": "",
+    "c": {
+      "Imported-coffee pricing": "A customer receives coffee at a Dushanbe café. Imported coffee is rather costly: around 25 somoni on average in 2024.",
+      "Urban specialty scene": "In Dushanbe, café counters serve espresso-based drinks. Outside the cities, coffee is mainly brewed at home or drunk at gatherings."
+    }
+  },
+  "TL": {
+    "cafe": "One café in Dili is an open upstairs room with a blue curtain, blue-covered tables, a bookcase and seats at the counter. Another has a small round table, four chairs and framed pictures on a plywood wall.",
+    "c": {
+      "Strong sweet default": "In a village, dark beans are roasted in a pan over the flame. The coffee is filtered through cloth and served with sugar and no milk."
+    },
+    "s": {"home": ["elec", "kettle", ["sock", "mug"]]}
+  },
+  "TM": {
+    "cafe": "One café in Ashgabat has a square white exterior. Inside are mismatched seats, wooden tables, lamps on bare wires and artwork.",
+    "land": "In Ashgabat, broad straight boulevards pass white-marble buildings. Dry ground and the Kopet Dag mountains lie beyond, with few planted trees. The beans are imported.",
+    "c": {
+      "Finishing your plate": "At a family meal, a guest takes food from the shared platter and thanks the host. People disagree about leaving some food on the plate.",
+      "Western tea habit": "At a tea table in western Turkmenistan, black tea is served with camel milk in a small bowl without a handle."
+    },
+    "f": {
+      "International Trade and Services exhibition-fair": "In the CCI exhibition hall in April 2025, NesilCoffee had a booth and announced instant coffees with hazelnut, pistachio and pumpkin."
+    }
+  },
+  "TN": {
+    "land": "Coffee is drunk in the narrow, shaded lanes of the Tunis medina, or in hillside Sidi Bou Said, with white houses, blue doors, bougainvillea and the gulf beyond. It is imported.",
+    "f": {
+      "Festival international du thé et du café": "Across Nabeul and Tunis, March 14 to 16, 2025: tastings of tea and coffee, roaster demonstrations, workshops and Ramadan pastries. The last day was National Traditional Costume Day.",
+      "Le Printemps du Café": "At Kram’s exhibition hall: roaster stands and espresso machines for tastings, latte-art demonstrations and workshops, with stalls of pastry, viennoiserie and ice cream.",
+      "Tunis Coffee Festival": "At the Kram Exhibition Palace, coffee companies show equipment and host tastings, cuppings and workshops. The Barista Championship includes rounds of latte art and cezve."
+    },
+    "s": {
+      "home": ["gas", "cezve", ["blossom", "cup"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#f3ead6", "s": "l", "x": [["jacket", "#7a2230"]]}, "none", 0]
+    }
+  },
+  "TR": {
+    "home": "A long-handled copper cezve sits on a gas hob. Small fincan cups wait nearby as the cook watches the foam rise, and pours.",
+    "s": {"home": ["gas", "cezve", ["cup", "cup"]]}
+  },
+  "TV": {
+    "c": {
+      "Practical everyday coffee": "At breakfast at home, a person may have coffee with bread or fruit, one of several simple choices."
+    }
+  },
+  "TW": {
+    "cafe": "An older Taipei shop has a narrow entrance with beans and coffee tools on display, a large roaster and biscuit jars. Inside are small wooden tables and chairs, with more seats upstairs.",
+    "home": "At a kitchen worktop, someone brews by hand beside beans, a small grinder, a kettle, a dripper and filter, with a mug ready.",
+    "dress": "On the coffee slope: a conical sunhat, plain field clothes and rubber boots, a small knife at the waist and a harvest bucket in hand.",
+    "s": {
+      "home": ["none", "", ["beans", "egr", "goose", "v60", "mug"]],
+      "dress": [
+        1,
+        "farm",
+        {
+          "g": "shirt",
+          "c": "#6f8a7a",
+          "s": "l",
+          "l": "trouser",
+          "d": "#4a5a5a",
+          "h": "cone",
+          "e": "#d9b978",
+          "f": "boot"
+        },
+        "none",
+        0
+      ]
+    }
+  },
+  "TZ": {
+    "cafe": "A street or market stop in the open: sellers carry the pot and cups, and customers stand or sit beneath shade trees. On Zanzibar, a small square may have stone benches against the house walls.",
+    "dress": "Pickers wear ordinary tops, some with headscarves or straw hats. One man wears a green work shirt and a straw hat.",
+    "land": "On the volcanic slopes of Kilimanjaro and Meru, coffee grows beneath bananas and taller shade trees. In the southern highlands its rows cover rolling uplands; in Kagera it grows by Lake Victoria.",
+    "f": {
+      "Taste of Harvest Tanzania Fine Coffee Competition": "At City Coffee in Mbeya, cuppers judged Arabica and Robusta lots of the 2025–26 season."
+    },
+    "s": {"dress": [0, "farm", {"g": "shirt", "c": "#4f7d4a", "s": "s", "h": "straw", "e": "#e4cf98"}, "none", 0]}
+  },
+  "UA": {
+    "cafe": "Compact coffee points: a kiosk or small café with an espresso machine, stacked cups, a counter and a pastry case. In Lviv’s old town, a café may have old photos and a small street terrace.",
+    "dress": "A barista wears a plain dark or grey T-shirt, an apron, dark trousers and comfortable closed sneakers.",
+    "land": "Coffee belongs to the city: Lviv’s historic Virmenska Street, or Kyiv’s broad central avenue with its chestnut trees and large postwar façades. It is imported.",
+    "s": {
+      "home": ["gas", "cezve", ["moka", "v60", "jar", "cup"]],
+      "dress": [
+        1,
+        "bar",
+        {
+          "g": "tee",
+          "c": "#4a4a4e",
+          "s": "s",
+          "l": "trouser",
+          "d": "#2f2d33",
+          "x": [["apron", "#6b5a4a"]],
+          "f": "sneak"
+        },
+        "none",
+        0
+      ]
+    }
+  },
+  "UG": {
+    "s": {
+      "dress": [
+        1,
+        "farm",
+        {
+          "g": "dress",
+          "c": "#c8577a",
+          "s": "s",
+          "p": "print",
+          "h": "headwrap",
+          "e": "#e0a83a",
+          "x": [["sash", "#e0a83a"]]
+        },
+        "none",
+        0
+      ]
+    }
+  },
+  "US": {
+    "cafe": "An older espresso room in San Francisco has windows to the street, framed photos, a mural, wooden furniture and mosaic-topped tables. Some in Seattle have alley entrances, brick walls and art.",
+    "home": "On an ordinary kitchen counter, a coffee maker sits beside glasses and a mug. In the morning light, someone pours brewed coffee into the cup.",
+    "craft": "One regional craft: Pomo baskets in medium tan, twined with red or black triangles, diamonds and zigzags in horizontal bands.",
+    "land": "On Hawaii’s Big Island, neat coffee rows climb red volcanic slopes with the Pacific beyond. Near Santa Barbara, coffee grows on hilly coastal terraces among avocado trees, with mountains and sea nearby.",
+    "s": {
+      "home": ["none", "", ["drip", "glass", "mug"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#5a7a8f", "s": "l", "l": "trouser", "d": "#8a7a5c"}, "none", 0]
+    }
+  },
+  "UY": {
+    "dress": "At one bar in Montevideo, the server wears a white shirt with blue collar and cuffs under a dark-blue denim apron with brown trim and an embroidered pocket.",
+    "land": "Montevideo’s Ciudad Vieja has cobbled streets and plazas with palms, old façades and murals. Farther southeast, a promenade, broad sandy beaches and apartment blocks follow the Río de la Plata.",
+    "s": {
+      "home": ["gas", "moka", ["jar", "cup"]],
+      "dress": [0, "bar", {"g": "shirt", "c": "#fbf6ea", "s": "l", "x": [["apron", "#2f4268"]]}, "none", 0]
+    }
+  },
+  "UZ": {
+    "home": "One Tashkent resident grinds the beans in her kitchen, brews them in a Turkish pot and mixes the coffee with oat milk.",
+    "land": "Coffee is drunk in the shaded streets of Tashkent, or among the high earthen walls, narrow cobbled lanes and historic buildings of Khiva. The country imports it.",
+    "s": {"home": ["gas", "cezve", ["egr", "milk", "cup"]]}
+  },
+  "VA": {
+    "cafe": "At one café in the Vatican Museums, coffee is served at a counter. Outside, broad parasols shade seats beside the green Square Garden, facing the Pinacoteca."
+  },
+  "VE": {
+    "home": "On the counter, a pot or kettle heats the water. A cloth manga hangs from a metal colador over a cup or serving jug, and the coffee is poured through it.",
+    "dress": "A coffee grower in Portuguesa works in rubber boots and work trousers.",
+    "f": {
+      "EICEV 2026": "The fifth edition was suspended before opening after the June earthquakes. 51 lots had reached the national round."
+    },
+    "s": {
+      "home": ["gas", "kettle", ["sock", "cup"]],
+      "dress": [0, "farm", {"g": "shirt", "c": "#b98a4c", "s": "l", "l": "trouser", "d": "#5a5a4a", "f": "boot"}, "none", 0]
+    }
+  },
+  "VN": {
+    "dress": "A grower works among the plants in a straw hat. Harvest workers nearby wear plain shirts.",
+    "s": {
+      "home": ["none", "", ["kettle", "phin", "can", "glass"]],
+      "dress": [
+        1,
+        "farm",
+        {"g": "shirt", "c": "#8a6f9a", "s": "l", "l": "trouser", "d": "#3f3d46", "h": "cone", "e": "#e4cf98"},
+        "none",
+        0
+      ]
+    }
+  },
+  "VU": {
+    "cafe": "At Tanna Coffee, an old church building houses the roastery, while a shaded café deck sits in a garden near Mele Bay.",
+    "f": {
+      "Barista Vanuatu": "At La Tentation in Port Vila, contestants prepare espresso, cappuccino and signature drinks for international judges.",
+      "Vanuatu National Barista Competition": "In 2013, competitors from Santo and elsewhere worked at Port Vila’s Seafront Stage. APTC trainers judged over two days, and hospitality students helped."
+    }
+  },
+  "WS": {
+    "cafe": "Apia’s Nourish Café is a modern, light-filled, air-conditioned room with many tables, plus a patio shaded by plants."
+  },
+  "XK": {
+    "cafe": "City cafés set small tables on the pavement beside pedestrian streets; simpler ones have white plastic chairs and a plain counter. Inside you may find brick, dark wood, books, old lamps and antiques.",
+    "craft": "Woven rugs repeat diamonds, triangles and squares in strong red and blue on a dark ground, with accents of yellow-orange.",
+    "s": {"home": ["gas", "cezve", ["cup", "cup"]]}
+  },
+  "YE": {
+    "cafe": "Sana’a has small courtyard stops with wooden benches off the souk alleys, and specialty cafés with Yemeni art, locally made furniture and an outdoor patio.",
+    "s": {
+      "dress": [
+        1,
+        "farm",
+        {"g": "gown", "c": "#41658a", "s": "s", "p": "print", "n": "L", "h": "sunveil", "e": "#e4cf98"},
+        "none",
+        0
+      ]
+    }
+  },
+  "ZA": {
+    "cafe": "One Cape Town café has pale minimalist walls, a concrete counter and pavement tables with a view of Table Mountain. One on the South Coast has a stone floor, timber beams, woven lamps and a deck among lagoon reeds.",
+    "land": "Inland at Assagay, shaded coffee grows on misty slopes of red soil among macadamia and avocado. Farther south, farms by the coast sit in low river valleys with subtropical plants.",
+    "s": {"home": ["none", "", ["kettle", "press", "beans", "mug"]]}
+  },
+  "ZM": {
+    "dress": "At a coffee nursery, a woman wears wellington boots and a bright floral shirt. Men wear plain shirts and jeans or work trousers, sometimes a cap.",
+    "s": {
+      "dress": [
+        1,
+        "farm",
+        {"g": "shirt", "c": "#c8577a", "s": "s", "p": "print", "l": "trouser", "d": "#4a5a6a", "f": "boot"},
+        "none",
+        0
+      ]
+    }
+  },
+  "ZW": {
+    "cafe": "One café in Harare has a white and stone-grey interior, a green banquette, pale lounge chairs, small round tables and wall lights. Customers also line up for takeaway."
+  }
+}

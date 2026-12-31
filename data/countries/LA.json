@@ -1,0 +1,1028 @@
+{
+  "iso": "LA",
+  "name": "Laos",
+  "region": "Asia",
+  "sub": "South-Eastern Asia",
+  "grows": "yes",
+  "culture": "French colonists introduced coffee around 1915, centering production on the volcanic Bolaven Plateau. War and rust pushed farmers toward Robusta, while Arabica was revived for specialty markets. Locals traditionally brew strong coffee through a cloth sock into condensed milk, drinking it hot or iced.",
+  "cultureSrc": "https://baristamagazine.com/a-look-at-specialty-coffee-culture-in-laos/",
+  "growing": "Laos is described as the region's third-largest producer, about one million 60 kg bags a year, with more than 95% from the Bolaven Plateau.",
+  "growingSrc": "https://www.laoscoffee.org/",
+  "capital": "Vientiane",
+  "lang": "lo-LA",
+  "top": 1639,
+  "tonnes": [25800, "2023/24"],
+  "beans": [
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Bolaven Plateau",
+      "note": "High-altitude C. canephora, historically dominant and dry-processed.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "robusta"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Coffea arabica",
+      "where": "Bolaven Plateau and northern provinces",
+      "note": "Rust-resistant dwarf Arabica now widely planted.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Bolaven Plateau",
+      "note": "Older French-era planting valued in specialty markets.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "typica"
+    },
+    {
+      "n": "Java",
+      "sp": "Coffea arabica",
+      "where": "Bolaven Plateau",
+      "note": "Specialty Arabica gaining attention.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "geisha"
+    },
+    {
+      "n": "Yellow Caturra",
+      "sp": "Coffea arabica",
+      "where": "Bolaven Plateau",
+      "note": "Specialty Arabica used by newer farms.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "bourbon",
+      "par": [["form of", "Caturra"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Coffea arabica",
+      "where": "Bolaven Plateau",
+      "note": "Specialty lot won Laos' first online auction at $37.6/kg in 2022.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "geisha"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Bolaven Plateau",
+      "note": "Rare, about 2% of Bolaven output; often living fences.",
+      "src": "https://www.laoscoffee.org/varieties",
+      "shape": "liberica"
+    },
+    {
+      "n": "Catimor (T 5175, T 8667, LC 1662, P 86, P 88, P 90)",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau / Paksong, northern provinces",
+      "note": "Rust-resistant dwarf Arabica; dominant since 1993; recommended for Bolovens above 1,000 m",
+      "src": "https://www.fao.org/4/AE939E/ae939e03.htm",
+      "shape": "arabica"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau, Paksong area",
+      "note": "Bourbon mutant from Brazil; red and yellow types; grown at Phoumon village (960 m)",
+      "src": "https://www.fao.org/4/AE939E/ae939e09.htm",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catuai",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau; trials at Ban Itou",
+      "note": "Cross of Caturra x Mundo Novo; very high yield; adapted to poor management",
+      "src": "https://www.fao.org/4/AE939E/ae939e03.htm",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "SL 34",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau (recommended)",
+      "note": "Kenyan French-mission selection; large bean, drought tolerant",
+      "src": "https://www.fao.org/4/AE939E/ae939e03.htm",
+      "shape": "arabica"
+    },
+    {
+      "n": "SL 28",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau (recommended)",
+      "note": "Bourbon selection from Kenya; large bean, drought tolerance",
+      "src": "https://www.fao.org/4/AE939E/ae939e03.htm",
+      "shape": "arabica"
+    },
+    {
+      "n": "SL 6",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau (recommended)",
+      "note": "Kenya selection; resistant to rust race II; large bean",
+      "src": "https://www.fao.org/4/AE939E/ae939e03.htm",
+      "shape": "arabica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Bolaven Plateau (historic)",
+      "note": "French colonial-era planting; high yield, disease resistant; bloom/harvest later than Typica",
+      "src": "http://paksong-highland.com/ourcoffee",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Mundo Novo",
+      "sp": "Arabica",
+      "where": "Paksong Highland plantation (22 varieties)",
+      "note": "Widely grown; high yield; susceptible to rust",
+      "src": "http://paksong-highland.com/ourcoffee",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "SJ133",
+      "sp": "Arabica",
+      "where": "Paksong Highland plantation",
+      "note": "Local Paksong-developed variety from Catimor; high yield, unique fragrance",
+      "src": "http://paksong-highland.com/ourcoffee",
+      "shape": "arabica"
+    },
+    {
+      "n": "Yellow Catuai",
+      "sp": "Arabica",
+      "where": "Houaphan, Xam Neua",
+      "note": "Named by Yuni Coffee among its single-origin varieties",
+      "src": "https://www.yunicoffeeco.com/our-coffee",
+      "shape": "bourbon",
+      "par": [["form of", "Catuai"]]
+    },
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {"n": "SL-34", "shape": "sl", "par": [["selected from", "Bourbon"], ["selected from", "French Mission"]]},
+    {"n": "SL-6", "shape": "arabica"}
+  ],
+  "regions": [
+    {
+      "id": "region:bolaven-plateau-paksong-laos",
+      "n": "Bolaven Plateau – Paksong",
+      "x": 1.893,
+      "y": -3.34,
+      "area": "Paksong and Batieng districts, Champasak",
+      "alt": "800–1,350 m",
+      "lo": 800,
+      "hi": 1350,
+      "harvest": "Arabica Oct–Dec; Robusta Dec–Feb",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed Arabica; washed and natural Robusta",
+      "vars": "Catimor, Typica, Yellow Caturra",
+      "cup": "Washed Arabica: red apple, caramel, milk chocolate; washed Robusta: dark chocolate, malt",
+      "near": "Champasak",
+      "lat": 14.89204,
+      "lon": 105.87787,
+      "visit": "Cafés at km 40, Yrou Coffee at 1,300 m, Paksong Highland estate; Tad Fane waterfalls",
+      "src": "https://www.laoscoffee.org/champasak"
+    },
+    {
+      "id": "region:dak-cheung-sekong-laos",
+      "n": "Dak Cheung (Sekong)",
+      "x": 2.71,
+      "y": -2.873,
+      "area": "Sekong, Dak Cheung district (Katu, Talieng, Yae communities)",
+      "alt": "Highland, near Vietnam border",
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "17 village processing centres (SuPER WE project)",
+      "vars": "Arabica and Robusta",
+      "cup": "Emerging specialty; Khounxay & Dakden won 2023 competition",
+      "near": "Sekong",
+      "lat": 15.34582,
+      "lon": 106.72368,
+      "visit": "Trek villages, Tad Faek and Tad Se Noi waterfalls",
+      "src": "https://www.laoscoffee.org/sekong"
+    },
+    {
+      "id": "region:houameuang-houaphan-laos",
+      "n": "Houameuang (Houaphan)",
+      "x": 0.108,
+      "y": 2.214,
+      "area": "Houaphan, Houameuang district",
+      "alt": "1,200–1,300 m",
+      "lo": 1200,
+      "hi": 1300,
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Full washed, 24–48 h fermentation",
+      "vars": "Java, Catimor (mixed)",
+      "cup": "Black tea, fresh sugarcane, bright citrus",
+      "near": "Houaphan (Xam Nua)",
+      "lat": 20.41591,
+      "lon": 104.04838,
+      "visit": "Kniang minority farm group; via Xam Neua",
+      "src": "https://www.yunicoffeeco.com/shop/p/hua-meuang-full-washed-process-nc2zp"
+    },
+    {
+      "id": "region:keoset-ban-tantai-xieng-khouang-laos",
+      "n": "Keoset / Ban Tantai (Xieng Khouang)",
+      "area": "Xieng Khouang, Keoset cluster (Pieng, Ban Tantai, Ban Om)",
+      "alt": "1,100–1,400 m",
+      "lo": 1100,
+      "hi": 1400,
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Washed and natural",
+      "vars": "Arabica (organic, no chemicals)",
+      "cup": "Dried plum, caramel, roasted nuts, chocolate, honey, citrus",
+      "near": "Vientiane",
+      "lat": 17.96667,
+      "lon": 102.6,
+      "visit": "COMMA/Keoset processing centres; CQI scores ~84",
+      "src": "https://laocoffee.org/",
+      "rough": 1
+    },
+    {
+      "id": "region:laongam-salavan-laos",
+      "n": "Laongam (Salavan)",
+      "x": 2.408,
+      "y": -2.504,
+      "area": "Salavan, Laongam district",
+      "alt": "Volcanic highlands, Bolaven northwest",
+      "harvest": "May–Oct rain; harvest Nov–Feb",
+      "months": [1, 2, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Wet and honey (Nambeng Coffee Group)",
+      "vars": "Arabica and Robusta",
+      "cup": "Arabica export; Nambeng ~85-point natural",
+      "near": "Salavan",
+      "lat": 15.71652,
+      "lon": 106.41744,
+      "visit": "Buy in villages on main roads; Tad Lo and Tad Hang waterfalls",
+      "src": "https://www.laoscoffee.org/salavan"
+    },
+    {
+      "id": "region:luang-prabang-phonxay-viengkham-laos",
+      "n": "Luang Prabang (Phonxay & Viengkham)",
+      "x": -1.688,
+      "y": 1.696,
+      "area": "Luang Prabang, Phonxay and Viengkham districts",
+      "alt": "800–1,300 m",
+      "lo": 800,
+      "hi": 1300,
+      "harvest": "Late Oct/Nov–Feb",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed, shade-grown",
+      "vars": "Catimor, Typica",
+      "cup": "Chestnut, cocoa powder, roasted peanuts, brown sugar, wheat",
+      "near": "Luang Prabang",
+      "lat": 19.8933,
+      "lon": 102.1525,
+      "visit": "Saffron Coffee Espresso Brew Bar & Roastery on the Mekong; Cherry-to-Cup tours",
+      "src": "https://www.laoscoffee.org/luangprabang"
+    },
+    {
+      "id": "region:northern-highlands-unodc-opium-to-coffee-laos",
+      "n": "Northern Highlands (UNODC opium-to-coffee)",
+      "x": -1.688,
+      "y": 1.696,
+      "area": "Northern Highlands (Luang Prabang, Houaphan, Phongsaly, Luang Namtha, Xieng Khouang)",
+      "alt": "Highlands to ~1,300 m",
+      "lo": 1300,
+      "hi": 1300,
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Agroforestry, washed",
+      "vars": "Arabica (Catimor, Typica)",
+      "cup": "Specialty Arabica",
+      "near": "Luang Prabang",
+      "lat": 19.8933,
+      "lon": 102.1525,
+      "visit": "Transition villages; share of national output rose 0.1%→3.6% (2009–2018)",
+      "src": "https://www.laoscoffee.org/houaphan-1"
+    },
+    {
+      "id": "region:phongsaly-laos",
+      "n": "Phongsaly",
+      "area": "Phongsaly province",
+      "alt": "1,000–1,800 m northern highlands",
+      "lo": 1000,
+      "hi": 1800,
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Washed",
+      "vars": "Catimor, Typica",
+      "cup": "Clean specialty potential",
+      "near": "Vientiane",
+      "lat": 17.96667,
+      "lon": 102.6,
+      "visit": "Remote Akha communities near Chinese border",
+      "src": "https://vauldt.github.io/all-about-coffee/coffee/coffee-geography/laos/",
+      "rough": 1
+    },
+    {
+      "id": "region:sanamxay-xansai-attapeu-laos",
+      "n": "Sanamxay & Xansai (Attapeu)",
+      "x": 2.823,
+      "y": -3.41,
+      "area": "Attapeu, Sanamxay and Xansai districts",
+      "alt": "Southern edge of Bolaven, volcanic soils",
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Cooperative collective harvesting",
+      "vars": "Arabica, Robusta",
+      "cup": "Arabica and Robusta",
+      "near": "Attapeu",
+      "lat": 14.81071,
+      "lon": 106.83184,
+      "visit": "Co-op Okinawa (614 farmers, Xansai); Sae Pong Lai waterfall",
+      "src": "https://www.laoscoffee.org/attapeu"
+    },
+    {
+      "id": "region:thateng-sekong-laos",
+      "n": "Thateng (Sekong)",
+      "x": 2.71,
+      "y": -2.873,
+      "area": "Sekong, Thateng",
+      "alt": "High-altitude, historical Sekong coffee district",
+      "harvest": "Oct–Dec (Arabica)",
+      "months": [10, 11, 12],
+      "proc": "Wet (Arabica)",
+      "vars": "Arabica (early French plantings)",
+      "cup": "High-altitude Arabica",
+      "near": "Sekong",
+      "lat": 15.34582,
+      "lon": 106.72368,
+      "visit": "Remote highlands in the Annamite Range",
+      "src": "https://agritrop.cirad.fr/545374/1/ID545374.pdf"
+    },
+    {
+      "id": "region:vieng-xai-houaphan-laos",
+      "n": "Vieng Xai (Houaphan)",
+      "x": 0.108,
+      "y": 2.214,
+      "area": "Houaphan, Vieng Xai district",
+      "alt": "800–1,200 m",
+      "lo": 800,
+      "hi": 1200,
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Full washed",
+      "vars": "Catimor, Typica, Java, Yellow Catuai",
+      "cup": "Lemony, papaya, bright",
+      "near": "Houaphan (Xam Nua)",
+      "lat": 20.41591,
+      "lon": 104.04838,
+      "visit": "Part of Yuni Coffee's four-district network",
+      "src": "https://www.yunicoffeeco.com/our-coffee"
+    },
+    {
+      "id": "region:xam-tai-houaphan-laos",
+      "n": "Xam Tai (Houaphan)",
+      "x": 0.108,
+      "y": 2.214,
+      "area": "Houaphan, Xam Tai district",
+      "alt": "800–1,200 m",
+      "lo": 800,
+      "hi": 1200,
+      "harvest": "Nov–Feb (northern season)",
+      "months": [1, 2, 11, 12],
+      "proc": "Anaerobic natural, washed, honey",
+      "vars": "Catimor, Java",
+      "cup": "Lemon, cocoa, strawberry, citrus",
+      "near": "Houaphan (Xam Nua)",
+      "lat": 20.41591,
+      "lon": 104.04838,
+      "visit": "Yuni Coffee wet mills, dry mill, roastery and café in Xam Neua",
+      "src": "https://www.yunicoffeeco.com/our-coffee"
+    },
+    {
+      "id": "region:xayabouly-laos",
+      "n": "Xayabouly",
+      "area": "Xayabouly province, NW Laos along Mekong",
+      "alt": "Lower altitudes (Robusta), highlands (Arabica)",
+      "harvest": "Dry season",
+      "proc": "Developing",
+      "vars": "Robusta (lowland), Arabica (highland)",
+      "cup": "Emerging, not yet established",
+      "near": "Vientiane",
+      "lat": 17.96667,
+      "lon": 102.6,
+      "visit": "Rolling hills and forested mountains; expansion zone",
+      "src": "https://www.laoscoffee.org/xayabouly",
+      "rough": 1
+    },
+    {
+      "id": "region:xiang-khouang-plateau-laos",
+      "n": "Xiang Khouang Plateau",
+      "area": "Xieng Khouang, Phonsavanh",
+      "alt": "Above 1,000 m (Xiangkhouang Plateau)",
+      "lo": 1000,
+      "harvest": "Nov–Feb",
+      "months": [1, 2, 11, 12],
+      "proc": "Washed, hulling, drying (student co-op)",
+      "vars": "Premium Arabica (Bombs to Beans)",
+      "cup": "Dry fruit, florals, hint of green tea",
+      "near": "Vientiane",
+      "lat": 17.96667,
+      "lon": 102.6,
+      "visit": "Cranky-T and Mueang Xieng cafés; Lone Buffalo student co-op",
+      "src": "https://www.laoscoffee.org/xien-khouang",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:la-782aeb2d",
+      "n": "Café nom yen",
+      "ing": "Strong ground Robusta, sweetened condensed milk, hot water, optional crushed ice",
+      "how": "Put condensed milk in a short glass, fill cloth sock with coffee, pour near-boiling water through, stir or pour over ice.",
+      "src": "https://dailyextraction.com/methods/lao-coffee/"
+    },
+    {
+      "id": "recipe:la-2a659f01",
+      "n": "Cascara / coffee cherry tea",
+      "ing": "Dried coffee cherry skin.",
+      "how": "Steep as a caffeine-light cherry tea; served hot or iced, sometimes with ginger.",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "id": "recipe:la-c8fc0aac",
+      "n": "Iced black orange",
+      "ing": "Cold brew and orange juice.",
+      "how": "Serve chilled as a black-orange iced coffee.",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "id": "recipe:la-f401e1df",
+      "n": "Kafe Lao",
+      "ing": "20 g Bolaven Robusta-Arabica coffee, 120 ml boiling water total, 3 tbsp sweetened condensed milk, ice, phin filter",
+      "how": "Add milk to glass; bloom coffee with 20 ml water for 30 seconds; add 100 ml water and drip 4–5 minutes; pour over milk, stir 30 seconds, fill with ice and stir.",
+      "src": "https://www.tasteofasiaguide.com/recipes/kafe-lao/"
+    },
+    {
+      "id": "recipe:la-f0a5ffea",
+      "n": "Kafe dam",
+      "ing": "Strong black coffee; omit sugar if desired.",
+      "how": "Order black coffee and specify no sugar for a plain cup.",
+      "src": "https://www.best-country.com/en/asia/laos/coffee_tea"
+    },
+    {
+      "id": "recipe:la-7ff95f14",
+      "n": "Lao Latte",
+      "ing": "Strong filtered Lao coffee and sweetened condensed milk.",
+      "how": "Drip strong coffee over condensed milk in a glass; stir before drinking.",
+      "src": "https://www.cafeography.com/laos"
+    },
+    {
+      "id": "recipe:la-40f12722",
+      "n": "Oliang",
+      "ing": "Black or condensed-milk iced coffee.",
+      "how": "Serve as chilled iced coffee, either plain or sweetened.",
+      "src": "https://en.wikipedia.org/wiki/Lao_cuisine"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cloth sock filter",
+      "use": "Soak-brews ground Lao coffee by percolation.",
+      "src": "https://dailyextraction.com/methods/lao-coffee/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "kopisock"
+    },
+    {
+      "n": "Phin drip filter",
+      "use": "Metal drip device for Kafe Lao.",
+      "src": "https://www.tasteofasiaguide.com/recipes/kafe-lao/",
+      "std": "Vietnamese phin",
+      "m": "phin"
+    },
+    {
+      "n": "Short glass",
+      "use": "Layers condensed milk and brewed coffee.",
+      "src": "https://dailyextraction.com/methods/lao-coffee/",
+      "std": "Cup, mug or glass",
+      "m": "glass"
+    },
+    {
+      "n": "Long spoon",
+      "use": "Stirs coffee and condensed milk before serving.",
+      "src": "https://www.tasteofasiaguide.com/recipes/kafe-lao/",
+      "std": "Spoon or ladle",
+      "m": "spoon"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:la-cc_1971_cafe-paksong",
+      "n": "CC 1971 Café",
+      "city": "Paksong",
+      "kind": "Historic café",
+      "t": "heritage",
+      "why": "Battle-damaged building from 1971 preserved as a coffee-history landmark.",
+      "order": "Espresso or iced latte from local farms",
+      "x": 2.235,
+      "y": -3.041,
+      "lat": 15.18474,
+      "lon": 106.23268,
+      "prec": "venue",
+      "g": "A",
+      "since": 1971,
+      "map": "https://www.google.com/maps/search/?api=1&query=15.184736%2C106.232683",
+      "src": "https://baristamagazine.com/a-look-at-specialty-coffee-culture-in-laos/"
+    },
+    {
+      "id": "venue:la-dam_dam-vientiane",
+      "n": "Dam Dam",
+      "city": "Vientiane",
+      "kind": "Temple-grounds roaster",
+      "t": "roastery",
+      "why": "Restored 1958 shophouse on Buddhist temple grounds hosting AeroPress championships.",
+      "order": "Single-origin Lao filter coffee",
+      "addr": "Wat Chan",
+      "x": -1.276,
+      "y": -0.25,
+      "lat": 17.96454,
+      "lon": 102.60313,
+      "prec": "venue",
+      "bus": "Wind West Restaurant (370 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.964541%2C102.603125",
+      "src": "https://www.thewaytocoffee.com/vientiane-specialty-coffee-roaster-guide/"
+    },
+    {
+      "id": "venue:la-slow_coffee-vientiane",
+      "n": "Slow Coffee",
+      "city": "Vientiane",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Sustainable forest-farming program and communal tables for laptop work.",
+      "order": "Light, medium or dark southern Lao roast",
+      "addr": "Lan Xang Avenue",
+      "x": -1.276,
+      "y": -0.248,
+      "lat": 17.96677,
+      "lon": 102.60285,
+      "prec": "venue",
+      "bus": "Wind West Restaurant (200 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.966771%2C102.602854",
+      "src": "https://www.thewaytocoffee.com/vientiane-specialty-coffee-roaster-guide/"
+    },
+    {
+      "id": "venue:la-aromdee-luang_prabang",
+      "n": "Aromdee",
+      "city": "Luang Prabang",
+      "kind": "Waterfront roastery",
+      "t": "roastery",
+      "why": "Traditional wooden Mekong-front shop supporting Keoset Community Coffee.",
+      "order": "Hand-drip coffee or cold brew",
+      "addr": "Plus code V4RM+C6F",
+      "x": -1.706,
+      "y": 1.694,
+      "lat": 19.89116,
+      "lon": 102.13311,
+      "prec": "venue",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=19.891157%2C102.133113",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "id": "venue:la-coffee_express-luang_prabang",
+      "n": "Coffee Express",
+      "city": "Luang Prabang",
+      "kind": "Garden café",
+      "t": "cafe",
+      "why": "Quiet pond garden serving organic Xaisomboun Arabica and latte art.",
+      "order": "Iced black orange, cold brew with orange juice",
+      "addr": "Plus code V4PP+9JG",
+      "x": -1.703,
+      "y": 1.689,
+      "lat": 19.88582,
+      "lon": 102.13655,
+      "prec": "venue",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=19.885818%2C102.136552",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "id": "venue:la-lao_coffee_bean-luang_prabang",
+      "n": "Lao Coffee Bean",
+      "city": "Luang Prabang",
+      "kind": "Night-market café",
+      "t": "street",
+      "why": "No-frills stall using 800 m organic Arabica near Luang Prabang.",
+      "order": "Lao Latte, siphon brew, coffee cherry tea",
+      "addr": "Plus code V4QM+MG4, night market",
+      "x": -1.706,
+      "y": 1.692,
+      "lat": 19.88914,
+      "lon": 102.13383,
+      "prec": "venue",
+      "hours": "Visit before sunset",
+      "reach": "Opposite Indigo House in the night market",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=19.889137%2C102.133828",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "id": "venue:la-lulalao_coffee-luang_prabang",
+      "n": "LuLaLao Coffee",
+      "city": "Luang Prabang",
+      "kind": "Open-air roastery",
+      "t": "roastery",
+      "why": "Minimalist farm-to-table café with on-site roasting and tasting-note cards.",
+      "order": "V60 pour-over, Geisha or Yellow Caturra",
+      "addr": "V4QQ+8F7, Kingkitsarath Rd",
+      "x": -1.701,
+      "y": 1.691,
+      "lat": 19.88822,
+      "lon": 102.13852,
+      "prec": "venue",
+      "hours": "Daily 7:30AM–5PM",
+      "web": "https://coffee.lulalao.co.jp/",
+      "said": "Visitor enjoyed choosing beans and watching professional drip preparation.",
+      "saidSrc": "https://wanderlog.com/place/details/5874695/lulalao-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=19.888221%2C102.138516",
+      "src": "https://wanderlog.com/place/details/5874695/lulalao-coffee"
+    },
+    {
+      "id": "venue:la-saffron_coffee-luang_prabang",
+      "n": "Saffron Coffee",
+      "city": "Luang Prabang",
+      "kind": "Riverside roastery",
+      "t": "roastery",
+      "why": "Pioneer social-enterprise roastery sourcing shade-grown Arabica from hill-tribe farms.",
+      "order": "Dark-roast single origin, cascara kombucha",
+      "addr": "Khem Kong Road",
+      "x": -1.701,
+      "y": 1.698,
+      "lat": 19.89506,
+      "lon": 102.13831,
+      "prec": "venue",
+      "hours": "Daily 6AM–5PM",
+      "web": "https://saffroncoffee.com/",
+      "said": "Visitor praised excellent coffee and the Mekong riverside seating.",
+      "saidSrc": "https://wanderlog.com/place/details/41596/saffron-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=19.895062%2C102.138313",
+      "src": "https://wanderlog.com/place/details/41596/saffron-coffee"
+    },
+    {
+      "id": "venue:la-sinouk_coffee_resort-paksong",
+      "n": "Sinouk Coffee Resort",
+      "city": "Paksong",
+      "kind": "Coffee-farm resort",
+      "t": "farm",
+      "why": "Working plantation, gallery, cupping sessions and lakeside resort on Bolaven.",
+      "order": "Sinouk Arabica, coffee tour and homemade chocolate",
+      "addr": "Paksong-Thateng Road, LakKhao Village, Bolaven Plateau",
+      "x": 2.371,
+      "y": -2.837,
+      "lat": 15.38607,
+      "lon": 106.37487,
+      "prec": "venue",
+      "hours": "Open 24 hours",
+      "web": "https://sinouk-coffee.com/locations/sinouk-coffee-resort/",
+      "said": "Visitor called the plantation coffee tour and rich homemade chocolate memorable.",
+      "saidSrc": "https://wanderlog.com/place/details/6442428/sinouk-coffee-resort",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.386066%2C106.374873",
+      "src": "https://wanderlog.com/place/details/6442428/sinouk-coffee-resort"
+    },
+    {
+      "id": "venue:la-the_tamper_coffee_studio-vientiane",
+      "n": "The Tamper Coffee & Studio",
+      "city": "Vientiane",
+      "kind": "Roastery studio",
+      "t": "roastery",
+      "why": "Lao-founder two-floor café roasting beans in-house behind the bar.",
+      "order": "AeroPress or V60 with local beans",
+      "addr": "Sisattanak",
+      "x": -1.266,
+      "y": -0.251,
+      "lat": 17.9641,
+      "lon": 102.61337,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Tamper%20Coffee%20%26%20Studio%2C%20Sisattanak%2C%20Laos",
+      "src": "https://www.thewaytocoffee.com/vientiane-specialty-coffee-roaster-guide/"
+    }
+  ],
+  "towns": [
+    ["Vientiane", -1.279, -0.248, 840940],
+    ["Pakse", 1.814, -3.111, 77900],
+    ["Luang Prabang", -1.688, 1.696, 55027],
+    ["Champasak", 1.893, -3.34, 12994],
+    ["Pakxong", 2.233, -3.045, 5000]
+  ],
+  "num": {"production": [["2020/21", 29100.0], ["2021/22", 23100.0], ["2022/23", 24600.0], ["2023/24", 25800.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Bean-style split",
+      "d": "Robusta is common in everyday sweet glasses, while arabica is often saved for espresso and specialty brewing.",
+      "src": "https://www.cafeography.com/laos"
+    },
+    {
+      "n": "Hot or iced by season",
+      "d": "Iced versions dominate in hot weather; cafés open early and many close by early evening.",
+      "src": "https://travellaos.net/lao-coffee"
+    },
+    {
+      "n": "Layered glass service",
+      "d": "Strong filtered coffee is poured over condensed milk in a glass; stir the layers before drinking.",
+      "src": "https://travellaos.net/lao-coffee"
+    },
+    {
+      "n": "Long social sips",
+      "d": "Coffee is social and slow, often after breakfast and again in the afternoon at stalls or small cafés.",
+      "src": "https://travellaos.net/lao-coffee"
+    },
+    {
+      "n": "Regional tea chaser",
+      "d": "Central and southern cafés often add weak hot Chinese tea as a chaser; northern service may use plain hot water.",
+      "src": "https://www.best-country.com/en/asia/laos/coffee_tea"
+    },
+    {
+      "n": "State sweetness",
+      "d": "Say whether you want it sweet, and ask for less milk or no milk if you prefer it black.",
+      "src": "https://travellaos.net/lao-coffee"
+    }
+  ],
+  "words": [
+    {
+      "n": "Mee cafe soht, boh?",
+      "d": "Do you have fresh coffee?",
+      "use": "Check whether coffee is brewed rather than instant.",
+      "src": "https://www.travelfish.org/beginners_detail/laos/19"
+    },
+    {
+      "n": "baw sai nam-taan",
+      "d": "Without sugar.",
+      "use": "Specify no sugar with black coffee.",
+      "src": "https://www.best-country.com/en/asia/laos/coffee_tea"
+    },
+    {
+      "n": "kafe / kaa-feh",
+      "d": "Coffee.",
+      "use": "Basic noun when ordering any coffee.",
+      "src": "https://seasite.niu.edu/lao/laolanguage/spoken_lao/vocabularyList/vocabulary1to5.htm"
+    },
+    {
+      "n": "kafe dam",
+      "d": "Hot, black coffee.",
+      "use": "Order plain black coffee.",
+      "src": "https://seasite.niu.edu/lao/laolanguage/spoken_lao/vocabularyList/vocabulary1to5.htm"
+    },
+    {
+      "n": "kafe dam yen",
+      "d": "Iced black coffee.",
+      "use": "Order chilled black coffee.",
+      "src": "https://seasite.niu.edu/lao/laolanguage/spoken_lao/vocabularyList/vocabulary1to5.htm"
+    },
+    {
+      "n": "kafe nom",
+      "d": "Hot coffee with milk.",
+      "use": "Order milky hot coffee; milk often means condensed milk.",
+      "src": "https://seasite.niu.edu/lao/laolanguage/spoken_lao/vocabularyList/vocabulary1to5.htm"
+    },
+    {
+      "n": "kafe thong",
+      "d": "Bag coffee, made through a cloth filter.",
+      "use": "Ask for authentic filtered Lao coffee.",
+      "src": "https://www.best-country.com/en/asia/laos/coffee_tea"
+    },
+    {
+      "n": "nam saa",
+      "d": "Hot, weak Chinese-style tea chaser.",
+      "use": "Order or identify the tea served with coffee.",
+      "src": "https://www.best-country.com/en/asia/laos/coffee_tea"
+    },
+    {
+      "n": "sai nom noy neung",
+      "d": "Less milk.",
+      "use": "Request a smaller amount of milk.",
+      "src": "https://www.travelfish.org/beginners_detail/laos/19"
+    },
+    {
+      "n": "wan noy neung",
+      "d": "A little sweet.",
+      "use": "Request reduced sweetness.",
+      "src": "https://www.travelfish.org/beginners_detail/laos/19"
+    }
+  ],
+  "fests": [
+    {
+      "n": "1st Lao Coffee Festival",
+      "d": "First festival included exhibitions, tastings and seminars to promote Lao coffee before ASEAN/ICO integration.",
+      "when": "October 2014",
+      "m": 10,
+      "city": "Pakse",
+      "x": 1.814,
+      "y": -3.111,
+      "src": "https://jclao.com/lao-coffee-festival-2014/"
+    },
+    {
+      "n": "2nd Lao Coffee Festival",
+      "d": "Second festival featured barista, latte-art and brewing competitions plus ASEAN coffee tastings.",
+      "when": "December 2017",
+      "m": 12,
+      "city": "Vientiane",
+      "x": -1.279,
+      "y": -0.248,
+      "src": "https://www.laoconnection.com/2017/11/2nd-lao-coffee-festival-set-for-december.html"
+    },
+    {
+      "n": "International Coffee and Tea Day",
+      "d": "Combined International Coffee and Tea Day event with cupping, barista competition and sustainability panels.",
+      "when": "October 2025",
+      "m": 10,
+      "city": "Luang Prabang",
+      "x": -1.688,
+      "y": 1.696,
+      "src": "https://kpl.gov.la/EN/detail.aspx?id=94835"
+    },
+    {
+      "n": "Lao Green Coffee Competition",
+      "d": "Third green-bean competition judged arabica and robusta samples; awards ceremony followed in Pakse.",
+      "when": "March 2023",
+      "m": 3,
+      "city": "Pakse",
+      "x": 1.814,
+      "y": -3.111,
+      "src": "https://kpl.gov.la/En/detail.aspx?id=72110"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café espresso",
+      "p": "25,000-40,000 kip",
+      "y": 2026,
+      "city": "Luang Prabang / Vientiane",
+      "src": "https://www.traveldojo.com/laos/food/"
+    },
+    {
+      "n": "Espresso at Café Sinouk",
+      "p": "15,000 kip",
+      "y": 2020,
+      "city": "Vientiane",
+      "src": "https://sinouk-coffee.com/wp-content/uploads/2020/09/PSN_KK_SPL_drink_menu_082020.pdf"
+    },
+    {
+      "n": "Espresso at Sahai Coffee",
+      "p": "40,000 kip",
+      "y": 2024,
+      "city": "Luang Prabang",
+      "src": "https://sahaicoffee.com/home/"
+    },
+    {
+      "n": "Street or local Lao-style coffee",
+      "p": "10,000-15,000 kip",
+      "y": 2026,
+      "city": "Pakse",
+      "src": "https://www.traveldojo.com/laos/food/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "CPC",
+      "city": "Bolaven Plateau",
+      "d": "Cooperative roasted and ground beans from smallholder farms.",
+      "web": "http://www.cpc-laos.org/",
+      "src": "https://wearelao.com/coffee-tourism-springs-back-to-life-in-southern-laos/"
+    },
+    {
+      "n": "Jing Jhai Coffee",
+      "city": "Paksong",
+      "d": "Honey-processed arabica roasts from local farmers; profits fund school water projects.",
+      "src": "https://wearelao.com/coffee-tourism-springs-back-to-life-in-southern-laos/"
+    },
+    {
+      "n": "Lao Mountain Coffee",
+      "d": "Premium Arabica blend of Bolaven arabica and high-grown robusta.",
+      "web": "https://www.laomountaincoffee.com/products/premium-arabica",
+      "src": "https://www.homegrounds.co/laos-coffee/"
+    },
+    {
+      "n": "LuLaLao Coffee",
+      "city": "Luang Prabang",
+      "d": "Onsite-roasted southern and central single-origin pour-over, espresso and cold brew.",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "n": "Paksong Coffee",
+      "city": "Bolaven Plateau",
+      "d": "Chocolatey Blend: honey-processed Bolaven arabica with washed Colombian beans.",
+      "src": "https://www.homegrounds.co/laos-coffee/"
+    },
+    {
+      "n": "Saffron Coffee",
+      "city": "Luang Prabang",
+      "d": "Northern-Laos single-origin washed arabica bean bags, cascara products and jam.",
+      "web": "https://saffroncoffee.com/",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-shops-in-luang-prabang-laos-232568.html"
+    },
+    {
+      "n": "Sinouk Coffee",
+      "city": "Vientiane",
+      "d": "Fresh-roasted Lao arabica blends, whole bean, ground and capsules.",
+      "web": "https://sinouk-coffee.com/",
+      "src": "https://sinouk-coffee.com/wp-content/uploads/2020/09/PSN_KK_SPL_drink_menu_082020.pdf"
+    },
+    {
+      "n": "Yrou Coffee",
+      "city": "Paksong",
+      "d": "Shade-grown specialty arabica such as Typica, Yellow Caturra and Catimor.",
+      "src": "https://www.laoscoffee.org/champasak"
+    }
+  ],
+  "history": [
+    {
+      "n": "First introduction of coffee",
+      "y": "1915",
+      "s": 1915,
+      "d": "French colonists first introduced Arabica, Robusta and Liberica plants to Laos, initially trialing the north before settling on the Bolaven Plateau.",
+      "src": "https://www.laoscoffee.org/historylaocoffee"
+    },
+    {
+      "n": "French introduction",
+      "y": "1915",
+      "s": 1915,
+      "d": "French colonists first planted coffee in Laos around 1915, later concentrating on the Bolaven Plateau.",
+      "src": "https://travellaos.net/lao-coffee"
+    },
+    {
+      "n": "Arabica on Bolaven",
+      "y": "1920",
+      "s": 1920,
+      "d": "Arabica was introduced under French rule on the Bolaven Plateau, covering Paksong, Lao Ngam and Tha Taeng.",
+      "src": "https://jclao.com/lao-coffee-festival-2014/"
+    },
+    {
+      "n": "Early Arabica boom",
+      "y": "1930s",
+      "s": 1930,
+      "d": "By the 1930s annual Arabica production had reached about 5,000 tonnes.",
+      "src": "https://www.homegrounds.co/laos-coffee/"
+    },
+    {
+      "n": "Paksong research station established",
+      "y": "1930",
+      "s": 1930,
+      "d": "A coffee research and extension station was built at Ban Lak 42 (km 42) on the Pakse–Paksong road; settlers grew Arabica Bourbon and Typica, later exported to France.",
+      "src": "https://laocoffee.org/wp-content/uploads/2018/06/participative-analysis-of-the-coffee-supply-chain-in-laos-pcadr-2007.pdf"
+    },
+    {
+      "n": "Frost and rust",
+      "y": "1949",
+      "s": 1949,
+      "d": "The Great Frost and coffee leaf rust followed World War II, pushing farmers toward robusta.",
+      "src": "https://www.homegrounds.co/laos-coffee/"
+    },
+    {
+      "n": "Rust and frost displace Arabica",
+      "y": "1950",
+      "s": 1950,
+      "d": "Coffee leaf rust and severe frost destroyed most Arabica; farmers progressively replaced Typica with rust-resistant Robusta, which became dominant.",
+      "src": "https://assets.publishing.service.gov.uk/media/57a08b8e40f0b652dd000d46/CABI-CDF-CBB-in-LaosVietnam-2008.pdf"
+    },
+    {
+      "n": "Cooperativisation after 1975",
+      "y": "1975",
+      "s": 1975,
+      "d": "Post-war reoccupation and a state collectivisation program created coffee production and trading cooperatives on the plateau.",
+      "src": "https://laocoffee.org/wp-content/uploads/2018/06/participative-analysis-of-the-coffee-supply-chain-in-laos-pcadr-2007.pdf"
+    },
+    {
+      "n": "Catimor introduced",
+      "y": "1993",
+      "s": 1993,
+      "d": "Rust-resistant dwarf Arabica Catimor was introduced on the Bolaven Plateau, specifically into Champasak province, to revive Arabica.",
+      "src": "https://assets.publishing.service.gov.uk/media/57a08b8e40f0b652dd000d46/CABI-CDF-CBB-in-LaosVietnam-2008.pdf"
+    },
+    {
+      "n": "Lao Mountain founded",
+      "y": "2001",
+      "s": 2001,
+      "d": "Lao Mountain Coffee was founded to promote Laotian specialty coffee beans.",
+      "src": "https://www.homegrounds.co/laos-coffee/"
+    },
+    {
+      "n": "First green competition",
+      "y": "2021",
+      "s": 2021,
+      "d": "First Lao green-coffee competition ran virtually, ranking arabica and robusta for international buyers.",
+      "src": "https://kpl.gov.la/En/detail.aspx?id=72110"
+    },
+    {
+      "n": "First national coffee auction",
+      "y": "2023",
+      "s": 2023,
+      "d": "The first Lao coffee auction held in April 2023; Sinouk Coffee paid the top price of 69,000 kip/kg, buying five tons.",
+      "src": "https://www.laoscoffee.org/sekong"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:la-f401e1df"}
+}

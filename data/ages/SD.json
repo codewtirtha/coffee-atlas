@@ -1,0 +1,499 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "dress", "c": "#f6f0e1", "n": "L", "h": "headwrap", "e": "#bccbca", "f": "bare"},
+      "h": {"n": 1, "p": "rect", "w": "mudbrick", "c": "#bf9160", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "l": {"k": "camel", "c": "#c79a5e"},
+      "b": {"k": "raft"},
+      "say": {
+        "w": [
+          "Ṣob",
+          "A loose white cotton dress, with a shaigga headcloth; the cloth hangs over the body rather than being tailored.",
+          "B",
+          [42, 43]
+        ],
+        "h": [
+          "Bayt",
+          "One-storey adobe or mud-brick room in a compound with lighter thatch-and-bamboo structures; flat earthen roof, small high ventilation openings.",
+          "B",
+          [40, 41]
+        ],
+        "l": ["Camel", "Pack camel bearing merchandise in tied loads along caravan tracks.", "B", [44]],
+        "b": ["Nile", "Crude wooden boats or rafts for crossings.", "B", [44]]
+      }
+    },
+    "1920": {
+      "w": {"g": "wrap", "c": "#d9c8a2", "s": "n", "f": "bare"},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "turban", "e": "#f6f0e1", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#dcc393",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "x": ["ver", "yard"],
+        "z": "m"
+      },
+      "l": {"k": "donkey", "c": "#8f8a82"},
+      "b": {"k": "steamer"},
+      "t": ["jebena", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Zarag",
+          "Indigo-blue, rough homespun-cotton tob, a long rectangular wrap wound around the body and over the head; the practical everyday and agricultural garment.",
+          "B",
+          [47, 48]
+        ],
+        "m": [
+          "Jallabiya",
+          "Loose white cotton robe, ankle-length, collarless and long-sleeved; white turban wound around the head, leather markoob shoes.",
+          "B",
+          [49, 50]
+        ],
+        "h": [
+          "Ḥawsh",
+          "A walled courtyard compound with scattered rooms and verandas; mud-brick walls under thin cement-sand plaster, timber roof with khafji covering, metal doors and windows, dark earth exterior.",
+          "B",
+          [45, 46]
+        ],
+        "l": [
+          "Donkey",
+          "Northern Sudan’s common civilian carrier, taking produce and goods to markets or railheads; the official load limit was 150 pounds, often exceeded.",
+          "B",
+          [51, 52]
+        ],
+        "b": ["", "Nile steamer.", "B", [51, 52]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#efe4c9", "l": "skirt", "d": "#5f6672", "n": "L", "s": "s", "f": "sandal"},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "l": "baggy", "d": "#f6f0e1", "h": "turban", "e": "#ccd2b3", "r": "crop"},
+      "h": {"n": 1, "p": "court", "w": "mudbrick", "c": "#b0835a", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "shed",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["arc", "awn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#41658a"},
+      "b": {"k": "felucca"},
+      "t": ["jebena", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Tob",
+          "A long blue cotton zarag wrapped over a blouse and long skirt, drawn around the body and over the head; hair covered, flat leather sandals, little jewellery.",
+          "B",
+          [55, 48]
+        ],
+        "m": [
+          "Jalabiya",
+          "A loose, ankle-length white cotton robe with long sleeves over an undershirt and loose trousers; white skullcap or turban, hair covered, usually clean-shaven or close-trimmed, leather markoob shoes.",
+          "B",
+          [49, 56]
+        ],
+        "h": [
+          "Bayt",
+          "A modest one-storey rectangular mud-brick house, flat timber-beam roof covered with earth, small shaded openings, and a high-walled courtyard with a plain gate; earth-brown, sometimes whitewashed.",
+          "B",
+          [53, 54]
+        ],
+        "s": [
+          "Sitat al-shai stall",
+          "A one-storey-height, open roadside counter beneath an office awning or colonnade; a small cabinet-counter, charcoal kanun and tin vessels, with no enclosing walls, door or windows.",
+          "B",
+          [3, 21]
+        ],
+        "l": [
+          "Road lorry",
+          "A heavy diesel freight truck with a boxy cargo body, multiple wheels and a canvas-covered load, dusty blue or cream.",
+          "B",
+          [57, 58]
+        ],
+        "b": ["Nile cargo barge", "A low, broad, dark-painted vessel for freight.", "B", [57, 58]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#cbbfd0", "n": "M", "s": "s"},
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "court", "w": "mud", "c": "#b0493a", "r": "flat", "o": "wide", "x": ["yard"], "z": "m"},
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "barge"},
+      "t": ["jebena", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Tob",
+          "A seamless 4–4.5 m cotton, silk or chiffon wrap over a short dress, looped over the head and right shoulder, open at front, ankle-covering; working women commonly wear white.",
+          "A",
+          [62, 63]
+        ],
+        "m": [
+          "Jallabiya",
+          "Loose, white cotton, ankle-length robe with long sleeves, over loose sirwal trousers; white imma turban and flat leather markoub slippers.",
+          "A",
+          [64, 56]
+        ],
+        "h": [
+          "Bayt",
+          "Usually a detached, single-storey family house, rectangular and courtyard-based, with red-brick or earth walls, flat or corrugated roof, steel door and framed-glass windows.",
+          "B",
+          [60, 61]
+        ],
+        "l": ["Road lorry", "Heavy-duty cargo truck with multiple wheels.", "B", [65, 66]],
+        "b": ["Nile freight barge", "Shallow-draft cargo vessel.", "B", [65, 66]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "camp",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dcc393",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn"],
+        "z": "m"
+      },
+      "who": [{"g": "lift", "w": 0}, {"g": "walk", "w": 0, "r": "crew"}],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "breeches", "d": "#8a5a38", "h": "turban", "e": "#8a5a38", "r": "crop"},
+      "sex": "m",
+      "th": ["horse", "book"],
+      "sky": "day",
+      "snd": ["hooves", "water"],
+      "nm": "Wadi Halfa camp, Wadi Halfa",
+      "at": [21.8, 31.35],
+      "say": {
+        "p": [
+          "Wadi Halfa camp, Wadi Halfa",
+          "Open staging ground on the Nile’s Second Cataract; low ecru canvas tents on poles, sloping roofs and flap doors; supply boats line the left shore, bare rock rises at right, sand underfoot.",
+          "C",
+          [26]
+        ],
+        "w": [
+          "About 4,000 troops",
+          "Turkish cavalry, infantry and gunners, Bedouin horsemen, Maghrebi foot soldiers and Ababda camel scouts; crews load supplies. Men wear loose cotton shirts, drawers and breeches, wrapped headcloths and leather shoes.",
+          "C",
+          [26]
+        ],
+        "x": [0, "Abyssinian coffee was traded by Sudanese merchants by 1814; invasion began 1820.", [26, 27]]
+      }
+    },
+    "1": {
+      "in": "office",
+      "who": [{"g": "serve", "h": "scroll"}, {"g": "serve"}],
+      "no": ["rows"],
+      "th": ["presswork", "drying", "ink", "lamp"],
+      "sky": "grey",
+      "snd": ["press", "type", "paper"],
+      "wd": "Les Caféiers du Globe, Fasc. I",
+      "o": "SS",
+      "at": [6.2, 34.33],
+      "say": {
+        "t": [
+          "Les Caféiers du globe, fascicule I",
+          "French botanical volume, 196 pages, about 26 cm tall, 32 figures; sewn paper leaves in plain wrappers, black letterpress beside metal type, composing stick and ink roller; steel-nib pen, glass inkwell and shaded electric lamp on a wooden desk.",
+          "C",
+          [28, 29]
+        ],
+        "x": [0, "1929 Boma Plateau, Anglo-Egyptian Sudan (now South Sudan).", [30, 28]]
+      }
+    },
+    "2": {
+      "fr": 1,
+      "who": [{"g": "pick", "h": "branch", "w": 0}, {"g": "point", "h": "pot", "w": 0}],
+      "pm": {"g": "shirt", "c": "#b9a472", "l": "trouser", "d": "#6f6558", "r": "crop", "f": "boot"},
+      "sex": "m",
+      "th": ["branch", "hoe", "seeds", "packets", "sack"],
+      "sky": "day",
+      "snd": ["birds", "leaves", "steps", "pen"],
+      "say": {
+        "w": [
+          "",
+          "Two men: Ugandan economic botanist A. S. Thomas gathers seed; Sudan ecological adviser J. G. Myers accompanies him. Both wear khaki cotton shirts and long trousers, broad-brim sun hats, short hair and leather boots.",
+          "C",
+          [31]
+        ],
+        "t": [
+          "Wild Coffea arabica",
+          "Barbuk shrubs reach 5.5 m, with copper-tipped young leaves and bold beans; shorter Rume trees have green-tipped leaves. A field notebook, paper collecting bags and small pruning shears, all hand-sized beside a person.",
+          "C",
+          [31]
+        ],
+        "x": [1, "1941; Boma Plateau, now South Sudan. South Sudan was not yet independent.", [31]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "ledger", "w": 0}, {"g": "read", "h": "ledger", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#b9a472", "h": "straw", "e": "#dcbd7c"},
+      "sex": "m",
+      "th": ["ledger", "seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "birds", "steps", "leaves"],
+      "nm": "IICA Coffee Variety Collection, Turrialba",
+      "wd": "Rume Sudan; Barbuk Sudan",
+      "o": "CR",
+      "at": [9.89, -83.656],
+      "say": {
+        "p": [
+          "IICA Coffee Variety Collection, Turrialba",
+          "Open agricultural plots in rows, 16 coffee trees per variety, plants aligned for observation; dirt access paths between blocks and cultivated ground beyond.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "One botanist, Jorge León Arguedas, establishes and maintains the coffee accessions. A pale cotton shirt, khaki trousers, brimmed straw hat over the hair, and leather field shoes; he carries an accession ledger and pencil.",
+          "C",
+          [34]
+        ],
+        "t": [
+          "Coffea arabica",
+          "Three accession lots—Rume Sudan twice (T.02724, T.02744), Barbuk Sudan once (T.02758); pale-green oval beans in hand-sized paper envelopes beside knee-high seedlings with paired green leaves, wooden field tags and a paper ledger.",
+          "C",
+          [31, 32]
+        ],
+        "x": [1, "1953; IICA, Turrialba. CATIE was not the institution’s name in 1953.", [31, 34]]
+      }
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "sack", "r": "merchant"}, {"g": "pour", "h": "scoop", "w": 0}],
+      "th": ["sack", "scale"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["sack", "cups", "street", "voices"],
+      "sg": "Cofftea",
+      "say": {"x": [1, "Dedicated Sudan packing factory came later.", [35, 36]]}
+    },
+    "5": {
+      "in": "works",
+      "who": [
+        {"g": "point", "r": "operator"},
+        {"g": "point", "h": "pot", "r": "roaster"},
+        {"g": "point", "h": "sack", "r": "packer"}
+      ],
+      "th": ["roaster", "bottle", "sack"],
+      "sky": "day",
+      "snd": ["machine", "beans", "paper", "steps"],
+      "at": [15.669, 32.555]
+    }
+  },
+  "f": [
+    [1820, 1844, "flag-of-the-ottoman-empire-eight-pointed-star", "Ottoman Empire flag (eight-pointed star)", 0],
+    [1820, 1844, "flag-of-egypt-1793-1844", "Ottoman Egypt flag", 0],
+    [1929, 1953, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1929, 1953, "flag-of-egypt-19221958", "Egyptian flag", 0],
+    [1970, 9999, "flag-of-sudan", "Flag of Sudan", 0],
+    [2000, 9999, "flag-of-sudan", "Flag of Sudan", 0]
+  ],
+  "far": {
+    "SS": {
+      "n": "South Sudan",
+      "r": "Africa",
+      "s": "Eastern Africa",
+      "l": "ar",
+      "la": 7.23,
+      "g": "yes",
+      "f": [
+        [1929, 1941, "flag-of-the-united-kingdom", "British flag", 0],
+        [2000, 2011, "flag-of-sudan", "Flag of Sudan", 0],
+        [2005, 2011, "flag-of-south-sudan-20112023-upright-star", "Flag of Southern Sudan", 0],
+        [2011, 2023, "flag-of-south-sudan-20112023-upright-star", "Flag of South Sudan", 0],
+        [2023, 9999, "flag-of-south-sudan", "Flag of South Sudan", 0]
+      ],
+      "ages": {
+        "1920": {
+          "w": {
+            "g": "blouse",
+            "c": "#b7c6b0",
+            "l": "skirt",
+            "d": "#8a7560",
+            "n": "M",
+            "f": "bare",
+            "x": [["apron", "#bccbca"], ["beads", "#d2b03a"]]
+          },
+          "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#5f6672", "r": "crop", "f": "bare"},
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#ad6246",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "porter", "l": "back"},
+          "b": {"k": "paddle"},
+          "say": {
+            "w": [
+              "",
+              "Mandari woman: cloth breast-cover over a metal-disk, fringed goatskin apron; two bead waist strings and bead necklaces.",
+              "B",
+              ["https://web.prm.ox.ac.uk/southernsudan/details/1998.97.24.2/index.html"]
+            ],
+            "m": [
+              "",
+              "Southern man: short collared shirt opening down the front, with trousers.",
+              "B",
+              [
+                "https://www.rahs-open-lid.com/wp-content/uploads/2024/02/Khartoum-at-Night_-Fashion-and-Body-Politics-in-Imperial-Sudan-PDFDrive-.pdf"
+              ]
+            ],
+            "s": [
+              "Juba Hotel",
+              "A 1930s town inn with a brick-built street front and a simple doorway and windows.",
+              "B",
+              [
+                "https://www.gorillatrekkinginafrica.com/south-sudan",
+                "https://researchmap.jp/shuichiro.nakao/published_papers/12919547/attachment_file.pdf"
+              ]
+            ],
+            "l": [
+              "Porter",
+              "A person on foot carrying a bundle of goods.",
+              "B",
+              [
+                "https://api.pageplace.de/preview/DT0400.9781351112260_A35480175/preview-9781351112260_A35480175.pdf",
+                "https://rhinoresourcecenter.com/wp-content/uploads/2022/08/1659561187.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Nile stern-wheel steamer with a barge.",
+              "B",
+              [
+                "https://api.pageplace.de/preview/DT0400.9781351112260_A35480175/preview-9781351112260_A35480175.pdf",
+                "https://rhinoresourcecenter.com/wp-content/uploads/2022/08/1659561187.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "CR": {
+      "n": "Costa Rica",
+      "r": "Americas",
+      "s": "Central America",
+      "l": "es",
+      "la": 10.065,
+      "g": "yes",
+      "f": [
+        [1808, 1821, "flag-of-cross-of-burgundy", "Spanish Cross of Burgundy", 0],
+        [1808, 1821, "flag-of-spain-17851873-18751931", "Spanish flag", 0],
+        [1821, 1823, "bandera-del-primer-imperio-mexicano", "Flag of the Mexican Empire", 0],
+        [1821, 1823, "flag-of-costa-rica-18211823", "First Costa Rican flag", 0],
+        [1823, 1824, "flag-of-costa-rica-18231824", "Costa Rican white flag with red star", 0],
+        [1824, 1824, "flag-of-the-united-provinces-of-central-america", "United Provinces of Central America flag", 0],
+        [1824, 1824, "flag-of-costa-rica-1824", "Costa Rican State flag", 1],
+        [1824, 1840, "flag-of-costa-rica-18241840", "Costa Rican State flag", 1],
+        [1824, 1840, "flag-of-the-federal-republic-of-central-america", "Federal Republic of Central America flag", 0],
+        [1840, 1842, "flag-of-costa-rica-18401842", "Costa Rican State flag", 1],
+        [1842, 1846, "flag-of-costa-rica-18421848", "Federal flag restored in Costa Rica", 0],
+        [1848, 9999, "flag-of-costa-rica", "National flag", 0],
+        [1906, 1964, "state-flag-of-costa-rica-1906-1964", "Costa Rican state flag (pabellón)", 1],
+        [2000, 2026, "flag-of-costa-rica", "Bandera nacional", 0],
+        [2000, 2026, "flag-of-costa-rica-state", "Pabellón nacional", 0]
+      ],
+      "ages": {
+        "1920": {
+          "w": {"g": "dress", "c": "#d9912f", "p": "print", "n": "M", "r": "bun"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "x": ["ver"],
+            "z": "s"
+          },
+          "l": {"k": "oxcart", "c": "#8a6547", "l": "sack"},
+          "b": {"k": "launch"},
+          "t": ["sock", "t", "#8d959a"],
+          "say": {
+            "w": [
+              "Vestido de diario",
+              "Simple printed cotton dress, long skirt and fitted waist, high neckline and short flutter sleeves; hair pinned back, bareheaded, plain low shoes and no visible jewellery.",
+              "C",
+              [
+                "https://hiplatina.com/throwback-latina-fashion",
+                "https://sinabi.go.cr/biblioteca%20digital/revistas/revista%20costarricense/revista%20costarricense%201931/Revista%20costarricense_17%20mayo_1931.pdf"
+              ]
+            ],
+            "h": [
+              "Casa de bahareque",
+              "Compact, one-storey timber frame packed with earth, whitewashed walls, pitched red-tile roof, small shuttered windows, a central door and broad shaded corredor.",
+              "B",
+              [
+                "https://revistas.udelar.edu.uy/OJS/index.php/msiacot/article/download/1042/959",
+                "https://semanariouniversidad.com/cultura/aquellas-casas-de-campo-que-marcaron-una-epoca"
+              ]
+            ],
+            "l": [
+              "Carreta de bueyes",
+              "Wooden two-wheeled cart with large spoked wheels, yoked oxen and coffee sacks, its panels painted in bright geometric patterns.",
+              "B",
+              [
+                "https://www.almanaqueept.org/6290-2",
+                "https://micostaricadeantano.com/2018/05/11/la-carreta-tipica-y-el-boyeo-tradicion-tica"
+              ]
+            ],
+            "b": [
+              "Lancha de cabotaje",
+              "Low wooden coastal launch.",
+              "B",
+              [
+                "https://www.almanaqueept.org/6290-2",
+                "https://micostaricadeantano.com/2018/05/11/la-carreta-tipica-y-el-boyeo-tradicion-tica"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

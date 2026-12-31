@@ -1,0 +1,94 @@
+{
+  "ages": {
+    "2000": {
+      "w": {"g": "hubbard", "c": "#bccbca", "n": "L", "s": "s", "r": "bun", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "shorts", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Tibuta",
+          "Loose, locally sewn short-sleeved blouse with a gathered neckline, in cotton or bright printed cloth; a long lavalava wrap skirt; hair simply tied back, bareheaded, plain sandals and little jewellery.",
+          "B",
+          [35, 36]
+        ],
+        "m": [
+          "Te be",
+          "A loose short-sleeved shirt and knee-length shorts in light cloth; short uncovered hair, clean-shaven face, bare head and simple sandals. For village or formal settings, a cloth lavalava wrap replaces the shorts.",
+          "B",
+          [35, 37]
+        ],
+        "h": [
+          "Te auti",
+          "Modest detached family house, timber-frame walls usually unpainted or white, plain door and windows, with an unpainted galvanized corrugated-steel roof; compact, single-storey form.",
+          "A",
+          [33, 34]
+        ],
+        "s": [
+          "Chatterbox Café",
+          "A low, single-storey café in the Tobaraoi travel building, with a simple street-facing entrance and front windows beneath a corrugated-metal roof; compact signboard over the door.",
+          "B",
+          [4, 3]
+        ],
+        "l": ["3–5-tonne flatbed truck", "Compact road lorry with rubber wheels and an open metal bed.", "A", [38, 39]],
+        "b": ["", "Shallow-draft cargo vessel or landing craft for inter-island freight.", "A", [38, 39]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [
+        {"g": "serve", "h": "cup", "r": "attendant"},
+        {"g": "drink", "h": "cup", "r": "visitor"},
+        {"g": "point", "h": "pot"}
+      ],
+      "th": ["cups", "pot", "espresso"],
+      "sky": "day",
+      "snd": ["water", "cups", "machine"],
+      "at": [1.365, 173.113]
+    },
+    "1": {
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "lift", "h": "pot", "r": "customer"}],
+      "th": ["cups", "bottle", "pot"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "at": [1.355, 172.929]
+    },
+    "2": {
+      "who": [{"g": "lift", "r": "stevedore"}],
+      "no": ["crane"],
+      "l_l": {"k": "truck", "c": "#567f4d"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["wheels", "ship", "surf", "birds"],
+      "at": [1.364, 172.934],
+      "say": {"x": [0, "2024; Port of Betio, Betio, Tarawa.", [31]]}
+    }
+  },
+  "f": [[2000, 9999, "flag-of-kiribati", "National flag of Kiribati", 0]]
+}

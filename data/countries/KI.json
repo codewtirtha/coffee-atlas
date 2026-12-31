@@ -1,0 +1,440 @@
+{
+  "iso": "KI",
+  "name": "Kiribati",
+  "region": "Oceania",
+  "sub": "Micronesia",
+  "grows": "no",
+  "culture": "Kiribati has no commercial coffee-growing sector; coffee arrives imported, mainly from Fiji and New Zealand. Espresso culture exists only in South Tarawa hotels and cafés. Coffee is part of hospitality rather than a specialty-coffee scene, with cappuccinos, lattes and iced mochas on menus. Outer islands mostly drink instant or brewed coffee from village stores.",
+  "cultureSrc": "https://www.javawithoutborders.com/kiribati-coffee/",
+  "growing": "No commercial coffee production; FAO records zero exports and 42 MT of coffee imports in 2000.",
+  "growingSrc": "https://www.fao.org/4/ad513e/ad513e10.htm",
+  "capital": "Tarawa",
+  "lang": "en-GB",
+  "top": 161,
+  "recipes": [
+    {
+      "id": "recipe:ki-c7d6c436",
+      "n": "Instant coffee",
+      "ing": "Instant coffee, hot water (quantities not given)",
+      "how": "A Tarawa motel puts out instant coffee as part of a basic breakfast; the source gives no steps",
+      "src": "https://www.tripadvisor.com/Hotel_Review-g2247997-d2235184-Reviews-Utirerei_Motel-Ambo_Village_Tarawa_Atoll_Gilbert_Islands.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Brews espresso-based drinks; only a couple exist on Tarawa",
+      "src": "https://www.taste2travel.com/postcard-kiribati/",
+      "m": "espresso"
+    },
+    {
+      "n": "Electric kettle",
+      "use": "Boils water in a Tarawa lodge room",
+      "src": "https://nz.trip.com/hotels/tarawa-1-hotel-detail-9286872/fema-lodge",
+      "std": "Kettle",
+      "m": "kettle",
+      "l": "ekettle"
+    },
+    {
+      "n": "French press",
+      "use": "Brews the breakfast coffee at a South Tarawa guesthouse",
+      "src": "https://www.onceinalifetimejourney.com/once-in-a-lifetime-journeys/pacific/kiribati-travel-guide/",
+      "m": "press"
+    },
+    {
+      "n": "Grinder",
+      "use": "Needed for espresso-style service, part of the import-dependent café equipment chain.",
+      "src": "https://www.javawithoutborders.com/coffee-in-kiribati/",
+      "std": "Hand coffee grinder",
+      "m": "handmill",
+      "l": "boxmill"
+    },
+    {
+      "n": "Instant coffee jar or packet",
+      "use": "Shelf-stable container format suited to long shipping and simple preparation with hot water.",
+      "src": "https://www.javawithoutborders.com/coffee-in-kiribati/",
+      "std": "Instant coffee sachets",
+      "m": "sachet"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ki-horizon_cafe-betio",
+      "n": "Horizon Café",
+      "city": "Betio, South Tarawa",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Betio fast-food and coffee stop listed in the official tourism guide",
+      "order": "Coffee or smoothie",
+      "addr": "Betio, South Tarawa",
+      "lat": 1.34802,
+      "lon": 172.95012,
+      "prec": "venue",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.348017%2C172.950123",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    },
+    {
+      "id": "venue:ki-kaitibo_s_at_bonriki_airport-bonriki",
+      "n": "Kaitibo's at Bonriki Airport",
+      "city": "Bonriki, South Tarawa",
+      "kind": "Airport snack bar",
+      "t": "cafe",
+      "why": "Unusual airport-car-park eatery locally nicknamed 'Starbucks'",
+      "order": "Snacks and local quenches",
+      "addr": "Bonriki Airport, near police station",
+      "x": 3.362,
+      "y": 1.218,
+      "lat": 1.38162,
+      "lon": 173.14777,
+      "prec": "address",
+      "reach": "In the airport car park",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.381621%2C173.147771",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    },
+    {
+      "id": "venue:ki-ocean_view_motel-abaokoro",
+      "n": "Ocean View Motel",
+      "city": "Abaokoro, North Tarawa",
+      "kind": "Motel",
+      "t": "cafe",
+      "why": "North Tarawa lodging stop recommended for traditional village life",
+      "order": "Coffee and local meal",
+      "addr": "Abaokoro, North Tarawa",
+      "lat": 1.50119,
+      "lon": 173.017,
+      "prec": "address",
+      "reach": "North Tarawa atoll, accessible by road/boat from South Tarawa",
+      "caution": "No source found that says what coffee it serves",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.501189%2C173.017",
+      "src": "https://newsletter.visitkiribati.travel/category/workshop"
+    },
+    {
+      "id": "venue:ki-chatterbox_cafe-bikenibeu",
+      "n": "Chatterbox Café",
+      "city": "Bikenibeu, South Tarawa",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "One of only two espresso machines on Kiribati; lagoon-side café inside Tobaraoi travel agency",
+      "order": "Cappuccino or latte; banana smoothie",
+      "addr": "Tobaraoi Building, Lagoon Side, Bikenibeu",
+      "x": 1.877,
+      "y": 0.28,
+      "lat": 1.36592,
+      "lon": 173.12291,
+      "prec": "city",
+      "web": "http://www.tobaraoi.com",
+      "reach": "15 min from airport towards Bairiki",
+      "said": "A lively coffee shop inside a travel agency and gym with good coffee, better cold drinks and souvenirs.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294122-d3812968-Reviews-Chatterbox_Cafe-Tarawa_Atoll_Gilbert_Islands.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Chatterbox%20Caf%C3%A9%2C%20Tobaraoi%20Building%2C%20Lagoon%20Side%2C%20Bikenibeu%2C%20Kiribati",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294122-d3812968-Reviews-Chatterbox_Cafe-Tarawa_Atoll_Gilbert_Islands.html"
+    },
+    {
+      "id": "venue:ki-dreamers_guest_house-ambo",
+      "n": "Dreamers Guest House",
+      "city": "Ambo, South Tarawa",
+      "kind": "Guesthouse breakfast coffee",
+      "t": "cafe",
+      "why": "Beachside sea-wall guesthouse near Parliament where breakfast coffee is part of a calm ocean-view stay.",
+      "order": "Coffee with toast and fruit at breakfast",
+      "addr": "Near Parliament House, set back from Main Road",
+      "x": -2.92,
+      "y": -0.482,
+      "lat": 1.35317,
+      "lon": 173.04259,
+      "prec": "city",
+      "web": "https://dreamerskiribati.com/",
+      "reach": "Free airport pickup/drop-off; described as halfway between Bikenibeu and Bairiki/Betio.",
+      "said": "A 2025 reviewer praised the view, clean rooms and passionate cooking, calling it a nice place to return to.",
+      "saidSrc": "https://www.tripadvisor.in/ShowUserReviews-g294122-d9716794-r1002403951-Dreamers_Guest_House-Tarawa_Atoll_Gilbert_Islands.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Dreamers%20Guest%20House%2C%20Near%20Parliament%20House%2C%20set%20back%20from%20Main%20Road%2C%20Kiribati",
+      "src": "https://dreamerskiribati.com/"
+    },
+    {
+      "id": "venue:ki-imart_colors_cafe-bairiki",
+      "n": "Imart Colors Café",
+      "city": "Bairiki, South Tarawa",
+      "kind": "Snack café",
+      "t": "cafe",
+      "why": "Supermarket-linked café offering coffee and pastries in the capital",
+      "order": "Coffee, snacks or ice cream",
+      "addr": "Bairiki / Bikenibeu, South Tarawa",
+      "lat": 1.32962,
+      "lon": 172.97775,
+      "prec": "city",
+      "reach": "At TK Plaza, Bairiki; also Bikenibeu near police station",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Imart%20Colors%20Caf%C3%A9%2C%20Bairiki%20/%20Bikenibeu%2C%20South%20Tarawa%2C%20Kiribati",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    },
+    {
+      "id": "venue:ki-mary_s_beach_cafe-betio",
+      "n": "Mary's Beach Café",
+      "city": "Betio, South Tarawa",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Laid-back outdoor seating with Tarawa lagoon views",
+      "order": "Coffee with a lagoon view",
+      "addr": "Takoronga Point, Betio",
+      "lat": 1.35685,
+      "lon": 172.93242,
+      "prec": "city",
+      "reach": "Lagoon-side point in Betio",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mary%27s%20Beach%20Caf%C3%A9%2C%20Takoronga%20Point%2C%20Betio%2C%20Kiribati",
+      "src": "https://www.widescenes.com/kiribati-travel-guide-part-1/"
+    },
+    {
+      "id": "venue:ki-mary_s_motel_restaurant-bairiki",
+      "n": "Mary's Motel & Restaurant",
+      "city": "Bairiki, South Tarawa",
+      "kind": "Hotel restaurant",
+      "t": "cafe",
+      "why": "Family-run restaurant serving espresso alongside international and local meals",
+      "order": "Espresso coffee with breakfast",
+      "addr": "PO Box 12, Bairiki, near Betio causeway",
+      "lat": 1.32962,
+      "lon": 172.97775,
+      "prec": "city",
+      "hours": "07:00-22:00",
+      "web": "https://www.marysmoteltarawa.com",
+      "reach": "At the roundabout where the Betio causeway meets Bairiki",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mary%27s%20Motel%20%26%20Restaurant%2C%20PO%20Box%2012%2C%20Bairiki%2C%20near%20Betio%20causeway%2C%20Kiribati",
+      "src": "https://www.marysmoteltarawa.com/en/restaurant"
+    },
+    {
+      "id": "venue:ki-mauriccino_cafe-betio",
+      "n": "Mauriccino Café",
+      "city": "Betio, South Tarawa",
+      "kind": "Hotel café",
+      "t": "cafe",
+      "why": "Proper espresso machine at a lodge positioned for walking to WWII relics",
+      "order": "Cappuccino, flat white or iced mocha",
+      "addr": "Betio Lodge II, Takoronga, Betio",
+      "lat": 1.35685,
+      "lon": 172.93242,
+      "prec": "city",
+      "web": "https://www.betio-lodge.com",
+      "reach": "Next to Takoronga gas station; near Betio Sports Complex",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mauriccino%20Caf%C3%A9%2C%20Betio%20Lodge%20II%2C%20Takoronga%2C%20Betio%2C%20Kiribati",
+      "src": "https://www.betio-lodge.com/en/"
+    },
+    {
+      "id": "venue:ki-sunset_horizon_fishing_lodge-london_ronton",
+      "n": "Sunset Horizon Fishing Lodge",
+      "city": "London/Ronton, Kiritimati",
+      "kind": "Fishing-lodge breakfast coffee",
+      "t": "cafe",
+      "why": "Remote bonefishing lodge where a genuine brewed coffee stands out against Kiritimati's mostly instant-coffee market.",
+      "order": "Real brewed coffee with breakfast",
+      "addr": "Just north of London/Ronton village",
+      "x": -3.004,
+      "y": -2.56,
+      "lat": 1.98487,
+      "lon": -157.47502,
+      "prec": "city",
+      "reach": "Located just north of London village, beside the beach and flats.",
+      "said": "A January 2026 guest had breakfast without staying and valued that the lodge served real coffee, rare on the island.",
+      "saidSrc": "https://novovibe.com/en/kiribati/kiritimati/lunch-and-dinner/sunset-horizon-fishing-lodge",
+      "caution": "Fishing lodge; one guest reported real brewed coffee at breakfast",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sunset%20Horizon%20Fishing%20Lodge%2C%20Just%20north%20of%20London/Ronton%20village%2C%20Kiribati",
+      "src": "https://novovibe.com/en/kiribati/kiritimati/lunch-and-dinner/sunset-horizon-fishing-lodge"
+    },
+    {
+      "id": "venue:ki-tabon_te_keekee_eco_lodge-abatao",
+      "n": "Tabon Te Keekee Eco-Lodge",
+      "city": "Abatao, North Tarawa",
+      "kind": "Eco-lodge",
+      "t": "cafe",
+      "why": "Traditional buia bungalows near a giant clam farm and boat-building facility",
+      "order": "Local or Western meal with coffee",
+      "addr": "Abatao, North Tarawa",
+      "x": 1.644,
+      "y": 2.616,
+      "lat": 1.40503,
+      "lon": 173.11901,
+      "prec": "city",
+      "web": "https://www.tabontekeekee.com",
+      "reach": "Leave car at north tip of South Tarawa; walk at low tide or boat at high tide",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tabon%20Te%20Keekee%20Eco-Lodge%2C%20Abatao%2C%20North%20Tarawa%2C%20Kiribati",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "id": "venue:ki-tarabuka_hideaway-buariiki",
+      "n": "Tarabuka Hideaway",
+      "city": "Buariiki, North Tarawa",
+      "kind": "Guesthouse",
+      "t": "cafe",
+      "why": "Remote North Tarawa spot for Kiribati cuisine and seafood",
+      "order": "Kiribati cuisine and fresh seafood",
+      "addr": "Buariiki, North Tarawa",
+      "lat": 1.3278,
+      "lon": 172.97696,
+      "prec": "city",
+      "reach": "North Tarawa atoll",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tarabuka%20Hideaway%2C%20Buariiki%2C%20North%20Tarawa%2C%20Kiribati",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    }
+  ],
+  "towns": [
+    ["London Village", -3.004, -2.56, 1829],
+    ["Ambo Village", -2.92, -0.482, 1688],
+    ["Abatao", 1.644, 2.616, 0],
+    ["Bikenibeu", 1.877, 0.28, 0],
+    ["Bonriki", 3.362, 1.218, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.51], ["2020", 0.15], ["2021", 0.22], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "AUD cash",
+      "d": "Kiribati uses Australian dollars, so carry AUD for cafés, even though some larger places may accept cards.",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    },
+    {
+      "n": "Coffee inside hospitality",
+      "d": "Coffee is usually part of hotel, café or snack-bar hospitality, not a standalone specialty-coffee destination.",
+      "src": "https://www.javawithoutborders.com/kiribati-coffee/"
+    },
+    {
+      "n": "Matauninga",
+      "d": "In a maneaba, stoop when passing seated people and say 'matauninga' as a polite excuse.",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    },
+    {
+      "n": "Outer-island simplicity",
+      "d": "Outside South Tarawa, instant or simply brewed coffee is more likely because supplies and equipment are thinner.",
+      "src": "https://www.javawithoutborders.com/kiribati-coffee/"
+    },
+    {
+      "n": "Sarong for maneaba",
+      "d": "A sarong is required for formal functions in a maneaba, where community gatherings and refreshments can happen.",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    },
+    {
+      "n": "Use local words",
+      "d": "Learning key Kiribati words is appreciated when ordering or chatting in cafés and villages.",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    }
+  ],
+  "words": [
+    {
+      "n": "Cappuccino",
+      "d": "Espresso with steamed milk and a thicker foam layer.",
+      "use": "Order at South Tarawa cafés such as Betio Lodge Mauriccino.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "Espresso",
+      "d": "Concentrated espresso shot.",
+      "use": "Ask explicitly if you want machine-made coffee rather than instant.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "Flat white",
+      "d": "Espresso with velvety steamed milk and little foam.",
+      "use": "Listed among Betio Lodge Mauriccino café drinks.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "Iced mocha",
+      "d": "Chilled mocha-style coffee drink.",
+      "use": "Practical in warm weather and listed on Betio café menus.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "Instant coffee",
+      "d": "Granule coffee dissolved in hot water, often with sugar or powdered milk.",
+      "use": "The common default in homes, guesthouses and outer-island stores.",
+      "src": "https://www.javawithoutborders.com/coffee-in-kiribati/"
+    },
+    {
+      "n": "Latte",
+      "d": "Espresso with steamed milk and thin foam.",
+      "use": "A standard milk-coffee order in South Tarawa.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "Long black",
+      "d": "Hot water with espresso poured over it.",
+      "use": "A lighter machine-coffee option on South Tarawa menus.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "Macchiato",
+      "d": "Espresso-based drink with little or no milk.",
+      "use": "Listed among café coffee options in the 2017 Tarawa guide.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Coffee",
+      "p": "US$4.57 per cup",
+      "y": 2026,
+      "city": "South Tarawa",
+      "src": "https://nomad.watch/cities/KI/south-tarawa/costs"
+    },
+    {
+      "n": "Cupping coffee",
+      "p": "AUD$4.50",
+      "y": 2023,
+      "city": "Bikenibeu",
+      "src": "https://cdnc.heyzine.com/files/uploaded/v2/f1124501feeb1a6ae17bd106e356700d5f6adeef.pdf"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Chatterbox Café",
+      "city": "Bikenibeu",
+      "d": "Not a roaster; order lattes, cappuccinos or cold coffee at this well-known Bikenibeu café.",
+      "src": "https://www.taste2travel.com/postcard-kiribati/"
+    },
+    {
+      "n": "Mary's Motel & Restaurant",
+      "city": "Bairiki",
+      "d": "Not a roaster; advertises espresso coffee with meals for local and international customers.",
+      "src": "https://www.javawithoutborders.com/kiribati-coffee/"
+    },
+    {
+      "n": "Mauriccino Café at Betio Lodge",
+      "city": "Betio",
+      "d": "Not a roaster; try cappuccino, latte, iced mocha, espresso, flat white, long black or macchiato.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    }
+  ],
+  "history": [
+    {
+      "n": "2006 post handbook",
+      "y": "2006",
+      "s": 2006,
+      "d": "Australian High Commission guidance noted staff might bring a coffee machine and praised Chatterbox café in Bikenibeu.",
+      "src": "https://www.dfat.gov.au/sites/default/files/dfat-foi-lex8210.pdf"
+    },
+    {
+      "n": "2017 Tarawa guide",
+      "y": "2017",
+      "s": 2017,
+      "d": "Tourism Authority guide listed Betio Lodge Mauriccino Café serving cappuccinos, lattes, ice mochas, espressos, flat whites, long black and macchiato.",
+      "src": "http://new-tls.s3.amazonaws.com/tls/data/199/website/resource/files/tarawa-guide-2017---june-min-size.pdf"
+    },
+    {
+      "n": "2024 imports",
+      "y": "2024",
+      "s": 2024,
+      "d": "Trade records show Fiji exported 19,628 kg of coffee products to Kiribati and New Zealand 763 kg in 2024.",
+      "src": "https://wits.worldbank.org/trade/comtrade/en/country/All/year/2024/tradeflow/Exports/partner/KIR/product/0901"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:ki-c7d6c436"}
+}

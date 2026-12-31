@@ -1,0 +1,763 @@
+{
+  "iso": "SN",
+  "name": "Senegal",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "no",
+  "culture": "Café Touba began among the Mourides after Sheikh Amadou Bamba returned from exile in Gabon. It started as a drink for religious gatherings and is now sold on streets across the country, spiced with djar and often cloves.",
+  "cultureSrc": "https://www.createaction.org/blog/cafe-touba/",
+  "growing": "No coffee is grown; beans are imported. Café Touba is usually made with imported Robusta and djar (Guinea pepper / grains of Selim).",
+  "growingSrc": "https://www.seneweb.com/fr/news/Societe/ziaar-berndel-cafe-touba-les-petits-secrets-de-touba_n_28845.html",
+  "capital": "Dakar",
+  "lang": "fr-FR",
+  "top": 327,
+  "recipes": [
+    {
+      "id": "recipe:sn-241fd30f",
+      "n": "Café Touba",
+      "ing": "100 g green Robusta; 10 g djar (Guinea pepper); 10 g cloves; boiling water; sugar",
+      "how": "Pan-roast the beans with the spices, cool and grind. Put 4 tbsp in a cloth filter over a pot, pour boiling water through two or three times, sweeten and serve hot",
+      "src": "https://www.createaction.org/blog/cafe-touba/"
+    },
+    {
+      "id": "recipe:sn-7474543c",
+      "n": "Demitasse Dakar",
+      "ing": "113 g drip-grind coffee, 1 egg, 946 ml rapidly boiling water.",
+      "how": "Mix beaten egg with water, pour over coffee, simmer gently, steep 3-4 minutes, strain and serve black in small cups.",
+      "src": "https://excitedfood.com/recipes/demitasse-dakar"
+    },
+    {
+      "id": "recipe:sn-b9088bbe",
+      "n": "Senegalese Ginger Coffee",
+      "ing": "Ground coffee, water, grated ginger, cinnamon, cardamom, cloves, sugar and milk.",
+      "how": "Boil coffee and spices, simmer 5 minutes, steep 5 minutes, strain, then stir in sugar and milk.",
+      "src": "https://teresasrecipes.com/recipe/senegalese-ginger-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Metal roasting pan",
+      "use": "Roasts beans together with djar and cloves",
+      "src": "https://www.createaction.org/blog/cafe-touba/",
+      "std": "Roasting pan",
+      "m": "pan"
+    },
+    {
+      "n": "Mortar or grinder",
+      "use": "Grinds the cooled coffee and spice mix",
+      "src": "https://www.createaction.org/blog/cafe-touba/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Cloth filter",
+      "use": "Holds the grounds while boiling water passes through",
+      "src": "https://www.createaction.org/blog/cafe-touba/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Brazier or small stove",
+      "use": "Heats the pan and water, at home or on a street stall",
+      "src": "https://www.bbc.com/afrique/articles/cwy6n2kep5eo",
+      "std": "Charcoal brazier",
+      "m": "brazier"
+    },
+    {
+      "n": "Thermos",
+      "use": "Keeps coffee hot for walking vendors",
+      "src": "https://www.bbc.com/afrique/articles/cwy6n2kep5eo",
+      "std": "Thermos flask",
+      "m": "thermos"
+    },
+    {
+      "n": "Small cups",
+      "use": "For serving, usually well sweetened",
+      "src": "https://www.bbc.com/afrique/articles/cwy6n2kep5eo",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:sn-arret_bamba-ziguinchor",
+      "n": "Arret Bamba",
+      "city": "Ziguinchor",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Everyday local cafe in Casamance",
+      "addr": "HPMR+VXH",
+      "x": -2.437,
+      "y": -2.629,
+      "lat": 12.58469,
+      "lon": -16.25752,
+      "prec": "venue",
+      "hours": "Daily 07:00-20:00",
+      "bus": "Gare routière de Ziguinchor (480 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.584688%2C-16.257516",
+      "src": "https://www.woya.me/place/arret-bamba-64e93a82-610c-4d40-a7fe-cca7258a70c2"
+    },
+    {
+      "id": "venue:sn-e_kaliss-cap_skirring",
+      "n": "E&KALISS",
+      "city": "Cap Skirring",
+      "kind": "Beach café-bar",
+      "t": "cafe",
+      "why": "Coffee served feet-in-the-sand at Cap Skirring, with Casamance and Spanish dishes.",
+      "order": "Morning coffee, bissap or bouye juice",
+      "addr": "Cap Skirring, Casamance",
+      "x": -3.078,
+      "y": -2.912,
+      "lat": 12.37469,
+      "lon": -16.73318,
+      "prec": "venue",
+      "reach": "Beachfront tables at Cap Skirring, with route link on venue page",
+      "saidSrc": "https://visitcasamance.com/fr/etablissement/e-kaliss-cap-skirring",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.374693%2C-16.733179",
+      "src": "https://visitcasamance.com/fr/etablissement/e-kaliss-cap-skirring"
+    },
+    {
+      "id": "venue:sn-farmers_coffee_shop-saint_louis",
+      "n": "Farmers Coffee Shop",
+      "city": "Saint-Louis",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Coffee, books and conversation in the old island city",
+      "order": "Café Touba",
+      "addr": "441 Avenue Blaise Diagne",
+      "x": -2.725,
+      "y": 2.112,
+      "lat": 16.03027,
+      "lon": -16.50372,
+      "prec": "venue",
+      "hours": "Mon-Sat from 09:00, Sun from 16:00, to about 23:00",
+      "bus": "Arrêt Lignes 2,5,7 (500 m)",
+      "said": "A visitor liked the vintage look, the coffee and the warm service",
+      "saidSrc": "https://www.seneguide.com/bars/saint-louis/farmers-coffee-shop/avis",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=16.030266%2C-16.503725",
+      "src": "https://farmerscoffeesn.shop/"
+    },
+    {
+      "id": "venue:sn-sisterhood_coffee_shop-saly",
+      "n": "Sisterhood Coffee Shop",
+      "city": "Saly",
+      "kind": "Family coffee shop",
+      "t": "cafe",
+      "why": "Run by sisters, with bagels and homemade biscuits",
+      "order": "Caramel macchiato; banana bread",
+      "addr": "Place du Carrousel, 23000",
+      "x": -3.426,
+      "y": -0.067,
+      "lat": 14.44066,
+      "lon": -17.01492,
+      "prec": "venue",
+      "hours": "Mon-Sat 10:00-18:00",
+      "said": "A visitor loved the quiet, the mocha and the kind host",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g10169892-d26866064-Reviews-Sisterhood_Coffee_Shop-Saly_La_Petite_Cote_Thies_Region.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=14.44066%2C-17.01492",
+      "src": "https://www.petitfute.com/v57216-saly-portudal/c1169-s-amuser-sortir/c182-bar-cafe/c219-coffee-shop-et-salon-de-the/2070115-sisterhood.html"
+    },
+    {
+      "id": "venue:sn-teddy_s_coffee-dakar",
+      "n": "Teddy's Coffee",
+      "city": "Dakar",
+      "kind": "Waterfront coffee shop",
+      "t": "cafe",
+      "why": "Open-air terrace by the water with house pastries",
+      "order": "Flat white",
+      "x": -4.097,
+      "y": 0.355,
+      "lat": 14.74099,
+      "lon": -17.52279,
+      "prec": "venue",
+      "hours": "Closed Tue and Sat; other days from 07:00-09:30 to 18:00",
+      "bus": "47 (470 m)",
+      "said": "A visitor praises the setting, the space and the generous brunch",
+      "saidSrc": "https://travelwithclem.com/cafe-in-dakar-teddys-coffee-review/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=14.740985%2C-17.522789",
+      "src": "https://www.teddyscoffee.net/"
+    },
+    {
+      "id": "venue:sn-cafe_bagdad-saint_louis",
+      "n": "Café Bagdad",
+      "city": "Saint-Louis",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Small shaded terrace at local prices",
+      "order": "Café Touba",
+      "addr": "2FJW+7FX, Avenue Blaise Diagne",
+      "x": -2.725,
+      "y": 2.113,
+      "lat": 16.03074,
+      "lon": -16.50377,
+      "prec": "venue",
+      "bus": "Arrêt Lignes 2,5,7 (520 m)",
+      "said": "Friendly owner, shaded seats, cheaper than the tourist spots",
+      "saidSrc": "https://exa.ai/library/place/rtwf6htgj6v",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=16.030738%2C-16.503766",
+      "src": "https://exa.ai/library/place/rtwf6htgj6v"
+    },
+    {
+      "id": "venue:sn-seringe_mbackelo_touba-touba",
+      "n": "Seringe Mbackelo Touba",
+      "city": "Touba",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Locally rated cafe in the Mouride holy city",
+      "order": "Coffee",
+      "addr": "V4C7+6JF",
+      "x": -1.919,
+      "y": 0.511,
+      "lat": 14.87056,
+      "lon": -15.88595,
+      "prec": "venue",
+      "said": "Visitors say the coffee is very good",
+      "saidSrc": "https://exa.ai/library/place/sdmqp71nz6b",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=14.870562%2C-15.885953",
+      "src": "https://exa.ai/library/place/sdmqp71nz6b"
+    },
+    {
+      "id": "venue:sn-tawfex_cafe-touba",
+      "n": "Tawfex Café",
+      "city": "Touba",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Round-the-clock coffee in the city that gave café Touba its name",
+      "order": "Café Touba",
+      "addr": "Darou Miname",
+      "x": -1.937,
+      "y": 0.506,
+      "lat": 14.86647,
+      "lon": -15.89947,
+      "prec": "venue",
+      "hours": "Weekdays 24 hours",
+      "web": "https://instagram.com/tawfex_cafe",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=14.866473%2C-15.899468",
+      "src": "https://exa.ai/library/place/1zmhb2dqspw"
+    },
+    {
+      "id": "venue:sn-torrefaction_cor_coumba-dakar",
+      "n": "Torréfaction Cor Coumba",
+      "city": "Dakar",
+      "kind": "Coffee roaster",
+      "t": "roastery",
+      "why": "Artisan roaster working in Senegal since 1989, selling its coffee ground or in beans; on-site tasting is not confirmed",
+      "order": "Freshly roasted Brazil, Colombia or Ethiopia coffee",
+      "addr": "Villa Hibiscus, Sicap, Rue 10 x J&C",
+      "x": -4.011,
+      "y": 0.299,
+      "lat": 14.70119,
+      "lon": -17.45742,
+      "prec": "venue",
+      "hours": "Mon–Fri 9 AM–6 PM; Sat 9 AM–5 PM; Sun closed",
+      "web": "http://cafecorcoumba.com/",
+      "said": "Visitors noted a wide origin selection, friendly service and reasonable pricing.",
+      "saidSrc": "https://exa.ai/library/place/hkxwwx64sw1",
+      "caution": "A roaster; tasting on site is not confirmed",
+      "g": "B",
+      "since": 1989,
+      "map": "https://www.google.com/maps/search/?api=1&query=14.701194%2C-17.457422",
+      "src": "https://au-senegal.com/torrefaction-cor-coumba,5239.html"
+    },
+    {
+      "id": "venue:sn-ge_eza-dakar",
+      "n": "Ge'eza",
+      "city": "Dakar",
+      "kind": "Ethiopian cafe and gallery",
+      "t": "museum",
+      "why": "A 45-minute coffee ceremony with fresh roasting, in Dakar",
+      "order": "Coffee ceremony",
+      "addr": "656 Avenue Birago Diop, Point E",
+      "x": -4.014,
+      "y": 0.295,
+      "lat": 14.69813,
+      "lon": -17.46007,
+      "prec": "street",
+      "hours": "Tue-Sun 08:00-22:00",
+      "bus": "UCAD (590 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ge%27eza%2C%20656%20Avenue%20Birago%20Diop%2C%20Point%20E%2C%20Senegal",
+      "src": "https://www.geezacultures.com/en/blog/specialty-coffee-in-dakar"
+    },
+    {
+      "id": "venue:sn-couleur_cafe-kafountine",
+      "n": "Couleur Café",
+      "city": "Kafountine",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "A Casamance stop where, Petit Futé says, people come in the morning for the smell of real coffee",
+      "order": "Coffee in the morning",
+      "addr": "Quartier Kéréwame",
+      "x": -3.071,
+      "y": -2.144,
+      "lat": 12.93333,
+      "lon": -16.73333,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Couleur%20Caf%C3%A9%2C%20Quartier%20K%C3%A9r%C3%A9wame%2C%20Senegal",
+      "src": "https://www.petitfute.com/d154-casamance/c1165-restaurants/c126-restauration-rapide-a-domicile"
+    },
+    {
+      "id": "venue:sn-kotao_coffee-dakar",
+      "n": "KOTAO Coffee",
+      "city": "Dakar",
+      "kind": "Specialty coffee brunch café",
+      "t": "cafe",
+      "why": "Ngor coffee and brunch spot with a promising design and healthy menu",
+      "order": "Coffee and brunch",
+      "addr": "12500 King Fahd Rd, Ngor",
+      "x": -3.993,
+      "y": 0.288,
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "prec": "city",
+      "web": "https://www.facebook.com/kotaocoffee/",
+      "said": "A visitor liked the setting and design but found the coffee only fair.",
+      "saidSrc": "https://www.tripadvisor.in/Restaurant_Review-g293831-d23592387-Reviews-Kotao_Coffee-Dakar_Dakar_Region.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=KOTAO%20Coffee%2C%2012500%20King%20Fahd%20Rd%2C%20Ngor%2C%20Senegal",
+      "src": "https://www.tripadvisor.in/Restaurant_Review-g293831-d23592387-Reviews-Kotao_Coffee-Dakar_Dakar_Region.html"
+    },
+    {
+      "id": "venue:sn-layu_cafe-dakar",
+      "n": "Layu Cafe",
+      "city": "Dakar",
+      "kind": "Café-concept store",
+      "t": "cafe",
+      "why": "Ngor café with coffee and African dishes",
+      "order": "Coffee and pastries",
+      "addr": "Rte des Almadies, Ngor",
+      "x": -3.993,
+      "y": 0.288,
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "prec": "city",
+      "said": "A Tripadvisor visitor called it pleasant, with great pastries, average food and okay coffee.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurants-g293831-c8-Dakar_Dakar_Region.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Layu%20Cafe%2C%20Rte%20des%20Almadies%2C%20Ngor%2C%20Senegal",
+      "src": "https://www.tripadvisor.com/Restaurants-g3152353-zfg9900-Dakar_Region.html"
+    },
+    {
+      "id": "venue:sn-lulu_home_interior_cafe-dakar",
+      "n": "Lulu Home Interior & Café",
+      "city": "Dakar",
+      "kind": "Café in a design store",
+      "t": "cafe",
+      "why": "Café combined with a shop of local design, art and books, in the Mermoz and Fann area",
+      "addr": "Corniche Ouest, Rue 8, Fann Résidence (off Rue Mermoz)",
+      "x": -3.993,
+      "y": 0.288,
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "prec": "city",
+      "hours": "Guides disagree: Monday to Saturday, closing 19:00 or 23:00; closed Sunday",
+      "said": "One visitor rated the juices and both caffeinated and non-caffeinated drinks as excellent",
+      "saidSrc": "https://wanderlog.com/place/details/2902722",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Lulu%20Home%20Interior%20%26%20Caf%C3%A9%2C%20Corniche%20Ouest%2C%20Rue%208%2C%20Fann%20R%C3%A9sidence%20%28off%20Rue%20Mermoz%29%2C%20Senegal",
+      "src": "https://www.petitfute.com/v37475-dakar/c1085-maison-deco-jardin/c1092-decoration/1919378-lulu-home-interior/tous-les-avis.html"
+    },
+    {
+      "id": "venue:sn-ndar_ndar_music_cafe-saint_louis",
+      "n": "Ndar Ndar music & café",
+      "city": "Saint-Louis",
+      "kind": "Music café",
+      "t": "cafe",
+      "why": "Music café in old Saint-Louis serving organic coffee, with occasional poetry, acoustic concerts and exhibitions",
+      "order": "Organic coffee",
+      "addr": "Rue Potin x Rue Abdoulaye Seck",
+      "x": -2.707,
+      "y": 2.095,
+      "lat": 16.01793,
+      "lon": -16.48962,
+      "prec": "city",
+      "web": "https://www.facebook.com/ndarndarmusicandcafe/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ndar%20Ndar%20music%20%26%20caf%C3%A9%2C%20Rue%20Potin%20x%20Rue%20Abdoulaye%20Seck%2C%20Senegal",
+      "src": "https://www.airbnb.co.uk/rooms/33537715"
+    },
+    {
+      "id": "venue:sn-the_west_african_coffeeshop_restaurant-ngaparou",
+      "n": "The West African Coffeeshop & Restaurant",
+      "city": "Ngaparou",
+      "kind": "Coffeeshop-restaurant",
+      "t": "cafe",
+      "why": "Coffee shop and restaurant pouring Ethiopian, Kenyan and Colombian coffee roasted in Dakar",
+      "order": "Specialty coffee from Ethiopia, Kenya or Colombia",
+      "addr": "Rond Point de Ngaparou",
+      "x": -3.481,
+      "y": -0.034,
+      "lat": 14.46419,
+      "lon": -17.05619,
+      "prec": "city",
+      "hours": "Mon-Sat 07:30-22:30",
+      "web": "https://www.thewestafricancafe.com/",
+      "caution": "Evidence is the venue's own undated website.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20West%20African%20Coffeeshop%20%26%20Restaurant%2C%20Rond%20Point%20de%20Ngaparou%2C%20Senegal",
+      "src": "https://www.thewestafricancafe.com/"
+    },
+    {
+      "id": "venue:sn-cafe_touba_choukran-dakar",
+      "n": "Café Touba Choukran",
+      "city": "Dakar",
+      "kind": "Café Touba roastery shop",
+      "t": "roastery",
+      "why": "Producer-roaster selling its own Selim-pepper aromatic café Touba at a market counter.",
+      "order": "Café Touba Choukran, ground or brewed",
+      "addr": "Centre commercial Marché, Thiaroye Gare",
+      "x": -3.993,
+      "y": 0.288,
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "prec": "city",
+      "hours": "Daily 08:00-22:00",
+      "web": "http://www.cafetoubachoukran.com/",
+      "reach": "Cantine No 882 at Centre commercial marché Thiaroye Gare",
+      "caution": "Primarily a café Touba processing and sales counter; call before going to drink.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Touba%20Choukran%2C%20Centre%20commercial%20March%C3%A9%2C%20Thiaroye%20Gare%2C%20Senegal",
+      "src": "https://cafetoubachoukran.com/15c42-web-agency-gb-contact-us/"
+    },
+    {
+      "id": "venue:sn-coffee_loft_dakar-dakar",
+      "n": "Coffee Loft Dakar",
+      "city": "Dakar",
+      "kind": "Coffee shop and restaurant",
+      "t": "cafe",
+      "why": "Downtown Plateau coffee shop that visitors use as a quiet place to work",
+      "addr": "1 Avenue Hassan II, Plateau",
+      "x": -3.993,
+      "y": 0.288,
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "prec": "city",
+      "hours": "Monday to Saturday 07:30-20:00; closed Sunday",
+      "web": "https://www.instagram.com/coffeeloft.sn",
+      "said": "Visitors single out the coffee, the calm working atmosphere and attentive staff, though desserts drew an average verdict",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/289966",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20Loft%20Dakar%2C%201%20Avenue%20Hassan%20II%2C%20Plateau%2C%20Senegal",
+      "src": "https://wanderlog.com/place/details/7507329"
+    },
+    {
+      "id": "venue:sn-keliba_cafe_co-dakar",
+      "n": "Kéliba Café & Co",
+      "city": "Dakar",
+      "kind": "Local-produce coffee shop",
+      "t": "cafe",
+      "why": "Family café celebrating Senegalese cereals, moringa, fonio and modern café Touba.",
+      "order": "Spiced café Touba",
+      "addr": "Hann Maristes, near the Total station",
+      "x": -3.993,
+      "y": 0.288,
+      "lat": 14.6937,
+      "lon": -17.44406,
+      "prec": "city",
+      "hours": "Mon-Sat 08:00-18:00",
+      "web": "https://kelibacafe.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=K%C3%A9liba%20Caf%C3%A9%20%26%20Co%2C%20Hann%20Maristes%2C%20near%20the%20Total%20station%2C%20Senegal",
+      "src": "https://kelibacafe.com/"
+    }
+  ],
+  "towns": [
+    ["Dakar", -3.993, 0.288, 2646503],
+    ["Touba", -1.905, 0.5, 1120824],
+    ["Saint-Louis", -2.707, 2.095, 254171],
+    ["Ziguinchor", -2.458, -2.652, 214874],
+    ["Sali", -3.432, -0.066, 41811],
+    ["Ngaparou", -3.481, -0.034, 9525],
+    ["Kafountine", -3.071, -2.144, 6000],
+    ["Cap Skirring", -3.057, -2.946, 1822],
+    ["Thiaroye", -1.905, 0.5, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 3489.0],
+      ["2015", 4957.0],
+      ["2016", 9274.0],
+      ["2017", 9489.0],
+      ["2018", 9093.0],
+      ["2019", 7507.0],
+      ["2020", 11977.0],
+      ["2021", 12492.0],
+      ["2022", 10316.0],
+      ["2023", 5226.0]
+    ],
+    "imports_from_india": [["2023-24", 2657.0]],
+    "per_capita_consumption": [["2019", 0.45], ["2020", 0.71], ["2021", 0.71], ["2022", 0.56]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "All-hours drinking",
+      "d": "It is drunk in small cups from early morning through evening, not just as breakfast.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Imported-bean local roasting",
+      "d": "Robusta is usually bought abroad, often from Côte d'Ivoire, then roasted locally.",
+      "src": "https://www.cafeography.com/senegal"
+    },
+    {
+      "n": "Sugar added by default",
+      "d": "Vendors often add sugar before serving, so request it in French or Wolof early.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Tangana counter culture",
+      "d": "Cups are sold standing at small roadside counters, often from dawn, especially in Dakar.",
+      "src": "https://www.cafeography.com/senegal"
+    },
+    {
+      "n": "Teranga hospitality",
+      "d": "Coffee is a hospitality gesture, tied to the Senegalese idea of welcoming guests.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Touba pilgrimage habit",
+      "d": "In Touba and Mouride ceremonies, coffee carries symbolic and ceremonial weight.",
+      "src": "https://vivreausenegal.fr/decouvrir/cuisine/boissons"
+    }
+  ],
+  "words": [
+    {
+      "n": "Diar",
+      "d": "Selim pepper, Xylopia aethiopica.",
+      "use": "Identify the signature spice.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Jox ma benn kafe",
+      "d": "Give me one coffee.",
+      "use": "Order one cup.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Kafe",
+      "d": "Coffee.",
+      "use": "Everyday word for the drink.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Kafe Touba",
+      "d": "Spiced Touba coffee.",
+      "use": "Name of the local spiced brew.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Meew",
+      "d": "Milk.",
+      "use": "Order coffee with milk.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Ndox",
+      "d": "Water.",
+      "use": "Refer to hot water from the thermos.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Sukar",
+      "d": "Sugar.",
+      "use": "Ask for or confirm sugar.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Tang",
+      "d": "Hot.",
+      "use": "Ask for coffee served hot.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Tangana",
+      "d": "Small coffee stall.",
+      "use": "Describe the street counter where you buy.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    },
+    {
+      "n": "Ñaata la?",
+      "d": "How much is it?",
+      "use": "Ask the price.",
+      "src": "https://makenva.com/blog/vocabulaire-wolof-du-cafe-touba"
+    }
+  ],
+  "fests": [
+    {
+      "n": "FIARA",
+      "d": "Agricultural fair with coffee stands, tastings and equipment displays.",
+      "when": "April 2026",
+      "m": 4,
+      "city": "Senegal",
+      "src": "https://lesoleil.sn/actualites/economie/fiara-2026-entre-aromes-et-emballages-dores-le-cafe-simpose/"
+    },
+    {
+      "n": "FIDAK",
+      "d": "International trade fair where coffee brands present new products.",
+      "when": "December 2026",
+      "m": 12,
+      "city": "Dakar",
+      "x": -3.993,
+      "y": 0.288,
+      "src": "https://lesoleil.sn/actualites/34%E1%B5%89-fidak-le-cafe-rwandais-marque-ses-empreintes/"
+    },
+    {
+      "n": "Farmers Coffee Show",
+      "d": "Street concert and gathering linked to Farmers café during jazz festival.",
+      "when": "May 2026",
+      "m": 5,
+      "city": "Saint-Louis",
+      "x": -2.707,
+      "y": 2.095,
+      "src": "https://seneweb.com/en/news/Musique/saint-louis-jazz-quand-tex-lbk-et-le-farmers-coffee-electrisent-le-festival_n_492844.html"
+    },
+    {
+      "n": "Fête du Café",
+      "d": "Coffee festival with visits, workshops, tastings and live music.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Saint-Louis",
+      "x": -2.707,
+      "y": 2.095,
+      "src": "https://capital-fm.radioweb.co/news/fete-du-cafe-a-saint-louis-8273"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Dialibatou ground café Touba",
+      "p": "3,000-5,900 FCFA",
+      "y": 2026,
+      "city": "Dakar",
+      "src": "https://dialibatou.com/"
+    },
+    {
+      "n": "Espresso or cappuccino",
+      "p": "1,500-3,500 FCFA",
+      "y": 2026,
+      "city": "Dakar",
+      "src": "https://senefinder.com/en/blog/meilleurs-cafes-dakar"
+    },
+    {"n": "MAKENVA Café Gold 250 g", "p": "2,500 FCFA", "y": 2026, "city": "Dakar", "src": "https://makenva.com/"},
+    {
+      "n": "Street café Touba cup",
+      "p": "100 FCFA",
+      "y": 2026,
+      "city": "Dakar",
+      "src": "https://newlinesmag.com/essays/how-a-sufi-saints-coffee-recipe-took-senegal-by-storm/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Baye Zale",
+      "city": "Dakar",
+      "d": "Seek out the Colobane stall's distinctive café Touba.",
+      "src": "https://www.leral.net/Baye-Zale-L-Artisan-du-Cafe-Touba-de-500g-a-50-kg_a353644.html"
+    },
+    {
+      "n": "Café Cor Coumba",
+      "city": "Dakar",
+      "d": "Buy artisanal blends from Ethiopia, Colombia, Congo and other origins.",
+      "web": "https://www.cafecorcoumba.com",
+      "src": "https://www.senegal-export.com/actualites/cor-coumba-ou-l-amour-du-cafe.html"
+    },
+    {
+      "n": "Café Touba Choukran",
+      "city": "Thiaroye",
+      "d": "Buy liquid, powder or roasted packaged café Touba.",
+      "src": "https://entrepreneursenegal.com/en/la-rde-holding-investit-dans-cafe-touba-choukran-qui-lance-une-chaine-de-cafes-au-senegal/"
+    },
+    {
+      "n": "Café Touba Express",
+      "city": "Dakar",
+      "d": "Buy modern small-batch ground café Touba at fair stands.",
+      "src": "https://lesoleil.sn/actualites/economie/fiara-2026-entre-aromes-et-emballages-dores-le-cafe-simpose/"
+    },
+    {
+      "n": "Café Touba Lansar",
+      "city": "Dakar",
+      "d": "Buy 250 g packets of locally made ground café Touba.",
+      "src": "http://afropreneuriat.net/index.php/khady-gaye-lance-cafe-touba-lansar-du-cafe-100-senegalais/femmesleaders/"
+    },
+    {
+      "n": "Dialibatou Café",
+      "city": "Dakar",
+      "d": "Buy ground café Touba or Nespresso-compatible capsules.",
+      "web": "https://dialibatou.com/",
+      "src": "https://dialibatou.com/"
+    },
+    {
+      "n": "MAKENVA",
+      "city": "Dakar",
+      "d": "Buy Café Gold spiced or natural ground coffee and roasted beans.",
+      "web": "https://makenva.com/",
+      "src": "https://makenva.com/"
+    },
+    {
+      "n": "Original Drip",
+      "city": "Dakar",
+      "d": "Buy Rwandan-origin drip coffee presented at FIDAK.",
+      "src": "https://lesoleil.sn/actualites/34%E1%B5%89-fidak-le-cafe-rwandais-marque-ses-empreintes/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Mouride order founded",
+      "y": "1883",
+      "s": 1883,
+      "d": "Mouride founder established the order that later popularised the spiced coffee.",
+      "src": "https://www.cafeography.com/senegal"
+    },
+    {
+      "n": "Touba founded",
+      "y": "1887",
+      "s": 1887,
+      "d": "Holy city associated with the drink's name was founded.",
+      "src": "https://www.cafeography.com/senegal"
+    },
+    {
+      "n": "Café Touba introduced",
+      "y": "1902",
+      "s": 1902,
+      "d": "Sheikh Amadou Bamba is said to have introduced the recipe after exile.",
+      "src": "https://perfectdailygrind.com/2022/09/what-is-touba-coffee/"
+    },
+    {
+      "n": "Nescafé sales decline",
+      "y": "2007",
+      "s": 2007,
+      "d": "Nescafé instant sales reportedly fell as local spiced coffee rose.",
+      "src": "https://perfectdailygrind.com/2022/09/what-is-touba-coffee/"
+    },
+    {
+      "n": "Post-crisis mainstreaming",
+      "y": "2008",
+      "s": 2008,
+      "d": "Financial crisis made imported coffee dearer and pushed café Touba mainstream.",
+      "src": "https://newlinesmag.com/essays/how-a-sufi-saints-coffee-recipe-took-senegal-by-storm/"
+    },
+    {
+      "n": "Dialibatou investment",
+      "y": "2022",
+      "s": 2022,
+      "d": "Dialibatou received 250 million FCFA to expand capsule and ground coffee production.",
+      "src": "https://www.fonsis.org/en/dialibatou-cafe-une-revolution-soutenue-par-we-fund/"
+    }
+  ],
+  "ritual": {"k": "touba", "recipe": "recipe:sn-241fd30f"}
+}

@@ -1,0 +1,588 @@
+{
+  "iso": "BY",
+  "name": "Belarus",
+  "region": "Europe",
+  "sub": "Eastern Europe",
+  "grows": "no",
+  "culture": "Coffee reached Belarusian lands after the 1683 Vienna campaign and was first documented in Grodno and Slonim in the late 18th century. It was brewed strongly in a turka, often with cardamom and almond, and consumed ceremonially with water and sweets. Soviet decades reduced it largely to instant coffee, while the 2010s brought a specialty wave with local roasters and Q-graders. Today cappuccino, americano and espresso dominate, with growing demand for filter, raf and decaf.",
+  "cultureSrc": "https://smartpress.by/idea/istoriya/30172/",
+  "growing": "Belarus does not commercially grow coffee; businesses purchased approximately 900 tonnes of green coffee beans per month for domestic roasting in December 2026.",
+  "growingSrc": "https://vietnamnet.vn/en/belarus-buys-900-tonnes-of-coffee-monthly-seeks-more-vietnamese-suppliers-2581360.html",
+  "capital": "Minsk",
+  "lang": "ru-RU",
+  "top": 281,
+  "recipes": [
+    {
+      "id": "recipe:by-5b562bb2",
+      "n": "Coffee po-pavstanski",
+      "ing": "Strong coffee, black, sweet and red pepper, sugar, bread homemade vodka, crushed thyme.",
+      "how": "Brew strong coffee, add peppers, flame sugar soaked in vodka, pour into coffee, dust with thyme.",
+      "src": "https://bestbelarus.by/cuisine/napitki/coffee/"
+    },
+    {
+      "id": "recipe:by-c769bd02",
+      "n": "Coffee po-tuneyadski",
+      "ing": "Coconut syrup, chocolate, cream, coffee.",
+      "how": "Combine coffee with coconut syrup, chocolate and cream for a sweet Grodno-style drink.",
+      "src": "https://blizko.by/notes/unikalnyy-kofeynyy-trip-bloger-sobrala-originalnye-varianty-napitka-iz-raznyh-gorodov-belarusi_vn"
+    },
+    {
+      "id": "recipe:by-ef45b53b",
+      "n": "Minsk specialty fruit coffee",
+      "ing": "Espresso, milk, pineapple or seasonal fruit flavoring in modern Minsk specialty drinks.",
+      "how": "Prepare espresso and blend or pour with flavored milk according to café recipe.",
+      "src": "https://blizko.by/notes/unikalnyy-kofeynyy-trip-bloger-sobrala-originalnye-varianty-napitka-iz-raznyh-gorodov-belarusi_vn"
+    },
+    {
+      "id": "recipe:by-a929386f",
+      "n": "Pinsk cucumber coffee",
+      "ing": "Pickle syrup, coffee; local Polesie cafés add the syrup as a topping or mixer.",
+      "how": "Order or prepare coffee with pickle syrup, a Pinsk regional twist.",
+      "src": "https://adpachinak.by/kofe-pa-paustanski-samoe-populjarnoe-morozhenoe-i-ogurechnyj-kofe/"
+    },
+    {
+      "id": "recipe:by-74288cc0",
+      "n": "Raf coffee",
+      "ing": "1 shot espresso, 150 ml 10% cream, 5-10 g cane sugar or 10-15 ml vanilla/sugar syrup.",
+      "how": "Combine cream, sweetener and espresso in a pitcher, steam until volume rises about 10%, then pour into a cup.",
+      "src": "https://www.sb.by/articles/kak-prigotovit-kofe-raf-rasskazal-barista.html"
+    },
+    {
+      "id": "recipe:by-790121af",
+      "n": "Traditional Belarusian kava in turka",
+      "ing": "Coarse ground coffee, 10-14 g per 100 ml turka, half as much sugar, water; cardamom or ground almond optional in historical style.",
+      "how": "Heat slowly in a turka, traditionally in hot quartz sand, for about 7-12 minutes and serve strongly with a pause for water and sweets.",
+      "src": "https://citydog.io/post/coffeeminsk/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Turka",
+      "use": "Traditional single-serve pot for strong sand-brewed Eastern-style coffee.",
+      "src": "https://citydog.io/post/coffeeminsk/",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Quartz-sand burner",
+      "use": "Heated sand bath used to control slow traditional coffee extraction.",
+      "src": "https://citydog.io/post/coffeeminsk/",
+      "std": "Hot sand tray",
+      "m": "sand"
+    },
+    {
+      "n": "V60 cone dripper",
+      "use": "Pour-over brewing for light, clean specialty coffee.",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Aeropress",
+      "use": "Pressure-assisted immersion brewing offered at specialty cafes.",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska",
+      "m": "aeropress"
+    },
+    {
+      "n": "Siphon",
+      "use": "Vacuum brewing apparatus used as a theatrical alternative method.",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska",
+      "std": "Syphon",
+      "m": "siphon"
+    },
+    {
+      "n": "Pitcher",
+      "use": "Container for combining and steaming raf ingredients.",
+      "src": "https://www.sb.by/articles/kak-prigotovit-kofe-raf-rasskazal-barista.html",
+      "m": "pitcher"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:by-kitchen_coffee_roasters-minsk",
+      "n": "Kitchen Coffee Roasters",
+      "city": "Minsk",
+      "kind": "Roastery cafe",
+      "t": "roastery",
+      "why": "Roastery, barista school and river-side factory setting.",
+      "order": "Filter coffee, V60 or aeropress and roasted beans.",
+      "addr": "Ulitsa Oktyabr'skaya 16/3",
+      "x": -0.273,
+      "y": 0.263,
+      "lat": 53.89018,
+      "lon": 27.56912,
+      "prec": "venue",
+      "web": "http://kcr.by",
+      "rail": "Pieršamajskaja (420 m)",
+      "bus": "вуліца Леніна (370 m)",
+      "said": "A hidden, unique Minsk escape with high-quality roasted beans and outdoor seating.",
+      "saidSrc": "https://www.postcard.inc/places/kitchen-coffee-roasters-minsk-2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.89018%2C27.569119",
+      "src": "https://www.postcard.inc/places/kitchen-coffee-roasters-minsk-2"
+    },
+    {
+      "id": "venue:by-mesto_26-minsk",
+      "n": "Mesto / 26",
+      "city": "Minsk",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Coffee-map focus with multiple Belarusian roasters and tasting sessions.",
+      "order": "Cuppings, cone brew, nitro coffee and Creamcore cordial.",
+      "addr": "30 Ulyanauskaya Street",
+      "local": "Ульянаўская вуліца, 30",
+      "x": -0.284,
+      "y": 0.266,
+      "lat": 53.89218,
+      "lon": 27.55592,
+      "prec": "venue",
+      "reach": "Near Ploshchad Lenina.",
+      "rail": "Свярдлова (70 m)",
+      "bus": "Свярдлова (70 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.892177%2C27.555923",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska"
+    },
+    {
+      "id": "venue:by-surf_coffee-minsk",
+      "n": "Surf Coffee",
+      "city": "Minsk",
+      "kind": "Surf-themed cafe",
+      "t": "cafe",
+      "why": "Unusual surf-bar setting with a rare sparkling coffee drink.",
+      "order": "Carbonated coffee and surf-radio courtyard seating.",
+      "addr": "19 Kirava Street",
+      "local": "вуліца Кірава, 19",
+      "x": -0.281,
+      "y": 0.274,
+      "lat": 53.89717,
+      "lon": 27.55929,
+      "prec": "venue",
+      "reach": "Near Kupalovskaya station.",
+      "rail": "Стадыён «Дынама» (370 m)",
+      "bus": "Леніна (320 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.897171%2C27.559294",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska"
+    },
+    {
+      "id": "venue:by-tiden-minsk",
+      "n": "Tiden",
+      "city": "Minsk",
+      "kind": "Eco specialty cafe",
+      "t": "cafe",
+      "why": "No disposable cups and a zero-waste coffee ritual.",
+      "order": "Berry filter coffee in reusable tableware.",
+      "addr": "31 Kuibyshava Street",
+      "local": "вуліца Куйбышава, 31",
+      "x": -0.274,
+      "y": 0.297,
+      "lat": 53.91306,
+      "lon": 27.56758,
+      "prec": "venue",
+      "reach": "Near Ploshchad Pieramohi.",
+      "rail": "Куйбышава (370 m)",
+      "bus": "Кісялёва (30 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.913058%2C27.56758",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska"
+    },
+    {
+      "id": "venue:by-why_knot-minsk",
+      "n": "Why Knot?",
+      "city": "Minsk",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Self-roasted beans and a light central location near the station.",
+      "order": "Signature raf (creamy coffee) with grillage (nut brittle), filter coffee and curd rings.",
+      "addr": "21 Valadarskaha Street",
+      "local": "вуліца Валадарскага, 21",
+      "x": -0.286,
+      "y": 0.271,
+      "lat": 53.89559,
+      "lon": 27.55429,
+      "prec": "venue",
+      "reach": "Near Ploshchad Lenina.",
+      "rail": "Свярдлова (390 m)",
+      "bus": "Валадарскага (220 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.895591%2C27.554292",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/top10-kofeen-minska"
+    },
+    {
+      "id": "venue:by-coffee_embassy_kharkovskaya-minsk",
+      "n": "Coffee Embassy Kharkovskaya",
+      "city": "Minsk",
+      "kind": "Roastery",
+      "t": "roastery",
+      "why": "Small roastery where guests can watch beans being roasted.",
+      "order": "Freshly roasted Uganda Nyabiriongo and flat white.",
+      "addr": "3A Kharkauskaya Street",
+      "local": "вуліца Харкаўская, 3А",
+      "x": -0.314,
+      "y": 0.298,
+      "lat": 53.9133,
+      "lon": 27.5218,
+      "prec": "address",
+      "hours": "Mon-Fri 08:00-19:00",
+      "web": "https://www.embassy.by/nashi-kafe",
+      "reach": "5 minutes from Molodezhnaya metro.",
+      "rail": "Maladziožnaja (740 m)",
+      "bus": "Панфілава (140 m)",
+      "said": "A visitor praised the flat white and fresh Uganda beans, saying the aroma was rich without harsh bitterness.",
+      "saidSrc": "https://yandex.co.il/maps/org/coffee_embassy/157663878259/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.913302%2C27.521798",
+      "src": "https://www.embassy.by/nashi-kafe"
+    },
+    {
+      "id": "venue:by-mir23-mogilev",
+      "n": "Mir23",
+      "city": "Mogilev",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "First specialty coffee pioneer in Mogilev with fresh roasting.",
+      "order": "Aeropress, filter coffee or long black.",
+      "addr": "Mironova 23",
+      "x": 2.129,
+      "y": 0.324,
+      "lat": 53.90689,
+      "lon": 30.34121,
+      "prec": "venue",
+      "hours": "Mon-Fri 08:00-22:00; Sat-Sun 10:00-22:00",
+      "web": "http://instagram.com/mir23coffee",
+      "bus": "Цэнтральны ўнивермаг (200 m)",
+      "said": "A breakfast visitor found the oatmeal, cheesecake and latte so good that he planned to return.",
+      "saidSrc": "https://yandex.com/maps/org/mir23/136566043988/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.906887%2C30.341209",
+      "src": "https://europeancoffeetrip.com/cafe/mir23-mogilev/"
+    },
+    {
+      "id": "venue:by-nasha_kava-grodno",
+      "n": "Nasha Kava",
+      "city": "Grodno",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Belarusian-language menu and barista-trained owners in historic old town.",
+      "order": "Specialty hot or cold coffee and cheesecake.",
+      "addr": "Zamkavaja St 11",
+      "x": -3.533,
+      "y": 0.052,
+      "lat": 53.67824,
+      "lon": 23.82626,
+      "prec": "venue",
+      "hours": "Daily 09:00-23:00",
+      "web": "https://instagram.com/nashakava",
+      "reach": "Near Grodno's main church.",
+      "bus": "Абласное абʼяднанне прафсаюзаў (210 m)",
+      "said": "Visitors describe it as a hidden Grodno gem with friendly staff, clean space and a Belarusian-menu coffee experience.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/283882/best-coffee-shops-and-best-cafes-in-grodno",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.678235%2C23.826257",
+      "src": "https://wanderlog.com/list/geoCategory/283882/best-coffee-shops-and-best-cafes-in-grodno"
+    },
+    {
+      "id": "venue:by-wakecup-grodno",
+      "n": "WakeCup",
+      "city": "Grodno",
+      "kind": "Atmospheric cafe",
+      "t": "cafe",
+      "why": "Vibrant music-filled setting described as essential to Grodno.",
+      "order": "Signature coffee with live music.",
+      "addr": "Soviet St 1",
+      "x": -3.53,
+      "y": 0.052,
+      "lat": 53.67873,
+      "lon": 23.82961,
+      "prec": "venue",
+      "web": "https://www.instagram.com/wakecup_grodno/?hl=ru",
+      "bus": "Абласное абʼяднанне прафсаюзаў (60 m)",
+      "said": "A local called the coffee the tastiest in Grodno and said the atmosphere defines the city.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/283882/best-coffee-shops-and-best-cafes-in-grodno",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.678727%2C23.829608",
+      "src": "https://wanderlog.com/list/geoCategory/283882/best-coffee-shops-and-best-cafes-in-grodno"
+    },
+    {
+      "id": "venue:by-prokhodnaya-grodno",
+      "n": "Prokhodnaya",
+      "city": "Grodno",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Modern central cafe with regional single-origin selections.",
+      "order": "Single-origin coffee from Brazil, Colombia or Ethiopia with breakfast.",
+      "addr": "Mastavaja vulica 31",
+      "x": -3.532,
+      "y": 0.05,
+      "lat": 53.67697,
+      "lon": 23.82801,
+      "prec": "address",
+      "web": "https://instagram.com/prohodnaya_coffee",
+      "bus": "плошча Савецкая (160 m)",
+      "said": "A visitor said it is one of Grodno's best coffee spots, with tasty breakfasts and excellent service.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/283882/best-coffee-shops-and-best-cafes-in-grodno",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=53.676965%2C23.82801",
+      "src": "https://wanderlog.com/list/geoCategory/283882/best-coffee-shops-and-best-cafes-in-grodno"
+    }
+  ],
+  "towns": [
+    ["Minsk", -0.275, 0.278, 1742124],
+    ["Hrodna", -3.531, 0.048, 363718],
+    ["Gorodok", 1.752, 2.601, 11321],
+    ["Minsk region", -0.275, 0.278, 0],
+    ["Mogilev", 2.129, 0.324, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 2.36], ["2020", 2.55], ["2021", 3.53], ["2022", 0.58]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Kavyarki tradition",
+      "d": "In wealthy homes, trained women called kavyarki prepared coffee and ran small coffeehouses, acting as early baristas.",
+      "src": "https://citymix.by/minsk/article/919"
+    },
+    {
+      "n": "Modifier-based ordering",
+      "d": "Belarusian menus and speech use short modifiers: milk, sugar and please make a clear order.",
+      "src": "https://www.goethe-verlag.com/book2/BE/BERU/BERU031.HTM"
+    },
+    {
+      "n": "Regional tea/coffee split",
+      "d": "Coffee preferences spread west to east; eastern Belarus still has stronger tea drinking habits.",
+      "src": "https://bestbelarus.by/cuisine/napitki/coffee/"
+    },
+    {
+      "n": "Slow coffee ritual",
+      "d": "Historic drinking was ceremonial: sip strong coffee, pause, rinse taste with lemon water, then take another sip and finish with something sweet.",
+      "src": "https://citymix.by/minsk/article/919"
+    },
+    {
+      "n": "Specialty ordering",
+      "d": "Minsk specialty cafés commonly offer V60, Chemex or Aeropress, and plant-based milk on request.",
+      "src": "https://www.rearviewmirror.tv/minsk-coffee-guide/"
+    }
+  ],
+  "words": [
+    {
+      "n": "espresa (эспрэса)",
+      "d": "Belarusian for espresso.",
+      "use": "Order a short strong shot.",
+      "src": "https://www.leskoff.com/s13755-0"
+    },
+    {
+      "n": "kapuchyna (капучына)",
+      "d": "Belarusian for cappuccino.",
+      "use": "Order a standard milk-and-espresso drink.",
+      "src": "https://www.leskoff.com/s13755-0"
+    },
+    {
+      "n": "kava (кава)",
+      "d": "Belarusian word for coffee.",
+      "use": "Use for a generic coffee drink.",
+      "src": "https://www.leskoff.com/s13755-0"
+    },
+    {
+      "n": "kava z malakom (кава з малаком)",
+      "d": "Coffee with milk.",
+      "use": "Specify milk in the coffee.",
+      "src": "https://www.goethe-verlag.com/book2/BE/BERU/BERU031.HTM"
+    },
+    {
+      "n": "kaviarnia (кавярня)",
+      "d": "Belarusian for café or coffeehouse.",
+      "use": "Ask where to buy coffee.",
+      "src": "https://www.leskoff.com/s13755-0"
+    },
+    {
+      "n": "kubachak kavy (кубачак кавы)",
+      "d": "A cup of coffee, in Belarusian.",
+      "use": "Politely request one coffee.",
+      "src": "https://www.goethe-verlag.com/book2/BE/BERU/BERU031.HTM"
+    },
+    {
+      "n": "late (латэ)",
+      "d": "Belarusian for latte.",
+      "use": "Order a milkier espresso drink.",
+      "src": "https://www.leskoff.com/s13755-0"
+    },
+    {
+      "n": "z tsukram, kali laska (з цукрам, калі ласка)",
+      "d": "With sugar, please.",
+      "use": "Add sugar to the order.",
+      "src": "https://www.goethe-verlag.com/book2/BE/BERU/BERU031.HTM"
+    }
+  ],
+  "fests": [
+    {
+      "n": "COFFEE WEEKS",
+      "d": "Shopping-centre festival with eight coffee shops selling a drink-plus-dessert set for 15 BYN.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Minsk",
+      "x": -0.275,
+      "y": 0.278,
+      "src": "https://npr.by/uda-poiti-v-minske-24-25-oktyabrya-2026/"
+    },
+    {
+      "n": "Coffee Fest 2026",
+      "d": "Major coffee festival with exhibition, tastings, Brewers Cup, barista battles and workshops.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Minsk",
+      "x": -0.275,
+      "y": 0.278,
+      "src": "https://minsktourism.by/event/vystavki/coffee-fest-2026/"
+    },
+    {
+      "n": "OldCoffee",
+      "d": "OldCity festival pairing artisan coffee with a dessert for 13 BYN.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Grodno",
+      "x": -3.531,
+      "y": 0.048,
+      "src": "https://bazargaradzenski.by/afisha/oldcoffee"
+    },
+    {
+      "n": "PRO COFFEE",
+      "d": "Autumn festival across six Belarusian cities; 60 venues served signature coffee and dessert sets for 10 BYN.",
+      "when": "September 2023",
+      "m": 9,
+      "city": "Grodno",
+      "x": -3.531,
+      "y": 0.048,
+      "src": "https://newgrodno.by/society/v-grodno-startuet-osennij-kofejnyj-festival-pro-coffee/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "COFFEE WEEKS drink and dessert set",
+      "p": "15 BYN",
+      "y": 2026,
+      "city": "Minsk",
+      "src": "https://npr.by/uda-poiti-v-minske-24-25-oktyabrya-2026/"
+    },
+    {
+      "n": "OldCoffee coffee and dessert set",
+      "p": "13 BYN",
+      "y": 2026,
+      "city": "Grodno",
+      "src": "https://bazargaradzenski.by/afisha/oldcoffee"
+    },
+    {
+      "n": "PRO COFFEE festival set",
+      "p": "10 BYN",
+      "y": 2023,
+      "city": "Grodno",
+      "src": "https://newgrodno.by/society/v-grodno-startuet-osennij-kofejnyj-festival-pro-coffee/"
+    },
+    {
+      "n": "Typical cappuccino",
+      "p": "8.35 BYN",
+      "y": 2026,
+      "city": "Minsk",
+      "src": "https://www.numbeo.com/restaurant-prices/in/Minsk"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Horodnia 1128",
+      "city": "Grodno",
+      "d": "Heritage Grodno coffee brand launched in 2016.",
+      "src": "https://ru.hrodna.life/2024/01/01/hrodzienskaja-kava/amp/"
+    },
+    {
+      "n": "Lazaro Blanco roastery",
+      "city": "Minsk region",
+      "d": "Family-roasted single origins from Cuba-connected sourcing, sold as fresh beans.",
+      "src": "https://mlyn.by/24112024/aromat-kuby-kak-lazaro-blanko-privez-kofejnye-tradiczii-v-minskij-rajon/"
+    },
+    {
+      "n": "Manufactura",
+      "city": "Minsk",
+      "d": "Self-roasted specialty coffee and plant-based milk drinks.",
+      "web": "https://www.facebook.com/manufacturacoffee/",
+      "src": "https://www.rearviewmirror.tv/minsk-coffee-guide/"
+    },
+    {
+      "n": "Nasha Kava",
+      "city": "Grodno",
+      "d": "Coffeehouse associated with Grodno roasting experiments and insurgent-style coffee.",
+      "src": "https://adpachinak.by/kofe-pa-paustanski-samoe-populjarnoe-morozhenoe-i-ogurechnyj-kofe/"
+    },
+    {
+      "n": "Roast.by",
+      "city": "Minsk",
+      "d": "Freshly roasted beans and house blends for espresso and milk drinks.",
+      "web": "https://roast.by/",
+      "src": "https://probusiness.io/probusiness_region/9394-derzhimsya-zaschet-internet-magazina-ikofeen-istoriya-krupnogo-obzharshchika-kofe-vbelarusi-kotoromu-seychas-nelegko.html"
+    },
+    {
+      "n": "Single Step Coffee Co.",
+      "city": "Minsk",
+      "d": "Specialty beans and drip packets; one of Belarus' first drip-coffee producers.",
+      "web": "https://singlestep.by/",
+      "src": "https://dzh7f5h27xx9q.cloudfront.net/ru/articles/filmanovic-kava-biznes/"
+    },
+    {
+      "n": "Why Knot?",
+      "city": "Minsk",
+      "d": "Self-roasted beans and alternative brewing such as filter, V60 and Aeropress.",
+      "web": "http://knotcoffee.by/",
+      "src": "https://www.rearviewmirror.tv/minsk-coffee-guide/"
+    },
+    {
+      "n": "Zerno",
+      "city": "Minsk",
+      "d": "Quality-focused specialty café for single-origin and filter coffee.",
+      "web": "http://www.cafezerno.by/",
+      "src": "https://www.rearviewmirror.tv/minsk-coffee-guide/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Sobieski's coffee trophies",
+      "y": "1683",
+      "s": 1683,
+      "d": "Coffee reached Belarusian lands as war booty after the relief of Vienna, brought back by Jan Sobieski's forces.",
+      "src": "https://citymix.by/minsk/article/919"
+    },
+    {
+      "n": "Grodno coffeehouse",
+      "y": "1770s",
+      "s": 1770,
+      "d": "One of the first coffeehouses in Belarus opened in Grodno under Antoni Tyzenhaus.",
+      "src": "https://bestbelarus.by/cuisine/napitki/coffee/"
+    },
+    {
+      "n": "19th-century coffeehouse boom",
+      "y": "19th century",
+      "s": 1800,
+      "d": "First Belarusian coffeehouses flourished in Vilno, Minsk, Vitebsk and Slonim; Slonim had about 50 cafés.",
+      "src": "https://citymix.by/minsk/article/919"
+    },
+    {
+      "n": "Soviet pause",
+      "y": "1917",
+      "s": 1917,
+      "d": "Coffee faded from everyday life after the Soviet takeover and remained largely absent until the early 1990s.",
+      "src": "https://citymix.by/minsk/article/919"
+    },
+    {
+      "n": "Matador production",
+      "y": "2001",
+      "s": 2001,
+      "d": "Artur Adamyan's company began producing Matador coffee in Ostroshitsky Gorodok.",
+      "src": "https://people.onliner.by/2013/11/15/kofe-3"
+    },
+    {
+      "n": "Roast.by factory",
+      "y": "2014",
+      "s": 2014,
+      "d": "Roast.by opened its own roasting plant in Chernograd, Minsk region.",
+      "src": "https://probusiness.io/probusiness_region/9394-derzhimsya-zaschet-internet-magazina-ikofeen-istoriya-krupnogo-obzharshchika-kofe-vbelarusi-kotoromu-seychas-nelegko.html"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:by-790121af"}
+}

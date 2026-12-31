@@ -1,0 +1,703 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "dress",
+        "c": "#cbbfd0",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "x": [["jacket", "#6f6558"], ["shawl", "#ebe0c5"], ["apron", "#cbbfd0"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#e0b848",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "round",
+        "e": "#cbbfd0",
+        "r": "crop",
+        "x": [["jacket", "#4b6fa0"], ["vest", "#8d8d8a"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#d9b679",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["chi"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "ox", "c": "#80593c", "l": "sack"},
+      "b": {"k": "paddle"},
+      "say": {
+        "w": [
+          "",
+          "Working woman's dress: plain cotton shift, simple jacket, full skirt and petticoat, apron and shawl; linen cap over tied hair, stockings, worn leather shoes, little jewellery.",
+          "B",
+          [72, 73]
+        ],
+        "m": [
+          "",
+          "Working man's clothes: cotton shirt, yellow-and-grey waistcoat, white canvas trousers, thick blue wool jacket, neckerchief, stockings, leather shoes and wool cap; short hair, clean-shaven.",
+          "B",
+          [74]
+        ],
+        "h": [
+          "Colonial Georgian cottage",
+          "Compact two-storey sandstone-and-brick walls, gabled shingle roof and shared chimney; central panelled door, multi-pane sash windows with shutters, pale stone and red-brown brick.",
+          "B",
+          [71, 70]
+        ],
+        "s": [
+          "Colonial shop",
+          "Two-storey Georgian brick frontage; ground-floor four-panel door flanked by sash windows with shutters; simple gabled shingle roof, red-brown brick and dark timber.",
+          "B",
+          [69, 70]
+        ],
+        "l": [
+          "Bullock dray",
+          "Sturdy timber two-wheeler, red-brown, yoked oxen drawing sacks and provisions.",
+          "B",
+          [75, 76]
+        ],
+        "b": ["", "Small sail-and-oar riverboat for river and coastal freight.", "B", [75, 76]]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#efe4c9", "n": "L", "h": "bonnet", "e": "#8a5a38", "r": "bun", "x": [["vest", "#6f6558"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "p": "stripe",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "q": "check",
+        "h": "felt",
+        "e": "#6b5a45",
+        "b": 2,
+        "f": "boot"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e"},
+      "b": {"k": "steamer"},
+      "t": ["samovar", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Day dress",
+          "High-necked, long-sleeved cotton bodice and full skirt drawn back in a low bustle over a pleated underskirt, muted grey-green floral print and cream lace cuffs; hair pinned up, plain bonnet, sturdy leather shoes, little jewellery.",
+          "B",
+          [44]
+        ],
+        "m": [
+          "",
+          "Working man: broad-brimmed felt hat, collarless striped or checked work shirt, moleskin trousers, leather belt and sturdy lace-up boots; short hair, moustache or beard.",
+          "B",
+          [47, 79]
+        ],
+        "h": [
+          "Queensland worker’s cottage",
+          "Modest one-storey, symmetrical timber two-room house on short stumps, hipped corrugated-iron roof, shallow verandah, painted board walls, central door and sash windows; pale walls, grey roof.",
+          "B",
+          [77, 78]
+        ],
+        "s": [
+          "Coffee stall",
+          "Small square one-storey box on the street corner, roof pierced by a funnel; its serving board sits beneath an awning, sometimes oilcloth-covered, with a polished tin coffee urn and brass nozzle and spout.",
+          "A",
+          [36]
+        ],
+        "l": [
+          "Horse-drawn delivery dray",
+          "Sturdy horse hauling a wooden freight cart on iron-rimmed wheels between port, warehouse and shop.",
+          "B",
+          [79]
+        ],
+        "b": ["Coastal steamship", "Iron-hulled, steam-powered cargo vessel.", "B", [79]]
+      }
+    },
+    "1920": {
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#7d5636",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "crop",
+        "x": [["jacket", "#7d5636"], ["tie", "#4a5a3a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["sign", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "steamer"},
+      "say": {
+        "m": [
+          "City worker",
+          "Brown wool pinstripe two-piece suit, close double-breasted jacket, white shirt, narrow tie and straight trousers; felt hat, short combed hair, clean-shaven, leather loafers.",
+          "B",
+          [85, 86]
+        ],
+        "h": [
+          "Post-war brick-veneer house",
+          "Single-storey, triple-fronted, cream walls, low-pitched tiled roof, broad windows, small front porch and door; a modest three-bedroom family home.",
+          "B",
+          [83, 84]
+        ],
+        "s": [
+          "Pellegrini’s",
+          "Two storeys, upper post-war façade over a terrazzo-tiled base; front window and doorway, neon sign; pale wall, dark glass.",
+          "B",
+          [81, 82]
+        ],
+        "l": [
+          "Goods lorry",
+          "Bonneted motor truck with four road wheels and a dark-painted cab and cargo body.",
+          "B",
+          [87, 88]
+        ],
+        "b": ["", "Coastal cargo steamer, steel-hulled freighter.", "B", [87, 88]]
+      }
+    },
+    "1960": {
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#5f6672",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#b3c9d4"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["moka", "c", "#fffaf0"],
+      "say": {
+        "m": [
+          "",
+          "Zip-front tracksuit, pale blue synthetic-knit jacket and matching straight trousers, bare head, short neat hair, clean-shaven, white lace-up sneakers.",
+          "B",
+          [90]
+        ],
+        "h": [
+          "Brick veneer",
+          "Squarish two-storey Queensland home, brick walls, very low-pitched roof, broad eaves, metal-railed verandah, large windows, red-brown brick with pale trim.",
+          "B",
+          [89]
+        ],
+        "l": ["Six-axle articulated semi-trailer", "White diesel cab, long box trailer, black rubber tyres.", "B", [91, 92]],
+        "b": ["", "Steel coastal freighter.", "B", [91, 92]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#ebe0c5", "s": "s", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "x": ["awn", "sign", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "",
+          "T-shirt or sleeveless top, relaxed linen trousers, flat sandals; light cotton or linen in pale colours, bareheaded, hair tied back, small earrings.",
+          "C",
+          [97]
+        ],
+        "m": [
+          "",
+          "Cotton crew-neck T-shirt or polo, straight jeans or chinos, white sneakers; plain navy, white or grey, short hair, usually clean-shaven, bareheaded.",
+          "C",
+          [98, 99]
+        ],
+        "h": [
+          "Detached house",
+          "Single-storey suburban home, brick-veneer walls, low-pitched tiled roof, front door and rectangular sliding windows, small porch; red-brown brick, cream trim, medium-sized.",
+          "C",
+          [96]
+        ],
+        "s": [
+          "Café",
+          "Ground-floor lane shop in a 1937 Art Deco building; narrow glazed door and street window with standing bar, pavement bench, flat awning, painted sign and electric wall lamp; pale stone and dark lettering.",
+          "C",
+          [94, 95]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "pot", "r": "sailor"}, {"g": "serve", "r": "gardener"}, {"g": "lift"}],
+      "th": ["pot", "seeds"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["water", "gulls", "hoe"],
+      "nm": "First Government House garden, Sydney",
+      "say": {
+        "p": [
+          "First Government House garden, Sydney",
+          "A grid plot slopes toward the cove; beside it stands Phillip’s portable house, timber-framed and oilcloth-covered, 45 feet long, 17½ wide and 8 high, with a wooden floor and five windows on each side; rocks, trees and sandy shore surround it.",
+          "B",
+          [30, 31]
+        ]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#e6cfae", "r": "gable", "m": "concrete", "o": "tiny", "z": "s"},
+      "q": 1,
+      "who": [{"g": "plant", "h": "plant"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "steps", "river", "water"],
+      "nm": "Kangaroo Point river flats, Brisbane",
+      "say": {
+        "p": [
+          "Kangaroo Point river flats, Brisbane",
+          "Low cleared ground meets the river below a rocky, scrub-covered ridge; across the water, rough single-storey slab-and-timber huts have bark roofs, dark doorways and small windows; grass and bush bracket the cultivated strip.",
+          "C",
+          [32, 33]
+        ]
+      }
+    },
+    "2": {
+      "who": [{"g": "serve", "h": "cup", "w": 0, "r": "vendor"}, {"g": "drink", "h": "cup", "w": 0, "r": "customer"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "p": "stripe",
+        "l": "trouser",
+        "d": "#8a7560",
+        "q": "stripe",
+        "r": "long",
+        "b": 2,
+        "f": "boot"
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["tins", "fire", "cups", "cake"],
+      "sky": "night",
+      "snd": ["wheels", "chairs", "steps", "cups"],
+      "wd": "HOT COFFEE / 3D",
+      "at": [-37.809, 144.958],
+      "say": {
+        "w": [
+          "",
+          "Two men and a dog: the vendor pours at the board; a customer takes the cup. Both wear striped work shirts, moleskin trousers, belts, leather boots and cabbage-tree hats; long hair, one bearded.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Coffee can",
+          "Huge polished tin vessel, four–five gallons, squat-bodied with brass nozzle and spout; charcoal pan beneath. Thick, heavy cups are ranged on the oilcloth-covered board beside sandwiches and cakes.",
+          "B",
+          [36, 34]
+        ],
+        "x": [0, "1857 etching shows early-1850s Melbourne.", [34, 37]]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "point", "h": "branch", "r": "picker"}, {"g": "rake", "h": "branch"}],
+      "th": ["basket", "branch", "tray", "horse"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Gustav A. Riebe’s Residence, Buderim",
+      "at": [-26.685, 153.053],
+      "say": {
+        "p": [
+          "",
+          "Gustav A. Riebe’s Residence, Buderim: on a steep red-volcanic slope; rows of young coffee between banana suckers, nursery and sun-drying trays nearby.",
+          "C",
+          [38, 39]
+        ]
+      }
+    },
+    "4": {
+      "in": "palace",
+      "b": {"n": 4, "p": "rect", "w": "plaster", "c": "#e6cfae", "r": "flat", "o": "sash", "x": ["orn"], "z": "m"},
+      "who": [{"g": "serve", "h": "tray", "w": 0, "r": "waiter"}, {"g": "drink", "h": "cup", "w": 1, "r": "guest"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "b": 2,
+        "x": [["frock", "#433f49"], ["vest", "#433f49"]]
+      },
+      "th": ["tray", "pot"],
+      "sky": "day",
+      "snd": ["cups", "chairs", "voices", "street"],
+      "nm": "No. 2 Coffee Palace, Sydney",
+      "sg": "No. 2 Coffee Palace",
+      "say": {
+        "p": ["", "Inside, a conservatory, restaurant-café, news room, lounges and marble-topped tables.", "B", [42, 43]],
+        "w": [
+          "",
+          "Several guests sit at the marble tables; a keeper tends the counter and a waiter carries cups. A woman guest wears a high-neck cotton bodice, long skirt and ankle boots, bonnet nearby.",
+          "B",
+          [42, 44]
+        ]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "point", "r": "grower"}, {"g": "write", "h": "pen", "r": "secretary"}, {"g": "point", "h": "pot"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8a5a38", "h": "straw", "e": "#dcbd7c", "f": "boot"},
+      "th": ["ink", "ledger", "branch"],
+      "sky": "day",
+      "snd": ["birds", "insects", "chairs", "pen"],
+      "nm": "Cairns, Queensland",
+      "say": {
+        "p": [
+          "Cairns, Queensland",
+          "A single-storey timber meeting room, chamfer-board walls, gabled corrugated-iron roof, plain door, sash windows and shallow verandah; bare, unmade street, low gable-fronted timber buildings on either side.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "Twenty-nine growers meet to form the association; they gather around one table, several standing behind, one speaking and another taking notes.",
+          "B",
+          [45, 47]
+        ]
+      }
+    },
+    "6": {
+      "in": "works",
+      "b": {"n": 2, "p": "rect", "w": "brick", "c": "#6b5138", "r": "flat", "o": "sash", "z": "l"},
+      "who": [
+        {"g": "point", "h": "tool", "w": 0, "r": "barista"},
+        {"g": "lift", "h": "cup", "w": 0, "r": "customer"},
+        {"g": "point", "w": 0, "r": "customer"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#3b3a40",
+        "m": 1,
+        "x": [["apron", "#ece1c8"]]
+      },
+      "sex": "m",
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["water", "steam", "cups", "street"],
+      "nm": "Il Capuccino, St Kilda",
+      "sg": "Il Capuccino",
+      "say": {
+        "p": [
+          "Il Capuccino, St Kilda",
+          "A typical two-storey shopfront, one bay wide, dark brick walls, flat parapet roofline, glazed door beside a broad display window, cream trim; neighboring shopfronts, concrete footpath and asphalt street.",
+          "C",
+          [48, 49]
+        ],
+        "w": [
+          "",
+          "Peter Bancroft works the counter with the lever; first customers queue and take seats. He has short combed hair, white cotton shirt, pale apron, dark trousers, black leather shoes, bare head.",
+          "B",
+          [49, 50]
+        ],
+        "t": [
+          "Gaggia commercial lever-piston machine",
+          "Long horizontal chrome-plated casing, brass group head, cup-rest rail, paired boilers and spring-loaded pull lever; mounted at counter height.",
+          "B",
+          [49, 51]
+        ]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {"n": 8, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["lamp"], "z": "l", "sh": 1},
+      "who": [{"g": "serve", "h": "tray", "w": 0, "r": "waiter"}, {"g": "lift", "h": "cup", "w": 0, "r": "guest"}],
+      "pw": {"g": "dress", "c": "#efe4c9", "n": "M", "h": "felt", "e": "#6b5a45", "r": "bun", "x": [["cardigan", "#b7c6b0"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "x": [["vest", "#433f49"], ["apron", "#f6f0e1"], ["tie", "#4a5a3a"]]
+      },
+      "th": ["pot", "tray", "bottle", "tent", "cake"],
+      "sky": "day",
+      "snd": ["cups", "voices", "steps", "wheels"],
+      "nm": "Oriental Hotel, Melbourne",
+      "sg": "Oriental Hotel",
+      "at": [-37.813, 144.972],
+      "say": {
+        "p": [
+          "Oriental Hotel, Melbourne",
+          "Broad Victorian frontage, three-storey core beside a five-storey wing, masonry walls, parapet, tall sash windows and ground-floor doors; pale stone-toned face.",
+          "B",
+          [52, 53]
+        ],
+        "w": [
+          "",
+          "One hotel waiter serves guests at the nineteen tables. He wears short side-parted hair, white shirt, dark waistcoat and trousers, black bow tie, white apron and polished shoes.",
+          "C",
+          [52, 54]
+        ],
+        "t": [
+          "Tea service",
+          "Forearm-sized metal teapot with lid and spout, white china cups and saucers, teaspoons and a hand-carried tray; milk jug, cream-cake plates and cakes on the tables. Cups are palm-sized.",
+          "C",
+          [52, 55]
+        ],
+        "x": [
+          0,
+          "Mirka’s opened the earlier pavement café in 1954; the Oriental’s nineteen-table permit dates to 1958.",
+          [52, 56]
+        ]
+      }
+    },
+    "8": {
+      "who": [{"g": "hoe", "h": "hoe"}, {"g": "plant", "h": "plant"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["hoe", "seedling", "tray"],
+      "sky": "day",
+      "wx": ["rain", "wet"],
+      "snd": ["hoe", "sack", "leaves", "paper"],
+      "wd": "Coffee Soon From This N.Q. Farm",
+      "at": [-16.997, 145.423],
+      "say": {"x": [0, "1979 commercial plan; first plantation established and planted in 1980.", [57, 58]]}
+    },
+    "9": {
+      "who": [{"g": "point"}, {"g": "point", "h": "plant", "r": "operator"}, {"g": "point", "h": "branch"}],
+      "no": ["espresso"],
+      "th": ["branch"],
+      "sky": "day",
+      "snd": ["wheels", "beans", "birds"],
+      "at": [-16.921, 145.772],
+      "say": {
+        "t": [
+          "Coffee Shuttle One",
+          "Self-propelled, all-terrain, self-levelling machine; tall yellow steel frame straddles a row, operator cab, rubber wheels, twin vertical shaker heads ringed with 40–50 cm flexible fingers; rotating weights vibrate the heads as it advances, dislodging cherries into the collector.",
+          "C",
+          [59, 60]
+        ],
+        "x": [
+          1,
+          "NQEA design/build in 1983; Coffee Shuttle One working by 1985; Brazil's successful machine predates a worldwide-first claim.",
+          [59, 60]
+        ]
+      }
+    },
+    "10": {
+      "out": "street",
+      "b": {"n": 4, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "who": [{"g": "pick", "h": "cup"}, {"g": "point", "h": "pot", "r": "guest"}],
+      "no": ["roaster"],
+      "th": ["espresso", "certificate", "tray", "newspaper"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "Bar Merlo, Brisbane",
+      "sg": "Bar Merlo",
+      "at": [-27.466, 153.029],
+      "say": {
+        "p": [
+          "Bar Merlo, Brisbane",
+          "Ground-floor shop bay beneath a flat-roofed multistorey office block at 344 Queen Street, with blue fascia, glass window and door; neighboring shopfronts flank it, concrete footpath meets asphalt.",
+          "C",
+          [61, 62]
+        ],
+        "t": [
+          "Bar Merlo espresso machine",
+          "Waist-high stainless-steel pump machine, squared body, group head, portafilter and steam wand; logoed white Styrofoam cup, tapered with rolled rim, hand-sized; ceramic demitasse and saucer, shallow metal tray, water glass, folded newspaper.",
+          "C",
+          [62, 63]
+        ],
+        "x": [
+          1,
+          "Brisbane, 1992; 344 Queen Street. The roasting machine belongs to the 1996 Fortitude Valley roastery, not this bar.",
+          [63, 62]
+        ]
+      }
+    },
+    "11": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "researcher"}, {"g": "walk", "r": "colleague"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "leaves", "paper"],
+      "nm": "DPI Tropical Fruit Research Station, Alstonville",
+      "at": [-28.85, 153.46],
+      "say": {
+        "p": [
+          "",
+          "Open field plot, no building façade; 25 cultivar rows arranged in three randomized blocks, ten plants per variety row and a coffee border, on red-brown soil; subtropical orchard edge and open sky.",
+          "B",
+          [64, 65]
+        ],
+        "t": [
+          "International Multilocation Variety Trial",
+          "25 Coffea arabica cultivars, newly planted upright seedlings with opposite oval green leaves, small beside a person; three randomized blocks of ten-plant rows, outer coffee row. Plastic tags, clipboard, pencil and tape measure.",
+          "C",
+          [64, 65]
+        ],
+        "x": [0, "Alstonville, NSW; 2019.", [66, 67]]
+      }
+    }
+  },
+  "f": [
+    [1788, 1800, "flag-of-great-britain-17071800", "Union Flag of Great Britain", 0],
+    [1801, 1832, "flag-of-the-united-kingdom", "Union Jack of the United Kingdom", 0],
+    [1850, 1900, "flag-of-the-united-kingdom", "Union Jack", 0],
+    [1870, 1900, "flag-of-western-australia", "Western Australian Blue Ensign", 3],
+    [1870, 1877, "flag-of-victoria-1870-1877", "Victorian Blue Ensign, Southern Cross badge", 3],
+    [1877, 1900, "flag-of-victoria-1877-1901", "Victorian Blue Ensign, crown above Southern Cross", 3],
+    [1954, 9999, "flag-of-australia-converted", "Australian National Flag", 0],
+    [1954, 1958, "civil-ensign-of-australia", "Australian Red Ensign", 4],
+    [1954, 1958, "flag-of-the-united-kingdom", "Union Jack", 0],
+    [2000, 9999, "flag-of-australia", "Australian National Flag (Commonwealth Blue Ensign)", 3]
+  ]
+}

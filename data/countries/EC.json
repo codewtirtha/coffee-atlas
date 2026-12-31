@@ -1,0 +1,1085 @@
+{
+  "iso": "EC",
+  "name": "Ecuador",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "yes",
+  "culture": "Coffee reached Ecuador in 1860 at Jipijapa, Manabí, and by 1985 exports peaked at 1.81 million bags before a 1994 price crisis collapsed the crop. Instant coffee (Colcafé, Nescafé) remains the everyday drink, ordered 'con agua o con leche'. Loja's high-grown arabica, a protected denomination since 2019, won most Taza Dorada contests; in 2026 Loja was declared the coffee capital.",
+  "cultureSrc": "https://dailyextraction.com/world/ecuador/",
+  "growing": "5,465 tonnes (about 91,000 60-kg bags) in 2024 per INEC's official survey; USDA estimates 350,000 bags for 2025/26. Main regions: Manabí (coastal arabica), Sucumbíos and Orellana (Amazonian robusta), and Loja (specialty arabica).",
+  "growingSrc": "https://dailyextraction.com/world/ecuador/",
+  "capital": "Quito",
+  "lang": "es-MX",
+  "top": 4171,
+  "tonnes": [22200, "2023/24"],
+  "intro": {"year": "c. 1860", "sort": 1860},
+  "beans": [
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Loja, Manabí, Pichincha, Imbabura",
+      "note": "Ethiopian origin, highly valued cup, low productivity",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Loja, Manabí",
+      "note": "Excellent cup quality, 30% higher productivity than Typica",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Loja, Manabí, Zamora Chinchipe",
+      "note": "Bourbon mutation, early maturation, drought-tolerant",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Arabica",
+      "where": "Loja (La Noria)",
+      "note": "Ethiopian origin, superb cup; 2023 Taza Dorada winner at 2,050 m",
+      "src": "https://dailyextraction.com/world/ecuador/",
+      "shape": "geisha"
+    },
+    {
+      "n": "Catucaí",
+      "sp": "Arabica",
+      "where": "Loja",
+      "note": "Brazilian Mundo Novo × Caturra cross",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Timor",
+      "sp": "Hybrid",
+      "where": "Amazon",
+      "note": "Spontaneous Typica × Robusta hybrid, rust tolerance",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "arabica"
+    },
+    {
+      "n": "Castillo",
+      "sp": "Arabica",
+      "where": "Coast/Amazon",
+      "note": "Colombian Cenicafe variety",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "arabica"
+    },
+    {
+      "n": "Sidra",
+      "sp": "Arabica",
+      "where": "Pichincha/Loja",
+      "note": "Discovered in Ecuador, floral/fruity aroma; genetics debated",
+      "src": "https://modernstandardcoffee.co.uk/pages/coffee-origins-ecuador",
+      "shape": "arabica"
+    },
+    {
+      "n": "Typica Mejorado",
+      "sp": "Arabica",
+      "where": "Loja",
+      "note": "DNA suggests Bourbon × Ethiopian cross despite the name",
+      "src": "https://modernstandardcoffee.co.uk/pages/coffee-origins-ecuador",
+      "shape": "typica",
+      "par": [["hybrid of", "Bourbon"]]
+    },
+    {
+      "n": "Sarchimor",
+      "sp": "Coffea arabica",
+      "where": "Manabí coast",
+      "note": "Low-growing, high-yielding, good cup at low/medium altitude",
+      "src": "https://www.intechopen.com/chapters/81694",
+      "shape": "arabica",
+      "par": [["hybrid of", "Hybrido de Timor"], ["hybrid of", "Villa Sarchi"]]
+    },
+    {
+      "n": "Robusta (C. canephora)",
+      "sp": "Robusta",
+      "where": "Sucumbíos, Orellana (Amazon)",
+      "note": "About 45% of crop, mainly soluble/instant coffee",
+      "src": "https://www.primicias.ec/economia/mapa-cafe-tazas-ecuatorianos-produccion-exportacion-starbucks-94111/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Pacas",
+      "sp": "C. arabica",
+      "where": "Ecuador generally",
+      "note": "Introduced from El Salvador in 1966; small, high-yielding Bourbon mutant.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Mundo Novo",
+      "sp": "C. arabica",
+      "where": "Ecuador generally",
+      "note": "Introduced in 1956 from Bahia, Brazil; medium plant and yield.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "Villalobos",
+      "sp": "C. arabica",
+      "where": "Ecuador generally",
+      "note": "Introduced in 1956 from Costa Rica; Typica mutant, small and high-yielding.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "arabica",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "San Salvador",
+      "sp": "C. arabica",
+      "where": "Loja PDO zone",
+      "note": "El Salvador Typica mutant; small, high-yielding, golden-brown sprout.",
+      "src": "https://assets.publishing.service.gov.uk/media/65e04e34cf7eb16adff57fb7/Cafe_lojano_product_specification_nov_23_final_.pdf",
+      "shape": "arabica",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Pache",
+      "sp": "C. arabica",
+      "where": "Ecuador generally",
+      "note": "Introduced from Guatemala in 1996; probable Typica mutant, very small plant.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "arabica",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Icatú",
+      "sp": "arabica-robusta hybrid",
+      "where": "Ecuador generally",
+      "note": "Introduced in 1985; arabica-robusta hybrid with rust-resistance genes.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "robusta",
+      "par": [["hybrid of", "Coffea arabica"], ["hybrid of", "Coffea canephora (Robusta)"]]
+    },
+    {
+      "n": "Catimor",
+      "sp": "arabica-robusta hybrid",
+      "where": "Loja; Galápagos",
+      "note": "Timor-Caturra cross; rust-resistant selections Catimor 01 and 02.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "robusta",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Cavimor",
+      "sp": "arabica-robusta hybrid",
+      "where": "Ecuador generally",
+      "note": "Catuaí-Catimor cross introduced in 1985; rust-resistant, high-yield potential.",
+      "src": "https://dev.ico.org/documents/pj-14-r1e-icgn.pdf",
+      "shape": "robusta",
+      "par": [["hybrid of", "Catimor"], ["hybrid of", "Catuai"]]
+    },
+    {
+      "n": "Acawa",
+      "sp": "C. arabica",
+      "where": "Loja cantons",
+      "note": "Brazilian Mundo Novo-Sarchimor cross; drought- and rust-resistant, late maturing.",
+      "src": "https://www.agricultura.gob.ec/semilla-de-cafe-importada-de-brasil-se-destinara-a-cantones-cafetaleros-de-loja/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Pacamara",
+      "sp": "C. arabica",
+      "where": "Manabí; Chimborazo; Loja",
+      "note": "Specialty plantings in Manabí and competition-oriented southern farms.",
+      "src": "https://perfectdailygrind.com/es/2024/10/02/zonas-productoras-cafe-ecuador-segunda-parte/",
+      "shape": "pacamara",
+      "par": [["hybrid of", "Maragogype"], ["hybrid of", "Pacas"]]
+    },
+    {
+      "n": "SL 28",
+      "sp": "C. arabica",
+      "where": "Loja; Pichincha",
+      "note": "Kenyan variety planted on high farms, including Finca La Noria near 2,090 m.",
+      "src": "https://assets.publishing.service.gov.uk/media/65e04e34cf7eb16adff57fb7/Cafe_lojano_product_specification_nov_23_final_.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Paraíso",
+      "sp": "C. arabica",
+      "where": "Loja PDO zone",
+      "note": "Listed among arabica varieties in the Lojano Café de Origen specification.",
+      "src": "https://assets.publishing.service.gov.uk/media/65e04e34cf7eb16adff57fb7/Cafe_lojano_product_specification_nov_23_final_.pdf",
+      "shape": "arabica",
+      "par": [["hybrid of", "Hybrido de Timor"], ["hybrid of", "Yellow Catuai"]]
+    },
+    {
+      "n": "Obata",
+      "sp": "C. arabica",
+      "where": "Loja PDO zone",
+      "note": "Listed among arabica varieties in the Lojano Café de Origen specification.",
+      "src": "https://assets.publishing.service.gov.uk/media/65e04e34cf7eb16adff57fb7/Cafe_lojano_product_specification_nov_23_final_.pdf",
+      "shape": "arabica",
+      "par": [["hybrid of", "Hybrido de Timor"], ["hybrid of", "Villa Sarchi"]]
+    },
+    {
+      "n": "Oeiras",
+      "sp": "C. arabica",
+      "where": "Loja PDO zone",
+      "note": "Listed among arabica varieties in the Lojano Café de Origen specification.",
+      "src": "https://assets.publishing.service.gov.uk/media/65e04e34cf7eb16adff57fb7/Cafe_lojano_product_specification_nov_23_final_.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catigua",
+      "sp": "C. arabica",
+      "where": "Loja PDO zone",
+      "note": "Listed among arabica varieties in the Lojano Café de Origen specification.",
+      "src": "https://assets.publishing.service.gov.uk/media/65e04e34cf7eb16adff57fb7/Cafe_lojano_product_specification_nov_23_final_.pdf",
+      "shape": "arabica"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "Acauã", "shape": "arabica", "par": [["hybrid of", "Mundo Novo"], ["hybrid of", "Sarchimor"]]},
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:amazon-lowlands-ecuador",
+      "n": "Amazon lowlands",
+      "x": 1.597,
+      "y": 1.865,
+      "area": "Orellana, Sucumbíos",
+      "alt": "250–600 m",
+      "lo": 250,
+      "hi": 600,
+      "harvest": "Ripe cherries picked roughly monthly",
+      "proc": "Natural for robusta.",
+      "vars": "Robusta and some arabica",
+      "cup": "Strong cocoa and nut notes, mainly for instant coffee.",
+      "near": "Orellana (Puerto Francisco de Orellana)",
+      "lat": -0.46645,
+      "lon": -76.98719,
+      "visit": "Remote eastern lowlands; best combined with Amazon eco-tourism rather than a short coffee trip.",
+      "src": "https://caffefindr.it/en/know/producing-countries/ecuador.html"
+    },
+    {
+      "id": "region:azuay-yunguilla-valley-ecuador",
+      "n": "Azuay Yunguilla valley",
+      "x": -1.236,
+      "y": -1.561,
+      "area": "Yunguilla valley and Cuenca area",
+      "alt": "1,600–1,700 m",
+      "lo": 1600,
+      "hi": 1700,
+      "harvest": "March–October at Finca Vélez",
+      "months": [3, 4, 5, 6, 7, 8, 9, 10],
+      "proc": "Natural drying and other specialty post-harvest methods.",
+      "vars": "Sidra and Typica at Finca Vélez",
+      "cup": "Fruity, sweet and balanced with citrus or tropical notes.",
+      "near": "Cuenca",
+      "lat": -2.8953,
+      "lon": -78.9963,
+      "visit": "Haciendas near Cuenca offer guided walks, process demonstrations and cup tastings; book ahead.",
+      "src": "https://eduec.info/ruta-del-cafe-en-ecuador-mejores-zonas-cafetaleras-visitar/"
+    },
+    {
+      "id": "region:chimborazo-pallatanga-highlands-ecuador",
+      "n": "Chimborazo Pallatanga highlands",
+      "x": -1.194,
+      "y": -0.296,
+      "area": "Pallatanga and high Chimborazo valleys",
+      "alt": "1,600–2,000 m",
+      "lo": 1600,
+      "hi": 2000,
+      "proc": "Washed and honey with anaerobic fermentations up to 14 days.",
+      "vars": "Sidra, Typica Mejorado, Pacamara, Caturra",
+      "cup": "Fruity with balanced body.",
+      "near": "Pallatanga",
+      "lat": -1.99856,
+      "lon": -78.96629,
+      "visit": "Small producer association in Pallatanga promotes farm visits and technical support.",
+      "src": "https://perfectdailygrind.com/es/2024/10/02/zonas-productoras-cafe-ecuador-segunda-parte/"
+    },
+    {
+      "id": "region:el-oro-ecuador",
+      "n": "El Oro",
+      "x": -2.413,
+      "y": -2.459,
+      "area": "Zaruma and other El Oro cantons",
+      "alt": "1,200m (3,900ft)",
+      "lo": 1200,
+      "hi": 1200,
+      "harvest": "May–August",
+      "months": [5, 6, 7, 8],
+      "proc": "Natural, washed and honey with controlled fermentations.",
+      "vars": "Typica, Caturra, Bourbon",
+      "cup": "Chocolatey, lightly floral, orange and red-grapefruit citrus, juicy balanced body.",
+      "near": "Zaruma",
+      "lat": -3.53111,
+      "lon": -79.83332,
+      "visit": "Finca El Carmen at Salvias/Zaruma, 1,200 m, offers honey, washed and anaerobic lots."
+    },
+    {
+      "id": "region:galapagos-ecuador",
+      "n": "Galapagos",
+      "x": 0.586,
+      "y": -3.778,
+      "area": "Santa Cruz, San Cristóbal",
+      "alt": "350m (1,100ft)",
+      "lo": 350,
+      "hi": 350,
+      "harvest": "June–September and December–February",
+      "months": [1, 2, 6, 7, 8, 9, 12],
+      "proc": "Washed majority; natural also produced.",
+      "vars": "Bourbon",
+      "cup": "Soft, rounded, low acidity with chocolate and caramel.",
+      "near": "Galapagos (Puerto Ayora)",
+      "lat": -0.06069,
+      "lon": -90.6739,
+      "visit": "Combine farm visits with conservation-focused island itineraries; small organic plots on Santa Cruz."
+    },
+    {
+      "id": "region:imbabura-intag-and-ibarra-ecuador",
+      "n": "Imbabura: Intag and Ibarra",
+      "x": -0.206,
+      "y": 2.945,
+      "area": "Cotacachi Intag valley; Ibarra",
+      "alt": "1,200–2,300 m",
+      "lo": 1200,
+      "hi": 2300,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed plus controlled anaerobic fermentation.",
+      "vars": "Bourbon, Typica, Caturra, Castillo",
+      "cup": "Bright, defined citrus acidity with lemon and orange notes.",
+      "near": "Cotacachi",
+      "lat": 0.29947,
+      "lon": -78.26565,
+      "visit": "Small family farms near Ibarra; Peñaherrera lots are grown at 1,700–1,900 m.",
+      "src": "https://perfectdailygrind.com/es/2024/10/02/zonas-productoras-cafe-ecuador-segunda-parte/"
+    },
+    {
+      "id": "region:loja-ecuador",
+      "n": "Loja",
+      "x": -2.373,
+      "y": -3.195,
+      "alt": "up to 2,100m (6,900ft)",
+      "lo": 2100,
+      "hi": 2100,
+      "harvest": "June–September",
+      "months": [6, 7, 8, 9],
+      "vars": "Caturra, Bourbon, Typica",
+      "lat": -4.05285,
+      "lon": -79.80534
+    },
+    {
+      "id": "region:loja-huerta-lojana-corridor-ecuador",
+      "n": "Loja Huerta Lojana corridor",
+      "x": -1.577,
+      "y": -2.59,
+      "area": "Saraguro, Malacatos, Yangana, Vilcabamba, Quilanga",
+      "alt": "800–2,200 m",
+      "lo": 800,
+      "hi": 2200,
+      "harvest": "June–September",
+      "months": [6, 7, 8, 9],
+      "proc": "Agroforestry ‘huerta lojana’, washed and other post-harvest routes.",
+      "vars": "Acawa, Pacas, Paraíso, Obata, Oeiras, Catigua, SL 28, Pacamara",
+      "cup": "Fruity, chocolate and floral with citric acidity and creamy finish.",
+      "near": "Saraguro",
+      "lat": -3.62459,
+      "lon": -79.23919,
+      "visit": "Visit La Papaya in Saraguro, El Aguacate, La Trinidad in Malacatos, San Gabriel in Yangana or Finca Bourbon in Vilcabamba.",
+      "src": "https://www.lahora.com.ec/pais/loja-destino-cafetalero-perfecto/"
+    },
+    {
+      "id": "region:loja-sozoranga-and-southern-cantons-ecuador",
+      "n": "Loja Sozoranga and southern cantons",
+      "x": -2.021,
+      "y": -3.582,
+      "area": "Sozoranga, Saraguro, Cariamanga, Puyango, Malacatos",
+      "alt": "1,200–2,100 m",
+      "lo": 1200,
+      "hi": 2100,
+      "harvest": "March–August",
+      "months": [3, 4, 5, 6, 7, 8],
+      "proc": "Washed, honey, natural and carbonic-maceration experiments.",
+      "vars": "Sidra, Typica Mejorado, Catucai 2SL, Pacamara",
+      "cup": "Jasmine florals, citric-malic acidity, caramel and panela sweetness, creamy body.",
+      "near": "Cariamanga",
+      "lat": -4.32804,
+      "lon": -79.55575,
+      "visit": "Visit Sozoranga and Malacatos during harvest; farm walks, cupping lab and direct-trade tours.",
+      "src": "https://haciendalaflorida.com/en/blog/ecuador-green-coffee-guide/"
+    },
+    {
+      "id": "region:manabi-ecuador",
+      "n": "Manabi",
+      "x": -2.739,
+      "y": 1.451,
+      "area": "Jipijapa, Paján and coastal highlands",
+      "alt": "500–700m (1,600–2,300ft)",
+      "lo": 500,
+      "hi": 700,
+      "harvest": "April–October",
+      "months": [4, 5, 6, 7, 8, 9, 10],
+      "proc": "Natural dominant; washed also used.",
+      "vars": "Typica, Caturra, Robusta",
+      "cup": "Mild, chocolatey and nutty with moderate acidity.",
+      "near": "Jipijapa",
+      "lat": -0.7588,
+      "lon": -80.06121,
+      "visit": "Drive inland from the coast to dispersed farms; group visits by sector and check rural roads."
+    },
+    {
+      "id": "region:northern-andean-cloud-forest-ecuador",
+      "n": "Northern Andean cloud forest",
+      "area": "Intag valley and northern highland valleys",
+      "alt": "1,200–2,000 m",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "September–January in Intag",
+      "months": [1, 9, 10, 11, 12],
+      "proc": "Washed and honey.",
+      "vars": "Shade-grown arabica; Bourbon, Caturra and Typica blends",
+      "cup": "Citrus, blossom and caramel.",
+      "near": "Quito",
+      "lat": -0.22985,
+      "lon": -78.52495,
+      "visit": "Cloud-forest smallholder farms, some above 2,000 m, near Imbabura and Carchi.",
+      "src": "https://caffefindr.it/en/know/producing-countries/ecuador.html",
+      "rough": 1
+    },
+    {
+      "id": "region:pichincha-noroccidente-ecuador",
+      "n": "Pichincha Noroccidente",
+      "x": -0.913,
+      "y": 2.724,
+      "area": "Nanegal, Nanegalito, Pacto, Gualea, Mindo",
+      "alt": "1,000–1,800 m",
+      "lo": 1000,
+      "hi": 1800,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed; honey and natural methods increasing.",
+      "vars": "Typica, Caturra, Bourbon, Sarchimor",
+      "cup": "Sweet, delicate, fruity, caramel, floral and chocolate with medium acidity.",
+      "near": "Pacto",
+      "lat": 0.14238,
+      "lon": -78.76658,
+      "visit": "About two hours from Quito; small farms offer cloud-forest tours, drying demonstrations, tastings and birdwatching.",
+      "src": "https://www.greenplantation.com/coffee-atlas/pichincha"
+    },
+    {
+      "id": "region:zamora-chinchipe-ecuador",
+      "n": "Zamora Chinchipe",
+      "x": -0.923,
+      "y": -3.206,
+      "area": "Palanda, Chinchipe",
+      "alt": "up to 1,900m (6,200ft)",
+      "lo": 1900,
+      "hi": 1900,
+      "harvest": "May–August",
+      "months": [5, 6, 7, 8],
+      "proc": "Fully washed and Kenyan-style double-washed; honey and natural also appear.",
+      "vars": "Typica, Caturra, Bourbon",
+      "cup": "Pineapple and passion fruit, dense cane-sugar sweetness, full body.",
+      "near": "Palanda",
+      "lat": -4.06202,
+      "lon": -78.77516,
+      "visit": "Biosphere-reserve coffee route; use local guides, expect rough roads and rain."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ec-cc3755b4",
+      "n": "Café instantáneo (con agua o con leche)",
+      "ing": "Cup of hot water or hot milk; instant coffee (Colcafé/Nescafé) to taste",
+      "how": "Ask 'con agua o con leche'; the waiter brings hot water or milk and you stir in instant coffee yourself.",
+      "src": "https://bunaa.de/en/ecuador-2/"
+    },
+    {
+      "id": "recipe:ec-19d14952",
+      "n": "Café pasado",
+      "ing": "Ground coffee in a muslin filter bag (chuspa/coffee sock) on a handle; simmering water",
+      "how": "Place the bag of grounds over a pot of simmering water and let it steep, then pour. Some make it in a percolator or drip.",
+      "src": "https://bunaa.de/en/ecuador-2/"
+    },
+    {
+      "id": "recipe:ec-afb30c62",
+      "n": "Café pasado en chuspa (Loja)",
+      "ing": "4 tablespoons ground Loja coffee; one cup boiling water",
+      "how": "Put grounds in the chuspa and distil a cup of boiling water through it about 7 times; do not let it boil once brewed.",
+      "src": "https://repositorio.usfq.edu.ec/handle/23000/2758"
+    },
+    {
+      "id": "recipe:ec-de357503",
+      "n": "Canelazo",
+      "ing": "Water, sugar or panela, cinnamon, often naranjilla and a shot of aguardiente added at the end.",
+      "how": "Boil the sweetened spiced water, mix in naranjilla, add aguardiente and serve hot.",
+      "src": "https://www.southamerica.travel/ecuador/travel-info/food-drink/"
+    },
+    {
+      "id": "recipe:ec-c5316d61",
+      "n": "Ecuadorian frothy milk coffee",
+      "ing": "Half cup espresso, 2 cups skim milk, 4 teaspoons sugar and cinnamon powder.",
+      "how": "Heat milk, whip into foam, mix espresso with sugar, combine and dust with cinnamon.",
+      "src": "https://www.maxionline.ec/recetas/el-cafe-ecuatoriano-deleita-y-sorprende/"
+    },
+    {
+      "id": "recipe:ec-26a1df54",
+      "n": "Esencia de café (tintura)",
+      "ing": "Cup of hot milk; coffee essence (tintura), a concentrated coffee syrup",
+      "how": "Serve hot milk with a cruet of tintura; add essence to taste. A water version is called una tinta. Essence is brewed on a stove-top machine or cold-steeped (250g coarse coffee, 500ml water, 24h).",
+      "src": "https://bunaa.de/en/ecuador-2/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Chuspa (coffee sock)",
+      "use": "Cotton filter bag on a handle that steeps ground coffee in simmering water for café pasado",
+      "src": "https://bunaa.de/en/ecuador-2/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "French press (prensa francesa)",
+      "use": "Brewing filter and espresso-style coffee; common in homes and cafés",
+      "src": "https://www.home-barista.com/cafes/ecuador-t57504.html",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Slayer espresso machine",
+      "use": "Pulsed espresso at specialty roasters such as Café Traviesa",
+      "src": "https://www.home-barista.com/cafes/ecuador-t57504.html",
+      "std": "Espresso machine",
+      "m": "espresso"
+    },
+    {
+      "n": "V60 pour-over",
+      "use": "Hand-brewed filter coffee from Ecuadorian micro-lots",
+      "src": "https://www.home-barista.com/cafes/ecuador-t57504.html",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Cafetera / stove-top espresso machine",
+      "use": "Brewing the concentrated coffee essence (tintura) for esencia de café",
+      "src": "https://bunaa.de/en/ecuador-2/",
+      "std": "Espresso machine",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ec-cafe_guayasamin-quito",
+      "n": "Café Guayasamín",
+      "city": "Quito",
+      "kind": "Roastery-café",
+      "t": "roastery",
+      "why": "Works directly with 24+ Ecuadorian farms to showcase single-farm origins",
+      "order": "Signature Finca Cruz Loma honey, Typica or Sidra",
+      "addr": "Av. Manuel Córdova Galarza, Mitad del Mundo",
+      "x": -0.509,
+      "y": 2.268,
+      "lat": -0.18069,
+      "lon": -78.48028,
+      "prec": "venue",
+      "rail": "Estación Iñaquito Metro de Quito (590 m)",
+      "bus": "Benalcazár (190 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.180685%2C-78.480282",
+      "src": "https://www.expreso.ec/buenavida/estan-15-mejores-cafeterias-ecuador-especial-296661.html"
+    },
+    {
+      "id": "venue:ec-cafe_nucallacta-cuenca",
+      "n": "Café Ñucallacta",
+      "city": "Cuenca",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Kichwa name 'my people'; roasts its own Ecuadorian coffee in the historic centre for over a decade",
+      "order": "House-roasted espresso or aeropress, carrot cake",
+      "addr": "Hermano Miguel 5-62",
+      "x": -1.244,
+      "y": -1.569,
+      "lat": -2.90092,
+      "lon": -79.00253,
+      "prec": "venue",
+      "web": "https://cafenucallacta.com/",
+      "rail": "Tranvía - Nº 13s - Luis Cordero (Hermano Miguel) (500 m)",
+      "bus": "Parada de Autobús Mariano Cueva Linea 24 (150 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-2.900918%2C-79.002526",
+      "src": "https://roasterroute.com/ecuador/cafe-nucallacta/"
+    },
+    {
+      "id": "venue:ec-cafe_traviesa-quito",
+      "n": "Café Traviesa",
+      "city": "Quito",
+      "kind": "Specialty roaster-café",
+      "t": "roastery",
+      "why": "Pioneer Quito roaster with a Diedrich machine in the window and 100% Ecuadorian micro-lots",
+      "order": "Espresso of high-grown Loja Typica, V60 Imbabura",
+      "addr": "Humboldt N27-77 y San Ignacio",
+      "x": -0.51,
+      "y": 2.241,
+      "lat": -0.19958,
+      "lon": -78.48085,
+      "prec": "venue",
+      "hours": "Mon–Fri 10am–9pm; Sat from 10am",
+      "web": "https://www.facebook.com/cafetraviesa/",
+      "rail": "La Carolina (1150 m)",
+      "bus": "Orellana (430 m)",
+      "said": "A visitor called the Slayer-pulled espresso 'really delicious' and praised the owner roaster for 100% Ecuadorian micro-lots.",
+      "saidSrc": "https://www.home-barista.com/cafes/ecuador-t57504.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.199579%2C-78.480846",
+      "src": "https://www.home-barista.com/cafes/ecuador-t57504.html"
+    },
+    {
+      "id": "venue:ec-fankr_coffee-quito",
+      "n": "Fankør Coffee",
+      "city": "Quito",
+      "kind": "Specialty roaster-café",
+      "t": "roastery",
+      "why": "Ranked #2 in South America 2026; light roasts with detailed bean-origin cards",
+      "order": "Fankør cappuccino or a light-roast V60 with origin card",
+      "addr": "Whymper y Av. Francisco de Orellana N27-55 y, 170518",
+      "x": -0.512,
+      "y": 2.241,
+      "lat": -0.20011,
+      "lon": -78.48193,
+      "prec": "venue",
+      "hours": "Mon 8:30AM–8:30PM; Sun 8:30AM–7:30PM",
+      "web": "http://www.fankorcoffee.com/",
+      "rail": "La Carolina (1150 m)",
+      "bus": "Orellana (320 m)",
+      "said": "A visitor praised the smooth, artfully poured cappuccino and the bean-origin card, calling it the best coffee house in Ecuador.",
+      "saidSrc": "https://wanderlog.com/place/details/1514821/fank%C3%B8r-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.20011%2C-78.481927",
+      "src": "https://wanderlog.com/place/details/1514821/fank%C3%B8r-coffee"
+    },
+    {
+      "id": "venue:ec-mulano_coffee_shop-pinas",
+      "n": "Mulano Coffee Shop",
+      "city": "Piñas, El Oro",
+      "kind": "Specialty café in 1950 heritage house",
+      "t": "heritage",
+      "why": "El Oro's first specialty shop, opened 2022 in a 1950 heritage house; ranked #48 world 2026",
+      "order": "V60 or Origami pour-over from a named Ecuadorian farm",
+      "addr": "Av Loja",
+      "x": -2.199,
+      "y": -2.669,
+      "lat": -3.67997,
+      "lon": -79.68164,
+      "prec": "venue",
+      "hours": "Mon–Thu 14:00–23:00; Fri–Sat to 00:00; Sun 13:00–22:00",
+      "web": "https://www.instagram.com/mulanocoffeeshop/",
+      "bus": "Tac (310 m)",
+      "g": "B",
+      "since": 2022,
+      "map": "https://www.google.com/maps/search/?api=1&query=-3.679965%2C-79.68164",
+      "src": "https://worldcoffeemap.com/reviews/pinas/mulano-coffee-shop"
+    },
+    {
+      "id": "venue:ec-kaweh_coffee_shop-loja",
+      "n": "Kaweh Coffee Shop",
+      "city": "Loja",
+      "kind": "Hacienda-tied specialty café",
+      "t": "farm",
+      "why": "Showcases award-winning Hacienda La Florida coffee from Sozoranga, with catas and custom extraction",
+      "order": "Cupping of Typica Mejorado, Bourbon Sidra or Catuaí",
+      "addr": "Calle Alonso de Mercadillo entre Bolívar y Bernardo Valdivieso",
+      "x": -2.373,
+      "y": -3.195,
+      "lat": -4.05285,
+      "lon": -79.80534,
+      "prec": "city",
+      "hours": "Mon–Fri 10:00–12:00; Sat 16:00–21:00",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kaweh%20Coffee%20Shop%2C%20Calle%20Alonso%20de%20Mercadillo%20entre%20Bol%C3%ADvar%20y%20Bernardo%20Valdivieso%2C%20Ecuador",
+      "src": "https://www.expreso.ec/buenavida/estan-15-mejores-cafeterias-ecuador-especial-296661.html"
+    },
+    {
+      "id": "venue:ec-slow_brew_coffee_shop-cuenca",
+      "n": "Slow Brew Coffee Shop",
+      "city": "Cuenca",
+      "kind": "Owner-roasted specialty café",
+      "t": "roastery",
+      "why": "Owner-roasted pour-overs from Loja, Zamora Chinchipe, Azuay and Imbabura growers",
+      "order": "Owner-roasted pour-over from Loja or Zamora Chinchipe",
+      "addr": "Aurelio Aguilar V. y Federico Proaño 1-93 y",
+      "x": -1.247,
+      "y": -1.564,
+      "lat": -2.89741,
+      "lon": -79.00417,
+      "prec": "city",
+      "hours": "Mon–Fri 9am–8pm; Sat 9am–1pm | 3:30–7:30pm",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Slow%20Brew%20Coffee%20Shop%2C%20Aurelio%20Aguilar%20V.%20y%20Federico%20Proa%C3%B1o%201-93%20y%2C%20Ecuador",
+      "src": "https://roasterroute.com/ecuador/"
+    },
+    {
+      "id": "venue:ec-cafe_bourbon_arte_latte-loja",
+      "n": "Café Bourbon Arte Latte",
+      "city": "Loja",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Cultivates specialty coffee culture in Loja, the protected Lojano Café de Origen heartland",
+      "order": "Their beans, sold in different lots and varieties",
+      "addr": "Av. Orillas del Zamora y Virgilio Abarca",
+      "x": -2.373,
+      "y": -3.195,
+      "lat": -4.05285,
+      "lon": -79.80534,
+      "prec": "city",
+      "hours": "Mon–Sat 09:00–12:30; Sun 16:00–22:00",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Bourbon%20Arte%20Latte%2C%20Av.%20Orillas%20del%20Zamora%20y%20Virgilio%20Abarca%2C%20Ecuador",
+      "src": "https://ecuador.travel/un-recorrido-por-las-cafeterias-de-especialidad-lojanas/"
+    },
+    {
+      "id": "venue:ec-cafe_mandango-loja",
+      "n": "Café Mandango",
+      "city": "Loja",
+      "kind": "Organic specialty roaster",
+      "t": "roastery",
+      "why": "Internationally certified organic roaster tied to its farm on the Mandango hill in Vilcabamba",
+      "order": "Cupping flight from the Mandango farm, Vilcabamba",
+      "addr": "24 de Mayo y Miguel Riofrío (Patio Café Jardín)",
+      "x": -2.373,
+      "y": -3.195,
+      "lat": -4.05285,
+      "lon": -79.80534,
+      "prec": "city",
+      "hours": "Daily 16:00–23:00",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Mandango%2C%2024%20de%20Mayo%20y%20Miguel%20Riofr%C3%ADo%20%28Patio%20Caf%C3%A9%20Jard%C3%ADn%29%2C%20Ecuador",
+      "src": "https://ecuador.travel/un-recorrido-por-las-cafeterias-de-especialidad-lojanas/"
+    },
+    {
+      "id": "venue:ec-emporio_lojano-loja",
+      "n": "Emporio Lojano",
+      "city": "Loja",
+      "kind": "Century-old heritage house café",
+      "t": "heritage",
+      "why": "A century-old patrimonial house that now runs its own coffee farm and hosts art and music",
+      "order": "House-farm specialty coffee with local art and culture",
+      "addr": "Calle 10 de Agosto entre Bolívar y Sucre",
+      "x": -2.373,
+      "y": -3.195,
+      "lat": -4.05285,
+      "lon": -79.80534,
+      "prec": "city",
+      "hours": "Mon–Fri 09:00–20:00; Sat 10:00–20:00",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Emporio%20Lojano%2C%20Calle%2010%20de%20Agosto%20entre%20Bol%C3%ADvar%20y%20Sucre%2C%20Ecuador",
+      "src": "https://ecuador.travel/un-recorrido-por-las-cafeterias-de-especialidad-lojanas/"
+    }
+  ],
+  "towns": [
+    ["Quito", -0.572, 2.199, 2781641],
+    ["Guayaquil", -2.49, -0.576, 2723665],
+    ["Cuenca", -1.236, -1.561, 636996],
+    ["Loja", -1.527, -3.11, 274112],
+    ["Manta", -3.684, 1.182, 264281],
+    ["Esmeraldas", -2.165, 3.875, 218727],
+    ["Quevedo", -1.895, 1.071, 213842],
+    ["Jipijapa", -3.468, 0.619, 35901],
+    ["Piñas", -2.199, -2.669, 16981],
+    ["Cotacachi", -0.206, 2.945, 8238],
+    ["Puyango", -1.527, -3.11, 0]
+  ],
+  "num": {
+    "exports": [
+      ["2014", 67750.0],
+      ["2015", 52143.0],
+      ["2016", 55358.0],
+      ["2017", 41709.0],
+      ["2018", 28962.0],
+      ["2019", 30376.0],
+      ["2020", 26448.0],
+      ["2021", 31310.0],
+      ["2022", 31848.0],
+      ["2023", 37295.0]
+    ],
+    "imports": [
+      ["2014", 4036.0],
+      ["2015", 3482.0],
+      ["2016", 3866.0],
+      ["2017", 4348.0],
+      ["2018", 6261.0],
+      ["2019", 5195.0],
+      ["2020", 4434.0],
+      ["2021", 5855.0],
+      ["2022", 6512.0],
+      ["2023", 7965.0]
+    ],
+    "per_capita_consumption": [["2019", 0.52], ["2020", 0.52], ["2021", 0.13], ["2022", 0.0]],
+    "production": [["2020/21", 15300.0], ["2021/22", 15600.0], ["2022/23", 21240.0], ["2023/24", 22200.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Cup served to the rim",
+      "d": "Quito retains a colonial habit of filling cups nearly to the rim, unlike French style that leaves a finger's space.",
+      "src": "https://www.revistachiu.com/art/historia-cafe-yerba-mate-ecuador"
+    },
+    {
+      "n": "Highland panela coffee",
+      "d": "Rural highland coffee is commonly black and sweetened with panela, drunk early before fieldwork or offered to visitors.",
+      "src": "https://accomtour.com/coffee-vs-tea-local-drink-culture-in-ecuadors-highlands/"
+    },
+    {
+      "n": "Loja welcome cup",
+      "d": "In Loja, a small cup of coffee is the standard welcome and social lubricant for conversation, celebration or closing business.",
+      "src": "https://ecuador.travel/un-recorrido-por-las-cafeterias-de-especialidad-lojanas/"
+    },
+    {
+      "n": "Regional breakfast pairings",
+      "d": "Coastal breakfast often pairs bolón de verde with black coffee, while urban breakfasts lean toward café con leche.",
+      "src": "https://www.southamerica.travel/ecuador/travel-info/food-drink/"
+    },
+    {
+      "n": "Self-mix coffee",
+      "d": "Traditional eateries ask whether you want hot water or hot milk, then you dose instant coffee or coffee essence yourself.",
+      "src": "https://www.notyouraverageamerican.es/coffee-in-ecuador/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Cafecito",
+      "d": "Small coffee, a polite diminutive.",
+      "use": "Use with service staff for a friendly small order.",
+      "src": "https://www.lingoda.com/blog/en/ecuadorian-spanish/"
+    },
+    {
+      "n": "Una tinta",
+      "d": "Coffee made with hot water and tintura, a concentrated coffee essence.",
+      "use": "Recognize traditional table-side coffee service.",
+      "src": "https://www.notyouraverageamerican.es/coffee-in-ecuador/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Café & Cacao Fest",
+      "d": "First municipal coffee and cacao festival with tastings, talks, workshops and barista, latte-art and filter competitions.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Cuenca",
+      "x": -1.236,
+      "y": -1.561,
+      "src": "https://elnuevotiempo.com/tradicion-y-diversidad-cafe-cacao-fest-cuenca/"
+    },
+    {
+      "n": "CoffeeFest Ecuador",
+      "d": "Sixth international coffee festival with AeroPress, roasting and barista competitions plus Best Coffee Shops gala.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Cotacachi",
+      "x": -0.206,
+      "y": 2.945,
+      "src": "https://www.primicias.ec/entretenimiento/gastronomia/coffeefest-ecuador-2026-cotacachi-mejores-cafeterias-ranking-129564/"
+    },
+    {
+      "n": "Loja Sabor a Café",
+      "d": "XIV national specialty-coffee festival with micro-lot auction, SCA training and barista, brewing and roasting competitions.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Loja",
+      "x": -1.527,
+      "y": -3.11,
+      "src": "https://lojasaboracafe.com/"
+    },
+    {
+      "n": "Taza Dorada 2026",
+      "d": "20th ANECAPÉ arabica quality competition; national judging in October, international judging and awards in Guayaquil.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Guayaquil",
+      "x": -2.49,
+      "y": -0.576,
+      "src": "https://anecafe-ecuador.com/taza-dorada"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Average cappuccino",
+      "p": "USD 2.47",
+      "y": 2025,
+      "city": "Ecuador",
+      "src": "https://www.forbes.com.ec/rankings/cappuccino-ecuador-sexto-mas-barato-sudamerica-72-global-n74057"
+    },
+    {
+      "n": "Café americano at Cafetería Modelo",
+      "p": "USD 1.50",
+      "y": 2024,
+      "city": "Quito",
+      "src": "https://www.primicias.ec/noticias/entretenimiento/gastronomia/cinco-cafeterias-centro-historico-quito-metro/"
+    },
+    {
+      "n": "Specialty coffee cup",
+      "p": "from USD 2",
+      "y": 2024,
+      "city": "Cuenca",
+      "src": "https://elmercurio.com.ec/cuenca/2024/04/20/dulce-atrayente-negocio-cafeterias/"
+    },
+    {
+      "n": "Starbucks americano",
+      "p": "USD 1.70–3.15",
+      "y": 2024,
+      "city": "Quito",
+      "src": "https://www.eluniverso.com/noticias/economia/este-es-el-menu-y-precios-de-starbucks-en-ecuador-nota/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Bombons Coffee Shop",
+      "city": "Loja/Zaruma",
+      "d": "Buy ground 400g arabica lots from Loja or Jipijapa, around USD 9.25–9.75.",
+      "web": "https://www.bombonscoffeeshop.com/roastery",
+      "src": "https://www.bombonscoffeeshop.com/roastery"
+    },
+    {
+      "n": "Café Guayasamín",
+      "city": "Quito",
+      "d": "Buy direct-trade lots from about 24 farms, with specialty filtered coffees scoring above 86 points.",
+      "src": "https://www.primicias.ec/entretenimiento/gastronomia/tres-mejores-cafeterias-quito-top100-sudamerica-menu-precios-109194/"
+    },
+    {
+      "n": "Café Indera",
+      "city": "Loja",
+      "d": "Buy freshly roasted Chaguarpamba arabica, including Catuaí, Typica and Geisha, whole or ground.",
+      "web": "https://cafeindera.com/",
+      "src": "https://cafeindera.com/"
+    },
+    {
+      "n": "Café Ñucallacta",
+      "city": "Cuenca",
+      "d": "Buy house-roasted beans from the Centro Histórico roastery that supplies its Cuenca cafés.",
+      "src": "https://elmercurio.com.ec/cuenca/2024/04/20/dulce-atrayente-negocio-cafeterias/"
+    },
+    {
+      "n": "Cascabel",
+      "city": "Quito",
+      "d": "Buy whole-bean Ecuadorian coffees roasted Mondays and Wednesdays in El Inca.",
+      "web": "https://cascabel.ec/preguntas-y-respuestas",
+      "src": "https://cascabel.ec/preguntas-y-respuestas"
+    },
+    {
+      "n": "El Café del Duende",
+      "city": "Puyango, Loja",
+      "d": "Buy small-lot Finca El Susurro Classic, Typica or numbered Geisha, 200g bags.",
+      "web": "https://elcafedelduende.com/",
+      "src": "https://elcafedelduende.com/"
+    },
+    {
+      "n": "Lojanías",
+      "city": "Loja",
+      "d": "Buy hand-selected high-altitude arabica from Quilanga, sold as Gourmet or Traditional origin coffees.",
+      "web": "https://lojanias.com/",
+      "src": "https://lojanias.com/"
+    },
+    {
+      "n": "Morena Café",
+      "city": "Cuenca",
+      "d": "Buy house blend, Rattle-Napo Amazon or Vilcabamba-Loja single-origin specialty lots.",
+      "web": "https://www.morena.coffee/en",
+      "src": "https://www.morena.coffee/en"
+    }
+  ],
+  "history": [
+    {
+      "n": "Jipijapa plantings",
+      "y": "1830",
+      "s": 1830,
+      "d": "First documented Typica arabica plantings at Las Maravillas and El Mamey.",
+      "src": "https://latzeco.ec/el-cafe-en-ecuador/"
+    },
+    {
+      "n": "Commercial expansion",
+      "y": "1860s",
+      "s": 1860,
+      "d": "Coffee became a large-scale commercial crop in Esmeraldas and Manabí.",
+      "src": "https://binario.com.ec/wp-content/uploads/2026/06/Libro-Caficultura-UPSE.pdf"
+    },
+    {
+      "n": "Jipijapa introduction",
+      "y": "1860",
+      "s": 1860,
+      "d": "Arabica Typica coffee was introduced in the Jipijapa area of Manabí, the origin often cited for Ecuadorian cultivation.",
+      "src": "https://dailyextraction.com/world/ecuador/"
+    },
+    {
+      "n": "Galápagos Bourbon planting",
+      "y": "1866",
+      "s": 1866,
+      "d": "Bourbon arabica seeds were first planted at El Cafetal, San Cristóbal.",
+      "src": "https://binario.com.ec/wp-content/uploads/2026/06/Libro-Caficultura-UPSE.pdf"
+    },
+    {
+      "n": "European exports resume",
+      "y": "1905",
+      "s": 1905,
+      "d": "After a 1903 decline, coffee recovered and exports to Europe began from Manta port.",
+      "src": "https://dailyextraction.com/world/ecuador/"
+    },
+    {
+      "n": "Robusta introduction",
+      "y": "1951",
+      "s": 1951,
+      "d": "Robusta production began at INIAP’s Estación Experimental Tropical Pichilingue, Quevedo.",
+      "src": "https://latzeco.ec/el-cafe-en-ecuador/"
+    },
+    {
+      "n": "Export peak",
+      "y": "1985",
+      "s": 1985,
+      "d": "Record export year reached 1.81 million 60-kilogram bags.",
+      "src": "https://dailyextraction.com/world/ecuador/"
+    },
+    {
+      "n": "Collapse begins",
+      "y": "1994",
+      "s": 1994,
+      "d": "Global price crisis and pests began a long contraction of Ecuador's coffee area and output.",
+      "src": "https://dailyextraction.com/world/ecuador/"
+    },
+    {
+      "n": "COFENAC created",
+      "y": "1995",
+      "s": 1995,
+      "d": "National Coffee Council created to coordinate policy and export financing.",
+      "src": "https://hal.science/hal-05181278"
+    },
+    {
+      "n": "Denomination of origin",
+      "y": "2019",
+      "s": 2019,
+      "d": "Lojan coffee received protected Lojano Café de Origen status.",
+      "src": "https://dailyextraction.com/world/ecuador/"
+    },
+    {
+      "n": "Loja denomination of origin",
+      "y": "2019",
+      "s": 2019,
+      "d": "Lojano Café de Origen received protected denomination status.",
+      "src": "https://dailyextraction.com/world/ecuador/loja/"
+    },
+    {
+      "n": "Loja coffee capital",
+      "y": "2026",
+      "s": 2026,
+      "d": "Loja was declared Ecuador's coffee capital, recognizing its specialty arabica tradition.",
+      "src": "https://dailyextraction.com/world/ecuador/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:ec-afb30c62"}
+}

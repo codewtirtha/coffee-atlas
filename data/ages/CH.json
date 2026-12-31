@@ -1,0 +1,595 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "blouse", "c": "#bccbca", "l": "skirt", "d": "#8a6a4a", "n": "L", "h": "bonnet", "e": "#ebe0c5"},
+      "m": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#7c5a44", "h": "round", "e": "#6b5a45", "r": "crop"},
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4, "l": "bale"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Frau",
+          "White linen Hemd beneath a plain wool Mieder and ankle-length dark wool Rock, with linen Schürze; white linen Haube covers tied hair, simple leather shoes, little or no jewellery.",
+          "B",
+          [57, 58]
+        ],
+        "m": [
+          "Mann",
+          "Linen Hemd, wool Wams and knee-length wool or linen Rock over untrimmed trousers, wool stockings, plain leather shoes and felt cap; natural short hair, usually clean-shaven.",
+          "B",
+          [59, 60]
+        ],
+        "l": [
+          "Fuhrwagen",
+          "Plain brown wooden four-wheeler with pivoting front axle, drawn by horses and carrying bales or casks.",
+          "B",
+          [61, 34]
+        ],
+        "b": ["Rheinschiff", "Low wooden cargo barge carrying goods along the Rhine.", "B", [61, 34]]
+      }
+    },
+    "1700": {
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "b": {"k": "row"},
+      "say": {
+        "l": [
+          "Deichselwagen",
+          "Large timber four-wheeled freight wagon with movable front axle, horse-drawn.",
+          "C",
+          [62, 63]
+        ],
+        "b": ["Lake Zürich/Limmat", "Broad, low-sided wooden freight boat.", "C", [62, 63]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#ccd2b3", "n": "M", "h": "felt", "e": "#4a3b2f", "r": "bun", "x": [["jacket", "#83776a"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "cap",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["jacket", "#433f49"], ["vest", "#6f6558"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s"},
+      "s": {"n": 4, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["sign"], "z": "l", "sh": 1},
+      "l": {"k": "train", "c": "#567f4d", "d": 1},
+      "b": {"k": "paddle"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Tageskleid",
+          "Calf-length skirt with blouse and fitted jacket, in wool or cotton and subdued colours; felt hat, waved or pinned hair, stockings, low leather shoes and simple jewellery.",
+          "B",
+          [68, 69]
+        ],
+        "m": [
+          "Anzug",
+          "Dark wool jacket and waistcoat over a collared shirt and tie, straight trousers; flat felt cap, short hair, clean-shaven face and dark leather lace-up shoes.",
+          "B",
+          [70, 71]
+        ],
+        "h": [
+          "Mehrfamilienhaus",
+          "A modest multistorey block of small flats, plain pale walls, repeated rectangular windows and a flat roof; restrained colours rather than chalet timberwork.",
+          "B",
+          [66, 67]
+        ],
+        "s": [
+          "Café Boy",
+          "Four-storey, clean-lined New Building block, rendered walls and a street-level restaurant with broad shop windows; the café name appears in lettering preserved from 1934; muted pale façade.",
+          "B",
+          [64, 65]
+        ],
+        "l": [
+          "SBB freight train",
+          "Electric locomotive with steel-wheeled freight wagons, typically dark green.",
+          "B",
+          [72, 73]
+        ],
+        "b": ["Zürichsee-Fähre Schwan", "Diesel car ferry carrying carts and lorries.", "B", [72, 73]]
+      }
+    },
+    "1960": {
+      "w": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s"},
+      "m": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["tie", "#7a2f2a"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "s": {"n": 4, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+      "say": {
+        "w": [
+          "Jeans/Hose",
+          "Practical trousers or jeans with a T-shirt; everyday dress had become casual, and trousers were worn by women for all occasions.",
+          "B",
+          [59]
+        ],
+        "m": ["Jeans/Hose", "Practical trousers or jeans with a T-shirt.", "B", [59]],
+        "h": [
+          "Doppelhaus",
+          "Two household halves under one roof, joined by a shared wall; shared garden and a large rear living-room window.",
+          "B",
+          [77]
+        ],
+        "s": [
+          "Café Odeon",
+          "The café occupied the ground floor of the multi-storey Usterhof corner building, whose façade was of tuff stone.",
+          "B",
+          [76]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#4b6fa0",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {
+        "n": 5,
+        "p": "block",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "x": ["bal"],
+        "z": "s"
+      },
+      "s": {
+        "n": 4,
+        "p": "row",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "flat",
+        "o": "sash",
+        "x": ["tab", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "t": ["espresso", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Alltagskleidung",
+          "Plain cotton T-shirt, full-length blue jeans, light practical jacket, low trainers; uncovered head, hair tied back, small stud earrings.",
+          "B",
+          [81, 82]
+        ],
+        "m": [
+          "Alltagskleidung",
+          "Plain T-shirt or knit pullover, dark straight jeans, light functional jacket, closed black trainers; uncovered head, short hair, clean-shaven face.",
+          "B",
+          [81, 83]
+        ],
+        "h": [
+          "Mehrfamilienhaus",
+          "Several-storey urban apartment block, pale rendered masonry, broad low-pitched roof, rows of rectangular windows and narrow balconies; family flats commonly have two or three rooms.",
+          "B",
+          [79, 80]
+        ],
+        "s": [
+          "Café & Conditorei 1842",
+          "Four-storey protected Old Town townhouse; its ground-floor neo-Baroque confectioner’s shop faces the lane, with a terrace directly outside.",
+          "A",
+          [78]
+        ],
+        "l": [
+          "LKW",
+          "Articulated freight lorry with tractor cab, long box trailer and black multi-axle wheels.",
+          "B",
+          [84, 85]
+        ],
+        "b": ["", "Zürichsee: Passenger motor vessel.", "B", [84, 85]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "lattice",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [
+        {"g": "drink", "h": "cup", "w": 0},
+        {"g": "pour", "h": "pot", "w": 0, "r": "server"},
+        {"g": "point", "h": "pot", "w": 0, "r": "patron"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#8a6a4a",
+        "n": "L",
+        "h": "turban",
+        "e": "#b7c6b0",
+        "x": [["cloak", "#433f49"], ["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["tray", "fire", "pot"],
+      "sky": "late",
+      "snd": ["fire", "steam", "cups", "type"],
+      "nm": "Istanbul coffeehouse, Istanbul",
+      "wd": "schwartz wasser",
+      "o": "TR",
+      "at": [41.008, 28.978],
+      "say": {
+        "p": [
+          "Istanbul coffeehouse, Istanbul",
+          "A modest one-storey timber-and-plaster shop beneath a shallow tiled roof, dark beams, broad open doorway and lattice windows; joined market houses flank a stone lane.",
+          "C",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Ammann, the sole Swiss visitor, sits among male patrons; a young male server brings cups. Ammann leans forward in a dark wool doublet and cloak, breeches, hose, leather shoes, felt hat over short hair.",
+          "C",
+          [34, 35]
+        ],
+        "x": [1, "Istanbul, 1612; account printed Zürich, 1618. The printed book came later.", [36, 37]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "pot", "w": 0, "r": "server"},
+        {"g": "point", "h": "pot", "w": 0, "r": "keeper"},
+        {"g": "serve", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#6b5a45",
+        "x": [["vest", "#6f6558"], ["apron", "#bccbca"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["fire", "pot", "tray", "chairs", "lamp"],
+      "sky": "dusk",
+      "snd": ["fire", "cups", "voices"],
+      "nm": "Basel Altstadt coffeehouse, Basel",
+      "at": [47.56, 7.589],
+      "say": {
+        "p": [
+          "Basel Altstadt coffeehouse, Basel",
+          "A narrow three- to four-storey plastered row house, steep red-tile roof, small leaded windows, heavy street door, close-built neighbors and cobbled lane. Inside: central hearth, benches, trestle tables, a tallow lamp and plank floor.",
+          "C",
+          [34, 38]
+        ],
+        "w": [
+          "",
+          "Male guests talk at tables; keeper tends the hearth; server pours. They wear linen shirts and collars under dark wool coats or doublets, breeches, hose, leather shoes and felt hats, hair short beneath.",
+          "C",
+          [39, 40]
+        ],
+        "t": [
+          "Coffee service",
+          "A small, hand-high copper or tinned-brass pot, rounded body, narrow neck, spout, lid and long handle; palm-sized handleless clay cups on a wooden tray; low wooden tables, bench, shaded oil lamp and iron coal pan.",
+          "C",
+          [41, 42]
+        ],
+        "x": [0, "Basel, Switzerland, 1695.", [34]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 7,
+        "p": "block",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "pot", "w": 0, "r": "server"}, {"g": "lift", "h": "pot"}, {"g": "walk", "r": "keeper"}],
+      "pw": {
+        "g": "dress",
+        "c": "#433f49",
+        "n": "L",
+        "r": "afro",
+        "f": "boot",
+        "x": [["jacket", "#433f49"], ["vest", "#7c5a44"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#5f6672",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["vest", "#6f6558"]]
+      },
+      "th": ["pot", "tray", "newspaper"],
+      "sky": "day",
+      "snd": ["cups", "type", "paper", "voices"],
+      "nm": "Roter Turm, Zürich",
+      "at": [47.372, 8.542],
+      "say": {
+        "p": [
+          "Roter Turm, Zürich",
+          "Narrow, high-gabled red tower-house, eight storeys, small upper windows and a street door beside the Storchen; cobbled Weinplatz meets the bridge.",
+          "B",
+          [36, 43]
+        ],
+        "w": [
+          "",
+          "Several male patrons read or talk at the tables; one keeper stands at the serving counter and one male server carries the pot.",
+          "B",
+          [36, 44]
+        ],
+        "t": [
+          "Coffee pot",
+          "Hand-high, pear-shaped glazed porcelain body, lid, raised spout and handle; small handled porcelain cups and saucers; a shallow wood tray, about forearm-wide; newspaper sheets on tables.",
+          "B",
+          [36, 45]
+        ],
+        "x": [1, "1804 at the Roter Turm; “Café Littéraire” name from 1839. “Café Littéraire” is a later name.", [36, 46]]
+      }
+    },
+    "3": {
+      "in": "home",
+      "b": {
+        "n": 4,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "w": 0, "r": "worker"}, {"g": "serve", "h": "scroll", "w": 1, "r": "assistant"}],
+      "pw": {"g": "blouse", "c": "#eae0c8", "l": "skirt", "d": "#7c5a44", "n": "M", "r": "bun", "x": [["apron", "#dccaa4"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "x": [["jacket", "#433f49"], ["vest", "#6f6558"], ["tie", "#7a2f2a"]]
+      },
+      "no": ["roaster"],
+      "th": ["scale", "bottle", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["type", "fire", "steam", "beans"],
+      "nm": "H. Schwarzenbach, Zürich",
+      "sg": "H. Schwarzenbach",
+      "wd": "Detail und Mi gros",
+      "at": [47.371, 8.544],
+      "say": {
+        "p": [
+          "",
+          "H. Schwarzenbach, Zürich: Münstergasse 19 and adjoining 17, old-post shop enlarged in 1928 with an extra show window and storage rooms.",
+          "B",
+          [47, 48]
+        ],
+        "w": [
+          "Two workers",
+          "The man owner stands by the roaster; the woman assistant serves at the counter. He wears a dark wool jacket, waistcoat, collared shirt, tie, trousers and leather shoes.",
+          "B",
+          [48, 44]
+        ],
+        "t": [
+          "Schwarzenbach’s first roasting machine",
+          "Small shop-scale batch roaster, black iron body on legs, cylindrical drum turned by a hand crank over a gas burner, loading opening and cooling tray. A plain folded paper packet, palm-sized beside a worker, holds roasted beans.",
+          "B",
+          [47, 49]
+        ],
+        "x": [1, "1928 per Schwarzenbach family history, not 1929.", [47, 50]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "drink", "h": "cup", "w": 1}, {"g": "plant"}],
+      "no": ["espresso", "tins"],
+      "th": ["certificate", "cups", "kettle"],
+      "sky": "grey",
+      "snd": ["water", "cups"],
+      "wd": "Blitz-Kaffee ohne Kanne",
+      "at": [46.463, 6.843],
+      "say": {
+        "t": [
+          "Nescafé tin",
+          "Small, round metal can with coffee-brown label and fitted lid; spoon doses powder into a cup, hot water dissolves it, then it is stirred. A kettle and cup.",
+          "B",
+          [51, 52]
+        ],
+        "x": [0, "1 April 1938, Swiss market; Vevey tasting, Orbe production.", [51, 53]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "who": [{"g": "read", "h": "ledger"}],
+      "th": ["crate", "tank", "espresso", "tray"],
+      "sky": "day",
+      "snd": ["type", "machine", "river", "cups"],
+      "sg": "Nespresso",
+      "wd": "Nespresso",
+      "at": [46.463, 6.843],
+      "say": {
+        "t": [
+          "Nespresso C-100",
+          "Squared mini espresso-machine form, about 6.5 × 9.9 × 11.4 inches, grey metal case and dark fittings; water tank, levered portafilter-like capsule holder, front switch/button, coffee outlet, drip grid/tray and capsule bin.",
+          "B",
+          [54, 55]
+        ],
+        "x": [0, "1986, Nespresso S.A. founded in Vevey; system developed and capsules produced at Orbe.", [56, 54]]
+      }
+    }
+  },
+  "f": [
+    [1475, 1798, "early-swiss-cross", "Old Swiss Confederacy white-cross banner", 1],
+    [1628, 1798, "che-valais-1628-flag", "Republic of the Seven Tithings (Valais)", 0],
+    [1848, 9999, "flag-of-switzerland", "Swiss national flag", 0],
+    [2000, 2026, "flag-of-switzerland", "Swiss national flag", 0]
+  ],
+  "far": {
+    "TR": {
+      "n": "Türkiye",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "tr",
+      "la": 39.345,
+      "g": "trial",
+      "f": [
+        [1540, 1683, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+        [1844, 1922, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire national flag", 0],
+        [2000, 9999, "flag-of-turkey", "Türk bayrağı (Ay Yıldız)", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {"g": "deel", "c": "#dbb79c", "l": "trouser", "d": "#cbbfd0"},
+          "m": {
+            "g": "shirt",
+            "c": "#efe4c9",
+            "l": "baggy",
+            "d": "#6f6558",
+            "h": "turban",
+            "e": "#b7c6b0",
+            "b": 2,
+            "x": [["vest", "#8a7560"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "court",
+            "w": "plank",
+            "c": "#a87a4c",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "x": ["ver", "yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "plank",
+            "c": "#a87a4c",
+            "r": "flat",
+            "o": "shutter",
+            "x": ["awn", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+          "b": {"k": "sloop"},
+          "t": ["cezve", "h", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "Gömlek, loose şalvar and a long entari under an ankle-length ferace; plain cotton or wool, subdued red or black outer coat. White yaşmak covers hair and face; flat leather shoes, little or no jewellery.",
+              "B",
+              [
+                "https://istanbultarihi.ist/485-clothing-and-fashion-in-istanbul-14531923",
+                "https://www.tandfonline.com/doi/full/10.1080/03612112.2024.2419754"
+              ]
+            ],
+            "m": [
+              "",
+              "Gömlek, loose şalvar, collarless cepken or yelek, and a kuşak; plain cotton and wool in muted colours. A wrapped cloth head covering over a külah, hair covered, short beard, and simple yellow leather pabuç.",
+              "B",
+              [
+                "https://istanbultarihi.ist/485-clothing-and-fashion-in-istanbul",
+                "http://www.turkishculture.org/fabrics-and-patterns/clothing/preottoman-593.htm"
+              ]
+            ],
+            "h": [
+              "",
+              "Ev: a modest one-to-three-room timber house around a small courtyard, with a veranda-like sofa, plastered infill walls, shuttered openings and a pitched tile roof; pale walls with dark wood.",
+              "B",
+              [
+                "http://www.issendai.com/16thcenturyistanbul/ottoman-turkish-houses",
+                "https://dergipark.org.tr/tr/download/article-file/834937"
+              ]
+            ],
+            "s": [
+              "Kahvehane",
+              "A large Tahtakale dükkân, one open shop bay under a broad street awning, wooden shutters and display shelves at the front, pale plaster and dark timber; a small hanging lamp by the entrance.",
+              "B",
+              [
+                "https://earthstoriez.com/coffee-houses-constantinople-istanbul-history",
+                "https://www.clickpublishingservices.com/wp-content/uploads/2015/01/PSUP_Kafescio%C7%A7lu.pdf"
+              ]
+            ],
+            "l": [
+              "Deve",
+              "A tawny one-humped camel with a wooden pack saddle and balanced bales.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/onehumped-history-the-camel-as-historical-actor-in-the-late-ottoman-empire/40D45247ED2A3E39B606AAD137DD6554",
+                "https://turuz.com/storage/Turkologi-2-2019/7416-4-16.Yuzyilda_Osmanli_Impiraturlughunda_Deniz_Dashimachilighi-Navlun_Ve_Iskerce_Sozleshmeleri-Kerim_Ilker_Bulunur-14s.pdf"
+              ]
+            ],
+            "b": [
+              "Tüccar yelkenlisi",
+              "A wooden, sail-driven cargo ship.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/onehumped-history-the-camel-as-historical-actor-in-the-late-ottoman-empire/40D45247ED2A3E39B606AAD137DD6554",
+                "https://turuz.com/storage/Turkologi-2-2019/7416-4-16.Yuzyilda_Osmanli_Impiraturlughunda_Deniz_Dashimachilighi-Navlun_Ve_Iskerce_Sozleshmeleri-Kerim_Ilker_Bulunur-14s.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

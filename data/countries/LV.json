@@ -1,0 +1,611 @@
+{
+  "iso": "LV",
+  "name": "Latvia",
+  "region": "Europe",
+  "sub": "Northern Europe",
+  "grows": "no",
+  "culture": "Latvian coffee blends Soviet-era dark canteen habit with post-2010s specialty movement. Winter cafés serve strong small-glass coffee and Black Balsam coffee; regions have roasteries and historic chicory-acorn substitutes.",
+  "cultureSrc": "https://www.riga-trip.com/guides/riga-coffee-culture-and-best-roasters/",
+  "growing": "No commercial coffee cultivation; green-bean production is effectively nil, with all beans imported and roasted locally (2026 market report).",
+  "growingSrc": "https://www.indexbox.io/store/latvia-roasted-coffee-not-decaffeinated-market-analysis-forecast-size-trends-and-insights/",
+  "capital": "Riga",
+  "lang": "lv-LV",
+  "top": 237,
+  "recipes": [
+    {
+      "id": "recipe:lv-1982566f",
+      "n": "Cigoriņu kafija ar pienu un garšvielām",
+      "ing": "250 ml milk, 1 tsp chicory powder, ¼ tsp ground cardamom, ½ tsp cocoa, cinnamon stick, anise star, 1 tsp sugar",
+      "how": "Mix spices, cocoa, chicory and sugar in a small pot; add milk and simmer 5 minutes; strain and serve hot.",
+      "src": "https://www.la.lv/cigorinu-kafija-ar-pienu-un-garsvielam"
+    },
+    {
+      "id": "recipe:lv-ff1c75ea",
+      "n": "Kafija ar balzamu",
+      "ing": "300 ml strong black coffee, 40 ml Riga Black Balsam, 2 tsp brown sugar",
+      "how": "Warm cups, add 20 ml balsam to each, fill with hot coffee and stir.",
+      "src": "https://pantryhand.com/recipes/latvian-black-balsam-coffee/"
+    },
+    {
+      "id": "recipe:lv-d9f961a5",
+      "n": "Kapučīno blanko",
+      "ing": "milk, vanilla, sugar, natural coffee, cinnamon to taste",
+      "how": "Heat milk with vanilla to boiling, cool, add sugar and re-boil, strain; blend into stiff foam; layer over espresso and dust with cinnamon.",
+      "src": "https://www.baltic-course.com/lv/kafijas-receptes-rudens-un-ziemas-dienam/86619"
+    },
+    {
+      "id": "recipe:lv-26abce59",
+      "n": "Karstā moka",
+      "ing": "sugar, cocoa powder, natural coffee, water, milk, vanilla",
+      "how": "Heat sugar, cocoa and coffee; add water and boil; pour into a pot, add milk gradually over medium heat until smooth; add vanilla.",
+      "src": "https://www.baltic-course.com/lv/kafijas-receptes-rudens-un-ziemas-dienam/86619"
+    },
+    {
+      "id": "recipe:lv-eb3da48b",
+      "n": "Latvian acorn-chicory coffee",
+      "ing": "Peeled acorns, chicory roots, barley grain, boiling water, milk",
+      "how": "Roast and crush acorns, chicory and barley; mix, simmer in boiling water, add milk.",
+      "src": "https://latvianeats.com/what-and-how-latvians-used-to-eat-acorn-coffee-beer-sugar-and-sweets/"
+    },
+    {
+      "id": "recipe:lv-102bec59",
+      "n": "Līzbetes kanēļkafija",
+      "ing": "2 L water, 8 tsp coffee, 4-6 cloves, cinnamon stick, black pepper, salt, 2-3 allspice, 8 caramel sugar pieces",
+      "how": "Bloom coffee in hot water, add remaining water and spices, cover and steep 10-15 minutes.",
+      "src": "https://www.la.lv/lizbetes-kanelkafija-recepti-piedava-rakstniece-dace-judina"
+    },
+    {
+      "id": "recipe:lv-f163e2a5",
+      "n": "Stipra kafija ar šokolādi un krējumu",
+      "ing": "strong black coffee, brandy, cardamon, orange, dark chocolate, sweet cream",
+      "how": "Brew strong coffee; add brandy, cardamon and orange, steep 2 minutes; put chocolate in cups and in coffee; pour and top with whipped cream.",
+      "src": "https://www.baltic-course.com/lv/kafijas-receptes-rudens-un-ziemas-dienam/86619"
+    },
+    {
+      "id": "recipe:lv-c6b76778",
+      "n": "Ziemassvētku kafija",
+      "ing": "pear, dark sugar syrup, finely ground coffee, ground cardamom, ground coriander, water, bitters (or Rīgas Melnais balzāms), sweet cream",
+      "how": "Cook pears in syrup and divide among glasses; brew coffee with spices; pour bitters/balsam and coffee into each glass; top with whipped cream and syrup.",
+      "src": "https://www.dansukker.lv/lv/receptes/ziemassvetku-kafija"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Hario V60 dripper",
+      "use": "Pour-over brewing in Riga specialty cafés",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-riga-latvia-1465293.html",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Ditting grinder",
+      "use": "Single-dose grinding at Zvaigzne Cafe",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-riga-latvia-1465293.html",
+      "std": "Burr grinder",
+      "m": "grinder"
+    },
+    {
+      "n": "Victoria Arduino espresso machine",
+      "use": "Pulling espresso shots at Kalve",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-riga-latvia-1465293.html",
+      "std": "Espresso machine",
+      "m": "espresso"
+    },
+    {
+      "n": "Sanremo Opera espresso machine",
+      "use": "Espresso service at Zvaigzne and MiiT",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-riga-latvia-1465293.html",
+      "std": "Espresso machine",
+      "m": "espresso"
+    },
+    {
+      "n": "Metal coffee pot",
+      "use": "Traditional pot or turka-style brewing",
+      "src": "https://www.la.lv/lizbetes-kanelkafija-recepti-piedava-rakstniece-dace-judina",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "coffeepot"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:lv-tiny_giant-riga",
+      "n": "Tiny Giant",
+      "city": "Rīga",
+      "kind": "Tiny hut café",
+      "t": "cafe",
+      "why": "Pool-table-sized hut with greenhouse seating and award-winning packaging from a former Kalve roaster.",
+      "order": "Natural Ethiopian filter coffee",
+      "addr": "Bruņinieku iela 25",
+      "x": -0.598,
+      "y": 0.186,
+      "lat": 56.95807,
+      "lon": 24.12864,
+      "prec": "venue",
+      "web": "https://www.tinygiant.lv/en",
+      "rail": "Brīvības iela (150 m)",
+      "bus": "Brīvības iela (110 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.958067%2C24.128637",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-riga-latvia-1465293.html"
+    },
+    {
+      "id": "venue:lv-closer_coffee-ventspils",
+      "n": "Closer Coffee",
+      "city": "Ventspils",
+      "kind": "Open-concept roastery",
+      "t": "roastery",
+      "why": "Roasts, brews and serves specialty coffee in the town square before visitors’ eyes.",
+      "order": "Specialty filter coffee",
+      "addr": "Baznīcas iela 2",
+      "x": -3.854,
+      "y": 1.304,
+      "lat": 57.39558,
+      "lon": 21.56709,
+      "prec": "venue",
+      "hours": "Mon-Fri 08:00-16:00",
+      "web": "https://www.closer.coffee",
+      "reach": "Ventspils Town Hall Square",
+      "bus": "Ventspils AO (190 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=57.395575%2C21.567094",
+      "src": "https://www.visitventspils.com/restaurant/closer-coffee/"
+    },
+    {
+      "id": "venue:lv-kafeja_alida-elksni",
+      "n": "Kafeja Alīda",
+      "city": "Elkšņi",
+      "kind": "Heritage chicory-coffee farm",
+      "t": "farm",
+      "why": "Produces Selonian chicory, acorn and grain coffee from local fields and forests using grandma Alīda’s recipe.",
+      "order": "Roasted chicory coffee Paulīne",
+      "addr": "\"Dzelmītes\", Elkšņi, LV-5217",
+      "x": 1.3,
+      "y": -1.563,
+      "lat": 56.2153,
+      "lon": 25.5813,
+      "prec": "venue",
+      "web": "http://www.kafejaalida.lv",
+      "reach": "Nearest bus stop 0.1 km",
+      "bus": "Elkšņi (90 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.2153%2C25.5813",
+      "src": "https://www.celotajs.lv/lv/e/kafeja_alida"
+    },
+    {
+      "id": "venue:lv-vejs_cafe-liepaja",
+      "n": "Vējš cafe",
+      "city": "Liepāja",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Highly rated compact old-town café with outdoor, dog-friendly seating and breakfast menu.",
+      "order": "Breakfast coffee",
+      "addr": "Graudu iela 45-1",
+      "x": -4.673,
+      "y": -0.756,
+      "lat": 56.50882,
+      "lon": 21.00956,
+      "prec": "venue",
+      "hours": "Mon-Fri 09:00-18:00; Sat-Sun 09:00-17:00",
+      "web": "https://www.facebook.com/vejscafeliepaja/",
+      "reach": "Vecliepāja old town",
+      "rail": "Koncertzāle (350 m)",
+      "bus": "Liepājas Universitāte (40 m)",
+      "said": "A local guide calls it a small Vecliepāja breakfast stop, advising arriving early.",
+      "saidSrc": "https://www.caffeatlas.com/vejs-cafe-liepaja",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.508817%2C21.009563",
+      "src": "https://www.caffeatlas.com/vejs-cafe-liepaja"
+    },
+    {
+      "id": "venue:lv-brant_coffee-adazi",
+      "n": "Brant Coffee",
+      "city": "Ādaži",
+      "kind": "Family roastery",
+      "t": "roastery",
+      "why": "Family roastery near Riga teaching bean selection, grinding and brewing techniques.",
+      "order": "Filter coffee or French press",
+      "addr": "Birznieku iela 8, Birznieki, LV-2164",
+      "x": -0.37,
+      "y": 0.529,
+      "lat": 57.10372,
+      "lon": 24.30418,
+      "prec": "address",
+      "hours": "Masterclass 12:00-14:00 on selected dates",
+      "web": "https://brantcoffee.com/",
+      "bus": "Birznieki (490 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=57.103723%2C24.304175",
+      "src": "https://turisms.adazi.lv/en/brant-coffee/"
+    },
+    {
+      "id": "venue:lv-clementine-jelgava",
+      "n": "Clementine",
+      "city": "Jelgava",
+      "kind": "Specialty breakfast bar",
+      "t": "cafe",
+      "why": "Jelgava morning bar pairs KALVE house coffee with a rotating monthly guest roaster.",
+      "order": "KALVE espresso or guest-roaster filter",
+      "addr": "Akadēmijas iela 4a",
+      "x": -1.124,
+      "y": -0.534,
+      "lat": 56.65126,
+      "lon": 23.72808,
+      "prec": "address",
+      "hours": "Tue-Thu 08:00-19:00; Fri 08:00-21:00; Sat 09:00-21:00; Sun 09:00-18:00",
+      "rail": "Jelgava (1150 m)",
+      "bus": "Muzejs (80 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.651263%2C23.728084",
+      "src": "https://www.vereda.guide/jelgava/clementine"
+    },
+    {
+      "id": "venue:lv-curonia_coffee_roasters-kuldiga",
+      "n": "Curonia Coffee roasters",
+      "city": "Kuldīga",
+      "kind": "Historic roastery café",
+      "t": "heritage",
+      "why": "Revives Kuldīga’s 17th-18th century coffee-trade story with field-to-cup tastings.",
+      "order": "Curonia signature roast coffee",
+      "addr": "Kaļķu iela 14",
+      "x": -3.379,
+      "y": 0.283,
+      "lat": 56.9726,
+      "lon": 21.97039,
+      "prec": "address",
+      "hours": "Mon-Thu 10:00-16:00; Fri 10:00-15:00; Sat-Sun closed",
+      "web": "https://curoniacoffee.com",
+      "bus": "Ventas iela (Robežu iela) (600 m)",
+      "said": "A visitor called it a wonderful guided coffee journey with pleasant taste.",
+      "saidSrc": "https://restaurantguru.com/Curonia-Coffee-roasters-Kuldiga",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.972603%2C21.970387",
+      "src": "https://restaurantguru.com/Curonia-Coffee-roasters-Kuldiga"
+    },
+    {
+      "id": "venue:lv-kuup_roastery-rezekne",
+      "n": "KUUP Roastery",
+      "city": "Rēzekne",
+      "kind": "Latgalian family roastery",
+      "t": "roastery",
+      "why": "First designated Latgale specialty roastery, with Latgalian coffee names and bean-to-cup masterclasses.",
+      "order": "KUUP regional coffee tasting",
+      "addr": "Krasta iela 31",
+      "x": 3.577,
+      "y": -0.82,
+      "lat": 56.50321,
+      "lon": 27.33402,
+      "prec": "address",
+      "hours": "Masterclass by advance booking",
+      "rail": "Rēzekne 1 (1180 m)",
+      "bus": "GORS (310 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.503215%2C27.334018",
+      "src": "https://latgale.travel/listing/discover-the-story-of-coffee-at-kuup-roastery/"
+    },
+    {
+      "id": "venue:lv-kalve_coffee_stabu-riga",
+      "n": "Kalve Coffee Stabu",
+      "city": "Rīga",
+      "kind": "Specialty roaster café",
+      "t": "roastery",
+      "why": "Flagship Riga café of a B Corp roaster with own bakery and multiple Latvian locations.",
+      "order": "Espresso or in-house bakery pastry",
+      "addr": "Stabu iela 38",
+      "x": -0.596,
+      "y": 0.179,
+      "lat": 56.95518,
+      "lon": 24.13037,
+      "prec": "address",
+      "hours": "Mon-Fri 08:00-18:00; Sat-Sun 09:00-18:00",
+      "web": "https://kalvecoffee.com/lv",
+      "rail": "Ģertrūdes iela (150 m)",
+      "bus": "Aleksandra Čaka iela (130 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.955176%2C24.130369",
+      "src": "https://kalvecoffee.com/lv"
+    },
+    {
+      "id": "venue:lv-tirs_miers_coffee_roastery-gulbene",
+      "n": "Tīrs Miers Coffee Roastery",
+      "city": "Gulbene",
+      "kind": "Countryside roastery tasting",
+      "t": "roastery",
+      "why": "Small Gulbene roastery founded in 2017, offering rare booking-only brewing-method tastings.",
+      "order": "Multi-origin coffee tasting",
+      "addr": "Aizpuri, Ranka parish",
+      "x": 2.767,
+      "y": 0.743,
+      "lat": 57.17597,
+      "lon": 26.75147,
+      "prec": "city",
+      "hours": "By reservation",
+      "reach": "Call +371 26430809 or email info@tirsmiers.lv",
+      "g": "C",
+      "since": 2017,
+      "map": "https://www.google.com/maps/search/?api=1&query=T%C4%ABrs%20Miers%20Coffee%20Roastery%2C%20Aizpuri%2C%20Ranka%20parish%2C%20Latvia",
+      "src": "https://www.latvia.travel/en/sight/tirs-miers-coffee-roastery"
+    }
+  ],
+  "towns": [
+    ["Riga", -0.627, 0.158, 742572],
+    ["Liepāja", -4.672, -0.766, 67421],
+    ["Jelgava", -1.143, -0.537, 54834],
+    ["Ventspils", -3.861, 1.303, 32723],
+    ["Rēzekne", 3.584, -0.803, 26429],
+    ["Kuldīga", -3.395, 0.287, 9863],
+    ["Ādaži", -0.329, 0.451, 6734],
+    ["Gulbene", 2.769, 0.747, 6722],
+    ["Elkšņi", 1.3, -1.563, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 12803.0],
+      ["2015", 12096.0],
+      ["2016", 13877.0],
+      ["2017", 13735.0],
+      ["2018", 14565.0],
+      ["2019", 14096.0],
+      ["2020", 15259.0],
+      ["2021", 13107.0],
+      ["2022", 13443.0],
+      ["2023", 14520.0]
+    ],
+    "per_capita_consumption": [["2019", 3.55], ["2020", 4.18], ["2021", 3.72], ["2022", 2.74]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Balsam in the cup",
+      "d": "A splash of Riga Black Balsam in coffee or tea is a well-known local habit, especially in cold months.",
+      "src": "https://www.cafeography.com/latvia"
+    },
+    {
+      "n": "Coffee with pastries",
+      "d": "The Latvian café tradition pairs coffee with food — pastries from the konditoreja/beķereja, open sandwiches and breakfast — rather than coffee alone.",
+      "src": "https://www.riga-trip.com/guides/riga-coffee-culture-and-best-roasters/"
+    },
+    {
+      "n": "Greet and thank",
+      "d": "It is customary to greet staff with Labdien (good day) on arrival and say Paldies (thank you) when the coffee is served.",
+      "src": "https://talkpal.ai/culture/how-do-you-order-coffee-in-latvian/"
+    },
+    {
+      "n": "Light tipping",
+      "d": "Tipping is appreciated but not obligatory; rounding up or leaving small change is considered polite.",
+      "src": "https://talkpal.ai/culture/how-do-you-order-coffee-in-latvian/"
+    },
+    {
+      "n": "Milk preference",
+      "d": "Most Latvians (~60%) choose coffee with milk; latte and cappuccino are the most popular drinks, unlike Scandinavian black-coffee habits.",
+      "src": "https://nra.lv/latvija/166938-kadai-kafijai-priekroku-dod-latvijas-iedzivotaji.htm"
+    },
+    {
+      "n": "Served black by default",
+      "d": "Coffee and tea are usually served black by default; ask for milk (piens) and/or sugar (cukurs) if you want them.",
+      "src": "https://www.roughguides.com/latvia/eating-drinking/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Ar pienu / Ar cukuru",
+      "d": "With milk / with sugar.",
+      "use": "Modifying a drink.",
+      "src": "https://liepajaguide.com/cafes-in-liepaja/"
+    },
+    {
+      "n": "Bez cukura",
+      "d": "Without sugar.",
+      "use": "Modifying a drink.",
+      "src": "https://talkpal.ai/culture/how-do-you-order-coffee-in-latvian/"
+    },
+    {
+      "n": "Es gribētu kafiju",
+      "d": "I would like a coffee — polite conditional form.",
+      "use": "Polite request; softer than es gribu.",
+      "src": "https://www.sublearn.com/learn/lv/phrases/es-grib%C4%93tu-kafiju"
+    },
+    {
+      "n": "Kafejnīca",
+      "d": "Café — the traditional Latvian word for a coffee house.",
+      "use": "Finding/pointing to a café.",
+      "src": "https://liepajaguide.com/cafes-in-liepaja/"
+    },
+    {
+      "n": "Kafija ar pienu",
+      "d": "Coffee with milk.",
+      "use": "The most common everyday order.",
+      "src": "https://talkpal.ai/culture/how-do-you-order-coffee-in-latvian/"
+    },
+    {
+      "n": "Kafija līdzņemšanai",
+      "d": "Coffee to take away (takeaway).",
+      "use": "Ordering for the road.",
+      "src": "https://liepajaguide.com/cafes-in-liepaja/"
+    },
+    {
+      "n": "Kafiju, lūdzu",
+      "d": "Coffee (accusative) please — the basic counter order.",
+      "use": "Ordering a coffee at a café or machine.",
+      "src": "https://latvialinks.com/en/phrases/"
+    },
+    {
+      "n": "Kapučīno / Latte",
+      "d": "Cappuccino / latte — loanwords used in Latvian cafés.",
+      "use": "Ordering espresso-milk drinks.",
+      "src": "https://talkpal.ai/culture/how-do-you-order-coffee-in-latvian/"
+    },
+    {
+      "n": "Melnā kafija",
+      "d": "Black coffee.",
+      "use": "Ordering coffee without milk.",
+      "src": "https://talkpal.ai/culture/how-do-you-order-coffee-in-latvian/"
+    },
+    {
+      "n": "Rēķinu, lūdzu",
+      "d": "The bill, please.",
+      "use": "Asking to pay.",
+      "src": "https://liepajaguide.com/cafes-in-liepaja/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Bellavita Riga",
+      "d": "Food and lifestyle expo with international coffee roasters at Kipsala Exhibition Centre.",
+      "when": "September",
+      "m": 9,
+      "city": "Riga",
+      "x": -0.627,
+      "y": 0.158,
+      "src": "https://www.linkedin.com/posts/bellavita-expo_italian-coffee-tradition-meets-the-international-activity-7497570906232229888-jFnA"
+    },
+    {
+      "n": "Kafijas diena (Āgenskalna tirgus)",
+      "d": "Thematic coffee day at Āgenskalna market: tastings, local roasters, latte-art and Aeropress competitions.",
+      "when": "October",
+      "m": 10,
+      "city": "Riga",
+      "x": -0.627,
+      "y": 0.158,
+      "src": "https://www.agenskalnatirgus.lv/event-details/kafijas-diena-2"
+    },
+    {
+      "n": "Latvijas Barista čempionāts",
+      "d": "National barista, brewer and cup-taster competition held at T/C Riga Plaza.",
+      "when": "February",
+      "m": 2,
+      "city": "Riga",
+      "x": -0.627,
+      "y": 0.158,
+      "src": "https://www.horeca.lv/zinas/latvijas-barista-cempionats-rigas-gailis-no-10-12-februarim"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Caffe latte",
+      "p": "€4.00",
+      "y": 2026,
+      "city": "Riga",
+      "src": "https://www.numbeo.com/restaurant-prices/in/Riga"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "€3.87",
+      "y": 2026,
+      "city": "Riga",
+      "src": "https://www.numbeo.com/restaurant-prices/in/Riga"
+    },
+    {
+      "n": "Espresso",
+      "p": "€3.00",
+      "y": 2026,
+      "city": "Riga",
+      "src": "https://www.numbeo.com/restaurant-prices/in/Riga"
+    },
+    {
+      "n": "Espresso (Baltic study average)",
+      "p": "€2.33",
+      "y": 2026,
+      "city": "Riga",
+      "src": "https://www.delfi.lv/bizness/37264250/biznesa_vide/120110229/kafijas-cenas-baltijas-valstis-ieverojami-atskiras-rada-petijums"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Andrito Coffee Roastery",
+      "city": "Riga",
+      "d": "Riga roaster; Colombia La Aruba Natural and Guatemala espresso.",
+      "src": "https://coffee-corners.com/roasters/latvia"
+    },
+    {
+      "n": "Brant Coffee",
+      "city": "Ādaži",
+      "d": "Roaster near Riga; Brazil Sul de Minas, Colombia Nariño, Ethiopia Yirgacheffe.",
+      "src": "https://coffee-corners.com/roasters/latvia"
+    },
+    {
+      "n": "Coffee.lv (BaltCoffee)",
+      "city": "Riga",
+      "d": "Riga roastery since 1994; single origins, microlots and Cup of Excellence lots.",
+      "web": "https://coffee.lv",
+      "src": "https://coffee.lv/en"
+    },
+    {
+      "n": "Curonia Coffee",
+      "city": "Kuldīga",
+      "d": "Kuldīga roastery tied to 17th–18th century coffee heritage; café Kursas Zeme.",
+      "src": "https://www.latvia.travel/en/coffee-lovers"
+    },
+    {
+      "n": "KALVE Coffee Roasters",
+      "city": "Riga",
+      "d": "Signature espresso blends Chocolate Bar, Toffee, Marmalade; B Corp, Roast Masters winner.",
+      "web": "https://kalvecoffee.com",
+      "src": "https://kalvecoffee.com/pages/about"
+    },
+    {
+      "n": "KUUP",
+      "city": "Rēzekne",
+      "d": "First Latgale roastery, family business; authentic Latgalian coffee.",
+      "src": "https://www.latvia.travel/en/coffee-lovers"
+    },
+    {
+      "n": "Kafijas namiņš",
+      "city": "Riga",
+      "d": "Small-batch Riga roastery; El Salvador Pacamara and CLASSIC blend.",
+      "web": "https://www.kafijasnamins.com/",
+      "src": "https://www.kafijasnamins.com/"
+    },
+    {
+      "n": "Rocket Bean",
+      "city": "Riga",
+      "d": "Long-running Riga roaster; buy Ziedonis (Ethiopia) or Sirsnīgā Kafija (Brazil).",
+      "src": "https://coffeedash.com/riga/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First coffee in Riga",
+      "y": "1694",
+      "s": 1694,
+      "d": "First coffee ship with tea and coffee samples arrived in Riga.",
+      "src": "https://www.limbazumuzejs.lv/jaunumi/params/post/5070185/ka-kafija-nonaca-lidz-vidzemes-zemnieka-brokastu-galdam-veltijums-limbazu-n"
+    },
+    {
+      "n": "First coffee factory",
+      "y": "1870",
+      "s": 1870,
+      "d": "German industrialist Theodor Riegert founded Latvia's first chocolate and coffee factory at Zaļā iela 2, Riga.",
+      "src": "https://timenote.info/lv/Teodors-Rigerts"
+    },
+    {
+      "n": "First coffee producer",
+      "y": "1972",
+      "s": 1972,
+      "d": "Liepājas Kafijas fabrika, the country's first coffee producer, began operating.",
+      "src": "https://www.cafeography.com/latvia"
+    },
+    {
+      "n": "All Cappuccino opens",
+      "y": "2004",
+      "s": 2004,
+      "d": "All Cappuccino opened on Antonijas iela in Riga, among the first dedicated cappuccino cafés.",
+      "src": "https://www.cafeography.com/latvia"
+    },
+    {
+      "n": "Rocket Bean roasting starts",
+      "y": "2014",
+      "s": 2014,
+      "d": "Rocket Bean began roasting in its own Riga café; specialty coffee scene grew.",
+      "src": "https://www.cafeography.com/latvia"
+    },
+    {
+      "n": "KALVE founded",
+      "y": "2017",
+      "s": 2017,
+      "d": "KALVE Coffee Roasters founded in a Riga garage by Gatis and Raimonds.",
+      "src": "https://kalvecoffee.com/pages/about"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:lv-eb3da48b"}
+}

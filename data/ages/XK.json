@@ -1,0 +1,572 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "kameez",
+        "c": "#ebe0c5",
+        "p": "embr",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#b0392f",
+        "r": "braid",
+        "x": [["apron", "#b0392f"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "skull",
+        "e": "#f6f0e1",
+        "b": 2,
+        "f": "sandal",
+        "x": [["vest", "#7c5a44"], ["sash", "#2f2b30"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#54403a", "l": "basket"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Këmishë",
+          "Long white linen shirt with broad embroidered sleeves; wool skirt and apron; red rounded cap with tiny gold coins, lace-bound cloth covering braided hair; cattle-hide and sheepskin gogishte shoes.",
+          "B",
+          [51, 52]
+        ],
+        "m": [
+          "Tirqe",
+          "White shirt and underdrawers, white wool trousers edged in black braid, a wool jelek, woven waist sash, white felt plis, wool socks and cattle-hide opinga; short hair and trimmed beard.",
+          "B",
+          [51]
+        ],
+        "h": [
+          "Banesa",
+          "Two-storey timber-and-masonry house, tiled roof, small street windows and sheltered ground floor; an upper open çardak gallery faces the yard, with pale plaster and dark wood.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Kafe",
+          "A one-storey room at the three-street junction in the covered çarshi; timber frontage beneath its board roof, a plain doorway and small openings, dark wood and pale plaster, an oil lamp by the entrance.",
+          "B",
+          [48]
+        ],
+        "l": [
+          "Mule",
+          "Sturdy dark-coated pack mule with a wooden saddle and paired baskets tied over its back.",
+          "B",
+          [53, 54]
+        ]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "x": [["jacket", "#6f6558"], ["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "r": "crop", "x": [["jacket", "#8a7560"]]},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["sign", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#a5382b"},
+      "say": {
+        "w": [
+          "Bluzë, pantallona, xhaketë",
+          "A light cotton blouse, dark straight trousers and a plain jacket; uncovered, simply tied-back hair, low leather shoes, small earrings, little jewellery.",
+          "C",
+          [57]
+        ],
+        "m": [
+          "Këmishë, pantallona, xhaketë",
+          "A light shirt, dark straight trousers and a plain jacket; short uncovered hair, clean-shaven face, dark leather shoes, no jewellery.",
+          "C",
+          [57]
+        ],
+        "s": [
+          "Kafeneja",
+          "Modern ground-floor café front in a town building, pale rendered walls, broad glazed window beside a glass door, simple sign above.",
+          "C",
+          [2]
+        ],
+        "l": [
+          "Light Yugoslav four-wheel tractor",
+          "Four black tires, a small two-wheel trailer carrying sacks, faded red body.",
+          "C",
+          [58]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["jacket", "#8a6a4a"]]},
+      "m": {
+        "g": "tee",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "wide",
+        "x": ["ver", "tab", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#41658a"},
+      "t": ["espresso", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Grua",
+          "T-shirt or blouse, jeans or trousers, light jacket or coat, sneakers; cotton and denim, varied colors; usually bareheaded, hair loose or tied back, little jewellery.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Burrë",
+          "T-shirt or shirt, jeans or trousers, jacket in cool weather, sneakers; cotton and denim, often dark or neutral colors; bareheaded, short hair, usually clean-shaven or with a short beard.",
+          "B",
+          [62, 63]
+        ],
+        "h": [
+          "Shtëpi",
+          "Modern family house, often in suburban rows; red clay-block walls, sometimes unfinished, with rectangular openings and a simple roof; spacious, villa-like form.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Kafene",
+          "Street-level café with terrace seating, wicker chairs and glass-topped tables beneath a printed canopy and slatted pergola; globe lamps, sofas and shrubs in planters.",
+          "B",
+          [59]
+        ],
+        "l": ["Kamion mallrash", "Articulated road lorry with box trailer, multiple rubber wheels, blue cab.", "B", [64, 65]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#b0835a",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "writer"}],
+      "pm": {
+        "g": "gown",
+        "c": "#b0392f",
+        "n": "L",
+        "l": "baggy",
+        "d": "#dccaa4",
+        "h": "turban",
+        "e": "#efe4c9",
+        "b": 2,
+        "f": "sandal",
+        "x": [["sash", "#5f6672"]]
+      },
+      "sex": "m",
+      "th": ["book", "ink", "lamp"],
+      "sky": "dusk",
+      "snd": ["pen", "paper", "voices"],
+      "nm": "Korçë, Albania (manuscript findspot; illustrative house)",
+      "o": "AL",
+      "at": [40.618, 20.78],
+      "say": {
+        "p": [
+          "",
+          "Korçë, Albania (manuscript findspot; small courtyard wall, adjoining houses close on both sides, packed-earth ground.",
+          "C",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "One elderly man writes, bent over the page: white cotton shirt, dark-red wool entari, wool shalvar, woven sash, wrapped turban, graying hair and beard, leather yemeni slippers; he holds a reed pen.",
+          "C",
+          [30, 32]
+        ],
+        "t": [
+          "Muçi Zade poem",
+          "Reed pen, black ink in a small lidded inkwell, low wooden desk and oil lamp beside the seated writer.",
+          "C",
+          [30]
+        ],
+        "x": [0, "1725 (also dated 1724).", [33, 30]]
+      }
+    },
+    "1": {
+      "in": "office",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#b0835a",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"},
+        {"g": "point", "h": "scroll", "w": 0, "r": "seller"},
+        {"g": "point", "h": "ledger", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "baggy",
+        "d": "#8a6a4a",
+        "h": "fez",
+        "e": "#a5382b",
+        "b": 1,
+        "x": [["frock", "#433f49"], ["vest", "#7c5a44"], ["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "th": ["ledger", "ink", "lamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "hoe", "market"],
+      "nm": "Prishtina kaza tax office, Prishtina",
+      "at": [42.663, 21.166],
+      "say": {
+        "p": [
+          "Prishtina kaza tax office, Prishtina",
+          "Bazaar houses close at either side, rough earth-and-stone ground.",
+          "C",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "One clerk sits writing; eleven male coffee sellers wait in groups as the counted tradesmen. Clerk: white shirt, dark frock coat, trousers, red fez, short hair and moustache, black shoes, reed pen.",
+          "C",
+          [34, 36]
+        ],
+        "t": [
+          "Prishtina Temettuat register",
+          "18 × 50 cm, 260-page bound paper ledger, Ottoman Turkish in Arabic script, household, occupation, income and tax entries, plain text; reed pen and inkpot on a low wooden desk, oil lamp, ledger longer than the clerk’s forearm.",
+          "B",
+          [34]
+        ],
+        "x": [0, "1844–45 register date; Prishtina.", [34]]
+      }
+    },
+    "2": {
+      "who": [{"g": "serve", "h": "cup", "r": "worker"}, {"g": "point", "h": "pot", "r": "customer"}, {"g": "point"}],
+      "th": ["cups"],
+      "sky": "late",
+      "snd": ["cups", "voices", "steps", "steam"],
+      "at": [42.209, 20.741],
+      "say": {"x": [0, "Prizren’s post-war café expansion, 1999.", [2, 37]]}
+    },
+    "3": {
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "weigh", "h": "box", "r": "packer"}],
+      "th": ["bottle", "scale", "packets"],
+      "sky": "day",
+      "snd": ["beans", "machine"],
+      "sg": "Prince Caffe",
+      "wd": "Prince Caffe",
+      "at": [42.659, 20.288],
+      "say": {
+        "x": [
+          1,
+          "Brand began in 2003; first Coffee House in Pristina in 2009. Coffee House outlet opened in 2009.",
+          [38, 39]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "cup", "w": 0, "r": "waiter"},
+        {"g": "lift", "h": "cup", "r": "guest"},
+        {"g": "point", "h": "pot", "r": "keeper"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#50719a",
+        "x": [["jacket", "#8a6a4a"], ["cardigan", "#cbbfd0"]]
+      },
+      "pm": {"g": "jumper", "c": "#b7c6b0", "l": "trouser", "d": "#433f49"},
+      "th": ["espresso", "money", "tray"],
+      "sky": "day",
+      "snd": ["steam", "cups", "voices"],
+      "nm": "Prince Coffee House, Pristina",
+      "sg": "Prince Coffee House",
+      "at": [42.66, 21.16],
+      "say": {
+        "p": [
+          "Prince Coffee House, Pristina",
+          "A one-storey street café in a commercial frontage; broad glass panes and one door, pale rendered walls, flat roofline, neighboring shopfronts, paved square.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "One keeper at the till, one waiter carrying cups, and small groups of two to six customers talking at tables. Men in cotton shirts, knit sweaters, dark trousers and leather shoes.",
+          "B",
+          [42, 40]
+        ],
+        "t": [
+          "Espresso machine",
+          "Boxy commercial metal machine on the counter, group heads and steam wand; small white porcelain cups with handles and saucers, teaspoons, clear water glasses and a shallow oval metal tray.",
+          "B",
+          [43, 42]
+        ],
+        "x": [0, "2009; first shop in Pristina, Kosovo.", [40, 41]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {
+          "g": "write",
+          "h": "pen",
+          "r": "reporter",
+          "s": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#8a7560", "x": [["jacket", "#433f49"]]}
+        },
+        {"g": "serve", "h": "cup", "r": "waiter"},
+        {"g": "point", "h": "cup"}
+      ],
+      "pw": {"g": "blouse", "c": "#ccd2b3", "l": "trouser", "d": "#8a6a4a", "x": [["jacket", "#433f49"]]},
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49"},
+      "th": ["computer", "camera", "bottle", "cups"],
+      "sky": "day",
+      "snd": ["steam", "cups", "voices"],
+      "nm": "Hotel Çarshia e Jupave, Gjakova—the article's reported scene",
+      "sg": "Hotel Çarshia e Jupave",
+      "wd": "Where's the Best Macchiato in the World?",
+      "at": [42.382, 20.428],
+      "say": {
+        "p": ["", "Café below, restaurant above, small windows and timber door.", "B", [43, 44]],
+        "w": [
+          "Three adults",
+          "Jo Piazza sits at table listening, the waiter serves her, and guide Petrit Riza answers. Reporter in a dark jacket, blouse, trousers and low shoes, uncovered hair; waiter in crisp shirt, dark trousers and black shoes.",
+          "B",
+          [43]
+        ],
+        "t": [
+          "Yahoo Travel article",
+          "A digital page rather than a bound volume, shown on a laptop screen; headline, byline and date above short black sans-serif text, with photographs between paragraphs.",
+          "B",
+          [43]
+        ],
+        "x": [0, "2014; conversation at Hotel Çarshia e Jupave, Gjakova.", [43, 45]]
+      }
+    }
+  },
+  "f": [
+    [1793, 1844, "flag-of-the-ottoman-empire-eight-pointed-star", "Ottoman Empire flag (eight-pointed star)", 0],
+    [1844, 1844, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire flag (crescent and star)", 0],
+    [1992, 1999, "flag-of-serbia-and-montenegro-19922006", "Flag of the Federal Republic of Yugoslavia", 0],
+    [1992, 1999, "flag-of-serbia-19922004", "Flag of the Republic of Serbia", 0],
+    [1999, 2008, "flag-of-the-united-nations", "Flag of the United Nations", 0],
+    [2000, 2008, "flag-of-the-united-nations", "United Nations flag", 0],
+    [2008, 9999, "flag-of-kosovo", "Flag of Kosovo", 0]
+  ],
+  "far": {
+    "AL": {
+      "n": "Albania",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "sq",
+      "la": 40.655,
+      "g": "no",
+      "f": [
+        [1386, 1797, "flag-of-republic-of-venice-1659-1675", "Republic of Venice at Butrint", 0],
+        [1453, 1844, "flag-of-the-ottoman-empire-1453-1844", "Ottoman Empire", 0],
+        [1645, 1683, "flag-of-the-ottoman-empire", "Ottoman Empire", 0],
+        [1946, 1992, "flag-of-albania-19461992", "Flag of the People’s Socialist Republic of Albania", 0],
+        [2000, 2002, "flag-of-albania-1992-2002", "Flag of Albania (1992-2002)", 0],
+        [2002, 9999, "flag-of-albania", "Flag of Albania", 0]
+      ],
+      "ages": {
+        "1700": {
+          "w": {
+            "g": "kameez",
+            "c": "#ebe0c5",
+            "l": "skirt",
+            "d": "#8a6a4a",
+            "n": "L",
+            "h": "kerchief",
+            "e": "#f6f0e1",
+            "r": "braid",
+            "f": "sandal",
+            "x": [["vest", "#433f49"], ["apron", "#dbb79c"], ["sash", "#8a6a4a"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "sarong",
+            "d": "#ebe0c5",
+            "n": "K",
+            "h": "round",
+            "e": "#f6f0e1",
+            "b": 2,
+            "f": "sandal",
+            "x": [["vest", "#8a7560"], ["sash", "#5f6672"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "f": 1,
+            "w": "stone",
+            "c": "#f6eedc",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "stone",
+            "c": "#6fa08c",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "x": ["lamp", "orn"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "mule", "c": "#857465", "l": "sack"},
+          "b": {"k": "row"},
+          "t": ["cezve", "h", "#5a8fb0"],
+          "say": {
+            "w": [
+              "Këmishë",
+              "Long white linen shirt, dark wool xhoke waistcoat, plain apron and full pleated wool skirt, tied with a woven sash; braided hair beneath a white headscarf, leather opinga, little jewellery.",
+              "B",
+              [
+                "https://babogenglish.wordpress.com/2025/05/29/southern-albania-overview",
+                "https://albanica.al/univers/sq/article/download/4578/8917/12259"
+              ]
+            ],
+            "m": [
+              "Këmishë",
+              "Loose white linen shirt, coarse white linen fustanella to the knees, plain wool jelek and woven sash, wool socks, leather opinga; short hair, trimmed beard, white felt cap.",
+              "B",
+              [
+                "https://babogenglish.wordpress.com/2025/05/29/southern-albania-overview",
+                "https://asetcenter.al/wp-content/uploads/2022/08/revista-aset-1.pdf"
+              ]
+            ],
+            "h": [
+              "Shtëpi",
+              "A compact two-storey stone house, whitewashed, with a red clay-tile roof, wooden door and many regularly spaced windows; the upper floor opens onto a çardak.",
+              "B",
+              [
+                "https://whc.unesco.org/document/153781",
+                "https://akt.gov.al/en/simbolet/shtepite-me-gur-te-gjirokastres-dhe-beratit"
+              ]
+            ],
+            "s": [
+              "Kahvehane",
+              "A small, single-storey bazaar-side room; brightly painted and ornamented, with stone walls, a tiled roof, wooden door, shuttered windows and an oil lamp beside the entrance.",
+              "B",
+              [
+                "https://archive.aramcoworld.com/issue/201303/firstsocialnetwork.coffeehouses.mideast.htm",
+                "https://esg.pt/3dpast/platform/gjirokastra-berat.html"
+              ]
+            ],
+            "l": [
+              "Mule",
+              "Brown-grey pack mule with a padded saddle and paired woven baskets tied across its back, carrying sacks.",
+              "B",
+              [
+                "https://fhw.gr/chronos/11/el/en/links/notaras/messa1.html",
+                "https://archive.aramcoworld.com/issue/201303/firstsocialnetwork.coffeehouses.mideast.htm"
+              ]
+            ],
+            "b": [
+              "",
+              "Small wooden river boat on the Osum.",
+              "B",
+              [
+                "https://fhw.gr/chronos/11/el/en/links/notaras/messa1.html",
+                "https://archive.aramcoworld.com/issue/201303/firstsocialnetwork.coffeehouses.mideast.htm"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

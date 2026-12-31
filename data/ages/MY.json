@@ -1,0 +1,844 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "kameez", "c": "#dccaa4", "l": "wrapskirt", "d": "#b7c6b0", "n": "L", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "p": "check",
+        "l": "baggy",
+        "d": "#8a6a4a",
+        "q": "check",
+        "h": "turban",
+        "e": "#433f49",
+        "m": 1,
+        "b": 2,
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#6b5138",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547"},
+      "b": {"k": "sampan"},
+      "say": {
+        "w": [
+          "Baju kurung",
+          "Loose, long-sleeved cotton tunic over an ankle-length wrapped kain sarong; a plain selendang over tied-back hair, bare feet, and little or no jewellery.",
+          "B",
+          [70, 71]
+        ],
+        "m": [
+          "Baju",
+          "Loose long-sleeved cotton shirt, plaid sarong pelekat wrapped over loose trousers, and a plain songkok or cloth headwrap; short dark hair, sometimes a small moustache or beard, and bare feet.",
+          "B",
+          [72, 73]
+        ],
+        "h": [
+          "Rumah panggung",
+          "A small raised timber house, plank or woven-bamboo walls, steep bumbung panjang of tan palm thatch, front veranda, rear kitchen, shuttered openings, and dark unpainted wood.",
+          "B",
+          [68, 69]
+        ],
+        "s": [
+          "Kedai",
+          "A low, single-storey palm-thatch shed, open across the front, with rough timber sides and counter; tan-brown attap roof, dark unpainted posts, and a small coconut-oil pelita by the entrance.",
+          "A",
+          [41, 67]
+        ],
+        "l": ["Bullock cart", "A plain wooden cart drawn by oxen over earth tracks, loaded with produce.", "A", [74, 75]],
+        "b": ["Sampan", "A long, narrow wooden riverboat poled by boatmen.", "A", [74, 75]]
+      }
+    },
+    "1960": {
+      "w": {"g": "kameez", "c": "#b7c6b0", "l": "skirt", "d": "#f1e8d2", "n": "L", "h": "hijab", "e": "#f1e8d2", "r": "bun"},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "t": ["sock", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Baju kurung",
+          "Printed rayon, loose long-sleeved knee-length tunic pinned at the front, ankle-length pleated skirt; off-white beaded tudung over the hair, plain flats, little jewellery.",
+          "B",
+          [79]
+        ],
+        "m": [
+          "Kemeja and trousers",
+          "Short-sleeved light shirt worn outside lightweight long trousers, dark short hair, clean-shaven, open sandals.",
+          "B",
+          [80, 81]
+        ],
+        "h": [
+          "Rumah kampung",
+          "Modest raised timber house on posts, plank or bamboo walls, open windows, steep nipah-thatch roof; natural brown, with shaded space beneath.",
+          "B",
+          [77, 78]
+        ],
+        "s": [
+          "Fatt Choi",
+          "Two-storey bungalow coffee house, coffee room below and living quarters above; pale walls, pitched red-tile roof, timber door, shuttered windows, deep veranda and wall lamp.",
+          "C",
+          [76]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#bccbca",
+        "q": "print",
+        "n": "K",
+        "h": "hijab",
+        "e": "#dbb79c",
+        "f": "sandal"
+      },
+      "m": {"g": "polo", "c": "#b3c9d4", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#4a4548",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "wide",
+        "x": ["sign", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["sock", "c", "#5f7f5c"],
+      "say": {
+        "w": [
+          "Baju kurung moden",
+          "Loose plain cotton long-sleeved top to the knee over a matching kain skirt, soft sage or pale print; tudung covers the hair, with flat sandals and little jewellery.",
+          "B",
+          [87, 88]
+        ],
+        "m": [
+          "Kemeja kasual",
+          "Short-sleeved cotton collared shirt or polo in pale blue, straight dark trousers and black sneakers; short uncovered hair, clean-shaven, no headwear.",
+          "B",
+          [89, 90]
+        ],
+        "h": [
+          "Rumah teres",
+          "A compact two-storey family home in a row, shared side walls, pale rendered masonry, pitched red-brown tiled roof, front gate and windows, with a small porch and rear yard.",
+          "B",
+          [85, 86]
+        ],
+        "s": [
+          "Kopitiam",
+          "Two storeys; a black-painted restored shop-house front, dark sloping roof, glazed ground-floor entrance, upper windows, covered kaki lima, simple signboard and warm electric lights.",
+          "B",
+          [83, 84]
+        ],
+        "l": ["Lori kotak", "White box lorry, cab and tall rectangular cargo body, six black road wheels.", "B", [91, 92]],
+        "b": ["Kapal kontena", "Long steel container ship carrying coastal freight.", "B", [91, 92]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "lift", "h": "blade", "w": 0, "r": "worker"},
+        {"g": "plant", "h": "plant", "w": 0, "r": "planter"},
+        {"g": "lift", "h": "sack", "w": 0, "r": "porter"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "shorts",
+        "d": "#8a6a4a",
+        "h": "cone",
+        "e": "#dcbd7c",
+        "f": "bare",
+        "x": [["jacket", "#ebe0c5"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "cezve", "seeds"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "birds", "insects", "water"],
+      "nm": "Vallombrosa, Kuching (Mount Matang)",
+      "at": [1.599, 110.206],
+      "say": {
+        "p": [
+          "Vallombrosa, Kuching (Mount Matang)",
+          "Narrow, single-storey raised timber hut, three rooms, front and rear verandas, simple timber door, east-facing window, nibong-slat floor and brown overlapping palm-leaf atap roof; dense forest left and right, bare cleared ground.",
+          "B",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "Three planners—Charles Brooke, Java coffee-planter Martin and botanist Beccari—choose the slope; about 100 Dayak men fell forest.",
+          "B",
+          [33]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Small coffee plants arranged across the cleared slope; a long-handled iron felling axe with wooden haft, about waist-high, and light palm-leaf atap panels stacked for Vallombrosa.",
+          "C",
+          [35, 33]
+        ],
+        "x": [0, "1866 Arabica trial; estate operating by 1867.", [35, 36]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "plant", "r": "boatman"}, {"g": "serve", "r": "gardener"}],
+      "no": ["sack"],
+      "th": ["crate", "seedling", "newspaper"],
+      "l_b": {"k": "steamer"},
+      "sky": "grey",
+      "snd": ["machine", "ship", "chairs", "water"],
+      "nm": "Main Bazaar Wharf, Kuching",
+      "at": [1.559, 110.343],
+      "say": {
+        "p": [
+          "Main Bazaar Wharf, Kuching",
+          "Narrow, two-storey brown timber shophouses with sloping atap roofs, timber doors and shuttered windows; wharf at the front, shops extending left and right, Astana across the river, shelving muddy bank underfoot.",
+          "B",
+          [37, 38]
+        ],
+        "t": [
+          "Singapore–Sarawak coastal steamer",
+          "Low dark hull, single funnel and two masts, deck cargo below a standing person; a few young Liberica plants travel in a small wooden case, roots protected with damp moss.",
+          "C",
+          [36, 39]
+        ],
+        "x": [0, "1875 official introduction; seed/plant arrivals c.1876–77 and broader planting by 1879.", [36, 39]]
+      }
+    },
+    "2": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "planter"}, {"g": "point", "w": 0, "r": "planter"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#ece1c8",
+        "h": "felt",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["jacket", "#ece1c8"], ["tie", "#7a2f2a"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "cezve", "crate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "leaves", "birds"],
+      "nm": "Government experimental plots, Trong, near Gapis Pass, Larut",
+      "say": {
+        "p": [
+          "Government experimental plots, Trong, near Gapis Pass, Larut",
+          "Broad, one-storey timber bungalow with pale plank walls, deep thatch roof, front verandah, central door and shuttered windows; cleared earth before it, coffee beds left, wooded slope right.",
+          "C",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Several male European planters arriving from Europe and Ceylon, prospecting rival plots; white cotton shirt and trousers, pale jacket, bow tie, brimmed hat, short combed hair, boots; one holds a folded land plan.",
+          "B",
+          [42, 41]
+        ],
+        "t": [
+          "Liberian coffee (Coffea liberica)",
+          "Young woody sapling with upright stem and broad, opposite, leathery oval leaves; beside it, a wooden-shafted iron changkol, long-handled and about chest-high to a person.",
+          "B",
+          [39, 43]
+        ]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "point", "r": "planter"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "felt",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["jacket", "#ece1c8"], ["tie", "#7a2f2a"]]
+      },
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds"],
+      "nm": "Handyside Coffee Estate, Kinta District, Perak",
+      "say": {
+        "p": [
+          "Handyside Coffee Estate, Kinta District, Perak",
+          "Broad, one-storey timber bungalow with pale plank walls, deep thatch roof, front verandah, central door and shuttered windows; bare earth before it, coffee seedlings left, forest edge right.",
+          "C",
+          [44, 41]
+        ],
+        "w": [
+          "",
+          "One European estate planter surveys the tract; light cotton shirt, pale jacket, white trousers, bow tie, broad-brimmed hat, short combed hair, leather boots, folded land plan in hand.",
+          "B",
+          [44, 41]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "point", "r": "worker"}, {"g": "point", "h": "plant"}],
+      "th": ["seedling"],
+      "l_l": {"k": "oxcart", "c": "#b98f66"},
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "wheels", "chairs", "birds"],
+      "nm": "Linsum Estate, Rantau, Negeri Sembilan",
+      "at": [2.58, 101.95],
+      "say": {
+        "p": [
+          "Linsum Estate, Rantau, Negeri Sembilan",
+          "On cleared, gently sloping ground, a narrow raised timber hut faces young coffee rows: one storey, dark plank walls, steep attap roof, front stair and veranda, shuttered windows; cut stumps left, forest right, red earth.",
+          "C",
+          [45, 46]
+        ],
+        "x": [0, "1879; Linsum Estate, Rantau, Negeri Sembilan.", [45]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "r": "worker"},
+        {"g": "hoe", "h": "hoe", "r": "worker"},
+        {"g": "point", "h": "plant"}
+      ],
+      "th": ["seedling"],
+      "l_l": {"k": "oxcart", "c": "#b98f66"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "wheels", "chairs", "birds"],
+      "nm": "Hill's coffee clearing, Pulau Ubin, Singapore",
+      "o": "SG",
+      "at": [1.41, 103.96],
+      "say": {
+        "p": [
+          "Hill's coffee clearing, Pulau Ubin, Singapore",
+          "Across a wooded low hill, a narrow raised timber house faces the rows, one storey, dark plank walls, steep thatch roof, open veranda and stair, shuttered windows; cleared earth below, shade trees at the margins.",
+          "C",
+          [47, 46]
+        ],
+        "x": [0, "1879; Hill's coffee plantation, Pulau Ubin, Singapore.", [47, 48]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#7d5736",
+        "u": "stone",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "hoe", "h": "hoe", "r": "worker"}, {"g": "plant", "h": "plant", "r": "planter"}, {"g": "point"}],
+      "th": ["seedling"],
+      "l_l": {"k": "oxcart", "c": "#b98f66"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["sack", "leaves", "hoe", "wheels"],
+      "nm": "Batu Caves Estate, Batu Caves",
+      "at": [3.238, 101.684],
+      "say": {
+        "p": [
+          "Batu Caves Estate, Batu Caves",
+          "A flat tract of about 2,850 acres circles the limestone base; clearings open to young coffee rows and scattered cocoa. A one-storey raised timber bungalow with deep verandah, shuttered windows and corrugated-iron roof.",
+          "B",
+          [49, 50]
+        ],
+        "x": [1, "1884 Batu Caves land was acquired for Liberian, not Arabian, coffee.", [51, 42]]
+      }
+    },
+    "7": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "shutter",
+        "x": ["ver", "stilt"],
+        "z": "l"
+      },
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "point"}, {"g": "point", "h": "sack"}],
+      "th": ["branch", "sack"],
+      "l_l": {"k": "oxcart", "c": "#b98f66", "l": "sack"},
+      "sky": "dawn",
+      "wx": ["haze"],
+      "snd": ["leaves", "beans", "sack", "wheels"],
+      "nm": "The Mount Estate, Setapak Valley, Kuala Lumpur",
+      "at": [3.139, 101.687],
+      "say": {
+        "p": [
+          "The Mount Estate, Setapak Valley, Kuala Lumpur",
+          "Coffee rows occupy cleared estate ground; a modest one-storey raised timber manager’s bungalow, broad verandah, shuttered windows and pitched corrugated-iron roof, with a simple timber store beside it and forest beyond.",
+          "B",
+          [49, 50]
+        ],
+        "w": [
+          "",
+          "Several Tamil men and women pick ripe cherries row by row, emptying waist-bags into a rice sack as a supervisor directs the gang.",
+          "C",
+          [52, 41]
+        ],
+        "x": [0, "The Mount opened late 1890; Selangor had ten coffee estates.", [42, 49]]
+      }
+    },
+    "8": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "walk", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["crate", "sack", "scale", "ledger"],
+      "l_b": {"k": "paddle"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "grey",
+      "wx": ["mist"],
+      "snd": ["sack", "pen", "wheels", "machine"],
+      "nm": "Pengkalan Batu wharves, Klang",
+      "at": [3.047, 101.444],
+      "say": {
+        "p": [
+          "Pengkalan Batu wharves, Klang",
+          "A long, one-storey timber goods shed with broad cargo doors, pale plank walls and a corrugated roof on a timber jetty; river and moored steamers in front, railway siding behind, packed muddy ground.",
+          "B",
+          [53]
+        ],
+        "t": [
+          "Hessian sack",
+          "Slack tan jute, tied neck, chest-high beside a porter; cast-iron beam scale on a stand; two-wheel timber handcart with plank bed; short steam goods train and small river steamer serve the wharf.",
+          "B",
+          [53]
+        ],
+        "x": [
+          1,
+          "Decline began in 1895; sharper fall followed from 1896. Port Swettenham's deep-water wharves were not open in 1895.",
+          [42, 53]
+        ]
+      }
+    },
+    "9": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [
+        {"g": "crank", "r": "roaster"},
+        {"g": "point", "h": "scoop", "r": "worker"},
+        {"g": "point", "h": "scroll", "r": "packer"}
+      ],
+      "th": ["roaster", "bottle", "fire", "grinder2", "packets", "sack"],
+      "sky": "day",
+      "snd": ["fire", "machine", "chairs", "beans"],
+      "nm": "Yit Foh's first roastery, Tenom",
+      "sg": "Yit Foh Coffee",
+      "at": [5.121, 115.942],
+      "say": {
+        "p": [
+          "Yit Foh's first roastery, Tenom",
+          "Low, single-storey timber workshop near the town market; plank walls, shallow corrugated-iron gable roof, wide open doorway and small shutters, packed-earth frontage, modest market shops along either side.",
+          "B",
+          [54, 55]
+        ],
+        "t": [
+          "Yit Foh's improvised drum roaster",
+          "Dark iron oil drum mounted sideways on a rotating axle above a low wood fire, roughly chest-high and shoulder-wide, with a loading opening; beside it, plain palm-sized brown paper bags, hand-filled and folded, and a simple grinder.",
+          "A",
+          [54, 56]
+        ],
+        "x": [0, "1960, Tenom; original operation near the market.", [54, 57]]
+      }
+    },
+    "10": {
+      "who": [{"g": "plant", "r": "researcher"}, {"g": "write", "h": "pen"}],
+      "th": ["seeds", "tray", "ledger", "branch", "seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "pen"],
+      "at": [1.949, 103.366],
+      "say": {
+        "t": [
+          "MKL1",
+          "Polyhybrid Liberica seed from a seed garden; upright woody coffee tree, opposite broad leaves and paired branches, red oblong ripe cherries 1.2–2.2 cm long; paper field ledger, pencil, hand pruners and a small caliper.",
+          "C",
+          [58, 59]
+        ],
+        "x": [0, "1992; first MARDI Liberica release: MKL1, at Kluang.", [58, 60]]
+      }
+    },
+    "11": {
+      "in": "hall",
+      "b": {"n": 1, "p": "rect", "w": "glass", "c": "#c3c6c6", "r": "flat", "o": "wide", "x": ["ver"], "z": "l"},
+      "who": [{"g": "serve", "h": "cup"}, {"g": "drink", "h": "cup", "r": "judge"}, {"g": "lift", "h": "medal"}],
+      "no": ["espresso"],
+      "th": ["medal", "grinder2", "bottle", "crate", "shrub"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Fiera Milano Rho, Rho (Milan)",
+      "o": "IT",
+      "at": [45.52, 9.079],
+      "say": {
+        "p": [
+          "Fiera Milano Rho, Rho (Milan)",
+          "Vast exhibition halls in eight pavilions, two double-storey, with reflective silver façades and glass entrances under a long rippling glass-and-steel canopy; a hard-paved central walk, pavilions lining both sides.",
+          "B",
+          [61, 62]
+        ],
+        "t": [
+          "Hugh Kelly’s bronze",
+          "A small flat bronze-colored medal on a ribbon; counter-height espresso machine and grinder, four espresso cups, four milk-drink cups and four signature-drink glasses; the milk course used an espresso blend of Liberica and Eugenioides.",
+          "C",
+          [63, 64]
+        ],
+        "x": [
+          0,
+          "2021; Australian Hugh Kelly placed third, using My Liberica beans from Johor at the Milan event.",
+          [65, 66]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1866, 1871, "flag-of-johor-1865-1871", "Johor Sultanate flag", 0],
+    [1866, 1875, "flag-of-selangor-1784", "Selangor Sultanate flag", 0],
+    [1866, 1870, "raj-of-sarawak-1848-merchant-flag-1870", "Sarawak flag", 0],
+    [1868, 1877, "flag-of-the-british-straits-settlements-18681877", "Straits Settlements flag", 0],
+    [1870, 1895, "flag-of-perlis", "Perlis state flag", 1],
+    [1870, 1895, "government-flag-of-sarawak-1870-1946", "Sarawak Government flag", 0],
+    [1871, 1895, "flag-of-johor", "Johor state flag", 1],
+    [1874, 1895, "flag-of-the-british-straits-settlements-18741904", "Straits Settlements flag", 0],
+    [1875, 1895, "flag-of-selangor-pre-1965", "Selangor flag", 0],
+    [1879, 1895, "flag-of-perak", "Perak state flag", 1],
+    [1895, 1895, "flag-of-negeri-sembilan", "Negeri Sembilan flag", 0],
+    [1960, 1963, "flag-of-malaya", "Federation of Malaya", 0],
+    [1960, 1963, "flag-of-north-borneo-19481963", "Crown Colony of North Borneo", 2.2],
+    [1963, 1982, "flag-of-sabah-1963-1982", "Sabah state flag", 1],
+    [1963, 1992, "flag-of-malaysia", "Malaysia", 0],
+    [1982, 1988, "flag-of-sabah-1982-1988", "Sabah state flag", 1],
+    [1988, 1992, "flag-of-sabah", "Sabah state flag", 1],
+    [2000, 9999, "flag-of-malaysia", "Jalur Gemilang (Flag of Malaysia)", 0]
+  ],
+  "far": {
+    "SG": {
+      "n": "Singapore",
+      "r": "Asia",
+      "s": "South-Eastern Asia",
+      "l": "ms",
+      "la": 1.367,
+      "g": "no",
+      "f": [
+        [1819, 1959, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1819, 1868, "flag-of-the-british-east-india-company-1801", "British East India Company flag", 3],
+        [1921, 1925, "flag-of-the-british-straits-settlements-19041925", "Straits Settlements", 0],
+        [1942, 1945, "merchant-flag-of-japan-1870", "Japan", 0],
+        [1946, 1950, "flag-of-singapore-19461952", "Colony of Singapore", 2.2],
+        [2000, 9999, "flag-of-singapore", "National Flag of Singapore", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {
+            "g": "blouse",
+            "c": "#f6f0e1",
+            "l": "wrapskirt",
+            "d": "#3f8450",
+            "q": "print",
+            "n": "L",
+            "r": "bun",
+            "f": "sandal"
+          },
+          "m": {
+            "g": "tunic",
+            "c": "#efe4c9",
+            "l": "trouser",
+            "d": "#6f6558",
+            "h": "skull",
+            "e": "#433f49",
+            "r": "crop",
+            "f": "sandal"
+          },
+          "h": {
+            "n": 2,
+            "p": "row",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["tab"],
+            "z": "s"
+          },
+          "s": {
+            "n": 2,
+            "p": "row",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "louvre",
+            "d": "#b0493a",
+            "x": ["orn"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "oxcart", "c": "#b98f66", "b": "zebu"},
+          "b": {"k": "sampan"},
+          "say": {
+            "w": [
+              "Baju panjang",
+              "Loose, high-necked white cotton blouse with long sleeves beneath bright sheer organdie; ankle-length hand-drawn batik sarong wrapped at the waist, hair coiled back, bareheaded, flat sandals, simple kerosang brooches.",
+              "B",
+              [
+                "https://www.roots.gov.sg/en/stories-landing/stories/peranakan-fashion-and-its-international-sources/story",
+                "https://www.roots.gov.sg/stories-landing/stories/the-singapore-story-through-60-objects/community-and-faith/kebaya/story"
+              ]
+            ],
+            "m": [
+              "Baju kurung",
+              "Loose cotton long shirt and trousers with a short kain samping at the waist; plain light shirt, darker trousers, songkok, short dark hair, clean-shaven face, simple sandals.",
+              "B",
+              [
+                "https://biblioasia.nlb.gov.sg/all-sections/vol-13-issue-3-oct-dec-2017-fashion-through-decades",
+                "https://www.kaya.gov.sg/heritage/connecting-the-threads-in-our-tradition"
+              ]
+            ],
+            "h": [
+              "Shophouse",
+              "Narrow, deep, two-storey home in a continuous terrace with shared side walls; plastered, tiled front, red-tiled pitched roof, tall timber windows and timber doors; pale walls with coloured tilework.",
+              "B",
+              [
+                "https://www.ura.gov.sg/conservation/conservation-resources/understanding-the-shophouse",
+                "https://www.roots.gov.sg/en/stories-landing/stories/singapore-shophouses/story"
+              ]
+            ],
+            "s": [
+              "Kheng Hoe Heng kopitiam",
+              "Ground-floor shop in a two-storey shophouse; plastered, ornamented tiled front, red-tiled roof, tall timber-framed glass windows, louvred timber doors, five-foot covered walkway; pale walls with coloured tile trim.",
+              "B",
+              [
+                "https://www.roots.gov.sg/places/places-landing/Places/surveyed-sites/57-to-117-Killiney-Road",
+                "https://www.roots.gov.sg/en/stories-landing/stories/singapore-shophouses/story"
+              ]
+            ],
+            "l": [
+              "Bullock cart",
+              "Pair of humped bullocks yoked to a two-wheeled freight cart, often driven by a Tamil carter.",
+              "B",
+              [
+                "https://www.nlb.gov.sg/main/article-detail?cmsuuid=be94f905-efb3-46bb-8792-d4e12c60ad78",
+                "https://www.roots.gov.sg/Collection-Landing/listing/1082161"
+              ]
+            ],
+            "b": [
+              "",
+              "Sampan: Small open boat.",
+              "B",
+              [
+                "https://www.nlb.gov.sg/main/article-detail?cmsuuid=be94f905-efb3-46bb-8792-d4e12c60ad78",
+                "https://www.roots.gov.sg/Collection-Landing/listing/1082161"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "IT": {
+      "n": "Italy",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "it",
+      "la": 44.732,
+      "g": "trial",
+      "f": [
+        [697, 1797, "flag-of-the-republic-of-venice", "Republic of Venice", 0],
+        [1160, 1805, "flag-of-lucca", "Republic of Lucca", 0],
+        [1177, 1797, "flag-of-the-republic-of-venice", "Banner of Saint Mark", 1],
+        [1545, 1731, "flag-of-the-duchy-of-parma", "Duchy of Parma and Piacenza", 0],
+        [1569, 1737, "flag-of-the-grand-duchy-of-tuscany-medici-period", "Grand Duchy of Tuscany (Medici)", 0],
+        [1861, 1946, "flag-of-italy-18611946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [1861, 1946, "flag-of-italy-1861-1946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [
+          1861,
+          1946,
+          "flag-of-italy-1861-1946-crowned",
+          "Kingdom of Italy state flag, tricolour with crowned Savoy shield",
+          1
+        ],
+        [1925, 1946, "flag-of-italy-18611946", "Kingdom of Italy state flag with crowned Savoy arms", 1],
+        [2000, 9999, "flag-of-italy", "Italian Tricolour", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

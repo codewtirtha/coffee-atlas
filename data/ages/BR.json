@@ -1,0 +1,651 @@
+{
+  "ages": {
+    "1700": {
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "long",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#7a4a2e", "l": "basket"},
+      "b": {"k": "sloop"},
+      "say": {
+        "m": [
+          "",
+          "Large felt chapéu, coarse cotton shirt and straight trousers; long hair tied back, bare feet.",
+          "B",
+          [75, 76]
+        ],
+        "h": [
+          "Casa de taipa",
+          "A small, single-storey dwelling with thick rammed-earth walls, few openings, and a broad two- or four-slope roof; plain wood doors and shutters.",
+          "B",
+          [73, 74]
+        ],
+        "l": ["Muar cargueiro", "Bay-brown mule with panniers slung on both sides, loaded with merchandise.", "B", [77, 78]],
+        "b": ["", "Navio à vela from Santos, with a wooden hull and canvas sails.", "B", [77, 78]]
+      }
+    },
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "h": [
+          "Casa de colono",
+          "Small, single-storey brick dwelling under a terracotta-tiled roof; two family halves, each with four rooms and a kitchen, about six metres across overall, plain door and windows.",
+          "B",
+          [79, 80]
+        ],
+        "l": [
+          "Mula cargueira",
+          "Sturdy brown mule in a pack saddle bearing coffee sacks, following a bell-decorated lead mule toward the railway.",
+          "B",
+          [81, 52]
+        ],
+        "b": ["", "Sailing vessels and steam packets at Santos.", "B", [81, 52]]
+      }
+    },
+    "1960": {
+      "w": {"g": "dress", "c": "#dccaa4", "n": "M", "s": "s", "f": "sandal"},
+      "m": {"g": "tee", "c": "#bccbca", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["orn"],
+        "z": "l"
+      },
+      "s": {"n": 8, "p": "block", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "l": {"k": "artic", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Chemisier",
+          "Straight shirt-dress with collar and button placket, belted or loose, in cotton or print; alternatively a long skirt and blouse; alpargatas.",
+          "B",
+          [84, 85]
+        ],
+        "m": [
+          "Calça rancheira",
+          "Blue denim jeans with a colored T-shirt, worn without a daily suit, tie or hat, and canvas sneakers.",
+          "B",
+          [86]
+        ],
+        "h": [
+          "Casa de madeira",
+          "Modest popular Paraná home of timber, sometimes brick masonry, with decorative wooden lambrequins along the eaves.",
+          "B",
+          [83]
+        ],
+        "s": [
+          "Bar Americano",
+          "Ground-floor bar in the thirteen-storey concrete Palácio do Café, a prominent commercial building in central Paranaguá.",
+          "B",
+          [82]
+        ],
+        "l": ["Mercedes-Benz L-1111", "Medium rigid lorry, four or six wheels, hauling agricultural produce.", "B", [87, 88]],
+        "b": ["", "Navio cargueiro costeiro.", "B", [87, 88]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#50719a",
+        "f": "boot",
+        "x": [["jacket", "#f6f0e1"], ["cardigan", "#eae0c8"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfa79a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "d": "#7d9b72",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "t": ["sock", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Jeans reta, lisa camiseta de algodão or long-sleeved blouse, with a light cardigan or blazer; white sneakers or ankle boots and understated accessories; hair uncovered, without a head covering.",
+          "B",
+          [92, 93]
+        ],
+        "m": [
+          "",
+          "Jeans reta azul, plain cotton T-shirt or short-sleeved shirt, with a light jacket for cooler hours; casual sneakers. Hair uncovered, without a hat; beard and moustache kept natural or shaved.",
+          "B",
+          [93, 94]
+        ],
+        "h": [
+          "Casa",
+          "A modest detached house, with rendered masonry walls, a plain pitched tile roof, rectangular windows and a street door; pale walls and a dark red roof.",
+          "B",
+          [90, 91]
+        ],
+        "s": [
+          "Culto Café",
+          "A compact, street-level shop with a pink plaster front, gridded windows and green folding doors opening to the pavement; a leafy tree stands at the kerb.",
+          "A",
+          [89]
+        ],
+        "l": [
+          "Caminhão de carga",
+          "A road freight lorry with cab, large cargo body and rubber wheels, typically used for moving goods.",
+          "B",
+          [95, 96]
+        ],
+        "b": ["", "Navio cargueiro costeiro, for cabotage.", "B", [95, 96]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "sack"}, {"g": "plant", "r": "clerk"}],
+      "th": ["crate", "seedling"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["water", "birds", "voices", "steps"],
+      "nm": "Porto da Praia do Forte (Piri anchorage), Belém",
+      "at": [-1.454, -48.505],
+      "say": {
+        "p": [
+          "Porto da Praia do Forte (Piri anchorage), Belém",
+          "Open natural bank, without a warehouse or formal quay; facing land, the small timber-palisade Forte do Presépio stands left, low thatched houses right; shallow water, sandy shore and muddy flats at the Piri mouth.",
+          "B",
+          [32, 33]
+        ],
+        "x": [0, "1727; Belém, Pará; seedlings and seeds from French Guiana.", [34, 35]]
+      }
+    },
+    "1": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "trader"}, {"g": "lift", "r": "clerk"}, {"g": "point"}],
+      "no": ["crane"],
+      "th": ["sack"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["ship", "chairs", "water", "gulls"],
+      "nm": "Porto de Belém (Piri anchorage), Belém",
+      "at": [-1.454, -48.505],
+      "say": {
+        "p": [
+          "Porto de Belém (Piri anchorage), Belém",
+          "Natural sandy-muddy shore, no built terminal; facing land, the low Forte do Presépio sits left, scattered one-storey timber-and-earth houses with thatch right; shallow tidal water and bare wet ground.",
+          "B",
+          [36, 32]
+        ],
+        "t": [
+          "Santa Maria",
+          "A wooden ocean-going barca, long hull with raised bow and stern, mast, rigging and furled canvas, larger than the men. The seven pounds of beans fit a small plain coarse-cloth sack tied with cord, hand-carried aboard.",
+          "C",
+          [37, 34]
+        ],
+        "x": [0, "1732; seven pounds; Santa Maria; first cargo for Lisbon.", [37, 38]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "f": 1,
+        "w": "mud",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "pot", "r": "carrier"}, {"g": "plant", "w": 0, "r": "friar"}],
+      "no": ["crane"],
+      "th": ["pot"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["gulls", "voices", "steps", "hoe"],
+      "nm": "Horta dos Barbadinhos, Rio de Janeiro",
+      "at": [-22.911, -43.178],
+      "say": {
+        "p": [
+          "Horta dos Barbadinhos, Rio de Janeiro",
+          "Walled garden behind a broad, two-storey whitewashed convent front; red clay-tile roof, plain timber doorway, small barred windows, kitchen plots to either side, packed earth underfoot.",
+          "C",
+          [39, 40]
+        ],
+        "x": [1, "1760–1762; seedlings reported from Maranhão, exact year varies.", [39, 41]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "gardener"}, {"g": "hoe", "h": "hoe"}],
+      "no": ["rows"],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "hoe"],
+      "nm": "Quintal da residência do Sargento-Mor Raimundo Álvares dos Santos Prado, Jundiaí",
+      "at": [-23.186, -46.898],
+      "say": {
+        "p": [
+          "Quintal da residência do Sargento-Mor Raimundo Álvares dos Santos Prado, Jundiaí",
+          "Broad low taipa-and-earth house, brown earthen walls, tiled roof, timber door and shuttered windows; enclosed bare-earth yard with one coffee plant, small garden beds beyond.",
+          "B",
+          [39, 42]
+        ],
+        "t": [
+          "Coffea arabica",
+          "One knee-high young shrub with paired oval leaves, isolated in the yard, no row spacing; short wooden-handled iron hoe.",
+          "C",
+          [39]
+        ],
+        "x": [0, "1797: one first tree in Jundiaí; Campinas then belonged to Jundiaí.", [39]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["ver", "bal"],
+        "z": "l"
+      },
+      "who": [{"g": "walk", "r": "boatman"}, {"g": "point", "h": "pot"}],
+      "pw": {"g": "dress", "c": "#efe4c9", "n": "L", "r": "bun", "f": "sandal", "x": [["shawl", "#efe4c9"]]},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "breeches", "d": "#7c5a44", "x": [["vest", "#8a6a4a"]]},
+      "th": ["tent", "crate", "flag", "filter"],
+      "l_b": {"k": "galleon"},
+      "sky": "day",
+      "snd": ["water", "chairs", "clap", "bell"],
+      "nm": "Cais do Largo do Paço, Rio de Janeiro",
+      "at": [-22.904, -43.174],
+      "say": {
+        "p": [
+          "Cais do Largo do Paço, Rio de Janeiro",
+          "A broad stone quay faces the bay; the pale Paço Real stands left, two storeys with a higher central bay-front block, tiled roof, arched portal and balcony windows; Carmo convent rises behind, Teles houses at right, stone paving underfoot.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "One boatman rows; the prince and royal party step ashore; clergy receive them, soldiers line the quay, townspeople watch. Court men wear braided uniform coats, waistcoats, breeches, stockings, buckled shoes, tied hair.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "Príncipe Real",
+          "Portuguese three-masted ship of the line, high dark hull, square rig and guns, anchored offshore; the prince transfers in a red-and-gold bergantim beneath a canopy. Court trunks and chests ride in the ships’ holds.",
+          "B",
+          [47, 48]
+        ],
+        "x": [
+          1,
+          "Fleet reached Rio 7 March; landing was 8 March 1808. Coffee first arrived in Brazil at Pará in 1727, not with the court.",
+          [49, 45]
+        ]
+      }
+    },
+    "6": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["col", "yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "q": 1,
+      "who": [{"g": "plant", "w": 0, "r": "porter"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "baggy",
+        "d": "#6f6558",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "f": "bare",
+        "x": [["jacket", "#6f6558"], ["vest", "#433f49"], ["bag", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["sack", "crane"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "train", "c": "#3a3634"},
+      "sky": "dawn",
+      "snd": ["wheels", "machine", "sack", "ship"],
+      "nm": "Estação Marítima da Gamboa, Rio de Janeiro",
+      "at": [-22.896, -43.198],
+      "say": {
+        "p": [
+          "Estação Marítima da Gamboa, Rio de Janeiro",
+          "Paired two-storey warehouse blocks, each about 156 by 24 metres and 9.7 metres high; unplastered brick over stone plinths, cast-iron columns, timber doors, high windows, broad pitched roofs; rail yard and cobbles inland, covered 300-metre pier, cranes and bay seaward.",
+          "B",
+          [50, 51]
+        ],
+        "w": [
+          "",
+          "Foreground group: three porters carry sacks, one enslaved Black man among them; a clerk probes a bag, a trader checks a ledger. Porters wear plain cotton shirts, loose trousers, short jackets, brimmed hats, often bare feet.",
+          "B",
+          [52, 53]
+        ],
+        "t": [
+          "Estação Marítima da Gamboa",
+          "Dom Pedro II steam freight train, black iron locomotive and wood-sided wagons on 1.60-metre gauge; stitched coarse-fibre coffee sacks, about 60 kilograms and torso-sized, pass by shoulders and handcart toward pier cranes, then a black-hulled, funnelled steam cargo ship.",
+          "B",
+          [51, 52]
+        ],
+        "x": [1, "In 1880 Rio led Santos in coffee exports and was Brazil’s capital, not São Paulo.", [54, 55]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 4,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["dom", "tab", "twr", "ver"],
+        "z": "l",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "point", "h": "pot", "w": 0, "r": "broker"},
+        {"g": "serve", "h": "sack", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#433f49", "h": "straw", "e": "#dcbd7c", "m": 1},
+      "sex": "m",
+      "th": ["sack", "scale", "chairs"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "train", "c": "#3a3634", "d": 1},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["sack", "pen", "voices", "machine"],
+      "nm": "Palácio da Bolsa Oficial do Café, Santos",
+      "at": [-23.933, -46.33],
+      "say": {
+        "p": [
+          "Palácio da Bolsa Oficial do Café, Santos",
+          "Broad four-storey masonry frontage, red-granite base, ceramic walls, arched windows, tiled roof and copper cupolas; timber entrance portal at one end, clock tower still under construction at the other; Rua XV de Novembro/Frei Gaspar corner and sidewalk.",
+          "B",
+          [56, 57]
+        ],
+        "w": [
+          "",
+          "Male brokers bargain seated, the president and secretaries oversee, buyers and sellers stand nearby, and a porter brings a sample sack.",
+          "B",
+          [57, 58]
+        ],
+        "t": [
+          "Saca de café",
+          "Tan coarse jute, stitched seams, tied mouth, about 60 kg, roughly torso-high. A low iron platform scale weighs it; a wooden quotation board and chairs serve the floor.",
+          "B",
+          [59, 60]
+        ],
+        "x": [0, "Palace opened 7 September 1922; Exchange began in 1917.", [61, 57]]
+      }
+    },
+    "8": {
+      "out": "quay",
+      "b": {
+        "n": 4,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["dom", "twr", "ver"],
+        "z": "l",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [{"g": "point", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {"g": "tunic", "c": "#cbbfd0", "l": "trouser", "d": "#433f49", "h": "cap", "e": "#4a3b2f"},
+      "sex": "m",
+      "th": ["sack", "scale"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "train", "c": "#3a3634", "d": 1},
+      "sky": "day",
+      "wx": ["haze", "wind", "wet"],
+      "snd": ["sack", "wheels", "machine", "voices"],
+      "nm": "Palácio da Bolsa Oficial do Café, Santos",
+      "at": [-23.933, -46.33],
+      "say": {
+        "p": [
+          "Palácio da Bolsa Oficial do Café, Santos",
+          "Broad four-storey masonry frontage, red-granite base, ceramic walls, arched windows, tiled roof and copper cupolas; timber portal at the corner, completed 40-metre clock tower opposite; built-up Rua XV de Novembro/Frei Gaspar street.",
+          "B",
+          [56, 57]
+        ],
+        "w": [
+          "",
+          "Traders wear light linen suits, white shirts, ties, short hair, leather shoes; porters wear dusty cotton shirts, dark trousers, cloth caps and work shoes.",
+          "B",
+          [57, 62]
+        ],
+        "t": [
+          "Saca de café",
+          "Tan jute, stitched and tied, about 60 kg, torso-high; sacks stack near warehouse roof timbers. A platform scale, wood-sided rail wagon, trucks and electric belt conveyors feed cargo ships.",
+          "B",
+          [63, 59]
+        ],
+        "x": [1, "1930 marks economic crisis, not Bolsa closure; it stopped in 1937. Stock burning began in 1931.", [57, 64]]
+      }
+    },
+    "9": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "l",
+        "x": ["col"]
+      },
+      "who": [{"g": "lift", "h": "branch"}, {"g": "serve", "h": "branch"}],
+      "th": ["certificate", "branch", "microscope"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "pen", "cups"],
+      "nm": "Instituto Agronômico de Campinas, Campinas",
+      "at": [-22.895, -47.055],
+      "say": {
+        "p": [
+          "Instituto Agronômico de Campinas, Campinas",
+          "Edifício D. Pedro II, a broad two-storey masonry block with a pale-yellow, symmetrical façade, central columns and doorway, tall windows and tiled roof; trees and lawn frame it on level ground.",
+          "B",
+          [65, 66]
+        ],
+        "x": [0, "Broad studies began in 1932; the general improvement plan is dated 1933.", [39, 67]]
+      }
+    },
+    "10": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "tiny",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "blade", "w": 0, "r": "worker"}, {"g": "point", "h": "branch", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#8a5a38",
+        "x": [["jacket", "#8a5a38"]]
+      },
+      "sex": "m",
+      "no": ["rows"],
+      "th": ["branch", "cezve"],
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["wind", "steam", "sack", "leaves"],
+      "nm": "Londrina, Paraná",
+      "at": [-23.31, -51.17],
+      "say": {
+        "p": [
+          "Londrina, Paraná",
+          "Along a coffee-colony lane, a low single-storey timber dwelling has a clay-tile pitched roof, plank door, two front windows and small veranda; a well stands left, coffee rows right, with a wet-earth yard.",
+          "B",
+          [68, 69]
+        ],
+        "w": [
+          "",
+          "One male farm worker chops a frost-killed coffee trunk with an axe. Worn cotton shirt, patched dark trousers, rough jacket, brimmed hat and leather work shoes; both hands grip the wooden haft.",
+          "B",
+          [68, 70]
+        ],
+        "t": [
+          "Coffee shrubs",
+          "Waist-high woody stems, tiered branches, curled black leaves and scorched shoots; white ice on the soil at dawn. A long-handled iron axe stands beside a person.",
+          "B",
+          [68]
+        ],
+        "x": [0, "Geada negra, northern Paraná, 18 July 1975.", [68, 71]]
+      }
+    }
+  },
+  "f": [
+    [1727, 1816, "flag-of-the-princes-of-brazil", "Flag of the Principality of Brazil", 0],
+    [
+      1816,
+      1820,
+      "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+      "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+      0
+    ],
+    [1853, 1889, "flag-of-brazil-1853-1889", "Flag of the Empire of Brazil", 0],
+    [1889, 1960, "flag-of-brazil-18891960", "Bandeira do Brasil", 0],
+    [1968, 1992, "flag-of-brazil-1968-1992", "National Flag of Brazil (23 stars)", 0],
+    [2000, 2026, "flag-of-brazil", "Bandeira Nacional do Brasil", 0]
+  ]
+}

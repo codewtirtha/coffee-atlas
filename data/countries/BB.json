@@ -1,0 +1,505 @@
+{
+  "iso": "BB",
+  "name": "Barbados",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "no",
+  "culture": "Barbados was an early British sugar colony where settlers also tried coffee, but cultivation stopped long ago. Tea and rum remain stronger traditions, while imported beans now support breakfast coffee, café espresso, iced drinks and a small specialty-roasting scene.",
+  "cultureSrc": "https://bunaa.de/en/barbados-2/",
+  "growing": "FAO-derived data show Barbados produced 0.00 tons of coffee in each year from 2017 through 2022; it has no commercial growing regions and imports coffee.",
+  "growingSrc": "https://www.ccrjournal.com/index.php/ccrj/article/download/593/507",
+  "capital": "Bridgetown",
+  "lang": "en-GB",
+  "top": 320,
+  "intro": {"year": "1720", "sort": 1720, "frm": "suriname"},
+  "recipes": [
+    {
+      "id": "recipe:bb-a5c3e833",
+      "n": "Bajan Iced Coffee",
+      "ing": "2 oz Bajan Artisanal coffee liqueur, 3 oz cold brew, 1 oz milk, 0.5 oz simple syrup.",
+      "how": "Fill glass with ice, add all, stir well, serve immediately.",
+      "src": "https://www.bajanartisanal.com/copy-of-coconut-cocktails"
+    },
+    {
+      "id": "recipe:bb-d9003318",
+      "n": "Bajan-style rum latte",
+      "ing": "1.5 oz aged Bajan rum, 2 tsp demerara sugar, 6 oz hot brewed coffee or 2 espresso shots, 4 oz milk, 1/4 tsp vanilla, pinch cinnamon, fresh nutmeg",
+      "how": "Stir rum and sugar in a heat-proof mug, brew coffee over it, warm and froth spiced milk, pour over coffee and grate nutmeg.",
+      "src": "https://eathealthy365.com/the-reason-there-is-no-starbucks-in-barbados/"
+    },
+    {
+      "id": "recipe:bb-65933575",
+      "n": "Barbados Coffee cocktail",
+      "ing": "180 ml hot coffee, 30 ml coconut spiced rum cream, 30 ml banana rum, whipped cream",
+      "how": "Combine hot coffee with rum creams, top with whipped cream and serve as a Barbados coffee cocktail.",
+      "src": "https://bunaa.de/en/barbados-2/"
+    },
+    {
+      "id": "recipe:bb-7c19b19d",
+      "n": "French Press Coffee with Milk Carafe",
+      "ing": "Coarse ground coffee, hot water, milk in a carafe.",
+      "how": "Brew by French press, serve with milk carafe for drinking at the table.",
+      "src": "https://savoreverything.com/atlas/the-round-house"
+    },
+    {
+      "id": "recipe:bb-add57626",
+      "n": "Rum Barrel-Aged Cold Brew",
+      "ing": "Predominantly Ethiopian beans aged in Barbados bourbon rum barrels.",
+      "how": "Roast the barrel-aged beans, then serve as cold brew or filter for rum, raisin-cake and citrus notes.",
+      "src": "https://www.wyndhams.bb/coffee/barbados-rum-barrel-aged-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Hammie V60 pour-over",
+      "use": "Hand-thrown Barbados clay pour-over for single-origin coffee.",
+      "src": "https://www.wyndhams.bb/equipment/hammie-v60",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "French press",
+      "use": "Common home brewer: grounds, hot water, steep, press plunger.",
+      "src": "http://survivingbarbados.blogspot.com/2011/02/coffee-pots.html",
+      "m": "press"
+    },
+    {
+      "n": "Milk frother",
+      "use": "Froths milk for lattes and cappuccinos.",
+      "src": "https://oneofakindmarket.com/product/money-savers-coffee-tea-setup/",
+      "m": "whisk",
+      "l": "frother"
+    },
+    {
+      "n": "Moka pot",
+      "use": "Stovetop espresso-style brewing sold by West India Coffee Co.",
+      "src": "https://askdealia.gov.bb/discover/retailer/019e7b7b-99ca-70dd-8ad9-64bc4015e25a",
+      "m": "moka"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bb-fusiliers_cafe-gun_hill",
+      "n": "Fusiliers Café",
+      "city": "Gun Hill",
+      "kind": "Historic signal-station café",
+      "t": "heritage",
+      "why": "Café atop a restored 19th-century signal station with 360° island views.",
+      "order": "Coffee, tea or rum punch with the view",
+      "addr": "Fusilier Road, Newbury, Saint George",
+      "x": -0.503,
+      "y": -1.652,
+      "lat": 13.14321,
+      "lon": -59.5576,
+      "prec": "address",
+      "hours": "Sun-Wed 9am-5pm; Thu-Sat 9am-11:30pm",
+      "web": "https://www.visitbarbados.org/gun-hill-signal-station-fusiliers-cafe",
+      "reach": "Pathway leads up the hillside garden to the signal station.",
+      "said": "A couple found a friendly historic bar with cool drinks after touring the station.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g147263-d8805802-Reviews-Fusiliers_Bar_Cafe-Bridgetown_Saint_Michael_Parish_Barbados.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.143214%2C-59.557602",
+      "src": "https://www.visitbarbados.org/gun-hill-signal-station-fusiliers-cafe"
+    },
+    {
+      "id": "venue:bb-terrace_cafe_at_st_nicholas_abbey-saint_peter",
+      "n": "Terrace Café at St Nicholas Abbey",
+      "city": "Saint Peter",
+      "kind": "Plantation great-house café",
+      "t": "farm",
+      "why": "1658 Jacobean plantation terrace overlooking tropical gullies.",
+      "order": "Cappuccino and molasses cookies on English china",
+      "addr": "Cherry Tree Hill, Saint Peter, BB26007",
+      "x": -1.307,
+      "y": 2.292,
+      "lat": 13.2737,
+      "lon": -59.58497,
+      "prec": "address",
+      "hours": "Café during Abbey opening hours; no reservations",
+      "web": "http://www.stnicholasabbey.com/Visit/Terrace-Cafe/",
+      "reach": "Access via paid Great House tour during high season.",
+      "rail": "Cherry Tree Hill (0 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.273701%2C-59.584974",
+      "src": "https://www.ultimatebarbadosislandguide.com/cafes-coffee-with-a-view-and-a-past-the-cafes-of-barbados-the-back-story.html"
+    },
+    {
+      "id": "venue:bb-wyndhams_bajan_coffee_roasters_brew_bar-speightstown",
+      "n": "Wyndhams Bajan Coffee Roasters Brew Bar",
+      "city": "Speightstown",
+      "kind": "Market brew bar",
+      "t": "roastery",
+      "why": "Specialty coffee inside a west-coast market, far from Bridgetown.",
+      "order": "Locally roasted espresso or single-origin brew",
+      "addr": "Haymans Market, Speightstown, BB26024",
+      "x": -2.598,
+      "y": 1.342,
+      "lat": 13.24227,
+      "lon": -59.62882,
+      "prec": "address",
+      "hours": "Tue-Fri 8am-4:30pm; weekends 9am-5pm; closed Monday",
+      "web": "http://www.wyndhams.bb/",
+      "reach": "Reviewer drove 30+ minutes from Bridgetown.",
+      "said": "Visitor called it a hidden gem whose carefully brewed espresso rivals US/EU specialty shops.",
+      "saidSrc": "https://www.tripadvisor.com/ShowUserReviews-g666623-d33346171-r1057745798-Wyndhams_Bajan_Coffee_Roasters-Speightstown_Saint_Peter_Parish_Barbados.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.24227%2C-59.628824",
+      "src": "https://www.wyndhams.bb/contact-us"
+    },
+    {
+      "id": "venue:bb-italia_coffee_barbados_quayside_centre-rockley",
+      "n": "Italia Coffee Barbados - Quayside Centre",
+      "city": "Rockley",
+      "kind": "Boardwalk coffee shop",
+      "t": "cafe",
+      "why": "Long-running local coffee chain in a shaded Rockley boardwalk setting.",
+      "order": "Iced latte, chai frappe or peppermint stick",
+      "addr": "Quayside Centre, Rockley, BB15156",
+      "x": -1.434,
+      "y": -3.71,
+      "lat": 13.07512,
+      "lon": -59.58922,
+      "prec": "address",
+      "hours": "Daily 7am-10pm",
+      "web": "http://www.iloveitaliacoffee.com/",
+      "reach": "Reviewer walked the Rockley boardwalk toward Hastings.",
+      "bus": "Alexandra (520 m)",
+      "said": "A regular called it a well-run street-side bar for morning lattes before a boardwalk walk.",
+      "saidSrc": "https://wanderlog.com/place/details/2903871/italia-coffee-barbados-quayside-centre",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.075117%2C-59.58922",
+      "src": "https://wanderlog.com/place/details/2903871/italia-coffee-barbados-quayside-centre"
+    },
+    {
+      "id": "venue:bb-relish_epicurea-holetown",
+      "n": "Relish Epicurea",
+      "city": "Holetown",
+      "kind": "Shopping-centre deli café",
+      "t": "cafe",
+      "why": "West-coast gourmet deli with a fresh grind-and-brew coffee station.",
+      "order": "Fresh grind-and-brew coffee with a light lunch",
+      "addr": "Limegrove Lifestyle Centre, Holetown, Saint James",
+      "x": -2.809,
+      "y": -0.343,
+      "lat": 13.18651,
+      "lon": -59.63597,
+      "prec": "address",
+      "hours": "Mon-Sat 9am-4pm; Sun 9am-3pm",
+      "bus": "Cecily (60 m)",
+      "said": "A visitor called it the best coffee in Barbados and stayed for early lunch.",
+      "saidSrc": "https://www.tripadvisor.com.au/Restaurant_Review-g946443-d2201233-Reviews-Relish_Epicurea-Holetown_Saint_James_Parish_Barbados.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.186505%2C-59.635974",
+      "src": "https://www.visitbarbados.org/relish-epicurea"
+    },
+    {
+      "id": "venue:bb-cafe_at_flower_forest-saint_joseph",
+      "n": "Café at Flower Forest",
+      "city": "Saint Joseph",
+      "kind": "Botanical-garden café",
+      "t": "cafe",
+      "why": "Terrace café above 53 acres of blooming botanical gardens.",
+      "order": "Coffee, bayleaf or lemongrass tea, fish cakes",
+      "addr": "Richmond Plantation, Richmond Road, Melvin Hill, Saint Joseph",
+      "x": -0.144,
+      "y": 0.181,
+      "lat": 13.20384,
+      "lon": -59.54543,
+      "prec": "city",
+      "hours": "Daily 8am-4pm; closed Christmas Day and Good Friday",
+      "web": "https://www.flowerforestbarbados.com/",
+      "reach": "Drive through countryside or join a tour group.",
+      "said": "A March 2026 visitor called the garden a hidden gem and praised the café lunch.",
+      "saidSrc": "https://www.tripadvisor.com/Attraction_Review-g1310451-d147871-Reviews-Flower_Forest-Saint_Thomas_Parish_Barbados.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20at%20Flower%20Forest%2C%20Richmond%20Plantation%2C%20Richmond%20Road%2C%20Melvin%20Hill%2C%20Saint%20Joseph%2C%20Barbados",
+      "src": "https://www.flowerforestbarbados.com/opening-hours/"
+    },
+    {
+      "id": "venue:bb-george_washington_coffee_house-bridgetown",
+      "n": "George Washington Coffee House",
+      "city": "Bridgetown",
+      "kind": "Historic garden café",
+      "t": "heritage",
+      "why": "Garden café opposite the historic George Washington House and garrison.",
+      "order": "Coffee with breakfast, arepas or cachapas",
+      "addr": "Bush Hill, Garrison, Bridgetown, Saint Michael",
+      "x": -1.944,
+      "y": -3.513,
+      "lat": 13.08163,
+      "lon": -59.60656,
+      "prec": "venue",
+      "hours": "Daily 6:59am-4pm",
+      "web": "https://instagram.com/georgewashingtoncafebarbados",
+      "bus": "Bay Street E&Y (120 m)",
+      "said": "Visitors praised Caribbean-fusion breakfast, attentive service and outdoor garden setting near Washington's house.",
+      "saidSrc": "https://wanderlog.com/place/details/7429081/george-washington-coffee-house",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.081627%2C-59.606564",
+      "src": "https://wanderlog.com/place/details/7429081/george-washington-coffee-house"
+    },
+    {
+      "id": "venue:bb-the_coffee_brewtique_co-bridgetown",
+      "n": "The Coffee Brewtique Co.",
+      "city": "Bridgetown",
+      "kind": "Glass-walled café",
+      "t": "cafe",
+      "why": "Photographed glass-walled shop near Bridgetown's port with a Caribbean roast list.",
+      "order": "Iced coffee or matcha drink",
+      "addr": "Princess Alice Highway, Pelican Village, Saint Michael",
+      "x": -2.353,
+      "y": -3.037,
+      "lat": 13.09736,
+      "lon": -59.62047,
+      "prec": "street",
+      "web": "https://thecoffeebrewtique.com/",
+      "reach": "Short walk from the cruise port through Pelican Village.",
+      "bus": "Aretha (10 m)",
+      "said": "A visitor found it chill, clean and air-conditioned, with cash-only payment.",
+      "saidSrc": "https://novovibe.com/en/barbados/bridgetown/breakfast-and-brunch/coffee-brewtique",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Coffee%20Brewtique%20Co.%2C%20Princess%20Alice%20Highway%2C%20Pelican%20Village%2C%20Saint%20Michael%2C%20Barbados",
+      "src": "https://novovibe.com/en/barbados/bridgetown/breakfast-and-brunch/coffee-brewtique"
+    },
+    {
+      "id": "venue:bb-wildlight_cafe_lounge-bathsheba",
+      "n": "Wildlight Café & Lounge",
+      "city": "Bathsheba",
+      "kind": "Botanic-garden café",
+      "t": "cafe",
+      "why": "Organic café inside a National Trust botanic garden of 600+ species.",
+      "order": "Plant-based Bajan lunch or garden drink",
+      "addr": "Andromeda Botanic Gardens, Highway 3, Bathsheba area",
+      "x": 0.524,
+      "y": 0.455,
+      "lat": 13.21294,
+      "lon": -59.52273,
+      "prec": "city",
+      "hours": "Food Wed-Sun 10:30am-3:30pm; drinks daily",
+      "web": "https://andromedabarbados.com/wildlight-lounge/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Wildlight%20Caf%C3%A9%20%26%20Lounge%2C%20Andromeda%20Botanic%20Gardens%2C%20Highway%203%2C%20Bathsheba%20area%2C%20Barbados",
+      "src": "https://andromedabarbados.com/wildlight-lounge/"
+    },
+    {
+      "id": "venue:bb-wyndhams_bajan_coffee_roasters-bridgetown",
+      "n": "Wyndhams - Bajan Coffee Roasters",
+      "city": "Bridgetown",
+      "kind": "Specialty roastery",
+      "t": "roastery",
+      "why": "Island's award-winning specialty roaster and training hub.",
+      "order": "Roastery tour and tasting",
+      "addr": "The Roastery, RF Humphrey Complex, Dayrell's Road, Christ Church, BB14030",
+      "x": -2.293,
+      "y": -3.025,
+      "lat": 13.09778,
+      "lon": -59.61842,
+      "prec": "city",
+      "hours": "Mon-Fri 9am-5pm; Sat-Sun closed",
+      "web": "http://www.wyndhams.bb/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Wyndhams%20-%20Bajan%20Coffee%20Roasters%2C%20The%20Roastery%2C%20RF%20Humphrey%20Complex%2C%20Dayrell%27s%20Road%2C%20Christ%20Church%2C%20BB14030%2C%20Barbados",
+      "src": "https://www.wyndhams.bb/contact-us"
+    }
+  ],
+  "towns": [
+    ["Bridgetown", -2.346, -2.736, 98511],
+    ["Speightstown", -3.043, 1.598, 3634],
+    ["Bathsheba", 0.429, 0.407, 1765],
+    ["Holetown", -2.871, -0.336, 1350],
+    ["Christ Church", 0.212, -3.965, 0],
+    ["Gun Hill", -0.503, -1.652, 0],
+    ["Rockley", -1.434, -3.71, 0],
+    ["Saint Joseph", 0.451, 0.498, 0],
+    ["Saint Peter", -3.221, 1.576, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 286.0],
+      ["2015", 354.0],
+      ["2016", 284.0],
+      ["2017", 314.0],
+      ["2018", 441.0],
+      ["2019", 334.0],
+      ["2020", 273.0],
+      ["2021", 315.0],
+      ["2022", 381.0],
+      ["2023", 354.0]
+    ],
+    "per_capita_consumption": [["2019", 1.15], ["2020", 0.94], ["2021", 1.06], ["2022", 1.32]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Brewed coffee at breakfast",
+      "d": "Brewed coffee dominates breakfast and hotel service; espresso menus are stronger in resort and tourist cafés.",
+      "src": "https://www.javawithoutborders.com/barbados-coffee/"
+    },
+    {
+      "n": "Check service charge before tipping",
+      "d": "A 10% service charge is often added; otherwise 10–15% tip is customary.",
+      "src": "https://barbadosrevealed.com/moving-to-barbados/cost-of-living/eating-out-in-barbados-restaurant-and-rum-shop-prices-for-residents"
+    },
+    {
+      "n": "Coffee comes with food",
+      "d": "Cafés commonly pair coffee with pastries, sandwiches and breakfast plates rather than selling espresso alone.",
+      "src": "https://www.javawithoutborders.com/barbados-coffee/"
+    },
+    {
+      "n": "Cold coffee in warm climate",
+      "d": "Iced lattes, blended coffees and frappés are standard year-round, not seasonal.",
+      "src": "https://www.javawithoutborders.com/barbados-coffee/"
+    },
+    {
+      "n": "Friendly, unhurried pace",
+      "d": "Greet staff warmly; service can run on island time, so allow extra 20–30 minutes.",
+      "src": "https://barbadosrevealed.com/moving-to-barbados/cost-of-living/eating-out-in-barbados-restaurant-and-rum-shop-prices-for-residents"
+    }
+  ],
+  "words": [
+    {
+      "n": "Rum shop",
+      "d": "A neighbourhood bar and general store; a social institution.",
+      "use": "Find casual local drinks and snacks; carry small BBD cash.",
+      "src": "https://barbadosrevealed.com/moving-to-barbados/cost-of-living/eating-out-in-barbados-restaurant-and-rum-shop-prices-for-residents"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Barbados Food & Rum Festival",
+      "d": "Four-day culinary festival with chef competitions, beach breakfast and rum route; coffee appears across café and chef events.",
+      "when": "November",
+      "m": 11,
+      "city": "Bridgetown / Oistins",
+      "x": -2.346,
+      "y": -2.736,
+      "src": "https://www.adventurebarbados.com/barbados-festivals-events"
+    },
+    {
+      "n": "NIFCA Culinary Arts Exhibition & Food Fair",
+      "d": "Culinary arts exhibition and food fair organised by the National Cultural Foundation.",
+      "when": "November",
+      "m": 11,
+      "city": "Bridgetown",
+      "x": -2.346,
+      "y": -2.736,
+      "src": "https://events.barbados.org/event/nifca-culinary-arts-exhibition-food-fair/"
+    },
+    {
+      "n": "Taste of Barbados",
+      "d": "BHTA culinary and mixology competition at the Lloyd Erskine Sandiford Centre.",
+      "when": "June",
+      "m": 6,
+      "city": "Bridgetown",
+      "x": -2.346,
+      "y": -2.736,
+      "src": "https://newsonthegonow.com/close-to-100-chefs-and-mixologists-compete-in-the-bhta-taste-of-barbados-2026/"
+    },
+    {
+      "n": "Wyndhams Roastery Tour and Tasting",
+      "d": "90-minute guided roastery tour and tasting for up to six people, US$50 per person.",
+      "when": "August",
+      "m": 8,
+      "city": "Christ Church",
+      "x": 0.212,
+      "y": -3.965,
+      "src": "https://www.wyndhams.bb/events-calendar"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Cozy Cafè",
+      "p": "BBD $8.00",
+      "y": 2026,
+      "city": "Speightstown",
+      "src": "https://savoreverything.com/atlas/cozy-cafe"
+    },
+    {
+      "n": "Coffee/cappuccino at local cafés",
+      "p": "US$3–5 (BBD 6–10)",
+      "y": 2026,
+      "city": "Bridgetown",
+      "src": "https://pack-lightly.com/barbados/budget-saving/"
+    },
+    {
+      "n": "Flat White at The Round House",
+      "p": "BBD $18.00",
+      "y": 2026,
+      "city": "Bathsheba",
+      "src": "https://savoreverything.com/atlas/the-round-house"
+    },
+    {
+      "n": "Starbucks Tall Caffè Latte",
+      "p": "BBD $11.50 (about US$5.75)",
+      "y": 2026,
+      "city": "Barbados",
+      "src": "https://eathealthy365.com/what-to-expect-at-a-starbucks-in-barbados/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Caribbean Roasters (via Massy Stores)",
+      "city": "Brandons, St. Michael",
+      "d": "Store-brand roasted coffee; buy Sunset Blend Dark Roast 227g ground.",
+      "src": "https://www.shopmassystoresbb.com/product/coffee-ground-sunset-blend-dark-roast/"
+    },
+    {
+      "n": "ECAF Products",
+      "city": "Bridgetown",
+      "d": "Family-owned 1955 brand; buy heritage coffee essences and supermarket coffee products.",
+      "src": "https://caribfinder.com/barbados/b/6674/ecaf-products-co-ltd"
+    },
+    {
+      "n": "West India Coffee Company / Italia Coffee Barbados",
+      "city": "Bridgetown",
+      "d": "Long-standing supplier and café chain; buy Breakfast Blend, Drunken Uncle or Italia Espresso Decaf.",
+      "web": "https://www.wicoffee.com/",
+      "src": "https://www.wicoffee.com/"
+    },
+    {
+      "n": "Wyndhams Coffee",
+      "city": "Christ Church",
+      "d": "Award-winning specialty roaster; buy Cane Dog espresso blend, Rum Barrel-Aged Coffee or single origins.",
+      "web": "https://www.wyndhams.bb/",
+      "src": "https://www.wyndhams.bb/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee arrives from Surinam",
+      "y": "1720",
+      "s": 1720,
+      "d": "James Douglas’s 1727 pamphlet records coffee arriving in Barbados from Surinam as early as 1720; trees were even shipped to England.",
+      "src": "https://librarycompany.org/Economics/2014conference/papers/PEAES%20--%202014%20Conf%20--%20McDonald%20ppr.pdf"
+    },
+    {
+      "n": "West India Coffee Company established",
+      "y": "1998",
+      "s": 1998,
+      "d": "West India Coffee Company founded to supply premium coffee and equipment; later became Italia Coffee Barbados.",
+      "src": "https://www.wicoffee.com/"
+    },
+    {
+      "n": "Wyndhams café opens",
+      "y": "2001",
+      "s": 2001,
+      "d": "Dominic and Mandy Wyndham-Gittens opened a small café, introducing Barbados to real Italian espresso.",
+      "src": "https://www.wyndhams.bb/our-story"
+    },
+    {
+      "n": "Wyndhams Bajan Crafted Coffee begins roasting",
+      "y": "2014",
+      "s": 2014,
+      "d": "After discovering third-wave coffee in Portland, Wyndhams began roasting specialty coffee locally.",
+      "src": "https://bunaa.de/en/barbados-2/"
+    },
+    {
+      "n": "2024 coffee imports",
+      "y": "2024",
+      "s": 2024,
+      "d": "Barbados imported about 218,000 kg of coffee products worth roughly US$1.71 million.",
+      "src": "https://www.javawithoutborders.com/barbados-coffee/"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:bb-7c19b19d"}
+}

@@ -1,0 +1,412 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "tin",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "shutter",
+        "x": ["lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsecart", "c": "#80593c", "l": "sack"},
+      "b": {"k": "row"},
+      "say": {
+        "h": [
+          "Meščanska hiša",
+          "A narrow, two- or three-storey brick town house, pale plastered walls, pitched red-tile roof, three street-facing window bays, and a ground-floor shop or workshop doorway.",
+          "B",
+          [55, 38]
+        ],
+        "s": [
+          "Kavarna",
+          "A modest street-level room in a two-storey brick town house; pale plastered front, dark tiled pitched roof, wooden door and rectangular windows with shutters, a small iron wall lantern, no projecting awning.",
+          "C",
+          [6, 55]
+        ],
+        "l": [
+          "Furmanski voz",
+          "A horse-drawn wooden freight cart with four solid wheels and sacks or bales, brown timber.",
+          "B",
+          [56, 57]
+        ],
+        "b": ["Ljubljanica čoln", "A long, narrow wooden cargo boat, about 18–20 metres long.", "B", [56, 57]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "bun",
+        "x": [["apron", "#b7c6b0"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "felt",
+        "e": "#3b3a40",
+        "b": 2,
+        "x": [["vest", "#433f49"]]
+      },
+      "h": {"n": 3, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "dome",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["cezve", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Delovna obleka",
+          "Plain high-necked bluza with a long flared krilo and apron, cotton or wool; brimmed hat, hair pinned back, plain leather shoes, little jewellery.",
+          "B",
+          [60, 44]
+        ],
+        "m": [
+          "Delovna obleka",
+          "Plain srajca under a dark suknjič and waistcoat, straight wool trousers, felt hat, short hair and a neat moustache or beard; sturdy leather shoes.",
+          "C",
+          [61, 44]
+        ],
+        "h": [
+          "Najemniška hiša",
+          "Three-storey masonry street block with small rental flats above a ground floor, regular street windows and service rooms around an inner courtyard; modest rooms and shared facilities.",
+          "B",
+          [58, 59]
+        ],
+        "s": [
+          "Kavarna",
+          "Three-storey Secession hotel-café, long street façade, complex iron roof, rounded domed corner tower marking the café entrance; tall windows and a ground-floor door.",
+          "B",
+          [41]
+        ],
+        "l": [
+          "Furmanski voz",
+          "Horse-drawn wooden freight wagon with iron-rimmed wheels, carrying sacks and crates.",
+          "B",
+          [62, 57]
+        ],
+        "b": ["", "Ljubljanica river cargo boat: Low wooden barge.", "B", [62, 57]]
+      }
+    },
+    "1960": {
+      "w": {"g": "jumper", "c": "#efe4c9", "l": "trouser", "d": "#8a5a38", "r": "long", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a7560", "r": "crop", "x": [["jacket", "#8a6a4a"]]},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {"n": 8, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "l": {"k": "tarp", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "t": ["cezve", "c", "#b8794a"],
+      "say": {
+        "w": [
+          "Ženska",
+          "Printed cotton blouse with large pockets, cotton pullover, velour bell-bottom trousers, leather belt and sandals; bareheaded, long loose hair, little visible jewellery.",
+          "A",
+          [67]
+        ],
+        "m": [
+          "Moški",
+          "Plain collared shirt, straight or slightly flared trousers and a simple jacket, in cotton or wool; short hair, usually clean-shaven, bareheaded, dark leather shoes.",
+          "B",
+          [68]
+        ],
+        "h": [
+          "Enodružinska hiša",
+          "Detached, near-square two-storey home over a basement, often with attic; pale plastered walls, regular standard windows, simple red-tiled double-pitched roof, about 8–12 m across.",
+          "B",
+          [65, 66]
+        ],
+        "s": [
+          "Nebotičnik kavarna",
+          "Thirteen-storey modernist tower, stone-framed rectangular windows across a light façade; the café occupies the upper floors, with no street-level shopfront.",
+          "B",
+          [64]
+        ],
+        "l": ["Tovornjak", "A six-wheeled covered freight lorry, with a boxy cab and canvas-covered load.", "B", [69, 70]],
+        "b": ["", "Merchant cargo ship calling at Koper.", "B", [69, 70]]
+      }
+    },
+    "2000": {
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop"},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f0e2c2",
+        "r": "flat",
+        "o": "shutter",
+        "d": "#b0493a",
+        "x": ["sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "launch"},
+      "say": {
+        "m": [
+          "Moški",
+          "Short hair, clean-shaven, no hat; light-blue srajca, dark hlače, practical brezrokavnik, simple dark low shoes.",
+          "B",
+          [76, 77]
+        ],
+        "h": [
+          "Hiša",
+          "Detached family home, usually one or two storeys, pale plaster walls, pitched red-tile roof, rectangular glazed windows, small garden.",
+          "B",
+          [74, 75]
+        ],
+        "s": [
+          "Kavarna Črno Zrno",
+          "Tiny ground-floor café opening in an old-town frontage, doorway flanked by red shutters, swinging sign above.",
+          "A",
+          [73]
+        ],
+        "l": ["Tovornjak", "White road-goods lorry with cab, trailer and black rubber tires.", "B", [78, 79]],
+        "b": ["", "Small coastal motor fishing boat, generally under 12 metres.", "B", [78, 79]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "serve", "h": "pot", "w": 0, "r": "server"}, {"g": "point", "h": "cup", "w": 0, "r": "patron"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "r": "long",
+        "x": [["frock", "#5f6672"], ["vest", "#7c5a44"], ["apron", "#b7c6b0"]]
+      },
+      "sex": "m",
+      "th": ["pot", "tray", "chairs", "lamp"],
+      "sky": "day",
+      "wx": ["rain"],
+      "snd": ["voices", "steps", "cups"],
+      "nm": "First Ljubljana coffeehouse, Ljubljana",
+      "at": [46.051, 14.505],
+      "say": {
+        "p": [
+          "First Ljubljana coffeehouse, Ljubljana",
+          "A compact, two-storey Baroque town house, pale lime plaster, red clay-tile pitched roof, central timber door and small windows; close-set houses flank it across uneven stone paving.",
+          "C",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "Male patrons sit and talk; the keeper tends the counter and a server carries coffee. Prosperous early-18th-century townsmen: powdered or wigged hair, tricorne, knee-length coat, waistcoat, breeches, stockings and low buckled shoes.",
+          "B",
+          [38, 37]
+        ],
+        "t": [
+          "Coffee pot",
+          "A tall, narrow, lidded copper or tin vessel with high spout, about forearm-high; small ceramic cups and saucers, wooden tray, plank tables and simple chairs; candle or oil lamps, no printed papers.",
+          "C",
+          [39, 37]
+        ],
+        "x": [1, "1713: first Ljubljana café, not the 1834–37 Kazina building.", [38, 40]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "dome",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l",
+        "sh": 1,
+        "x": ["dom", "twr"]
+      },
+      "who": [
+        {"g": "serve", "w": 0, "r": "waiter"},
+        {"g": "read", "h": "news", "w": 0, "r": "guest"},
+        {"g": "lift", "h": "cup"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "bowler",
+        "e": "#4a3b2f",
+        "x": [["vest", "#8a6a4a"]]
+      },
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "sarong", "d": "#f6f0e1", "n": "L", "x": [["jacket", "#433f49"]]},
+      "th": ["cezve", "tray", "newspaper", "games", "chairs"],
+      "sky": "day",
+      "snd": ["cups", "paper", "voices", "steps"],
+      "nm": "Grand Hotel Union, Ljubljana",
+      "sg": "Grand Hotel Union",
+      "at": [46.051, 14.505],
+      "say": {
+        "p": [
+          "Grand Hotel Union, Ljubljana",
+          "Nearly 100 metres long, three-storey Secession frontage with garlands, female heads and cartouches; complex iron roof, rounded domed corner tower marking the café entrance, tall windows and broad doors.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "Male bourgeois guests read and talk at tables; the keeper oversees the room and a waiter serves džezvas. Dark jacket, waistcoat and trousers, white shirt, tie, polished shoes, felt bowler or top hat; combed hair, moustaches.",
+          "B",
+          [43, 44]
+        ],
+        "t": [
+          "Džezva",
+          "Small, long-handled metal pot with rounded body and pouring lip, hand-sized; porcelain cup and saucer, brass tray; newspapers and chessboard on café tables, Thonet chairs.",
+          "B",
+          [43, 2]
+        ],
+        "x": [0, "Hotel Union opened 28 October 1905.", [42, 43]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "shutter",
+        "z": "l"
+      },
+      "who": [{"g": "read", "h": "scoop", "r": "roaster"}],
+      "th": ["roaster"],
+      "sky": "grey",
+      "snd": ["fire", "steam", "machine", "beans"],
+      "nm": "STOW Roastery, Kamnik",
+      "sg": "STOW Coffee",
+      "wd": "STOW Coffee",
+      "at": [46.201, 14.598],
+      "say": {
+        "p": [
+          "STOW Roastery, Kamnik",
+          "Tucked within the former Stol works, a long, low industrial range; rough pale masonry, shallow metal roof, high-set windows and a broad roller shutter.",
+          "B",
+          [45, 46]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 1, "p": "court", "w": "concrete", "c": "#eddfc0", "r": "dome", "o": "wide", "z": "l", "x": ["dom"]},
+      "who": [{"g": "pour", "h": "kettle", "r": "barista"}, {"g": "point", "r": "finalist"}, {"g": "drink", "h": "cup"}],
+      "th": ["kettle", "filter", "cups"],
+      "sky": "grey",
+      "snd": ["grinder", "steam", "machine", "cups"],
+      "nm": "Gospodarsko razstavišče, Ljubljana",
+      "wd": "STOW coffee festival",
+      "at": [46.061, 14.508],
+      "say": {
+        "p": [
+          "Gospodarsko razstavišče, Ljubljana",
+          "Broad postwar modernist halls in pale concrete and glass, a high dome behind the entrance; glazed doors face a paved forecourt, with other pavilions to either side and temporary coffee stands inside.",
+          "B",
+          [49, 50]
+        ],
+        "x": [
+          0,
+          "The festival is said to have launched in 2016; the first public edition documented here was in 2017.",
+          [49, 51]
+        ]
+      }
+    },
+    "5": {
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "lift", "h": "scoop", "w": 1}],
+      "th": ["bottle", "sack"],
+      "sky": "day",
+      "snd": ["beans", "machine", "steam"],
+      "sg": "Kolektiv 22",
+      "wd": "Kolektiv 22",
+      "at": [46.387, 14.174],
+      "say": {"x": [1, "2017; Smokuč, not Ljubljana.", [52, 53]]}
+    }
+  },
+  "f": [
+    [1804, 1918, "flag-of-the-habsburg-monarchy", "Habsburg imperial flag", 1],
+    [1848, 1918, "flag-of-krain", "Carniola provincial flag (white-blue-red)", 0],
+    [1945, 1991, "flag-of-the-socialist-republic-of-slovenia", "Socialist Republic of Slovenia", 0],
+    [1946, 1991, "flag-of-sfr-yugoslavia", "Socialist Federal Republic of Yugoslavia", 0],
+    [2000, 9999, "flag-of-slovenia", "Flag of Slovenia", 0]
+  ]
+}

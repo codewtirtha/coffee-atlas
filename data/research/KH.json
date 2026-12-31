@@ -1,0 +1,695 @@
+{
+  "iso": "KH",
+  "story": {
+    "headline": ["In Phnom Penh, coffee can leave the stall in a plastic bag", [0]],
+    "story": [
+      "Coffee in Cambodia is both a breakfast partner and an all-day urban habit. In Phnom Penh, people traditionally followed a bowl of Phnom Penh noodles with coffee; sidewalk vendors brew it strong through a wire-held mesh, serving it over ice with condensed milk or tying it in a plastic bag with a straw. An iced milk order is called “kafe teuk doh-ko teuk kok.” Coffee arrived under French colonial rule in the nineteenth century, while commercial planting in Mondulkiri began around 2008. What was once largely a men’s morning drink now draws women and younger people too: Cambodians drink it while socializing, studying, relaxing or playing games, sometimes well into the evening. Cafés have become meeting places for friends and work partners.",
+      [0, 1]
+    ],
+    "drink": [
+      "Kafe Tuk Doh Ko is strongly brewed coffee with sweetened condensed milk and ice—the familiar iced “coffee with milk” style. Street sellers serve it in a glass or a takeaway bag with a straw; people drink it from breakfast onward, especially cold in Cambodia’s heat.",
+      [0, 2]
+    ],
+    "cafe": [
+      "A Phnom Penh street stall opens early and can serve from 4 a.m. through the evening, with rushes around 8 a.m. to noon and again at 4. Workers, students and other passersby often take drinks away; regulars may be greeted by name and asked whether they want their usual milk preference.",
+      [3, 4]
+    ],
+    "beans": [
+      "Robusta is grown in Cambodia’s eastern highlands and is commonly dark-roasted; a regional ASEAN coffee guide describes the cup as low in acidity with a chocolate-like flavor. Arabica is grown too, and Cambodians typically drink it black and hot rather than sweetened and iced.",
+      [1]
+    ],
+    "tool": [
+      "The traditional street filter is a cloth or mesh bag held open by a wire frame: grounds sit in it while hot water is poured through or allowed to steep. Cambodian sidewalk vendors still use this simple filter to make the strong coffee sold in glasses and takeaway bags.",
+      [0, 1]
+    ],
+    "moment": [
+      "At some traditional coffee stalls, a drinker leaves a little coffee in the glass and adds lotus or jasmine tea from a pot. The tea takes up the remaining condensed milk and coffee, making a softer, milk-tea-like last sip.",
+      [1]
+    ],
+    "fact_1": [
+      "Cambodia harvested 1,333 tonnes of coffee in 2025 from 563 hectares; the total cultivated area was 705 hectares.",
+      [4]
+    ],
+    "fact_2": [
+      "Coffee cultivation reached Cambodia during French colonial rule in the nineteenth century. Modern commercial planting in Mondulkiri began around 2008.",
+      [1, 0]
+    ],
+    "fact_3": [
+      "Cambodia exported 601 tonnes of coffee in 2025, with Estonia, China, Japan and Russia among its reported markets.",
+      [5]
+    ]
+  },
+  "nation": {
+    "flower": ["Rumduol (Sphaerocoryne affinis; decree name Mitrella mesnyi)", [6]],
+    "flower_look": [
+      "Three large waxy yellow-white outer petals open around three inner petals and red stamens; long oval, alternate silver-green leaves; fragrant small tree, about 8–12 m.",
+      [7]
+    ],
+    "creature": ["Giant ibis (Thaumatibis gigantea)", [8]],
+    "creature_look": [
+      "World’s largest ibis, 102–106 cm long: dark grey-brown body, bare grey head and upper neck with dark bands, pale silver-grey black-barred wing tips, downcurved yellow-brown bill, orange legs, dark-red eyes.",
+      [9]
+    ],
+    "tree": [
+      "Sugar palm (Borassus flabellifer): A tall straight spire; stout grey trunk ringed with old leaf scars; compact crown of long green fan leaves.",
+      [10, 11]
+    ],
+    "landmark": ["Angkor Wat, Angkor Archaeological Park, Siem Reap Province", [12, 13]],
+    "landmark_look": [
+      "Five towers crown a tiered stone temple of galleries and carved reliefs. A long sandstone causeway crosses the broad moat to the enclosure, amid Angkor’s wooded plain.",
+      [13, 12]
+    ],
+    "pattern": ["Krama: a simple checked grid in white, yellow, red and blue, handwoven in cotton or silk.", [14, 15]],
+    "emblem": [
+      "The flag has blue–red–blue bands and a white three-towered Angkor Wat; Cambodia’s embassy says red means courage, blue territory and white purity (first adopted 1948, restored 1993). The royal arms show a crowned light-blue shield, sacred Aum, gold sword and bowls, flanked by a lion-elephant and royal lion with five-tier umbrellas; the arms were restored in 1993.",
+      [16, 17]
+    ],
+    "care": [
+      "Avoid using the full national flag as clothing or below the waist; Cambodia’s Culture Ministry calls that disrespectful. Treat Pidan temple, apsara, naga and tree-of-life motifs as sacred, not casual decoration.",
+      [18, 19]
+    ]
+  },
+  "look": {
+    "landscape_look": [
+      "In Mondulkiri’s highlands, coffee grows on hilly plots among banana, avocado and other fruit trees; green forested ridges and scattered small farm buildings rise behind the shrubs in open daylight.",
+      [20, 21]
+    ],
+    "cafe_look": [
+      "At a market-side alley stall, pots, kettles and filters crowd a small work area; customers sit at tiny tables on low stools. The stall opens onto the pavement rather than a formal dining room.",
+      [22, 23]
+    ],
+    "drink_look": [
+      "Two tall glasses filled with ice: pale condensed milk below dark coffee as it is poured in. After stirring, the drink turns caramel-brown around the ice.",
+      [2, 24]
+    ],
+    "tool_look": [
+      "A soft cloth stocking-like bag, open at the top and held by a steel-wire support, filled with grounds; hot water is poured through it to drip-brew the coffee.",
+      [0, 25]
+    ],
+    "craft_look": [
+      "A rectangular woven krama with a repeated grid pattern in white, yellow, red and blue. Keep the pattern geometric and everyday, without sacred imagery.",
+      [26]
+    ]
+  },
+  "pages": {
+    "p_1800_french_colonial_introduct_ebaa": {
+      "moves": {
+        "how": [
+          "Introducer lowers the seedling from chest to ground",
+          "grower presses soil around its roots",
+          "leaves turn in a light breeze"
+        ],
+        "light": "first rains, early morning, humid overcast light",
+        "sound": "birds, insects, leaf rustle, soft footfalls"
+      },
+      "exact": [
+        {
+          "never": "French protectorate starts in 1863; do not depict it earlier",
+          "fix": "19th-century French colonial era"
+        },
+        [1, 27]
+      ],
+      "i": 0
+    },
+    "p_1998_ratanakiri_early_smallhol_6a3a": {
+      "people": [
+        "One Tampoun smallholder tends the new coffee rows, clearing grass and adding hay around seedlings; plain short-sleeved cotton shirt, dark loose trousers, short black hair, bare head, simple sandals, holding hay.",
+        "C",
+        [28, 29]
+      ],
+      "things": [
+        "Coffee seedlings: about 700 young plants in rows, each a green stem with paired leaves rooted in earth; loose hay rings the trunks after nearby grass is cleared, beside a standing farmer.",
+        "A",
+        [28]
+      ],
+      "moves": {
+        "how": [
+          "Farmer's hand sweeps from grass to cleared seedling base",
+          "he pats hay around the trunk",
+          "leaves tilt lightly"
+        ],
+        "light": "late dry-season morning, warm bright sun and thin cloud",
+        "sound": "grass scrape, dry hay rustle, birds and insects"
+      },
+      "exact": [
+        {"never": "No ripe beans or sacks yet; first harvest expected the following year", "at": [13.74, 106.93]},
+        [28, 30]
+      ],
+      "i": 1
+    },
+    "p_2008_mondulkiri_planting_286e": {
+      "moves": {
+        "how": [
+          "Planter bends from upright to the row, lowering a seedling into soil",
+          "a second worker draws a hoe back through earth",
+          "basket swings from hand to hip"
+        ],
+        "light": "Early rainy-season morning, cloudy after a shower, soft light",
+        "sound": "Damp soil, leaf rustle, birds, distant motorbike"
+      },
+      "exact": [
+        {
+          "never": "Ripe fruit and harvest sacks do not belong in a newly planted row",
+          "fix": "2008 is modern commercial planting, not the province’s first coffee cultivation",
+          "at": [12.456, 107.188]
+        },
+        [0, 31]
+      ],
+      "i": 2
+    },
+    "p_2009_brown_coffee_founded_456e": {
+      "place": [
+        "Brown Coffee, Phnom Penh: Street 214’s narrow shop-house, about 4 metres across and several storeys, concrete walls, flat roof, open ground-floor shopfront, upper windows; pale plaster, dark metal frames, pavement outside. Inside, counter, wood tables and chairs, electric lamps, hard tile floor; no hearth.",
+        "B",
+        [32, 33]
+      ],
+      "moves": {
+        "how": [
+          "Server lifts a cup from counter to guest’s hand",
+          "guest raises it to mouth",
+          "door swings inward and settles"
+        ],
+        "light": "Cool dry-season morning, soft sun at the open front",
+        "sound": "Grinder whirr, cup clink, steam hiss, low talk, street traffic"
+      },
+      "exact": [
+        {
+          "words": "BROWN",
+          "never": "One first shop, not a chain of later branches",
+          "fix": "2009, Phnom Penh",
+          "at": [11.561, 104.926]
+        },
+        [34, 32]
+      ],
+      "i": 3
+    },
+    "p_2010_specialty_roasting_begins_9d91": {
+      "moves": {
+        "how": ["Operator lifts green-bean scoop to hopper", "second worker checks the roast", "third weighs and folds a bag"],
+        "light": "dry-season morning, warm still air, bright side light",
+        "sound": "burner hiss, drum rumble, beans rattling, paper crinkle"
+      },
+      "i": 4
+    },
+    "p_2016_pida_coffee_farm_founded_4138": {
+      "moves": {
+        "how": ["Founder lowers a seedling", "partner firms soil around its stem", "pulper handle turns slowly"],
+        "light": "cool dry-season morning after mist, soft overcast light",
+        "sound": "birds, leaves, soil patter, crank squeak"
+      },
+      "exact": [
+        {
+          "never": "PIDA’s Phnom Penh roastery was listed for 2017, not the farm’s 2016 founding",
+          "fix": "Farm: Mondulkiri, 2016; roastery: Phnom Penh, 2017",
+          "at": [12.504, 107.167]
+        },
+        [21, 35]
+      ],
+      "i": 5
+    },
+    "p_2018_catimor_introduced_to_mon_f11b": {
+      "place": [
+        "PIDA Coffee Farm, Sen Monorom: hillside Catimor garden on red soil; show a narrow-fronted, one-storey raised timber shelter, plank walls, low corrugated-metal roof, open doorway and two plain windows; avocado left, banana and durian right, red earth underfoot.",
+        "C",
+        [21, 36]
+      ],
+      "things": [
+        "Arabica Catimor: young seedlings with green leaves and bronze tips; Pida’s dwarf bushes were pruned to 2.5 m. A narrow hand hoe opens a hole; a wooden waist basket carries seedlings.",
+        "C",
+        [36, 37]
+      ],
+      "moves": {
+        "how": [
+          "Founder lowers a seedling from hand-height into the hole",
+          "partner presses soil around its stem with the hoe",
+          "basket swings from hip to ground"
+        ],
+        "light": "early wet-season morning, cool cloud and damp red soil",
+        "sound": "birds, leaf rustle, footsteps, hoe scraping earth"
+      },
+      "exact": [
+        {
+          "never": "First-year Catimor seedlings, not mature 2.5-metre bushes",
+          "fix": "2018, PIDA Coffee Farm, Mondulkiri, Cambodia",
+          "at": [12.505, 107.167]
+        },
+        [36, 35]
+      ],
+      "i": 6
+    },
+    "p_2024_fine_robusta_rating_3554": {
+      "things": [
+        "Robusta (Coffea canephora; CQI sample TR4): pruned bushes roughly shoulder-high, 3 m apart on a slope, with scattered shade trees; pick ripe red cherries by hand into a waist-hung wooden basket; hand hoe; no draft ox or cart.",
+        "C",
+        [38, 39]
+      ],
+      "moves": {
+        "how": [
+          "Picker reaches upright to branch and drops red cherries into the waist basket",
+          "another lifts the full basket from hip to shoulder and carries it toward the mill",
+          "cherries spread for drying"
+        ],
+        "light": "November dry-season morning, clear cool upland light",
+        "sound": "birds, leaves, cherries clicking, basket rustle"
+      },
+      "exact": [
+        {
+          "never": "Kofi-processed Mondulkiri Robusta, not Arabica or the later Bousra blend",
+          "fix": "Recognition in 2024; CQI sample harvest 2023/24"
+        },
+        [40, 39]
+      ],
+      "i": 7
+    }
+  },
+  "arrival": [
+    "The best-supported general account places coffee’s introduction by the French in the colonial era, broadly the 19th century; a Mondulkiri farm history claims an 18th-century origin, while 2008 refers to modern commercial planting rather than the first arrival.",
+    [0, 1]
+  ],
+  "ages": {
+    "1700": {
+      "house": [
+        "Pteah Khmer: small raised timber house, roughly 4 by 6 metres, open space beneath, woven plant-fibre walls, steep thatched gable roof with ridge finials; brown wood and straw-gold thatch.",
+        "C",
+        [41, 42]
+      ],
+      "land": [
+        "Ox cart: a pair of grey-brown oxen in a wooden double yoke, pulling a two-wheeled timber cart with sacks;",
+        "B",
+        [43]
+      ],
+      "boat": ["Narrow single-tree dugout canoe on the Mekong", "B", [43]]
+    },
+    "1960": {
+      "house": [
+        "Phteah: small timber-post dwelling with shallow supports, thatched walls and roof, brown plant-fiber surfaces; houses stand in a circular village arrangement",
+        "B",
+        [28, 44]
+      ],
+      "woman": [
+        "Sampot: brown curling hair, a soft blouse with handmade lace collar, a tight locally made skirt, bare feet indoors",
+        "A",
+        [45]
+      ],
+      "man": [
+        "Krama: short dark hair, bareheaded; light short-sleeved cotton shirt, pale cotton trousers, checked scarf at the neck, simple sandals",
+        "B",
+        [46, 47]
+      ],
+      "land": ["Ox-cart: a pair of oxen drawing a two-wheeled cart over rough village roads", "B", [48, 49]],
+      "boat": ["River cargo boats and barges on Cambodia’s waterways", "B", [48, 49]]
+    },
+    "2000": {
+      "street": [
+        "ហាងកាហ្វេ (hang kafe): ground-floor street frontage, clear full-height glass panes and door, street-facing counter, warm amber lamps; a simple concrete frame, shallow canopy and no shutters.",
+        "B",
+        [50]
+      ],
+      "house": [
+        "ផ្ទះខ្មែរ (phteah Khmer): small two-storey timber house on high posts, open shaded ground floor, steep gabled corrugated-zinc roof, plank upper walls and shuttered windows; brown wood, silver roof.",
+        "B",
+        [51, 52]
+      ],
+      "woman": [
+        "អាវ (av) blouse: light cotton, short sleeves, with dark trousers or a simple sampot; checked krama over shoulder or head, dark hair tied back, flat sandals, small earrings.",
+        "B",
+        [53, 47]
+      ],
+      "man": [
+        "Cotton shirt or T-shirt with dark trousers, a checked krama at the neck, short dark hair, usually clean-shaven, and rubber sandals; no special headwear.",
+        "B",
+        [53, 47]
+      ],
+      "land": [
+        "ឡានដឹកទំនិញ (lan doch tomninh): used two-axle light cargo lorry, boxy cab, black rubber tires, dust-blue paint and open load bed",
+        "B",
+        [54, 55]
+      ],
+      "boat": ["Mekong cargo barge: low, flat steel deck", "B", [54, 55]],
+      "table": [
+        {
+          "pot": "តម្រងកាហ្វេ: tapered dark cloth filter held by wire over a round metal pot",
+          "cup": "កែវ (kaev): clear straight-sided glass tumbler",
+          "lamp": "អំពូល LED: small white plastic electric lamp",
+          "sack": "ថង់កាហ្វេ: clear plastic bag of brown roasted beans"
+        },
+        "B",
+        [22, 2]
+      ]
+    }
+  },
+  "drinks": {
+    "recipe:kh-94771746": {
+      "look": "Two tall glasses: pale condensed milk below near-black coffee and ice; a long spoon beside each.",
+      "taste": "Strong, thick, very sweet and slightly bitter.",
+      "s": [56, 24],
+      "o": {
+        "v": "tall",
+        "L": [["#f1dcae", 18, "Condensed milk"], ["#2a1209", 40, "Coffee"]],
+        "i": "cubes",
+        "n": 2,
+        "w": [["longspoon", "Long spoon"]]
+      }
+    },
+    "recipe:kh-3c05a7f2": {"o": {"v": "tall", "L": [["#b58252", 56, "Coffee with condensed milk"]], "i": "cubes"}},
+    "recipe:kh-9f4a68e8": {"o": {"v": "tall", "L": [["#b58252", 56, "Coffee with milk"]], "i": "cubes"}},
+    "recipe:kh-794597f0": {
+      "look": "Served over ice and topped with a coconut popsicle.",
+      "taste": "Big, strong and sweet.",
+      "s": [57],
+      "o": {
+        "v": "tall",
+        "L": [["#b58252", 56, "Coffee with condensed milk"]],
+        "t": ["scoop", "#f8efd6"],
+        "i": "cubes",
+        "tn": "Coconut popsicle"
+      }
+    },
+    "recipe:kh-685a31fe": {"o": {"v": "tall", "L": [["#b58252", 56, "Coffee with condensed milk"]], "i": "cubes"}},
+    "recipe:kh-d0026fc2": {"o": {"v": "tall", "L": [["#b58252", 56, "Coffee with milk"]], "t": ["whip", "#c79055"], "i": "cubes"}}
+  },
+  "tools": {
+    "phin": [
+      "Small, cylindrical metal drip filter set on a cup or glass; coffee and hot water go inside and brew drips through.",
+      [58]
+    ],
+    "tuk doh ko cloth sock": [
+      "A soft cloth stocking-like bag, open at the top and held by a steel-wire support, filled with grounds; hot water is poured through it to drip-brew the coffee.",
+      [0, 25]
+    ]
+  },
+  "customs": {
+    "Ask sweetness early": [
+      "At a sidewalk stall, a customer tells the seller “no sugar” before the drink is mixed; the seller readies an iced glass. Since condensed milk sweetens it, request black before pouring.",
+      [2]
+    ],
+    "Bag coffee on the move": [
+      "A vendor pours iced coffee into a clear plastic bag, ties it with a rubber band and fits a straw; a customer hooks the tied bag over one finger and walks off.",
+      [0, 2]
+    ],
+    "Carry small riel": [
+      "At a Phnom Penh cart, a customer passes small riel notes across the counter for a 2,500–3,000-riel coffee; the seller takes the cash and hands over an iced drink.",
+      [59, 60]
+    ],
+    "Changing social drink": [
+      "At a café or roadside stall, women and younger customers hold coffee glasses through afternoon or evening; the older all-male morning pattern no longer describes today’s crowd.",
+      [0]
+    ],
+    "Morning coffee habit": [
+      "By a breakfast stand, noodle diners take coffee after breakfast; older habits avoided it after lunch for sleep, while afternoon and evening cups are now ordinary.",
+      [0]
+    ],
+    "Stir first": [
+      "At a roadside stall, a customer stirs a tall iced coffee glass until the condensed milk at the bottom blends into the dark coffee; ice and a straw sit above.",
+      [2]
+    ]
+  },
+  "fests": {
+    "Cafe Cambodia": [
+      "Koh Pich Convention Center’s public exhibition floor holds coffee and equipment displays, samples and licensing stands; visitors watch a barista from Kofi demonstrate at the machine.",
+      [61]
+    ],
+    "Cambodia Barista Competition": [
+      "At Koh Pich Exhibition Center, a competitor pulls espresso at the machine while judges assess technical, sensory and consistency criteria; the contest drew 47 entrants.",
+      [62]
+    ],
+    "Cambodia-China Caffè Latte Art Competition": [
+      "At Oakwood Premier Phnom Penh, latte-art baristas compete beside 15 coffee-supply-chain booths, from raw beans to café service; organizers projected 700–1,000 visitors over two days.",
+      [63, 64]
+    ]
+  },
+  "home": [
+    "At the back of a Phnom Penh shophouse, a gas stove and large cylinder stand beside everyday pots. On the work surface, a tall glass gets condensed milk, strong coffee from a cloth or drip filter, then ice.",
+    [65, 2]
+  ],
+  "dress": [
+    "In a Mondulkiri coffee plot, a worker bends among leafy plants in a light hooded top, carrying a large blue sack; the farm photo shows no apron or special uniform.",
+    [20]
+  ],
+  "land": {
+    "place": ["Sen Monorom plateau, Mondulkiri, Cambodia", [0, 38]],
+    "land_look": [
+      "On the uplands around Sen Monorom, coffee grows in open rows and beneath fruit trees such as lychee, durian, avocado, banana and cassia. Farm visits show a long approach track, a log-house or lodge, seedling nursery and pond; wooded hills lie beyond the plots.",
+      [38, 66]
+    ],
+    "soil_look": ["Reddish, fine-textured clayey latosol", [0, 67]],
+    "harvest_look": [
+      "Ripe red cherries are selectively hand-picked. A Sen Monorom farm sun-dries whole cherries, and local guides describe open-air drying for about two weeks.",
+      [66, 68]
+    ],
+    "light_look": ["Bright sunlight is shown on the plantation.", [66]],
+    "climate": [
+      "At the studied Sen Monorom farms, annual mean temperature was 22.9°C and long-term mean rainfall about 2,203 mm. In the study period, the dry season ran from late November to mid-March and the rainy season from mid-March to late November.",
+      [67, 69]
+    ],
+    "terroir": [
+      "The studied farms average about 700 m, with clayey latosol and a pronounced wet–dry cycle that provide growing conditions for Robusta. Cambodian coffee is described as low-acid and chocolate-like when dark-roasted.",
+      [67, 1]
+    ]
+  },
+  "regions": {
+    "region:banlung-highlands-ratanakiri-cambodia": {
+      "look": [
+        "A broad, lightly undulating red-basalt plateau below 500 m, with coffee among rubber, cashew and orchards, amid woodland and savanna; it is lower and flatter than Mondulkiri’s plateau.",
+        [70, 71]
+      ],
+      "pl": ["rubber", "mango", "forest"],
+      "t": [25.6, 27.1, 29.4, 30.9, 30.2, 29.0, 28.0, 27.6, 27.6, 27.7, 27.2, 25.8],
+      "mm": [4, 2, 12, 25, 77, 109, 126, 162, 142, 98, 47, 15],
+      "ground": 137
+    },
+    "region:busra-pech-chreada-cambodia": {
+      "t": [27.7, 29.7, 31.2, 31.3, 29.6, 28.1, 27.4, 27.2, 27.0, 26.9, 26.8, 26.7],
+      "mm": [16, 11, 30, 62, 129, 190, 163, 167, 190, 167, 89, 28],
+      "ground": 10
+    },
+    "region:kampong-cham-and-marginal-lowland-farms-cambodia": {
+      "t": [27.8, 29.6, 31.3, 31.6, 29.7, 28.1, 27.4, 27.2, 27.0, 26.8, 26.9, 26.8],
+      "mm": [10, 6, 18, 46, 125, 184, 152, 150, 161, 167, 83, 23],
+      "ground": 38
+    },
+    "region:koh-kong-smallholding-cambodia": {
+      "taste": {
+        "notes": ["Blueberry", "Nutty", "Red wine"],
+        "body": "Heavy",
+        "how": "Honey process; light roast",
+        "g": "C",
+        "lv": [null, 1, null, null],
+        "s": [72]
+      },
+      "t": [24.9, 25.7, 26.8, 27.5, 27.3, 26.6, 26.2, 26.1, 26.0, 26.2, 26.0, 25.1],
+      "mm": [37, 45, 101, 144, 306, 488, 608, 511, 525, 280, 103, 36],
+      "ground": 145
+    },
+    "region:memot-tbong-khmum-cambodia": {
+      "t": [27.3, 29.2, 31.0, 31.5, 29.6, 27.8, 27.0, 26.9, 26.7, 26.5, 26.7, 26.5],
+      "mm": [8, 5, 13, 40, 130, 190, 174, 171, 159, 162, 80, 22],
+      "ground": 71
+    },
+    "region:osoam-veal-veng-pursat-cambodia": {
+      "look": [
+        "Forest-covered Cardamom foothills, lower than Mondulkiri’s plateau: Chhay Louk’s coffee estate lies around 300 m, with coffee shrubs and ripe red cherries amid abundant forest.",
+        [73, 74]
+      ],
+      "pl": ["forest", "spice"],
+      "sh": 2,
+      "t": [25.3, 27.1, 28.5, 28.6, 27.5, 26.1, 25.3, 25.2, 25.2, 25.1, 24.8, 24.5],
+      "mm": [24, 32, 70, 100, 202, 314, 367, 331, 330, 188, 58, 16],
+      "ground": 114
+    },
+    "region:pailin-highlands-cambodia": {
+      "t": [23.6, 25.6, 27.1, 27.7, 26.9, 25.9, 25.4, 25.4, 25.3, 25.1, 24.2, 22.9],
+      "mm": [25, 30, 75, 111, 252, 327, 348, 314, 380, 233, 54, 9],
+      "ground": 215
+    },
+    "region:pida-coffee-farm-laoka-cambodia": {
+      "look": [
+        "Mountain tops descend to valleys and a hidden waterfall across Pida’s 65-ha estate; coffee plots mix with avocado, macadamia, durian and banana, with passionfruit shade and cacao under thick forest.",
+        [21]
+      ],
+      "pl": ["mango", "banana", "cacao", "forest"],
+      "sh": 2,
+      "t": [23.2, 25.2, 26.7, 26.8, 25.1, 23.6, 22.9, 22.7, 22.5, 22.4, 22.3, 22.3],
+      "mm": [16, 11, 30, 62, 129, 190, 163, 167, 190, 167, 89, 28],
+      "ground": 10
+    },
+    "region:sen-monorom-plateau-mondulkiri-cambodia": {
+      "look": [
+        "The documented farms sit near 700 m on gently sloping plateau hills; Robusta shrubs stand 3×3 m apart, in open plots or beneath lychee, durian, avocado, banana or cassia; distant wooded ridges contrast with flat rice lowlands.",
+        [38, 75]
+      ],
+      "pl": ["mango", "banana"],
+      "t": [21.6, 23.2, 25.8, 27.4, 26.3, 24.8, 24.3, 24.1, 24.0, 23.5, 22.9, 21.5],
+      "mm": [9, 2, 10, 24, 90, 138, 142, 166, 141, 114, 84, 28],
+      "ground": 600
+    },
+    "region:yeak-laom-ratanakiri-cambodia": {
+      "look": [
+        "At volcanic-soil Norm Farm, mixed coffee grows across ten hectares, with Arabica on higher ground; nearby, the circular Yeak Laom crater is enclosed by community-managed forest.",
+        [76, 77]
+      ],
+      "pl": ["forest"],
+      "taste": {
+        "notes": ["Nutty", "Caramel", "Dark chocolate", "Earthy"],
+        "how": "Natural, Agtron 54.9 (roast degree unknown)",
+        "g": "C",
+        "s": [78]
+      },
+      "t": [24.3, 25.8, 28.1, 29.6, 28.9, 27.7, 26.7, 26.3, 26.3, 26.4, 25.9, 24.5],
+      "mm": [4, 2, 12, 25, 77, 109, 126, 162, 142, 98, 47, 15],
+      "ground": 137
+    }
+  },
+  "farm": {
+    "guide": {"l": 0, "g": "shirt", "c": "#c9d2d2", "s": "l", "h": null},
+    "rid": "region:sen-monorom-plateau-mondulkiri-cambodia",
+    "earth": "#7f4a30"
+  },
+  "beans": {
+    "Catimor": {
+      "notes": ["Floral", "Brown sugar", "Vanilla", "Strawberry", "Spice", "Nectarine"],
+      "acid": "Balanced to crisp",
+      "sweet": "Refreshing sweetness",
+      "after": "Sweet",
+      "general": 1,
+      "g": "C",
+      "lv": [0.4, null, 1, 1],
+      "s": [36, 79]
+    },
+    "Excelsa": {
+      "notes": ["Blackcurrant", "Prune", "Plum", "Fig", "Chocolate", "Spice"],
+      "acid": "Low to medium",
+      "sweet": "Rounded, Demerara sugar- or maple syrup-like",
+      "how": "General notes are not process-specific; the 2022 study tested natural, wine, honey, and semi-washed coffees at light-to-medium roast",
+      "score": "82.33–83.83 (2022, Herawati et al.; three trained coffee expert/Q-graders, East Java samples)",
+      "general": 1,
+      "g": "A",
+      "lv": [-0.4, null, 1, null],
+      "pts": ["82.33 to 83.83", "2022, Herawati et al.; three trained coffee expert/Q-graders, East Java samples"],
+      "s": [80, 81]
+    },
+    "TR-9": {
+      "notes": ["Nutty", "Caramel", "Dark chocolate", "Earthy"],
+      "how": "Ratanakiri, Yeak Laom lot; natural; roast listed as Agtron 54.9",
+      "g": "C",
+      "s": [78]
+    },
+    "Liberica": {
+      "notes": ["Jackfruit", "Tropical fruit", "Caramel", "Chocolate", "Smoky"],
+      "acid": "Moderate",
+      "body": "Relatively full",
+      "how": "General studies vary by process; light roast: jackfruit/fruity notes; medium roast: caramel/chocolate; wet fermentation and honey processing also studied",
+      "score": "Approximately 86 (2024, Tarigan et al.; wet-fermented Indonesian Liberica study)",
+      "general": 1,
+      "g": "A",
+      "lv": [0, 1, null, null],
+      "pts": ["about 86", "2024, Tarigan et al.; wet-fermented Indonesian Liberica study"],
+      "s": [82]
+    },
+    "TR9": {
+      "notes": ["Nutty", "Caramel", "Dark chocolate", "Earthy"],
+      "how": "Ratanakiri, Yeak Laom lot; natural; roast listed as Agtron 54.9",
+      "g": "C",
+      "s": [78]
+    }
+  },
+  "acts": {
+    "Ask sweetness early": ["sweet", {"n": 0}],
+    "Bag coffee on the move": ["togo", {"bag": 1}],
+    "Carry small riel": ["cash"],
+    "Changing social drink": ["talk"],
+    "Morning coffee habit": ["day"],
+    "Stir first": ["stir", {"glass": 1}]
+  },
+  "fk": {
+    "Cafe Cambodia": ["cup"],
+    "Cambodia Barista Competition": ["cup", {"v": 1}],
+    "Cambodia-China Caffè Latte Art Competition": ["art"]
+  },
+  "say": {"nosugar": "អត់ស្ករ", "hi": "Suostei", "thanks": "Arkun"},
+  "src": [
+    "https://www.wipo.int/edocs/mdocs/mdocs/en/wipo_eie_ge_21/wipo_eie_ge_21_interview.pdf",
+    "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+    "https://cambodiahandbook.com/cambodian-coffee",
+    "https://cambodianess.com/index.php/article/street-coffee-shops-serious-business-people-meeting-a-need-at-popular-prices",
+    "https://www.cambodianess.com/article/coffee-demand-opens-up-domestic-supply-opportunity",
+    "https://cambodianess.com/article/pursat-coffee-farm-seeks-to-cut-cambodias-reliance-on-imports",
+    "https://www.tela-botanica.org/2020/03/romduol-lembleme-floral-du-royaume-du-cambodge",
+    "https://a-z-animals.com/blog/discover-the-national-flower-of-cambodia-rumduol",
+    "https://moe.gov.kh/wp-content/uploads/2026/12/Cambodia_NBSAP_2026-2030.pdf",
+    "https://wondersofcambodia.com/giant-ibis-cambodias-national-bird",
+    "https://www.flowerswithoutborders.com/gardens-in-cambodia",
+    "https://intocambodia.org/content/palm-tree-borassus-flabellifer-national-tree-cambodia",
+    "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat",
+    "https://www.britannica.com/topic/Angkor-Wat",
+    "https://ich.unesco.org/en/RL/02115",
+    "https://www.unesco.org/en/articles/unesco-congratulates-cambodia-kramas-inscription",
+    "https://asean.org/wp-content/uploads/2020/10/flagspec_Cambodia-Flag-specifications.pdf",
+    "https://snl.no/Kambodsjas_flagg_og_v%C3%A5pen",
+    "https://phnompenhpost.com/national/ministry-flag-should-not-be-used-part-clothing-items",
+    "https://www.iktt.org/en/textile",
+    "https://www.workaway.info/en/host/493843835925",
+    "https://www.pidacoffeefarm.com/about",
+    "https://www.khmertimeskh.com/news/29792/the-bean-streets-of-phnom-penh",
+    "https://johorkaki.blogspot.com/2022/07/sok-hok-khmer-coffee-orussey-market.html",
+    "https://coffeehq.app/preparations/cambodian-iced-coffee",
+    "https://www.vice.com/en/article/in-cambodia-coffee-and-tea-come-together-in-one-cup",
+    "https://ich.unesco.org/en/RL/krama-traditional-weaving-in-cambodia-02115",
+    "https://kyoto-seas.org/pdf/42/4/420402.pdf",
+    "https://english.cambodiadaily.com/1998/12/16/ratanakkiri-wakes-up-to-growing-potential-of-coffee-crop",
+    "https://blog.johnquintero.com/khmer-loeu",
+    "https://www.mindat.org/feature-1831732.html",
+    "https://www.geonames.org/1822227",
+    "https://phnompenhpost.com/lifestyle/how-coffee-chain-conquered-cambodia-browns-success-story",
+    "https://kbcambodia.com/businesses/brown-coffee-and-bakery-pencil",
+    "https://www.browncoffee.com.kh/page/Our_Story",
+    "https://www.pidacoffeefarm.com/",
+    "https://www.pidacoffeefarm.com/explore-coffee-world/arabica-coffee",
+    "https://www.khmertimeskh.com/554700/with-market-booming-organic-coffee-farmers-plan-expansion",
+    "https://www.mdpi.com/2071-1050/13/24/13823",
+    "https://origincafekh.com/blog/what-makes-mondulkiri-fine-robusta-different",
+    "https://kofi.com.kh/post/fine-robusta-recognition-from-coffee-quality-intistute",
+    "https://link.springer.com/article/10.1057/jba.2008.33",
+    "http://www.leisurecambodia.com/news/detail.php?id=128",
+    "https://cdn.angkordatabase.asia/libs/docs/publications/arteries-of-empire/hendrickson-routes2-compressed.pdf",
+    "https://www.iom.int/sites/g/files/tmzbdl486/files/jahia/webdav/shared/shared/mainsite/activities/countries/docs/Final-Report-Mapping-Vulnerability-Natural-Hazards-Ratanakiri.pdf",
+    "https://newint.org/features/1993/04/05/cotton",
+    "https://mnshrink.wordpress.com/2013/07/24/getting-to-know-cambodia-5clothescostume",
+    "https://www.asiantextilestudies.com/krama.html",
+    "https://openjicareport.jica.go.jp/pdf/11662129_03.pdf",
+    "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ca/cambodiacountrys00ross/cambodiacountrys00ross.pdf",
+    "https://origincafekh.com/explore-coffee/coffee-x-tower-joel",
+    "https://khmertimeskh.com/50847038/khmer-style-wooden-houses-on-the-up",
+    "https://www.khmertimeskh.com/50966554/houses-built-from-coconut-trees-a-symbol-of-true-love",
+    "http://cambodiancommunityday.org/index.php/explore-cambodian/people-language-clothing",
+    "https://documents1.worldbank.org/curated/en/099315006282226217/pdf/P1773400c74b8e06308c8a00ff3a41dd50c.pdf",
+    "https://documents1.worldbank.org/curated/en/099031924073537111/pdf/P17690614457da0e71a4501e8dcdea2d59d.pdf",
+    "https://cambodiancookbook.com/recipes/kafe-tuk-doh-ko",
+    "https://javacreativecafe.com/digital-menu-coffee-tea",
+    "https://origincafekh.com/blog/traditional-cambodian-coffee-brewing-methods-rituals-and-recipes",
+    "http://qr.xyz/guides/phnom-penh-cafes-everyday-payments",
+    "https://cambodianess.com/article/street-coffee-shops-serious-business-people-meeting-a-need-at-popular-prices",
+    "https://english.cambodiadaily.com/2017/05/05/brewing-coffee-culture-brings-cafe-expo-to-phnom-penh",
+    "https://english.cambodiadaily.com/2016/10/25/contest-highlights-baristas-pride-perfect-pours",
+    "https://www.khmertimeskh.com/501865072/cambodia-china-to-brew-investment-ties-through-2026-latte-art-contest",
+    "https://www.tvk.gov.kh/%E1%9E%AF%E1%9E%80%E1%9E%A7%E1%9E%8F%E1%9F%92%E1%9E%8F%E1%9E%98-%E1%9E%94%E1%9E%8E%E1%9F%92%E1%9E%8C%E1%9E%B7%E1%9E%8F%E1%9E%9F%E1%9E%97%E1%9E%B6%E1%9E%85%E1%9E%B6%E1%9E%9A%E1%9F%92%E1%9E%99-2",
+    "https://www.global-market-surfer.com/pickup/detail/376?l=en",
+    "https://jecsa-cambodia.org/life/fascinated-by-mondulkiri-2022-2",
+    "https://origincafekh.com/blog/cambodia-specialty-robusta-coffee-guide",
+    "https://www.tour-cambodia.com/guide-cambodia/attraction/mondulkiri-coffee-plantations",
+    "https://origincafekh.com/blog/mondulkiri-coffee-climate",
+    "https://shs.cairn.info/revue-autrepart-2012-3-page-217?lang=fr",
+    "http://www.cambodiancommunityday.org/index.php/explore-cambodian/provinces/ratanakiri-province",
+    "https://quichapacoffee.com/products/cambodia-koh-kong-honey-process-robusta",
+    "https://phnompenhpost.com/national/pursat-the-new-mondulkiri-coffee-plantation-looks-to-expand",
+    "https://www.cambodianess.com/index.php/article/pursat-coffee-farm-seeks-to-cut-cambodias-reliance-on-imports",
+    "https://www.tour-cambodia.com/guide/attraction/plantations-cafe-mondulkiri",
+    "https://photo.geo.fr/ratanakiri-voyage-aux-confins-du-cambodge-sauvage-65514",
+    "https://thebeanembassy.com/product/yeak-laom-khmer-robusta-500g",
+    "https://thebeanembassy.com/product/yeak-laom-khmer-robusta-1kg",
+    "https://indochinacoffee.com/catimor-an-intriguing-variety",
+    "https://www.sicc.coffee/species/excelsa",
+    "https://ozonecoffee.co.uk/blogs/journal/excelsa-coffee",
+    "https://www.mdpi.com/1420-3049/31/9/1518"
+  ]
+}

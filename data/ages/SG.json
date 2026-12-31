@@ -1,0 +1,531 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "kameez", "c": "#efe4c9", "l": "wrapskirt", "d": "#8d7c68", "q": "print", "n": "L", "f": "bare"},
+      "m": {"g": "tunic", "c": "#4b6fa0", "l": "baggy", "d": "#2f2b30", "r": "queue", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "louvre",
+        "x": ["ver", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8", "b": "zebu"},
+      "b": {"k": "sampan"},
+      "say": {
+        "w": [
+          "Baju panjang",
+          "Loose calf-length tunic fastened in front with buttons or a brooch, over an ankle-length printed batik sarong; muted natural-dye colours, hair simply tied, uncovered head, bare feet, little jewellery.",
+          "C",
+          [50, 51]
+        ],
+        "m": [
+          "Sam and fu",
+          "Loose long-sleeved blue cotton tunic with standing collar, right-overlapping knotted-button front and side slits, loose drawstring trousers; black hair in a queue, simple work clothes, bare feet.",
+          "B",
+          [26, 52]
+        ],
+        "h": [
+          "Rumah kampung",
+          "Small raised timber house on posts, woven-bamboo or plank walls, palm-attap roof, plain wooden door and windows, natural brown.",
+          "B",
+          [48, 49]
+        ],
+        "s": [
+          "Kedai",
+          "Two-storey brick-and-plaster shop, tiled roof, timber door and louvred windows, open covered five-foot verandah, dim coconut-oil lamp; pale plaster, red-brown brick, dark wood.",
+          "B",
+          [46, 47]
+        ],
+        "l": [
+          "Bullock cart",
+          "Plain wooden two-wheeler hauled by a pair of large, humped bullocks, freight on its bed.",
+          "B",
+          [53, 54]
+        ],
+        "b": ["Tongkang", "Broad sail-driven lighter, poled through river shallows.", "B", [53, 54]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "wrapskirt",
+        "d": "#3f8450",
+        "q": "print",
+        "n": "L",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#6f6558",
+        "h": "skull",
+        "e": "#433f49",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "louvre",
+        "d": "#b0493a",
+        "x": ["orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#b98f66", "b": "zebu"},
+      "b": {"k": "sampan"},
+      "say": {
+        "w": [
+          "Baju panjang",
+          "Loose, high-necked white cotton blouse with long sleeves beneath bright sheer organdie; ankle-length hand-drawn batik sarong wrapped at the waist, hair coiled back, bareheaded, flat sandals, simple kerosang brooches.",
+          "B",
+          [56, 57]
+        ],
+        "m": [
+          "Baju kurung",
+          "Loose cotton long shirt and trousers with a short kain samping at the waist; plain light shirt, darker trousers, songkok, short dark hair, clean-shaven face, simple sandals.",
+          "B",
+          [58, 59]
+        ],
+        "h": [
+          "Shophouse",
+          "Narrow, deep, two-storey home in a continuous terrace with shared side walls; plastered, tiled front, red-tiled pitched roof, tall timber windows and timber doors; pale walls with coloured tilework.",
+          "B",
+          [55, 25]
+        ],
+        "s": [
+          "Kheng Hoe Heng kopitiam",
+          "Ground-floor shop in a two-storey shophouse; plastered, ornamented tiled front, red-tiled roof, tall timber-framed glass windows, louvred timber doors, five-foot covered walkway; pale walls with coloured tile trim.",
+          "B",
+          [29, 25]
+        ],
+        "l": [
+          "Bullock cart",
+          "Pair of humped bullocks yoked to a two-wheeled freight cart, often driven by a Tamil carter.",
+          "B",
+          [53, 60]
+        ],
+        "b": ["", "Sampan: Small open boat.", "B", [53, 60]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#bccbca", "l": "trouser", "d": "#2f4568", "x": [["jacket", "#8a7560"]]},
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "baggy", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "a": "#a5382b",
+        "x": ["awn", "sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "b": "zebu"},
+      "b": {"k": "sampan"},
+      "say": {
+        "w": [
+          "Samfu",
+          "Loose cotton jacket crossing at the front with toggles, and wide, ankle-tied trousers, usually dark blue or black; hair tied back, bareheaded, flat cloth shoes, no jewellery.",
+          "B",
+          [26]
+        ],
+        "m": [
+          "Kuoku",
+          "Plain short-sleeved cotton shirt and broad loose trousers; short dark hair, bareheaded, clean-shaven, simple sandals or cloth shoes, no jewellery.",
+          "B",
+          [35]
+        ],
+        "h": [
+          "Shophouse",
+          "Narrow and deep, two or three storeys in a continuous row; brick walls limewashed pale, pitched clay-tile roof, timber doors and shuttered windows, small street frontage.",
+          "B",
+          [55, 62]
+        ],
+        "s": [
+          "Kopitiam",
+          "An open ground-floor coffee shop beneath the five-foot covered walk of a narrow, two-storey shophouse; limewashed brick, timber door and upper windows, Chinese lettering on a pillar, tiled roof and striped awning.",
+          "B",
+          [61, 55]
+        ],
+        "l": [
+          "Bullock cart",
+          "A pair of brown, large-humped oxen yoked to a two-wheeled wooden freight cart with a plank bed.",
+          "B",
+          [53, 63]
+        ],
+        "b": ["Twakow", "Low, flat-bottomed wooden lighter, motorised.", "B", [53, 63]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "s": "s", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop"},
+      "h": {"n": 4, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "l"},
+      "l": {"k": "van", "c": "#a5382b"},
+      "b": {"k": "box"},
+      "t": ["sock", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Everyday workwear",
+          "Lightweight cotton blouse or white shirt, black straight or wide-leg trousers, dark loafers; discreet earrings, no hat, dark hair tied back.",
+          "B",
+          [66, 67]
+        ],
+        "m": [
+          "Everyday workwear",
+          "Light collared shirt in white or pale blue, tucked into dark straight trousers with a belt; dark loafers, no hat, short dark hair, clean-shaven.",
+          "B",
+          [68, 67]
+        ],
+        "h": [
+          "HDB flat",
+          "A three-bedroom four-room home in a tall precast-concrete block; rectangular windows and laundry poles face the street, with pale walls and colored bands.",
+          "B",
+          [64, 65]
+        ],
+        "l": [
+          "10-foot cargo lorry",
+          "Compact cab, enclosed rectangular box body, red paint and rubber tires.",
+          "B",
+          [69, 70]
+        ],
+        "b": ["Container ship", "High steel hull with stacked cargo containers.", "B", [69, 70]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "scroll", "w": 0, "r": "printer"}],
+      "sex": "m",
+      "th": ["newspaper", "ink", "presswork"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper"],
+      "nm": "堅夏書院 (Jian Xia Shuyuan), Singapore",
+      "wd": "東西洋考每月統記傳",
+      "at": [1.352, 103.82],
+      "say": {
+        "p": [
+          "堅夏書院 (Jian Xia Shuyuan), Singapore",
+          "A compact two-storey mission-printing block, about three bays wide, with plain brick walls, tiled pitched roof, shuttered timber windows and a central door; a covered passage fronts it, low workrooms flank a bare packed-earth yard.",
+          "C",
+          [24, 25]
+        ],
+        "w": [
+          "",
+          "One Chinese male printer bends over the block, wearing a dark indigo cotton long-sleeved sam with right-fastened knots, loose fu trousers tied at the ankles and cloth shoes; bareheaded, black hair in a queue, holding an inking brush.",
+          "B",
+          [24, 26]
+        ],
+        "t": [
+          "Eastern Western Monthly Magazine",
+          "A hand-held 15 × 25 cm Chinese periodical, vertically printed in black; cover title vertical, pages in eleven vertical columns of twenty-five characters; carved wooden block, ink brush and paper beside a waist-high wooden press.",
+          "B",
+          [27, 24]
+        ],
+        "x": [1, "1837, October, Singapore rather than Guangzhou.", [27, 28]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "pour", "h": "kettle", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot", "w": 0, "r": "cook"}
+      ],
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "baggy", "d": "#433f49"},
+      "sex": "m",
+      "th": ["kettle", "sock", "cake", "fire", "tray"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["cups", "steam", "fire", "street"],
+      "nm": "Kheng Hoe Heng Coffeeshop, Singapore",
+      "wd": "Kheng Hoe Heng (琼和兴)",
+      "at": [1.298, 103.839],
+      "say": {
+        "p": [
+          "Kheng Hoe Heng Coffeeshop, Singapore",
+          "A narrow two-storey shophouse in the continuous row, pale plaster walls, red tiled pitched roof, tall timber shutters above the shopfront; doorway and windows open under the covered five-foot way.",
+          "B",
+          [29, 25]
+        ],
+        "w": [
+          "",
+          "Four Chinese men: Hainanese keeper tends the charcoal, coffee boy carries a tray, two patrons sit; plain cotton sam shirts, loose ankle-tied fu trousers, dark indigo or black, cloth shoes, bare heads and black hair; keeper holds kettle, server tray, guests cups.",
+          "B",
+          [29, 26]
+        ],
+        "t": [
+          "Brass kopi kettle",
+          "Round, low-bellied pot with lid, loop handle and long narrow spout, brass-gold, forearm-sized; muslin sock filter and stick; small porcelain cups and saucers on a wooden tray, palm-sized beside a person, with charcoal-grilled white toast.",
+          "B",
+          [30, 31]
+        ],
+        "x": [1, "Late 1919, 67 Killiney Road; renamed in 1992/93. Killiney Kopitiam brand name did not yet exist.", [29]]
+      }
+    },
+    "2": {
+      "out": "road",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "ledger", "w": 0, "r": "merchant"}, {"g": "serve", "h": "scroll", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "sex": "m",
+      "th": ["letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "paper", "wheels", "beans"],
+      "nm": "Singapore Foochow Association, 20 Craig Road, Singapore",
+      "at": [1.278, 103.842],
+      "say": {
+        "p": [
+          "Singapore Foochow Association, 20 Craig Road, Singapore",
+          "Narrow two-storey shophouse; plastered brick front with coloured tile bands, tiled pitched roof, timber shop doors and upper timber windows with glass; five-foot path, adjoining shops close on both sides, paved ground.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Foochow coffee-shop merchants gather around a low table to organize the guild; men in plain pale cotton short-sleeved shirts, broad dark trousers, short black hair and cloth shoes, bareheaded, one holding a folded account paper.",
+          "B",
+          [34, 35]
+        ],
+        "x": [0, "Guild formed 1921; independent registration 1922; renamed in 1928.", [34, 36]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop"}, {"g": "crank", "r": "partner"}, {"g": "rake", "r": "wife"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "th": ["tent", "case", "handmill", "fire", "pan", "sugar"],
+      "sky": "dawn",
+      "snd": ["fire", "grinder", "steam", "cups"],
+      "nm": "Telok Ayer Basin, Singapore",
+      "at": [1.279, 103.852],
+      "say": {
+        "p": [
+          "Telok Ayer Basin, Singapore",
+          "Narrow one-bay, single-storey coffee stall, open front under a tiled shophouse roof; timber counter and glass food case, wood framing, close stalls on either side, five-foot covered path and paved street.",
+          "B",
+          [37, 31]
+        ],
+        "w": [
+          "",
+          "Four people: Ah Koon and two partners set up coffee and toast service; his wife prepares kaya beside them. The men wear light cotton short-sleeved shirts, broad dark trousers, short hair and flat shoes.",
+          "B",
+          [37, 35]
+        ],
+        "t": [
+          "Ya Kun stall counter",
+          "Waist-high long timber counter with inset glass case; a hand-cranked manual grinder with hopper and drawer, coffee beans, roasting pan over firewood, sugar and margarine, and a small pouring kettle, arranged at waist level.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "Stall opened 1936, wife joined in 1936; formally registered 1944.", [37, 38]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "crank", "r": "wife"}, {"g": "crank"}, {"g": "pour", "h": "pot", "w": 0}],
+      "pw": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#5f6672", "f": "sandal", "x": [["jacket", "#433f49"]]},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "shorts", "d": "#b9a472", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["roaster", "bottle", "fire", "pot", "tins", "tray"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["fire", "machine", "water", "cups"],
+      "nm": "Telok Ayer Basin, Singapore",
+      "sg": "Ya Kun",
+      "at": [1.279, 103.849],
+      "say": {
+        "p": [
+          "Telok Ayer Basin, Singapore",
+          "Ya Kun was a coffee stall: a narrow, single-storey open timber counter beneath a low roof; dark wood, hard pale paving, neighboring stalls left and right, street beyond; roasting fire at the rear.",
+          "B",
+          [37, 39]
+        ],
+        "w": [
+          "Two workers",
+          "Loi roasts beans, brews and serves; his wife makes kaya and handles toast. He wears a pale cotton short-sleeved shirt and khaki shorts, bareheaded, dark cropped hair, sandals.",
+          "B",
+          [37, 40]
+        ],
+        "t": [
+          "Coffee roaster",
+          "A hand-turned cylindrical metal drum, hinged mouth and crank; the drum rotates over a wood fire, about waist-high. Ground coffee goes in a lidded cylindrical metal tin, dull silver, forearm-high; beans cool on a broad wooden tray.",
+          "B",
+          [37, 41]
+        ],
+        "x": [0, "1944 formal registration; stall operating since 1936.", [37, 42]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "tray", "w": 0, "r": "server"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}],
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["pot", "tray", "fire", "sugar", "newspaper"],
+      "sky": "day",
+      "snd": ["cups", "voices", "machine", "grinder"],
+      "nm": "Telok Ayer kopitiam, Singapore",
+      "sg": "Telok Ayer kopitiam",
+      "at": [1.279, 103.855],
+      "say": {
+        "p": [
+          "Telok Ayer kopitiam, Singapore",
+          "A narrow two-storey shophouse, about five metres wide, plastered walls, red clay-tile pitched roof, timber upper shutters, folding timber shopfront, open five-foot way; joined units flank it, concrete street outside.",
+          "B",
+          [43, 33]
+        ],
+        "w": [
+          "",
+          "One keeper at the counter, one server with a tray, and male guests at tables. Guests wear loose cotton pajamas and slippers, bareheaded with short dark hair; workers wear white cotton singlets, black short trousers and clogs.",
+          "B",
+          [41, 44]
+        ],
+        "t": [
+          "Coffee pot",
+          "A hand-high rounded dark-metal vessel with long spout and handle, kept warm on a charcoal grill; thick little white porcelain cups and saucers with floral motifs; wooden tray, small sugar bowl, water glass, folded newspaper on the table, spittoon below.",
+          "B",
+          [41, 44]
+        ],
+        "x": [0, "1950: more than 2,000 coffee shops across Singapore.", [43, 41]]
+      }
+    }
+  },
+  "f": [
+    [1819, 1959, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+    [1819, 1868, "flag-of-the-british-east-india-company-1801", "British East India Company flag", 3],
+    [1921, 1925, "flag-of-the-british-straits-settlements-19041925", "Straits Settlements", 0],
+    [1942, 1945, "merchant-flag-of-japan-1870", "Japan", 0],
+    [1946, 1950, "flag-of-singapore-19461952", "Colony of Singapore", 2.2],
+    [2000, 9999, "flag-of-singapore", "National Flag of Singapore", 0]
+  ]
+}

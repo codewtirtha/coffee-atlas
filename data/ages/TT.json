@@ -1,0 +1,671 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#e6d8b8",
+        "p": "check",
+        "l": "skirt",
+        "d": "#6f6558",
+        "q": "check",
+        "n": "K",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "r": "bun",
+        "f": "bare"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "round",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "shed",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#5f4230", "l": "basket"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "",
+          "Coarse unbleached osnaburg shift with short loose sleeves and plain knee-length petticoat; checked cotton headwrap over gathered hair; barefoot, little or no jewellery.",
+          "B",
+          [58, 59]
+        ],
+        "m": [
+          "",
+          "Loose coarse osnaburg shirt and knee-length drawers, a simple cap or kerchief, short hair, usually clean-shaven, barefoot.",
+          "B",
+          [59, 60]
+        ],
+        "h": [
+          "Ajoupa",
+          "Small raised rectangular timber-frame house, whitewashed tapia walls with ventilation gaps, steep palm-thatch roof, one open doorway and few small openings.",
+          "B",
+          [56, 57]
+        ],
+        "s": [
+          "Market house",
+          "Low, one-storey market hall, pale limewashed masonry, broad shingled roof, wide open entrance and adjoining stalls facing the square; coconut-oil street lamp nearby.",
+          "B",
+          [54, 55]
+        ],
+        "l": ["Mule", "Sturdy dark-brown pack mule with rope-tied produce panniers.", "B", [31, 61]],
+        "b": ["", "Open wooden boat for coastal and river passages.", "B", [31, 61]]
+      }
+    },
+    "1850": {
+      "w": {"g": "blouse", "c": "#dccaa4", "l": "skirt", "d": "#7c5a44", "n": "L", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "panel",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": 1,
+        "o": "lattice",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "bal", "awn", "bay", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "",
+          "Working Indo-Trinidadian woman: cotton jhula blouse and ghangari skirt under a long-sleeved work shirt; light orhni knotted behind, hair covered, simple sandals, little or no jewellery at fieldwork.",
+          "B",
+          [65]
+        ],
+        "h": [
+          "Ajoupa",
+          "Small raised cottage with wooden frame and earth-filled lattice panels, steep gabled galvanized-sheet roof, dormer, shuttered windows and a bright painted facade.",
+          "B",
+          [57, 64]
+        ],
+        "s": [
+          "Shop",
+          "Two-level commercial frontage with an overhanging gallery, cast-iron balcony rail, hanging awning, bright show windows and a lantern roof admitting light.",
+          "B",
+          [62, 63]
+        ],
+        "l": [
+          "Government railway freight train",
+          "Steam locomotive with low-sided goods wagons carrying produce.",
+          "B",
+          [66, 61]
+        ],
+        "b": ["", "Coastal cargo steamer.", "B", [66, 61]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "skirt",
+        "d": "#eae0c8",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#eae0c8",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Jhula and ghangari",
+          "A cotton blouse beneath a loose, long-sleeved work shirt, with a long skirt; plain light cotton headcloth, tied-back hair, simple sandals, little or no jewellery.",
+          "B",
+          [65, 71]
+        ],
+        "h": [
+          "Leepay house",
+          "A small, single-storey rural home with brown mud-and-cow-dung walls, a steep karat palm-leaf roof, one plain doorway and small open windows.",
+          "B",
+          [69, 70]
+        ],
+        "s": [
+          "Frederick Street shop",
+          "Two storeys, masonry fronts, broad plate-glass shop windows, iron upper galleries, hanging awnings and lantern-lit roofs; pale plaster and dark ironwork.",
+          "B",
+          [67, 68]
+        ],
+        "l": [
+          "Trinidad Government Railway freight train",
+          "Steam locomotive with freight wagons carrying produce.",
+          "B",
+          [72, 73]
+        ],
+        "b": [
+          "SS Trinidad and SS Tobago",
+          "Conventional inter-island steamships, each in the regular service and carrying cargo.",
+          "B",
+          [72, 73]
+        ]
+      }
+    },
+    "1960": {
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#a9bd84",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "concrete",
+        "c": "#efe6d2",
+        "r": "shed",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "x": ["noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "pickup", "c": "#c8a04a"},
+      "b": {"k": "ferry"},
+      "say": {
+        "m": [
+          "Shirt and trousers",
+          "A light cotton short-sleeved button shirt tucked into straight trousers; bareheaded, short-haired, clean-shaven, in leather shoes.",
+          "B",
+          [76]
+        ],
+        "h": [
+          "Ajoupa",
+          "Small raised cottage with timber frame and tapia-filled walls, steep galvanized roof, shuttered windows, front gallery, and brightly painted wooden trim.",
+          "B",
+          [75, 57]
+        ],
+        "s": [
+          "Breakfast Shed",
+          "Low concrete food stalls with open kitchen bays beneath a simple roof; rough wooden tables and benches stand outside, with open entrances, no glass shopfront or awning, plain concrete and timber.",
+          "B",
+          [74]
+        ],
+        "l": ["Owner-driver pickup", "Small road truck with open bed and four wheels, painted body.", "A", [77]],
+        "b": ["Inter-island ferry", "Passenger-and-cargo vessel between Trinidad and Tobago.", "A", [77]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#eae0c8", "n": "M", "s": "s", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["ver", "sign", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Light cotton dress",
+          "Knee- to calf-length, loose and often brightly patterned; hair loose or tied back, bareheaded, small earrings, flat sandals.",
+          "B",
+          [81, 82]
+        ],
+        "m": [
+          "",
+          "Cotton T-shirt or short-sleeved button shirt, slim jeans or light trousers, belt, low shoes or sandals; short high-cut hair, sometimes a trimmed beard, bareheaded.",
+          "B",
+          [83, 84]
+        ],
+        "h": [
+          "Concrete-block house",
+          "Usually a small, one-storey rectangle with pale-painted masonry walls, metal gable or hipped roof, modest glazed windows and a simple front door.",
+          "B",
+          [80]
+        ],
+        "s": [
+          "Full Bloom",
+          "Restored colonial timber house, two storeys, broad wraparound verandah and deck, tall shuttered windows, central door, painted pale walls, dark trim, small coffee sign and porch lamps.",
+          "B",
+          [78, 79]
+        ],
+        "l": [
+          "Isuzu 4×2 dropside lorry",
+          "Cab and open metal-sided bed, four road wheels, often white, carrying sacks and crates.",
+          "B",
+          [85, 86]
+        ],
+        "b": ["Container ship", "Steel-hulled cargo vessel serving the island ports.", "B", [85, 86]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "q": 1,
+      "who": [
+        {"g": "serve", "h": "plant", "w": 0, "r": "settler"},
+        {"g": "serve", "w": 0, "r": "porter"},
+        {"g": "point", "w": 0}
+      ],
+      "sex": "m",
+      "th": ["seedling"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "surf", "leaves", "voices"],
+      "nm": "Mouth of the Dry River, Port of Spain",
+      "at": [10.633, -61.517],
+      "say": {
+        "p": [
+          "Mouth of the Dry River, Port of Spain",
+          "A shallow tidal landing in mangrove-edged mudflats, with a rough wooden quay beside the water. Low, single-storey wattle-and-daub huts under palm-thatch roofs formed the hamlet behind; wet mud lay at the shore, open harbor beyond.",
+          "B",
+          [27, 28]
+        ],
+        "w": [
+          "",
+          "A small party of French-speaking Catholic settlers directs the landing; enslaved African workers, brought with planters, carry the plants.",
+          "C",
+          [29, 30]
+        ],
+        "x": [1, "1783 is the Cedula year, not a proven coffee-arrival date.", [31, 32]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}, {"g": "hoe", "h": "blade"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#8a6a4a",
+        "h": "turban",
+        "e": "#e3cf9f",
+        "f": "bare",
+        "x": [["frock", "#7c5a44"], ["vest", "#6f6558"], ["tie", "#7a2f2a"]]
+      },
+      "th": ["sack", "ledger"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["sack", "steps", "voices", "ship"],
+      "nm": "King’s Wharf, Port of Spain",
+      "at": [10.633, -61.517],
+      "say": {
+        "p": [
+          "King’s Wharf, Port of Spain",
+          "A 1838 notice proposed a 90-by-18-foot pitch-pine plank jetty extension on hardwood sleepers and masonry piers. Merchant houses backed the Marine Square waterfront; tidal mud and shallow harbor lay seaward. The lighthouse was.",
+          "B",
+          [33, 32]
+        ],
+        "w": [
+          "",
+          "A compact wharf group: porters shoulder coffee sacks, a merchant buys and a clerk records weights. Porters wear light cotton or linen shirts, loose trousers, headcloths or hats, and bare feet.",
+          "C",
+          [33, 34]
+        ]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["yard", "orn"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "point", "w": 0}, {"g": "point", "h": "plant"}],
+      "th": ["seedling", "kettle", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds"],
+      "nm": "St Ann’s Government House, Port of Spain",
+      "at": [10.675, -61.513],
+      "say": {
+        "p": [
+          "St Ann’s Government House, Port of Spain",
+          "Broad two-storey island-limestone house, square stair tower, galleries east and south; pale dressed-stone front, tall shuttered windows and pitched roof. Lawns, palms and ornamental shrubs spread before it; garden rises behind.",
+          "B",
+          [36, 37]
+        ],
+        "t": [
+          "Arabian and Liberian coffee",
+          "Knee-high potted seedlings with upright stems and opposite green leaves; Liberian bears very long, metallic-green leaves. Clay pots beside roughly dug two-foot pits, spaced ten feet apart with Moka between; hand spade.",
+          "C",
+          [38, 36]
+        ],
+        "x": [0, "1875 first Liberian plants; six named varieties and distribution documented by 1878.", [38, 39]]
+      }
+    },
+    "3": {
+      "who": [{"g": "serve", "h": "box", "r": "bearer"}, {"g": "lift", "h": "plant"}, {"g": "point", "h": "plant"}],
+      "th": ["seedling", "pot", "branch", "case"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["steps", "leaves", "birds"],
+      "say": {
+        "t": [
+          "Coffea robusta",
+          "Upright leafy tree, habit and leaf-size like Liberian coffee, with clusters of pure-white flowers and small round red berries; alongside, a wooden, glass-sided Wardian case holding a potted young plant, about waist-high.",
+          "C",
+          [40, 39]
+        ]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "hoe", "h": "hoe", "w": 0, "r": "gardener"}, {"g": "plant", "w": 0}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#8a7560", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["branch", "hoe"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["hoe", "birds", "leaves"],
+      "nm": "St. Clair Experiment Station, Port of Spain",
+      "at": [10.675, -61.523],
+      "say": {
+        "p": [
+          "",
+          "St. Clair Experiment Station, Port of Spain: at the northwest Savannah corner by Maraval and Serpentine Roads; open nursery beds and plant plots.",
+          "C",
+          [40, 37]
+        ],
+        "w": [
+          "",
+          "J. H. Hart oversees the trial; nursery staff tend seedlings and beds. Men wear light cotton shirts, loose trousers, broad-brimmed straw hats, short hair and bare feet; a hand hoe and notebook serve as work tools.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Coffea robusta",
+          "Branching shrub with leaves as large as Liberian coffee; dense clusters of white flowers and small spherical red berries. It about waist-high beside a worker, with a hand hoe and narrow wooden row tag.",
+          "C",
+          [40, 39]
+        ],
+        "x": [0, "1903, St. Clair Experiment Station; Congo Coffee (Coffea robusta).", [39, 42]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "walk", "h": "sack", "w": 0, "r": "porter"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#7c5a44", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["sack"],
+      "l_b": {"k": "barge", "w": 1},
+      "l_l": {"k": "truck", "c": "#41658a"},
+      "sky": "day",
+      "snd": ["sack", "wheels", "beans", "water"],
+      "nm": "Port of Spain Harbour, Port of Spain",
+      "at": [10.647, -61.511],
+      "say": {
+        "p": [
+          "Port of Spain Harbour, Port of Spain",
+          "Along shallow South Quay, low single-storey warehouses face loading doors onto the shore; rough pale walls, corrugated roofs, level quay, lighters beside it and larger ships anchored out.",
+          "C",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "Porters move sacks to the water; clerks tally them and merchants direct consignments. Men wear light cotton shirts, loose trousers, straw hats or caps, short hair and sturdy shoes or bare feet; ledgers and sack hooks in hand.",
+          "C",
+          [45, 41]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Rough brown jute, bulging rectangular forms with stitched mouths, each about shoulder-wide beside a person; chalk marks; a two-wheeled sack truck, wooden lighter and steam freighter anchored offshore.",
+          "C",
+          [44, 43]
+        ],
+        "x": [0, "1920s, Port of Spain Harbour, Trinidad.", [43, 46]]
+      }
+    },
+    "6": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "point", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "point", "h": "ledger", "w": 0, "r": "clerk"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#b9a472", "h": "straw", "e": "#dcbd7c"},
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["sack", "ledger"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "truck", "c": "#41658a"},
+      "sky": "day",
+      "snd": ["sack", "beans", "water", "gulls"],
+      "nm": "South Quay warehouses, Port of Spain",
+      "at": [10.655, -61.502],
+      "say": {
+        "p": [
+          "South Quay warehouses, Port of Spain",
+          "A long, one-storey frontage lines the quay; broad loading bays face the hard cargo apron, with sloops on the water and the harbour lookout beyond.",
+          "B",
+          [44, 47]
+        ],
+        "w": [
+          "",
+          "Three men: two porters roll coffee sacks on hand trucks; a clerk checks the load. They wear cotton shirts, khaki trousers, brimmed straw hats and leather shoes; the clerk carries a ledger and pencil.",
+          "B",
+          [45, 44]
+        ],
+        "t": [
+          "Trinidad coffee sacks",
+          "Rough tan jute bags, each about 200 lb, bulging and gathered at the mouth; two-wheel sack trucks carry them to a wooden cargo sloop, with a larger steamer offshore.",
+          "B",
+          [48, 45]
+        ],
+        "x": [1, "1951: 1.5 million lb produced; 13,010 cwt exported (1,457,120 lb), not 3m/2m.", [49, 48]]
+      }
+    },
+    "7": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "branch", "r": "farmer"}, {"g": "point", "h": "scroll"}, {"g": "plant", "h": "plant"}],
+      "th": ["branch", "letter"],
+      "sky": "day",
+      "wx": ["rain", "wind"],
+      "snd": ["rain", "leaves", "surf", "paper"],
+      "nm": "Tobago hillside smallholding, Tobago",
+      "at": [11.2, -60.7],
+      "say": {
+        "p": [
+          "Tobago hillside smallholding, Tobago",
+          "A low, one-storey timber house with a corrugated-metal roof and small openings stands behind a dirt yard; coffee shrubs and taller shade trees cover the slope, with trunks and roof sheets blown down.",
+          "B",
+          [50, 51]
+        ],
+        "t": [
+          "Tobago coffee shrubs",
+          "A sparse island crop recorded over four hectares, low woody plants with torn green leaves; shade-tree trunks lie across muddy ground, while salt-sprayed roof sheets are scattered beside wooden homes.",
+          "B",
+          [51, 50]
+        ],
+        "x": [1, "September 30, 1963; Tobago, not Trinidad.", [52, 50]]
+      }
+    }
+  },
+  "f": [
+    [1783, 1785, "flag-of-cross-of-burgundy", "Spanish Empire Cross of Burgundy (Trinidad)", 0],
+    [1785, 1797, "flag-of-spain-17851873-18751931", "Kingdom of Spain (Trinidad)", 0],
+    [1790, 1793, "flag-of-france-17901794", "French tricolour (Tobago)", 0],
+    [1801, 1802, "flag-of-the-united-kingdom-1-2", "United Kingdom Union flag (Trinidad and Tobago)", 0],
+    [1802, 1803, "flag-of-france-17941815-18301974-2020present", "French flag (Tobago)", 0],
+    [1803, 1838, "flag-of-the-united-kingdom-1-2", "United Kingdom Union flag (Trinidad and Tobago)", 0],
+    [1875, 1903, "flag-of-the-united-kingdom-1-2", "Union Flag of the United Kingdom", 0],
+    [1886, 1889, "flag-of-the-british-windward-islands-1886-1903", "Flag of the British Windward Islands", 0],
+    [1889, 1903, "flag-of-trinidad-and-tobago-18891958", "Flag of the Colony of Trinidad and Tobago", 2.2],
+    [1920, 1951, "flag-of-the-united-kingdom", "Union Flag", 0],
+    [1920, 1951, "flag-of-trinidad-and-tobago-18891958", "Colony of Trinidad and Tobago Blue Ensign", 3],
+    [1963, 1968, "flag-of-trinidad-and-tobago", "National flag of Trinidad and Tobago", 0],
+    [2000, 9999, "flag-of-trinidad-and-tobago", "National flag of Trinidad and Tobago", 0]
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "boubou", "c": "#ccd2b3", "n": "L", "h": "veil", "e": "#dccaa4", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "tiny",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "bale"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Qmedja",
+          "Long, loose white linen shirt beneath a plain djoubba; broad serouel and wool melhafa wrap, hair covered by the wrap, simple leather babouches, little or no jewellery.",
+          "B",
+          [59, 60]
+        ],
+        "h": [
+          "Ed-dwira",
+          "A small Algiers family courtyard house, rooms opening inward around a patio, stone and brick walls, upper terrace roof, pale limewashed surfaces and few street-facing openings.",
+          "B",
+          [57, 58]
+        ],
+        "s": [
+          "Qahwa",
+          "Open-air coffee place at the street, a ground-level gathering spot with an open serving side; simple tiled, arched style for the later built café form.",
+          "B",
+          [55, 56]
+        ],
+        "l": ["Mule", "Sturdy pack mule with a woven pack saddle and tied bales.", "B", [61]],
+        "b": ["", "Coastal sailing ship.", "B", [61]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "boubou",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "trouser",
+        "d": "#bccbca",
+        "h": "veil",
+        "e": "#f4ecda",
+        "f": "sandal",
+        "x": [["cloak", "#f4ecda"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#f0e2bf",
+        "b": 2,
+        "f": "sandal",
+        "x": [["vest", "#4b6fa0"], ["cloak", "#f0e2bf"], ["sash", "#b0392f"]]
+      },
+      "h": {"n": 1, "p": "court", "f": 1, "w": "mudbrick", "c": "#f4ead2", "r": "flat", "o": "tiny", "x": ["tab"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#d58a4c",
+        "r": "flat",
+        "o": "arch",
+        "x": ["arc", "tab", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "felucca"},
+      "say": {
+        "w": [
+          "Algéroise",
+          "A white cotton haïk wrapped over head and body; beneath, a chemise and ample seroual trousers; hair covered, colored leather slippers.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "",
+          "Algerian man: short loose-sleeved shirt, baggy trousers, blue vest and red sash; cream wool burnous, turban or red wool cap, bare calves, leather slippers and beard.",
+          "A",
+          [66, 65]
+        ],
+        "h": [
+          "Dār",
+          "The common family house was inward-facing, with rooms and galleries around a paved patio; thick brick, adobe and stone walls were lime-whitewashed, with a flat terrace roof and few small street openings.",
+          "B",
+          [57, 63]
+        ],
+        "s": [
+          "Café d’Apollon",
+          "An Algiers café in a building erected in 1838, with arcades and an open terrace among orange trees; its hall was decorated in an oriental style.",
+          "A",
+          [62]
+        ],
+        "l": ["Mule", "A pack mule for rough inland tracks, carrying balanced loads on a pack saddle.", "B", [67, 68]],
+        "b": ["Sandale", "A small Algerian coastal sailing vessel.", "B", [67, 68]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "boubou",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "trouser",
+        "d": "#efe4c9",
+        "h": "veil",
+        "e": "#f4ecda",
+        "r": "bun",
+        "f": "sandal",
+        "x": [["cloak", "#f4ecda"]]
+      },
+      "m": {
+        "g": "gown",
+        "c": "#efe4c9",
+        "n": "L",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "turban",
+        "e": "#8a5a38",
+        "f": "sandal",
+        "x": [["cloak", "#f6f0e1"]]
+      },
+      "h": {"n": 2, "p": "row", "w": "brick", "c": "#c0704a", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Haïk",
+          "Ample white wrap from head over shoulders to ankles, over loose ankle-gathered trousers and a simple dress; hair covered, flat leather slippers, little visible jewellery.",
+          "B",
+          [64, 71]
+        ],
+        "m": [
+          "Gandoura",
+          "Long square-cut shirt over loose trousers, topped by a plain white wool burnous with hood; wrapped turban and leather babouche slippers, without ceremonial embroidery.",
+          "B",
+          [44, 72]
+        ],
+        "h": [
+          "Ed-dar",
+          "Compact two-level family house, limestone and terracotta-brick walls in lime mortar, rooms turned inward around a courtyard; narrow street face, small openings, flat terrace roof, pale earth tones.",
+          "B",
+          [69, 70]
+        ],
+        "l": ["Road lorry", "Motor freight lorry on rubber tyres, with a load bed.", "B", [73, 74]],
+        "b": ["Caboteur", "Small coastal cargo vessel.", "B", [73, 74]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "M",
+        "s": "s",
+        "h": "veil",
+        "e": "#eae0c8",
+        "x": [["cloak", "#eae0c8"]]
+      },
+      "m": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "b": 2, "x": [["jacket", "#5f6672"]]},
+      "h": {"n": 2, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "s": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["lamp"], "z": "l", "sh": 1},
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "Working woman: light-colored head veil and loose cloak, covering the body except the eyes, feet and ankles; plain long undergarments and flat shoes, hair and jewellery concealed.",
+          "A",
+          [79]
+        ],
+        "m": [
+          "",
+          "Working man: conservative slacks, open-necked shirt and everyday jacket; short hair, bareheaded, beard not prominent; younger men wore jeans and Adidas sport shoes.",
+          "A",
+          [79]
+        ],
+        "h": [
+          "Dar",
+          "Compact two- or three-storey courtyard house, pale plastered walls, flat terrace roof, few small street openings and an inward square wast ed-dar courtyard, reached through a bent sqifa.",
+          "B",
+          [77, 78]
+        ],
+        "s": [
+          "Qahwa",
+          "A Casbah street café with a mosaic-faced frontage, low shopfront entrance, broad open window and flat roofline; pale plaster, blue-green tiles and a simple electric lamp.",
+          "C",
+          [75, 76]
+        ],
+        "l": ["Freight lorry", "A heavy road truck for ordinary goods.", "A", [80]],
+        "b": ["", "Coastal cargo ship.", "A", [80]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#ebe0c5",
+        "h": "hijab",
+        "e": "#eae0c8",
+        "m": 1,
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "polo", "c": "#dccaa4", "l": "trouser", "d": "#eae0c8", "s": "s", "b": 2},
+      "h": {"n": 3, "p": "court", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "sash", "x": ["tab", "yard"], "z": "s"},
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#b0835a", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "say": {
+        "w": [
+          "Everyday clothes",
+          "A light blouse or mid-thigh tunic with loose trousers, cotton or linen, in subdued colours; hair uncovered or under a light hijab, simple earrings and flat walking shoes.",
+          "B",
+          [83, 84]
+        ],
+        "m": [
+          "Everyday clothes",
+          "A short-sleeved polo shirt and clean, straight trousers in light cotton; uncovered short hair, sometimes a trimmed beard, and simple low shoes.",
+          "B",
+          [83, 85]
+        ],
+        "h": [
+          "Dar",
+          "A compact Casbah home, two or three storeys, white rendered walls, flat terrace, nearly blank street face with one door and few small openings; rooms open inward around a courtyard.",
+          "B",
+          [77, 82]
+        ],
+        "s": [
+          "Café El Olivo Verde",
+          "A ground-floor coffee bar on Boulevard Colonel Bougara, with large windows and an earthy terracotta, cream and olive-green frontage; a shaded sidewalk terrace is another Algiers café form.",
+          "A",
+          [81]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "flat",
+        "o": "tiny",
+        "x": ["stp", "tab"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "pour", "h": "scoop", "w": 0, "r": "seller"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#6f6558",
+        "p": "stripe",
+        "n": "L",
+        "l": "trouser",
+        "d": "#dbb79c",
+        "h": "turban",
+        "e": "#8a5a38",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["sack", "cups"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["water", "ship", "chairs", "cups"],
+      "nm": "Old Port Môle, Algiers",
+      "at": [36.784, 3.06],
+      "say": {
+        "p": [
+          "Old Port Môle, Algiers",
+          "A compact stone quay below the sea wall; a low, whitewashed port store with a flat terrace, broad timber loading door and small high openings.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Two adult men: a porter lowers the coffee sack; a seller measures beans and passes a cup. Both wear loose linen shirts, ample trousers, striped wool-or-silk caftans, wrapped turbans and leather slippers; hair covered.",
+          "B",
+          [30, 31]
+        ]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "flat",
+        "o": "arch",
+        "x": ["arc", "bay"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "w": 0, "r": "shopkeeper"},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "lift", "h": "lamp", "w": 0, "r": "bearer"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#7c5a44",
+        "n": "L",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["lamp"],
+      "sky": "day",
+      "snd": ["steps", "gulls", "surf"],
+      "nm": "Fondouk Kbira (Grand Café), Algiers",
+      "at": [36.784, 3.06],
+      "say": {
+        "p": [
+          "Fondouk Kbira (Grand Café), Algiers",
+          "The narrow funduq’s ground floor held shops, upper rooms lodgers; close its timber shutters for the siege. Whitewashed façade, tiny barred windows, projecting upper storey, cramped stone lane; arcades and shops flank it.",
+          "B",
+          [29, 34]
+        ],
+        "w": [
+          "",
+          "Two male civilians wait unarmed, one holding a small cup. White wrapped turbans hide their hair; loose cotton shirts, plain caftans, ample trousers, bare ankles and leather babouches.",
+          "B",
+          [34, 35]
+        ],
+        "x": [0, "5 July 1830.", [36, 33]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "mud", "c": "#b98a5a", "r": "flat", "o": "tiny", "z": "s"},
+      "who": [{"g": "drink", "h": "cup"}, {"g": "point", "h": "pot"}],
+      "no": ["cups"],
+      "sky": "dawn",
+      "snd": ["steps"],
+      "nm": "Kasbah of Mazagran, Mazagran",
+      "at": [35.896, 0.071],
+      "say": {
+        "p": [
+          "Kasbah of Mazagran, Mazagran",
+          "A small hilltop redoubt around a ruined mosque, with a low, rough mud wall joining a few houses; two cannons face the dusty, exposed slope, with the coastal plain and sea beyond.",
+          "B",
+          [37]
+        ],
+        "w": [
+          "",
+          "123 French Light Infantry of Africa defenders under Captain Lelièvre; Algerian fighters attack, with no stable total. French wear blue wool capotes, Africa caps, white gaiters, nailed shoes, and carry muskets and packs.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Mazagran drink",
+          "Coffee with water in a hand-held plain clay cup (some later accounts add eau-de-vie). The tall porcelain mazagran cup belongs to its later Berry manufacture.",
+          "B",
+          [38, 40]
+        ],
+        "x": [1, "1840 is the siege date, not a proven drink-invention date.", [38, 41]]
+      }
+    },
+    "3": {
+      "out": "road",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "server"},
+        {"g": "point", "w": 0, "r": "guest"},
+        {"g": "point", "w": 0, "r": "keeper"}
+      ],
+      "sex": "m",
+      "th": ["games", "pot"],
+      "sky": "dusk",
+      "snd": ["type", "cups", "voices", "wind"],
+      "nm": "Café de Batata, Kabylie",
+      "say": {
+        "p": [
+          "Café de Batata, Kabylie",
+          "A low, one-storey stone-and-earth room with a clay-tile roof on a mountain pass; narrow door, small window, close-set stone houses, rough sloping path.",
+          "B",
+          [2, 42]
+        ],
+        "w": [
+          "",
+          "Several male guests sit and play dominoes; the keeper tends the fire and a server carries drinks. Rural men wear long ganduras, natural-wool burnous, turbans and leather slippers; the guests hold small glasses.",
+          "B",
+          [43, 44]
+        ],
+        "x": [1, "1948 marks rural-café expansion, not this café’s opening date.", [45, 2]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "arch", "x": ["arc", "orn"], "z": "l"},
+      "who": [{"g": "rake", "h": "flag"}, {"g": "wave", "h": "box", "w": 1}],
+      "pw": {"g": "boubou", "c": "#e3cf9f", "n": "L", "h": "veil", "e": "#f4ecda", "r": "curl", "x": [["cloak", "#f4ecda"]]},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "x": [["jacket", "#5f6672"]]},
+      "th": ["flag", "crate"],
+      "sky": "day",
+      "snd": ["clap", "music", "street", "drums"],
+      "nm": "Grande Poste d’Alger, Algiers",
+      "at": [36.773, 3.059],
+      "say": {
+        "p": [
+          "Grande Poste d’Alger, Algiers",
+          "Broad, white neo-Moorish low-rise front, three high arches over carved wooden doors and a broad stair, upper arcade, corner turrets and green tilework; the Forum’s sloped forecourt opens before it, with city blocks and roads to either side.",
+          "A",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "An immense crowd of men, women and children fills the forecourt: adults march, wave flags, sing and dance; children follow. Women wear green skirts and white blouses, some white wool or silk haïks.",
+          "B",
+          [46, 48]
+        ],
+        "t": [
+          "Algerian national flag",
+          "Rectangular cloth, green half at the pole and white half outboard, red crescent and five-point star centered; sewn fabric flags, from hand-size to torso-high, held aloft. The parade fills the open street.",
+          "A",
+          [49, 50]
+        ],
+        "x": [1, "The metro station and postal-museum fittings came later.", [46, 51]]
+      }
+    },
+    "5": {
+      "in": "office",
+      "b": {"n": 8, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l", "x": ["stp"]},
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "official"},
+        {"g": "serve", "h": "scroll", "w": 0, "r": "official"},
+        {"g": "read", "h": "news", "w": 0, "r": "clerk"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49"},
+      "sex": "m",
+      "th": ["scroll", "book", "ink", "crate", "newspaper"],
+      "sky": "day",
+      "snd": ["pen", "paper", "street"],
+      "nm": "Palais du Gouvernement, Algiers",
+      "wd": "Décret exécutif n° 92-30 du 20 janvier 1992",
+      "at": [36.775, 3.057],
+      "say": {
+        "p": [
+          "Palais du Gouvernement, Algiers",
+          "Broad modernist concrete office block climbing a steep site, eight storeys on the boulevard face and thirteen uphill; long rectangular window rows, flat parapet, deep wings and government entrance; pale gray walls, paved steps and Forum forecourt before it, streets at both sides.",
+          "B",
+          [52, 53]
+        ],
+        "w": [
+          "",
+          "Two men stand for the officials: Sid Ahmed Ghozali signs; the economy minister’s report lies beside him. They wear dark wool suits, white cotton shirts, ties, dark trousers and polished leather shoes; short combed hair, bareheaded.",
+          "B",
+          [52]
+        ],
+        "t": [
+          "Executive Decree 92-30",
+          "A thin paper issue of Official Journal no. 06, rectangular pages in black French type, held at chest level beside an official; it defines green, roasted and ground coffee and their sale standards.",
+          "A",
+          [54, 52]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1830, 1962, "flag-of-france", "French tricolour", 0],
+    [1832, 1840, "flag-of-the-emirate-of-mascara", "Emirate of Abdelkader", 0],
+    [1962, 1962, "flag-of-france", "French flag", 0],
+    [1962, 1992, "flag-of-algeria", "Algerian national flag", 0],
+    [2000, 9999, "flag-of-algeria", "Flag of Algeria", 0]
+  ]
+}

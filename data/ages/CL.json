@@ -1,0 +1,297 @@
+{
+  "ages": {
+    "1850": {
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "p": "stripe",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["poncho", "#6f6558"], ["vest", "#6f6558"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["bal"],
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "half",
+        "c": "#f1e4c6",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["bal", "arc"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "steamer"},
+      "say": {
+        "m": [
+          "Trabajador",
+          "Hat, shirt, vest, underclothes, socks and boots; a wool poncho, plain, striped or ornamented, worn over the shirt.",
+          "B",
+          [55, 56]
+        ],
+        "h": [
+          "Casa de Purén",
+          "Timber structure with exposed wood, steeply pitched roof and balcony; walls clad in imported European sheet metal.",
+          "B",
+          [54, 35]
+        ],
+        "s": [
+          "Fábrica de café de higo",
+          "Two-storey street-facing building, first-floor portico, second-floor balcony and paired lookout towers; steep roof, exposed timber, imported sheet-metal cladding.",
+          "A",
+          [35, 54]
+        ],
+        "l": ["Mula carguera", "Pack mule bearing paired loads over a saddle; Purén had no railway yet.", "B", [57, 58]],
+        "b": ["", "Coastal steamship.", "B", [57, 58]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "jumper",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#50719a",
+        "r": "long",
+        "f": "sneak",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#50719a",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "flat",
+        "o": "wide",
+        "x": ["awn", "sign"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["moka", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Mujer",
+          "Bareheaded, dark hair loose; plain dark cotton polera, straight blue jeans, light sweater or jacket, low white sneakers, small earrings.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Hombre",
+          "Bareheaded, short dark hair, clean-shaven; plain cotton polera under a dark polerón or light jacket, blue jeans, low-top sneakers.",
+          "B",
+          [64, 63]
+        ],
+        "h": [
+          "Departamento",
+          "Compact 45-m² flat in an apartment block; masonry exterior, rectangular windows, flat roof, pale gray finish.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Café Altura",
+          "Street-level frontage, café sign above a cream awning, glazed shopfront and entrance, wooden bench beside the door.",
+          "A",
+          [59]
+        ],
+        "l": ["Camión de carga", "White tractor cab, multi-axle box trailer, black rubber tires.", "B", [65, 66]],
+        "b": ["Buque de carga", "Long steel hull with stacked colored containers.", "B", [65, 66]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["arc", "bal", "col", "yard"],
+        "z": "m"
+      },
+      "who": [{"g": "pour", "h": "sack", "r": "worker"}, {"g": "crank", "r": "worker"}, {"g": "point", "h": "box"}],
+      "no": ["roaster"],
+      "th": ["sack", "packets"],
+      "sky": "day",
+      "snd": ["paper", "fire"],
+      "nm": "Casa Schmidlin, Purén",
+      "sg": "Casa Schmidlin",
+      "at": [-38.028, -73.066],
+      "say": {
+        "p": [
+          "Casa Schmidlin, Purén",
+          "Two street-side volumes, a two-storey timber façade with grey European sheet-metal cladding, steep pitched roof, wood doors and sash windows; central portico below a second-floor balcony, paired lookout towers at the ends; garden and basins behind, bare-earth approach.",
+          "B",
+          [34, 35]
+        ],
+        "x": [0, "1897; Casa Schmidlin, Purén.", [35, 36]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "wide",
+        "x": ["awn", "stp", "tab"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "walk", "h": "filter", "r": "barista"}
+      ],
+      "th": ["espresso", "microscope", "tray", "book"],
+      "sky": "grey",
+      "snd": ["grinder", "steam", "cups"],
+      "nm": "Coffee Culture, Maipú",
+      "sg": "Coffee Culture",
+      "at": [-33.508, -70.76],
+      "say": {
+        "p": [
+          "Coffee Culture, Maipú",
+          "Restored compact corner house at General Ordóñez and Manuel Rodríguez; grey-blue entrance under an awning, short steps, glazed street windows, pale plaster walls and low roof; sidewalk outside.",
+          "B",
+          [37, 38]
+        ],
+        "t": [
+          "Dalla Corte Evolution",
+          "Counter-height, boxy stainless-steel two-group espresso machine with boiler, gauge, portafilter handles and steam wand; white ceramic cups and saucers on a small tray; glass brewing flask and filter, water glasses and plates on tables, with books on shelves.",
+          "B",
+          [39, 37]
+        ],
+        "x": [1, "2011 (also reported as 2012). First lots came from Peru and Nicaragua.", [40, 37]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {"n": 1, "p": "rect", "w": "mud", "c": "#b0835a", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "tiny", "z": "m"},
+      "who": [{"g": "plant"}, {"g": "read", "h": "box", "r": "agronomist"}, {"g": "point", "h": "sack"}],
+      "no": ["rows"],
+      "th": ["branch", "letter", "crate", "sack"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "wind", "steps"],
+      "nm": "Rapa Nui (Easter Island), Chile",
+      "at": [-27.125, -109.333],
+      "say": {
+        "p": [
+          "Rapa Nui (Easter Island), Chile",
+          "Open highland plots with scattered old coffee shrubs among grass and low scrub; uneven earth underfoot, grassy slopes beyond. The 2017 accounts describe an outdoor exploration.",
+          "B",
+          [41]
+        ],
+        "t": [
+          "_Coffea arabica_",
+          "Small-tree form with opposite glossy elliptical leaves, white flowers and red berries; beside it, a paper sample bag, pocket notebook, pencil and hand lens, each hand-sized.",
+          "C",
+          [42, 43]
+        ],
+        "x": [1, "2017 reports describe exploration of existing wild coffee, not discovery of a new species.", [41, 44]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [
+        {
+          "g": "serve",
+          "h": "cup",
+          "r": "server",
+          "s": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#433f49", "x": [["apron", "#dbb79c"]]}
+        },
+        {"g": "drink", "h": "cup", "r": "guest", "s": {"g": "jumper", "c": "#ccd2b3", "l": "trouser", "d": "#7c5a44"}}
+      ],
+      "pm": {"g": "jumper", "c": "#ccd2b3", "l": "trouser", "d": "#7c5a44", "x": [["apron", "#dbb79c"]]},
+      "th": ["cups", "grinder2"],
+      "sky": "day",
+      "snd": ["grinder", "cups", "voices", "steps"],
+      "nm": "Pueblito de Los Dominicos, Las Condes (Santiago)",
+      "sg": "ExpoCafé",
+      "at": [-33.408, -70.542],
+      "say": {
+        "p": [
+          "Pueblito de Los Dominicos, Las Condes (Santiago)",
+          "Low, one-storey adobe cottages with straw roofs, small timber doors and windows, earth lanes and brown walls; the parish church adjoins the craft village, with eleven fair stands along its lanes.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "The first fair drew 4,023 visitors among eleven stands; exhibitors brew and explain, visitors sample and talk. Guests in everyday shirts, sweaters, trousers or skirts and street shoes.",
+          "C",
+          [47, 45]
+        ],
+        "x": [0, "2018, first site: Pueblito de Los Dominicos.", [45, 47]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "write", "h": "pen"}, {"g": "pour", "h": "pot"}],
+      "no": ["espresso"],
+      "th": ["tins", "certificate", "kettle", "cups"],
+      "sky": "grey",
+      "snd": ["steam", "type", "water", "cups"],
+      "at": [-33.457, -70.648],
+      "say": {
+        "t": [
+          "Nescafé instant coffee",
+          "Brown soluble granules in a hand-high silver aluminum tin with lid and printed label; metal teaspoon, glazed ceramic mug, kettle.",
+          "B",
+          [48, 49]
+        ]
+      }
+    }
+  },
+  "f": [[1817, 9999, "flag-of-chile", "Flag of Chile", 0], [2000, 9999, "flag-of-chile", "National flag of Chile", 0]]
+}

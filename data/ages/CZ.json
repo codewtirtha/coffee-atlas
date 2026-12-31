@@ -1,0 +1,428 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "b": {"k": "raft"},
+      "say": {
+        "h": [
+          "Měšťanský dům",
+          "Compact, narrow street-fronted plastered masonry house, two storeys, pitched shingle roof, small divided glass windows.",
+          "B",
+          [46, 47]
+        ],
+        "s": [
+          "Kafírna",
+          "At the Lesser Town end of Charles Bridge, Deodatus first sold coffee from a wooden hut; later he moved into a shop beside the tower, in the former customs house.",
+          "A",
+          [27]
+        ],
+        "l": ["Formanský vůz", "Large timber freight wagon on four wheels, horse-drawn, loaded with goods.", "C", [48, 49]],
+        "b": ["", "Vltava cargo boat or timber raft, hauled upstream by horses.", "C", [48, 49]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "felt",
+        "e": "#2f2b30",
+        "r": "bun",
+        "x": [["jacket", "#6f6558"]]
+      },
+      "h": {
+        "n": 4,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 4,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "louvre",
+        "x": ["bay", "sign"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#46403c"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Blůza and sukně",
+          "A plain light cotton blouse, dark wool skirt gathered to the ankle, simple fitted jacket; hair pinned beneath a modest hat, black leather lace-up shoes, little jewellery.",
+          "B",
+          [53, 54]
+        ],
+        "h": [
+          "Činžovní dům",
+          "A compact four-storey rental block with a light rendered façade, repeated tall double-sash windows and a steep gabled roof.",
+          "B",
+          [51, 52]
+        ],
+        "s": [
+          "Café Louvre",
+          "Multi-storey pale façade with projecting oriel windows; red Café Louvre lettering and a dated sign by a window; the café occupied the first floor.",
+          "B",
+          [50]
+        ],
+        "l": ["Steam freight train", "Dark locomotive hauling iron freight wagons on paired wheels.", "B", [55, 56]],
+        "b": ["", "Vltava cargo barge.", "B", [55, 56]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#efe4c9", "l": "trouser", "d": "#50719a", "s": "s", "r": "long", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "baggy", "d": "#6f4a80", "r": "crop", "x": [["jacket", "#6f4a80"]]},
+      "h": {"n": 5, "p": "block", "w": "panel", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Džíny",
+          "Loose blue denim trousers; halenka and a bright, slightly oversized bunda or kabát in cotton or synthetic cloth; bareheaded, simple shoulder-length hair, low leather shoes, small earrings.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "Oblek",
+          "Loose purple jacket and trousers, mustard košile, wide brown kravata; bareheaded, short hair, clean-shaven, black leather polobotky.",
+          "B",
+          [63, 64]
+        ],
+        "h": [
+          "Panelák",
+          "Long, multi-storey prefabricated-concrete block, formerly gray, flat roof, repeated rectangular windows and projecting balconies; ordinary flats about 60 square metres.",
+          "B",
+          [59, 60]
+        ],
+        "s": [
+          "Café Slavia",
+          "Three-storey brick-and-reinforced-concrete corner block; broad first-floor café windows above street-level shop and tavern doors, with two residential floors above.",
+          "B",
+          [58]
+        ],
+        "l": ["Nákladní vlak", "Locomotive hauling freight wagons on steel rails.", "B", [65, 66]],
+        "b": ["", "Elbe cargo vessel.", "B", [65, 66]]
+      }
+    },
+    "2000": {
+      "m": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "m"},
+      "l": {"k": "artic", "c": "#567f4d"},
+      "b": {"k": "barge"},
+      "say": {
+        "m": [
+          "",
+          "Bareheaded, short hair, clean-shaven; a white cotton tričko, blue džíny, a short zip jacket and light trainers.",
+          "B",
+          [69, 70]
+        ],
+        "h": [
+          "Bytový dům",
+          "A multi-storey apartment building with pale rendered walls, regularly spaced windows and a flat roof; a contemporary Prague example has eight flats.",
+          "B",
+          [67, 68]
+        ],
+        "l": [
+          "Silniční nákladní doprava",
+          "An articulated lorry with a tractor cab and box trailer, black rubber tires, commonly white or pale-colored bodywork.",
+          "B",
+          [71, 72]
+        ],
+        "b": ["", "Motor cargo vessel with a pusher barge on the Elbe.", "B", [71, 72]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "who": [{"g": "pour", "h": "pot"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "no": ["espresso"],
+      "th": ["fire", "pot", "tray"],
+      "sky": "late",
+      "snd": ["fire", "cups", "voices", "steps"],
+      "at": [49.195, 16.607],
+      "say": {
+        "t": [
+          "Coffee service",
+          "Small lidded black metal pot with handle and spout, charcoal pan; palm-sized rounded glazed Kütahya ceramic cup, handleless, on a saucer; wooden tray, teaspoon and plain table.",
+          "B",
+          [23, 24]
+        ],
+        "x": [0, "1702; Achmet’s first café, Brno (town-centre point).", [25, 26]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "pour", "h": "pot", "w": 0}, {"g": "drink", "h": "cup", "w": 0}, {"g": "serve", "h": "cup", "w": 0}],
+      "pm": {
+        "g": "tunic",
+        "c": "#e3cf9f",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#dccaa4",
+        "f": "sandal",
+        "x": [["frock", "#5f6672"], ["vest", "#7c5a44"], ["sash", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["fire", "pot", "tray", "sugar"],
+      "sky": "day",
+      "snd": ["fire", "steam", "cups", "steps"],
+      "nm": "Deodat’s Hut by the Bridge, Prague",
+      "at": [50.087, 14.408],
+      "say": {
+        "p": [
+          "Deodat’s Hut by the Bridge, Prague",
+          "Low single-storey timber stall among bridge-end shops, plank walls, pitched roof, door and serving hatch; bridge masonry and neighboring stalls, cobbled ground. Inside: narrow counter, charcoal brazier, candlelight and plank floor.",
+          "C",
+          [27]
+        ],
+        "w": [
+          "",
+          "One keeper, Jiří Deodat, pours; passing customers drink standing. He wears a turban, long Arab coat over tunic, sash, wide trousers and upturned leather slippers.",
+          "B",
+          [27, 28]
+        ],
+        "t": [
+          "Silver coffee service",
+          "Hand-sized pot with handle and narrow spout; coal brazier; flat wooden tray, small cups in a box, sugar and water. Cups are palm-sized.",
+          "A",
+          [27, 23]
+        ],
+        "x": [1, "1714; first confirmed café at Lesser Town end of Charles Bridge, not U Zlatého hada.", [27, 29]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 4,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["ver", "orn"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "tray", "w": 0, "r": "waiter"}, {"g": "drink", "h": "cup", "w": 0, "r": "patron"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#2f2b30", "x": [["jacket", "#2f2b30"], ["tie", "#2f3d5c"]]},
+      "sex": "m",
+      "th": ["tray", "pot", "sugar", "newspaper"],
+      "sky": "dusk",
+      "snd": ["voices", "cups", "steps", "wheels"],
+      "nm": "Palác Lažanských, Prague",
+      "sg": "Café Slavia",
+      "wd": "Kavárna Slavia",
+      "at": [50.082, 14.412],
+      "say": {
+        "p": [
+          "Palác Lažanských, Prague",
+          "Broad four-storey Neo-Renaissance corner palace, rusticated lower walls, rows of rectangular windows, central arched portal, hipped roof and corner roof towers; National Theatre faces it across the street, Vltava beside it.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Three men: one patron reads a paper, the keeper watches the room, and a waiter serves coffee. Patron and keeper wear dark wool frock coats, waistcoats, stiff white collars, neckties, straight trousers and polished boots.",
+          "C",
+          [31, 32]
+        ],
+        "t": [
+          "Coffee service",
+          "A small white porcelain cup with loop handle on saucer; a squat metal pot with lid, spout and arched handle; a low metal tray; water glass, sugar bowl, spoon, newspapers in a wooden reading rack.",
+          "C",
+          [29, 33]
+        ],
+        "x": [0, "Café Nová Slavia began in 1882; Slavia reopened in 1884.", [34, 35]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 4, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "louvre", "x": ["orn"], "z": "l", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "read", "h": "scroll", "w": 0, "r": "student"},
+        {"g": "point"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "felt",
+        "e": "#3b3a40",
+        "m": 1,
+        "r": "bun",
+        "x": [["vest", "#8a7560"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#8a7560",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["vest", "#8a6a4a"]]
+      },
+      "th": ["tray", "pot", "sugar", "newspaper"],
+      "sky": "dusk",
+      "wx": ["wet"],
+      "snd": ["voices", "cups", "steps", "wheels"],
+      "nm": "Café Louvre, Prague",
+      "sg": "Café Louvre",
+      "wd": "nově zřízenou kavárnu Louvre",
+      "at": [50.082, 14.419],
+      "say": {
+        "p": [
+          "Café Louvre, Prague",
+          "First-floor café in the new multi-storey Louvre Palace, an ornate Neo-Renaissance townhouse on Ferdinand Avenue; broad masonry frontage, repeated upper windows and street entrance below, neighboring façades along the paved avenue.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "Five figures: two male students discuss papers, a woman reads, keeper minds doorway, waiter serves. Men wear dark wool frock coats, waistcoats, stiff white collars, ties, trousers, polished boots.",
+          "C",
+          [38, 39]
+        ],
+        "t": [
+          "Coffee service",
+          "White porcelain cup and saucer; rounded metal coffee pot with lid, spout and loop handle; metal tray, water glass, sugar dish and spoon; newspapers in wooden racks, billiard cues and balls.",
+          "C",
+          [29, 33]
+        ],
+        "x": [0, "1902, then Ferdinandova třída (now Národní třída).", [40, 41]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "crank", "r": "roaster"},
+        {"g": "pour", "h": "scoop", "w": 0},
+        {"g": "lift", "h": "box", "w": 0, "r": "brother"}
+      ],
+      "th": ["roaster", "money", "bottle", "tray", "packets", "bike"],
+      "l_l": {"k": "bike"},
+      "sky": "dawn",
+      "snd": ["beans", "paper", "bell"],
+      "nm": "Dadák's Zašovská Street shop, Valašské Meziříčí",
+      "sg": "Dadák",
+      "wd": "ARNOST DADÁK",
+      "at": [49.472, 17.971],
+      "say": {
+        "p": [
+          "Dadák's Zašovská Street shop, Valašské Meziříčí",
+          "Narrow two-storey plastered house, tiled pitched roof; painted name above a ground-floor shopfront, central door flanked by windows. Low adjoining houses on both sides, street directly before it.",
+          "B",
+          [42, 43]
+        ],
+        "x": [1, "1905 began in a mixed-goods shop.", [42, 43]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "who": [{"g": "lift", "h": "box", "r": "operator"}, {"g": "point", "h": "pot"}],
+      "th": ["roaster", "packets"],
+      "sky": "grey",
+      "snd": ["machine", "beans", "steam"],
+      "sg": "Jihlavanka",
+      "wd": "JIHLAVANKA, B",
+      "at": [49.4, 15.591],
+      "say": {
+        "t": [
+          "Tchibo RFB hot-air roaster",
+          "Fixed twin steel chambers; circulating hot air tumbles beans in the first, then cools them in the second. Red flexible-film pouch, upright narrow rectangle, hand-high.",
+          "B",
+          [44, 45]
+        ],
+        "x": [1, "It did not replace it.", [44, 45]]
+      }
+    }
+  },
+  "f": [
+    [1884, 1905, "flag-of-the-habsburg-monarchy", "Austro-Hungarian imperial flag (black and yellow)", 1],
+    [1993, 9999, "flag-of-the-czech-republic", "Flag of the Czech Republic", 0],
+    [2000, 2026, "flag-of-the-czech-republic", "Czech Republic national flag", 0]
+  ]
+}

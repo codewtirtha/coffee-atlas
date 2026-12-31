@@ -1,0 +1,454 @@
+{
+  "iso": "MC",
+  "name": "Monaco",
+  "region": "Europe",
+  "sub": "Western Europe",
+  "grows": "no",
+  "culture": "Monaco’s coffee culture blends French café leisure with Italian espresso intensity, centered on terrace people-watching, breakfast pastries and quick counter coffees. The historic Café de Paris on Place du Casino shaped Monte-Carlo’s café terraces from 1868, while modern specialty bars now explain beans and brewing methods. Typical orders include espresso, café allongé, noisette and café crème, often accompanied by croissants or hot chocolate.",
+  "cultureSrc": "https://monacopratique.com/en/guide/coffee-cafes/",
+  "growing": "Monaco has no recorded green-coffee production; FAO data shown by Our World in Data reports “No data” for Monaco in the 2024 production dataset.",
+  "growingSrc": "https://ourworldindata.org/grapher/coffee-bean-production",
+  "capital": "Monaco",
+  "lang": "fr-FR",
+  "top": 788,
+  "recipes": [
+    {
+      "id": "recipe:mc-31046a6a",
+      "n": "Café Noisette",
+      "ing": "56 g plain roasted espresso grounds, divided into four 14 g doses; 40 g whole milk",
+      "how": "Warm an espresso machine, dose 14 g per basket, tamp level and extract 40 g espresso into demitasse cups; gently warm 10 g milk per cup to about 140–150°F and add to each espresso.",
+      "src": "https://elfahras.com/en/recipes/cuisine/monaco/monaco-marlow-inspired-cafe-noisette/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Pulls the standard espresso base for counter coffee",
+      "src": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "m": "espresso"
+    },
+    {
+      "n": "V60 pour-over",
+      "use": "Brews filter single-origin coffees",
+      "src": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Chemex",
+      "use": "Brews clearer filter coffee for tasting",
+      "src": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "m": "chemex"
+    },
+    {
+      "n": "French press",
+      "use": "Immersion brewing with fuller body",
+      "src": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "m": "press"
+    },
+    {
+      "n": "Cold brew setup",
+      "use": "Steeps coffee cold for iced service",
+      "src": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "m": "colddrip"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mc-cafe_de_paris_monte_carlo-monte_carlo",
+      "n": "Café de Paris Monte-Carlo",
+      "city": "Monte-Carlo",
+      "kind": "Historic brasserie café",
+      "t": "heritage",
+      "why": "Monte-Carlo’s iconic 1868 casino-square brasserie with a grand terrace.",
+      "order": "Espresso or café crème on the terrace",
+      "addr": "Place du Casino, 98000 Monaco",
+      "x": 3.008,
+      "y": -0.182,
+      "lat": 43.73959,
+      "lon": 7.42786,
+      "prec": "venue",
+      "hours": "Daily 8:00–1:00",
+      "web": "https://www.montecarlosbm.com/en/restaurant-monaco/le-cafe-de-paris-monte-carlo",
+      "rail": "Monaco - Monte Carlo (690 m)",
+      "bus": "Place du Casino (50 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.739587%2C7.42786",
+      "src": "https://www.montecarlosbm.com/en/restaurant-monaco/le-cafe-de-paris-monte-carlo"
+    },
+    {
+      "id": "venue:mc-gran_caffe_monaco-monaco",
+      "n": "Gran Caffè Monaco",
+      "city": "Monaco",
+      "kind": "Neighbourhood café",
+      "t": "cafe",
+      "why": "Local café on Rue Grimaldi promoting fresh croissants and its coffee menu.",
+      "order": "Flat white or double espresso",
+      "addr": "57 Rue Grimaldi, 98000 Monaco",
+      "x": 2.223,
+      "y": -0.603,
+      "lat": 43.73693,
+      "lon": 7.421,
+      "prec": "address",
+      "hours": "Mon–Fri 08:00–22:00; Sat 10:00–20:00; Sun closed",
+      "web": "https://grancaffe.mc/en/contact/",
+      "rail": "Monaco - Monte Carlo (190 m)",
+      "bus": "Place Sainte-Dévote (Gare) (20 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.736931%2C7.421004",
+      "src": "https://grancaffe.mc/en/contact/"
+    },
+    {
+      "id": "venue:mc-a_roca_saint_charles-saint_charles",
+      "n": "A Roca Saint Charles",
+      "city": "Saint-Charles",
+      "kind": "Neighbourhood bakery-café",
+      "t": "cafe",
+      "why": "Discreet Saint-Charles corner café anchoring the neighbourhood morning ritual.",
+      "order": "Morning coffee and Monegasque pastry",
+      "addr": "3 Avenue Saint-Charles, Monaco",
+      "x": 2.867,
+      "y": 0.212,
+      "lat": 43.74207,
+      "lon": 7.42664,
+      "prec": "venue",
+      "hours": "Mon–Fri 08:00–14:50; Sat 08:00–13:30",
+      "web": "https://www.aroca.mc/",
+      "rail": "Monaco - Monte Carlo (710 m)",
+      "bus": "Saint-Charles (60 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.742075%2C7.426637",
+      "src": "https://monacoeditorial.com/places/a-roca-saint-charles/"
+    },
+    {
+      "id": "venue:mc-chocolaterie_de_monaco-monaco_ville",
+      "n": "Chocolaterie de Monaco",
+      "city": "Monaco-Ville",
+      "kind": "Palace chocolate tea room",
+      "t": "cafe",
+      "why": "1920 chocolate maker and palace supplier with a tea room near the Rock.",
+      "order": "Thick hot chocolate or espresso",
+      "addr": "Place de la Visitation, 98000 Monaco",
+      "x": 2.66,
+      "y": -1.484,
+      "lat": 43.73137,
+      "lon": 7.42482,
+      "prec": "venue",
+      "hours": "Mon, Tue, Thu–Sat 9:30–12:00 and 13:30–18:00; Wed and Sun closed",
+      "rail": "Monaco - Monte Carlo (880 m)",
+      "bus": "Monaco Ville (le Rocher) (50 m)",
+      "said": "A visitor called the thick Italian hot chocolate the best they had ever had and said service was excellent.",
+      "saidSrc": "https://wanderlog.com/place/details/1145265/chocolaterie-de-monaco",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.731373%2C7.42482",
+      "src": "https://wanderlog.com/place/details/1145265/chocolaterie-de-monaco"
+    },
+    {
+      "id": "venue:mc-cova_monte_carlo-monte_carlo",
+      "n": "Cova Monte-Carlo",
+      "city": "Monte-Carlo",
+      "kind": "Milanese pastry café",
+      "t": "cafe",
+      "why": "Milanese pasticceria presenting counter coffee as a ritual amid refined pastries.",
+      "order": "Counter cappuccino with pastry",
+      "addr": "19 Boulevard des Moulins, 98000 Monaco",
+      "x": 3.023,
+      "y": 0.329,
+      "lat": 43.74281,
+      "lon": 7.428,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30–20:00; Sat 8:00–20:00; Sun 9:00–17:00",
+      "web": "https://www.pasticceriacova.com/en/pages/boulevard-des-moulins",
+      "rail": "Monaco - Monte Carlo (850 m)",
+      "bus": "Saint-Charles (10 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.74281%2C7.427999",
+      "src": "https://www.pasticceriacova.com/en/pages/boulevard-des-moulins"
+    },
+    {
+      "id": "venue:mc-cafe_semplice_monaco-la_condamine",
+      "n": "Café Semplice Monaco",
+      "city": "La Condamine",
+      "kind": "Italian café",
+      "t": "cafe",
+      "why": "Port-side Italian café designed for morning coffee through evening aperitivo.",
+      "order": "Espresso or cappuccino",
+      "addr": "25 Boulevard Albert 1er, 98000 Monaco",
+      "x": 2.235,
+      "y": -0.708,
+      "lat": 43.73627,
+      "lon": 7.42112,
+      "prec": "address",
+      "web": "https://www.cafesemplice.com/en/home-menu-english/",
+      "rail": "Monaco - Monte Carlo (260 m)",
+      "bus": "Place Sainte-Dévote (Gare) (60 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.736272%2C7.421116",
+      "src": "https://www.cafesemplice.com/en/home-menu-english/"
+    },
+    {
+      "id": "venue:mc-cafe_lacoste-monte_carlo",
+      "n": "Café Lacoste",
+      "city": "Monte-Carlo",
+      "kind": "Beachside fashion café",
+      "t": "cafe",
+      "why": "Beachside sport-chic café with tennis-and-golf themed food and creative coffee.",
+      "order": "Creative latte or breakfast",
+      "addr": "Le Méridien Beach Plaza, 22 Avenue Princesse Grace, 98000 Monaco",
+      "x": 2.859,
+      "y": -0.07,
+      "lat": 43.7403,
+      "lon": 7.42656,
+      "prec": "city",
+      "hours": "Daily 9:00–2:00",
+      "web": "https://www.lacoste.com/us/news-events/cafe-lacoste-meridien-in-monaco.html",
+      "said": "Sport-chic French café with beachside seating; the pistachio Crocodile dessert and signature cocktails are the highlights.",
+      "saidSrc": "https://www.postcard.inc/places/le-cafe-lacoste-monaco-R4cI0Bx4lWw",
+      "caution": "May have closed; not confirmed",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Lacoste%2C%20Le%20M%C3%A9ridien%20Beach%20Plaza%2C%2022%20Avenue%20Princesse%20Grace%2C%2098000%20Monaco%2C%20Monaco",
+      "src": "https://www.lacoste.com/us/news-events/cafe-lacoste-meridien-in-monaco.html"
+    },
+    {
+      "id": "venue:mc-casa_del_caffe-monte_carlo",
+      "n": "Casa del Caffè",
+      "city": "Monte-Carlo",
+      "kind": "Italian coffee house",
+      "t": "cafe",
+      "why": "Park Palace coffee house serving traditional Italian espresso and light lunches.",
+      "order": "Italian espresso or chai latte",
+      "addr": "25 Avenue de la Costa, 98000 Monaco",
+      "x": 2.442,
+      "y": -0.471,
+      "lat": 43.73777,
+      "lon": 7.42292,
+      "prec": "street",
+      "hours": "Mon–Fri 7:00–20:00; Sat 7:00–19:00; Sun closed",
+      "rail": "Monaco - Monte Carlo (280 m)",
+      "bus": "Ostende (80 m)",
+      "said": "Visitors praised the quiet terrace, friendly service and good coffee near the casino.",
+      "saidSrc": "https://wanderlog.com/place/details/2867305/casa-del-caff%C3%A8",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Casa%20del%20Caff%C3%A8%2C%2025%20Avenue%20de%20la%20Costa%2C%2098000%20Monaco%2C%20Monaco",
+      "src": "https://wanderlog.com/place/details/2867305/casa-del-caff%C3%A8"
+    },
+    {
+      "id": "venue:mc-artcafe_esplanade_de_la_gare-monaco",
+      "n": "ArtCafé Esplanade de la Gare",
+      "city": "Monaco",
+      "kind": "Espresso bar",
+      "t": "cafe",
+      "why": "Station-esplanade espresso bar with a distinctive harbour view.",
+      "order": "Artisan-roasted espresso",
+      "addr": "Esplanade de la Gare, 98000 Monaco",
+      "x": 2.659,
+      "y": -1.548,
+      "lat": 43.73097,
+      "lon": 7.42481,
+      "prec": "city",
+      "hours": "Mon–Sat 6:30–20:00; Sun closed",
+      "web": "https://artcafe-monaco.com/points-de-vente/",
+      "reach": "At the station esplanade, with a view over the principality.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=ArtCaf%C3%A9%20Esplanade%20de%20la%20Gare%2C%20Esplanade%20de%20la%20Gare%2C%2098000%20Monaco%2C%20Monaco",
+      "src": "https://artcafe-monaco.com/points-de-vente/"
+    },
+    {
+      "id": "venue:mc-costadoro_social_coffee_monaco-la_condamine",
+      "n": "Costadoro Social Coffee Monaco",
+      "city": "La Condamine",
+      "kind": "Specialty coffee bar",
+      "t": "cafe",
+      "why": "Turin roaster’s coffee-culture space with espresso, V60, Chemex, French press and cold brew.",
+      "order": "Single-origin espresso, V60 or cold brew",
+      "addr": "Les Jardines d’Apollines Bloc D, 1 Promenade Honoré II, 98000 Monaco",
+      "x": 2.309,
+      "y": -1.044,
+      "lat": 43.73415,
+      "lon": 7.42176,
+      "prec": "city",
+      "hours": "Mon–Sat 7:30–19:30; Sun 9:00–19:00",
+      "web": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "said": "A visitor praised friendly baristas who explained the coffees and brewing methods in detail.",
+      "saidSrc": "https://wanderlog.com/place/details/6649830/costadoro-social-coffee-monaco",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Costadoro%20Social%20Coffee%20Monaco%2C%20Les%20Jardines%20d%E2%80%99Apollines%20Bloc%20D%2C%201%20Promenade%20Honor%C3%A9%20II%2C%2098000%20Monaco%2C%20Monaco",
+      "src": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/"
+    }
+  ],
+  "towns": [
+    ["Monaco", 2.274, -0.564, 32965],
+    ["Monte-Carlo", 2.946, -0.154, 16012],
+    ["La Condamine", 2.135, -1.006, 12167],
+    ["Monaco-Ville", 2.302, -1.469, 1064],
+    ["Saint-Charles", 2.867, 0.212, 0]
+  ],
+  "customs": [
+    {
+      "n": "Bill with coffee",
+      "d": "The check arrives with the coffee; pay when ready to leave, not immediately.",
+      "src": "https://www.seemonaco.com/news/cafe-culture-in-696527"
+    },
+    {
+      "n": "Leisurely pace",
+      "d": "Extended sitting is normal; cafés are social spaces, not just coffee stops.",
+      "src": "https://monacopratique.com/en/guide/coffee-cafes/"
+    },
+    {
+      "n": "Light tipping",
+      "d": "Service is included; rounding up is common rather than a fixed tip.",
+      "src": "https://monacopratique.com/en/guide/coffee-cafes/"
+    },
+    {
+      "n": "No automatic menu",
+      "d": "Order from a short standard list; menus are not usually brought unless asked.",
+      "src": "https://www.seemonaco.com/news/cafe-culture-in-696527"
+    },
+    {
+      "n": "People-watching coffee",
+      "d": "Terraces, especially Place du Casino, are for lingering and watching the street.",
+      "src": "https://www.seemonaco.com/news/cafe-culture-in-696527"
+    },
+    {
+      "n": "Polite greeting",
+      "d": "Acknowledge staff on arrival and keep conversation at table level.",
+      "src": "https://monacopratique.com/en/guide/coffee-cafes/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "AVPA Coffees Roasted at Origin",
+      "d": "International contest tasting coffees roasted in producing countries.",
+      "when": "October 2020",
+      "m": 10,
+      "city": "Monaco",
+      "x": 2.274,
+      "y": -0.564,
+      "src": "https://www.comunicaffe.com/monaco-becomes-the-world-capital-of-exceptional-coffees-roasted-at-origin/"
+    },
+    {
+      "n": "Monte-Carlo Gastronomy Fair",
+      "d": "Gourmet fair with coffee awards among its competitions.",
+      "when": "November 2019",
+      "m": 11,
+      "city": "Monte Carlo",
+      "x": 2.946,
+      "y": -0.154,
+      "src": "https://monacoreporter.com/2019/11/26/get-ready-for-your-holiday-celebrations-at-the-monte-carlo-gastronomy-fair/"
+    },
+    {
+      "n": "World Barista Championship",
+      "d": "First World Barista Championship was held here.",
+      "when": "2000",
+      "city": "Monte Carlo",
+      "x": 2.946,
+      "y": -0.154,
+      "src": "https://www.coffeesketcher.com/competitions/world-coffee-championships/world-barista-championship"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Gran Caffè",
+      "p": "€5.50",
+      "y": 2026,
+      "city": "Monaco",
+      "src": "https://gran-caffe-monaco.com/fr/services"
+    },
+    {
+      "n": "Espresso at Costadoro Social Coffee",
+      "p": "€2",
+      "y": 2026,
+      "city": "Monaco",
+      "src": "https://above.guide/monaco-f1/food-and-drink/cafes/costadoro-social-coffee-monaco"
+    },
+    {
+      "n": "Espresso at Gran Caffè",
+      "p": "€3.50",
+      "y": 2026,
+      "city": "Monaco",
+      "src": "https://gran-caffe-monaco.com/fr/services"
+    },
+    {
+      "n": "Filter coffee at Costadoro Social Coffee",
+      "p": "€3.50",
+      "y": 2026,
+      "city": "Monaco",
+      "src": "https://above.guide/monaco-f1/food-and-drink/cafes/costadoro-social-coffee-monaco"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Costadoro Social Coffee",
+      "city": "Monaco",
+      "d": "Taste or buy Turin-roasted organic blends, single origins and filter coffee.",
+      "web": "https://costadoro.it/en/the-company/costadoro-social-coffee-monaco/",
+      "src": "https://costadoro.it/en/blog/costadoro-social-coffee-monaco/"
+    },
+    {
+      "n": "Espresso Monte-Carlo",
+      "city": "Monaco",
+      "d": "Buy hand-roasted premium coffees and organic Nespresso-compatible capsules.",
+      "web": "https://espressomontecarlo.com/en/home/",
+      "src": "https://espressomontecarlo.com/en/home/"
+    },
+    {
+      "n": "Gran Caffè",
+      "city": "Monaco",
+      "d": "Try its café menu, including espresso, flat white and cappuccino.",
+      "web": "https://gran-caffe-monaco.com/fr/services",
+      "src": "https://gran-caffe-monaco.com/fr/services"
+    },
+    {
+      "n": "Green Coffee Monaco",
+      "city": "Monaco",
+      "d": "Buy organic roasted beans, ground coffee and biodegradable capsules.",
+      "web": "https://www.greencoffeemonaco.fr/",
+      "src": "https://www.hellomonaco.com/sightseeing/made-in-monaco/green-coffee-the-greenest-coffee-in-the-principality-of-monaco/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Café Divan opens",
+      "y": "1868",
+      "s": 1868,
+      "d": "Café Divan opened as the first café in Monte Carlo.",
+      "src": "https://www.montecarlosbm.com/en/inspiration/history-cafe-de-paris-monte-carlo"
+    },
+    {
+      "n": "Grand Café rename",
+      "y": "1869",
+      "s": 1869,
+      "d": "Extended and renamed Grand Café de Monte-Carlo after strong first year.",
+      "src": "https://www.montecarlosbm.com/en/inspiration/history-cafe-de-paris-monte-carlo"
+    },
+    {
+      "n": "Café de Paris inaugurated",
+      "y": "1988",
+      "s": 1988,
+      "d": "New fifth-generation Café de Paris was inaugurated by Prince Rainier.",
+      "src": "https://www.montecarlosbm.com/en/inspiration/history-cafe-de-paris-monte-carlo"
+    },
+    {
+      "n": "Green Coffee founded",
+      "y": "2020",
+      "s": 2020,
+      "d": "Monegasque eco-roaster Green Coffee Monaco was created.",
+      "src": "https://www.nicematin.com/economie/green-coffee-monaco-le-cafe-version-ecolo-611231"
+    },
+    {
+      "n": "Costadoro Social Coffee opens",
+      "y": "2022",
+      "s": 2022,
+      "d": "Costadoro opened its Social Coffee on promenade Honoré II.",
+      "src": "https://costadoro.it/en/blog/costadoro-social-coffee-monaco/"
+    },
+    {
+      "n": "Café de Paris reopens",
+      "y": "2023",
+      "s": 2023,
+      "d": "Café de Paris reopened after renovation with a rooftop terrace.",
+      "src": "https://www.montecarlosbm.com/en/inspiration/history-cafe-de-paris-monte-carlo"
+    }
+  ],
+  "ritual": {"k": "espresso", "recipe": "recipe:mc-31046a6a"}
+}

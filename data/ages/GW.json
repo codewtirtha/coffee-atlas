@@ -1,0 +1,505 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#bf9160",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "z": "m"
+      },
+      "say": {
+        "h": [
+          "Casa",
+          "One-storey dwelling, mostly mud-brick walls with a zinc-panel roof, in the irregular neighborhoods beyond Bissau's colonial core.",
+          "B",
+          [40]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#2f2b30", "l": "wrapskirt", "d": "#dbb79c", "q": "print", "n": "L", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Pano",
+          "Handwoven cotton cloth wrapped at the waist with a blouse; narrow woven bands in black-and-white checks or red-and-white stripes, brighter cloth for special occasions.",
+          "B",
+          [42, 43]
+        ],
+        "m": [
+          "Camisa comprida",
+          "A long, loose shirt of Muslim inspiration; a hat held in the hand and bare feet.",
+          "B",
+          [44]
+        ],
+        "h": [
+          "Morança",
+          "A single-storey, round earth-walled home under a steep conical thatch roof, with one interior room; brown earth and straw.",
+          "B",
+          [40, 41]
+        ],
+        "l": ["Ford Model T lorry", "An old four-wheeled truck carrying goods.", "B", [45, 46]],
+        "b": ["Canoe", "A small river craft, alongside motorboats and steamers.", "B", [45, 46]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#cbbfd0"
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "sash", "x": ["tab"], "z": "l", "sh": 1},
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": ["Pagne", "Patterned wrapper tied at the waist, simple blouse, cloth headwrap.", "B", [49]],
+        "h": [
+          "Morança",
+          "Family compound of low clay-walled houses, built with wood and straw, with few small windows and small verandas.",
+          "B",
+          [40]
+        ],
+        "s": ["Café Bento", "Single-storey café with a broad outdoor terrace shaded by trees.", "A", [47, 48]],
+        "l": ["Lorry", "Old 4–6-ton truck on four wheels.", "B", [50, 51]],
+        "b": ["", "Motorboat, about 40-ton class, for river freight.", "B", [50, 51]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "dress",
+        "c": "#cbbfd0",
+        "n": "M",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "k": 1,
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "flat",
+        "m": "concrete",
+        "o": "wide",
+        "x": ["awn", "tab", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck"},
+      "b": {"k": "canoe"},
+      "t": ["espresso", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Vestido",
+          "Loose, brightly printed cotton dress to mid-calf; matching pano scarf wrapped over braided hair, small earrings and flat rubber sandals.",
+          "B",
+          [55, 43]
+        ],
+        "m": [
+          "Camisa",
+          "Short-sleeved bright cotton shirt, dark straight trousers and flat sandals; short hair, bareheaded and clean-shaven.",
+          "B",
+          [56, 57]
+        ],
+        "h": [
+          "Moransa",
+          "Compact one-storey family house, clay-plastered walls, grey corrugated-iron roof, small windows, open wooden door and raised entrance step; plain, pale earth-coloured exterior.",
+          "A",
+          [53, 54]
+        ],
+        "s": [
+          "Ponto de Encontro",
+          "One-storey café; pale plastered masonry, flat concrete roof, open door, broad windows, simple awning and electric lamp; pavement terrace with tables and chairs.",
+          "C",
+          [52, 19]
+        ],
+        "l": [
+          "Carro de carga",
+          "Ageing four-wheel passenger/freight car carrying market goods in sacks, dusty grey body and rear cargo space.",
+          "B",
+          [58, 59]
+        ],
+        "b": [
+          "",
+          "Small motorized pirogue, narrow wooden hull and outboard, carrying goods on the waterways.",
+          "B",
+          [58, 59]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "mansard",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "arch",
+        "x": ["bay", "twr", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "tool"}, {"g": "point"}],
+      "no": ["rows"],
+      "th": ["presswork", "crate"],
+      "sky": "grey",
+      "snd": ["press", "type", "paper"],
+      "nm": "Cambridge University Press (Pitt Press), Cambridge",
+      "wd": "The coffee plant is also found",
+      "o": "GB",
+      "at": [52.202, 0.118],
+      "say": {
+        "p": [
+          "Cambridge University Press (Pitt Press), Cambridge",
+          "Broad Gothic ashlar frontage, three storeys, central tower over flanking ranges, slate mansard roof, four-centred entrance arch and oriel; pale stone, tall windows, paved Trumpington Street, press courtyard and adjoining ranges.",
+          "B",
+          [23, 24]
+        ],
+        "x": [0, "1911; Portuguese Guinea (now Guinea-Bissau).", [25, 26]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "carrier"}],
+      "th": ["sack", "scale"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["sack", "wheels", "train", "water"],
+      "nm": "Bissau Wharf, Bissau",
+      "at": [11.864, -15.598],
+      "say": {
+        "p": [
+          "Bissau Wharf, Bissau",
+          "A 720-foot reinforced-concrete T-pier projects from two large shore warehouses; broad low loading fronts with wide doors and high small windows, pale walls and simple roofs, narrow rail lines along the deck; tidal water ahead, open quay ground either side.",
+          "C",
+          [27]
+        ],
+        "t": [
+          "Bissau Wharf cargo",
+          "Coarse brown-fibre sacks, hip-high with stitched sides and tied mouths, carry groundnuts and palm kernels; a low timber handcart has iron-rimmed wheels; a beam scale stands by the warehouse; a steam cargo ship lies alongside.",
+          "C",
+          [27]
+        ],
+        "x": [0, "1914: Bissau was the principal port; Bolama remained the government seat.", [27, 28]]
+      }
+    },
+    "2": {
+      "who": [{"g": "serve", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "no": ["crane"],
+      "th": ["sack", "ledger"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["water", "ship", "chairs", "voices"],
+      "at": [11.85, -15.6],
+      "say": {
+        "t": [
+          "Bissau T-wharf",
+          "Grey reinforced-concrete T deck, 720 feet long, with Decauville rails to two storehouses; a period cargo steamer lies alongside.",
+          "B",
+          [27, 29]
+        ],
+        "x": [0, "1930: Portuguese Guinea; Bissau.", [29, 30]]
+      }
+    },
+    "3": {
+      "who": [{"g": "pour", "h": "pot"}, {"g": "point", "h": "scoop", "r": "worker"}, {"g": "serve", "h": "box"}],
+      "th": ["roaster", "bottle", "tins", "chairs", "letter", "sack"],
+      "sky": "day",
+      "snd": ["fire", "machine", "beans"],
+      "sg": "Delta",
+      "o": "PT",
+      "at": [39.018, -7.065],
+      "say": {
+        "t": [
+          "Bola de torra",
+          "Two squat metal roasting drums, the drums turning over heat; 30 kg daily output. Five-kilo metal tin, 26 × 66 cm, tall rectangular profile, green, red and yellow, about waist-high.",
+          "B",
+          [31, 32]
+        ],
+        "x": [0, "Delta founded in 1961, Campo Maior, Portugal.", [32, 33]]
+      }
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "branch", "r": "grower"}, {"g": "write", "h": "pen"}],
+      "th": ["basket", "branch", "ledger"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "say": {"x": [0, "2022; Guinea-Bissau: 110 tonnes.", [34]]}
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "box", "r": "porter"}, {"g": "lift"}],
+      "no": ["crane"],
+      "th": ["crate"],
+      "l_l": {"k": "truck", "c": "#41658a"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["wheels", "ship", "chairs", "voices"],
+      "nm": "Port of Bissau, Bissau",
+      "at": [11.86, -15.577],
+      "say": {
+        "p": [
+          "Port of Bissau, Bissau",
+          "Main cargo pier faces the Geba; a 40-by-15-metre bonded shed has plain block walls, corrugated roof, broad loading door and high vents; container yard left, truck lane right, concrete quay.",
+          "C",
+          [35]
+        ],
+        "t": [
+          "Coffee cartons",
+          "Brown corrugated boxes stacked waist-high on a pallet inside a steel container; forklift and reachstacker shift loads to a flatbed truck; vessel gear unloads them, no shore crane.",
+          "C",
+          [35]
+        ],
+        "x": [0, "2024; Port of Bissau, Bissau.", [35]]
+      }
+    },
+    "6": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "box", "r": "clerk"}, {"g": "lift"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "p": "check", "l": "trouser", "d": "#8a7560", "s": "s", "r": "crop", "f": "boot"},
+      "no": ["crane"],
+      "th": ["packets", "ledger"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "truck", "c": "#41658a"},
+      "sky": "day",
+      "snd": ["wheels", "ship", "water", "voices"],
+      "nm": "Porto de Bissau (Pidjiguiti), Bissau",
+      "at": [11.86, -15.577],
+      "say": {
+        "p": [
+          "Porto de Bissau (Pidjiguiti), Bissau",
+          "A low, single-storey bonded-warehouse shed, about 40 × 15 m, pale concrete-block walls, shallow corrugated-metal roof, broad loading door and high vents; gray hardstand, container yard left, Geba-side quay right.",
+          "B",
+          [36]
+        ],
+        "w": [
+          "",
+          "Dockhands pass cargo; customs staff check the manifest; traders receive it. Light work shirts and trousers beneath high-visibility vests, hard hats, gloves and safety boots; hair tucked under helmets; a clerk holds papers.",
+          "B",
+          [37, 36]
+        ],
+        "t": [
+          "Coffee cargo",
+          "Packaged coffee in plain corrugated cartons on a timber pallet, inside a corrugated-steel 20-foot container, about 6 m long and taller than a person; ship’s gear discharges it, a top-lifter loads the truck.",
+          "C",
+          [36, 38]
+        ],
+        "x": [0, "2024: Portugal exported 13,893 kg of HS 0901 coffee to Guinea-Bissau.", [36, 38]]
+      }
+    }
+  },
+  "f": [
+    [1830, 1911, "flag-of-portugal-1830-1910", "Kingdom of Portugal", 0],
+    [1911, 1974, "flag-of-portugal", "Flag of Portugal", 0],
+    [1911, 1973, "flag-of-portugal-official", "Portuguese national flag", 0],
+    [2000, 9999, "flag-of-guinea-bissau", "National flag of Guinea-Bissau", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {}
+    },
+    "PT": {
+      "n": "Portugal",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "pt",
+      "la": 39.607,
+      "g": "small",
+      "f": [
+        [1727, 1816, "flag-of-portugal-1707-1816", "Royal flag of Portugal", 1],
+        [
+          1816,
+          1826,
+          "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+          "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+          0
+        ],
+        [1826, 1834, "flag-of-portugal-1826-1834", "Portuguese royal flag (Miguelist use)", 1],
+        [1830, 1910, "flag-of-portugal-18301910", "National flag of the Kingdom of Portugal", 0],
+        [1911, 9999, "flag-of-portugal-official", "National flag of Portugal", 0],
+        [2000, 9999, "flag-of-portugal", "National Flag of Portugal", 0]
+      ],
+      "ages": {
+        "1960": {
+          "w": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a6a4a", "n": "M", "s": "s", "r": "bun"},
+          "m": {
+            "g": "jumper",
+            "c": "#8a5a38",
+            "l": "trouser",
+            "d": "#7c5a44",
+            "h": "cap",
+            "e": "#3b3a40",
+            "m": 1,
+            "r": "crop",
+            "x": [["jacket", "#6f6558"]]
+          },
+          "h": {"n": 5, "p": "block", "w": "plaster", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "s"},
+          "s": {
+            "n": 6,
+            "p": "block",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "flat",
+            "o": "wide",
+            "x": ["orn"],
+            "z": "l",
+            "sh": 1
+          },
+          "say": {
+            "w": [
+              "Blusa and saia",
+              "A plain cotton blouse with a modest calf-length skirt, stockings and low leather shoes; hair simply pinned, uncovered head, little jewellery. Conservative everyday dress.",
+              "B",
+              [
+                "https://sol.iol.pt/2024/04/23/moda-nos-anos-70-ja-antes-da-revolucao-sentia-se-que-havia-um-desejo-de-mudanca",
+                "https://www.publico.pt/2011/06/19/jornal/mulheres-que-se-tornaram-donas-da-sua-liberdade-22287253"
+              ]
+            ],
+            "m": [
+              "Camisa and calças",
+              "A plain collared shirt, straight corduroy or cotton trousers, practical jacket or pullover, low leather shoes; short hair, usually clean-shaven, bareheaded or in a simple cap.",
+              "B",
+              ["http://rapsodias.blogspot.com/"]
+            ],
+            "h": [
+              "Prédio de habitação",
+              "A modern Lisbon apartment block, about five storeys, with repeated window rows and a plain rendered façade; flat-fronted collective housing stood beside smaller houses.",
+              "B",
+              [
+                "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/14fec6be-c95c-4a54-ba6f-15972cc6da65/content",
+                "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a19d9642-ccab-4d9d-9f39-1c0c6d140baa/content"
+              ]
+            ],
+            "s": [
+              "Café Nicola",
+              "Street-level café in a six-storey Pombaline block with mansard; lowered neoclassical pediment frames the entrance, marble columns flank iron-and-glass door and display windows.",
+              "B",
+              ["https://imovel.patrimoniocultural.gov.pt/detalhes.php?code=21419751"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1133 @@
+{
+  "iso": "UG",
+  "name": "Uganda",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Uganda is the native home of Robusta (Coffea canephora), which grew wild around Lake Victoria before the Baganda cultivated it in household gardens, using it in blood-brotherhood oaths and to welcome guests by offering coffee cherries to chew. Arabica arrived around 1900 from Ethiopia and Malawi and became an export crop on Mount Elgon and the Rwenzoris. Coffee is still pounded in a mortar, roasted over fire and boiled with ginger, serving as a mark of hospitality.",
+  "cultureSrc": "https://www.monitor.co.ug/uganda/news/national/buganda-s-love-affair-with-coffee-6919362",
+  "growing": "USDA FAS forecast 6.875 million 60-kg bags for MY 2025/26 (robusta 5.815M, arabica 1.06M); FAOSTAT lists 402,000 tonnes in 2024. Grown mainly in South Western (Elgon, Rwenzori), Greater Masaka/Central and West Nile regions, mostly on 1.8M small farms.",
+  "growingSrc": "https://www.fas.usda.gov/sites/default/files/2025-06/coffee.pdf",
+  "capital": "Kampala",
+  "lang": "sw-KE",
+  "top": 3409,
+  "tonnes": [384000, "2023/24"],
+  "intro": {"year": "early 1900s", "sort": 1900, "frm": "malawi"},
+  "beans": [
+    {
+      "n": "Nganda",
+      "sp": "Coffea canephora (robusta)",
+      "where": "Lake Victoria crescent, Kibale",
+      "note": "Indigenous wild robusta landrace, high caffeine and sweetness",
+      "src": "https://www.agriculture.go.ug/wp-content/uploads/2026/02/MAAIF-Statistical-Abstract-2024_-1.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Erecta",
+      "sp": "Coffea canephora (robusta)",
+      "where": "Lake Victoria crescent",
+      "note": "Indigenous robusta type, more neutral with slight acidity",
+      "src": "https://www.agriculture.go.ug/wp-content/uploads/2026/02/MAAIF-Statistical-Abstract-2024_-1.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Kisansa",
+      "sp": "Coffea liberica var. dewevrei",
+      "where": "Luwero, Butambala (Central)",
+      "note": "Indigenous excelsa, up to 10m tall, decades-long production",
+      "src": "https://elibrary.naro.go.ug/wp-content/uploads/2024/05/The-Wild-Coffee-Resources-of-Uganda.pdf",
+      "shape": "excelsa"
+    },
+    {
+      "n": "SL14",
+      "sp": "Coffea arabica",
+      "where": "Medium-altitude arabica zones",
+      "note": "Good-yielding tall variety, drought and cold tolerant",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "arabica"
+    },
+    {
+      "n": "SL28",
+      "sp": "Coffea arabica",
+      "where": "High-altitude arabica zones",
+      "note": "Drought tolerant, very good cup quality, disease susceptible",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "sl"
+    },
+    {
+      "n": "KP423",
+      "sp": "Coffea arabica",
+      "where": "Medium-altitude arabica zones",
+      "note": "Kent selection, drought and rust tolerant, berry-disease susceptible",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "arabica",
+      "par": [["selected from", "Kent"]]
+    },
+    {
+      "n": "Nyasaland (Bugisu local)",
+      "sp": "Coffea arabica",
+      "where": "Mount Elgon (Bugisu)",
+      "note": "Oldest arabica, introduced ~1900, intense floral aroma",
+      "src": "https://varieties.worldcoffeeresearch.org/varieties/nyasaland",
+      "shape": "arabica"
+    },
+    {
+      "n": "NARO Kituza Robusta KR1-KR10",
+      "sp": "Coffea canephora (robusta)",
+      "where": "Robusta lowlands nationwide",
+      "note": "CWD-resistant high-yielding clonal robusta, released 2009/2017",
+      "src": "https://coffearium.org/entries/uganda/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea eugenioides",
+      "sp": "Coffea eugenioides",
+      "where": "Natural forests, highlands",
+      "note": "Indigenous wild species, conservation priority",
+      "src": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+      "shape": "wild"
+    },
+    {
+      "n": "Coffea neoleroyi",
+      "sp": "Coffea neoleroyi",
+      "where": "Natural forests",
+      "note": "Indigenous wild species, at risk of extinction in Uganda",
+      "src": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.1057317/full",
+      "shape": "arabica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Early lowland sites, later highlands",
+      "note": "Arabica type introduced via Tanzania by a Catholic priest in 1900.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Maragogype",
+      "sp": "Coffea arabica",
+      "where": "Early Uganda introductions",
+      "note": "Arabica cultivar introduced in 1901 among early experimental plantings.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "maragogype",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Blue Mountain",
+      "sp": "Coffea arabica",
+      "where": "Rwenzori, Kisoro",
+      "note": "Introduced in 1903; still named in Rwenzori and Kisoro listings.",
+      "src": "https://ugandacoffeeexporter.com/regions/",
+      "shape": "typica",
+      "par": [["selected from", "Typica"]]
+    },
+    {
+      "n": "Guatemala",
+      "sp": "Coffea arabica",
+      "where": "Early Uganda introductions",
+      "note": "Early Arabica cultivar introduced in 1903.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "KP162",
+      "sp": "Coffea arabica",
+      "where": "Arabica highlands",
+      "note": "Kent selection; authorised Arabica cultivar for Uganda.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "arabica",
+      "par": [["selected from", "Kent"]]
+    },
+    {
+      "n": "Ruiru 11",
+      "sp": "Coffea arabica",
+      "where": "Arabica highlands",
+      "note": "Kenyan Arabica bred for leaf-rust tolerance and berry-disease resistance.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "sl"
+    },
+    {
+      "n": "Catimor 129",
+      "sp": "Coffea arabica",
+      "where": "Arabica highlands",
+      "note": "Compact, high-yielding Arabica with rust and berry-disease resistance.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "arabica",
+      "par": [["form of", "Catimor"]]
+    },
+    {
+      "n": "Kent",
+      "sp": "Coffea arabica",
+      "where": "Central, Western, Bugisu",
+      "note": "Rust-resistant Arabica mutation from Mysore; grown in mid-elevation zones.",
+      "src": "https://ugandacoffeeexporter.com/varieties/",
+      "shape": "typica"
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Mount Elgon, Rwenzori",
+      "note": "Heirloom Arabica brought by missionaries; still on smallholder farms.",
+      "src": "https://ugandacoffeeexporter.com/varieties/",
+      "shape": "typica"
+    },
+    {
+      "n": "Makonde",
+      "sp": "Coffea canephora",
+      "where": "Historic robusta areas",
+      "note": "Early indigenous robusta selection named for large bean, yield or resistance.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Namata",
+      "sp": "Coffea canephora",
+      "where": "Historic robusta areas",
+      "note": "Early named indigenous robusta selection widely planted.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Musenz'alanda",
+      "sp": "Coffea canephora",
+      "where": "Historic robusta areas",
+      "note": "Early named indigenous robusta selection.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Toro",
+      "sp": "Coffea canephora",
+      "where": "Western/Uganda robusta zones",
+      "note": "Robusta cultivar distributed by government in early 1920s.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "No. 9 Selection",
+      "sp": "Coffea canephora",
+      "where": "Historic robusta areas",
+      "note": "Upright erecta-type robusta selection that remained important in production.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Jackson",
+      "sp": "Coffea arabica",
+      "where": "Kisoro / Southwest",
+      "note": "Named among Kisoro/Southwest Arabica selections on an origin guide.",
+      "src": "https://ugandacoffeeexporter.com/regions/",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "SL-14", "shape": "sl"},
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {"n": "Tuzza", "shape": "arabica"}
+  ],
+  "regions": [
+    {
+      "id": "region:bugisu-uganda",
+      "n": "Bugisu",
+      "x": 2.494,
+      "y": -0.513,
+      "area": "Mbale, Sironko, Kapchorwa, Bulambuli, Bukwo, Kween, Manafwa, Bududa, Namisindwa.",
+      "alt": "1,500–2,300m (4,900–7,550ft)",
+      "lo": 1500,
+      "hi": 2300,
+      "harvest": "October–March (main crop), May–July (fly crop)",
+      "months": [1, 2, 3, 5, 6, 7, 10, 11, 12],
+      "proc": "Washed and natural; Bugisu is often fully washed.",
+      "vars": "Kent, Typica, SL-14, SL-28",
+      "cup": "Bright acidity, berries, citrus, chocolate, caramel, floral, silky body.",
+      "near": "Mbale",
+      "lat": 0.97657,
+      "lon": 34.20219,
+      "visit": "Guided walks at Sipi Falls/Kapchorwa farms and washing stations near Mbale."
+    },
+    {
+      "id": "region:central-lowlands-uganda",
+      "n": "Central Lowlands",
+      "alt": "1,200–1,500m (3,900–4,900ft)",
+      "lo": 1200,
+      "hi": 1500,
+      "harvest": "November–February (main crop), May–August (fly crop)",
+      "months": [1, 2, 5, 6, 7, 8, 11, 12],
+      "vars": "native Robusta, some Tuzza"
+    },
+    {
+      "id": "region:greater-masaka-southwest-robusta-uganda",
+      "n": "Greater Masaka / southwest Robusta",
+      "x": -0.983,
+      "y": -2.575,
+      "area": "Masaka, Rakai, Kalungu, Kyotera, Lwengo, Lyantonde, Bukomansimbi, Sembabule.",
+      "alt": "1,000–1,400 m; past-range mean 1,545 m in profile.",
+      "lo": 1000,
+      "hi": 1545,
+      "harvest": "Main crop April–July; fly crop November–February.",
+      "months": [1, 2, 4, 5, 6, 7, 11, 12],
+      "proc": "Natural robusta, sun-dried as kiboko.",
+      "vars": "Robusta landraces and improved clones.",
+      "cup": "Chocolate, earthy, stone fruit, roasted cocoa, smooth body, mild sweet finish.",
+      "near": "Kyotera",
+      "lat": -0.61556,
+      "lon": 31.5175,
+      "visit": "Masaka lies on the Kampala–Bwindi road; short stops at farms or stations.",
+      "src": "https://kaffeefindr.at/en/know/producing-countries/uganda.html"
+    },
+    {
+      "id": "region:kisoro-muhabura-uganda",
+      "n": "Kisoro / Muhabura",
+      "x": -3.357,
+      "y": -3.442,
+      "area": "Kisoro, Kanungu, Kabale, Rukiga, Rubirizi, Mitooma near Mount Muhabura.",
+      "alt": "1,500–2,200+ m; often above 1,700 m.",
+      "lo": 1500,
+      "hi": 2200,
+      "harvest": "March–June and October–December; tours cite April–June and September–November.",
+      "months": [3, 4, 5, 6, 9, 10, 11, 12],
+      "proc": "Washed, often dried on raised beds.",
+      "vars": "SL14, SL28, Bourbon, Blue Mountain selections.",
+      "cup": "Floral, citrus, red fruit, honey sweetness, crisp acidity.",
+      "near": "Kisoro",
+      "lat": -1.28538,
+      "lon": 29.68497,
+      "visit": "Bookable farm visits near Bwindi/Kisoro, including Gorilla Conservation Coffee.",
+      "src": "https://ugandacoffeeexporter.com/regions/"
+    },
+    {
+      "id": "region:kyoga-plains-uganda",
+      "n": "Kyoga Plains",
+      "x": 1.898,
+      "y": -1.038,
+      "area": "Bugiri, Kamuli, Iganga, Luuka, Namutumba, Namayingo, Kayunga.",
+      "alt": "914–1,800 m mean; typically lower than highland Arabica zones.",
+      "lo": 914,
+      "hi": 1800,
+      "harvest": "November–February main crop; May–July fly crop.",
+      "months": [1, 2, 5, 6, 7, 11, 12],
+      "proc": "Natural robusta is typical.",
+      "vars": "Robusta landraces and improved clones.",
+      "cup": "Chocolatey, spicy, roasted nuts, caramel; low bitterness and mild body.",
+      "near": "Bugiri",
+      "lat": 0.57139,
+      "lon": 33.74167,
+      "visit": "Coffee trails visit working smallholder farms and drying yards in the central robusta belt.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/Uganda_Coffee_Profiles.pdf"
+    },
+    {
+      "id": "region:lake-victoria-crescent-uganda",
+      "n": "Lake Victoria Crescent",
+      "x": 0.62,
+      "y": -1.321,
+      "area": "Mukono, Mpigi, Buikwe, Buvuma, Wakiso, Rakai, Kalangala, Mayuge, Jinja.",
+      "alt": "1,082 m mean; lowland crescent around Lake Victoria.",
+      "lo": 1082,
+      "hi": 1082,
+      "harvest": "Two peaks: May–August and November–January.",
+      "months": [1, 5, 6, 7, 8, 11, 12],
+      "proc": "Natural robusta dominates; washed specialty robusta is emerging.",
+      "vars": "Robusta landraces and improved robusta clones.",
+      "cup": "Flowery, tropical fruit, chocolate, caramel, nutty, spicy finish.",
+      "near": "Mukono",
+      "lat": 0.35333,
+      "lon": 32.75528,
+      "visit": "Roadside cooperative or processing stops on Kampala–Masaka/Mukono routes; UCDA demo farms near Entebbe.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/Uganda_Coffee_Profiles.pdf"
+    },
+    {
+      "id": "region:north-eastern-savannah-uganda",
+      "n": "North-Eastern Savannah",
+      "x": 0.807,
+      "y": 1.136,
+      "area": "Lira, Pader, Kitgum, Katakwi, Lamwo, Otuke, Agago.",
+      "alt": "1,082 m mean; savannah grasslands.",
+      "lo": 1082,
+      "hi": 1082,
+      "harvest": "November–February main crop; May–July fly crop.",
+      "months": [1, 2, 5, 6, 7, 11, 12],
+      "proc": "Natural robusta dominates.",
+      "vars": "Robusta landraces and improved clones.",
+      "cup": "Intense fragrance, fruity, nutty, spicy, caramel, rich chocolatey finish.",
+      "near": "Lira",
+      "lat": 2.2499,
+      "lon": 32.89985,
+      "visit": "Northern robusta farms and cooperatives; less developed tourism than highland Arabica routes.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/Uganda_Coffee_Profiles.pdf"
+    },
+    {
+      "id": "region:north-western-highlands-uganda",
+      "n": "North-Western Highlands",
+      "x": -1.766,
+      "y": 2.134,
+      "area": "Arua, Maracha, Zombo, Nebbi.",
+      "alt": "1,435 m mean; highlands around Okoro and Zombo.",
+      "lo": 1435,
+      "hi": 1435,
+      "harvest": "October–February main Arabica crop.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed Arabica is common.",
+      "vars": "Arabica cultivars plus lowland robusta nearby.",
+      "cup": "Intense floral-fruity fragrance, caramel, chocolate, orange acidity, juicy body, spicy finish.",
+      "near": "Arua",
+      "lat": 3.02013,
+      "lon": 30.91105,
+      "visit": "Highland farm routes from Arua toward Zombo and Nebbi.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/Uganda_Coffee_Profiles.pdf"
+    },
+    {
+      "id": "region:rwenzori-uganda",
+      "n": "Rwenzori",
+      "x": -2.841,
+      "y": -1.54,
+      "area": "Kasese, Bundibugyo, Kabarole, Kyenjojo, Kyegegwa, Kagadi, Kamwenge.",
+      "alt": "1,600–2,200 m; highland-range mean 1,855 m.",
+      "lo": 1600,
+      "hi": 2200,
+      "harvest": "September–January main crop; fly crop February–May.",
+      "months": [1, 2, 3, 4, 5, 9, 10, 11, 12],
+      "proc": "Mostly natural DRUGA, also washed WUGAR.",
+      "vars": "SL14, SL28, Bourbon, Blue Mountain.",
+      "cup": "Citrus, milk chocolate, stone fruit, clean finish; naturals are fruity.",
+      "near": "Kasese",
+      "lat": 0.18333,
+      "lon": 30.08333,
+      "visit": "Farm visits near Kasese/Fort Portal with picking, pulping, drying and tasting.",
+      "src": "https://ugandacoffeeexporter.com/regions/"
+    },
+    {
+      "id": "region:south-western-farm-lands-uganda",
+      "n": "South-Western Farm Lands",
+      "x": -2.306,
+      "y": -1.951,
+      "area": "Ibanda, Kanungu, Rubirizi, Rukungiri, Mitooma, Kisoro.",
+      "alt": "1,545 m mean; forested hills and fertile valleys.",
+      "lo": 1545,
+      "hi": 1545,
+      "harvest": "Bimodal: roughly March–June and October–December.",
+      "months": [3, 4, 5, 6, 10, 11, 12],
+      "proc": "Washed Arabica and natural robusta.",
+      "vars": "Arabica and robusta cultivars.",
+      "cup": "Coffee blossom, lemon zest, mild citrus, mellow body, dried tropical fruit finish.",
+      "near": "Ibanda",
+      "lat": -0.13398,
+      "lon": 30.49616,
+      "visit": "Kisoro-area tours walk highland gardens, raised drying beds and small processing stations.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/Uganda_Coffee_Profiles.pdf"
+    },
+    {
+      "id": "region:west-nile-uganda",
+      "n": "West Nile",
+      "x": -1.702,
+      "y": 1.895,
+      "area": "Arua, Nebbi, Maracha, Zombo, Madi-Okolo, Yumbe, Moyo, Koboko.",
+      "alt": "1,450–1,800m (4,760–5,900ft)",
+      "lo": 1450,
+      "hi": 1800,
+      "harvest": "October–January (main crop), April–June (fly crop)",
+      "months": [1, 4, 5, 6, 10, 11, 12],
+      "proc": "Mostly washed Arabica; robusta usually natural.",
+      "vars": "Kent, Typica, SL-14, SL-28, native Robusta",
+      "cup": "Citrus, black tea, sweet; Arabica bold and earthy.",
+      "near": "Arua",
+      "lat": 2.83553,
+      "lon": 30.96075,
+      "visit": "New washing stations and smallholder farms around Arua, Nebbi and Zombo."
+    },
+    {
+      "id": "region:west-nile-dual-origin-zone-uganda",
+      "n": "West Nile dual-origin zone",
+      "x": -1.537,
+      "y": 1.432,
+      "area": "Madi-Okolo, Nebbi, Zombo, Arua, Koboko, Maracha, Yumbe, Obongi.",
+      "alt": "900–1,300 m for robusta; higher pockets for Arabica.",
+      "lo": 900,
+      "hi": 1300,
+      "harvest": "October–February Arabica; June–August robusta.",
+      "months": [1, 2, 6, 7, 8, 10, 11, 12],
+      "proc": "Washed Arabica and natural robusta; new washing stations are expanding.",
+      "vars": "SL14, SL28, robusta landraces.",
+      "cup": "Robusta: dried tropical fruit, roasted nuts, chocolate, full body; Arabica: bright and tea-like.",
+      "near": "Nebbi",
+      "lat": 2.47826,
+      "lon": 31.08893,
+      "visit": "Visit new washing stations and farmer training sites around Arua and the Okoro highlands.",
+      "src": "https://ugandacoffeeexporter.com/regions/"
+    },
+    {
+      "id": "region:western-savannah-albertine-rift-uganda",
+      "n": "Western Savannah / Albertine Rift",
+      "x": -2.361,
+      "y": -1.536,
+      "area": "Kabarole, Kamwenge, Kasese, Kiboga, Mubende, Hoima, Kibaale, Kyenjojo, Kyegegwa.",
+      "alt": "129–1,524 m; Arabica on higher slopes.",
+      "lo": 129,
+      "hi": 1524,
+      "harvest": "Arabica October–January; robusta April–July in western areas.",
+      "months": [1, 4, 5, 6, 7, 10, 11, 12],
+      "proc": "Arabica predominantly natural; robusta natural.",
+      "vars": "Arabica and robusta landraces.",
+      "cup": "Arabica: floral, dried fruit, mild chocolate, orange acidity, winey finish; robusta: nutty, peanut-butter notes.",
+      "near": "Kamwenge",
+      "lat": 0.1866,
+      "lon": 30.45393,
+      "visit": "Rwenzori foothill farms, collection centres and processing facilities near Kasese/Fort Portal.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/Uganda_Coffee_Profiles.pdf"
+    },
+    {
+      "id": "region:western-uganda-uganda",
+      "n": "Western Uganda",
+      "x": -2.589,
+      "y": -0.927,
+      "alt": "1,200–2,200m (3,900–7,200ft)",
+      "lo": 1200,
+      "hi": 2200,
+      "harvest": "April–July (main crop), October–January (fly crop)",
+      "months": [1, 4, 5, 6, 7, 10, 11, 12],
+      "vars": "Kent, Typica, SL-14, SL-28, native Robusta",
+      "lat": 0.65619,
+      "lon": 30.27794
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ug-9b328a85",
+      "n": "CoffeeLondo",
+      "ing": "Ugandan coffee and mulondo root.",
+      "how": "Sold as a smooth, creamy frozen coffee drink; no preservatives.",
+      "src": "https://onetribecoffee.com/products/coffeelondo"
+    },
+    {
+      "id": "recipe:ug-f676279e",
+      "n": "Golden Drop",
+      "ing": "Robusta latte and real honey.",
+      "how": "Served hot as a honeyed robusta latte.",
+      "src": "https://kawacoffee.shop/"
+    },
+    {
+      "id": "recipe:ug-71d8af42",
+      "n": "Kahawa (traditional Ugandan coffee)",
+      "ing": "1 qt cold water, seeds from 1-2 cardamom pods, 3 tbsp freshly ground coffee, 1/4 tsp ground cardamom and 1/4 tsp ground ginger (optional)",
+      "how": "Boil water with cardamom seeds 10 min, add coffee, simmer 5 min more, add optional spices, strain into a pot and serve hot",
+      "src": "https://excitedfood.com/recipes/kahawa-coffee"
+    },
+    {
+      "id": "recipe:ug-8d15023d",
+      "n": "Kigezi boiled coffee",
+      "ing": "Roasted ground coffee, water, optional milk and sugar.",
+      "how": "Boil together in a small pot; leave grounds at the cup bottom.",
+      "src": "https://www.ugandagorillatrekking.org/uganda-food-culture-en/ugandan-tea-and-coffee-the-morning-ritual-before-a-gorilla-trek/"
+    },
+    {
+      "id": "recipe:ug-b62c39cc",
+      "n": "Nubian jebena coffee",
+      "ing": "Green Robusta beans, water, small clay cups.",
+      "how": "Roast beans, grind finely, boil in jebena, settle, pour from height in three rounds.",
+      "src": "https://www.tribesafricancoffee.com/how-to-brew/"
+    },
+    {
+      "id": "recipe:ug-493d89e4",
+      "n": "Spiced Robusta Latte",
+      "ing": "Robusta latte, cinnamon and subtle spices.",
+      "how": "Served as a hot spiced robusta latte.",
+      "src": "https://kawacoffee.shop/"
+    },
+    {
+      "id": "recipe:ug-33b3c7f4",
+      "n": "Ugandan Ginger Coffee",
+      "ing": "3 tbsp coarsely ground robusta, 400 ml water, 15 g fresh ginger, 4 bruised green cardamom pods, 1 tbsp raw cane sugar, optional milk",
+      "how": "Boil water with ginger and cardamom 5 min, add coffee, steep 3 min, settle, add sugar, strain and serve hot",
+      "src": "https://thegastrographer.com/recipe/ugandan-ginger-coffee"
+    },
+    {
+      "id": "recipe:ug-e983eeb4",
+      "n": "Ugandan Robusta (café/roadside)",
+      "ing": "30 g medium-coarse robusta, 500 ml water at 94C, optional 2 tsp sugar, 200 ml milk, 2 slices fresh ginger",
+      "how": "Bloom grounds 30s, pour rest, brew 4 min, press plunger; roadside style simmers grounds with milk, sugar and ginger then strains",
+      "src": "https://bakukitchen.com/ugandan-coffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Okinwalo (wooden mortar and pestle)",
+      "use": "Pounds dried cherries to crack husks and grind roasted beans",
+      "src": "https://allmyne.com/the-golden-bean-a-complete-guide-to-ugandan-coffee",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Ekyaansi (clay coffee pot)",
+      "use": "Boils the grounds with water and ginger",
+      "src": "https://allmyne.com/the-golden-bean-a-complete-guide-to-ugandan-coffee",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "matka"
+    },
+    {
+      "n": "Ensero (flat winnowing basket)",
+      "use": "Tosses the mixture so lighter husks blow away",
+      "src": "https://allmyne.com/the-golden-bean-a-complete-guide-to-ugandan-coffee",
+      "m": "basket"
+    },
+    {
+      "n": "Clay roasting pot / pan",
+      "use": "Roasts green beans over a wood fire with a wooden spatula",
+      "src": "https://allmyne.com/the-golden-bean-a-complete-guide-to-ugandan-coffee",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "claypan"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ug-cafe_javas_entebbe-entebbe",
+      "n": "Cafe Javas Entebbe",
+      "city": "Entebbe",
+      "kind": "chain cafe",
+      "t": "cafe",
+      "why": "Largest Kampala-Entebbe cafe network, a reliable lakeside stop.",
+      "order": "Cappuccino",
+      "addr": "Berkeley Rd, Victoria Mall",
+      "x": 0.259,
+      "y": -1.692,
+      "lat": 0.06642,
+      "lon": 32.47651,
+      "prec": "venue",
+      "hours": "Breakfast, lunch and dinner service",
+      "said": "Travellers praised spacious seating, friendly staff and rich coffee in the lakeside Victoria Mall.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g298044-d8431544-Reviews-or45-Cafe_Javas-Entebbe_Central_Region.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.066416%2C32.476509",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g298044-d8431544-Reviews-or45-Cafe_Javas-Entebbe_Central_Region.html"
+    },
+    {
+      "id": "venue:ug-caramel_cafe_lounge-kampala",
+      "n": "Caramel Café & Lounge",
+      "city": "Kampala",
+      "kind": "bistro cafe",
+      "t": "cafe",
+      "why": "Cosmopolitan Acacia Mall bistro known for creative coffee cocktails.",
+      "order": "Baileys cappuccino or Irish coffee",
+      "addr": "Acacia Mall, Ground Floor, Cooper Road",
+      "x": 0.401,
+      "y": -1.341,
+      "lat": 0.33796,
+      "lon": 32.58653,
+      "prec": "venue",
+      "hours": "Daily, open till late",
+      "web": "https://caramelcafeonline.com",
+      "bus": "Kayunga Road (140 m)",
+      "said": "A chic, well-planned Kampala bistro whose coffee runs (affogato, Baileys, Irish) set it apart.",
+      "saidSrc": "https://www.monitor.co.ug/uganda/magazines/life/pricey-but-worthy-spot-7273886",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.337963%2C32.586534",
+      "src": "https://www.monitor.co.ug/uganda/magazines/life/pricey-but-worthy-spot-7273886"
+    },
+    {
+      "id": "venue:ug-endiro_coffee_sipi_falls-kapchorwa_sipi",
+      "n": "Endiro Coffee Sipi Falls",
+      "city": "Kapchorwa (Sipi)",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Forest-clad cafe perched over the Sipi valley and falls in Bugisu arabica country.",
+      "order": "Sipi Bugisu coffee and grilled vegetables",
+      "addr": "LACAM Lodge, Box 117, Sipi Falls",
+      "x": 2.723,
+      "y": -0.046,
+      "lat": 1.33657,
+      "lon": 34.37967,
+      "prec": "venue",
+      "hours": "Daily 7am-9pm",
+      "web": "https://www.endirocoffee.com/",
+      "reach": "Five-minute stepped path down from the lodge",
+      "said": "A hidden gem above the Sipi valley with some of the best coffee a reviewer had, reached by a short hike.",
+      "saidSrc": "https://wanderlog.com/place/details/7799805/endiro-coffee",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.336565%2C34.379665",
+      "src": "https://www.endirocoffee.com/locations"
+    },
+    {
+      "id": "venue:ug-gorilla_conservation_cafe-entebbe",
+      "n": "Gorilla Conservation Café",
+      "city": "Entebbe",
+      "kind": "conservation cafe",
+      "t": "cafe",
+      "why": "Uganda's first gorilla-conservation cafe; single-origin Arabica from Bwindi buffer-zone farmers.",
+      "order": "Pot of African Coffee or Kanyonyi Arabica",
+      "addr": "Plot 13 Portal Rd, Manyago",
+      "x": 0.255,
+      "y": -1.695,
+      "lat": 0.0644,
+      "lon": 32.47352,
+      "prec": "venue",
+      "hours": "Daily 8am-8pm",
+      "web": "https://gorillaconservationcoffee.org/",
+      "said": "Visitors called it a calm oasis off the busy road where every cup funds Bwindi gorilla conservation.",
+      "saidSrc": "https://novovibe.com/en/uganda/entebbe/bars/gorilla-conservation-cafe",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.064401%2C32.473524",
+      "src": "https://gorillaconservationcoffee.org/gorilla-conservation-cafe/"
+    },
+    {
+      "id": "venue:ug-gorilla_highlands_cafe-kisoro",
+      "n": "Gorilla Highlands Cafe",
+      "city": "Kisoro",
+      "kind": "cafe and roaster",
+      "t": "roastery",
+      "why": "Award-winning roaster sourcing from 1,200 Virunga highland farmers, with a Mt Muhabura balcony view.",
+      "order": "Specialty coffee, best served black",
+      "addr": "Kabale-Kisoro Rd, Kisoro",
+      "x": -3.351,
+      "y": -3.439,
+      "lat": -1.283,
+      "lon": 29.68908,
+      "prec": "venue",
+      "hours": "Daily 7am-10pm",
+      "web": "https://www.gorillahighlandscoffee.com/",
+      "said": "Reviewers say they had the best coffee in Uganda, with staff sharing stories of local production and park protection.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g488131-d23283460-Reviews-Gorilla_Highlands_Cafe-Kisoro_Western_Region.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.283%2C29.68908",
+      "src": "https://gorillahighlandscoffee.com/stores/"
+    },
+    {
+      "id": "venue:ug-kisoro_volcanic_organic_coffee-kisoro",
+      "n": "Kisoro Volcanic Organic Coffee",
+      "city": "Kisoro",
+      "kind": "coffee farm tour",
+      "t": "farm",
+      "why": "Family organic arabica farm (est. 1996) offering bean-to-cup tours over Lake Mutanda.",
+      "order": "Sample light, medium and dark roast",
+      "addr": "PMGJ+5QC, off Bunagana Rd at Kataraga Trading Center",
+      "x": -3.361,
+      "y": -3.428,
+      "lat": -1.27432,
+      "lon": 29.6818,
+      "prec": "venue",
+      "hours": "Daily 8am-5pm",
+      "web": "https://kisorovolcanicorganiccoffee.wordpress.com/",
+      "said": "A hands-on family farm tour covering every stage to a freshly brewed cup with mountain views, called the best experience.",
+      "saidSrc": "https://www.tripadvisor.com.sg/ShowUserReviews-g488131-d17651822-r1074252852-Kisoro_Volcanic_Organic_Coffee-Kisoro_Western_Region.html",
+      "g": "A",
+      "since": 1996,
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.274325%2C29.681801",
+      "src": "https://kisorovolcanicorganiccoffee.wordpress.com/"
+    },
+    {
+      "id": "venue:ug-kardamom_koffee-kampala",
+      "n": "Kardamom & Koffee",
+      "city": "Kampala",
+      "kind": "cafe and bookstore",
+      "t": "cafe",
+      "why": "Unique cafe-inside-home-goods-store with a used bookstore and garden.",
+      "order": "Quality coffee and fresh juices",
+      "addr": "Plot 4 King's African Rifles Drive",
+      "x": 0.417,
+      "y": -1.36,
+      "lat": 0.32259,
+      "lon": 32.59846,
+      "prec": "venue",
+      "said": "A tranquil, plant-filled space run by a travelled Asian-Ugandan couple, with books to read.",
+      "saidSrc": "https://hereinuganda.com/cafes-in-kampala-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.322594%2C32.598458",
+      "src": "https://hereinuganda.com/cafes-in-kampala-coffee"
+    },
+    {
+      "id": "venue:ug-sipi_coffee_shop-kapchorwa_sipi",
+      "n": "Sipi Coffee Shop",
+      "city": "Kapchorwa (Sipi)",
+      "kind": "cafe",
+      "t": "cafe",
+      "why": "Sipi Falls cafe pairing top-rated coffee with hiking and farm tours.",
+      "order": "Fresh Sipi coffee and coffee tea",
+      "addr": "Sipi Falls, Mbale-Kapchorwa Road",
+      "x": 2.713,
+      "y": -0.05,
+      "lat": 1.33384,
+      "lon": 34.37202,
+      "prec": "venue",
+      "said": "Rated 5.0 with attentive service, best local coffee, guided tours and a coffee ceremony at a private home.",
+      "saidSrc": "https://exa.ai/library/place/nkj03sc61lg",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=1.333837%2C34.372017",
+      "src": "https://ug.africabz.com/jinja/sipi-coffee-shop-453626"
+    },
+    {
+      "id": "venue:ug-prunes_cafe-kampala",
+      "n": "Prunes Café",
+      "city": "Kampala",
+      "kind": "garden cafe",
+      "t": "cafe",
+      "why": "Long-running upscale garden cafe with a Saturday farmers' market.",
+      "order": "Aromatic arabica cappuccino",
+      "addr": "Plot 8, Wampewo Avenue, Kololo",
+      "x": 0.414,
+      "y": -1.36,
+      "lat": 0.32299,
+      "lon": 32.59625,
+      "prec": "street",
+      "hours": "8am-10pm Mon-Sat, 9am-8pm Sun",
+      "rail": "Kampala (1460 m)",
+      "said": "A quiet Kololo garden cafe with swift service and a cappuccino far better than town coffee shops.",
+      "saidSrc": "https://www.monitor.co.ug/uganda/lifestyle/reviews-profiles/easy-relaxation-at-prunes-6650136",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Prunes%20Caf%C3%A9%2C%20Plot%208%2C%20Wampewo%20Avenue%2C%20Kololo%2C%20Uganda",
+      "src": "https://www.monitor.co.ug/uganda/lifestyle/reviews-profiles/easy-relaxation-at-prunes-6650136"
+    },
+    {
+      "id": "venue:ug-clarke_farm_coffee_estate_coffee_lodge-kyenjojo_fort_portal",
+      "n": "Clarke Farm & Coffee Estate (Coffee Lodge)",
+      "city": "Kyenjojo (Fort Portal)",
+      "kind": "coffee farm and lodge",
+      "t": "farm",
+      "why": "1,500-acre working robusta estate with a hilltop lodge, roastery and cupping lab.",
+      "order": "Freshly roasted washed Robusta and cappuccino",
+      "addr": "Katambale, Kyarusozi, Kyenjojo District; VHJV+8V",
+      "x": -2.178,
+      "y": -0.637,
+      "lat": 0.88081,
+      "lon": 30.59469,
+      "prec": "venue",
+      "hours": "Farm tours by arrangement",
+      "web": "https://clarke-farm.com/",
+      "reach": "One hour from Fort Portal on the Kampala-Fort Portal highway",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.880812%2C30.594688",
+      "src": "https://clarke-farm.com/farm-activities/"
+    }
+  ],
+  "towns": [
+    ["Kampala", 0.396, -1.369, 1680600],
+    ["Mukono", 0.62, -1.321, 191300],
+    ["Gulu", 0.029, 1.815, 177400],
+    ["Mbale", 2.458, -0.376, 111300],
+    ["Entebbe", 0.263, -1.706, 102600],
+    ["Kapchorwa", 2.815, 0.038, 51200],
+    ["Bombo", 0.309, -1.035, 29600],
+    ["Kyenjojo", -2.144, -0.958, 28600],
+    ["Kisoro", -3.357, -3.442, 17700]
+  ],
+  "num": {
+    "arabica_production": [["2020/21", 43800.0], ["2021/22", 59400.0], ["2022/23", 59400.0], ["2023/24", 60000.0]],
+    "exports": [
+      ["2014", 206541.0],
+      ["2015", 215736.0],
+      ["2016", 212586.0],
+      ["2017", 286442.0],
+      ["2018", 253409.0],
+      ["2019", 271569.0],
+      ["2020", 329347.0],
+      ["2021", 406185.0],
+      ["2022", 337616.0],
+      ["2023", 366870.0]
+    ],
+    "imports": [
+      ["2014", 768.0],
+      ["2015", 386.0],
+      ["2016", 598.0],
+      ["2017", 3401.0],
+      ["2018", 9125.0],
+      ["2019", 2475.0],
+      ["2020", 28780.0],
+      ["2021", 632.0],
+      ["2022", 669.0],
+      ["2023", 5366.0]
+    ],
+    "per_capita_consumption": [["2019", 0.38], ["2020", 0.37], ["2021", 0.28], ["2022", 0.0]],
+    "production": [["2020/21", 397800.0], ["2021/22", 363000.0], ["2022/23", 393900.0], ["2023/24", 384000.0]],
+    "robusta_production": [["2020/21", 354000.0], ["2021/22", 303600.0], ["2022/23", 334500.0], ["2023/24", 324000.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Adult ritual coffee",
+      "d": "Coffee was traditionally ceremonial and handled by elders, unlike everyday milky sweet tea.",
+      "src": "https://www.monitor.co.ug/uganda/magazines/farming/when-chai-means-tea-coffee-loses-the-cup-7367206"
+    },
+    {
+      "n": "Buganda coffee chewing",
+      "d": "Visitors are often offered steamed, smoke-dried Robusta cherries to chew as hospitality.",
+      "src": "https://www.monitor.co.ug/uganda/news/national/buganda-s-love-affair-with-coffee-6919362"
+    },
+    {
+      "n": "Kigezi boiled coffee",
+      "d": "Boiled Kigezi coffee leaves fine grounds at the bottom; leave the last few sips.",
+      "src": "https://www.ugandagorillatrekking.org/uganda-food-culture-en/ugandan-tea-and-coffee-the-morning-ritual-before-a-gorilla-trek/"
+    },
+    {
+      "n": "Nubian jebena etiquette",
+      "d": "In Nubian Bombo and Kampala areas, accept at least one jebena cup; refusing is rude.",
+      "src": "https://alluranest.com/traditions-in-uganda/"
+    },
+    {
+      "n": "Three rounds",
+      "d": "Jebena coffee is served in three rounds: strong, lighter, then blessing.",
+      "src": "https://www.tribesafricancoffee.com/how-to-brew/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Chai wa coffee",
+      "d": "Coffee specified within the generic hot-drink word chai.",
+      "use": "Use when chai defaults to tea.",
+      "src": "https://www.monitor.co.ug/uganda/magazines/farming/when-chai-means-tea-coffee-loses-the-cup-7367206"
+    },
+    {
+      "n": "Kaawa",
+      "d": "Luganda word for coffee.",
+      "use": "Use it when naming the drink.",
+      "src": "https://letslearnluganda.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Mmeka?",
+      "d": "How much?",
+      "use": "Ask the price.",
+      "src": "https://letslearnluganda.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Mpa kaawa",
+      "d": "Give me coffee.",
+      "use": "Short service request.",
+      "src": "https://letslearnluganda.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Nandyagadde okunywa kaawa",
+      "d": "I would like to drink coffee.",
+      "use": "Politer request.",
+      "src": "https://letslearnluganda.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Njagala kaawa",
+      "d": "I want coffee.",
+      "use": "Direct but common café order.",
+      "src": "https://letslearnluganda.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Waliwo kaawa?",
+      "d": "Do you have coffee?",
+      "use": "Check availability first.",
+      "src": "https://letslearnluganda.com/lessons/food-and-drinks/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "International Coffee Day",
+      "d": "National International Coffee Day celebration highlighting northern Ugandan coffees.",
+      "when": "October 2024",
+      "m": 10,
+      "city": "Gulu",
+      "x": 0.029,
+      "y": 1.815,
+      "src": "https://www.newvision.co.ug/category/agriculture/uganda-marks-international-coffee-day-in-gulu-NV_197110_122026"
+    },
+    {
+      "n": "Kituuza Coffee Night",
+      "d": "NaCORI Coffee Night with tastings and barista championships.",
+      "when": "October 2023",
+      "m": 10,
+      "city": "Mukono",
+      "x": 0.62,
+      "y": -1.321,
+      "src": "https://ankoletimes.co.ug/news/business/agriculture/coffee-enthusiasts-gather-under-the-stars-for-ugandas-coffee-night-celebration/"
+    },
+    {
+      "n": "Slow Food Coffee Festival",
+      "d": "Slow Food festival celebrating native Ugandan coffee varieties and Presidia.",
+      "when": "February 2018",
+      "m": 2,
+      "city": "Mbale",
+      "x": 2.458,
+      "y": -0.376,
+      "src": "https://www.fondazioneslowfood.com/en/slow-food-coffee-festival-is-back-celebrating-ugandas-special-coffee-varieties/"
+    },
+    {
+      "n": "Uganda National Coffee Festival",
+      "d": "NUCAFE festival promoting youth innovation and coffee business networking.",
+      "when": "November 2015",
+      "m": 11,
+      "city": "Kampala",
+      "x": 0.396,
+      "y": -1.369,
+      "src": "https://www.weinformers.com/2015/10/27/nucafe-launches-ugandas-1st-national-coffee-festival-and-exhibition/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Java House single House Coffee",
+      "p": "UGX 9,000",
+      "y": 2025,
+      "city": "Kampala",
+      "src": "https://javahouseafrica.com/wp-content/uploads/2025/05/Java-Uganda-Master-Menu.pdf"
+    },
+    {
+      "n": "One Tribe CoffeeLondo",
+      "p": "UGX 16,000",
+      "y": 2026,
+      "city": "Kampala",
+      "src": "https://onetribecoffee.com/products/coffeelondo"
+    },
+    {
+      "n": "Ribbo Coffee 250g bag",
+      "p": "UGX 15,000",
+      "y": 2021,
+      "city": "Kampala",
+      "src": "https://ugandaliveandtravel.com/uganda-coffee/"
+    },
+    {
+      "n": "Sipi Single Origin 250g",
+      "p": "UGX 15,000",
+      "y": 2026,
+      "city": "Mbale",
+      "src": "https://www.sipihillscoffee.com/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Bwami Coffee",
+      "city": "Kampala",
+      "d": "Buy honey-processed Robusta, washed Arabica or blended roasted coffee.",
+      "web": "https://bwamicoffee.com/",
+      "src": "https://bwamicoffee.com/buy-coffee-kampala/"
+    },
+    {
+      "n": "Chariots Coffees",
+      "city": "Kampala",
+      "d": "Buy Sipi Specialty, Pearl of Africa or Equator blends.",
+      "web": "https://ugandaliveandtravel.com/uganda-coffee/",
+      "src": "https://ugandaliveandtravel.com/uganda-coffee/"
+    },
+    {
+      "n": "Gold Pearl Coffee",
+      "city": "Kampala",
+      "d": "Buy Arabica or Robusta medium and dark roasts.",
+      "web": "https://ugandaliveandtravel.com/uganda-coffee/",
+      "src": "https://ugandaliveandtravel.com/uganda-coffee/"
+    },
+    {
+      "n": "Great Lakes Coffee Roastery",
+      "city": "Kampala",
+      "d": "Buy House, Championship, Full City or Espresso blends.",
+      "web": "http://greatlakescoffee.co.ug/",
+      "src": "https://ugandaliveandtravel.com/uganda-coffee/"
+    },
+    {
+      "n": "Kawá Coffee",
+      "city": "Kampala",
+      "d": "Buy 100% Robusta roasts and spiced lattes.",
+      "web": "https://kawacoffee.shop/",
+      "src": "https://kawacoffee.shop/"
+    },
+    {
+      "n": "Kempolo Coffee",
+      "city": "Kampala",
+      "d": "Buy Lamwo Single Origin or Elephant Blend.",
+      "web": "https://kempolocoffee.com/",
+      "src": "https://kempolocoffee.com/"
+    },
+    {
+      "n": "One Tribe Coffee",
+      "city": "Kampala",
+      "d": "Buy Heritage Blend or CoffeeLondo.",
+      "web": "https://onetribecoffee.com/",
+      "src": "https://onetribecoffee.com/"
+    },
+    {
+      "n": "Sipi Hills Coffee",
+      "city": "Mbale",
+      "d": "Buy Sipi, Bududa or Peaberry single-origin Arabica.",
+      "web": "https://www.sipihillscoffee.com/",
+      "src": "https://www.sipihillscoffee.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "British protectorate declared",
+      "y": "1894",
+      "s": 1894,
+      "d": "Uganda became a British protectorate while Robusta was already central to Baganda life.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "Arabica introduction",
+      "y": "1900",
+      "s": 1900,
+      "d": "Arabica was introduced from Ethiopian highlands and Malawi.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "First robusta exports",
+      "y": "1902",
+      "s": 1902,
+      "d": "First robusta beverage exports began, mainly from the Ssese Islands of Lake Victoria.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf"
+    },
+    {
+      "n": "Bugisu expansion",
+      "y": "1912",
+      "s": 1912,
+      "d": "Free distribution of Nyasa Arabica on Mount Elgon began, establishing the Bugisu Arabica industry.",
+      "src": "https://www.kew.org/sites/default/files/2024-01/The%20Wild%20Coffee%20Resources%20of%20Uganda.pdf"
+    },
+    {
+      "n": "Coffee Industry Board",
+      "y": "1929",
+      "s": 1929,
+      "d": "British government set up the Coffee Industry Board to address rising quality concerns.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "Coffee Industry Board established",
+      "y": "1929",
+      "s": 1929,
+      "d": "Coffee Industry Board was created to address quality concerns.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "Chief export crop",
+      "y": "1958",
+      "s": 1958,
+      "d": "Coffee overtook cotton as Uganda's chief export crop.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "Coffee Marketing Board formed",
+      "y": "1959",
+      "s": 1959,
+      "d": "Coffee Marketing Board was formed to market Ugandan coffee.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "Coffee Wilt Disease confirmed",
+      "y": "1993",
+      "s": 1993,
+      "d": "Coffee Wilt Disease was first confirmed, later destroying much of the robusta crop.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    },
+    {
+      "n": "National Coffee Policy",
+      "y": "2013",
+      "s": 2013,
+      "d": "National Coffee Policy was launched.",
+      "src": "https://ankoletimes.co.ug/news/business/agriculture/coffee-enthusiasts-gather-under-the-stars-for-ugandas-coffee-night-celebration/"
+    },
+    {
+      "n": "National Coffee Act",
+      "y": "2021",
+      "s": 2021,
+      "d": "National Coffee Act was assented to.",
+      "src": "https://ugandacoffee.go.ug/sites/default/files/2023-03/UCDA%4030%20-%20Coffee%20Then%20%26%20Now.pdf"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:ug-71d8af42"}
+}

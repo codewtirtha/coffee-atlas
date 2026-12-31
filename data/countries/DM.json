@@ -1,0 +1,829 @@
+{
+  "iso": "DM",
+  "name": "Dominica",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "yes",
+  "culture": "Coffee arrived with 18th-century French settlers and became Dominica's top export before a leaf-rust blight and Hurricane David (1979) ended its prominence. The island now grows a small Arabica crop on volcanic highlands, revived through a government and IICA-supported project, with beans historically prized and compared to Jamaica's Blue Mountain.",
+  "cultureSrc": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2",
+  "growing": "Dominica produced about 362 tonnes of green coffee in 2024 (FAO estimate), ranking ~62nd globally; the record was 498 t in 2011.",
+  "growingSrc": "https://husfarm.com/production/coffee/dominica/",
+  "capital": "Roseau",
+  "lang": "en-GB",
+  "top": 1274,
+  "intro": {"year": "1725", "sort": 1725, "frm": "martinique", "by": "French settlers"},
+  "beans": [
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Island-wide demonstration plots",
+      "note": "Dwarf, heavy-bearing, disease-resistant Arabica promoted for cultivation",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2",
+      "shape": "typica"
+    },
+    {
+      "n": "Geisha",
+      "sp": "Arabica",
+      "where": "Island-wide demonstration plots",
+      "note": "Dwarf, heavy-bearing, excellent-flavor Arabica promoted for cultivation",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2",
+      "shape": "geisha"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Island-wide demonstration plots",
+      "note": "Dwarf, heavy-bearing, disease-resistant Arabica promoted for cultivation",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Liberian",
+      "sp": "Liberica",
+      "where": "Lower grounds",
+      "note": "Blight-resistant variety introduced in 1874 and historically cultivated",
+      "src": "https://thedominican.net/2009/06/dominica-coffee-and-venezuelan.html",
+      "shape": "liberica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Island-wide high-altitude areas",
+      "note": "Named alongside Typica as one of the two most common cultivars on the island",
+      "src": "https://caffeinepark.com/dominica-coffee-17637/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Catuaí",
+      "sp": "Arabica",
+      "where": "Central highlands",
+      "note": "Listed in a highland variety mix (5% of the mix described for the central highlands)",
+      "src": "https://www.coffeesearch.net/coffee141659.html",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Central American trial varieties",
+      "sp": "Arabica",
+      "where": "Pond Casse",
+      "note": "Five varieties brought in ~2018 and set out in Pond Casse for validation under local conditions",
+      "src": "https://oecsbusinessfocus.com/dominica-government-moves-ahead-with-plans-for-coffee-sector/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {"n": "Coffea liberica", "shape": "liberica"}
+  ],
+  "regions": [
+    {
+      "id": "region:aupiton-catchment-dominica",
+      "n": "Aupiton catchment",
+      "area": "Aupiton, northwest highlands",
+      "alt": "Above 300 m",
+      "lo": 300,
+      "harvest": "October–March season",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Wet processing by farmers",
+      "vars": "Arabica",
+      "cup": "Rated similar to Jamaican Blue Mountain by Ministry tests",
+      "near": "Roseau",
+      "lat": 15.30174,
+      "lon": -61.38808,
+      "visit": "Smallholder fields in the Aupiton catchment; arrange via local farmers or Division of Agriculture",
+      "src": "https://www.fao.org/4/ah875e/ah875e00.htm",
+      "rough": 1
+    },
+    {
+      "id": "region:colihaut-capucin-historic-dominica",
+      "n": "Colihaut / Capucin (historic)",
+      "x": -1.897,
+      "y": 1.416,
+      "area": "Northwest around Colihaut and Capucin",
+      "alt": "Northwest highlands above 300 m",
+      "lo": 300,
+      "harvest": "Late August–September historically",
+      "months": [8, 9],
+      "proc": "Historical pulping, washing and drying platforms",
+      "vars": "Arabica",
+      "cup": "Historic French-estate Arabica",
+      "near": "Colihaut",
+      "lat": 15.48478,
+      "lon": -61.46215,
+      "visit": "Old estate landscape in the northwest; combine with highland drives",
+      "src": "https://archive.org/stream/thedominicastory/the%20Dominica%20story_djvu.txt"
+    },
+    {
+      "id": "region:emerald-valley-coffee-estate-rosalie-dominica",
+      "n": "Emerald Valley Coffee Estate (Rosalie)",
+      "x": 2.087,
+      "y": -1.081,
+      "area": "Rosalie, near Roseau",
+      "alt": "Rosalie area, ~30 minutes from Roseau",
+      "lo": 30,
+      "harvest": "Dry season Dec–Apr best for visits",
+      "months": [1, 2, 3, 4, 12],
+      "proc": "On-estate harvest, processing and roasting",
+      "vars": "Arabica",
+      "cup": "Organically grown Arabica, estate-roasted",
+      "near": "Rosalie",
+      "lat": 15.36667,
+      "lon": -61.26667,
+      "visit": "Daily guided tours, 2–3 hours, US$20 per person; book ahead; 9am–4pm Mon–Fri",
+      "src": "https://islandtimevibes.com/dining-food/coffee-farms-plantations/the-ultimate-coffee-farm-tour-in-dominica-a-guide"
+    },
+    {
+      "id": "region:laudat-giraudel-eggleston-dominica",
+      "n": "Laudat / Giraudel–Eggleston",
+      "area": "Laudat, Giraudel/Eggleston, central highlands near Morne Diablotin",
+      "alt": "Over 500 m volcanic slopes",
+      "lo": 500,
+      "harvest": "October–March",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Wet processing typical of island smallholders",
+      "vars": "Arabica",
+      "cup": "Cooler highland climate, volcanic-soil character",
+      "near": "Roseau",
+      "lat": 15.30174,
+      "lon": -61.38808,
+      "visit": "Highland drives from the central corridor; visit smallholder plots",
+      "src": "https://www.dom767.com/dompedia/dominica-coffee/",
+      "rough": 1
+    },
+    {
+      "id": "region:pond-casse-variety-trial-dominica",
+      "n": "Pond Casse variety trial",
+      "area": "Pond Casse",
+      "alt": "Pond Casse trial site, southwest",
+      "harvest": "—",
+      "proc": "—",
+      "vars": "Five Central American varieties set out for validation",
+      "cup": "Unproven; trial varieties under evaluation",
+      "near": "Roseau",
+      "lat": 15.30174,
+      "lon": -61.38808,
+      "visit": "Government trial plot; visit via Ministry of Agriculture",
+      "src": "https://oecsbusinessfocus.com/dominica-government-moves-ahead-with-plans-for-coffee-sector/",
+      "rough": 1
+    },
+    {
+      "id": "region:portsmouth-one-mile-dominica",
+      "n": "Portsmouth / One Mile",
+      "x": -1.769,
+      "y": 3.489,
+      "area": "Portsmouth / One Mile, north coast",
+      "alt": "New plots at 1,000 ft (≈300 m) and above; existing fields 400–800 m",
+      "lo": 400,
+      "hi": 800,
+      "harvest": "October–March",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Central plant (2,000 t/yr capacity) plus farmer wet processing; propagation center at One Mile",
+      "vars": "Arabica; Typica, Geisha, Caturra available for planting",
+      "cup": "100% Arabica, washed; dark chocolate and tropical fruit per local brand",
+      "near": "Portsmouth",
+      "lat": 15.58288,
+      "lon": -61.45592,
+      "visit": "Visit the One Mile coffee processing plant and propagation center; nearby smallholder farms",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2"
+    },
+    {
+      "id": "region:saint-paul-saint-george-highlands-dominica",
+      "n": "Saint Paul / Saint George highlands",
+      "x": -0.57,
+      "y": -1.147,
+      "area": "Upper Saint Paul Parish with pockets of Saint George Parish",
+      "alt": "Upper-reach highland plots, 2–5 acres each",
+      "harvest": "October–March",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Farmer wet processing; compost-based organic methods common",
+      "vars": "Arabica",
+      "cup": "Premium high-altitude beans sold to local roasters (Island Brew, Nature Isle)",
+      "near": "Saint Paul (Mahaut)",
+      "lat": 15.36357,
+      "lon": -61.39701,
+      "visit": "~100 smallholder farms; farm-to-cup experiences via eco-lodges such as Jungle Bay",
+      "src": "https://www.dom767.com/dompedia/dominica-coffee/"
+    },
+    {
+      "id": "region:soufriere-historic-estates-dominica",
+      "n": "Soufrière (historic estates)",
+      "x": 0.209,
+      "y": -3.892,
+      "area": "Soufrière, south of Roseau; dry-stone terraces still visible",
+      "alt": "Historical terraced estates on steep hillsides",
+      "harvest": "Historically late August–September",
+      "months": [8, 9],
+      "proc": "Historical mill, cistern washing, glacis drying platforms",
+      "vars": "Arabica (French-era plantings)",
+      "cup": "Historic French-era Arabica",
+      "near": "Soufrière",
+      "lat": 15.23374,
+      "lon": -61.35881,
+      "visit": "Trace old dry-stone terraces and surviving estate houses such as Bois Collette near Soufrière",
+      "src": "https://archive.org/stream/thedominicastory/the%20Dominica%20story_djvu.txt"
+    },
+    {
+      "id": "region:syndicate-morne-diablotins-dominica",
+      "n": "Syndicate / Morne Diablotins",
+      "x": -1.897,
+      "y": 1.416,
+      "area": "Syndicate, Saint Peter Parish; upper slopes of Morne Diablotin volcano",
+      "alt": "600–1,200 m on Morne Diablotin slopes",
+      "lo": 600,
+      "hi": 1200,
+      "harvest": "October–March, peak by altitude",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Washed (wet): pulp removed, fermented and washed, dried",
+      "vars": "Arabica, chiefly Typica; DCRI tests multiple varieties",
+      "cup": "Dark chocolate, tropical fruit, caramel, herbal notes, clean cup",
+      "near": "Saint Peter (Colihaut)",
+      "lat": 15.48478,
+      "lon": -61.46215,
+      "visit": "DCRI pilot 'coffee botanical garden' plot of 6,000 shrubs on the volcano's upper slopes; farmers show planting practices",
+      "src": "https://ownerowner-coffee.com/blog/dominica-morne-diablotins/"
+    },
+    {
+      "id": "region:west-region-smallholder-farms-dominica",
+      "n": "West region smallholder farms",
+      "area": "West coast region",
+      "alt": "West Agricultural Region mixed farms",
+      "harvest": "October–March",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Farm-level wet processing",
+      "vars": "Arabica, mixed with citrus and livestock",
+      "cup": "Small-lot Arabica pre-ordered by boutique hotels and processors",
+      "near": "Roseau",
+      "lat": 15.30174,
+      "lon": -61.38808,
+      "visit": "Meet smallholders such as World Bank-profiled farmer Helen Charles (~1,000 kg output); arrange via local tourism operators",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:dm-9e2abc3a",
+      "n": "Calypso Coffee",
+      "ing": "Brewed coffee; cinnamon stick; 22 ml sugar cane brandy; 1 tbsp sugar; 1 tbsp whipped cream; pinch of cinnamon",
+      "how": "Soak cinnamon stick in coffee 10 min; add brandy and sugar to a glass; pour coffee, stir; top with whipped cream and cinnamon",
+      "src": "https://bunaa.de/en/dominica-2/"
+    },
+    {
+      "id": "recipe:dm-956c5fc8",
+      "n": "Cinnamon brandy coffee",
+      "ing": "Cinnamon-soaked brewed coffee, 22ml sugar-cane brandy, 1 tbsp sugar, whipped cream, pinch cinnamon",
+      "how": "Soak cinnamon in coffee 10 min, add brandy and sugar in a glass, pour coffee, stir, top with cream and cinnamon.",
+      "src": "https://bunaa.de/en/dominica-2/"
+    },
+    {
+      "id": "recipe:dm-ac1485d0",
+      "n": "Coffee and Milk",
+      "ing": "Brewed coffee, hot milk, sugar",
+      "how": "Mix brewed coffee with hot milk; self-sweeten with sugar. A common daily drink.",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/"
+    },
+    {
+      "id": "recipe:dm-fc1b2c3d",
+      "n": "Creole Coffee",
+      "ing": "Dominica coffee powder; boiling water; 2 tsp sugar per cup",
+      "how": "Add coffee to a filter, pour small amounts of boiling water to drip; heat (don't boil); add sugar; serve hot",
+      "src": "https://bunaa.de/en/dominica-2/"
+    },
+    {
+      "id": "recipe:dm-54e566f9",
+      "n": "Dominica drip coffee",
+      "ing": "Ground local Arabica, hot water, sugar to taste",
+      "how": "Brew by traditional drip; heat without boiling; serve black with milk (dairy/evaporated/condensed) and sugar on the side.",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/"
+    },
+    {
+      "id": "recipe:dm-44d116a7",
+      "n": "Iced Coffee",
+      "ing": "1 cup condensed milk + 1 cup evaporated milk (frozen); brewed coffee",
+      "how": "Freeze the milk mix; brew coffee into a glass; add a scoop of the frozen milk ice cream and serve",
+      "src": "https://bunaa.de/en/dominica-2/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Drip filter",
+      "use": "Traditional Creole Coffee is brewed by pouring boiling water over grounds in a filter so it drips",
+      "src": "https://bunaa.de/en/dominica-2/",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Colador (cloth sock filter)",
+      "use": "Butterfly-net-style cloth filter that drips hot water through grounds into a pitcher.",
+      "src": "https://www.dominicancooking.com/dominican-coffee",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Greca (stovetop maker)",
+      "use": "Aluminium steam-pressure stovetop brewer for strong small-cup coffee.",
+      "src": "https://www.dominicancooking.com/dominican-coffee",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "Copoteyè (earthenware jug)",
+      "use": "Traditional earthenware jug for serving.",
+      "src": "https://www.grin.com/en/products/318124",
+      "m": "claycup",
+      "l": "sieu"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:dm-cafe_manicou-paix_bouche_saint_an",
+      "n": "Café Manicou",
+      "city": "Paix Bouche (Saint Andrew)",
+      "kind": "Coffee roaster",
+      "t": "roastery",
+      "why": "One of Dominica's few local specialty roasters, supplying island cafés",
+      "order": "Locally roasted Arabica",
+      "addr": "HHVM+JM3 Moore Park, Paix Bouche",
+      "x": -0.953,
+      "y": 3.725,
+      "lat": 15.59401,
+      "lon": -61.41583,
+      "prec": "venue",
+      "web": "https://www.instagram.com/cafemanicou",
+      "reach": "Moore Park, Paix Bouche",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.594012%2C-61.415828",
+      "src": "https://worldcafemap.com/en/dominica/portsmouth/cafe-manicou"
+    },
+    {
+      "id": "venue:dm-ruins_rock_cafe-roseau",
+      "n": "Ruins Rock Café",
+      "city": "Roseau",
+      "kind": "Café & bar",
+      "t": "cafe",
+      "why": "Popular Roseau brunch spot known for its on-site roasted coffee",
+      "order": "On-site roasted coffee",
+      "addr": "King George V St, Roseau",
+      "x": -0.375,
+      "y": -2.556,
+      "lat": 15.29694,
+      "lon": -61.38745,
+      "prec": "venue",
+      "hours": "Mon-Sat 9am-6pm; closed Sun",
+      "web": "http://ruinsrockcafe.com/",
+      "reach": "Converted building on King George V St, Roseau",
+      "bus": "Scott's Head (20 m)",
+      "said": "Warm converted building with rich on-site roasted coffee and excellent cocktails",
+      "saidSrc": "https://exa.ai/library/place/5xz7cdqlmd2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.29694%2C-61.387447",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g147282-d5958426-Reviews-Ruins_Rock_Cafe-Roseau_Saint_George_Parish_Dominica.html"
+    },
+    {
+      "id": "venue:dm-sutton_place_cafe-roseau",
+      "n": "Sutton Place Cafe",
+      "city": "Roseau",
+      "kind": "Hotel courtyard café",
+      "t": "cafe",
+      "why": "Cutest courtyard café at one of Roseau's oldest hotels",
+      "order": "Iced coffee and local breakfast",
+      "addr": "25 Old St, Roseau",
+      "x": -0.388,
+      "y": -2.53,
+      "lat": 15.29815,
+      "lon": -61.38808,
+      "prec": "venue",
+      "hours": "Opens 8am",
+      "web": "https://www.suttonplacehoteldom.com/",
+      "reach": "25 Old Street, Roseau",
+      "bus": "Pointe Michel (140 m)",
+      "said": "Cozy courtyard with a fountain; the coffee was really good and lunch service excellent",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g147282-d28152312-Reviews-Sutton_Place_Cafe-Roseau_Saint_George_Parish_Dominica.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.298151%2C-61.388084",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g147282-d28152312-Reviews-Sutton_Place_Cafe-Roseau_Saint_George_Parish_Dominica.html"
+    },
+    {
+      "id": "venue:dm-the_godfather_palace_international_cafe_-roseau",
+      "n": "The Godfather Palace & International Cafe/Bar",
+      "city": "Roseau",
+      "kind": "Themed café lounge",
+      "t": "cafe",
+      "why": "Unique 'gangsta'-themed lounge with old stone walls, balcony and karaoke",
+      "order": "Ice coffee",
+      "addr": "13B King George V Street, Roseau",
+      "x": -0.368,
+      "y": -2.545,
+      "lat": 15.29747,
+      "lon": -61.38711,
+      "prec": "venue",
+      "hours": "Mon-Sat 7am-10pm; Sun 10am-10pm",
+      "web": "https://dgodfather.com/",
+      "reach": "2nd floor opposite Jollys Wholesale on King George V St",
+      "bus": "Pointe Michel (20 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.297465%2C-61.38711",
+      "src": "https://dgodfather.com/"
+    },
+    {
+      "id": "venue:dm-fresh_natural_cafe-roseau",
+      "n": "fresh & natural cafe",
+      "city": "Roseau",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Top-rated fresh-produce café with outdoor seating in Roseau",
+      "order": "Coffee and fresh produce",
+      "addr": "18 Old St, Roseau",
+      "x": -0.371,
+      "y": -2.548,
+      "lat": 15.2973,
+      "lon": -61.38725,
+      "prec": "venue",
+      "hours": "Mon-Tue, Thu-Fri 8:30am-5pm; Wed 8:30am-5:30pm; closed Sat-Sun",
+      "web": "https://freshnatural011.com/",
+      "reach": "18 Old Street, Roseau",
+      "bus": "Pointe Michel (30 m)",
+      "said": "Highly rated (4.8) Roseau café with outdoor seating",
+      "saidSrc": "https://exa.ai/library/place/xgnkmt0dphd",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.297304%2C-61.387247",
+      "src": "https://freshnatural011.com/"
+    },
+    {
+      "id": "venue:dm-bottom_time_coffee_shop-soufriere",
+      "n": "Bottom Time Coffee Shop",
+      "city": "Soufrière",
+      "kind": "Café inside dive shop",
+      "t": "cafe",
+      "why": "Bayfront dive-shop café whose lionfish menu funds reef conservation; uses Café Manicou beans",
+      "order": "Espresso/cappuccino and a lionfish sandwich",
+      "addr": "Bayfront, Soufrière (inside Nature Island Dive)",
+      "x": 0.164,
+      "y": -3.923,
+      "lat": 15.2323,
+      "lon": -61.36103,
+      "prec": "venue",
+      "hours": "Mon-Fri 8am-4pm; Sat-Sun 8am-2pm",
+      "web": "http://natureislanddive.dm/home/bottom-time-cafe/",
+      "reach": "On the Soufrière bayfront inside the Nature Island Dive shop",
+      "said": "Best coffee and smoothies in the South; the dive shop catches invasive lionfish to protect reefs and serves them as a sandwich",
+      "saidSrc": "https://wanderlog.com/ms/place/details/9898021/bottom-time-coffee-shop",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.2323%2C-61.36103",
+      "src": "https://novovibe.com/en/dominica/soufriere/bars/bottom-time-cafe"
+    },
+    {
+      "id": "venue:dm-the_nook_cafe_wine_bar-roseau",
+      "n": "The Nook Café & Wine Bar",
+      "city": "Roseau",
+      "kind": "Café & wine bar",
+      "t": "cafe",
+      "why": "Cozy specialty-coffee-and-wine spot central to Roseau's café scene",
+      "order": "Frappuccino or iced coffee, ask for no sugar",
+      "addr": "8 Hanover St, Roseau",
+      "x": -0.381,
+      "y": -2.546,
+      "lat": 15.29743,
+      "lon": -61.38774,
+      "prec": "venue",
+      "hours": "Mon-Wed 7am-5pm; Thu-Fri 7am-11pm; Sat 7am-3pm; closed Sun",
+      "reach": "Opposite the duty-free store at Hanover St and John's Lane",
+      "bus": "Scott's Head (70 m)",
+      "said": "One of the few places in Roseau for fresh or specialty coffee to take away, with good pastries and bagels",
+      "saidSrc": "https://wanderlog.com/place/details/13732910/the-nook-caf%C3%A9--wine-bar",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.297426%2C-61.38774",
+      "src": "https://wanderlog.com/place/details/13732910/the-nook-caf%C3%A9--wine-bar"
+    },
+    {
+      "id": "venue:dm-the_velvet_lounge_cafe_bar-roseau",
+      "n": "The Velvet Lounge, Café-Bar",
+      "city": "Roseau",
+      "kind": "Café-bar in historic building",
+      "t": "heritage",
+      "why": "Underground lounge in a nearly 400-year-old building with granite walls",
+      "order": "Coffee plus their tropical mojito",
+      "addr": "Hodge's Ln, Roseau",
+      "x": -0.39,
+      "y": -2.54,
+      "lat": 15.29771,
+      "lon": -61.38817,
+      "prec": "venue",
+      "hours": "Tue-Wed 4-10pm; Fri 4-11pm; Sat 6-11pm; closed Sun, Mon, Thu",
+      "web": "https://instagram.com/thevelvetloungecafebar",
+      "reach": "Underground in a historic building on Hodge's Lane, Roseau",
+      "bus": "Scott's Head (130 m)",
+      "said": "A hidden gem with corroded granite walls, velvet seating and air conditioning; relaxed vibe and great cocktails",
+      "saidSrc": "https://wanderlog.com/place/details/13766566/the-velvet-lounge-caf%C3%A9-bar",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.297706%2C-61.388168",
+      "src": "https://wanderlog.com/place/details/13766566/the-velvet-lounge-caf%C3%A9-bar"
+    },
+    {
+      "id": "venue:dm-ti_kai_nou_cafe_museum-roseau",
+      "n": "Ti Kai Nou Cafe & Museum",
+      "city": "Roseau",
+      "kind": "Heritage café & museum",
+      "t": "museum",
+      "why": "Café in a restored Creole 'little house' heritage building with arts, crafts and museum",
+      "order": "Local Dominican cuisine and coffee",
+      "addr": "14 Hillsborough Street, Roseau",
+      "x": -0.381,
+      "y": -2.492,
+      "lat": 15.29996,
+      "lon": -61.38772,
+      "prec": "street",
+      "reach": "At Prevo Cinemall, Roseau",
+      "bus": "Grandfond (60 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ti%20Kai%20Nou%20Cafe%20%26%20Museum%2C%2014%20Hillsborough%20Street%2C%20Roseau%2C%20Dominica",
+      "src": "https://dominicanewsonline.com/news/homepage/news/prevo-cinemall-opens-ti-kai-nou-cafe-and-museum-as-part-of-heritage-hub-vision/"
+    },
+    {
+      "id": "venue:dm-emerald_valley_coffee_estate-rosalie",
+      "n": "Emerald Valley Coffee Estate",
+      "city": "Rosalie",
+      "kind": "Coffee estate tour",
+      "t": "farm",
+      "why": "Rainforest coffee estate offering hands-on tours of harvest, processing and roasting",
+      "order": "Guided farm-to-cup tour with tasting",
+      "addr": "Rosalie area (30 min from Roseau)",
+      "x": 2.345,
+      "y": -0.927,
+      "lat": 15.37396,
+      "lon": -61.25401,
+      "prec": "city",
+      "hours": "9am-4pm, Mon-Fri",
+      "reach": "Hire a taxi or drive ~30 minutes from Roseau; narrow winding roads",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Emerald%20Valley%20Coffee%20Estate%2C%20Rosalie%20area%20%2830%20min%20from%20Roseau%29%2C%20Dominica",
+      "src": "https://islandtimevibes.com/dining-food/coffee-farms-plantations/the-ultimate-coffee-farm-tour-in-dominica-a-guide"
+    }
+  ],
+  "towns": [
+    ["Roseau", -0.388, -2.455, 16571],
+    ["Portsmouth", -1.769, 3.489, 3633],
+    ["Soufrière", 0.209, -3.892, 1416],
+    ["Rosalie", 2.087, -1.081, 802],
+    ["Morne Diablotin", -0.388, -2.455, 0],
+    ["Paix Bouche", -0.953, 3.725, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 347.0],
+      ["2015", 45.0],
+      ["2016", 14.0],
+      ["2017", 36.0],
+      ["2018", 29.0],
+      ["2019", 30.0],
+      ["2020", 46.0],
+      ["2021", 36.0],
+      ["2022", 38.0],
+      ["2023", 36.0]
+    ],
+    "per_capita_consumption": [["2019", 0.42], ["2020", 0.62], ["2021", 0.48], ["2022", 0.51]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Breakfast coffee",
+      "d": "Coffee pairs with bread, pastries and eggs as the morning drink.",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/"
+    },
+    {
+      "n": "Greet first (Kwéyòl)",
+      "d": "Greet a vendor with Bonjou/Bonswè before ordering; widely used in villages and markets.",
+      "src": "https://www.mustseespots.com/dominica/articles/dominica-language-guide-essential-creole-phrases-for-travelers/"
+    },
+    {
+      "n": "Iced coffee in heat",
+      "d": "Hot climate gives iced coffee a place in newer visitor-facing cafés.",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/"
+    },
+    {
+      "n": "No fixed national ritual",
+      "d": "No single rigid ritual; coffee is drunk practical ways, not ceremonial.",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/"
+    },
+    {
+      "n": "Sweetened by default",
+      "d": "Commonly taken sweet; dairy, evaporated or condensed milk offered on the side to add.",
+      "src": "https://www.javawithoutborders.com/dominica-coffee/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bon gou",
+      "d": "Good taste / delicious.",
+      "use": "Describing a good coffee.",
+      "src": "https://www.mustseespots.com/dominica/articles/dominica-language-guide-essential-creole-phrases-for-travelers/"
+    },
+    {
+      "n": "Bonjou",
+      "d": "Good morning; greet before ordering.",
+      "use": "Opening greeting to a vendor or café staff.",
+      "src": "https://www.mustseespots.com/dominica/articles/dominica-language-guide-essential-creole-phrases-for-travelers/"
+    },
+    {
+      "n": "I bon!",
+      "d": "It's good! praise for the food/coffee.",
+      "use": "Complimenting the cup.",
+      "src": "https://swap.menu/guides/dominica-food-guide"
+    },
+    {
+      "n": "Konmen sa?",
+      "d": "How much is this?",
+      "use": "Asking the price.",
+      "src": "https://www.mustseespots.com/dominica/articles/dominica-language-guide-essential-creole-phrases-for-travelers/"
+    },
+    {
+      "n": "Lil pepper / no pepper",
+      "d": "A little hot sauce / no hot sauce.",
+      "use": "Adjusting heat when ordering.",
+      "src": "https://swap.menu/guides/dominica-food-guide"
+    },
+    {
+      "n": "Mwen té vlé",
+      "d": "I would like...",
+      "use": "Politely requesting a coffee.",
+      "src": "https://www.mustseespots.com/dominica/articles/dominica-language-guide-essential-creole-phrases-for-travelers/"
+    },
+    {
+      "n": "Mèsi",
+      "d": "Thank you.",
+      "use": "Closing the order.",
+      "src": "https://www.mustseespots.com/dominica/articles/dominica-language-guide-essential-creole-phrases-for-travelers/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "International Coffee Day",
+      "d": "First-ever, at Ruins Rock Cafe, honoring farmer Whitnel Louis turning 92; part of Coffee Month 'No Forest, No River, No Coffee, No Life'.",
+      "when": "27-29 September 2024",
+      "m": 9,
+      "city": "Roseau",
+      "x": -0.388,
+      "y": -2.455,
+      "src": "http://www.q95da.com/news/dominica-to-host-international-coffee-day-on-september-27-28-29-at-the-ruins-rock-cafe-in-roseau-but-will-observe-coffee-month-under-the-theme-no-forest-no-river-no-coffee-no-life-in-september"
+    },
+    {
+      "n": "Nature Island Food and Drink Festival",
+      "d": "Four-day culinary festival with chef cook-offs and mixology competitions, run by Vetivert Inc., since 2012.",
+      "when": "1-4 July 2015",
+      "m": 7,
+      "city": "Roseau",
+      "x": -0.388,
+      "y": -2.455,
+      "src": "https://tropicalfete.com/dominica-hosts-food-and-drink-festival/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café La Ville 100% Arabica single",
+      "p": "$2.99 USD",
+      "y": 2026,
+      "city": "Roseau",
+      "src": "https://buydominicaonline.com/products/cafe-la-ville-100-arabica-coffee-dominica"
+    },
+    {
+      "n": "Cappuccino (regular)",
+      "p": "10 XCD (~$3.80 USD)",
+      "y": 2026,
+      "city": "Roseau",
+      "src": "https://hikersbay.com/prices/dominica/roseau?lang=en"
+    },
+    {
+      "n": "Espresso coffee",
+      "p": "7.20 XCD (~$2.70 USD)",
+      "y": 2026,
+      "city": "Roseau",
+      "src": "https://hikersbay.com/prices/dominica/roseau?lang=en"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Cafe Locale (Jolly's)",
+      "city": "Roseau",
+      "d": "Pure local Dominican-grown, fresh aromatic pure ground coffee; ~$13.34 USD.",
+      "web": "https://jollys.dm",
+      "src": "https://jollys.dm/product/cafe-locale-pure-local-dominica-coffee"
+    },
+    {
+      "n": "Café Dominique",
+      "city": "Roseau",
+      "d": "Locally grown heritage brand, called the local equivalent of Blue Mountain; an excellent souvenir buy.",
+      "src": "https://www.dominica-weekly.com/a-taste-of-dominica/"
+    },
+    {
+      "n": "Café La Ville",
+      "city": "Morne Diablotin / Roseau",
+      "d": "100% Arabica from Morne Diablotin slopes, full city roast; buy ground 100g/227g or singles.",
+      "web": "https://buydominicaonline.com",
+      "src": "https://buydominicaonline.com/products/cafe-la-ville-100-arabica-coffee-dominica"
+    },
+    {
+      "n": "Café Manicou",
+      "city": "Soufrière",
+      "d": "One of the island's few roasters; supply beans to cafés like Bottom Time Café.",
+      "web": "https://www.instagram.com/cafemanicou",
+      "src": "https://novovibe.com/en/dominica/soufriere/bars/bottom-time-cafe"
+    },
+    {
+      "n": "Island Brew Dominica",
+      "city": "Roseau",
+      "d": "Small-batch roaster distributing to supermarkets and hotels.",
+      "src": "https://www.dom767.com/dompedia/dominica-coffee/"
+    },
+    {
+      "n": "Nature Island Coffee (NIC)",
+      "city": "Portsmouth",
+      "d": "Local company managing the Venedom processing plant; small-batch Dominican coffee.",
+      "src": "https://www.caribjournal.com/2013/08/21/dominica-coffee-project-moves-forward/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced from Martinique",
+      "y": "1725",
+      "s": 1725,
+      "d": "French settlers introduce coffee; it becomes the island's leading export crop, with plantations from Soufrière to the north.",
+      "src": "https://bunaa.de/en/dominica-2/"
+    },
+    {
+      "n": "Arabica introduced by French settlers",
+      "y": "1743",
+      "s": 1743,
+      "d": "Early French settlers brought Arabica; production nearly tripled from 684,700 to 1,690,360 lbs.",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2"
+    },
+    {
+      "n": "Morne Patate estate output",
+      "y": "1827",
+      "s": 1827,
+      "d": "Morne Patate estate (Morne Patate, south of Roseau) produces 25,075 lb of coffee alongside 21,000 lb of sugar.",
+      "src": "https://beanesis.com/origins/dominica/"
+    },
+    {
+      "n": "Blight and Liberian coffee intro",
+      "y": "1874",
+      "s": 1874,
+      "d": "Only 10,877 lbs exported as Arabica was ravaged by blight; British introduced Liberian coffee.",
+      "src": "https://thedominican.net/2009/06/dominica-coffee-and-venezuelan.html"
+    },
+    {
+      "n": "Post-blight low point; Liberian coffee introduced",
+      "y": "1874",
+      "s": 1874,
+      "d": "After leaf-miner blight, exports collapse to 10,877 lbs; the British introduce Liberian coffee as a disease-resistant replacement.",
+      "src": "https://thedominican.net/2009/06/dominica-coffee-and-venezuelan.html"
+    },
+    {
+      "n": "Liberian coffee export recovery",
+      "y": "1896",
+      "s": 1896,
+      "d": "Liberian coffee exports climb to nearly 30,000 lbs as Dr. H.A.A. Nichols praises its productivity and flavour.",
+      "src": "https://thedominican.net/2009/06/dominica-coffee-and-venezuelan.html"
+    },
+    {
+      "n": "Hurricane David",
+      "y": "1979",
+      "s": 1979,
+      "d": "Hurricane David dealt a severe blow; coffee largely replaced by more profitable bananas.",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2"
+    },
+    {
+      "n": "Hurricane David blow",
+      "y": "1979",
+      "s": 1979,
+      "d": "Hurricane David devastates the crop; banana's higher returns accelerate coffee's decline to a minor local crop.",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2"
+    },
+    {
+      "n": "Venezuelan coffee plant equipment",
+      "y": "2009",
+      "s": 2009,
+      "d": "Venezuela donated processing equipment, installed at the Coffee Plant in One Mile, Portsmouth.",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2"
+    },
+    {
+      "n": "Venezuelan-funded coffee plant",
+      "y": "2009",
+      "s": 2009,
+      "d": "Venezuela donates processing equipment installed at the One Mile, Portsmouth coffee plant, capacity 2,000 tonnes a year; Nature Island Coffee JV forms.",
+      "src": "https://www.caribjournal.com/2013/07/30/dominicas-big-plans-for-coffee/"
+    },
+    {
+      "n": "Coffee Rehabilitation & Expansion Project",
+      "y": "2015",
+      "s": 2015,
+      "d": "Government launched three-year plan: census, rehab of 50 acres, 210,000 seedlings, 300 new acres.",
+      "src": "https://divisionofagriculture.gov.dm/announcement/blog/coffee-propagation-rehabilitation-and-expansion-project-2"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:dm-54e566f9"}
+}

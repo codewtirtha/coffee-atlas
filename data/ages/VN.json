@@ -1,0 +1,458 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "aodai", "c": "#433f49", "h": "felt", "e": "#4a3b2f", "m": 1, "r": "bun", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "lattice",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Áo tứ thân",
+          "Plain dark-brown loose four-panel tunic tied at the waist over skirt and yếm; khăn mỏ quạ over coiled black hair, small field hat, bare feet, blackened teeth, no jewellery.",
+          "B",
+          [63, 64]
+        ],
+        "h": [
+          "Nhà tranh",
+          "One low storey, earth-and-straw walls over bamboo lattice, thick thatch roof, small openings, brown earth and straw; modest village dwelling.",
+          "A",
+          [61, 62]
+        ],
+        "s": [
+          "Quán nước",
+          "One open storey; thick thatch on bamboo posts with stone feet, low earth platform, no door or glazed windows, awning, or lamp; straw-brown roof, tan bamboo.",
+          "B",
+          [61]
+        ]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#6b4830",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "l"
+      },
+      "l": {"k": "horse", "c": "#7a4a2e"},
+      "b": {"k": "row"},
+      "say": {
+        "h": [
+          "Nhà dài Ê Đê",
+          "Long, low stilt dwelling, often tens of metres, with timber frame, split-bamboo walls and floor, thick thatched roof, front and rear doors, and a dark brown wood and straw finish.",
+          "B",
+          [65, 66]
+        ],
+        "l": ["Ngựa thồ", "A horse carrying goods in side loads on the highland road.", "B", [67, 68]],
+        "b": ["Thuyền gỗ", "A small wooden river or coastal boat.", "B", [67, 68]]
+      }
+    },
+    "1960": {
+      "w": {"g": "kameez", "c": "#bccbca", "l": "trouser", "d": "#2f2b30", "h": "cone", "e": "#dcbd7c", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#2f2b30", "l": "baggy", "d": "#8a7560", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "launch"},
+      "t": ["filter", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Áo bà ba",
+          "Loose blouse with black silk trousers and nón lá; long hair tied back, wooden sandals, little or no jewellery.",
+          "B",
+          [71, 72]
+        ],
+        "m": [
+          "Sơ mi",
+          "Loose plain white or black shirt with baggy high-waisted trousers; plastic or wooden sandals, short simply parted hair, usually clean-shaven.",
+          "B",
+          [71, 73]
+        ],
+        "h": [
+          "Nhà sàn nhỏ",
+          "Small Ê Đê stilt house on timber posts, plank floor and bamboo-mat walls; simple door and openings, corrugated-metal roof, brown wood and dull silver.",
+          "B",
+          [69, 70]
+        ],
+        "l": ["Xe tải", "Four-wheeled road-freight lorry carrying sacks, plain faded blue-green body.", "C", [74, 75]],
+        "b": ["Thuyền chở hàng", "Modest wooden cargo boat on river or coast.", "C", [74, 75]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#8a7560", "s": "s", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#6f6558", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 4,
+        "p": "row",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "flat",
+        "o": "shutter",
+        "d": "#7d9b72",
+        "x": ["bal", "awn", "sign"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#41658a"},
+      "b": {"k": "launch"},
+      "t": ["dripmachine", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Đồ bộ",
+          "A light, stretchy matching top and long trousers, often in bright prints, worn for market and street work; black hair tied back, flat sandals.",
+          "B",
+          [80]
+        ],
+        "m": [
+          "Áo sơ mi and quần dài",
+          "A plain short-sleeved cotton shirt with dark trousers; short black hair, clean-shaven, simple sandals.",
+          "B",
+          [81, 82]
+        ],
+        "h": [
+          "Nhà sàn",
+          "A raised village house with a red-tiled roof; coffee-growing Dak Lak homes also include spacious newly painted houses.",
+          "A",
+          [78, 79]
+        ],
+        "s": [
+          "Cà phê RAAW",
+          "A multi-storey Old Quarter shophouse, green shutters above a concrete sign awning, with a planted balcony over the street.",
+          "A",
+          [77]
+        ],
+        "l": [
+          "Road lorry",
+          "A common freight vehicle with a covered load body and four or more rubber-tired wheels.",
+          "C",
+          [83, 84]
+        ],
+        "b": ["Motor cargo boat", "A low, steel-hulled river vessel.", "C", [83, 84]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "box", "r": "missionary"}, {"g": "pour", "r": "gardener"}],
+      "no": ["espresso"],
+      "th": ["packets", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe"],
+      "nm": "Phủ Lý Catholic mission church, Phủ Lý",
+      "at": [20.541, 105.914],
+      "say": {
+        "p": [
+          "Phủ Lý Catholic mission church, Phủ Lý",
+          "A narrow, one-storey bamboo chapel with a thatched gable, small dark doorway and unglazed openings; packed-earth forecourt, trial bed at left, trees at right.",
+          "C",
+          [11, 37]
+        ],
+        "x": [0, "1857 first Arabica introduction; 1887–88 later Tonkin planting.", [11, 38]]
+      }
+    },
+    "1": {
+      "who": [{"g": "serve", "h": "box", "r": "importer"}, {"g": "lift", "r": "porter"}, {"g": "point"}],
+      "th": ["crate"],
+      "l_l": {"k": "porter", "l": "pole"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["ship", "cups", "chairs", "water"],
+      "at": [10.769, 106.707],
+      "say": {"x": [0, "1908 varieties reached Vietnam; Highland Robusta development followed later.", [11, 39]]}
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "lava",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "hoe", "h": "hoe"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "wrapskirt", "d": "#36487a", "n": "L", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "sarong", "d": "#433f49", "n": "L", "f": "bare"},
+      "th": ["basket", "branch", "hoe"],
+      "l_l": {"k": "oxcart", "c": "#d9cdb8", "l": "basket"},
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["leaves", "paper", "beans", "hoe"],
+      "nm": "CADA Plantation, Ea Yông, Đắk Lắk",
+      "say": {
+        "p": [
+          "CADA Plantation, Ea Yông, Đắk Lắk",
+          "Gently sloping red-brown basalt ground, planted plots and a drying yard; a broad-fronted, low single-storey plastered plantation office with tiled roof, shaded veranda, central door and shuttered windows; workshop left, store right.",
+          "C",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Several local Êđê and M’nông plantation hands, not enslaved, worked under colonial low pay and coercion: women pick cherries; men weed and carry baskets.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "CADA coffee shrubs",
+          "The 1931 crop was 51% Arabica, 33% Robusta, remainder Liberica; bushes about 1.4 m tall. Hand-picking, a wooden-handled hoe, woven bamboo/rattan carrying baskets and an ox-drawn two-wheel cart on the track.",
+          "C",
+          [40, 44]
+        ],
+        "x": [0, "1931: Đắk Lắk 2,130 ha; CADA 1,000 ha.", [45, 40]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "h": "plant", "r": "picker"},
+        {"g": "pour", "h": "basket"},
+        {"g": "lift", "h": "sack", "r": "worker"}
+      ],
+      "pw": {"g": "dress", "c": "#ccd2b3", "n": "M", "s": "s", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#433f49", "s": "s", "f": "bare"},
+      "no": ["flag"],
+      "th": ["basket", "branch", "sack"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["leaves", "beans", "sack", "birds"],
+      "nm": "Đắk Lắk coffee fields, Buôn Ma Thuột region",
+      "say": {
+        "p": [
+          "Đắk Lắk coffee fields, Buôn Ma Thuột region",
+          "Broad, gently sloping red-brown basalt ground, green Robusta rows receding to a tree line; beside them, a small one-storey timber farm shed with plank walls, low tiled roof, double doors and open drying ground.",
+          "C",
+          [39, 41]
+        ],
+        "w": [
+          "",
+          "Several local farmhands harvest and sort cherries; women carry baskets, men lift sacks. They wear plain cotton work shirts, dark trousers or wrap skirts, headscarves or simple hats, barefoot or in sandals.",
+          "C",
+          [46, 47]
+        ],
+        "t": [
+          "Robusta coffee bushes",
+          "8,600 ha provincewide yielded over 11,000 tonnes yearly, mostly Robusta; green shrubs, ripe red cherries, woven carrying baskets and coarse sacks.",
+          "B",
+          [39, 48]
+        ],
+        "x": [0, "1975, Đắk Lắk: 8,600 ha; over 11,000 tonnes yearly, mostly Robusta.", [39]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "w": 0, "r": "worker"}, {"g": "crank", "w": 0}],
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#433f49", "s": "s", "f": "sandal"},
+      "sex": "m",
+      "no": ["roaster", "tins"],
+      "th": ["bottle", "fire", "sack", "packets", "grinder2"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["beans", "fire", "grinder", "paper"],
+      "nm": "Hãng Cà phê Trung Nguyên, Buôn Ma Thuột",
+      "sg": "Trung Nguyên",
+      "wd": "Hãng Cà phê Trung Nguyên",
+      "at": [12.692, 108.063],
+      "say": {
+        "p": [
+          "Hãng Cà phê Trung Nguyên, Buôn Ma Thuột",
+          "A rented timber room of only 2.8 m²; a low single-storey plank-fronted house, shallow corrugated roof, one plain doorway and small windows, with packed-earth ground and modest open sides.",
+          "B",
+          [49, 50]
+        ],
+        "w": [
+          "",
+          "Four young male student-founders sort and roast beans, grind them, fold packets and share deliveries. They wear plain short-sleeved cotton shirts, dark trousers and rubber sandals, with short black hair, bare heads and no uniform.",
+          "C",
+          [49, 50]
+        ],
+        "t": [
+          "Hand-cranked coffee roaster",
+          "A small iron drum on an axle above a wood fire, turned by a side handle; plain palm-sized folded paper packets take the ground coffee, without a mark.",
+          "C",
+          [49, 50]
+        ],
+        "x": [0, "1996, Buôn Ma Thuột, Vietnam.", [49, 50]]
+      }
+    },
+    "8": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e3bd62",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "wave", "r": "host"}, {"g": "walk", "h": "cup", "r": "visitor"}],
+      "pw": {"g": "blouse", "c": "#dccaa4", "l": "trouser", "d": "#8a7560"},
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#6f6558", "x": [["jacket", "#5f6672"]]},
+      "th": ["microphone", "cups"],
+      "sky": "dusk",
+      "snd": ["market", "voices", "grinder", "water"],
+      "nm": "Lam Vien Square, Da Lat",
+      "wd": "Ngày Cà phê Việt Nam",
+      "at": [11.939, 108.445],
+      "say": {
+        "p": [
+          "Lam Vien Square, Da Lat",
+          "A broad open plaza beside Xuan Huong Lake, with stepped paved ground between steel-and-glass flower buildings: an 18-metre yellow wild-sunflower auditorium and a 15-metre green-yellow artichoke bud.",
+          "B",
+          [51, 52]
+        ],
+        "w": [
+          "",
+          "About 120 workshop guests listen and exchange views as the minister speaks; tasting visitors sample coffee at nearby displays. Men wear collared shirts, trousers and some jackets.",
+          "B",
+          [53, 51]
+        ],
+        "x": [0, "10 December 2017, Lam Vien Square, Da Lat.", [51, 54]]
+      }
+    },
+    "9": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d7470",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#77797a",
+        "o": "arch",
+        "x": ["arc"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "r": "official"}, {"g": "point", "h": "tool", "r": "visitor"}, {"g": "walk"}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#8a5a38"},
+      "th": ["grinder2", "bottle", "scale", "pot"],
+      "sky": "dusk",
+      "snd": ["drums", "steps", "voices", "type"],
+      "nm": "World Coffee Museum, Buôn Ma Thuột",
+      "sg": "World Coffee Museum",
+      "at": [12.691, 108.045],
+      "say": {
+        "p": [
+          "World Coffee Museum, Buôn Ma Thuột",
+          "A broad, low complex of five curved blocks joined by arched openings; basalt-clad walls, sweeping long-house roofs, rooflights and gable windows; scattered across a red-basalt slope amid open, planted grounds.",
+          "A",
+          [55, 56]
+        ],
+        "w": [
+          "",
+          "Several provincial officials and visitors attend; one official beats the opening drum, while visitors tour and fashion models walk.",
+          "B",
+          [57, 58]
+        ],
+        "t": [
+          "Jens Burg collection",
+          "Over 10,000 coffee artifacts—hand-cranked sorters, grinders, roasters and brewing vessels, in iron, brass, wood and ceramic, from small pots to person-scale machines; brought from Hamburg in three sea-freight containers.",
+          "B",
+          [59, 55]
+        ],
+        "x": [0, "23 Nov 2018 inauguration; public visits began Nov 24.", [57, 59]]
+      }
+    }
+  },
+  "f": [
+    [1858, 1916, "flag-of-france", "French flag over Cochinchina", 0],
+    [1900, 1916, "flag-of-colonial-annam", "Protectorate flag of Annam and Tonkin", 0],
+    [1923, 1945, "flag-of-colonial-annam", "Annam-Tonkin protectorate flag", 0],
+    [1975, 1975, "flag-of-south-vietnam", "Flag of the Republic of Vietnam (South Vietnam)", 0],
+    [1975, 1996, "flag-of-vietnam", "Flag of Vietnam", 0],
+    [2000, 9999, "flag-of-vietnam", "National Flag of Vietnam", 0]
+  ]
+}

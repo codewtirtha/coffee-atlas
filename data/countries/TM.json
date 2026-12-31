@@ -1,0 +1,478 @@
+{
+  "iso": "TM",
+  "name": "Turkmenistan",
+  "region": "Asia",
+  "sub": "Central Asia",
+  "grows": "no",
+  "culture": "Coffee is newer than Turkmen green-tea tradition, with imported beans and urban cafés. Turkish-style brewing, sweets, guest hospitality and grounds-divination persist, while Ashgabat now adds espresso and specialty drinks.",
+  "cultureSrc": "https://sagedatum.com/blogs/languages/what-is-coffee-in-turkmen",
+  "growing": "No domestic coffee cultivation; a new Ahal factory opened in 2024 has 4,000 tons/year processing capacity.",
+  "growingSrc": "https://business.com.tm/post/12798/new-coffee-factory-opens-in-turkmenistan",
+  "capital": "Ashgabat",
+  "lang": "ru-RU",
+  "top": 1797,
+  "recipes": [
+    {
+      "id": "recipe:tm-f84628b3",
+      "n": "Saffron coffee",
+      "ing": "Espresso, small amount of saffron",
+      "how": "Infuse saffron in espresso for a floral, warming cup.",
+      "src": "https://www.inspiringvacations.com/us/blog/destinations/ashgabat-city-guide-explore-the-best-of-turkmenistan-tourism"
+    }
+  ],
+  "tools": [
+    {
+      "n": "cezve",
+      "use": "Small pot for boiling finely ground coffee over heat.",
+      "src": "https://sagedatum.com/blogs/languages/what-is-coffee-in-turkmen",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "small cups",
+      "use": "Serve small portions of unfiltered traditional coffee.",
+      "src": "https://www.turkmenistan.gov.tm/en/post/112910/tradition-spans-epochs-world-turkish-coffee-day-was-celebrated-ashgabat",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    },
+    {
+      "n": "French press",
+      "use": "Manual brewing option for NesilCoffee ground coffee.",
+      "src": "https://turkmenistan.gov.tm/en/post/90742/nesilcoffee-offers-variety-invigorating-drinks",
+      "m": "press"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:tm-ammar_cafe-ashgabat",
+      "n": "Ammar Cafe",
+      "city": "Ashgabat",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Popular Ashgabat café known for Movenpick-roasted coffee and home-made ice cream.",
+      "order": "Movenpick-roasted coffee and homemade ice cream",
+      "addr": "15 Gorogly St., Ashgabat 744000",
+      "x": -0.849,
+      "y": -0.843,
+      "lat": 37.92938,
+      "lon": 58.40252,
+      "prec": "venue",
+      "hours": "Daily 09:00-23:00",
+      "bus": "Toy Railway (160 m)",
+      "said": "A visitor praised cosy atmosphere, friendly service and some of the best coffee.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g293966-d13205686-Reviews-Ammar_Cafe-Ashgabat_Ahal_Province.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=37.929375%2C58.402517",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g293966-d13205686-Reviews-Ammar_Cafe-Ashgabat_Ahal_Province.html"
+    },
+    {
+      "id": "venue:tm-sha_coffee-ashgabat",
+      "n": "Sha Coffee",
+      "city": "Ashgabat",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Top-ranked Ashgabat café serving freshly roasted coffee and mixed cuisines.",
+      "order": "Freshly roasted coffee and toasted sandwich",
+      "addr": "80 Ataturk St., Ashgabat 744000",
+      "x": -0.871,
+      "y": -0.871,
+      "lat": 37.89386,
+      "lon": 58.36892,
+      "prec": "venue",
+      "hours": "Daily 08:00-23:00",
+      "web": "http://www.shacoffee.com",
+      "bus": "Bus Stop (420 m)",
+      "said": "Visitors found real coffee, friendly staff and amazing food after a long trip.",
+      "saidSrc": "https://www.tripadvisor.co.uk/Restaurant_Review-g293966-d11773895-Reviews-Sha_Coffee-Ashgabat_Ahal_Province.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=37.893864%2C58.36892",
+      "src": "https://www.tripadvisor.co.uk/Restaurant_Review-g293966-d11773895-Reviews-Sha_Coffee-Ashgabat_Ahal_Province.html"
+    },
+    {
+      "id": "venue:tm-arabica_kafe-turkmenbashi",
+      "n": "ARABICA kafe",
+      "city": "Turkmenbashi",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Long-established coffee shop on Turkmenbashi's main boulevard.",
+      "order": "Coffee and breakfast",
+      "addr": "Magtymguly şaýoly, Turkmenbashi",
+      "x": -4.166,
+      "y": 0.977,
+      "lat": 40.00255,
+      "lon": 52.9801,
+      "prec": "venue",
+      "hours": "Daily 08:00-23:00",
+      "reach": "Near Halk bank stop on Magtymguly şaýoly.",
+      "rail": "Türkmenbaşy (1290 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.002546%2C52.980096",
+      "src": "https://takmyn.com.tm/org/43678?lang=en"
+    },
+    {
+      "id": "venue:tm-aladdin_coffee_food-mary",
+      "n": "Aladdin Coffee & Food",
+      "city": "Mary",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Modern Mary café with distinctive décor and early opening hours.",
+      "order": "Coffee and Turkish-style dishes",
+      "addr": "Aşgabat köçesi, beside Merw FK, Mary",
+      "x": 1.344,
+      "y": -1.108,
+      "lat": 37.58836,
+      "lon": 61.84326,
+      "prec": "venue",
+      "hours": "Daily 07:00-22:00",
+      "reach": "Beside Merw football club on Aşgabat köçesi.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=37.588356%2C61.843261",
+      "src": "https://takmyn.com.tm/org/2178?lang=en"
+    },
+    {
+      "id": "venue:tm-asgabat_kafe-turkmenabat",
+      "n": "Aşgabat Kafe",
+      "city": "Turkmenabat",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Lebap café pairing coffee with local-style brunch dishes.",
+      "order": "Coffee and khinkali",
+      "addr": "3H4H+4QV, Türkmenabat",
+      "x": 2.402,
+      "y": 0.109,
+      "lat": 39.05536,
+      "lon": 63.57942,
+      "prec": "venue",
+      "hours": "Daily 09:00-22:00",
+      "said": "Visitors call the atmosphere cozy and the signature dishes delicious.",
+      "saidSrc": "https://exa.ai/library/place/j03jx3b7z81",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=39.055363%2C63.579422",
+      "src": "https://exa.ai/library/place/j03jx3b7z81"
+    },
+    {
+      "id": "venue:tm-brew_coffee_and_desserts-dashoguz",
+      "n": "BREW Coffee and Desserts",
+      "city": "Dashoguz",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "One of few dedicated coffee-and-dessert shops in Dashoguz.",
+      "order": "Coffee and dessert",
+      "addr": "RXJF+54R, Daşoguz",
+      "x": 0.141,
+      "y": 2.294,
+      "lat": 41.83049,
+      "lon": 59.97277,
+      "prec": "venue",
+      "hours": "Daily 07:30-23:30",
+      "said": "Visitors describe excellent coffee and desserts in a cozy meeting atmosphere.",
+      "saidSrc": "https://exa.ai/library/place/jmz33kp1fbm",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.830488%2C59.972766",
+      "src": "https://exa.ai/library/place/jmz33kp1fbm"
+    },
+    {
+      "id": "venue:tm-hillkof_coffee_house-mary",
+      "n": "HILLKOF coffee house",
+      "city": "Mary",
+      "kind": "Coffee house",
+      "t": "cafe",
+      "why": "Compact Mary coffee house suited to remote work and study breaks.",
+      "order": "Coffee for work or study",
+      "addr": "Mary 745400",
+      "x": 1.356,
+      "y": -1.109,
+      "lat": 37.58625,
+      "lon": 61.86238,
+      "prec": "venue",
+      "hours": "Mon-Sat 07:00-22:00; Sun 07:30-22:00",
+      "said": "Described as a convenient city spot for working or studying.",
+      "saidSrc": "https://exa.ai/library/place/rhtfc64hzrm",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=37.586251%2C61.86238",
+      "src": "https://exa.ai/library/place/rhtfc64hzrm"
+    },
+    {
+      "id": "venue:tm-tigirli_coffee-ashgabat",
+      "n": "Tigirli Coffee",
+      "city": "Ashgabat",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Bazaar-side café noted for reliable internet and European-style coffee breaks.",
+      "addr": "Azady köçesi, Gülüstan bazar, Ashgabat",
+      "x": -0.863,
+      "y": -0.832,
+      "lat": 37.94199,
+      "lon": 58.38056,
+      "prec": "venue",
+      "hours": "Daily 07:00-23:00",
+      "reach": "Near Gülüstan bazaar, also called Ors bazaar.",
+      "rail": "Ashgabat (1370 m)",
+      "bus": "Aşgabat Söwda Merkezi (Ashgabat Shopping Center) (160 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=37.941992%2C58.380565",
+      "src": "https://takmyn.com.tm/org/2614?lang=en"
+    },
+    {
+      "id": "venue:tm-hiroo-ashgabat",
+      "n": "HIROO",
+      "city": "Ashgabat",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Turkmenistan's first Japanese-inspired specialty coffee shop.",
+      "order": "Specialty coffee or matcha",
+      "addr": "9th microdistrict, entrance from Surikov Street opposite 100 Fountains",
+      "x": -0.862,
+      "y": -0.833,
+      "lat": 37.94047,
+      "lon": 58.38235,
+      "prec": "city",
+      "hours": "Daily 09:00-23:00",
+      "web": "https://hirootm.com/en/",
+      "reach": "Entrance from Surikov Street, opposite 100 Fountains.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=HIROO%2C%209th%20microdistrict%2C%20entrance%20from%20Surikov%20Street%20opposite%20100%20Fountains%2C%20Turkmenistan",
+      "src": "https://hirootm.com/en/"
+    },
+    {
+      "id": "venue:tm-bazetti_coffee_mary-mary",
+      "n": "Bazetti Coffee Mary",
+      "city": "Mary",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Provincial branch of a national roaster supplying cafés across Turkmenistan.",
+      "order": "Cappuccino",
+      "addr": "Atabaýew köçesi, Ojar Aziýa, Mary",
+      "x": 1.335,
+      "y": -1.103,
+      "lat": 37.59539,
+      "lon": 61.82951,
+      "prec": "street",
+      "hours": "07:00-23:00",
+      "web": "https://bazetticoffee.com/en/locations",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bazetti%20Coffee%20Mary%2C%20Ataba%C3%BDew%20k%C3%B6%C3%A7esi%2C%20Ojar%20Azi%C3%BDa%2C%20Mary%2C%20Turkmenistan",
+      "src": "https://bazetticoffee.com/en/locations"
+    }
+  ],
+  "towns": [
+    ["Ashgabat", -0.861, -0.826, 1030063],
+    ["Türkmenabat", 2.401, 0.123, 230861],
+    ["Daşoguz", 0.137, 2.299, 201142],
+    ["Mary", 1.335, -1.104, 167027],
+    ["Türkmenbaşy", -4.18, 0.994, 91745],
+    ["Ahal Region", -0.861, -0.826, 0]
+  ],
+  "customs": [
+    {
+      "n": "Finishing your plate",
+      "d": "Finishing what is served signals appreciation for the meal or hospitality.",
+      "src": "https://polyglotclub.com/wiki/Language/Turkmen/Vocabulary/Ordering-in-a-Restaurant"
+    },
+    {
+      "n": "Gaytarmak ritual",
+      "d": "Freshly brewed tea is poured out and back three times, then allowed to rest.",
+      "src": "https://turkmenistan.gov.tm/ru/post/54547/chaepitie-istoriya-i-tradicii"
+    },
+    {
+      "n": "Hand washing",
+      "d": "Wash hands before coffee or tea is served after a meal.",
+      "src": "https://fieldsupport.dliflc.edu/products/turkmen/ub_co/website/Turkmen.pdf"
+    },
+    {
+      "n": "Polite greeting",
+      "d": "Greet staff with salam and add haýyş edýärin when requesting a drink.",
+      "src": "https://polyglotclub.com/wiki/Language/Turkmen/Vocabulary/Ordering-in-a-Restaurant"
+    },
+    {
+      "n": "Price check",
+      "d": "Ask prices before ordering, since some dishes or drinks may cost more than expected.",
+      "src": "https://polyglotclub.com/wiki/Language/Turkmen/Vocabulary/Ordering-in-a-Restaurant"
+    },
+    {
+      "n": "Western tea habit",
+      "d": "In western Turkmenistan, black tea is commonly drunk with camel milk.",
+      "src": "https://turkmenistan.gov.tm/ru/post/54547/chaepitie-istoriya-i-tradicii"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bir käse kofe isleýärin",
+      "d": "I want a cup of coffee.",
+      "use": "Polite way to order one cup.",
+      "src": "https://worldschoolbooks.com/turkmen-alphabet-and-useful-turkmen-phrases/"
+    },
+    {
+      "n": "Men kofe yada çay isleyärin",
+      "d": "I would like coffee or tea.",
+      "use": "Use when choosing between coffee and tea.",
+      "src": "https://fieldsupport.dliflc.edu/products/turkmen/ub_co/website/Turkmen.pdf"
+    },
+    {
+      "n": "hasap",
+      "d": "Bill or check.",
+      "use": "Ask for the bill after coffee.",
+      "src": "https://polyglotclub.com/wiki/Language/Turkmen/Vocabulary/Ordering-in-a-Restaurant"
+    },
+    {
+      "n": "haýyş edýärin",
+      "d": "Please.",
+      "use": "Softens any request.",
+      "src": "https://polyglotclub.com/wiki/Language/Turkmen/Vocabulary/Ordering-in-a-Restaurant"
+    },
+    {
+      "n": "kofe",
+      "d": "Coffee.",
+      "use": "Basic noun when ordering.",
+      "src": "https://worldschoolbooks.com/turkmen-alphabet-and-useful-turkmen-phrases/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "International Trade and Services exhibition-fair",
+      "d": "Trade fair where NesilCoffee announced hazelnut, pistachio and pumpkin instant coffees.",
+      "when": "April 2025",
+      "m": 4,
+      "city": "Ashgabat",
+      "x": -0.861,
+      "y": -0.826,
+      "src": "https://business.com.tm/post/13512/nesilcoffee-to-launch-new-instant-coffee-flavors-and-karak-tea"
+    },
+    {
+      "n": "Union of Industrialists exhibition",
+      "d": "Non-state sector exhibition where NesilCoffee presented premium coffee products.",
+      "when": "March 2026",
+      "m": 3,
+      "city": "Ashgabat",
+      "x": -0.861,
+      "y": -0.826,
+      "src": "https://beyan.tm/en/news/nesilcoffee-participates-in-international-exhibiti"
+    },
+    {
+      "n": "White City Ashgabat exhibition",
+      "d": "NesilCoffee displayed beans, freeze-dried coffee, 3-in-1 drinks and karak tea.",
+      "when": "May 2026",
+      "m": 5,
+      "city": "Ashgabat",
+      "x": -0.861,
+      "y": -0.826,
+      "src": "https://turkmenportal.com/en/news/101625-nesilcoffee-presented-its-coffee-products-at-the-white-city-ashgabat-exhibition"
+    },
+    {
+      "n": "World Turkish Coffee Day celebration",
+      "d": "Diplomatic gala reception marking the annual World Turkish Coffee Day.",
+      "when": "December 2026",
+      "m": 12,
+      "city": "Ashgabat",
+      "x": -0.861,
+      "y": -0.826,
+      "src": "https://turkmenistan.gov.tm/en/post/112910/tradition-spans-epochs-world-turkish-coffee-day-was-celebrated-ashgabat"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Bazetti Colombia Supremo beans",
+      "p": "480 TMT",
+      "y": 2026,
+      "city": "Ashgabat",
+      "src": "https://bazetticoffee.com/en"
+    },
+    {
+      "n": "Cappuccino at Sha Coffee",
+      "p": "35.00 TMT",
+      "y": 2026,
+      "city": "Ashgabat",
+      "src": "https://pamador.com.tm/en/restaurants/sa-kofe"
+    },
+    {
+      "n": "Latte at Sha Coffee",
+      "p": "30.00 TMT",
+      "y": 2026,
+      "city": "Ashgabat",
+      "src": "https://pamador.com.tm/en/restaurants/sa-kofe"
+    },
+    {
+      "n": "Regular cappuccino average",
+      "p": "23.75 TMT",
+      "y": 2026,
+      "city": "Ashgabat",
+      "src": "https://www.numbeo.com/cost-of-living/in/Ashgabat"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "A Coffee",
+      "city": "Ashgabat",
+      "d": "Known for 17 coffee varieties and 1kg branded coffee packages.",
+      "src": "https://business.com.tm/multimedia/5100/a-coffee-continuously-for-five-years-pleases-ashgabats-coffee-lovers"
+    },
+    {
+      "n": "Bazetti",
+      "city": "Ashgabat",
+      "d": "Buy single-origin Nicaragua, Colombia, Peru beans and house blends.",
+      "web": "https://bazetticoffee.com/en",
+      "src": "https://bazetticoffee.com/en"
+    },
+    {
+      "n": "HIROO",
+      "city": "Ashgabat",
+      "d": "Specialty coffee shop known for carefully chosen beans and slow-service drinks.",
+      "web": "https://hirootm.com/en/",
+      "src": "https://hirootm.com/en/"
+    },
+    {
+      "n": "Markow Coffee",
+      "d": "Buy 3-in-1, freeze-dried, Nespresso capsules, espresso grounds and roasted beans.",
+      "src": "https://turkmenexporter.com/brand/markow-coffee/"
+    },
+    {
+      "n": "NesilCoffee",
+      "city": "Ahal Region",
+      "d": "Buy Intenso, Speciale, Classic, La Crema, espresso beans and instant coffees.",
+      "web": "https://nesilcoffee.com/en",
+      "src": "https://nesilcoffee.com/en"
+    },
+    {
+      "n": "Sha Coffee",
+      "city": "Ashgabat",
+      "d": "Buy 70/30 classic, 100% Arabica and 80/20 special blend beans.",
+      "web": "https://sakofe.com/",
+      "src": "https://sakofe.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Markow Coffee start",
+      "y": "1994",
+      "s": 1994,
+      "d": "Markow Coffee began operations in the Turkmen market and later became a leading regional coffee producer.",
+      "src": "https://turkmenexporter.com/brand/markow-coffee/"
+    },
+    {
+      "n": "A Coffee opens",
+      "y": "2015",
+      "s": 2015,
+      "d": "A Coffee began serving customers in Ashgabat with espresso-style and Turkish-pot coffees.",
+      "src": "https://business.com.tm/multimedia/5100/a-coffee-continuously-for-five-years-pleases-ashgabats-coffee-lovers"
+    },
+    {
+      "n": "Sha Coffee opens",
+      "y": "2016",
+      "s": 2016,
+      "d": "Sha Coffee opened on Inspiration Alley, helping start Ashgabat's modern café-coffee wave.",
+      "src": "https://www.saigatours.com/article/how-ashgabat-got-hip"
+    },
+    {
+      "n": "NesilCoffee founded",
+      "y": "2024",
+      "s": 2024,
+      "d": "NesilCoffee was founded as a modern coffee producer in Ahal Region.",
+      "src": "https://beyan.tm/en/news/nesilcoffee-participates-in-international-exhibiti"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:tm-f84628b3"}
+}

@@ -1,0 +1,177 @@
+{
+  "ages": {
+    "2000": {
+      "h": {"n": 2, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "gable", "m": "concrete", "o": "sash", "z": "s"},
+      "l": {"k": "van", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "h": [
+          "Concrete-block house",
+          "Modest family home with pale rendered masonry walls, a sloping asphalt-shingle roof, rectangular windows and a simple door; compact, one or two storeys.",
+          "B",
+          [47, 48]
+        ],
+        "l": ["Fuso", "Compact commercial delivery lorry with cab, enclosed body and pallet load.", "B", [49, 50]],
+        "b": ["Mailboat", "Inter-island freight vessel carrying general cargo.", "B", [49, 50]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e0a86a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "pour", "h": "cup", "r": "barista"},
+        {"g": "point", "h": "coin", "r": "cashier"},
+        {"g": "serve", "r": "guest"}
+      ],
+      "pw": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#4f7f55"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "r": "queue",
+        "x": [["apron", "#4f7f55"]]
+      },
+      "th": ["grinder2", "money", "cups", "chairs"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "ship"],
+      "nm": "Marina Village at Atlantis, Nassau",
+      "sg": "STARBUCKS",
+      "wd": "STARBUCKS",
+      "at": [25.067, -77.452],
+      "say": {
+        "p": [
+          "Marina Village at Atlantis, Nassau",
+          "A low, one-storey shopfront, boldly painted amid colourful paved walks, palms and dense planting; glazed windows and a porch face the marina.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "Two opening partners",
+          "A man takes orders at the till; a woman makes drinks; visitors queue and sit. Both wear green aprons over plain light collared cotton shirts, khaki or dark trousers and closed black shoes; tidy hair, no hats.",
+          "B",
+          [32, 33]
+        ],
+        "x": [1, "August 2005. One record says December 2004 instead.", [32, 34]]
+      }
+    },
+    "1": {
+      "in": "works",
+      "who": [{"g": "lift", "h": "scoop", "r": "roaster"}],
+      "no": ["roaster"],
+      "th": ["bottle", "sack"],
+      "sky": "day",
+      "snd": ["machine", "wheels", "fire", "steam"],
+      "sg": "Bahamas Coffee Roasters",
+      "at": [25.392, -76.556],
+      "say": {
+        "t": [
+          "Small-batch drum roaster",
+          "Waist-high steel housing, horizontal drum turning over a gas flame, hopper, sampling trier and front perforated cooling tray with fan; beside it, a forearm-high gusseted silver-foil coffee bag, one-way valve and sealed top, no label.",
+          "C",
+          [35, 36]
+        ],
+        "x": [0, "2008, near Gregory Town, Eleuthera.", [1, 37]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant"}, {"g": "point", "h": "pot"}],
+      "th": ["sack", "crane"],
+      "sky": "dawn",
+      "snd": ["gulls", "machine", "ship", "chairs"],
+      "at": [25.083, -77.35],
+      "say": {
+        "x": [
+          1,
+          "2008 account: franchise grew by seven outlets in three years. Arawak Cay's Nassau Container Port opened in 2011.",
+          [38, 39]
+        ]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "who": [
+        {"g": "serve", "h": "coin", "r": "cashier"},
+        {"g": "drink", "h": "cup", "r": "passenger"},
+        {"g": "point", "h": "ledger", "r": "keeper"}
+      ],
+      "th": ["money", "pot", "ledger", "tray"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["steam", "steps", "wheels", "cups"],
+      "wd": "Dunkin' Donuts",
+      "at": [25.039, -77.466],
+      "say": {"x": [0, "March 2009 airport openings preceded the August 13 flagship.", [40, 41]]}
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "box", "r": "seller"}, {"g": "point", "h": "pot", "r": "buyer"}],
+      "no": ["roaster"],
+      "th": ["packets", "certificate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "voices", "street"],
+      "sg": "Cielito Coffee",
+      "wd": "Cielito Coffee",
+      "at": [25.058, -77.343]
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "r": "barista"}, {"g": "point", "r": "dancer"}],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#4f7f55"]]},
+      "th": ["cups", "drum", "bottle", "goat"],
+      "sky": "day",
+      "snd": ["voices", "cups", "beans", "goats"],
+      "nm": "Starbucks, Harbour Bay Shopping Plaza, Nassau",
+      "wd": "Starbucks",
+      "at": [25.072, -77.314],
+      "say": {
+        "p": [
+          "Starbucks, Harbour Bay Shopping Plaza, Nassau",
+          "A narrow, one-storey shop unit in a long retail row, broad glass frontage and entrance, pale rendered walls, flat canopy, paved parking apron; shops flank it.",
+          "B",
+          [44, 45]
+        ],
+        "w": [
+          "",
+          "Partners demonstrate and serve; customers watch; Junkanoo rushers dance. Staff wear green aprons over short-sleeved shirts, dark trousers and closed shoes; heads uncovered.",
+          "B",
+          [44, 32]
+        ],
+        "t": [
+          "Bahama Blush Shaken Iced Tea",
+          "Clear hand-sized cold cup, pink-red gradient; green tea, passion tea, lemonade, strawberry, shaken over ice; bright balloons, flavored cupcakes; live coffee demo, hand-held cowbells, whistles and brass, waist-high goat-skin drum.",
+          "B",
+          [44, 46]
+        ],
+        "x": [1, "9 October 2025, Harbour Bay, not Marina Village's 2005 opening.", [44, 46]]
+      }
+    }
+  },
+  "f": [[2000, 2026, "flag-of-the-bahamas", "National Flag of The Bahamas", 0]]
+}

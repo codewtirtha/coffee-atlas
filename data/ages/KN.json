@@ -1,0 +1,339 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "donkey", "c": "#857465", "l": "bale"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "h": [
+          "Carbet",
+          "A small, low oval dwelling with close-set timber palisade walls, a simple door, few small openings and a steep thatch roof; natural brown wood and straw.",
+          "C",
+          [48]
+        ],
+        "l": ["Donkey", "Small brown-grey pack animal with a simple pad saddle and bundled loads.", "B", [49, 50]],
+        "b": ["Lighter", "Shallow wooden coastal boat with a sail.", "B", [49, 50]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "hip",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "l": {"k": "pickup", "c": "#41658a"},
+      "b": {"k": "ferry"},
+      "say": {
+        "h": [
+          "Concrete-block family house",
+          "Usually one or two storeys, pale painted walls, metal-framed glass windows, and a low-pitched metal roof, sometimes hipped or gabled.",
+          "B",
+          [51, 52]
+        ],
+        "l": ["Double-cab pickup", "Four rubber road wheels, open cargo bed, dark tires.", "B", [53, 54]],
+        "b": ["", "Inter-island roll-on/roll-off car ferry, a large passenger-and-vehicle vessel.", "B", [53, 54]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "hoe", "h": "blade", "r": "worker"}, {"g": "rake", "h": "branch"}],
+      "th": ["basket", "drying", "sugar"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "hooves", "chairs"],
+      "nm": "Wingfield Estate, Old Road, St Kitts",
+      "at": [17.328, -62.802],
+      "say": {
+        "p": [
+          "Wingfield Estate, Old Road, St Kitts",
+          "The gentle slope held a walled enclosure, large double-gabled Jacobean timber house, gardens, cattle mill and tobacco/indigo works.",
+          "B",
+          [29]
+        ],
+        "x": [
+          1,
+          "1682 dates the Wingfield plan, not a coffee works. The coffee-processing building belongs to Balenbouche, St Lucia.",
+          [29, 30]
+        ]
+      }
+    },
+    "1": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "louvre",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "pick", "r": "operator"}, {"g": "lift", "h": "sack"}],
+      "no": ["roaster", "packets"],
+      "th": ["sugar", "basket", "sack"],
+      "sky": "day",
+      "snd": ["train", "machine", "sack", "paper"],
+      "nm": "St. Kitts (Basseterre) Sugar Factory, Basseterre",
+      "at": [17.307, -62.716],
+      "say": {
+        "p": [
+          "",
+          "St. Kitts (Basseterre) Sugar Factory, Basseterre: A sprawling, low, multi-bay steel-frame mill with gray corrugated-metal roofs, high boiler hall and stack, broad loading doors and louvered windows; cane rails and sheds flank the hard-packed yard.",
+          "B",
+          [31, 32]
+        ],
+        "t": [
+          "Centrifugal sugar separator",
+          "A waist-high steel casing encloses a perforated metal basket turned by a motor, spinning molasses from crystals. Beside it, a plain woven sugar sack, open and rectangular, pale tan or white and about waist-high, waits to be filled.",
+          "B",
+          [33]
+        ],
+        "x": [0, "Closure recorded as 30 July 2005; the last train and machinery shutdown are also dated 31 July.", [34, 35]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "hoe", "h": "hoe", "r": "farmer"}, {"g": "crank"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "hoe"],
+      "at": [17.347, -62.778]
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "porter"}, {"g": "serve"}],
+      "th": ["crane"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["wheels", "gulls", "surf"],
+      "nm": "Deep Water Harbour Cargo Port, Bird Rock, Basseterre",
+      "at": [17.287, -62.71],
+      "say": {
+        "p": [
+          "Deep Water Harbour Cargo Port, Bird Rock, Basseterre",
+          "A long, single-storey transit shed with pale block walls, corrugated-metal roof, broad loading doors and high windows faces the quay; a 120-metre pier and ramps meet the sea, containers flank it across the paved apron.",
+          "C",
+          [38, 39]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "cup", "r": "farmer"},
+        {"g": "serve", "h": "cup", "r": "host"},
+        {"g": "point", "h": "pot", "r": "visitor"}
+      ],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#7c5a44", "s": "s", "h": "felt", "e": "#6b5a45"},
+      "th": ["basket", "branch", "cups"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["birds", "water", "leaves", "cups"],
+      "nm": "Liamuiga Natural Farms, Phillips Level, St. Kitts",
+      "at": [17.347, -62.778],
+      "say": {
+        "p": [
+          "",
+          "Liamuiga Natural Farms, Phillips Level, St. Kitts: steep 1,542-foot rainforest slope; coffee and citrus plots open between dense trees, with a farm terrace and uneven volcanic ground.",
+          "A",
+          [40, 6]
+        ],
+        "w": [
+          "",
+          "Two family groups—the Kellys and the Mikes—operate the farm, cultivate coffee and citrus, and host lunch; co-owner Tiffany Mike speaks with visitors.",
+          "C",
+          [41, 40]
+        ]
+      }
+    },
+    "5": {
+      "who": [{"g": "point", "h": "scoop", "r": "worker"}, {"g": "stamp", "h": "stick", "r": "staff"}],
+      "th": ["bottle", "sack", "packets"],
+      "sky": "day",
+      "snd": ["machine", "grinder", "beans", "steam"],
+      "sg": "Island Roasters",
+      "at": [17.283, -62.69]
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "box", "r": "visitor"}, {"g": "crank", "r": "attendant"}],
+      "th": ["packets"],
+      "sky": "day",
+      "snd": ["market", "voices", "steps"],
+      "nm": "Commons-A Pavilion, Osaka",
+      "o": "JP",
+      "at": [34.65, 135.385],
+      "say": {
+        "p": [
+          "Commons-A Pavilion, Osaka",
+          "A broad shared exhibition hall of 3,220 m², with country booths separated by partition walls along common aisles; national flags marked booth fronts and ceiling banners. Saint Kitts and Nevis occupied one booth.",
+          "B",
+          [44, 45]
+        ],
+        "x": [0, "2025, Commons-A, Yumeshima, Osaka.", [46, 47]]
+      }
+    }
+  },
+  "f": [
+    [1627, 1702, "royal-standard-of-the-king-of-france", "Kingdom of France", 0],
+    [1627, 1702, "flag-of-england", "Kingdom of England", 0],
+    [2000, 9999, "flag-of-saint-kitts-and-nevis", "National Flag of Saint Kitts and Nevis", 0]
+  ],
+  "far": {
+    "JP": {
+      "n": "Japan",
+      "r": "Asia",
+      "s": "Eastern Asia",
+      "l": "ja",
+      "la": 36.143,
+      "g": "yes",
+      "f": [
+        [1969, 1996, "flag-of-japan-18701999", "Flag of Japan (Hinomaru)", 0],
+        [2000, 9999, "flag-of-japan", "Nisshōki (Hinomaru)", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#2f2b30",
+            "x": [["jacket", "#2f2b30"], ["ear", "#d9a93c"]]
+          },
+          "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8d8d8a", "x": [["jacket", "#2d3d5c"]]},
+          "h": {"n": 5, "p": "block", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "l"},
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "plank",
+            "c": "#d58a4c",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "t": ["filter", "m", "#5a8fb0"],
+          "say": {
+            "w": [
+              "Burauzu and jaketto",
+              "A plain blouse beneath a navy or black jacket, wide straight pressed slacks, practical black shoes and small earrings.",
+              "B",
+              [
+                "https://baila.hpplus.jp/fashion/matome/86016",
+                "https://japaneseworkwear.com/blogs/blog/japanese-womens-fashion"
+              ]
+            ],
+            "m": [
+              "Shatsu",
+              "A plain light collared shirt, navy jacket, gray straight slacks and black leather shoes.",
+              "B",
+              [
+                "https://japaneseworkwear.com/blogs/blog/what-do-japanese-men-wear",
+                "https://domebra.com/office-casual-basic"
+              ]
+            ],
+            "h": [
+              "Manshon",
+              "A three-to-five-storey apartment block, with reinforced-concrete walls, rows of rectangular windows, a flat roof and gray or off-white exterior.",
+              "B",
+              [
+                "https://www.toukei.metro.tokyo.lg.jp/jyutaku/2023/jt23tf0004.pdf",
+                "https://www.toukei.metro.tokyo.lg.jp/jyutaku/2023/jt23tgaiyou.pdf"
+              ]
+            ],
+            "s": [
+              "Kissaten",
+              "Dark-wood entrance; glass-fronted cup cabinet; “Coffee Only” sign and orange standing board beside the doorway.",
+              "B",
+              ["https://www.oqua.com/maps?category=tea-coffee&city=tokyo&country=jp"]
+            ],
+            "l": [
+              "Toraakku",
+              "A white cab-over box truck with six wheels.",
+              "B",
+              [
+                "https://jta.or.jp/wp-content/themes/jta_theme/pdf/yusosangyo2026.pdf",
+                "http://www.jpmac.or.jp/img/relation/pdf/2026_11.pdf"
+              ]
+            ],
+            "b": [
+              "Naikō cargo ship",
+              "A steel coastal freighter.",
+              "B",
+              [
+                "https://jta.or.jp/wp-content/themes/jta_theme/pdf/yusosangyo2026.pdf",
+                "http://www.jpmac.or.jp/img/relation/pdf/2026_11.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "ages": {
+    "1920": {
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#8a6a4a", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "horsecart", "c": "#7a4a2e", "l": "sack"},
+      "say": {
+        "m": ["Kurug", "Traditional Mossi trousers made from handwoven cotton strips joined as cloth.", "B", [47, 48]],
+        "h": [
+          "Mossi zaka",
+          "A small round adobe hut, with a conical timber frame under a thatch roof and earth-brown walls, grouped with other units around a courtyard.",
+          "B",
+          [45, 46]
+        ],
+        "l": ["Donkey cart", "Wooden two-wheeler carrying grain sacks.", "B", [49, 50]]
+      }
+    },
+    "2000": {
+      "w": {"g": "kameez", "c": "#eae0c8", "l": "trouser", "d": "#8a6a4a", "h": "headwrap", "e": "#eae0c8", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "say": {
+        "w": [
+          "Femme",
+          "Light cotton tunic over loose trousers, with a matching cloth foulard tied over her hair; flat sandals.",
+          "B",
+          [53]
+        ],
+        "h": [
+          "Maison simple",
+          "A compact, one-storey two-room home, cement-block walls, corrugated-sheet roof, metal door and small louvered openings.",
+          "A",
+          [51, 52]
+        ],
+        "l": [
+          "Camion porteur",
+          "Cab-over freight truck with a flat bed piled with grain sacks, six black tires, dusty gray body and blue cab.",
+          "C",
+          [54, 55]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "w": 0, "r": "worker"}, {"g": "serve", "h": "basket", "w": 0, "r": "porter"}],
+      "pw": {
+        "g": "kameez",
+        "c": "#f0e2bf",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "M",
+        "h": "headwrap",
+        "e": "#36487a",
+        "r": "afro",
+        "f": "bare"
+      },
+      "pm": {
+        "g": "tunic",
+        "c": "#f0e2bf",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "turban",
+        "e": "#36487a",
+        "r": "crop",
+        "f": "bare"
+      },
+      "sex": "m",
+      "th": ["branch", "basket", "hoe"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["birds", "insects", "voices"],
+      "nm": "Koudougou migrant village, near Bouaflé, Côte d’Ivoire",
+      "say": {
+        "p": [
+          "Koudougou migrant village, near Bouaflé, Côte d’Ivoire",
+          "A one-storey, roughly 5-metre-wide earth-walled shared hut, low broad thatch roof, one dark wooden door, tiny unglazed openings, ochre walls, packed-earth yard, and scattered huts and trees to either side.",
+          "C",
+          [24, 25]
+        ],
+        "w": [
+          "",
+          "700 first-year recruits came from six Upper Volta circles, including Koudougou. Plain handwoven cotton tunics and wraps in cream or indigo, cloth headwraps, short hair, bare feet.",
+          "C",
+          [24, 25]
+        ],
+        "t": [
+          "Coffee branch",
+          "Woody, arm-length bough with dark opposite oval leaves and red cherries; beside it, an iron machete with wooden grip and a shallow woven basket about knee-high. Forest-zone varieties included Indénié, Excelsa and Arabica.",
+          "B",
+          [25, 26]
+        ],
+        "x": [
+          0,
+          "1936 recruitment; settlement origins also dated 1932–34; Koudougou is near Bouaflé, Côte d’Ivoire.",
+          [24, 27]
+        ]
+      }
+    },
+    "1": {
+      "out": "nursery",
+      "who": [
+        {"g": "pour", "h": "sack", "r": "worker"},
+        {"g": "lift", "h": "branch"},
+        {"g": "write", "h": "pen", "r": "visitor"}
+      ],
+      "pm": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#5f6672", "s": "s", "r": "crop"},
+      "th": ["seedling", "tins", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "beans", "leaves", "paper"],
+      "nm": "NAFASO culture-multiplication site, Bobo-Dioulasso",
+      "say": {
+        "p": [
+          "NAFASO culture-multiplication site, Bobo-Dioulasso",
+          "A level, open nursery plot about 10 metres across, narrow beds beneath a low timber shade frame, close rows of black polybags on red earth, coffee and cacao seedlings beyond.",
+          "C",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One nursery worker waters the seedling bags; a technical coordinator points out the coffee and cacao rows as visiting journalists and communicators watch.",
+          "C",
+          [28]
+        ],
+        "t": [
+          "Coffee and cacao seedlings",
+          "Coffee has glossy, opposite oval leaves on a slender green stem; each plant sits in a black plastic polybag on a shaded bed. A hand watering can and short trowel, each small beside an adult.",
+          "C",
+          [28, 30]
+        ],
+        "x": [1, "NAFASO visit reported 9 August 2025, not 2024.", [28, 31]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "pm": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#7a7a45", "r": "crop", "f": "boot"},
+      "th": ["seedling", "hoe", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "river", "birds"],
+      "at": [12.306, -1.503],
+      "say": {
+        "w": [
+          "The camp’s trained field crew works across the plots",
+          "One marks rows while another sets seedlings; practical olive field uniforms, trousers, caps, short hair and sturdy boots, with a hoe and measuring cord.",
+          "B",
+          [32, 33]
+        ],
+        "t": [
+          "Coffee, cacao, avocado and cola seedlings",
+          "Young green saplings with slender stems and oval leaves, root balls in hand-high black perforated polyethylene bags; a metal-bladed hoe and measuring cord beside a worker.",
+          "B",
+          [32, 34]
+        ],
+        "x": [0, "Camp Naba-Koom 2, Ouagadougou; eight hectares for coffee, cacao, avocado and cola.", [32, 35]]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "stone",
+        "c": "#4a4548",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "plant", "r": "attendant"}, {"g": "point", "r": "official"}],
+      "pw": {"g": "tee", "c": "#4f7f55", "l": "trouser", "d": "#8a6a4a", "s": "s", "r": "afro"},
+      "pm": {"g": "tee", "c": "#4f7f55", "l": "trouser", "d": "#5f6672", "s": "s", "r": "crop"},
+      "th": ["seedling", "sack", "tins", "hoe"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["water", "steps", "leaves", "paper"],
+      "nm": "NAFASO multiplication nursery, Bobo-Dioulasso",
+      "at": [11.17, -4.292],
+      "say": {
+        "p": [
+          "NAFASO multiplication nursery, Bobo-Dioulasso",
+          "One-storey open-sided seedling shelter, broad and low beneath a straw shade roof; black bags line beds on packed earth, with a narrow path between them.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "NAFASO attendants and visiting IP-P3A officials inspect and present seedlings; green project T-shirts and matching tracksuits, simple work shoes, short hair for men and headscarves for women; one holds up a bagged plant.",
+          "B",
+          [36, 38]
+        ],
+        "t": [
+          "Coffee, cacao, avocado and cola seedlings",
+          "Small leafy green saplings in black perforated polyethylene bags with dark soil; they stand in lines beneath shade, with a plastic watering can and a hand hoe.",
+          "B",
+          [36, 34]
+        ],
+        "x": [0, "IP-P3A / NAFASO specific-crops multiplication centre, Bobo-Dioulasso.", [36, 39]]
+      }
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "plant"}, {"g": "plant", "r": "visitor"}],
+      "th": ["crate", "seedling"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["voices", "leaves", "paper", "steps"],
+      "at": [11.17, -4.292],
+      "say": {
+        "x": [
+          1,
+          "The 2025 Nafaso report describes experimental coffee multiplication, not a national coffee-seedling total.",
+          [36, 40]
+        ]
+      }
+    },
+    "5": {
+      "who": [
+        {"g": "serve", "r": "shopkeeper"},
+        {"g": "lift", "h": "cup", "r": "customer"},
+        {"g": "pour", "h": "kettle", "r": "server"}
+      ],
+      "th": ["kettle", "cups"],
+      "sky": "day",
+      "snd": ["voices", "paper", "cups"]
+    },
+    "6": {
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "operator"},
+        {"g": "point", "h": "pot", "r": "roaster"},
+        {"g": "lift", "h": "box", "r": "packer"}
+      ],
+      "th": ["roaster", "sack", "bottle", "packets", "scale", "tray"],
+      "sky": "day",
+      "snd": ["beans", "machine", "sack", "fire"],
+      "wd": "Café Dia",
+      "at": [12.367, -1.517],
+      "say": {"x": [0, "2026; Ouagadougou, Burkina Faso.", [5, 41]]}
+    },
+    "7": {
+      "who": [{"g": "wave", "h": "box"}, {"g": "point", "h": "pot"}],
+      "th": ["flag", "crate", "microphone", "ink", "lamp"],
+      "sky": "day",
+      "snd": ["voices", "birds"],
+      "wd": "Aujourd'hui le café, c'est une réalité",
+      "at": [12.367, -1.517],
+      "say": {
+        "t": [
+          "26 January flag-raising message",
+          "An oral address from talking points. At delivery, a microphone replaces desk, pen, inkwell and lamp.",
+          "B",
+          [42]
+        ],
+        "x": [0, "2026; Ouagadougou, Burkina Faso.", [42, 43]]
+      }
+    }
+  },
+  "f": [
+    [1904, 1958, "flag-of-france", "French tricolour", 0],
+    [2000, 9999, "flag-of-burkina-faso", "National flag of Burkina Faso", 0]
+  ]
+}

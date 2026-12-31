@@ -1,0 +1,456 @@
+{
+  "iso": "TD",
+  "name": "Chad",
+  "region": "Africa",
+  "sub": "Middle Africa",
+  "grows": "no",
+  "culture": "Chad does not grow coffee but consumes it daily across homes, offices and meeting places from north to south. Instant coffee dominates everyday use, while spiced café Touba and home-brewed café filtre are traditional. Coffee is a hospitality marker, often served with green tea in a thermos. N'Djamena's modern cafés serve espresso drinks to expats and locals.",
+  "cultureSrc": "https://gazellepresse.com/journee-internationale-du-cafe-au-tchad-une-tasse-bien-ancree-dans-les-habitudes/",
+  "growing": "Chad does not cultivate coffee and has no coffee industry; it is a consumer/importer only, so no domestic production figure or year exists.",
+  "growingSrc": "https://gazellepresse.com/journee-internationale-du-cafe-au-tchad-une-tasse-bien-ancree-dans-les-habitudes/",
+  "capital": "N'Djamena",
+  "lang": "fr-FR",
+  "top": 2222,
+  "recipes": [
+    {
+      "id": "recipe:td-b4fbdd3e",
+      "n": "Café Touba",
+      "ing": "Robusta beans roasted with Guinea pepper (djar) and sometimes cloves; sugar, optional powdered milk",
+      "how": "Roast and grind beans with spice, brew via filter/pour-over, serve black and strong, often from a thermos",
+      "src": "https://scout.travel/app/insights/71569817-244e-4abe-a78b-e879bce8182d"
+    },
+    {
+      "id": "recipe:td-81aa3a81",
+      "n": "Café de dattes",
+      "ing": "Date-based coffee product, processed naturally in N’Djamena.",
+      "how": "Prepared as a processed date coffee alongside date honey and juices.",
+      "src": "https://namakit.com/listings/moda/"
+    },
+    {
+      "id": "recipe:td-a28597f1",
+      "n": "Café de pois de terre",
+      "ing": "Vigna subterranea ground-pea seeds from Bousso, Djawala or Sarh.",
+      "how": "Sift and clean seeds, roast continuously in a metal pan for about an hour, then winnow, grind and sieve into brown powder.",
+      "src": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2024-3594.pdf"
+    },
+    {
+      "id": "recipe:td-a25472bd",
+      "n": "Café d’origine épicé",
+      "ing": "Roasted coffee grains, ground ginger, cardamom and clove.",
+      "how": "Mix the spice-infused ground coffee and brew as a hot powder coffee; sold in sealed sachets.",
+      "src": "https://www.nibiya.com/fr/Nouriture/cafe_dorigine_epice_maison_de_la_dame_exquise_nluBtfEuyuyM"
+    },
+    {
+      "id": "recipe:td-5dc92f68",
+      "n": "Café épicé (traditional spiced Chad coffee)",
+      "ing": "24 g medium-ground coffee, 600 ml water, 4 g fresh ginger, 2 crushed cardamom pods, 12 g sugar (optional)",
+      "how": "Simmer ginger and cardamom 4 min, add coffee, steep covered 4 min, filter, add sugar if desired, serve in 4 small cups",
+      "src": "https://www.recettesafricaines.com/recettes/2026111301"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Saucepan (casserole)",
+      "use": "Infuses spiced traditional coffee",
+      "src": "https://www.recettesafricaines.com/recettes/2026111301",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "saucepan"
+    },
+    {
+      "n": "Food filter",
+      "use": "Strains grounds and spices from brewed coffee",
+      "src": "https://www.recettesafricaines.com/recettes/2026111301",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Small cups (tasses)",
+      "use": "Serves individual portions of coffee",
+      "src": "https://www.recettesafricaines.com/recettes/2026111301",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:td-cote_jardin-n_djamena",
+      "n": "Côte Jardin",
+      "city": "N'Djamena",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "Garden café listed among N'Djamena's eat-and-drink picks.",
+      "order": "Brewed coffee",
+      "addr": "Rue Idriss Miskine",
+      "x": -2.098,
+      "y": -1.945,
+      "lat": 12.11744,
+      "lon": 15.0365,
+      "prec": "venue",
+      "hours": "Tue–Sun 11:00–23:30",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.117443%2C15.036497",
+      "src": "https://www.tripadvisor.fr/Restaurant_Review-g293779-d1232016-Reviews-Cote_Jardin-N_Djamena.html"
+    },
+    {
+      "id": "venue:td-antique_cafe_snack-n_djamena",
+      "n": "Antique Café Snack",
+      "city": "N'Djamena",
+      "kind": "Café-snack",
+      "t": "cafe",
+      "why": "Cozy neighbourhood coffee shop with tranquil ambiance and daily early opening.",
+      "order": "Freshly brewed coffee, cappuccino, local snacks",
+      "addr": "Rue 3015, 2nd Arrondissement",
+      "x": -2.095,
+      "y": -1.948,
+      "lat": 12.1117,
+      "lon": 15.04091,
+      "prec": "venue",
+      "hours": "Mon–Sat 7am–9pm; Sun 11am–9pm",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.1117%2C15.04091",
+      "src": "https://en.wikivoyage.org/wiki/N%27Djamena"
+    },
+    {
+      "id": "venue:td-cafe_hermopolis-n_djamena",
+      "n": "Café Hermopolis",
+      "city": "N'Djamena",
+      "kind": "Café-bar-restaurant",
+      "t": "cafe",
+      "why": "Trendy chic business-district café with signature Chadian coffee drinks and Wi-Fi.",
+      "order": "Signature Chadian coffee specialities and cocktails",
+      "addr": "BP 150, Blvd de Sao (avenue Mouboutou, near Rond-Point Centenaire), Moursal",
+      "x": -2.079,
+      "y": -1.958,
+      "lat": 12.09529,
+      "lon": 15.06945,
+      "prec": "venue",
+      "hours": "Open daily",
+      "web": "https://www.facebook.com/109385774182552/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.095287%2C15.069453",
+      "src": "https://www.foodyas.com/TD/N%27djamena/109385774182552/Cafe-Hermopolis"
+    },
+    {
+      "id": "venue:td-hybah_coffee_house-n_djamena",
+      "n": "Hybah Coffee House",
+      "city": "N'Djamena",
+      "kind": "Coffee house",
+      "t": "cafe",
+      "why": "Dedicated coffee house on a main boulevard serving café food.",
+      "order": "Coffee with typical café food",
+      "addr": "Boulevard du Président N'Garta Tombalbaye",
+      "x": -2.083,
+      "y": -1.938,
+      "lat": 12.12839,
+      "lon": 15.0632,
+      "prec": "venue",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.128395%2C15.063198",
+      "src": "https://en.wikivoyage.org/wiki/N%27Djamena"
+    },
+    {
+      "id": "venue:td-l_amandine-n_djamena",
+      "n": "L'Amandine",
+      "city": "N'Djamena",
+      "kind": "Bakery-café",
+      "t": "cafe",
+      "why": "Two-decade N'Djamena classic and gathering place for musicians and artists.",
+      "order": "Espresso, café au lait, pastry",
+      "addr": "Rue Du Havre",
+      "x": -2.098,
+      "y": -1.944,
+      "lat": 12.11923,
+      "lon": 15.03649,
+      "prec": "venue",
+      "said": "A well-guarded, nicely decorated coffeehouse, the best in N'Djamena for decor, drinks and service.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g293779-d20937852-Reviews-L_amandine-N_Djamena.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.119233%2C15.036487",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g293779-d20937852-Reviews-L_amandine-N_Djamena.html"
+    },
+    {
+      "id": "venue:td-manara_mrcp-n_djamena",
+      "n": "Manara MRCP",
+      "city": "N'Djamena",
+      "kind": "Restaurant-café-pâtisserie",
+      "t": "cafe",
+      "why": "MRTV's café-patisserie in the Béguinage quarter, open daily with delivery.",
+      "order": "Café, brunch, pastry",
+      "addr": "3502 Avenue Brahim Mahamat Itno, Béguinage, 3rd Arrondissement",
+      "x": -2.09,
+      "y": -1.944,
+      "lat": 12.11915,
+      "lon": 15.05028,
+      "prec": "city",
+      "hours": "Open 7 days a week",
+      "web": "https://manara.td/plus-2/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Manara%20MRCP%2C%203502%20Avenue%20Brahim%20Mahamat%20Itno%2C%20B%C3%A9guinage%2C%203rd%20Arrondissement%2C%20Chad",
+      "src": "https://manara.td/plus-2/"
+    },
+    {
+      "id": "venue:td-radisson_blu_hotel_n_djamena_coffee_shop-n_djamena",
+      "n": "Radisson Blu Hotel N'Djamena coffee shop",
+      "city": "N'Djamena",
+      "kind": "Hotel café",
+      "t": "cafe",
+      "why": "Coffee shop inside a large Sabangali hotel, listed among its food and drink services",
+      "addr": "Quartier Sabangali, Cité du 1er Décembre",
+      "x": -2.093,
+      "y": -1.951,
+      "lat": 12.10672,
+      "lon": 15.0444,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Radisson%20Blu%20Hotel%20N%27Djamena%20coffee%20shop%2C%20Quartier%20Sabangali%2C%20Cit%C3%A9%20du%201er%20D%C3%A9cembre%2C%20Chad",
+      "src": "https://www.expedia.co.uk/NDjamena-Hotels-Radisson-Blu-Hotel.h19247574.Hotel-Information"
+    },
+    {
+      "id": "venue:td-cafe_de_rue_vendeurs_au_thermos-n_djamena",
+      "n": "Café de rue (vendeurs au thermos)",
+      "city": "N'Djamena",
+      "kind": "Street coffee stand",
+      "t": "street",
+      "why": "Fixed/roving thermos street coffee, the everyday Chadian coffee habit",
+      "order": "A 100 FCFA glass of thermos coffee, sometimes with cake",
+      "addr": "Avenue Mathias Ngartéri / Boulevard des Sao (Moursal)",
+      "x": -2.093,
+      "y": -1.951,
+      "lat": 12.10672,
+      "lon": 15.0444,
+      "prec": "city",
+      "hours": "Early morning, street vending",
+      "reach": "Find a vendor with a thermos in the streets of Moursal or Avenue Mathias Ngartéri",
+      "said": "Young vendors with thermoses serve 100-franc glasses of coffee to groups sitting in the shade.",
+      "saidSrc": "http://www.lepaystchad.com/la-vente-du-cafe-dans-les-rues-une-source-de-revenus-pour-les-jeunes/",
+      "caution": "Latest dated sign that it is open is from 2017; Street vendors, not one business; the newest account found dates from 2017.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20de%20rue%20%28vendeurs%20au%20thermos%29%2C%20Avenue%20Mathias%20Ngart%C3%A9ri%20/%20Boulevard%20des%20Sao%20%28Moursal%29%2C%20Chad",
+      "src": "http://www.lepaystchad.com/la-vente-du-cafe-dans-les-rues-une-source-de-revenus-pour-les-jeunes/"
+    },
+    {
+      "id": "venue:td-hotel_la_tchadienne_coffee_shop-n_djamena",
+      "n": "Hôtel La Tchadienne coffee shop",
+      "city": "N'Djamena",
+      "kind": "Hotel café",
+      "t": "cafe",
+      "why": "Café in the former Novotel",
+      "addr": "Rue Brosset, BP 109",
+      "x": -2.093,
+      "y": -1.951,
+      "lat": 12.10672,
+      "lon": 15.0444,
+      "prec": "city",
+      "caution": "Latest dated sign that it is open is from 2018",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=H%C3%B4tel%20La%20Tchadienne%20coffee%20shop%2C%20Rue%20Brosset%2C%20BP%20109%2C%20Chad",
+      "src": "https://za.hotels.com/ho180047/hotel-la-tchadienne-ex-novotel-n-djamena-chad"
+    }
+  ],
+  "towns": [["N'Djamena", -2.093, -1.951, 1359526], ["Abéché", 1.212, -0.954, 139983]],
+  "num": {"per_capita_consumption": [["2019", 0.01], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Abéché 21:00 closing",
+      "d": "The Abéché mayor ordered public tea and coffee sellers to stop at 21:00 daily from 3 September 2025.",
+      "src": "https://www.alwihdainfo.com/tchad-fermeture-obligatoire-des-chichas-thes-et-cafes-publics-a-21h-a-abeche-a143935/"
+    },
+    {
+      "n": "Capital café range",
+      "d": "Hotels and restaurants in the capital serve espresso, Americano and cappuccino, while smaller towns rely more on instant coffee.",
+      "src": "https://www.javawithoutborders.com/chad-coffee/"
+    },
+    {
+      "n": "Daily coffee habit",
+      "d": "Coffee is a habitual drink in homes, offices, shops and meeting places from N’Djamena to the provinces.",
+      "src": "https://gazellepresse.com/journee-internationale-du-cafe-au-tchad-une-tasse-bien-ancree-dans-les-habitudes/"
+    },
+    {
+      "n": "Spiced guest coffee",
+      "d": "Spiced coffee with ginger, cardamom, lemongrass or cloves is offered to guests rather than following one fixed recipe.",
+      "src": "https://www.javawithoutborders.com/chad-coffee/"
+    },
+    {
+      "n": "Tea-first hospitality",
+      "d": "Tea is the stronger everyday drink; households often reserve coffee for guests or café settings.",
+      "src": "https://www.javawithoutbounds.com/chad-coffee/"
+    },
+    {
+      "n": "Thermos street coffee",
+      "d": "N’Djamena vendors sell coffee from thermos in disposable cups, often with sweet cakes as an add-on.",
+      "src": "http://www.lepaystchad.com/la-vente-du-cafe-dans-les-rues-une-source-de-revenus-pour-les-jeunes/"
+    }
+  ],
+  "words": [
+    {
+      "n": "antini",
+      "d": "Give me some.",
+      "use": "Use before a drink to request it informally.",
+      "src": "https://en.wikivoyage.org/wiki/Chadian_Arabic_phrasebook"
+    },
+    {
+      "n": "elqaahwa",
+      "d": "Coffee, with the article.",
+      "use": "General word for coffee in Chadian Arabic.",
+      "src": "https://polyglotclub.com/wiki/Language/Chadian-arabic/Vocabulary/Drinks"
+    },
+    {
+      "n": "gahwa",
+      "d": "Coffee in Chadian Arabic.",
+      "use": "Say it when asking for coffee in Arabic-speaking settings.",
+      "src": "https://en.wikivoyage.org/wiki/Chadian_Arabic_phrasebook"
+    },
+    {
+      "n": "mumkin kubaia",
+      "d": "May I have a cup of…?",
+      "use": "Polite Chadian Arabic way to ask for a cup.",
+      "src": "https://en.wikivoyage.org/wiki/Chadian_Arabic_phrasebook"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Fesbol",
+      "d": "Local-drinks festival at Espace Culturel Talino Manu featuring producers, tastings and workshops.",
+      "when": "28 April–4 May 2025",
+      "m": 4,
+      "city": "N’Djamena",
+      "x": -2.093,
+      "y": -1.951,
+      "src": "https://saomag.com/le-festival-des-boissons-locales-fesbol-a-ouvert-ses-portes-ce-28-avril-2025/"
+    },
+    {
+      "n": "Journée internationale du café",
+      "d": "Chad marks the UN-recognized International Coffee Day amid its import-based consumption.",
+      "when": "1 October 2026",
+      "m": 10,
+      "city": "N’Djamena",
+      "x": -2.093,
+      "y": -1.951,
+      "src": "https://gazellepresse.com/journee-internationale-du-cafe-au-tchad-une-tasse-bien-ancree-dans-les-habitudes/"
+    },
+    {
+      "n": "Les saveurs de chez nous",
+      "d": "Gastronomy festival with exhibition-sale, practical training and a culinary competition.",
+      "when": "10–12 December 2026",
+      "m": 12,
+      "city": "N’Djamena",
+      "x": -2.093,
+      "y": -1.951,
+      "src": "https://ndjamenahebdo.net/trois-jours-pour-celebrer-la-gastronomie-tchadienne/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café and pastry at Pâtisserie Amandine",
+      "p": "1,500–2,500 XAF",
+      "y": 2026,
+      "city": "N’Djamena",
+      "src": "https://threedayguides.com/africa/chad/ndjamena/food"
+    },
+    {
+      "n": "Espresso",
+      "p": "875 XAF",
+      "y": 2026,
+      "city": "N’Djamena",
+      "src": "https://hikersbay.com/prices/chad/ndjamena?lang=en"
+    },
+    {
+      "n": "Regular cappuccino",
+      "p": "1,200 XAF",
+      "y": 2026,
+      "city": "N’Djamena",
+      "src": "https://hikersbay.com/prices/chad/ndjamena?lang=en"
+    },
+    {
+      "n": "Street coffee glass",
+      "p": "100 XAF",
+      "y": 2017,
+      "city": "N’Djamena",
+      "src": "http://www.lepaystchad.com/la-vente-du-cafe-dans-les-rues-une-source-de-revenus-pour-les-jeunes/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "AL AHLAM",
+      "city": "N’Djamena",
+      "d": "Buy Café Régal, presented as a local roasting product.",
+      "src": "https://www.nibiya.com/fr/Nouriture/cafe_regal_mPd1CPdHnGds"
+    },
+    {
+      "n": "Arusha Café",
+      "city": "N’Djamena",
+      "d": "Visit for a café-style drink in N’Djamena.",
+      "src": "https://www.javawithoutborders.com/coffee-in-chad/"
+    },
+    {
+      "n": "Café Hermopolis",
+      "city": "N’Djamena",
+      "d": "Visit for café-style coffee among the capital’s listed coffee-oriented businesses.",
+      "src": "https://www.javawithoutborders.com/coffee-in-chad/"
+    },
+    {
+      "n": "Café Maxwell",
+      "city": "N’Djamena",
+      "d": "Buy listed N’Djamena coffee advertised as best quality.",
+      "src": "https://nibiya.com/fr/Nouriture/cafe_maxwell_WsizoyLzc095"
+    },
+    {
+      "n": "Gahwa Akhouna",
+      "city": "N’Djamena",
+      "d": "Buy locally milled Central African coffee with natural ginger, packaged for retail.",
+      "src": "https://ialtchad.com/index.php/details/item/1617-exposition-produits-locaux-tchadiens-mis-en-valeur"
+    },
+    {
+      "n": "Hybah Coffee House",
+      "city": "N’Djamena",
+      "d": "Visit for a dedicated coffeehouse cup in the capital’s urban café scene.",
+      "src": "https://www.javawithoutborders.com/coffee-in-chad/"
+    },
+    {
+      "n": "MODA",
+      "city": "N’Djamena",
+      "d": "Buy date coffee from its Toukra date-processing range.",
+      "src": "https://namakit.com/listings/moda/"
+    },
+    {
+      "n": "Maison de la Dame Exquise",
+      "city": "N’Djamena",
+      "d": "Buy Café d’Origine Épicé, spiced ground coffee in a sealed sachet, listed at 2,500 FCFA.",
+      "src": "https://www.nibiya.com/fr/Nouriture/cafe_dorigine_epice_maison_de_la_dame_exquise_nluBtfEuyuyM"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffea excelsa discovery",
+      "y": "1903",
+      "s": 1903,
+      "d": "French scientist Auguste Chevalier collected wild coffee in Chad’s Lake Chari region and described it as Coffea excelsa.",
+      "src": "https://www.96b.co/post/empires-fungus-and-wars-an-intimate-history-of-liberica-excelsa-thai-dang"
+    },
+    {
+      "n": "First Fesbol",
+      "y": "2022",
+      "s": 2022,
+      "d": "Fesbol opened in N’Djamena as Chad’s first local-beverages festival, including local coffee sellers.",
+      "src": "https://www.lepaystchad.com/le-fesbol-une-premiere-au-tchad/"
+    },
+    {
+      "n": "Ground-pea coffee study",
+      "y": "2024",
+      "s": 2024,
+      "d": "A study documented women’s artisanal roasting and sale of Vigna subterranea seed coffee in N’Djamena markets.",
+      "src": "https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2024-3594.pdf"
+    },
+    {
+      "n": "International Coffee Day",
+      "y": "2026",
+      "s": 2026,
+      "d": "Chad marked the first UN-recognized International Coffee Day despite not cultivating commercial coffee.",
+      "src": "https://gazellepresse.com/journee-internationale-du-cafe-au-tchad-une-tasse-bien-ancree-dans-les-habitudes/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:td-5dc92f68"}
+}

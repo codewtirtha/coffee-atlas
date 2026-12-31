@@ -1,0 +1,508 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "u": "stone",
+        "w2": "half",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "court",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bay", "yard", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "h": [
+          "Kuća",
+          "Compact two-storey home, stone footings and earthen lower walls, timber-framed upper storey beneath a wooden roof; a high pale street wall, gate and small upper windows.",
+          "B",
+          [54, 53]
+        ],
+        "s": [
+          "Kahva u beglerbegovu saraju",
+          "Two storeys around a courtyard, pale plastered walls, timber upper floor, broad wooden gate and small projecting upper room.",
+          "B",
+          [52, 53]
+        ],
+        "l": [
+          "Pack horse",
+          "Sturdy brown or grey horse with a pack saddle and paired baskets or sacks of goods.",
+          "C",
+          [55, 56]
+        ],
+        "b": ["", "Adriatic trading ship: Wooden sailing vessel.", "C", [55, 56]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccca4",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#8a5a38",
+        "x": [["vest", "#8a6a4a"], ["apron", "#ccd2b3"], ["sash", "#c5c6c4"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "fez",
+        "e": "#a5382b",
+        "b": 2,
+        "x": [["sash", "#8a5a38"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "court",
+        "w": "brick",
+        "c": "#ad6246",
+        "w2": "half",
+        "r": "hip",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "basket"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Košulja",
+          "Loose linen-hemp shirt, wide dimije, plain wool vest and apron, woven belt with modest silver pafta; hair under a kerchief, wool socks and leather opanci, little other jewellery.",
+          "B",
+          [59, 60]
+        ],
+        "m": [
+          "Košulja",
+          "Loose white linen-hemp shirt, dark wool čakšire, short plain wool zubun, woven sash and broad leather belt; red fez wrapped with cloth, short beard, wool socks and leather opanci.",
+          "B",
+          [59, 61]
+        ],
+        "h": [
+          "Bosanska kuća",
+          "A small two-storey house, stone or brick lower storey, projecting timber upper floor with whitewashed infill, small windows, high hipped shingle roof and courtyard wall.",
+          "B",
+          [57, 58]
+        ],
+        "s": [
+          "Kafana",
+          "A modest, one-storey bazaar room, timber-framed with pale plaster infill, pitched shingle roof, street door and small shuttered openings; a simple lamp hangs by the entrance.",
+          "C",
+          [9]
+        ],
+        "l": ["Caravan horse", "Sturdy brown packhorse with a plain pad-saddle and paired woven panniers.", "B", [62, 55]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f0e2bf",
+        "h": "kerchief",
+        "e": "#ebe0c5",
+        "x": [["vest", "#433f49"], ["sash", "#f6f0e1"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "fez",
+        "e": "#a5382b",
+        "b": 2,
+        "x": [["vest", "#36487a"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "u": "stone",
+        "w2": "half",
+        "r": "hip",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "lattice",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Košulja",
+          "Loose white linen shirt, cream wool divided trousers, plain dark wool jelek and woven sash; white linen kerchief covers the hair, wool leggings and leather opanci; little or no jewellery.",
+          "B",
+          [64, 60]
+        ],
+        "m": [
+          "Košulja",
+          "Loose white linen shirt beneath a short dark indigo jelek, loose dark trousers gathered at the calf, red fez and leather opanci; hair mostly covered, with a short moustache and beard.",
+          "B",
+          [65, 66]
+        ],
+        "h": [
+          "Bosanska kuća",
+          "Compact two-storey house, stone or brick ground floor and projecting timber-framed upper floor with whitewashed plaster; small lattice windows, steep hipped wooden-shingle roof, enclosed courtyard.",
+          "B",
+          [57, 63]
+        ],
+        "l": ["Packhorse", "Sturdy brown horse with a wooden pack saddle and rope-tied sacks.", "B", [66, 67]],
+        "b": ["Sava", "Low wooden cargo barge with a shallow, flat-bottomed hull.", "B", [66, 67]]
+      }
+    },
+    "2000": {
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "s": [
+          "Caffe Kamarija",
+          "Small hillside café of white-painted timber and broad glass sheets, with a little terrace on Sarajevo’s rampart path.",
+          "A",
+          [68]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "drink", "h": "cup", "w": 0}, {"g": "point", "h": "pot", "w": 0, "r": "judge"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "x": [["sash", "#8a6a4a"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#8a5a38",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "x": [["sash", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["book", "tray", "ink", "lamp"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["cups", "type", "voices", "steps"],
+      "nm": "Bosnian Beylerbey’s Saray, Banja Luka",
+      "at": [44.772, 17.192],
+      "say": {
+        "p": [
+          "Bosnian Beylerbey’s Saray, Banja Luka",
+          "Broad, walled two-storey residence; white-plastered walls, timber upper floor, steep shingle roof, timber gate and grouped small windows; garden trees on both sides, packed-earth courtyard.",
+          "B",
+          [9, 32]
+        ],
+        "w": [
+          "",
+          "Several men: Pečevi sits among judges, teachers, notables, hodjas and guests; one visitor speaks, the scholars confer, a dervish enters.",
+          "B",
+          [9, 33]
+        ],
+        "x": [1, "Event 1591/92; Banja Luka is favored, but Sarajevo remains an older identification.", [9, 8]]
+      }
+    },
+    "1": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "read", "h": "ledger", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "x": [["sash", "#8a5a38"]]
+      },
+      "sex": "m",
+      "no": ["presswork"],
+      "th": ["book", "ink", "lamp", "cups"],
+      "sky": "dusk",
+      "wx": ["rain"],
+      "snd": ["pen", "paper", "rain"],
+      "at": [44.098, 17.373],
+      "say": {
+        "w": [
+          "",
+          "One man: Hasan Kafi bends to write. His hair is covered by a white turban; undyed linen shirt, dark wool şalvar, long wool cübbe, sash, soft leather shoes; angled reed pen in hand.",
+          "C",
+          [36, 37]
+        ],
+        "t": [
+          "Uṣūl al-ḥikam fī niẓām al-ʿālam",
+          "Hand-sized stitched paper codex; reed pen, brown inkpot, low wooden board, saucer-shaped oil lamp.",
+          "C",
+          [36, 38]
+        ],
+        "x": [0, "Arabic original completed 1596; Turkish explanation completed 1597 in Prusac.", [36, 38]]
+      }
+    },
+    "2": {
+      "out": "market",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "lift", "h": "cezve", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot", "w": 0, "r": "keeper"}
+      ],
+      "pw": {
+        "g": "boubou",
+        "c": "#433f49",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#8a6a4a"]]
+      },
+      "pm": {
+        "g": "gown",
+        "c": "#433f49",
+        "n": "L",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["cezve", "fire", "tray", "chairs"],
+      "sky": "dusk",
+      "snd": ["voices", "cups"],
+      "nm": "Ibrahim-aga Šarić’s New Kahva, Mostar",
+      "at": [43.344, 17.808],
+      "say": {
+        "p": [
+          "Ibrahim-aga Šarić’s New Kahva, Mostar",
+          "Broad, raised two-storey bazaar house, stone-faced below, tiled roof, wooden door and river-facing windows; market shops flank the stone lane. Inside: a coffee hearth, wall divans and cushions, rush mats, with a carpeted corner.",
+          "B",
+          [9, 39]
+        ],
+        "w": [
+          "",
+          "One kahvedžija tends the hearth, one server carries cups; male guests sit along the divans, talking. They wear white cotton shirts, loose shalvar, dark wool kaftans and sashes, white turbans, leather slippers; hair covered.",
+          "C",
+          [9, 33]
+        ],
+        "t": [
+          "Šarić’s kahva service",
+          "Rounded, narrow-necked metal coffee ibrik with handle and curved spout; shallow serving tray; tiny handleless, pale-glazed ceramic fincans, one bird-painted, each palm-sized.",
+          "B",
+          [40, 41]
+        ],
+        "x": [0, "1604/05 CE; Ottoman Bosnia.", [42, 43]]
+      }
+    },
+    "3": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "read", "h": "ledger", "w": 0}, {"g": "point", "h": "lamp", "w": 0}],
+      "pm": {
+        "g": "gown",
+        "c": "#433f49",
+        "n": "L",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["book", "ink", "lamp"],
+      "sky": "dusk",
+      "snd": ["pen", "paper", "market", "voices"],
+      "at": [43.85, 18.417],
+      "say": {
+        "w": [
+          "",
+          "One male poet, Muhamed Nerkesi, sits cross-legged and composes the verse. He wears a white cotton shirt, loose shalvar, long entari and dark wool kaftan, white turban over a cap, leather slippers; hair covered; reed pen in hand.",
+          "C",
+          [9, 33]
+        ],
+        "t": ["Nerkesi’s chronogram", "Reed pen, inkpot, low board and small oil lamp.", "C", [42, 44]],
+        "x": [0, "1623/24 CE; Ottoman Bosnia.", [42, 43]]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "w": 0, "r": "keeper"}
+      ],
+      "sex": "m",
+      "th": ["pot", "tray", "fire", "pipe", "packets"],
+      "sky": "dusk",
+      "wx": ["wind"],
+      "snd": ["fire", "steam", "cups", "voices"],
+      "nm": "Baščaršija kafana, Sarajevo",
+      "sg": "Baščaršija kafana",
+      "at": [43.856, 18.413],
+      "say": {
+        "p": [
+          "Baščaršija kafana, Sarajevo",
+          "A small, ground-floor timber bazaar shop with whitewashed infill, simple shingle roof and folding cepenek shutters; neighboring stalls flank the cobbled lane.",
+          "B",
+          [9, 45]
+        ],
+        "w": [
+          "",
+          "Men only: several seated guests, and one kafedžija who keeps and serves. They wear linen shirts, wool čakšire, a red or green wool dolama, sash, kauk wrapped in white saruk, and soft leather mestve with firale.",
+          "B",
+          [46, 47]
+        ],
+        "t": [
+          "Džezva",
+          "Small copper pot, long handle and narrow neck, soot-dark base; fildžani: tiny handleless ceramic cups; round copper tabla; water glass and tobacco pouch with long chibuk beside the cushions; embers heat the pot.",
+          "B",
+          [48, 9]
+        ]
+      }
+    },
+    "5": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "z": "m"
+      },
+      "who": [{"g": "serve", "w": 0, "r": "server"}, {"g": "point", "w": 0}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#8a7560",
+        "h": "round",
+        "e": "#8a5a38",
+        "b": 2,
+        "x": [["vest", "#8a7560"], ["sash", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["type", "cups", "voices"],
+      "nm": "Unnamed Sarajevo kafana, Sarajevo",
+      "at": [43.856, 18.413],
+      "say": {
+        "p": [
+          "Unnamed Sarajevo kafana, Sarajevo",
+          "A modest ground-floor timber bazaar shop with whitewashed infill, simple shingle roof and folding shutters; shops flank the cobbled lane.",
+          "B",
+          [49, 45]
+        ],
+        "w": [
+          "",
+          "Men only: male guests take turns at billiards; one kafedžija tends the room and serves. Traditional city dress: shirt, wool jelek or dolama, loose wool trousers, sash, wrapped cap, and leather mestve with firale; hair covered, beards.",
+          "B",
+          [46, 49]
+        ],
+        "t": [
+          "Billiard table",
+          "Waist-high rectangular timber frame, slate bed, green cloth and raised rubber-cushioned rails; long cues and balls. Džezva and handleless fildžani on copper tabla, water glass and pipe. Synthetic balls came later.",
+          "B",
+          [49, 50]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1844, 1922, "flag-of-the-ottoman-empire-thicker-crescent", "Ottoman imperial flag", 1],
+    [2000, 9999, "flag-of-bosnia-and-herzegovina", "Flag of Bosnia and Herzegovina", 0]
+  ]
+}

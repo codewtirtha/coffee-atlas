@@ -1,0 +1,321 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "wrap", "c": "#dccaa4", "s": "n", "r": "bun", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "gown", "c": "#f6f0e1", "p": "check", "n": "K", "r": "crop"},
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "lava",
+        "c": "#4a4548",
+        "r": "flat",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#c9a478", "l": "bale"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Guntiino",
+          "A single cloth wrapped over one shoulder and around the body, commonly white or red; a light head cloth over gathered hair, simple sandals, small silver earrings.",
+          "B",
+          [42, 43]
+        ],
+        "m": [
+          "Tobe",
+          "Loose white cotton robe to the knee, one end over the shoulder, over a white or checked waist-wrap; chin-length hair with a feather comb, brown shoes, no elaborate adornment.",
+          "B",
+          [44, 45]
+        ],
+        "s": [
+          "Dukaan",
+          "Two storeys, black volcanic-stone walls, ground-floor shop opening onto a covered gallery, upper residential openings, flat roof; pale plaster against dark stone, shaded frontage.",
+          "A",
+          [31, 41]
+        ],
+        "l": ["Pack camel", "Light-fawn dromedary carrying tied caravan bundles, about 225 kg.", "A", [46, 47]],
+        "b": ["Boutre", "Coastal dhow serving port-to-port trade.", "A", [46, 47]]
+      }
+    },
+    "1920": {
+      "w": {"g": "wrap", "c": "#dccaa4", "s": "n", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "coral",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "coral",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "say": {
+        "w": [
+          "Cotton-sheet wrap",
+          "Many yards wound around the body and butter-treated, leaving one arm and shoulder bare; a simple working drape.",
+          "A",
+          [48]
+        ],
+        "h": [
+          "Maison",
+          "Raised colonial town pavilion, thick coral-stone walls in lime mortar, covered peripheral gallery and shuttered openings; pale limewashed surfaces, low-rise form.",
+          "B",
+          [41]
+        ],
+        "s": [
+          "Magasin",
+          "Two storeys; rough coral-stone walls in lime mortar, a ground-floor shop opening onto a covered gallery, shuttered upper windows, shaded doorway, pale limewash and dark stone.",
+          "B",
+          [41]
+        ],
+        "l": [
+          "Metre-gauge freight train",
+          "Narrow-gauge wagons carried the bulk trade to and from the port; wooden dhow (boutre) on the coast.",
+          "A",
+          [34, 49]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "boubou", "c": "#cbbfd0", "n": "L", "h": "hijab", "e": "#dbb79c", "r": "afro"},
+      "m": {"g": "tee", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+      "l": {"k": "artic", "c": "#c8a04a", "l": "container"},
+      "b": {"k": "freighter"},
+      "t": ["jebena", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Boubou (diraac)",
+          "Loose, long, brightly patterned dress in light cotton or polyester; for work, also a long dress or jilbab with a matching veil over the head.",
+          "A",
+          [37, 38]
+        ],
+        "m": [
+          "Shaati iyo surwaal",
+          "Short-sleeved T-shirt with jeans or trousers, ordinary Western-style town clothing.",
+          "A",
+          [38]
+        ],
+        "l": ["Articulated truck", "Six-axle tractor-trailer, carrying container or dry-bulk loads.", "A", [50, 51]],
+        "b": ["", "Cargo ship.", "A", [50, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "point", "h": "sack", "r": "porter"}, {"g": "plant", "r": "trader"}],
+      "no": ["crane"],
+      "th": ["camel"],
+      "l_b": {"k": "dhow"},
+      "l_l": {"k": "train", "c": "#3a3634"},
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["bell", "ship", "chairs", "surf"],
+      "at": [11.583, 43.167],
+      "say": {
+        "t": [
+          "Caravan train",
+          "One-humped camels carry ivory, musk and hides in tied cloth bundles, rising beside a man; rope halters and no rail or crane. A small wooden dhow rides offshore while shallow boats ferry goods ashore.",
+          "B",
+          [23, 24]
+        ],
+        "x": [1, "Djibouti, 1888, not Obock.", [25, 24]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "pick"}, {"g": "point", "h": "pot"}],
+      "th": ["kettle", "sack"],
+      "l_l": {"k": "train", "c": "#46403c"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["steam", "wheels", "train", "sack"],
+      "nm": "Dire Dawa station, Dire Dawa, Ethiopia",
+      "o": "ET",
+      "at": [9.629, 41.772],
+      "say": {
+        "p": [
+          "Dire Dawa station, Dire Dawa, Ethiopia",
+          "A low, single-storey timber station under construction, plain plank frontage and shallow roof; repair sheds behind, a track across the flat dusty yard, low hills beyond. It served Harar but stood far below it.",
+          "B",
+          [26, 27]
+        ],
+        "t": [
+          "CIE steam train",
+          "Metre-gauge track, four-axle 35-ton compound engine with boiler, chimney, cab and side rods, dark iron body, taller than a porter; behind it an open freight wagon carries rows of tied coarse-fibre coffee sacks.",
+          "C",
+          [28, 29]
+        ],
+        "x": [1, "1902 railhead at Dire Dawa, Ethiopia, not Harar.", [27, 30]]
+      }
+    },
+    "2": {
+      "out": "rail",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "dome", "o": "sash", "x": ["ver"], "z": "l"},
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "rake", "h": "hoe"}],
+      "th": ["kettle", "sack", "hoe"],
+      "l_l": {"k": "train", "c": "#3a3634"},
+      "sky": "day",
+      "snd": ["steam", "wheels", "type", "sack"],
+      "nm": "Gare de Djibouti, Djibouti",
+      "at": [11.593, 43.146],
+      "say": {
+        "p": [
+          "Gare de Djibouti, Djibouti",
+          "Broad, low frontage with a central hall framed by two end pavilions; iron frame, vaulted outer gallery, pale rendered infill, shaded doors and windows.",
+          "B",
+          [31, 32]
+        ],
+        "t": [
+          "",
+          "C.F.E. freight train: metre-gauge steam locomotive of the Swiss 1-3-0/French 1-4-0 family, tall chimney, iron boiler, cab, coupled rods, wheels and tender; dark metal.",
+          "B",
+          [33, 34]
+        ],
+        "x": [0, "Djibouti, then French Somaliland.", [34, 35]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "who": [{"g": "point", "h": "filter", "r": "barista"}, {"g": "serve", "r": "server"}],
+      "no": ["roaster"],
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "sg": "Bunna House",
+      "at": [11.593, 43.146],
+      "say": {"x": [1, "2013: Bunna House's first café branch in Djibouti. Roasting came later.", [0, 36]]}
+    },
+    "4": {
+      "who": [{"g": "serve", "h": "filter", "r": "barista"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "pw": {"g": "boubou", "c": "#3f8450", "p": "print", "n": "L", "h": "hijab", "e": "#dbb79c", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#5f6672", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["espresso", "grinder2"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "at": [11.593, 43.145],
+      "say": {
+        "w": [
+          "",
+          "Counter staff prepare espresso; guests sit with cups. Men wear light shirts, trousers and sandals; women wear long, brightly patterned boubous or jilbabs, matching headscarves and sandals; servers wear practical shirts and aprons.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "2022; Djibouti City.", [39, 40]]
+      }
+    }
+  },
+  "f": [
+    [1888, 1902, "flag-of-france", "French tricolour (French Somaliland)", 0],
+    [1896, 1940, "flag-of-france-17941815-18301974-2020present", "Flag of France", 0],
+    [2000, 9999, "flag-of-djibouti", "National flag of Djibouti", 0]
+  ],
+  "far": {
+    "ET": {
+      "n": "Ethiopia",
+      "r": "Africa",
+      "s": "Eastern Africa",
+      "l": "en",
+      "la": 8.033,
+      "g": "yes",
+      "f": [
+        [2000, 2009, "flag-of-ethiopia-1996-2009", "Federal flag, 1996 design", 0],
+        [2009, 9999, "flag-of-ethiopia", "Federal flag, modified 2009 design", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {
+            "g": "dress",
+            "c": "#e3cf9f",
+            "n": "L",
+            "h": "veil",
+            "e": "#eae0c8",
+            "f": "sandal",
+            "x": [["shawl", "#eae0c8"]]
+          },
+          "m": {"g": "wrap", "c": "#f6f0e1", "s": "n", "r": "crop", "f": "sandal"},
+          "h": {
+            "n": 1,
+            "p": "round",
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "cone",
+            "m": "thatch",
+            "t": "#cda45c",
+            "o": "tiny",
+            "z": "s"
+          },
+          "l": {"k": "mule", "c": "#80593c"},
+          "say": {
+            "w": [
+              "Qämis",
+              "Straight-cut cotton gown with open sides for working, white cloth and a light netela with a colored woven border over the shoulders; bare feet or plain sandals.",
+              "B",
+              [
+                "https://www.habeshahistory.com/encyclopedia/clothing-p0787-a-y1104",
+                "https://ethiopiantour.com/ethiopia-people-costumes"
+              ]
+            ],
+            "m": [
+              "Shamma",
+              "Locally woven white cotton wrap over a shirt and short cotton knickers, with the cloth over one shoulder; bare feet or simple sandals.",
+              "B",
+              [
+                "https://www.habeshahistory.com/encyclopedia/clothing-p0787-a-y1104",
+                "https://twlethiopia.org/article/16-drinking-drunkenness-smoking-and-dress-in-menileks-day"
+              ]
+            ],
+            "h": [
+              "Tukul",
+              "A small circular, single-room house with rough chika earth walls, few openings and a raised doorway, under a conical straw-thatch roof; brown walls, straw-gold roof.",
+              "B",
+              ["https://deutsch-aethiopischer-verein.de/files/downloads/230401_D%C3%84V_copyright.pdf"]
+            ],
+            "l": [
+              "Mule",
+              "Pack animal carrying goods, including coffee, on a pack saddle along caravan tracks.",
+              "B",
+              [
+                "http://africajournal.ru/wp-content/uploads/2025/11/3-2025_Morozov_The-Djibouti%E2%80%93Addis-Ababa.pdf",
+                "https://everythingharar.com/wp-content/uploads/2017/02/The-Franco-Ethiopian-Railway-and-its-History-Pankhurst_pdf.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

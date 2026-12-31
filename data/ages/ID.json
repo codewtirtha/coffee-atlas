@@ -1,0 +1,551 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "blouse", "c": "#dbb79c", "l": "wrapskirt", "d": "#cbbfd0", "n": "L", "f": "bare"},
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "sarong", "d": "#e3cf9f", "n": "L", "b": 2, "f": "bare"},
+      "h": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#f6eedc",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Kebaya and kain",
+          "A loose, plain light blouse over a wrapped ankle-length skirt; hair tied back, head uncovered and feet bare, with no visible jewellery.",
+          "B",
+          [57, 58]
+        ],
+        "m": [
+          "Baju and kain",
+          "A loose plain baju over a wrapped waist-cloth; a simple cloth covers the head, with bare feet and no visible beard or jewellery.",
+          "B",
+          [58, 57]
+        ],
+        "h": [
+          "Rumah batu",
+          "Narrow street-front, deep brick-and-plaster townhouse, usually two storeys, with a stepped gable, projecting rain-shading roof, small shuttered openings and whitewashed or colored walls.",
+          "B",
+          [55, 56]
+        ],
+        "s": [
+          "Pasar",
+          "Open market frontage with a vendor’s baskets of goods facing the street, beside a covered performance stage; Batavia had no coffeehouse meeting place then.",
+          "B",
+          [53, 54]
+        ]
+      }
+    },
+    "1700": {
+      "w": {"g": "blouse", "c": "#e3cf9f", "l": "wrapskirt", "d": "#efe4c9", "n": "L", "r": "bun", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "raft"},
+      "say": {
+        "w": [
+          "Kain",
+          "A plain cotton wrap at the waist, with a simple loose kebaya pinned at the front; hair tied back, bare feet.",
+          "B",
+          [62, 63]
+        ],
+        "h": [
+          "Omah kampung",
+          "Compact commoner’s house, timber and bamboo on four central posts, a simple double-sided gable roof, and living and sleeping spaces combined under one roof.",
+          "C",
+          [60, 61]
+        ],
+        "s": [
+          "Serambi",
+          "The gathering place was a private house’s front veranda; a street-facing brick-and-plaster house with projecting eaves and a small veranda, doorway and shutters.",
+          "C",
+          [53, 59]
+        ],
+        "l": ["Porter", "A person carrying a bundled load on the shoulders over rough paths.", "B", [64, 65]],
+        "b": ["", "Small wooden river boat or light plantain-stem raft.", "B", [64, 65]]
+      }
+    },
+    "1850": {
+      "w": {"g": "blouse", "c": "#cbbfd0", "l": "wrapskirt", "d": "#dbb79c", "q": "print", "n": "L", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "p": "stripe",
+        "l": "sarong",
+        "d": "#efe4c9",
+        "q": "stripe",
+        "n": "L",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "l": "sack"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Kebaya",
+          "A plain cotton blouse over a batik or lurik kain panjang wrapped to the ankles and held by a setagen; hair in a konde, uncovered head, simple sandals.",
+          "B",
+          [68, 69]
+        ],
+        "m": [
+          "Baju lurik",
+          "A simple striped shirt with a kain panjang wrapped as a bebet, a folded batik blangkon, short hair, usually clean-shaven, and sandals.",
+          "B",
+          [68, 70]
+        ],
+        "h": [
+          "Omah kampung",
+          "Small, ground-set two-room home with timber frame and woven-bamboo walls, a simple pitched kampung roof of red clay tiles, one doorway and modest openings, natural brown and tile-red.",
+          "B",
+          [66, 67]
+        ],
+        "l": [
+          "Cikar",
+          "A two-wheeled wooden bullock cart, ox-drawn and loaded with sacks or produce, in unpainted brown wood.",
+          "B",
+          [71, 72]
+        ],
+        "b": ["Perahu", "A small shallow wooden river or coastal cargo boat, brown.", "B", [71, 72]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#ccd2b3", "l": "wrapskirt", "d": "#bccbca", "q": "print", "n": "L", "f": "sandal"},
+      "m": {"g": "bare", "c": "#b7c6b0", "p": "check", "l": "baggy", "d": "#8a7560", "s": "n", "b": 2, "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Kebaya and kain sarung",
+          "A loose, long-sleeved cotton blouse over an ankle-length dark patterned wrap; a light kerudung covers tied hair, with simple sandals and little jewellery.",
+          "B",
+          [63, 74]
+        ],
+        "m": [
+          "Farmer",
+          "Bare chest, loose cotton trousers rolled below the knees and a plain checked sarong at the waist; uncovered head, short black hair, sparse beard, bare feet.",
+          "B",
+          [63, 75]
+        ],
+        "h": [
+          "Rumah panggung",
+          "A small raised timber dwelling on wooden posts, with light woven walls, a steep pitched thatch roof, a plain doorway and small shuttered openings; natural brown and straw tones.",
+          "C",
+          [73]
+        ]
+      }
+    },
+    "2000": {
+      "m": {"g": "tee", "c": "#f6f0e1", "l": "trouser", "d": "#b9a472", "s": "s", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "m"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "m": [
+          "Kaus",
+          "Plain breathable cotton T-shirt in white, black, navy, or gray; straight chinos in khaki, navy, or black; white sneakers.",
+          "B",
+          [77, 78]
+        ],
+        "h": [
+          "Rumah kayu Semende",
+          "A village wooden house with a window and veranda, among settlements where coffee gardens support local livelihoods.",
+          "A",
+          [76]
+        ],
+        "l": ["Truk barang", "Medium or heavy road-freight truck.", "B", [79, 80]],
+        "b": ["", "Kapal kontainer domestik: Inter-island cargo ship.", "B", [79, 80]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "lift", "h": "plant", "r": "porter"}, {"g": "serve", "h": "plant"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#b7c6b0",
+        "f": "bare",
+        "x": [["frock", "#433f49"]]
+      },
+      "th": ["seedling"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["water", "ship", "chairs", "birds"],
+      "nm": "Sunda Kelapa, Batavia",
+      "at": [-6.124, 106.809],
+      "say": {
+        "p": [
+          "Sunda Kelapa, Batavia",
+          "At the Ciliwung mouth, the canal quay, a broad two-storey brick warehouse with pale plaster, tiled roof, timber cargo doors and small high windows; muddy level ground, palms beyond, river left and storehouse right.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "One Batavia receiver, Governor-General Willem van Outhoorn; Adriaan van Ommen sent the shipment from Malabar. Asian port workers, some enslaved, moving seedlings, and a VOC officer in dark coat, white shirt, jabot, knee breeches, stockings, shoes, broad-brim hat.",
+          "B",
+          [37, 36]
+        ],
+        "x": [0, "1696; Malabar, India, to Batavia; Arabian/Yemeni ancestry.", [38, 39]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "gardener"}, {"g": "plant"}, {"g": "serve", "r": "worker"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#b7c6b0",
+        "f": "bare",
+        "x": [["frock", "#433f49"]]
+      },
+      "no": ["sack", "drying"],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "river", "birds", "water"],
+      "nm": "Bidara Cina, Batavia",
+      "at": [-6.24, 106.867],
+      "say": {
+        "p": [
+          "Bidara Cina, Batavia",
+          "A small single-storey timber garden pavilion with woven-bamboo walls, steep palm-thatch roof, open doorway and shaded path stands behind the rows.",
+          "C",
+          [40, 38]
+        ],
+        "w": [
+          "",
+          "Hendrik Zwaardecroon leads the trial planting; local Javanese gardeners set seedlings, not pickers. This is an experimental planting.",
+          "B",
+          [40, 41]
+        ],
+        "x": [0, "1699; successful second planting near Batavia, after the 1696 introduction.", [38, 40]]
+      }
+    },
+    "2": {
+      "who": [{"g": "lift", "r": "clerk"}, {"g": "pour", "h": "scoop", "r": "buyer"}],
+      "th": ["shrub", "scale", "sack"],
+      "l_b": {"k": "galleon", "c": "#567f4d"},
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["voices", "pen", "beans", "water"],
+      "o": "NL",
+      "at": [52.371, 4.894],
+      "say": {
+        "t": [
+          "Java Arabica",
+          "894 lb in the 1711 Amsterdam shipment; green beans in a hand-sized sample dish, larger linen sacks beside a beam balance. A VOC return ship has a dark timber hull, high stern, three square-rigged masts and bowsprit.",
+          "C",
+          [42, 43]
+        ],
+        "x": [0, "1711: Cianjur first delivery to VOC; first public auction in Amsterdam.", [44, 42]]
+      }
+    },
+    "3": {
+      "who": [{"g": "read", "h": "ledger"}, {"g": "serve", "h": "branch"}, {"g": "point"}],
+      "th": ["branch"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "rain", "birds"],
+      "say": {
+        "t": [
+          "Hemileia vastatrix",
+          "Small pale-yellow upper-leaf spots enlarge into orange-yellow powdery spore patches beneath; leaves brown and fall, bare twigs remain. Wind and rain spread spores.",
+          "B",
+          [45, 46]
+        ],
+        "x": [0, "1876: first Indonesian record from Sumatra; Java report followed in 1878.", [46, 47]]
+      }
+    },
+    "4": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "plant"}, {"g": "serve"}, {"g": "point"}],
+      "no": ["crane"],
+      "th": ["seedling", "crate"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["ship", "chairs", "water", "steam"],
+      "nm": "Tanjung Perak anchorage, Surabaya",
+      "at": [-7.25, 112.75],
+      "say": {
+        "p": [
+          "Tanjung Perak anchorage, Surabaya",
+          "A broad, shallow roadstead faces a flat, muddy shore; in 1900 Tanjung Perak was still fishponds. Kalimas's small craft and low river landing lie inland.",
+          "B",
+          [48, 49]
+        ],
+        "x": [0, "1900 Surabaya arrival; Tanjung Perak was then fishponds and cargo transferred offshore.", [48, 50]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe", "r": "companion"}],
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["mist", "wet"],
+      "snd": ["hoe", "steps", "birds", "wind"],
+      "nm": "Paya Tumpi coffee plot, Takengon",
+      "say": {
+        "p": [
+          "Paya Tumpi coffee plot, Takengon",
+          "North of Lake Laut Tawar on a green foothill; a one-storey bamboo-walled hut, about 4 m wide, with a thatch roof, dark doorway and small unglazed openings. Sloping ground and forest edge frame the planting rows.",
+          "C",
+          [51, 52]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1602, 1800, "flag-of-the-dutch-east-india-company", "Dutch East India Company (VOC) flag", 3],
+    [1610, 1795, "flag-of-the-dutch-east-india-company-prinsenvlag", "Dutch East India Company (VOC) flag", 3],
+    [1815, 1949, "flag-of-the-netherlands", "Dutch colonial flag (Netherlands tricolour)", 2.2],
+    [1876, 1900, "flag-of-the-netherlands", "Netherlands flag, used in the Dutch East Indies", 0],
+    [2000, 9999, "flag-of-indonesia", "Sang Merah Putih (Flag of Indonesia)", 0]
+  ],
+  "far": {
+    "NL": {
+      "n": "Netherlands",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "nl",
+      "la": 52.422,
+      "g": "no",
+      "f": [
+        [1572, 1795, "prinsenvlag", "Prince's Flag (Prinsenvlag)", 0],
+        [1652, 1806, "statenvlag", "States' Flag (Statenvlag)", 0],
+        [1661, 1699, "statenvlag", "States Flag (Statenvlag)", 0],
+        [1937, 9999, "flag-of-the-netherlands", "National flag of the Netherlands", 0],
+        [2000, 9999, "flag-of-the-netherlands", "Dutch national flag", 0]
+      ],
+      "ages": {
+        "1700": {
+          "w": {
+            "g": "blouse",
+            "c": "#efe4c9",
+            "l": "skirt",
+            "d": "#8a7560",
+            "n": "L",
+            "f": "clog",
+            "x": [["apron", "#bccbca"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#5f6672",
+            "h": "round",
+            "e": "#6b5a45",
+            "r": "crop",
+            "f": "clog"
+          },
+          "h": {
+            "n": 3,
+            "p": "row",
+            "w": "brick",
+            "c": "#ad6246",
+            "r": "step",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "row",
+            "f": 1,
+            "w": "brick",
+            "c": "#9a5238",
+            "r": "step",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "x": ["sign", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "horsecart", "c": "#7a4a2e", "l": "sack"},
+          "b": {"k": "barge", "w": 1},
+          "say": {
+            "w": [
+              "Vrouw",
+              "White linen hemd, plain brown wool jak over a long rok, apron, stockings and wooden klompen; hair under a white linen kornet or hul; little jewellery.",
+              "B",
+              [
+                "https://wassenbergh.weebly.com/uploads/8/8/9/8/8898325/boeren_burgers_en_buitenlui.pdf",
+                "https://reenactor.hu/en/english/explore/historical-costume-guides-by-period/17th-century-clothing-in-the-low-countries"
+              ]
+            ],
+            "m": [
+              "Werkman",
+              "Linen hemd, plain hemdrok beneath a blue wool kiel or rok, knee breeches, stockings and wooden klompen; plain cap or old hat, cropped hair, clean-shaven.",
+              "B",
+              ["https://wassenbergh.weebly.com/uploads/8/8/9/8/8898325/boeren_burgers_en_buitenlui.pdf"]
+            ],
+            "h": [
+              "Burgerhuis",
+              "Narrow, deep brick house, three storeys, steep red-tiled roof behind a neck or bell gable, tall regular windows, raised street door and pale stone trim.",
+              "B",
+              ["https://whc.unesco.org/document/152438", "https://whc.unesco.org/en/urban-heritage-atlas/Amsterdam"]
+            ],
+            "s": [
+              "Koffiehuis",
+              "Narrow red-brown brick frontage, three storeys, a stepped or curved gable, tall regular windows, a raised street door, painted shutters, a hanging sign and a candle lantern by the entrance.",
+              "B",
+              ["https://www.amsterdam.nl/stadsarchief/canon/venster/22", "https://whc.unesco.org/document/152438"]
+            ],
+            "l": [
+              "Paardenkar",
+              "Horse-drawn two-wheeled wooden cart with sacks or bales.",
+              "B",
+              [
+                "https://www.vopak.com/system/files/400_years_of_storage.pdf",
+                "https://aronson.com/the-importance-of-waterways"
+              ]
+            ],
+            "b": [
+              "Vrachtschip",
+              "Low wooden sailing freight barge on canals and rivers.",
+              "B",
+              [
+                "https://www.vopak.com/system/files/400_years_of_storage.pdf",
+                "https://aronson.com/the-importance-of-waterways"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

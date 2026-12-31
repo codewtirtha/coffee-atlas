@@ -1,0 +1,435 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "gown", "c": "#dbb79c", "n": "L", "h": "veil", "e": "#efe4c9", "r": "braid", "f": "boot"},
+      "m": {
+        "g": "gown",
+        "c": "#ebe0c5",
+        "n": "L",
+        "l": "baggy",
+        "d": "#bccbca",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "court", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {"n": 2, "p": "court", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "arch", "x": ["lamp"], "z": "s", "sh": 1},
+      "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "b": {"k": "sloop"},
+      "say": {
+        "w": [
+          "Thob",
+          "Ankle-length loose cotton gown over a long qamīṣ and knee-length sirwāl; dark-blue wool bukhnuq scarf bound by an ‘isāba, hair braided beneath it, outdoor izār and face veil, simple khuff boots, little or no jewellery.",
+          "B",
+          [48, 49]
+        ],
+        "m": [
+          "Sirwāl",
+          "Loose knee-length work trousers beneath a long linen qamīṣ and plain short thob; a close linen araqqa cap wrapped in a simple white turban, leather sandals, hair covered and a short beard.",
+          "C",
+          [50, 51]
+        ],
+        "h": [
+          "Bayt",
+          "A modest, compact courtyard house of pale local limestone, thick walls, flat earth-plastered roof, plain wooden door and few small rectangular street windows; rooms open inward around a small open court.",
+          "B",
+          [46, 47]
+        ],
+        "s": [
+          "Khan",
+          "Two-storey pale-stone caravan inn, with a tall pointed-arch entry, shop doors opening from the lane, small upper windows on an inner court, a flat vaulted roofline, heavy wooden door and an oil lamp.",
+          "B",
+          [44, 45]
+        ],
+        "l": ["Camel", "A tawny one-humped pack camel with a padded pack saddle and paired cloth bales.", "B", [52, 53]],
+        "b": ["", "Venetian merchant galley under sail, with oars for harbor maneuvering.", "B", [52, 53]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#bccbca", "l": "skirt", "d": "#8a6a4a", "n": "M", "r": "bun"},
+      "m": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "fez",
+        "e": "#a5382b",
+        "r": "crop",
+        "b": 1,
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {"n": 5, "p": "block", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "a": "#a5382b",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#46403c"},
+      "b": {"k": "steamer"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "A plain European-cut cotton fustan, long-sleeved and calf-length, with a high neckline and modest print; hair pinned back, head uncovered, low leather shoes and little jewellery.",
+          "B",
+          [58, 59]
+        ],
+        "m": [
+          "Complet-veston",
+          "A plain dark jacket and trousers over a light shirt, with a red tarbush; short hair, clean-shaven or a small moustache, and dark leather lace-up shoes.",
+          "B",
+          [38, 60]
+        ],
+        "h": [
+          "Bayt Beiruti",
+          "A four-to-five-storey apartment block of reinforced concrete, pale painted walls, rectangular windows and balconies; red roof tiles are giving way to flat rooflines, with each flat arranged around a central hall.",
+          "B",
+          [56, 57]
+        ],
+        "s": [
+          "Maqha",
+          "Modest ground-floor coffee room, with a broad glazed shopfront, plain timber door, pale painted walls, a narrow striped awning and a small metal lamp over the entrance.",
+          "B",
+          [54, 55]
+        ],
+        "l": [
+          "Train",
+          "A narrow-gauge Beirut–Damascus steam locomotive with coupled goods wagons, dark-painted engine.",
+          "B",
+          [61, 62]
+        ],
+        "b": ["", "A merchant steamship at Beirut’s Mediterranean port.", "B", [61, 62]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "tee",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "l": {"k": "artic", "c": "#46403c"},
+      "b": {"k": "box"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Everyday clothes",
+          "Uncovered head, hair tied back, cotton blouse or tee, blue jeans, white low sneakers, small earrings.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Everyday clothes",
+          "Uncovered head, short hair, plain polo or fitted T-shirt, jeans or chinos, light jacket, low trainers or leather shoes; short beard or clean-shaven.",
+          "B",
+          [66, 67]
+        ],
+        "h": [
+          "Shaqqa",
+          "Family apartment in a multi-unit concrete block, pale grey walls, rectangular windows and projecting balconies, flat roof; a medium-rise urban building.",
+          "B",
+          [63, 64]
+        ],
+        "l": [
+          "Truck",
+          "Road-haulage lorry with cab, trailer and dark wheels, carrying palletized or covered goods.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["", "Container ship.", "B", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "cup", "r": "sufi"}, {"g": "serve", "w": 0}],
+      "th": ["crate", "cups"],
+      "sky": "dusk",
+      "snd": ["water", "ship"],
+      "o": "YE",
+      "at": [12.785, 45.019],
+      "say": {"x": [0, "Yemen c.1450; Levant c.1530.", [30, 31]]}
+    },
+    "1": {
+      "out": "market",
+      "b": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "flat", "o": "tiny", "x": ["awn"], "z": "s", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot", "w": 0, "r": "keeper"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#7c5a44",
+        "n": "L",
+        "l": "baggy",
+        "d": "#b7c6b0",
+        "h": "turban",
+        "e": "#8a5a38",
+        "f": "sandal",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["tray", "chairs", "fire", "pot"],
+      "sky": "day",
+      "snd": ["voices", "cups", "fire"],
+      "nm": "Dervish Pasha coffeehouse, Damascus",
+      "o": "SY",
+      "at": [33.511, 36.306],
+      "say": {
+        "p": [
+          "Dervish Pasha coffeehouse, Damascus",
+          "By the Umayyad Mosque and market, a one-storey stone-and-brick shop with plain street door, timber awning and small service opening; inside, built stone benches with cushions face a brazier-counter, low tables, oil lamp and packed-earth floor.",
+          "C",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "A keeper and server work among male guests seated in a small group; wear layered loose cotton robes opening at front over wide trousers, cloth sashes, wrapped turbans and leather slippers; the server holds a tray, customers hold small cups.",
+          "C",
+          [32, 34]
+        ],
+        "x": [1, "Damascus, 1572, not Beirut.", [32, 35]]
+      }
+    },
+    "2": {
+      "in": "works",
+      "b": {"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "s", "sh": 1},
+      "who": [{"g": "pour", "h": "scoop", "w": 0}, {"g": "crank", "w": 0}, {"g": "point", "h": "pot", "w": 0, "r": "roaster"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "fez",
+        "e": "#a5382b",
+        "x": [["jacket", "#b0392f"]]
+      },
+      "sex": "m",
+      "th": ["roaster", "bottle", "grinder2", "sack", "packets"],
+      "sky": "day",
+      "snd": ["fire", "grinder", "beans", "wheels"],
+      "nm": "Chabaro–Saab–Davoud coffee-and-spice shop, Beirut",
+      "say": {
+        "p": [
+          "Chabaro–Saab–Davoud coffee-and-spice shop, Beirut",
+          "A narrow, single-storey pale-sandstone shopfront, flat-roofed, with a broad timber door and small high window; adjoining shops crowd both sides, and the lane is uneven earth.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "Three Lebanese male founders",
+          "One tends the roasting drum, one grinds, one weighs and sells coffee and spices. Each wears a pale cotton shirt, dark trousers and jacket, red tarbush, short hair and leather shoes; one carries a sack, one a scoop, one a balance.",
+          "B",
+          [36, 38]
+        ],
+        "t": [
+          "Chabaro–Saab–Davoud roaster",
+          "A waist-high batch roaster with an iron cylindrical drum above a firebox; a hand crank turns the drum and roasted beans fall to a cooling tray. Coffee and spices go by weight into small folded brown-paper packets.",
+          "C",
+          [39, 40]
+        ]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 3, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+      "who": [{"g": "lift", "h": "scoop", "w": 0}, {"g": "crank", "w": 0}, {"g": "point", "h": "scroll", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "fez",
+        "e": "#a5382b",
+        "x": [["jacket", "#433f49"], ["bag", "#8a5a38"]]
+      },
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["handmill", "chairs", "cezve", "sack", "tray", "packets"],
+      "sky": "day",
+      "snd": ["beans", "machine", "grinder", "paper"],
+      "nm": "Café Younes, Bab Idriss, Beirut",
+      "sg": "Café Younes",
+      "at": [33.899, 35.501],
+      "say": {
+        "p": [
+          "Café Younes, Bab Idriss, Beirut",
+          "A three-storey pale-stone commercial block with a flat roof, broad street-level shop opening and upper windows; adjoining storefronts stand tight on both sides, with dusty paving.",
+          "B",
+          [41, 37]
+        ],
+        "w": [
+          "",
+          "One proprietor, Amin Younes Sr., turns a Danish grinder and sells weighed coffee at the counter. He wears a light cotton shirt, dark suit and trousers, red tarbush, short hair and leather shoes.",
+          "B",
+          [42, 38]
+        ],
+        "t": [
+          "Danish coffee mills",
+          "Two squat bench grinders with bean hoppers and hand-cranks; a folded paper bag holds ground coffee beside a plain table and newspaper.",
+          "B",
+          [42, 0]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1450, 1500, "flag-of-the-mamluk-sultanate-alexandria", "Mamluk Sultanate (sultan’s banner)", 1],
+    [
+      1920,
+      1943,
+      "flag-of-lebanon-during-french-mandate-1920-1943",
+      "Flag of Greater Lebanon under the French Mandate",
+      0
+    ],
+    [1922, 1935, "flag-of-france", "French Republic (mandatory power)", 0],
+    [2000, 9999, "flag-of-lebanon", "Flag of Lebanon", 0]
+  ],
+  "far": {
+    "YE": {
+      "n": "Yemen",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 15.328,
+      "g": "yes",
+      "f": [
+        [1538, 1635, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+        [1918, 1923, "flag-of-yemen-1918", "Kingdom of Yemen", 0],
+        [2000, 9999, "flag-of-yemen", "Republic of Yemen national flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "sarong",
+            "d": "#2f4568",
+            "n": "L",
+            "h": "turban",
+            "e": "#efe4c9",
+            "r": "long",
+            "b": 2,
+            "f": "sandal",
+            "x": [["frock", "#dccbaa"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#a9a8a2", "r": "flat", "o": "shutter", "z": "m"},
+          "l": {"k": "camel", "c": "#80593c", "l": "sack"},
+          "b": {"k": "schooner"},
+          "say": {
+            "m": [
+              "Fūṭa",
+              "Dark-blue wrapped loincloth, thick sheepskin coat with wool inward, cloth turban, long hair, shaved upper lip and small pointed chin beard; leather sandals.",
+              "B",
+              ["https://www.gutenberg.org/cache/epub/76757/pg76757-images.html"]
+            ],
+            "h": [
+              "Bayt",
+              "Tall, several-storey mountain house of local stone, flat roof, wooden-shuttered windows in deep openings, grey stone with pale lime trim.",
+              "C",
+              ["https://books.openedition.org/iremam/2341"]
+            ],
+            "l": [
+              "Camel",
+              "Brown dromedary with pack saddle and paired coffee sacks.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ],
+            "b": [
+              "Jalba",
+              "Small wooden sailing vessel.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ]
+          }
+        }
+      }
+    },
+    "SY": {
+      "n": "Syria",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 35.007,
+      "g": "no",
+      "f": [
+        [1530, 1595, "flag-of-the-ottoman-empire", "Ottoman Empire", 0],
+        [1930, 1958, "flag-of-syria-19301958-19611963", "Syrian Independence Flag", 0],
+        [2000, 2024, "flag-of-the-united-arab-republic-19581971-flag-of-syria-19802024", "Flag of Syria (1980–2024)", 0],
+        [2024, 9999, "flag-of-syria-2025", "Flag of Syria", 0]
+      ],
+      "ages": {
+        "0": {
+          "h": {"n": 1, "p": "row", "w": "mudbrick", "c": "#bf9160", "r": "flat", "o": "lattice", "x": ["yard"], "z": "m"},
+          "s": {
+            "n": 2,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "flat",
+            "o": "arch",
+            "x": ["arc", "chi"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+          "b": {"k": "schooner"},
+          "say": {
+            "h": [
+              "Bayt Dimashqi",
+              "Attached courtyard house, mudbrick with timber framing and occasional stone; nearly blank street wall with one doorway, upper lattice-screened windows, rooms facing inward to the court.",
+              "B",
+              [
+                "https://www.sbt-durabi.org/articles/xml/KYNO",
+                "https://resources.metmuseum.org/resources/metpublications/pdf/Room_of_Splendor_Generosity_from_Ottoman_Damascus_The_Metropolitan_Museum_Journal_v_32_1997.pdf"
+              ]
+            ],
+            "s": [
+              "Qahwa",
+              "Two storeys; ground-floor iwans with stone maṣṭaba benches, hearths and a water basin, an upper floor above; arches and an arcade shade the seating front.",
+              "B",
+              [
+                "https://dspace.library.uvic.ca/server/api/core/bitstreams/bd6a43fe-b8d6-40dd-a7e3-dabf662ba096/content",
+                "https://www.tandfonline.com/doi/full/10.1080/23311983.2026.2660061"
+              ]
+            ],
+            "l": [
+              "Camel",
+              "Pack dromedary carrying bundled bales on a simple saddle.",
+              "C",
+              [
+                "https://iris.unive.it/retrieve/e4239ddd-bca3-7180-e053-3705fe0a3322/Alla%20Mecca%20e%20oltre%20nnOr-2385-3042-2020-56-002.pdf",
+                "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/onehumped-history-the-camel-as-historical-actor-in-the-late-ottoman-empire/40D45247ED2A3E39B606AAD137DD6554"
+              ]
+            ],
+            "b": [
+              "",
+              "Coastal sailing vessel.",
+              "C",
+              [
+                "https://iris.unive.it/retrieve/e4239ddd-bca3-7180-e053-3705fe0a3322/Alla%20Mecca%20e%20oltre%20nnOr-2385-3042-2020-56-002.pdf",
+                "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/onehumped-history-the-camel-as-historical-actor-in-the-late-ottoman-empire/40D45247ED2A3E39B606AAD137DD6554"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

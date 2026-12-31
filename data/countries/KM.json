@@ -1,0 +1,777 @@
+{
+  "iso": "KM",
+  "name": "Comoros",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Coffee is a minor but familiar Comorian crop, planted on volcanic highland slopes in banana and coconut shade since French-era plantations (1912). Many farms were abandoned after 1975 independence, so most coffee is now drunk locally as a strong, sweet, spice-laden brew. The daily cup carries Swahili and Arab influence from the Indian Ocean spice trade, offered to guests as hospitality.",
+  "cultureSrc": "https://www.omwani.com/post/comoros-coffee-production-guide",
+  "growing": "Comoros produces about 142 tonnes of green coffee in 2024 (FAOSTAT, estimated), grown on roughly 999 ha mainly on the volcanic islands of Grande Comore, Anjouan and Mohéli; ICO earlier cited ~1,700 bags (~660 ha) in 2003/04.",
+  "growingSrc": "https://beanesis.com/origins/comoros/",
+  "capital": "Moroni",
+  "lang": "fr-FR",
+  "top": 2243,
+  "beans": [
+    {
+      "n": "Coffea humblotiana",
+      "sp": "Coffea humblotiana",
+      "where": "Grande Comore (Njazidja) humid forests, 600-1000 m",
+      "note": "Wild, endemic, caffeine-free species; endangered, <110 wild trees; good colour and earthy Moka-like flavour",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide",
+      "shape": "wild"
+    },
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Coffea canephora",
+      "where": "Comoros islands (smallholder farms)",
+      "note": "Primary cultivated varietal on farms; sturdier, higher yield, needs more water",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Anjouan",
+      "note": "Historical planting: 4,000 plants at the 1903 Bambao estate, Anjouan; unaffected by leaf rust",
+      "src": "https://beanesis.com/origins/comoros/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Anjouan",
+      "note": "Historical planting: 2,000 plants at the 1903 Bambao estate, Anjouan",
+      "src": "https://beanesis.com/origins/comoros/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Anjouan, Grande Comore and broader Comoros",
+      "note": "Documented in traditional agroforestry and named as the primary crop at Tsembehou.",
+      "src": "https://www.javawithoutborders.com/coffee-in-comoros/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Comoros islands",
+      "note": "Listed among the most common Comoros Arabica varieties.",
+      "src": "https://dashboards.applicaa.com/comoros-islands-coffee.html",
+      "shape": "typica"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Coffea arabica",
+      "where": "Comoros islands",
+      "note": "Listed among the most common Comoros Arabica varieties.",
+      "src": "https://dashboards.applicaa.com/comoros-islands-coffee.html",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:adda-doueni-anjouan-comoros",
+      "n": "Adda-Douéni, Anjouan",
+      "x": 3.773,
+      "y": -2.599,
+      "area": "Adda-Douéni and surrounding south-central Anjouan highlands",
+      "alt": "Over 600 m",
+      "lo": 600,
+      "near": "Adda-Douéni",
+      "lat": -12.2925,
+      "lon": 44.49722,
+      "visit": "Reach it by steep winding roads and explore the cool, foggy highland farm area.",
+      "src": "https://plizio.com/en/comoros/km-a/adda-doueni/"
+    },
+    {
+      "id": "region:anjouan-moheli-agroforests-comoros",
+      "n": "Anjouan-Mohéli agroforests",
+      "x": 3.34,
+      "y": -1.631,
+      "area": "Anjouan and Mohéli, including Ouani and Fomboni trading areas",
+      "harvest": "May-October in the cooler dry season.",
+      "months": [5, 6, 7, 8, 9, 10],
+      "proc": "Scattered smallholder production without centralized washing stations.",
+      "vars": "Arabica and other species occur within mixed farming.",
+      "near": "Ouani",
+      "lat": -12.13554,
+      "lon": 44.42493,
+      "visit": "See coffee in mixed farms near interior towns and taste locally available coffee in Mutsamudu or Fomboni.",
+      "src": "https://www.javawithoutborders.com/coffee-in-comoros/"
+    },
+    {
+      "id": "region:barakani-ouani-anjouan-comoros",
+      "n": "Barakani-Ouani, Anjouan",
+      "x": 3.372,
+      "y": -1.65,
+      "area": "Barakani, Ouani and Patsy region on Anjouan",
+      "near": "Barakani",
+      "lat": -12.13861,
+      "lon": 44.43026,
+      "visit": "A coffee collection and commercialisation project focused on this area; no visitor route is specified.",
+      "src": "https://docslib.org/doc/743544/projet-de-collecte-et-de-commercialisation-de-cafe-cas-de-barakani-region-de-ouani-anjouan-comores-%C2%BB"
+    },
+    {
+      "id": "region:jimilime-highlands-anjouan-comoros",
+      "n": "Jimilimé Highlands, Anjouan",
+      "x": 3.186,
+      "y": -1.823,
+      "area": "Jimilimé central plateau, Anjouan",
+      "alt": "Average 800-1,000 m",
+      "lo": 800,
+      "hi": 1000,
+      "vars": "Coffee is part of the broader highland crop landscape, alongside cloves, ylang-ylang and vanilla.",
+      "near": "Anjouan (Moutsamoudou)",
+      "lat": -12.16672,
+      "lon": 44.39944,
+      "visit": "Hire a local guide for a full-day walk from lower villages or Mutsamudu.",
+      "src": "https://plizio.com/en/comoros/km-a/jimilime-highlands/"
+    },
+    {
+      "id": "region:la-grille-highlands-grande-comore-comoros",
+      "n": "La Grille highlands, Grande Comore",
+      "x": -3.714,
+      "y": 1.039,
+      "area": "La Grille volcanic range, northern Grande Comore",
+      "alt": "Summit about 1,087 m; coffee on lower and middle slopes",
+      "lo": 1087,
+      "hi": 1087,
+      "vars": "Coffee is listed among crops on the fertile volcanic slopes.",
+      "near": "Grande Comore (Moroni)",
+      "lat": -11.70216,
+      "lon": 43.25506,
+      "visit": "Hike the easier La Grille trails for volcanic views and agricultural slopes.",
+      "src": "https://plizio.com/en/comoros/km-g/la-grille-mountain-range/"
+    },
+    {
+      "id": "region:moroni-bambao-grande-comore-comoros",
+      "n": "Moroni-Bambao, Grande Comore",
+      "x": -3.714,
+      "y": 1.039,
+      "area": "Moroni and Bambao communes on Grande Comore",
+      "harvest": "Bearing cycle of about 210-270 days once established.",
+      "vars": "Arabica",
+      "near": "Moroni",
+      "lat": -11.70216,
+      "lon": 43.25506,
+      "visit": "Coffee is encountered through local hospitality in Moroni; no dedicated farm-tour circuit is described.",
+      "src": "https://divisi.africa/when-to-plant/coffee-arabica/comores/grande-comore-ngazidja/moroni-bambao/"
+    },
+    {
+      "id": "region:mremani-highlands-anjouan-comoros",
+      "n": "Mrémani highlands, Anjouan",
+      "x": 3.782,
+      "y": -2.697,
+      "area": "Mrémani plateau and surrounding southern Anjouan valleys",
+      "near": "Mrémani",
+      "lat": -12.30833,
+      "lon": 44.49861,
+      "visit": "Visit the weekly agricultural market where farmers sell coffee, then walk highland farm paths.",
+      "src": "https://plizio.com/en/comoros/km-a/mremani/"
+    },
+    {
+      "id": "region:salimani-nioumbadjou-grande-comore-comoros",
+      "n": "Salimani-Nioumbadjou, Grande Comore",
+      "x": -3.633,
+      "y": 0.365,
+      "area": "Nioumbadjou, Salimani, Boboni and Moroni on Grande Comore",
+      "alt": "Salimani estate around 250 m; company health post at 1,800 m",
+      "lo": 250,
+      "hi": 1800,
+      "proc": "Historic drying buildings for coffee at Salimani.",
+      "near": "Salimani",
+      "lat": -11.8115,
+      "lon": 43.26823,
+      "visit": "Historic estate landscape around Nioumbadjou and Salimani; access is not described as a formal tourist attraction.",
+      "src": "https://entreprises-coloniales.fr/madagascar-et-djibouti/S.A._Grande-Comore.pdf"
+    },
+    {
+      "id": "region:tsembehou-valley-anjouan-comoros",
+      "n": "Tsembehou Valley, Anjouan",
+      "x": 3.89,
+      "y": -2.05,
+      "area": "Tsembehou, Dindri, Dzidri-I; Bambao about 4 km away",
+      "alt": "500-800 m",
+      "lo": 500,
+      "hi": 800,
+      "harvest": "June-September",
+      "months": [6, 7, 8, 9],
+      "proc": "Shade-grown, hand-picked, sun-dried and traditionally hulled in wooden mortars.",
+      "vars": "Arabica is named as the primary crop.",
+      "cup": "Described as a unique regional flavour; local roasted coffee is offered in villages.",
+      "near": "Bambao",
+      "lat": -12.20325,
+      "lon": 44.51638,
+      "visit": "Use a local guide; view terraces from the Tsembehou highland road or Mount Ntringui.",
+      "src": "https://plizio.com/en/comoros/km-a/coffee-plantations-of-tsembehou/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:km-63782192",
+      "n": "Anjouan boiled spiced coffee",
+      "ing": "Robusta coffee, water, sugar, ginger, cloves, cinnamon, sometimes lemongrass",
+      "how": "Boiled in small pots with the spices dropped in during brewing; served sweet in tiny glasses, refilled constantly.",
+      "src": "https://fiestaforks.com/comoros/"
+    },
+    {
+      "id": "recipe:km-551ff6c5",
+      "n": "Café au lait / cappuccino",
+      "ing": "Espresso, steamed milk, thin foam (modern Moroni cafés)",
+      "how": "Standard milked espresso drink, French-influenced hospitality menu.",
+      "src": "https://www.javawithoutborders.com/coffee-in-comoros/"
+    },
+    {
+      "id": "recipe:km-afbb0835",
+      "n": "Café Épicé (Comorian Spiced Coffee)",
+      "ing": "4 tbsp ground coffee, 4 cups water, 1 cinnamon stick, 4 cardamom pods, 3 whole cloves, 3 tbsp sugar, optional split vanilla pod",
+      "how": "Boil water with cracked cardamom, cinnamon and cloves; stir in coffee and simmer 5 min; sweeten, let settle, strain into small cups and serve hot.",
+      "src": "https://spintheglobeofficial.com/recipe/comorian-cafe-epice"
+    },
+    {
+      "id": "recipe:km-5b5ee94a",
+      "n": "Dzadza (milky spiced coffee)",
+      "ing": "Coffee, milk, cardamom, cloves, sugar",
+      "how": "Prepare milky coffee perfumed with cardamom and cloves, served sweet in tiny glasses, traditionally at dawn.",
+      "src": "https://kaufmann.wtf/countries/comoros-wine.html"
+    },
+    {
+      "id": "recipe:km-7af0e646",
+      "n": "Kafe Mwadjuma",
+      "ing": "Coffee, water, sugar; cardamom and cloves",
+      "how": "Brewed in small pots, served in small cups with sugar or honey during social gatherings.",
+      "src": "https://foodnerdy.com/blog/are-there-any-unique-beverages-or-drinks-in-comorian-cuisine/"
+    },
+    {
+      "id": "recipe:km-91aa09ab",
+      "n": "Kahawa ya karafuu (clove coffee)",
+      "ing": "500 ml water, 3 tbsp finely ground coffee, 3 cloves, 2 green cardamom pods, 3 tbsp caster sugar",
+      "how": "Crush spices in a mortar; boil water with spices and sugar; add coffee, simmer 3 min; rest 1 min so grounds settle; pour into small cups.",
+      "src": "https://ecomely.io/en/recettes/kahawa-ya-karafuu"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Small cups / tiny glasses",
+      "use": "Serving vessel for strong, sweet coffee sipped in small sips",
+      "src": "https://kaufmann.wtf/countries/comoros-wine.html",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    },
+    {
+      "n": "Strainer",
+      "use": "Filters settled grounds when pouring brewed spiced coffee into cups",
+      "src": "https://spintheglobeofficial.com/recipe/comorian-cafe-epice",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Small saucepan/pot",
+      "use": "Boils water with spices, then simmered with coffee for 3 minutes in Swahili-style brewing",
+      "src": "https://ecomely.io/en/recettes/kahawa-ya-karafuu",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "saucepan"
+    },
+    {
+      "n": "Mortar",
+      "use": "Crushing cardamom pods and cloves before brewing",
+      "src": "https://ecomely.io/en/recettes/kahawa-ya-karafuu",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "hawan"
+    },
+    {
+      "n": "Small cups/tin glasses",
+      "use": "Serving vessels for strong coffee boiled in small pots, often refilled during visits",
+      "src": "https://fiestaforks.com/comoros/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    },
+    {
+      "n": "Decanter (kuzi)",
+      "use": "Comorian carafe for pouring and refilling drinks at the table",
+      "src": "http://www.wordsrus.info/swb/aliment.htm",
+      "std": "Server or carafe",
+      "m": "server"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:km-cafe_de_la_medina-moroni",
+      "n": "Café de la Medina",
+      "city": "Moroni",
+      "kind": "Traditional open-air café",
+      "t": "heritage",
+      "why": "Rustic medina café embodying everyday Comorian morning hospitality",
+      "order": "Sweet tea, coffee, banana bread",
+      "addr": "Badjanani, in front of the mosque, inside the medina",
+      "x": -3.735,
+      "y": 1.026,
+      "lat": -11.70428,
+      "lon": 43.25163,
+      "prec": "venue",
+      "hours": "Breakfast time only",
+      "reach": "In front of the mosque, inside the old medina",
+      "bus": "Taxis partagés à Mvouni et autres lieux (420 m)",
+      "said": "A small, welcoming open-air café where locals enjoy talking to tourists.",
+      "saidSrc": "https://en.wikivoyage.org/wiki/Moroni_(Comoros)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-11.704277%2C43.251627",
+      "src": "https://en.wikivoyage.org/wiki/Moroni_(Comoros)"
+    },
+    {
+      "id": "venue:km-mocafe-moroni",
+      "n": "MoCafe",
+      "city": "Moroni",
+      "kind": "Modern café / bakery",
+      "t": "cafe",
+      "why": "Likely the most modern café on Grande Comore, pairing espresso with a fresh bakery",
+      "order": "Espresso, croissant, fresh juice",
+      "addr": "Matelec Oasis",
+      "x": -3.711,
+      "y": 1.122,
+      "lat": -11.68859,
+      "lon": 43.25561,
+      "prec": "venue",
+      "hours": "Mon-Sat 07:00-23:00, Sun 07:00-12:00",
+      "reach": "Up the street from the Alliance Française, or down the street from the end of Volovolo",
+      "bus": "Taxis partagés à Hahaya, Aéroport (350 m)",
+      "said": "A stylish little café with excellent Comorian and French baked goods, coffee and fresh juice.",
+      "saidSrc": "https://en.wikivoyage.org/wiki/Moroni_(Comoros)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-11.688593%2C43.255613",
+      "src": "https://en.wikivoyage.org/wiki/Moroni_(Comoros)"
+    },
+    {
+      "id": "venue:km-alimentation_generale_kafe_pause_cafe-itsandra_grande_como",
+      "n": "Alimentation Générale Kafe (Pause Café)",
+      "city": "Itsandra (Grande Comore)",
+      "kind": "Village café / general store",
+      "t": "cafe",
+      "why": "A non-capital village café showing everyday rural Comorian coffee hospitality",
+      "order": "Coffee (≈500 KMF)",
+      "x": -3.646,
+      "y": 1.211,
+      "lat": -11.67418,
+      "lon": 43.26631,
+      "prec": "city",
+      "reach": "Backpackable from Moroni to Itsandra",
+      "said": "A friendly village spot where the owner insisted on a free coffee, later repaid in local francs.",
+      "saidSrc": "https://dontstopliving.net/thirsty-thursdays-9-bars-and-cafes-i-visited-in-comoros/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Alimentation%20G%C3%A9n%C3%A9rale%20Kafe%20%28Pause%20Caf%C3%A9%29%2C%20Itsandra%20%28Grande%20Comore%29%2C%20Comoros",
+      "src": "https://dontstopliving.net/thirsty-thursdays-9-bars-and-cafes-i-visited-in-comoros/"
+    },
+    {
+      "id": "venue:km-cafe_ylang_ylang-moroni",
+      "n": "Café Ylang-Ylang",
+      "city": "Moroni",
+      "kind": "Corniche café / patisserie",
+      "t": "cafe",
+      "why": "Named for the fragrance flower, serving Comorian coffee with French patisserie over the ocean",
+      "order": "Comorian coffee, vanilla tart",
+      "addr": "Boulevard Corniche",
+      "x": -3.733,
+      "y": 1.027,
+      "lat": -11.70403,
+      "lon": 43.25191,
+      "prec": "city",
+      "said": "A corniche café where Indian Ocean views and ylang-ylang fragrance define the morning.",
+      "saidSrc": "https://restaurantsforkings.com/city/moroni/cafe-ylang-ylang",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Ylang-Ylang%2C%20Boulevard%20Corniche%2C%20Comoros",
+      "src": "https://restaurantsforkings.com/city/moroni/cafe-ylang-ylang"
+    },
+    {
+      "id": "venue:km-le_cafe_de_l_alliance-moroni",
+      "n": "Le Café de L'Alliance",
+      "city": "Moroni",
+      "kind": "Quirky café",
+      "t": "cafe",
+      "why": "Boutique café blending French and Comorian character at low prices",
+      "order": "Coffee, ginger tea, sausage roll",
+      "x": -3.733,
+      "y": 1.027,
+      "lat": -11.70403,
+      "lon": 43.25191,
+      "prec": "city",
+      "said": "A quirky, relaxed wee café where France and Comoros meet, very cheap with murals.",
+      "saidSrc": "https://dontstopliving.net/thirsty-thursdays-9-bars-and-cafes-i-visited-in-comoros/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Caf%C3%A9%20de%20L%27Alliance%2C%20Moroni%2C%20Comoros",
+      "src": "https://dontstopliving.net/thirsty-thursdays-9-bars-and-cafes-i-visited-in-comoros/"
+    },
+    {
+      "id": "venue:km-cafe_dhow-moroni",
+      "n": "Café Dhow",
+      "city": "Moroni",
+      "kind": "Coastal restaurant-café",
+      "t": "cafe",
+      "why": "Coastal Cap 2000 setting with local art displays and specialty coffee blends",
+      "order": "Specialty coffee blends; vanilla lobster",
+      "addr": "Petite Coulée, Cap 2000",
+      "x": -3.672,
+      "y": 1.138,
+      "lat": -11.68603,
+      "lon": 43.26199,
+      "prec": "venue",
+      "said": "A unique blend of culinary delight and artistic ambiance with stunning coastal sunset views.",
+      "saidSrc": "https://evendo.com/locations/comoros/moroni/restaurant/cafe-dhow",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-11.686025%2C43.261993",
+      "src": "https://evendo.com/locations/comoros/moroni/restaurant/cafe-dhow"
+    },
+    {
+      "id": "venue:km-coffee_bloom-moroni",
+      "n": "Coffee Bloom",
+      "city": "Moroni",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Dedicated coffee shop touting beans from local Comorian growers",
+      "order": "Local coffee blends, daily specials",
+      "addr": "87C7+JMJ, Proche de l'ancienne radio Comores",
+      "x": -3.659,
+      "y": 1.185,
+      "lat": -11.67841,
+      "lon": 43.26414,
+      "prec": "venue",
+      "hours": "Every day 8 am–11 pm",
+      "said": "A cozy retreat serving high-quality coffee sourced from local growers in a warm, Wi-Fi'd space.",
+      "saidSrc": "https://evendo.com/locations/comoros/fomboni/shop/coffee-bloom",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-11.678413%2C43.264141",
+      "src": "https://evendo.com/locations/comoros/fomboni/shop/coffee-bloom"
+    },
+    {
+      "id": "venue:km-karthala_kafe-moroni",
+      "n": "Karthala Kafe",
+      "city": "Moroni",
+      "kind": "Café / brunch spot",
+      "t": "cafe",
+      "why": "Known for genuine Comorian coffee blends and an unpretentious community vibe",
+      "order": "Local Comorian coffee blends, pastries",
+      "x": -3.733,
+      "y": 1.027,
+      "lat": -11.70403,
+      "lon": 43.25191,
+      "prec": "city",
+      "reach": "At the edge of the city with views of the ocean",
+      "said": "A relaxed gem offering some of the best local coffee blends from the surrounding islands.",
+      "saidSrc": "https://etichotels.com/journal/the-12-most-famous-restaurants-in-moroni-comoros/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Karthala%20Kafe%2C%20Moroni%2C%20Comoros",
+      "src": "https://etichotels.com/journal/the-12-most-famous-restaurants-in-moroni-comoros/"
+    },
+    {
+      "id": "venue:km-maore_cafe-moroni",
+      "n": "Maore Café",
+      "city": "Moroni",
+      "kind": "Cultural café hub",
+      "t": "heritage",
+      "why": "A central, convivial café capturing everyday Comorian social life",
+      "order": "Breakfast to dinner Comorian dishes, coffee",
+      "x": -3.733,
+      "y": 1.027,
+      "lat": -11.70403,
+      "lon": 43.25191,
+      "prec": "city",
+      "reach": "Central Moroni location",
+      "said": "A vibrant cultural hub in central Moroni, synonymous with the city's day-to-day life.",
+      "saidSrc": "https://etichotels.com/journal/the-12-most-famous-restaurants-in-moroni-comoros/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Maore%20Caf%C3%A9%2C%20Moroni%2C%20Comoros",
+      "src": "https://etichotels.com/journal/the-12-most-famous-restaurants-in-moroni-comoros/"
+    },
+    {
+      "id": "venue:km-the_new_select-moroni",
+      "n": "The New Select",
+      "city": "Moroni",
+      "kind": "Breakfast café",
+      "t": "cafe",
+      "why": "A central terrace breakfast café for watching Moroni come alive",
+      "order": "Coffee, omelets, pancakes, fried bananas",
+      "addr": "Place des Banques",
+      "x": -3.733,
+      "y": 1.027,
+      "lat": -11.70403,
+      "lon": 43.25191,
+      "prec": "city",
+      "hours": "Opens early for breakfast",
+      "reach": "On Place des Banques, with a terrace",
+      "said": "A popular terrace spot to watch the city pass by over an early breakfast.",
+      "saidSrc": "https://en.wikivoyage.org/wiki/Moroni_(Comoros)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20New%20Select%2C%20Place%20des%20Banques%2C%20Comoros",
+      "src": "https://en.wikivoyage.org/wiki/Moroni_(Comoros)"
+    }
+  ],
+  "towns": [
+    ["Moroni", -3.714, 1.039, 74749],
+    ["Moutsamoudou", 3.186, -1.823, 26313],
+    ["Domoni", 3.968, -2.404, 12262],
+    ["Itsandra", -3.656, 1.198, 2684],
+    ["Anjouan", 3.186, -1.823, 0],
+    ["Grande Comore", -3.714, 1.039, 0],
+    ["Mohéli", -0.771, -2.518, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.11], ["2020", 0.08], ["2021", 0.12], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Accept offered coffee and dates",
+      "d": "Offered coffee and dates are the welcome ritual; refusing is disrespectful. Refilling small glasses marks the start of a visit.",
+      "src": "https://shunculture.com/category/comoros"
+    },
+    {
+      "n": "Ask what's cooking",
+      "d": "Printed menus are French; many small eateries have none, so ask what is cooking before ordering coffee.",
+      "src": "https://swap.menu/guides/comoros-food-guide"
+    },
+    {
+      "n": "Greet first",
+      "d": "Open with as-salamu alaykum; handshakes only same-sex, wait for women to initiate. Greet before ordering.",
+      "src": "https://shunculture.com/category/comoros"
+    },
+    {
+      "n": "Light tipping",
+      "d": "Tipping is not a strong custom; leave change or ~5–10% only at hotels/visitor restaurants in Moroni.",
+      "src": "https://swap.menu/guides/comoros-food-guide"
+    },
+    {
+      "n": "Ramadan discretion",
+      "d": "Most eateries close in daytime and public drinking before sunset is disrespectful, so coffee life shifts to evenings.",
+      "src": "https://swap.menu/guides/comoros-food-guide"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café au lait",
+      "d": "French for coffee with milk",
+      "use": "Order a milked coffee in French",
+      "src": "http://www.wordsrus.info/swb/aliment.htm"
+    },
+    {
+      "n": "Kafe",
+      "d": "Comorian (Shimaore/Ngazidja) word for coffee",
+      "use": "Order a standard cup in Comorian",
+      "src": "http://www.wordsrus.info/swb/aliment.htm"
+    },
+    {
+      "n": "Marahaba",
+      "d": "Comorian 'thank you'",
+      "use": "Close the exchange after being served",
+      "src": "https://swap.menu/guides/comoros-food-guide"
+    },
+    {
+      "n": "Qu'est-ce qu'il y a aujourd'hui ?",
+      "d": "French 'what is there today?'",
+      "use": "Best opener at an eatery with no menu",
+      "src": "https://swap.menu/guides/comoros-food-guide"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Dahari agricultural fair (foire agricole)",
+      "d": "Second edition held 27 May 2017 with ~80 Anjouan producers and 800+ visitors; coffee among local produce. Regular point-of-sale markets follow.",
+      "when": "May 2017",
+      "m": 5,
+      "city": "Mutsamudu, Anjouan",
+      "x": 3.186,
+      "y": -1.823,
+      "src": "https://www.habarizacomores.com/2017/06/foire-agricole-2017-un-rassemblement.html"
+    },
+    {
+      "n": "Foire nationale made in Comores (5th edition)",
+      "d": "Foire nationale made in Comores, agro-industry focus; local coffee producers can exhibit and sell.",
+      "when": "February 2023",
+      "m": 2,
+      "city": "Anjouan",
+      "x": 3.186,
+      "y": -1.823,
+      "src": "https://www.africa-press.net/comores/economie/levenement-se-tiendra-du-07-au-09-fevrier-prochain-a-anjouan"
+    },
+    {
+      "n": "Forum Germe fair",
+      "d": "3rd edition, 9–11 Dec 2021 at Mohéli's chamber of commerce; local entrepreneurs sold ground natural and aromatic coffee in bags.",
+      "when": "December 2021",
+      "m": 12,
+      "city": "Mohéli (Fomboni)",
+      "x": -0.765,
+      "y": -2.565,
+      "src": "https://www.lagazettedescomores.com/economie/une-foire-tr%C3%A8s-riche-en-diversit%C3%A9-des-produits-locaux-.html"
+    },
+    {
+      "n": "Grande Comore Coffee Tasting",
+      "d": "Small coffee growers' presentation; visitors taste different brews and learn traditional preparation. Book early, space is tight.",
+      "when": "June",
+      "m": 6,
+      "city": "Grande Comore (Mount Karthala slopes)",
+      "x": -3.714,
+      "y": 1.039,
+      "src": "https://thingstodoincomoros.com/events/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café, strong and sweet",
+      "p": "200–800 KMF",
+      "y": 2026,
+      "city": "Moroni (Place de France)",
+      "src": "https://www.voykit.com/moroni/eat/place-de-france-cafe"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "~790 KMF (≈$1.80)",
+      "y": 2026,
+      "city": "Moroni",
+      "src": "https://getcostidea.com/how-much-does-it-cost-to-live-in-the-comoros/"
+    },
+    {
+      "n": "Coffee at Alimentation Générale Café",
+      "p": "500 KMF (≈88 pence)",
+      "y": 2025,
+      "city": "Itsandra, Grande Comore",
+      "src": "https://dontstopliving.net/thirsty-thursdays-9-bars-and-cafes-i-visited-in-comoros/"
+    },
+    {
+      "n": "Cup of coffee",
+      "p": "~300 KMF (≈€0.60)",
+      "y": 2026,
+      "city": "Moroni",
+      "src": "https://www.atlas-guide.com/africa/comoros/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Badis Coffee",
+      "city": "Moroni, Grande Comore",
+      "d": "Comorian arabica–robusta 'café haute gamme' in biodegradable capsules; won GSW Women Moroni 2019",
+      "src": "https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/entreprenariat-/-badis-coffee,-un-projet-comp%C3%A9titif-%C3%A0-l%E2%80%99international-.html"
+    },
+    {
+      "n": "Chez Babali (Ifoundihé)",
+      "city": "Domoni, Anjouan",
+      "d": "Local coffee stop on Nyuma Msiru road for everyday Comorian coffee",
+      "src": "https://coffeeglobalclub.com/comoros/domoni/"
+    },
+    {
+      "n": "Coffee Bloom",
+      "city": "Moroni",
+      "d": "Café near the old Radio Comores serving blends sourced from local growers; try daily specials",
+      "src": "https://evendo.com/locations/comoros/fomboni/shop/coffee-bloom"
+    },
+    {
+      "n": "Kaffé Ndjema (Raya Oukacha)",
+      "city": "Mohéli (Mwali)",
+      "d": "Artisanal Mohéli coffee in 4 product ranges; listed in the national 'Narilé Sha Shikomori' local-products campaign",
+      "src": "https://apilecomores.org/narileshashikomori/"
+    },
+    {
+      "n": "Kaffé Ndjema shop (Djoièzi)",
+      "city": "Domoni, Anjouan",
+      "d": "Local coffee bar open 24h Mon–Sat; buy a cup of Mohéli-origin artisan coffee",
+      "src": "https://coffeeglobalclub.com/kaffe-ndjema/"
+    },
+    {
+      "n": "Raya Mohamed Elarif's coffee label",
+      "city": "Mohéli",
+      "d": "Ground natural and aromatic coffee in bags, shown at the 2021 Germe fair",
+      "src": "https://www.lagazettedescomores.com/economie/une-foire-tr%C3%A8s-riche-en-diversit%C3%A9-des-produits-locaux-.html"
+    },
+    {
+      "n": "Vanille Bionour",
+      "city": "Comoros (export via France)",
+      "d": "Soluble Comoros coffee mixed 60% with organic Comorian vanilla powder, 100 g / 40 cups, €7.50",
+      "web": "https://www.vanillebionour.com",
+      "src": "https://www.vanillebionour.com/p/cafe-vanille-bio-soluble2/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffea humblotiana discovered",
+      "y": "1885",
+      "s": 1885,
+      "d": "Coffea humblotiana, a wild caffeine-free coffee growing only on Grande Comore at 600–1000 m, discovered in 1885; now endangered with under 110 wild trees.",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide"
+    },
+    {
+      "n": "Société de la Grande-Comore operations",
+      "y": "1902",
+      "s": 1902,
+      "d": "A Grande Comore company centred at Nioumbadjou dried coffee at Salimani and ran coffee plantations on the island.",
+      "src": "https://entreprises-coloniales.fr/madagascar-et-djibouti/S.A._Grande-Comore.pdf"
+    },
+    {
+      "n": "Bambao estate coffee count",
+      "y": "1903",
+      "s": 1903,
+      "d": "Bambao estate on Anjouan counted 6,000 coffee plants: 4,000 liberica and 2,000 Bourbon arabica; leaf rust then hit Mayotte moka plantings.",
+      "src": "https://beanesis.com/origins/comoros/"
+    },
+    {
+      "n": "Bambao-Anjouan coffee estates inventoried",
+      "y": "1903",
+      "s": 1903,
+      "d": "Colonial report counted Anjouan estates: Bambao 6,000 plants, including 2,000 Bourbon; Pomoni and Patsy mainly liberica.",
+      "src": "https://www.entreprises-coloniales.fr/madagascar-et-djibouti/Comores-economie-1903.pdf"
+    },
+    {
+      "n": "French plantation era begins",
+      "y": "1912",
+      "s": 1912,
+      "d": "French businessmen established large plantations; coffee, cocoa and spices grown with forced labour.",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide"
+    },
+    {
+      "n": "French plantation expansion",
+      "y": "1912",
+      "s": 1912,
+      "d": "French businessmen established large island plantations, with coffee grown alongside cocoa and spices by forced labourers.",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide"
+    },
+    {
+      "n": "Production peak 180 t",
+      "y": "1966",
+      "s": 1966,
+      "d": "FAOSTAT record peak of 180 tonnes of green coffee, far above the ~140 t of recent years.",
+      "src": "https://husfarm.com/production/coffee/comoros/"
+    },
+    {
+      "n": "Independence and plantation abandonment",
+      "y": "1975",
+      "s": 1975,
+      "d": "Unilateral independence was declared; many established plantations were subsequently abandoned.",
+      "src": "https://bunaa.de/en/comoros/"
+    },
+    {
+      "n": "Post-independence plantation abandonment",
+      "y": "1975",
+      "s": 1975,
+      "d": "After independence, many established coffee plantations were abandoned; production halved that year (120 t to 60 t).",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide"
+    },
+    {
+      "n": "Coffee-cocoa revival pilot",
+      "y": "2018",
+      "s": 2018,
+      "d": "A 1,000-hectare pilot across three islands was proposed to revive coffee and cocoa and create a Comorian label.",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide"
+    },
+    {
+      "n": "Revival pilot project",
+      "y": "2018",
+      "s": 2018,
+      "d": "Vice Presidency launched a coffee/cocoa revival pilot with farmers and experts, targeting a 1,000-hectare programme and a national Comorian coffee label.",
+      "src": "https://www.omwani.com/post/comoros-coffee-production-guide"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:km-afbb0835"}
+}

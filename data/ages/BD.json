@@ -1,0 +1,509 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "sari", "c": "#e3cf9f", "u": "#d2b03a", "f": "bare"},
+      "m": {
+        "g": "bare",
+        "c": "#dbb79c",
+        "l": "sarong",
+        "d": "#eae0c8",
+        "n": "L",
+        "s": "n",
+        "h": "turban",
+        "e": "#ccd2b3",
+        "m": 1,
+        "r": "crop",
+        "b": 1,
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "l": "sack"},
+      "b": {"k": "sloop"},
+      "say": {
+        "w": [
+          "Sari",
+          "Plain cotton wrap to the ankles, tucked at the waist and drawn over shoulder and head; pale or white cloth, hair tied back, bare feet, a few brass bracelets, no elaborate jewellery.",
+          "B",
+          [51, 52]
+        ],
+        "m": [
+          "Dhotī",
+          "Light cotton waist-cloth wrapped and tucked, usually bare-chested; a simple turban or uncovered head, short hair, clean-shaven or lightly moustached face, bare feet.",
+          "B",
+          [53, 51]
+        ],
+        "h": [
+          "Bari",
+          "One-storey ghor on raised earth, bamboo-mat walls, curved thatch roof, small door and openings, ochre mud and straw-brown, modest rooms grouped around a courtyard.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Bazar dukan",
+          "One low storey; raised earthen floor, bamboo-mat walls, two rooms beneath a sloping grass-thatch roof, wide front doorway, small shuttered opening, tan mud and brown thatch, oil lamp at the entrance.",
+          "B",
+          [27, 49]
+        ],
+        "l": ["Bullock cart", "Rough wooden two-wheeled cart, yoked bullocks, rope-tied sacks.", "B", [54, 55]],
+        "b": ["Nouka", "Low wooden country boat, brown hull, moved by oars or sail.", "B", [54, 55]]
+      }
+    },
+    "1920": {
+      "w": {"g": "sari", "c": "#dbb79c", "u": "#8a3f78", "s": "s", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "sarong",
+        "d": "#b7c6b0",
+        "q": "check",
+        "n": "L",
+        "s": "s",
+        "b": 1,
+        "f": "sandal"
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Sari",
+          "Inexpensive handloom cotton, wrapped in pleats with the achol over her head; short-sleeved cotton blouse and petticoat, muted indigo or red; dark hair tied back, simple glass bangles, bare feet.",
+          "B",
+          [56, 57]
+        ],
+        "m": [
+          "Lungi",
+          "Ankle-length checked cotton cloth knotted at the waist, with a plain short-sleeved genji; bare head, short dark hair and a neat moustache, simple sandals, no jewellery.",
+          "B",
+          [57, 56]
+        ],
+        "l": ["Human porter", "Goods carried on the head in a tied bundle, no wheels.", "B", [58, 59]],
+        "b": ["Country boat", "Low, narrow, shallow-draught wooden hull for rivers and canals.", "B", [58, 59]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "kameez",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "r": "bun",
+        "f": "sandal",
+        "x": [["shawl", "#cbbfd0"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "sarong",
+        "d": "#efe4c9",
+        "q": "check",
+        "n": "L",
+        "s": "s",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["vest", "#8a7560"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Salwar-kameez",
+          "Long, loose Anarkali-style cotton kameez over gathered salwar, bright printed cloth, orna draped across the chest, hair in a tight bun, flat sandals, small earrings and bangles.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Lungi-genji",
+          "Ankle-length checked cotton lungi with a short-sleeved cotton vest; bareheaded, short hair, clean-shaven, and simple sandals.",
+          "B",
+          [56, 64]
+        ],
+        "h": [
+          "Kutcha bari",
+          "A small, single-storey house on a raised earth plinth, bamboo-panel walls with mud plaster, small openings, and a pitched corrugated-iron roof; earth-brown walls and dull silver-grey roofing.",
+          "B",
+          [60, 61]
+        ],
+        "l": ["Private two-axle lorry", "Six wheels, typical 6–7.5-ton load of grain or general cargo.", "B", [65, 66]],
+        "b": ["", "Inland cargo country boat.", "B", [65, 66]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "veil",
+        "e": "#d9912f",
+        "m": 1,
+        "f": "sandal",
+        "x": [["shawl", "#2f7d74"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "p": "check",
+        "l": "sarong",
+        "d": "#dbb79c",
+        "q": "check",
+        "n": "L",
+        "s": "s",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 8,
+        "p": "block",
+        "w": "concrete",
+        "c": "#efe6d2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#a5382b"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["espresso", "c", "#8d959a"],
+      "say": {
+        "w": [
+          "সালোয়ার-কামিজ",
+          "A light cotton, straight long kameez over loose salwar trousers; a printed orna rests over the shoulders and may cover the head; tied-back dark hair, simple sandals, small earrings.",
+          "B",
+          [70, 71]
+        ],
+        "m": [
+          "শার্ট-লুঙ্গি",
+          "A short-sleeved cotton shirt over a checked cotton lungi, with a gamcha over one shoulder; short dark hair, bare head, light beard, and simple sandals.",
+          "B",
+          [72, 73]
+        ],
+        "h": [
+          "পাহাড়ি বাড়ি",
+          "A small, one-storey timber-and-bamboo house raised on posts, with woven walls, a few openings, and a pitched corrugated-metal roof in natural brown and dull silver.",
+          "B",
+          [69, 50]
+        ],
+        "s": [
+          "NORTH END",
+          "A café occupies the ground floor of a multi-storey commercial tower; tall glazed frontage and glass entry face the avenue, with the café name above and warm electric lights inside.",
+          "B",
+          [67, 68]
+        ],
+        "l": [
+          "Tata medium lorry",
+          "A rigid cab, open cargo bed under a rain tarpaulin, six black wheels and a brightly painted cab.",
+          "B",
+          [74, 75]
+        ],
+        "b": ["", "Lighter barge for bulk goods on the rivers.", "B", [74, 75]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "pen"}, {"g": "lift", "r": "wife"}],
+      "pw": {"g": "dress", "c": "#e3cf9f", "n": "L", "h": "bonnet", "e": "#ebe0c5", "r": "bun"},
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "r": "long",
+        "x": [["frock", "#433f49"], ["vest", "#ece1c8"]]
+      },
+      "th": ["letter", "ink", "pot", "lamp"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "birds", "pen", "paper"],
+      "nm": "Sir William Jones’s residence, Chattogram",
+      "at": [22.338, 91.832],
+      "say": {
+        "p": [
+          "Sir William Jones’s residence, Chattogram",
+          "A typical one-storey Bengal bungalow on a low brick plinth, broad thatched sloping roof and shaded verandah, pale walls, central door and side windows; grassy hillock, groves to either side, valley and beach beyond.",
+          "B",
+          [26, 27]
+        ],
+        "w": [
+          "Two",
+          "Jones writes seated; his wife sketches nearby. He wears powdered hair tied back, white linen shirt, dark long coat, pale waistcoat, breeches, stockings and buckled shoes.",
+          "C",
+          [26, 28]
+        ],
+        "t": [
+          "Jones’s letter",
+          "Cut quill, dark ink in a small pot, wooden writing board and table, with an unlit candle in a simple holder. The paper is cream, ink black, wood brown; the sheet is forearm-long beside a seated writer.",
+          "C",
+          [26, 29]
+        ],
+        "x": [0, "1786; Chatigan (now Chattogram).", [26, 30]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "pen"}, {"g": "lift", "r": "wife"}],
+      "pw": {"g": "dress", "c": "#e3cf9f", "n": "L", "h": "bonnet", "e": "#ebe0c5", "r": "bun"},
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "r": "long",
+        "x": [["frock", "#433f49"], ["vest", "#ece1c8"]]
+      },
+      "th": ["letter", "ink", "pot", "lamp"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "birds", "pen", "paper"],
+      "nm": "Sir William Jones’s residence, Chattogram",
+      "at": [22.338, 91.832],
+      "say": {
+        "p": [
+          "Sir William Jones’s residence, Chattogram",
+          "A typical one-storey Bengal bungalow on a low brick plinth, broad thatched sloping roof and shaded verandah, pale walls, central door and side windows; grassy hillock, groves to either side, valley and beach beyond.",
+          "B",
+          [26, 27]
+        ],
+        "w": [
+          "Two",
+          "Jones writes seated; his wife sketches nearby. He wears powdered hair tied back, white linen shirt, dark long coat, pale waistcoat, breeches, stockings and buckled shoes.",
+          "C",
+          [26, 28]
+        ],
+        "t": [
+          "Jones’s letter",
+          "Cut quill, dark ink in a small pot, wooden writing board and table, with an unlit candle in a simple holder. The paper is cream, ink black, wood brown; the sheet is forearm-long beside a seated writer.",
+          "C",
+          [26, 29]
+        ],
+        "x": [0, "1786; Chatigan (now Chattogram).", [26, 30]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "plant"}, {"g": "pour", "h": "basket", "r": "worker"}, {"g": "lift", "h": "sack", "r": "carrier"}],
+      "no": ["roaster", "packets", "tins"],
+      "th": ["basket", "branch", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "steps", "beans", "chairs"],
+      "nm": "The Chittagong Joint Stock Coffee Company, Chittagong",
+      "at": [22.359, 91.831],
+      "say": {
+        "p": [
+          "The Chittagong Joint Stock Coffee Company, Chittagong",
+          "A customary one-storey, 100-by-25-foot ventilated godown, boarded lower walls, open rails above, zinc roof, one receiving door and no glazed windows; coffee plots and open sun-drying ground lie beyond.",
+          "C",
+          [31]
+        ],
+        "t": [
+          "Hand roller pulper",
+          "A copper- or zinc-covered cylinder turns by hand above a wooden feed trough, separating pulp from beans; beside it stands an open brown burlap sack, about waist-high, for dried coffee—not a retail packet.",
+          "C",
+          [32, 33]
+        ],
+        "x": [1, "7 April 1843; Chittagong; proposed company, not an operating factory.", [31]]
+      }
+    },
+    "3": {
+      "who": [
+        {"g": "plant", "h": "plant", "r": "planter"},
+        {"g": "pick", "h": "branch", "r": "picker"},
+        {"g": "lift", "h": "basket", "r": "carrier"}
+      ],
+      "no": ["roaster", "tins"],
+      "th": ["seedling", "basket", "branch", "seeds"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["birds", "leaves", "steps", "chairs"],
+      "at": [21.777, 92.195],
+      "say": {"x": [0, "1950s, Lama, Bandarban; coffee seeds and saplings brought from Mizoram.", [34, 35]]}
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "box"}, {"g": "point", "h": "pot", "r": "buyer"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["tins", "crate", "certificate"],
+      "sky": "day",
+      "snd": ["cups", "paper", "pen", "street"]
+    },
+    "5": {
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "plant", "h": "plant", "r": "researcher"}, {"g": "pour"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "river", "birds"],
+      "at": [23.137, 92.001],
+      "say": {"x": [0, "2001: Hill Agriculture Research Center, Khagrachhari.", [36, 37]]}
+    },
+    "6": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s"},
+      "who": [{"g": "lift", "h": "scoop"}, {"g": "serve", "h": "tray"}],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#dccaa4"]]},
+      "th": ["roaster", "bottle", "cake", "tray", "packets", "sack"],
+      "sky": "day",
+      "snd": ["machine", "wheels", "beans", "street"],
+      "nm": "North End Coffee Roasters, Shahjadpur, Dhaka",
+      "sg": "North End",
+      "at": [23.794, 90.424],
+      "say": {
+        "p": [
+          "North End Coffee Roasters, Shahjadpur, Dhaka",
+          "A narrow first-floor café frontage in a low concrete commercial block; flat roof, pale plaster, glass door and windows, roaster-room beyond; metal workshops flank the busy road frontage, on a hard concrete verge and dusty road.",
+          "C",
+          [38, 39]
+        ],
+        "w": [
+          "Two founders",
+          "Rick tends the roaster; Chris handles pastry work. Both wear plain cotton shirts, dark work trousers, waist aprons and closed shoes.",
+          "C",
+          [38, 40]
+        ],
+        "t": [
+          "North End Coffee Roaster",
+          "Small-batch horizontal drum roaster, steel cylinder on a metal frame; drum turns, beans fall into a cooling tray, with exhaust above, about waist-high.",
+          "C",
+          [41, 42]
+        ]
+      }
+    },
+    "7": {
+      "in": "hall",
+      "b": {"n": 1, "p": "court", "w": "concrete", "c": "#eddfc0", "r": "flat", "i": -1, "o": "sash", "z": "l"},
+      "fr": 1,
+      "who": [{"g": "point", "r": "minister"}, {"g": "read", "h": "ledger", "r": "chair"}, {"g": "serve", "r": "secretary"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "th": ["book", "chairs"],
+      "sky": "day",
+      "snd": ["machine", "paper", "chairs"],
+      "nm": "Bandarban Zilla Parishad Auditorium, Bandarban",
+      "say": {
+        "p": [
+          "Bandarban Zilla Parishad Auditorium, Bandarban",
+          "Public hall with a broad plain frontage, low concrete form, light plaster, shallow flat roof, central doors and high windows; bare forecourt and roadside approach.",
+          "C",
+          [44]
+        ],
+        "w": [
+          "Seven officials",
+          "The minister speaks; the DAE director-general chairs; five senior and district officials listen and respond. The men wear light cotton dress shirts, dark trousers and polished shoes; the woman a sari or salwar kameez.",
+          "C",
+          [44]
+        ],
+        "t": [
+          "Project plan",
+          "A bound paper development-project dossier with cover, tables and pages, held open on a meeting table; cream sheets, dark print, forearm-sized.",
+          "C",
+          [44, 45]
+        ],
+        "x": [0, "“Almond” corrected to “Cashew Nut”.", [44, 45]]
+      }
+    },
+    "8": {
+      "who": [{"g": "write", "h": "pen", "r": "scientist"}, {"g": "serve", "h": "branch"}],
+      "th": ["branch", "letter", "seeds"],
+      "sky": "grey",
+      "snd": ["leaves", "paper", "birds", "steps"],
+      "at": [23.136, 92.001],
+      "say": {
+        "t": [
+          "BARI Coffee-1 (Robusta) and BARI Coffee-2 (Arabica)",
+          "Woody shrubs above a person’s shoulder, glossy opposite leaves; Coffee-1 round red cherries, 1.31×1.19 cm, rounded green-brown seeds; Coffee-2 oval bright-red cherries, 100-fruit weight 120.3 g; ruler, paper field notebook.",
+          "B",
+          [46, 47]
+        ],
+        "x": [0, "2023 BARI Coffee-1 (Robusta); 2025 BARI Coffee-2 (Arabica); Khagrachhari.", [46, 37]]
+      }
+    }
+  },
+  "f": [
+    [1786, 1800, "flag-of-the-british-east-india-company-1707", "East India Company ensign, 1707 pattern", 3],
+    [1801, 1843, "flag-of-the-british-east-india-company-1801", "East India Company ensign, 1801 pattern", 3],
+    [1947, 1971, "flag-of-pakistan", "Flag of Pakistan", 0],
+    [1972, 9999, "flag-of-bangladesh", "National flag of Bangladesh", 0],
+    [2000, 9999, "flag-of-bangladesh", "National flag of Bangladesh", 0]
+  ]
+}

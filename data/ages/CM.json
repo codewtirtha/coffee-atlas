@@ -1,0 +1,390 @@
+{
+  "ages": {
+    "1850": {
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "l": [
+          "Human porter",
+          "A person carrying tied goods in a plant-fibre basket along a footpath; brown bundle, no wheeled vehicle.",
+          "B",
+          [37, 38]
+        ],
+        "b": ["Canoe", "A narrow, dark wooden dugout for river or coastal traffic.", "B", [37, 38]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#d9912f",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#d9912f",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#d9912f",
+        "f": "bare"
+      },
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "shorts", "d": "#8a5a38", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Patterned cotton wrapper tied at the waist, with a matching short-sleeved blouse and headscarf; bright cloth, hair covered.",
+          "B",
+          [42]
+        ],
+        "m": [
+          "Ntum",
+          "A single piece of cloth worn as short trousers and held at the waist by a leather belt, the common man’s everyday garment.",
+          "B",
+          [43]
+        ],
+        "h": [
+          "Case Bamiléké",
+          "A square, single-storey hut with earth-and-plant walls and a high, voluminous thatched roof on a tied timber frame; ochre earth, straw and dark wood.",
+          "B",
+          [41, 40]
+        ],
+        "s": [
+          "Market stall",
+          "One low, open front on tied wooden poles beneath a steep thatched roof; straw, dark wood and earth-brown surfaces, with a broad open serving side.",
+          "B",
+          [39, 40]
+        ],
+        "l": ["Porter", "A person on foot carrying a head-load of goods.", "B", [44, 45]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#d2b03a",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#d2b03a",
+        "k": 1,
+        "f": "sandal"
+      },
+      "l": {"k": "van", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Pagne",
+          "A wax-print wrapper tied and folded at the waist, with matching blouse and headscarf; patterned cotton, hair covered, plain flat sandals.",
+          "B",
+          [42]
+        ],
+        "l": [
+          "Camion",
+          "A 7-tonne freight lorry with a box body and rubber tyres, cab in a plain solid colour.",
+          "B",
+          [46, 47]
+        ],
+        "b": ["", "Cargo ship at Douala.", "B", [46, 47]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "wrapskirt",
+        "d": "#cbbfd0",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "k": 1,
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "artic", "c": "#567f4d", "l": "container"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Pagne",
+          "A long, brightly printed wrapper worn as a skirt, with a short-sleeved blouse and matching head tie; simple sandals.",
+          "B",
+          [49, 50]
+        ],
+        "m": ["Everyday city clothes", "A light cotton shirt with long trousers or jeans and low sneakers.", "B", [51, 50]],
+        "h": [
+          "Poto-poto",
+          "Earthen walls, sometimes cement-plastered, beneath a corrugated-metal roof; modest, compact urban housing.",
+          "B",
+          [48]
+        ],
+        "l": ["Container truck", "A road lorry carrying boxed freight.", "A", [52, 53]],
+        "b": ["", "Cargo ships at the Douala and Kribi ports.", "A", [52, 53]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "point", "h": "box", "r": "agent"}, {"g": "plant"}],
+      "th": ["seeds", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Ebolowa coffee trial plot, Ebolowa",
+      "at": [2.9, 11.15],
+      "say": {
+        "p": [
+          "Ebolowa coffee trial plot, Ebolowa",
+          "A cleared patch at forest edge; a one-storey, 3-by-5-m bark-and-raffia hut faces it, gabled thatch tied to poles, one side door and no windows; brown walls, packed earth, forest left and bananas right.",
+          "B",
+          [0, 22]
+        ],
+        "x": [0, "1884 (ICO: probably just after 1884).", [0, 23]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "hoe", "h": "hoe", "r": "grower"}, {"g": "pick", "h": "branch"}],
+      "th": ["basket", "branch"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["sack", "leaves", "birds", "insects"],
+      "nm": "Abong-Mbang coffee plot, Abong-Mbang",
+      "at": [3.983, 13.167],
+      "say": {
+        "p": [
+          "Abong-Mbang coffee plot, Abong-Mbang",
+          "Gentle red-earth slope beside the Nyong; irregular young Robusta rows under scattered shade trees; one-storey rectangular mud-and-pole hut, brown walls, raffia-thatched A-roof, single doorway, no glass; forest left, cleared ground right.",
+          "C",
+          [23, 24]
+        ],
+        "x": [0, "1925–26 forest-zone spread; 1927 CFSO planting.", [24, 23]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#a85c40",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "plant"}, {"g": "write", "h": "pen", "r": "agronomist"}, {"g": "point", "r": "assistant"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "snd": ["birds", "hoe", "leaves", "steps"],
+      "nm": "Dschang Trial Gardens, Dschang",
+      "say": {
+        "p": [
+          "Dschang Trial Gardens, Dschang",
+          "Broad-fronted, low one-storey brick house, pitched corrugated-metal roof, shaded veranda, timber door and small shuttered windows; parallel coffee beds to left and right, packed reddish earth, grass and rounded hills beyond.",
+          "C",
+          [19, 25]
+        ],
+        "t": [
+          "Coffea arabica",
+          "Upright green seedlings with thin stems and paired glossy oval leaves, knee-high; iron-bladed hand hoes with wooden handles and long steel machetes with wood grips. Arabica drew special attention among trial species.",
+          "B",
+          [26, 27]
+        ],
+        "x": [1, "1927; Western High Plateaux, Cameroon. René Coste was not yet directing Dschang station.", [0, 19]]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#a85c40",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "pour", "r": "worker"}, {"g": "hoe", "h": "hoe"}, {"g": "write", "h": "pen", "r": "officer"}],
+      "th": ["seeds", "pulper", "hoe", "tins", "seedling"],
+      "sky": "night",
+      "wx": ["mist", "wet"],
+      "snd": ["beans", "hoe", "birds", "steps"],
+      "nm": "Dschang Agricultural Station, Dschang",
+      "at": [5.444, 10.053],
+      "say": {
+        "p": [
+          "Dschang Agricultural Station, Dschang",
+          "Low, broad one-storey brick building, pitched corrugated-metal roof, front veranda, timber door and shuttered windows; seedbeds in parallel rows to either side, bare reddish earth, grass and hills beyond.",
+          "C",
+          [0, 25]
+        ],
+        "t": [
+          "Coffee seed",
+          "Flattened oval, fingertip-sized and pale ivory beneath papery parchment; shallow furrows in dark soil, an iron-bladed hoe on a wooden handle, wood dibble and tin watering can. Sow seeds.",
+          "B",
+          [0, 26]
+        ],
+        "x": [1, "1928; Dschang, Cameroon. Coste’s station leadership came later.", [0, 28]]
+      }
+    },
+    "4": {
+      "who": [{"g": "serve", "h": "box"}, {"g": "lift"}],
+      "th": ["seedling", "crate", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "paper", "birds", "insects"],
+      "at": [5.439, 10.07],
+      "say": {
+        "t": [
+          "Coffea arabica seedlings",
+          "Hand-high upright green stems, opposite pairs of oval leaves, set in shaded nursery beds with soil around roots; an iron-bladed hand hoe with wooden shaft and small field notebook are person-sized tools.",
+          "B",
+          [0, 29]
+        ],
+        "x": [0, "Dschang, Cameroon; René Coste headed the station.", [0, 30]]
+      }
+    },
+    "7": {
+      "in": "office",
+      "b": {"n": 8, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "clerk"},
+        {"g": "point", "h": "pot", "w": 1, "r": "delegate"},
+        {"g": "serve", "h": "ledger", "r": "chair"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#d2b03a",
+        "k": 1,
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "r": "crop", "x": [["jacket", "#8a6a4a"]]},
+      "th": ["scroll", "chairs", "ledger"],
+      "sky": "day",
+      "snd": ["paper", "pen", "street", "voices"],
+      "nm": "Former ONCPB Headquarters (Immeuble ex-ONCPB), Bonanjo, Douala",
+      "wd": "Ordonnance No 91-007 du 12 Juin 1991",
+      "at": [4.046, 9.686],
+      "say": {
+        "p": [
+          "Former ONCPB Headquarters (Immeuble ex-ONCPB), Bonanjo, Douala",
+          "Roughly 13-storey concrete office tower, flat roof, repeated horizontal window bands, central entry and pale grey façade; paved frontage, administrative blocks to either side.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "Twelve statutory board members",
+          "A chair presides; government delegates, an exporter, banking/professional representation and three cooperative delegates review the reform.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "",
+          "Ordonnance No. 91-007: a cream paper decree, black French type and official heading, thin folded sheets on a wooden table, legal articles and signature area, about forearm-wide.",
+          "B",
+          [35, 33]
+        ],
+        "x": [1, "Douala, not Yaoundé; ONCC and CICC replace ONCPB.", [35, 32]]
+      }
+    },
+    "8": {
+      "who": [{"g": "serve", "h": "scroll", "r": "official"}, {"g": "read", "h": "ledger"}, {"g": "point", "r": "grower"}],
+      "th": ["letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "pen", "street"],
+      "wd": "STRATÉGIE DE DÉVELOPPEMENT DE LA FILIÈRE CAFÉ",
+      "at": [3.864, 11.514],
+      "say": {
+        "x": [
+          1,
+          "The 2010–2015 strategy cover is dated October 2009, although an ICO profile says 2011. The joint cocoa-and-coffee plan came later, in 2014.",
+          [36, 19]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1884, 1916, "flag-of-germany-18671918", "German Empire (imperial flag)", 1],
+    [1916, 1960, "flag-of-france-17941815-18301958", "French flag in French Cameroon", 0],
+    [1916, 1961, "flag-of-the-united-kingdom-1-2", "United Kingdom flag in British Cameroons", 0],
+    [1960, 1961, "flag-of-cameroon-1957-1961", "First flag of Cameroon", 0],
+    [1961, 1975, "flag-of-cameroon-1961-1975", "Second flag of Cameroon", 0],
+    [1975, 1991, "flag-of-cameroon", "Flag of Cameroon", 0],
+    [2000, 2026, "flag-of-cameroon", "Cameroon national flag, vertical green-red-yellow with one gold star c", 0]
+  ]
+}

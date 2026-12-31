@@ -1,0 +1,392 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#dcc393",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "camel", "c": "#d0ab74", "l": "basket"},
+      "b": {"k": "dhow"},
+      "say": {
+        "h": [
+          "ʿArīsh",
+          "A small, one-room shelter with rough stone-and-mud walls, pitched palm-frond roof, one low doorway and no glazed windows; unpainted sand and pale brown.",
+          "C",
+          [47, 48]
+        ],
+        "l": [
+          "Dromedary",
+          "Sandy-coated, one-humped camel with woven saddle panniers carrying bundled goods.",
+          "C",
+          [49, 50]
+        ],
+        "b": ["", "Wooden dhow with a lateen sail for coastal cargo.", "C", [49, 50]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "gown",
+        "c": "#2f2b30",
+        "n": "L",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "h": "hijab",
+        "e": "#2f2b30",
+        "m": 1,
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "baggy",
+        "d": "#2f2b30",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 4, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "s": {"n": 3, "p": "rect", "w": "plank", "c": "#f7f0e0", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da", "l": "container"},
+      "b": {"k": "box"},
+      "t": ["dallah", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Abaya",
+          "Floor-length, loose black outer robe over modest work clothes, such as a long-sleeved blouse and trousers; black shayla covers hair and neck; simple sandals, little jewelry such as small earrings or a thin gold bracelet; face uncovered.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "Thobe",
+          "Loose, ankle-length white cotton-blend robe with a Qatari collar; white ghutra secured by a black agal, loose sirwal beneath; simple leather sandals; hair covered, short neatly trimmed beard.",
+          "C",
+          [56, 57]
+        ],
+        "h": [
+          "Villa",
+          "Beige box-shaped family home, usually multi-storey, behind an enclosing wall; small high-set windows, pale rendered walls and a flat roof.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Maqha",
+          "Ground-floor shop with white terrazzo frontage, full-height glass wall and entry door; roasting counter visible from the pavement, wooden benches outside.",
+          "B",
+          [51]
+        ],
+        "l": ["Container lorry", "White tractor with a long box trailer on black wheels.", "B", [58, 59]],
+        "b": ["Cargo ship", "Steel vessel carrying stacked containers.", "B", [58, 59]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "box", "r": "carrier"}, {"g": "hoe", "h": "blade", "r": "grower"}],
+      "th": ["packets", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "wind", "steps", "beans"],
+      "nm": "Ibb’s highland coffee terraces, Yemen",
+      "o": "YE",
+      "at": [13.967, 44.183],
+      "say": {
+        "p": [
+          "Ibb’s highland coffee terraces, Yemen",
+          "Stepped plots cut across the slope; narrow rock-lined beds rise in tiers, with coffee shrubs in planting holes and scattered shade trees behind.",
+          "B",
+          [29, 30]
+        ],
+        "x": [0, "Southern Ethiopia (Gedeo/Guji) to probable Ibb, 15th century.", [29, 31]]
+      }
+    },
+    "1": {
+      "who": [
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "pour", "h": "filter", "r": "barista"}
+      ],
+      "th": ["cups", "filter"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "sg": "Flat White",
+      "wd": "Flat White",
+      "at": [25.285, 51.531],
+      "say": {
+        "w": [
+          "",
+          "Two founders open the counter; a barista serves while Qatari guests drink and read. Men wear white thobes, white ghutras and black agals, sandals; women black abayas and shaylas, flat shoes.",
+          "B",
+          [32, 33]
+        ],
+        "x": [1, "Opened 1 December 2016, not 2012.", [32, 34]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "roaster"},
+        {"g": "point", "h": "pot", "r": "server"},
+        {"g": "point", "h": "pot", "r": "delegate"}
+      ],
+      "no": ["trophy"],
+      "th": ["pan", "mortar", "dallah", "cups"],
+      "sky": "day",
+      "snd": ["voices", "cups", "beans", "water"],
+      "nm": "Windhoek Country Club Resort, Windhoek",
+      "o": "NA",
+      "at": [-22.619, 17.073],
+      "say": {
+        "p": [
+          "Windhoek Country Club Resort, Windhoek",
+          "A broad resort beside its golf grounds; a low conference-hotel wing in pale stucco, with a shallow tiled roof, glazed entrance and windows, paved approach and lawns; inside, a carpeted hall, screen and rows of delegate tables.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "UNESCO inscription",
+          "A shallow iron roasting pan, deep copper mortar and rod pestle, large rounded copper brewer, small spouted serving pot, and palm-size finjans filled a quarter-full.",
+          "A",
+          [37, 38]
+        ],
+        "x": [1, "2 December 2015; Windhoek, Namibia, not Doha.", [38, 35]]
+      }
+    },
+    "3": {
+      "out": "square",
+      "b": {"n": 4, "p": "court", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "x": ["sign", "orn"], "z": "l"},
+      "who": [{"g": "pour", "h": "scoop", "r": "roaster"}, {"g": "pour", "h": "scoop", "r": "operator"}],
+      "no": ["rows"],
+      "th": ["bottle", "roaster", "scale", "packets"],
+      "sky": "day",
+      "snd": ["machine", "beans"],
+      "nm": "Honoroast at Flat White, Tawar Mall, Doha",
+      "at": [25.338, 51.481],
+      "say": {
+        "p": [
+          "Honoroast at Flat White, Tawar Mall, Doha",
+          "A broad four-level retail block with pale cladding, glazed entrance, flat roof and paved forecourt; the cafe is on the ground floor, its neon sign above bare-concrete walls and hanging lights, with the open roasting corner inside.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "2019; Honoroast, Tawar Mall, Doha.", [39, 41]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 4, "p": "court", "w": "plaster", "c": "#e6cfae", "r": "flat", "o": "wide", "x": ["ver"], "z": "m"},
+      "who": [
+        {"g": "lift", "h": "filter", "r": "barista"},
+        {"g": "pour", "h": "kettle", "r": "competitor"},
+        {"g": "drink", "h": "cup"}
+      ],
+      "th": ["espresso", "grinder2", "scale", "letter", "bottle", "cups"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "water", "cups"],
+      "nm": "Qatar National Convention Centre, Ar Rayyan",
+      "at": [25.203, 51.435],
+      "say": {
+        "p": [
+          "Qatar National Convention Centre, Ar Rayyan",
+          "Hall 7 sits behind a four-storey, 250-metre glass front; a branching steel Sidra-tree form reaches across the frontage beneath a projecting canopy.",
+          "B",
+          [42, 43]
+        ],
+        "w": [
+          "",
+          "Over 12,000 visitors were expected; 340 exhibitors. Baristas brew, latte-art competitors pour, tasters compare cups. Men: white cotton thobes, white/red-check ghutras, black agals, sandals.",
+          "B",
+          [44, 45]
+        ],
+        "t": [
+          "Brew & Espresso Bar",
+          "Counter-height laminate counter; stainless-steel espresso machine, group heads, portafilter, steam wand, grinder; V60 cone, paper filter, kettle, glass server, scale.",
+          "B",
+          [45, 46]
+        ]
+      }
+    }
+  },
+  "f": [[2000, 2026, "flag-of-qatar", "Flag of Qatar", 0]],
+  "far": {
+    "YE": {
+      "n": "Yemen",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 15.328,
+      "g": "yes",
+      "f": [
+        [1538, 1635, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+        [1918, 1923, "flag-of-yemen-1918", "Kingdom of Yemen", 0],
+        [2000, 9999, "flag-of-yemen", "Republic of Yemen national flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "sarong",
+            "d": "#2f4568",
+            "n": "L",
+            "h": "turban",
+            "e": "#efe4c9",
+            "r": "long",
+            "b": 2,
+            "f": "sandal",
+            "x": [["frock", "#dccbaa"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#a9a8a2", "r": "flat", "o": "shutter", "z": "m"},
+          "l": {"k": "camel", "c": "#80593c", "l": "sack"},
+          "b": {"k": "schooner"},
+          "say": {
+            "m": [
+              "Fūṭa",
+              "Dark-blue wrapped loincloth, thick sheepskin coat with wool inward, cloth turban, long hair, shaved upper lip and small pointed chin beard; leather sandals.",
+              "B",
+              ["https://www.gutenberg.org/cache/epub/76757/pg76757-images.html"]
+            ],
+            "h": [
+              "Bayt",
+              "Tall, several-storey mountain house of local stone, flat roof, wooden-shuttered windows in deep openings, grey stone with pale lime trim.",
+              "C",
+              ["https://books.openedition.org/iremam/2341"]
+            ],
+            "l": [
+              "Camel",
+              "Brown dromedary with pack saddle and paired coffee sacks.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ],
+            "b": [
+              "Jalba",
+              "Small wooden sailing vessel.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ]
+          }
+        }
+      }
+    },
+    "NA": {
+      "n": "Namibia",
+      "r": "Africa",
+      "s": "Southern Africa",
+      "l": "af",
+      "la": -20.575,
+      "g": "no",
+      "f": [[2000, 9999, "flag-of-namibia", "Flag of Namibia", 0]],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#eae0c8",
+            "l": "skirt",
+            "d": "#eae0c8",
+            "n": "K",
+            "s": "s",
+            "f": "sandal",
+            "x": [["ear", "#d9a93c"]]
+          },
+          "m": {"g": "tee", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+          "l": {"k": "artic", "c": "#567f4d", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "Blouse and skirt",
+              "Light cotton short-sleeved blouse, dark knee-length skirt; bareheaded, hair tied back, flat sandals, small earrings.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "m": [
+              "",
+              "Plain short-sleeved T-shirt and blue jeans; bareheaded, short hair, clean-shaven, dark everyday shoes.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "h": [
+              "Brick house",
+              "Compact, single-storey rectangular dwelling, pale plastered walls, door and windows, shallow corrugated-zinc roof.",
+              "B",
+              [
+                "https://nsa.org.na/cms-media/api/media/file/2023-Population-and-Housing-Census-Main-Report-28-Oct-2024.pdf"
+              ]
+            ],
+            "s": [
+              "Slowtown",
+              "Ground-floor café below FNB Headquarters on Independence Avenue; sparkling-glass frontage, wood-and-copper trim framing coffee displays, warmly lit interior with olive-green couch.",
+              "A",
+              ["https://www.namibian.com.na/slowtown-in-the-cbd"]
+            ],
+            "l": [
+              "Road-freight lorry",
+              "Articulated diesel tractor with box trailer, multi-axle black tyres, white cab and trailer.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ],
+            "b": [
+              "",
+              "Atlantic cargo ship: Steel container vessel.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

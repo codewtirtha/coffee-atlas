@@ -1,0 +1,401 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "dress", "c": "#2f2b30", "n": "L", "h": "bonnet", "e": "#dccaa4", "x": [["jacket", "#8a6a4a"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#8a6a4a",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["jacket", "#2f2b30"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "turf",
+        "w": "turf",
+        "c": "#7f8a56",
+        "r": "turf",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "bale"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Ullarkjóll",
+          "An ankle-length black wadmal frock, wool jacket and shorter hempa coat; hair under a simple everyday cap, knitted wool stockings, plain leather shoes, little jewellery.",
+          "B",
+          [34, 45]
+        ],
+        "m": [
+          "Icelandic work dress",
+          "Linen shirt, short black wadmal jacket and wide wool trousers; three-cornered hat, hair tucked away, wool stockings and plain leather shoes; clean-shaven.",
+          "B",
+          [34, 30]
+        ],
+        "h": [
+          "Torfbær",
+          "Compact, low passage-house of turf and stone, linked rooms under a thick grass roof; a timber front and gable hold the door and small windows; brown turf, dark stone, weathered wood.",
+          "B",
+          [43, 44]
+        ],
+        "l": ["Icelandic horse", "Small and sturdy, brown shaggy coat, pack saddle and bundled goods.", "B", [46, 47]],
+        "b": ["Open rowing boat", "Small timber craft with oars and no deck.", "B", [46, 47]]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#6b5138",
+        "o": "sash",
+        "x": ["awn", "sign", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#7a4a2e"},
+      "b": {"k": "steamer"},
+      "say": {
+        "h": [
+          "Steinsteypuhús",
+          "A small, low one- or two-storey concrete home, simply rendered pale grey, with a pitched corrugated-iron roof, plain rectangular windows and one street door.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Fálkahúsið",
+          "The roastery occupied a modest two-storey downtown frontage, pale rendered masonry under a dark corrugated-iron roof; street door beside broad shop windows, a narrow signboard, canvas awning and wall lamp.",
+          "C",
+          [3, 48]
+        ],
+        "b": ["", "Coastal steamship.", "B", [51, 52]]
+      }
+    },
+    "1960": {
+      "w": {"g": "jumper", "c": "#dbb79c", "l": "trouser", "d": "#50719a", "r": "long", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "jumper", "c": "#efe4c9", "l": "trouser", "d": "#50719a", "r": "crop", "x": [["jacket", "#8a7560"]]},
+      "h": {"n": 5, "p": "block", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "i": -1, "o": "wide", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "row",
+        "w": "concrete",
+        "c": "#b0493a",
+        "r": "flat",
+        "o": "wide",
+        "d": "#b0493a",
+        "x": ["sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Gallabuxur",
+          "Snow-washed blue jeans, a light blouse, wool pullover and windproof jacket; bareheaded, shoulder-length hair, low leather shoes and small earrings.",
+          "C",
+          [55, 57]
+        ],
+        "m": [
+          "Gallabuxur",
+          "Snow-washed blue jeans, collared shirt, wool pullover and a windproof jacket; bareheaded, short hair, clean-shaven, sturdy low leather shoes.",
+          "C",
+          [55, 58]
+        ],
+        "h": [
+          "Steinsteypuhús",
+          "A compact multi-storey concrete apartment block, pale cement-stucco walls, flat or shallow hipped roof, rows of rectangular windows, often white or cream.",
+          "B",
+          [55, 56]
+        ],
+        "s": [
+          "Mokka-kaffi",
+          "Small street-level café in a low, street-front building; raspberry-red exterior, red door and broad glazed shop window, with a simple sign above the entrance and no shutters.",
+          "B",
+          [53, 54]
+        ],
+        "l": [
+          "Flutningabíll",
+          "A heavy road lorry with a box body, high cab, several black wheels and a plain painted finish.",
+          "B",
+          [59, 60]
+        ],
+        "b": ["Strandflutningaskip", "A steel coastal cargo ship carrying freight.", "B", [59, 60]]
+      }
+    },
+    "2000": {
+      "w": {"g": "jumper", "c": "#efe4c9", "l": "trouser", "d": "#48464a", "h": "knit", "e": "#b7c6b0"},
+      "m": {
+        "g": "jumper",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "knit",
+        "e": "#ccd2b3",
+        "x": [["jacket", "#5f6672"]]
+      },
+      "h": {"n": 3, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#567f4d"},
+      "b": {"k": "box"},
+      "t": ["dripmachine", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Kona",
+          "Bolur, dark jeans, woollen peysa, waterproof úlpa, knitted húfa, warm socks and sturdy waterproof walking shoes; dark or neutral layers.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "Karl",
+          "Bolur or skyrta, dark buxur, woollen peysa, waterproof úlpa, knitted húfa, socks and sturdy waterproof shoes; muted grey, black or navy layers.",
+          "B",
+          [66, 67]
+        ],
+        "h": [
+          "Fjölbýlishús",
+          "Three-storey grey concrete apartment block, flat roof, rows of rectangular windows and modest balconies.",
+          "B",
+          [62, 63]
+        ],
+        "s": [
+          "Kaffibarinn",
+          "Small red timber house, street-level café entrance and front windows; compact painted frontage, simple roofline, no shutters or awning.",
+          "A",
+          [61]
+        ],
+        "l": [
+          "Flutningabíll",
+          "Road freight truck with enclosed cargo body and multiple wheels carries goods between ports, warehouses and shops.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["Gámaskip", "Container cargo ship on the North Atlantic.", "B", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "chapel",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "turf",
+        "t": "#7d9152",
+        "o": "tiny",
+        "x": ["chi"],
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "serve", "h": "scroll", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "x": [["frock", "#55565a"], ["vest", "#ebe0c5"], ["neck", "#ccd2b3"]]
+      },
+      "sex": "m",
+      "no": ["packets"],
+      "th": ["book", "ink"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "fire"],
+      "nm": "Þingeyrarklaustur, Þingeyrar",
+      "wd": "‘cove bönner’",
+      "at": [65.57, -20.37],
+      "say": {
+        "p": [
+          "Þingeyrarklaustur, Þingeyrar",
+          "Gottrup’s Danish house, a low single-storey timber front with brick chimney and turf roof, narrow plank door and small windows; other wood, stone and turf houses cluster south of the old church around a paved court, with rough earth beyond.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One man, Lárus Gottrup, sits bent over his letter. He wears a long dark-grey wool coat with broad cuffs, long waistcoat, linen shirt and neckcloth, knee breeches, wool stockings, low leather shoes and three-cornered hat.",
+          "C",
+          [1, 30]
+        ],
+        "t": [
+          "Gottrup’s 1703 letter",
+          "Beside it, feather quill, small ink horn and wooden table within arm’s reach; a quarter-pound of green beans in a small cloth wrapping.",
+          "C",
+          [1, 31]
+        ],
+        "x": [1, "1703: earliest known letter, not proof of the first import.", [1, 10]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "serve", "w": 0, "r": "sailor"}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#ebe0c5",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "x": [["jacket", "#2f2b30"]]
+      },
+      "sex": "m",
+      "th": ["pan", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["water", "ship", "chairs", "sack"],
+      "nm": "Hólmur trading station, Reykjavík",
+      "at": [64.15, -21.96],
+      "say": {
+        "p": [
+          "Hólmur trading station, Reykjavík",
+          "On Örfirisey, low timber merchant sheds behind a boundary fence, with a stone court, plank doors and small windows; a wooden jetty faces the bay, with skerries and causeway beyond and rough shore underfoot.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Three men: two sailors lower bean sacks from a boat; one Icelandic porter receives them. He wears a black wadmal short jacket and wide trousers, linen shirt, knitted wool stockings, three-cornered hat and soft skin shoes.",
+          "C",
+          [33, 34]
+        ],
+        "t": [
+          "Danish merchant galiot",
+          "Low wooden hull, three masts, square canvas sails, bowsprit and stern rudder; green beans travel in rough cloth sacks, one sack knee-high beside a porter.",
+          "B",
+          [33, 3]
+        ],
+        "x": [1, "1760: just under 20 kg imported nationally, not universal home roasting.", [10, 1]]
+      }
+    },
+    "2": {
+      "in": "works",
+      "who": [
+        {"g": "point", "h": "sack", "r": "worker"},
+        {"g": "lift", "h": "box", "r": "messenger"},
+        {"g": "point", "h": "pot"}
+      ],
+      "no": ["espresso"],
+      "th": ["bottle", "packets", "chairs", "sack", "bike", "roaster"],
+      "l_l": {"k": "bike"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["machine", "wheels", "beans", "paper"],
+      "wd": "O. Johnson & Kaaber hf",
+      "at": [64.148, -21.941],
+      "say": {"x": [0, "1924; O. Johnson & Kaaber; Fálkahúsið, Hafnarstræti 1–3.", [3, 35]]}
+    },
+    "3": {
+      "in": "works",
+      "who": [{"g": "pick", "h": "cup", "r": "shopkeeper"}, {"g": "point", "h": "pot", "w": 1}, {"g": "point"}],
+      "sky": "grey",
+      "snd": ["chairs", "bell", "paper", "steps"],
+      "sg": "Te & Kaffi"
+    },
+    "4": {
+      "who": [{"g": "pour", "h": "sack"}, {"g": "point", "h": "scoop"}],
+      "th": ["sack", "roaster", "packets", "bottle", "tray"],
+      "sky": "grey",
+      "snd": ["fire", "steam", "machine", "beans"],
+      "sg": "Kaffitár",
+      "at": [63.984, -22.551],
+      "say": {"x": [1, "1990; Holtsgata 52, Njarðvík, not Reykjavík.", [36, 37]]}
+    },
+    "5": {
+      "in": "works",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "pour", "h": "scoop"}, {"g": "serve", "h": "sack"}],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#b7c6b0"]]},
+      "th": ["sack", "bottle", "roaster"],
+      "sky": "day",
+      "snd": ["machine", "fire", "steam", "grinder"],
+      "nm": "Kárastígur 1, Reykjavík",
+      "sg": "Kaffismiðja Íslands",
+      "wd": "Kaffismiðja Íslands",
+      "at": [64.144, -21.927],
+      "say": {
+        "p": [
+          "Kárastígur 1, Reykjavík",
+          "The white three-storey 1929 corner house stands at a triangular open square; two doors occupy the front corners, with three broad windows between; Frakkastígur is left and Kárastígur right, hard pavement below.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "Two co-founders",
+          "Sonja roasts and tends the café; Imma serves at the counter and handles coffee bags. Sonja has carrot-red hair tied to one side and a bright-red oven mitt.",
+          "C",
+          [40, 41]
+        ],
+        "x": [0, "2008; Kárastígur 1, Reykjavík.", [39, 42]]
+      }
+    }
+  },
+  "f": [
+    [1703, 1760, "flag-of-denmark", "Dannebrog (Danish flag)", 0],
+    [1915, 1944, "flag-of-iceland-1915-1944", "Icelandic national/civil flag", 1],
+    [1918, 1944, "state-flag-of-iceland-19181944", "Icelandic state flag", 1],
+    [1944, 9999, "flag-of-iceland", "Flag of Iceland", 0],
+    [1944, 9999, "flag-of-iceland-state", "State flag of Iceland", 1],
+    [2000, 9999, "flag-of-iceland", "Civil national flag of Iceland", 0],
+    [2000, 9999, "flag-of-iceland-state", "State flag and ensign of Iceland", 3]
+  ]
+}

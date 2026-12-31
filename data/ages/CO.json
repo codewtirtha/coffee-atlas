@@ -1,0 +1,758 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "galleon"},
+      "say": {
+        "h": [
+          "Casa de tapia",
+          "Modest one-storey home, thick rammed-earth walls limewashed white, pitched clay-tile roof with broad eaves, timber door and small shuttered windows.",
+          "B",
+          [73]
+        ],
+        "l": ["Mule", "Hardy brown pack mule with a simple pack saddle and paired loads.", "B", [74, 75]],
+        "b": ["Barqueta", "Small river craft rowed by bogas.", "B", [74, 75]]
+      }
+    },
+    "1920": {
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#e6d8b8",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare",
+        "x": [["poncho", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#aab0ae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["sign"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#5f4230", "l": "sack"},
+      "b": {"k": "paddle"},
+      "say": {
+        "m": [
+          "Arriero paisa",
+          "Straw jipijapa hat, plain cotton camisa, white or undyed dril trousers, carriel, poncho or ruana, alpargatas or bare feet; short hair, usually clean-shaven.",
+          "B",
+          [78]
+        ],
+        "h": [
+          "Casa cafetera",
+          "Compact, one-storey linear or L-shaped home; bahareque over guadua frame, clay-tile roof on timber, wood doors and windows, side corridor, earth-toned walls with bright trim.",
+          "B",
+          [77]
+        ],
+        "s": [
+          "Café La Cigarra",
+          "Corner-house frontage, timber doors and windows, tiled roof; two entrances, with one sign projecting over the street and another fixed to the wall; painted trim.",
+          "B",
+          [76, 3]
+        ],
+        "l": [
+          "Mula",
+          "Dark-brown pack mule in a simple pack saddle, carrying coffee sacks over mountain paths.",
+          "B",
+          [79, 80]
+        ],
+        "b": ["Magdalena", "Steam riverboat carrying coffee.", "B", [79, 80]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "d": "#96693f",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "h": [
+          "Casa cafetera",
+          "Usually one storey, in an I- or L-plan with an outside corridor; guadua-and-wood bahareque walls limewashed white, timber doors and windows, and a clay-tile roof.",
+          "B",
+          [81, 82]
+        ],
+        "s": [
+          "Café Pasaje",
+          "Ground-floor façade in an older building; two large glazed windows flank a central entrance, with black lettering above, brown metal doors with long glass panes, and a dark-brown wooden vestibule.",
+          "B",
+          [26]
+        ],
+        "l": [
+          "Tractomula 3S3",
+          "Articulated tractor and semitrailer, three axles each and 22 tires, carrying long-haul freight.",
+          "B",
+          [83, 84]
+        ],
+        "b": ["Buque portacontenedores", "The leading cargo-ship type by arrivals.", "B", [83, 84]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "d": "#b0493a",
+        "z": "m"
+      },
+      "who": [{"g": "plant"}, {"g": "plant", "h": "plant", "r": "planter"}],
+      "no": ["sack"],
+      "th": ["seeds", "packets"],
+      "sky": "dawn",
+      "snd": ["water", "birds", "insects"],
+      "nm": "Santa Teresa de Tabaje, near Puerto Carreño",
+      "o": "VE",
+      "at": [6.188, -67.483],
+      "say": {
+        "p": [
+          "Santa Teresa de Tabaje, near Puerto Carreño",
+          "A one-storey, rectangular mission chapel, about 8 m across, with timber posts, earthen bahareque walls and palm-leaf roof; centered open doorway, no glazed windows, ochre walls, river landing left, cleared planting patch right on flat alluvial ground.",
+          "B",
+          [34, 35]
+        ],
+        "x": [0, "1732 marks transfer to Popayán; first Orinoco cultivation is c.1730 (1723 often cited).", [36, 37]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "l"
+      },
+      "who": [{"g": "point"}, {"g": "plant", "h": "plant", "r": "planter"}, {"g": "plant"}],
+      "th": ["seedling", "hoe", "basket", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "steps", "leaves"],
+      "nm": "Finca de la parroquia, Salazar de las Palmas, c.1834",
+      "say": {
+        "p": [
+          "",
+          "Finca de la parroquia, Salazar de las Palmas, c.1834: a modest one-storey, roughly 6-m-wide house with bahareque walls and a tile roof, central door and two shuttered windows; a cleared coffee patch rises behind it on a hillside, shade trees at its edge and a packed-earth path below.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Coffea arabica seedlings",
+          "Knee-high young bushes in loose rows on a slope; iron azadón and machete, seedlings in a woven basket. One bridled mule waits on the dirt path.",
+          "B",
+          [40, 41]
+        ],
+        "x": [
+          0,
+          "1736 planting belongs to Popayán; Romero’s Salazar promotion is later, with commercial bushes known by 1834.",
+          [38, 37]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "felt",
+        "e": "#6b5a45",
+        "x": [["jacket", "#ebe0c5"]]
+      },
+      "sex": "m",
+      "th": ["sack", "mule", "ledger"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "snd": ["hooves", "ship", "chairs", "sack"],
+      "nm": "Aduana de Cúcuta, Cúcuta",
+      "at": [7.907, -72.505],
+      "say": {
+        "p": [
+          "Aduana de Cúcuta, Cúcuta",
+          "A broad, single-storey, whitewashed tapia office-house, clay-tile roof, timber double door and shuttered windows; packed earth before it, low tiled houses and cují shade on both sides.",
+          "B",
+          [42, 43]
+        ],
+        "w": [
+          "",
+          "Customs clerks register the sacks; a trader checks them; muleteers unload. Men wear white cotton shirts, light drill trousers, pale linen jackets, brimmed hats, parted dark hair, leather shoes.",
+          "B",
+          [44, 43]
+        ],
+        "t": [
+          "Fique coffee sack",
+          "Torso-high, rounded rectangular, coarse buff woven fibre, tied neck, 60 kg; carried on a mule's pack, then transferred to a long, low wooden bongo with open sides on the Zulia.",
+          "B",
+          [45, 44]
+        ],
+        "x": [0, "1835 is the customary first major-export date; 1808 is also cited.", [42, 46]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 3, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["tab"], "z": "l"},
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "delegate"}, {"g": "point", "h": "pot", "w": 0, "r": "chairman"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a5a38", "x": [["vest", "#8a6a4a"]]},
+      "sex": "m",
+      "th": ["scroll", "ink", "ledger"],
+      "sky": "day",
+      "snd": ["chairs", "paper", "pen", "voices"],
+      "nm": "Meeting hall of the II National Coffee Congress, Medellín",
+      "sg": "FNC",
+      "wd": "ACUERDO No. 2",
+      "at": [6.245, -75.572],
+      "say": {
+        "p": [
+          "Meeting hall of the II National Coffee Congress, Medellín",
+          "A broad, three-storey masonry block, pale plaster, tall rectangular windows and timber street door; flat roof terrace with low parapet, paved avenue before it, Teatro Junín and ceibas of La Playa beyond.",
+          "B",
+          [47, 48]
+        ],
+        "w": [
+          "",
+          "Coffee-growing delegates attend while Carlos Eugenio Restrepo presides and Julio C. Gaitán represents government; men in period suits, white shirts, waistcoats, watch chains, trousers, parted hair and leather shoes; seven sit front, others stand.",
+          "B",
+          [47, 49]
+        ],
+        "t": [
+          "",
+          "Acuerdo No. 2: an open, pale-paper statute sheet printed in black, folio-sized on a table, with a dark leather ledger and fountain pen beside it.",
+          "B",
+          [50, 49]
+        ],
+        "x": [0, "27 June 1927, Medellín.", [50, 46]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "wave", "w": 0},
+        {"g": "serve", "h": "scroll", "w": 0, "r": "secretary"},
+        {"g": "point", "h": "camera", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a5a38", "x": [["vest", "#8a6a4a"]]},
+      "sex": "m",
+      "th": ["scroll", "crate", "ledger", "camera"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "street", "leaves"],
+      "nm": "Club Campestre de Medellín, Medellín",
+      "wd": "ACUERDO No. 2 DEL II CONGRESO",
+      "at": [6.244, -75.581],
+      "say": {
+        "p": [
+          "Club Campestre de Medellín, Medellín",
+          "Its first clubhouse was Alejandro Villa’s one-storey bahareque farmhouse, a long low front with pale cane-and-mud walls, red clay-tile gable roof, wood door and shuttered windows; a veranda faced grassy grounds, with coffee shrubs and shade trees to either side.",
+          "B",
+          [51, 52]
+        ],
+        "w": [
+          "Twenty-nine delegates",
+          "Carlos Eugenio Restrepo presides; coffee-growing delegates sit in front and stand behind, while Julio C. Gaitán represents the government.",
+          "B",
+          [53, 54]
+        ],
+        "t": [
+          "",
+          "Acuerdo No. 2: a rectangular cream paper agreement sheet with inked heading and signatures, held two-handed at chest height; beside it, a slim bound minute book with ruled pages and brown board cover, about forearm-long beside a seated delegate.",
+          "B",
+          [49, 54]
+        ],
+        "x": [
+          1,
+          "Federation founded at Medellín congress in 1927; government recognition followed 2 September 1927. Cenicafé and Juan Valdez did not yet exist.",
+          [50, 55]
+        ]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "scroll"}, {"g": "serve", "h": "plant", "r": "technician"}],
+      "th": ["scroll", "seedling", "tray"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "birds", "leaves", "hoe"],
+      "nm": "Granja Escuela Cafetera de Caldas, Chinchiná",
+      "wd": "ACUERDO No. 2 DE 1938",
+      "at": [4.982, -75.604],
+      "say": {
+        "p": [
+          "Granja Escuela Cafetera de Caldas, Chinchiná",
+          "A one-storey farm-school house with a long front corridor, bahareque walls, red clay-tile gable roof, wooden door and windows; Bourbon coffee rows and shade trees flank it, on sloping dark earth.",
+          "B",
+          [56, 3]
+        ],
+        "t": [
+          "Acuerdo 2/38",
+          "A rectangular paper agreement with inked heading and signatures, beside a shallow wooden seed tray of Bourbon coffee seedlings; the sheet is hand-sized, the tray knee-wide, dark soil visible between paired green leaves.",
+          "B",
+          [57, 55]
+        ],
+        "x": [1, "Created 9 November 1938; headquarters assigned to Chinchiná, Caldas. Juan Valdez came later.", [57, 58]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {"n": 4, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["col", "orn", "tab"], "z": "l"},
+      "who": [{"g": "write", "h": "pen", "r": "minister"}, {"g": "point", "h": "pot", "w": 0, "r": "president"}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#6f6558", "n": "M"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558"},
+      "th": ["newspaper", "ink", "scroll", "ledger", "sack"],
+      "sky": "day",
+      "snd": ["pen", "paper", "bell", "sack"],
+      "nm": "Edificio Pedro A. López, Bogotá",
+      "wd": "Decreto 2078 de 1940",
+      "at": [4.602, -74.074],
+      "say": {
+        "p": [
+          "",
+          "Edificio Pedro A. López, Bogotá: four-storey pale stone frontage, classical columns and large windows; its doorway faces Avenida Jiménez between Carreras 7 and 8.",
+          "B",
+          [59, 60]
+        ],
+        "w": [
+          "Two officials",
+          "President Eduardo Santos and Finance Minister Carlos Lleras Restrepo review the Fund decree. They wear dark wool suits, white shirts, narrow patterned ties, neatly combed hair and polished black leather shoes.",
+          "B",
+          [47, 61]
+        ],
+        "t": [
+          "Decreto 2078 de 1940",
+          "An upright official-gazette folio, black type on cream paper, about forearm-high; a ruled bank ledger lies beside it, with one coarse burlap coffee sack reaching a clerk’s waist.",
+          "C",
+          [47, 59]
+        ],
+        "x": [0, "22 November 1940; Bogotá.", [54, 59]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {"n": 8, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "z": "m"},
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0},
+        {
+          "g": "point",
+          "h": "pot",
+          "w": 0,
+          "r": "president",
+          "s": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558"}
+        },
+        {"g": "point", "h": "scroll", "w": 0, "r": "page"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#b9a472",
+        "q": "stripe",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal",
+        "x": [["poncho", "#8a5a38"], ["apron", "#bccbca"]]
+      },
+      "sex": "m",
+      "th": ["crate", "cups", "sign", "microscope"],
+      "sky": "day",
+      "snd": ["clap", "cups"],
+      "nm": "Oficina Central de la Federación Nacional de Cafeteros, Bogotá",
+      "wd": "Juan Valdez 50 años",
+      "at": [4.656, -74.056],
+      "say": {
+        "p": [
+          "Oficina Central de la Federación Nacional de Cafeteros, Bogotá",
+          "Two gray concrete office towers, nine and thirteen storeys, flat roofs and dark window bands; stepped bridges join them above floor six, with a tree-filled court and open ground-level path from the street.",
+          "C",
+          [62, 63]
+        ],
+        "w": [
+          "Three principals",
+          "President Santos and Federation manager Luis Genaro Muñoz Ortega wear dark suits, white shirts, ties, neat hair and leather shoes.",
+          "B",
+          [64, 65]
+        ],
+        "x": [0, "26 August 2010, Bogotá.", [66, 67]]
+      }
+    },
+    "8": {
+      "in": "hall",
+      "b": {"n": 7, "p": "block", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["yard"], "z": "l"},
+      "who": [{"g": "point", "h": "pot", "r": "chair"}, {"g": "point"}, {"g": "point", "h": "mic", "r": "delegate"}],
+      "pw": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#8a7560", "r": "afro"},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#6f6558", "x": [["jacket", "#433f49"]]},
+      "no": ["cups"],
+      "th": ["chairs", "microphone"],
+      "sky": "grey",
+      "snd": ["voices", "paper"],
+      "nm": "UNESCO Headquarters (Room I), Paris",
+      "wd": "35 COM 8B.43",
+      "o": "FR",
+      "at": [48.849, 2.306],
+      "say": {
+        "p": [
+          "UNESCO Headquarters (Room I), Paris",
+          "The ground-floor meeting hall lay within a modernist complex, with a seven-storey Y-shaped Secretariat on concrete pilotis beside a low folded-concrete conference block, copper-clad roof, glazed bays, and paved piazza with garden.",
+          "B",
+          [68, 69]
+        ],
+        "w": [
+          "",
+          "The 21-member Committee met; ICOMOS presented, the chair called on Colombia’s observer delegation, the Rapporteur handled amendments, and delegations adopted the inscription.",
+          "B",
+          [70, 71]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1732, 1785, "flag-of-cross-of-burgundy", "Spanish monarchy, Cross of Burgundy", 0],
+    [1785, 1814, "flag-of-spain-17851873-18751931", "Spanish monarchy", 0],
+    [1816, 1819, "flag-of-spain-17851873-18751931", "Spanish monarchy", 0],
+    [1819, 1820, "flag-of-the-gran-colombia-1819-1820", "Gran Colombia", 0],
+    [1820, 1821, "flag-of-the-gran-colombia-1820-1821", "Gran Colombia", 0],
+    [1821, 1831, "flag-of-the-gran-colombia", "Gran Colombia", 0],
+    [1831, 1834, "flag-of-new-granada-1830-1834", "Republic of New Granada", 0],
+    [1834, 1835, "flag-of-new-granada", "Republic of New Granada", 0],
+    [1927, 1940, "flag-of-colombia", "National flag of Colombia", 0],
+    [2000, 9999, "flag-of-colombia", "National flag of Colombia", 0]
+  ],
+  "far": {
+    "VE": {
+      "n": "Venezuela",
+      "r": "Americas",
+      "s": "South America",
+      "l": "es",
+      "la": 7.182,
+      "g": "yes",
+      "f": [
+        [1717, 1785, "bandera-de-costas", "Spanish colonial military banner of New Granada (Bandera de Costas)", 2.2],
+        [1900, 1905, "flag-of-venezuela-1863-1905", "National flag of the United States of Venezuela", 0],
+        [1900, 1905, "state-flag-of-venezuela-1863-1905", "State flag of the United States of Venezuela", 1],
+        [1905, 1919, "flag-of-venezuela-1905-1930", "National flag of the United States of Venezuela", 0],
+        [1905, 1919, "state-flag-of-venezuela-1905-1930", "State flag of the United States of Venezuela", 1],
+        [2000, 2006, "flag-of-venezuela-1954-2006", "Seven-star national tricolour", 0],
+        [2006, 9999, "flag-of-venezuela", "Eight-star national tricolour", 0]
+      ],
+      "ages": {
+        "1700": {
+          "w": {
+            "g": "blouse",
+            "c": "#cbbfd0",
+            "l": "skirt",
+            "d": "#6f6558",
+            "n": "L",
+            "h": "veil",
+            "e": "#433f49",
+            "f": "bare",
+            "x": [["beads", "#8a3f78"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#e3cf9f",
+            "l": "trouser",
+            "d": "#8a6a4a",
+            "h": "straw",
+            "e": "#dcbd7c",
+            "r": "crop",
+            "f": "sandal"
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "tiny",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "tiny",
+            "x": ["lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+          "b": {"k": "schooner"},
+          "t": ["pot", "c", "#fffaf0"],
+          "say": {
+            "w": [
+              "Saya and blouse",
+              "A loose cotton blouse and long skirt, with a dark manto or mantilla over tied hair; barefoot, wearing a bead strand and cross, sometimes earrings.",
+              "B",
+              [
+                "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/v/vestido",
+                "https://bibliotecadigital.udea.edu.co/server/api/core/bitstreams/1de6b994-8790-4d6b-aa9d-cf5cf23bdb83/content"
+              ]
+            ],
+            "m": [
+              "Camisa and calzones",
+              "A loose cotton shirt and knee-length trousers, straw hat, short hair, clean-shaven face, and bare feet or alpargatas.",
+              "C",
+              [
+                "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/v/vestido",
+                "https://biblioteca-repositorio.clacso.edu.ar/libreria_cm_archivos/pdf_1523.pdf"
+              ]
+            ],
+            "h": [
+              "Rancho",
+              "A small, low house of tapia or cane-and-mud, with a tile or straw roof, few small openings and plain earth-colored walls; often owner-built.",
+              "B",
+              [
+                "https://read.dukeupress.edu/hahr/article/61/2/258/148819/Public-Land-Policy-and-Use-in-Colonial-Caracas",
+                "http://erevistas.saber.ula.ve/index.php/boletin_antropologico/article/download/20978/21921932771"
+              ]
+            ],
+            "s": [
+              "Pulpería",
+              "A small, one-storey room in a house, earth-plastered walls beneath tile or thatch, a street door and barred serving window; one or two glass or wooden lamps light the entrance.",
+              "B",
+              [
+                "https://bibliotecadigital.bnv.gob.ve/wp-content/uploads/Nuestro-Sur-15.pdf",
+                "https://read.dukeupress.edu/hahr/article/61/2/258/148819/Public-Land-Policy-and-Use-in-Colonial-Caracas"
+              ]
+            ],
+            "l": [
+              "Mula",
+              "A sturdy pack mule, brown or gray, with a simple pack saddle carrying cocuiza coffee sacks.",
+              "B",
+              [
+                "https://angelalmarza.wordpress.com/wp-content/uploads/2011/09/historiachacao1.pdf",
+                "http://ipasme.gob.ve/images/Varias/Fondo%20Editorial/Ciencias%20Humanas/Pedro%20Felipe%20Ledezma/Libros/Aproximacion-a-la-Agricultura.pdf"
+              ]
+            ],
+            "b": [
+              "Balandra",
+              "A small wooden coastal sailing vessel.",
+              "B",
+              [
+                "https://angelalmarza.wordpress.com/wp-content/uploads/2011/09/historiachacao1.pdf",
+                "http://ipasme.gob.ve/images/Varias/Fondo%20Editorial/Ciencias%20Humanas/Pedro%20Felipe%20Ledezma/Libros/Aproximacion-a-la-Agricultura.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "s": "s", "x": [["ear", "#d9a93c"]]},
+          "m": {
+            "g": "tee",
+            "c": "#433f49",
+            "l": "trouser",
+            "d": "#433f49",
+            "s": "s",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#8d8d8a"]]
+          },
+          "h": {
+            "n": 6,
+            "p": "block",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "mansard",
+            "m": "tin",
+            "t": "#9aa3a3",
+            "o": "wide",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#4a4548",
+            "r": "flat",
+            "o": "sash",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "",
+              "Bareheaded, hair tucked behind the ears; an oat-gray fine knit over a cotton top, straight dark jeans, black leather loafers and small gold hoop earrings.",
+              "B",
+              [
+                "https://www.workingal.com/articles/parisian-street-style-real-outfit-formulas",
+                "https://www.sewmamasew.com/15-paris-street-style-2026-fall-ideas"
+              ]
+            ],
+            "m": [
+              "",
+              "Bareheaded, short hair and clean-shaven; a gray wool or canvas overshirt over a plain tee, straight dark trousers and low white leather sneakers.",
+              "B",
+              [
+                "https://www.obviousmag.com/european-mens-fashion-tips-for-a-quintessential-look",
+                "https://dmarge.com/style/how-to-dress-like-parisian"
+              ]
+            ],
+            "h": [
+              "Appartement haussmannien",
+              "Flats in a six-storey block, pale limestone walls, tall aligned windows, wrought-iron balconies and a gray zinc mansard roof.",
+              "B",
+              [
+                "http://www.parlezmoideparis.com/actualites/architecture-haussmannienne",
+                "https://www.explorano.com/blog/en/haussmannian-buildings"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront in black, with tall clear windows onto plants, a round sign beside the door, pendant lights inside and three benches on the pavement.",
+              "A",
+              ["https://coffeespots.com/cities/paris"]
+            ],
+            "l": [
+              "Poids lourd",
+              "White cab pulling a gray box semitrailer on black wheels.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ],
+            "b": [
+              "Cargo ship",
+              "Long steel hull with stacked colored containers.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

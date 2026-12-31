@@ -1,0 +1,372 @@
+{
+  "ages": {
+    "1850": {
+      "m": {"g": "shirt", "c": "#e3cf9f", "l": "sarong", "d": "#efe4c9", "n": "M", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "horsecart", "c": "#7a4a2e"},
+      "b": {"k": "outrigger", "s": 1},
+      "say": {
+        "m": [
+          "Tupenu",
+          "Below-knee wrap of tapa or imported calico, with a loose shirt; uncovered head, short hair, clean-shaven face and bare feet.",
+          "B",
+          [54, 55]
+        ],
+        "h": [
+          "Fale",
+          "A modest oval-plan family house on timber posts, curved thatched roof dropping low at the sides, plaited leaf walls, central curtained doorway and small end openings; natural straw and leaf-brown.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Fale koloa",
+          "One-storey, simple white-painted timber shop, pitched roof, central door flanked by windows; plain frontage without a deep verandah, a small oil lamp by the entrance.",
+          "B",
+          [51]
+        ],
+        "l": [
+          "Horse and spring-cart",
+          "A horse draws a small wheeled cart carrying goods on the cleared roads.",
+          "B",
+          [35, 56]
+        ],
+        "b": ["Double-outrigger sailing canoe", "Wooden hulls, woven sail, used for inter-island cargo.", "B", [35, 56]]
+      }
+    },
+    "1960": {
+      "w": {"g": "dress", "c": "#f6f0e1", "p": "print", "n": "L", "r": "bun", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#f6f0e1", "l": "sarong", "d": "#2f2b30", "n": "M", "s": "s", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Kofu and vala",
+          "Loose ankle-length black-and-white printed dress over a long wrap skirt; black hair tied in a bun, bare head, flat sandals, a simple everyday outfit without formal adornment.",
+          "B",
+          [59]
+        ],
+        "m": [
+          "Vala",
+          "Plain black wrap skirt just below the knees, white short-sleeved shirt, short grey hair, bare head and sandals.",
+          "A",
+          [59]
+        ],
+        "h": [
+          "Fale Tonga",
+          "Low, one-storey oval house, timber posts and beams, coconut-leaf thatch in a saddle-shaped roof and woven-leaf walls; doorway and small openings, straw-brown roof, earth-brown walls, family-sized.",
+          "B",
+          [57, 58]
+        ],
+        "l": [
+          "Goods truck",
+          "Two-axle road lorry with metal cab and open cargo bed, black tyres and a plain light-coloured body.",
+          "C",
+          [60, 61]
+        ],
+        "b": ["MV Olovaha", "Powered inter-island passenger-and-cargo ferry carrying general freight.", "C", [60, 61]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#efe4c9", "l": "wrapskirt", "d": "#e3cf9f", "n": "L"},
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "sarong", "d": "#cbbfd0", "n": "M"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "l"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Tupenu",
+          "An ankle-length wrap beneath a short- or long-sleeved dress or puletaha; a kiekie wraps the waist.",
+          "A",
+          [62]
+        ],
+        "m": ["Tupenu", "A below-knee wrap with a collared shirt; a woven ta'ovala tied with kafa for work.", "A", [63]],
+        "h": [
+          "Fale papa",
+          "The common square house, with timber or concrete-block walls and a corrugated galvanized-iron roof.",
+          "A",
+          [53]
+        ],
+        "l": ["Road lorry", "A goods truck linking production and storage sites with ports.", "A", [64, 65]],
+        "b": ["", "Slow cargo-style inter-island ferry, carrying cargo and vehicles.", "A", [64, 65]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "hoe", "h": "hoe", "w": 0, "r": "planter"}, {"g": "write", "h": "pen", "w": 0}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "sarong", "d": "#433f49", "n": "K", "f": "bare"},
+      "sex": "m",
+      "th": ["seedling", "branch", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "leaves", "birds"],
+      "nm": "Town allotment, Nukuʻalofa",
+      "wd": "COMPULSORY PLANTING OF COTTON AND COFFEE",
+      "say": {
+        "p": [
+          "Town allotment, Nukuʻalofa",
+          "Flat garden ground, scattered coffee shrubs beneath shade trees among mixed rows; a small open-sided fale with a leaf-thatch roof stands at the edge, with a packed-earth clearing and a woven drying mat.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "One adult Tongan man plants the mandated coffee, legally compelled and liable to a fine, not enslaved. He wears a light cotton shirt and dark knee-length vala wrap, short hair, bare head and bare feet.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "Coffee bushes",
+          "Likely Coffea arabica, waist-high, glossy green, with red cherries; at least 2.7 m apart, some under shade trees. A metal machete and hoeing spade; a brown pandanus basket at hip height.",
+          "B",
+          [33, 31]
+        ],
+        "x": [0, "1875–80 amendments; 1880 text requires males 16+ to plant 100 coffee, 200 cotton.", [33, 35]]
+      }
+    },
+    "1": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "worker"}, {"g": "write", "h": "pen", "w": 0, "r": "director"}],
+      "sex": "m",
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Vaini Government Experimental Farm, Vaini",
+      "say": {
+        "p": [
+          "Vaini Government Experimental Farm, Vaini",
+          "A low, narrow-fronted, single-storey pale farm office, corrugated-metal roof, front door and louvered windows, brown-clay drive, trial plots to either side.",
+          "C",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "A field worker sets seedlings. Both wear light short-sleeved cotton shirts, knee-length tupenu, short hair, bare heads and bare feet; the director holds a field ledger, the worker a seedling.",
+          "B",
+          [3, 38]
+        ],
+        "x": [
+          1,
+          "1973 export-crop initiative under Haniteli Fa’anunu; Caturra followed within about five years. Caturra and the mature royal coffee estate came later.",
+          [3, 39]
+        ]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "researcher"}, {"g": "point", "h": "plant", "r": "assistant"}],
+      "th": ["seedling", "certificate", "book"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["steps", "hoe", "pen", "insects"],
+      "at": [-21.193, -175.177],
+      "say": {
+        "t": [
+          "Coffea arabica trial seedling",
+          "Waist-high evergreen shrub beside a worker, one woody stem and opposite glossy oval leaves; a wooden stake and paper label, field book, pencil and hand lens represent the trial.",
+          "B",
+          [3, 40]
+        ],
+        "x": [0, "1973 director-led research; Caturra planting in Vaini followed the five-year variety trials.", [3, 41]]
+      }
+    },
+    "3": {
+      "who": [{"g": "serve", "h": "tray", "r": "technician"}, {"g": "point", "h": "plant", "r": "researcher"}],
+      "th": ["chairs", "branch", "book", "seedling", "certificate"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["pen", "insects", "leaves"],
+      "at": [-21.193, -175.177],
+      "say": {
+        "t": [
+          "Caturra Arabica",
+          "Compact, low evergreen shrub with short internodes, paired glossy oval leaves and ripe red cherries; roughly waist-high beside an adult. Field book, pencil, hand lens, string labels and wooden stakes represent the varietal plots.",
+          "B",
+          [3, 40]
+        ]
+      }
+    },
+    "4": {
+      "who": [{"g": "plant", "r": "adviser"}, {"g": "point", "h": "branch", "r": "grower"}],
+      "th": ["branch", "tent", "packets"],
+      "sky": "day",
+      "snd": ["birds", "insects", "leaves", "steps"],
+      "say": {
+        "t": [
+          "Lafalafa Arabica trial shrubs",
+          "Low, woody, branching evergreen bushes in rows, glossy dark-green oval leaves and slender stems; waist- to shoulder-high beside a worker, set in brown soil.",
+          "C",
+          [36]
+        ]
+      }
+    },
+    "5": {
+      "who": [{"g": "pick", "h": "box", "r": "grower"}, {"g": "read", "h": "ledger"}],
+      "th": ["crate", "basket", "branch"],
+      "sky": "day",
+      "snd": ["birds", "insects", "leaves", "paper"],
+      "say": {
+        "t": [
+          "Tongatapu coffee trees",
+          "About 20,000 living shrubs remained, with woody branching stems and dense green oval leaves; some may carry red cherries, about chest- to head-high beside a grower, represented as rows rather than a heap.",
+          "B",
+          [43]
+        ]
+      }
+    },
+    "6": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "pick", "h": "branch", "r": "picker"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "sarong",
+        "d": "#433f49",
+        "n": "L",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal"
+      },
+      "th": ["crate", "seedling", "hoe", "basket", "branch"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "leaves", "birds"],
+      "say": {
+        "w": [
+          "",
+          "One plants seedlings; one weeds and picks ripe cherries. Man: light cotton shirt, dark tupenu, sandals, straw hat, hoe; woman: ankle-length floral cotton dress, tied-back hair, sandals, basket.",
+          "C",
+          [43, 44]
+        ],
+        "t": [
+          "South Seas Coffee plots",
+          "Bushy Arabica, waist-to-chest high, about 1.6m apart; iron-bladed wooden spade and hoe; ripe red cherries in an oval woven pandanus basket.",
+          "C",
+          [43, 45]
+        ]
+      }
+    },
+    "7": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "louvre",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "stamp", "h": "box", "r": "packer"}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "f": "sandal"},
+      "th": ["roaster", "packets", "bottle", "sack"],
+      "sky": "grey",
+      "snd": ["machine", "beans", "paper"],
+      "nm": "Tupu’anga Coffee factory, Ma’ufanga, Nuku’alofa",
+      "sg": "Royal Coffee",
+      "wd": "Royal Coffee",
+      "at": [-21.152, -175.175],
+      "say": {
+        "p": [
+          "Tupu’anga Coffee factory, Ma’ufanga, Nuku’alofa",
+          "Broad one-storey concrete-block workshed, pale walls, low corrugated-metal roof, wide double doors and small louvred windows; hard apron, café entrance and coffee seedlings beside the hall.",
+          "C",
+          [46, 47]
+        ],
+        "w": [
+          "Ten regular Tongan staff across farms and factory",
+          "Some pick cherries; others sort, roast and package. Men wear short-sleeved cotton shirts and dark trousers or tupenu, sandals; women ankle-length cotton dresses, sandals, tied-back hair. Sacks, baskets and beans in hand.",
+          "B",
+          [46, 44]
+        ],
+        "t": [
+          "Royal Coffee roaster",
+          "French-aid roasting and packaging line, shown as a gas-fired steel drum with burner, rotating drum, paddles and cooling tray; fills plain paper-and-foil coffee pouches, 250g–1kg, each hand-sized.",
+          "C",
+          [46, 48]
+        ],
+        "x": [0, "2010; Emeline and Alipate Mafile’o acquired the business and named it Tupu’anga.", [46, 49]]
+      }
+    }
+  },
+  "f": [
+    [1866, 9999, "flag-of-tonga", "Flag of Tonga", 0],
+    [1973, 1999, "flag-of-tonga", "National flag of Tonga", 0],
+    [2000, 9999, "flag-of-tonga", "National flag of Tonga", 0]
+  ]
+}

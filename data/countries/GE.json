@@ -1,0 +1,531 @@
+{
+  "iso": "GE",
+  "name": "Georgia",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "no",
+  "culture": "Coffee reached Georgia via Ottoman, Russian and Caucasus trade routes and became a household drink. Traditional coffee is Turkish-style, boiled in a cezve and served unfiltered with water. Soviet scarcity made instant coffee common, then espresso spread after independence. Tbilisi and Batumi now have independent specialty roasters.",
+  "cultureSrc": "https://www.javawithoutborders.com/coffee-in-georgia-europe/",
+  "growing": "FAOSTAT reports 0 tonnes of green coffee production for Georgia in 2024, so the country does not grow coffee commercially.",
+  "growingSrc": "https://www.indexmundi.com/agriculture/?commodity=green-coffee&country=ge&graph=arabica-production",
+  "capital": "Tbilisi",
+  "lang": "ka-GE",
+  "top": 3569,
+  "recipes": [
+    {
+      "id": "recipe:ge-95a620c2",
+      "n": "Cold latte",
+      "ing": "Double espresso and chilled milk.",
+      "how": "Combine espresso with cold milk for a cold latte-style drink.",
+      "src": "https://radiocafe.ge/en/kofeynaya-istoriya-gruzii"
+    },
+    {
+      "id": "recipe:ge-07a16fd0",
+      "n": "Espresso tonic",
+      "ing": "Espresso, tonic water and lime.",
+      "how": "Serve as a refreshing mixed coffee drink.",
+      "src": "https://radiocafe.ge/en/kofeynaya-istoriya-gruzii"
+    },
+    {
+      "id": "recipe:ge-edd2d10e",
+      "n": "Frappe with ice cream",
+      "ing": "Double espresso, ice cream and cream.",
+      "how": "Serve as a cold dessert drink combining espresso with ice cream and cream.",
+      "src": "https://radiocafe.ge/en/kofeynaya-istoriya-gruzii"
+    },
+    {
+      "id": "recipe:ge-7f845f58",
+      "n": "RAF coffee",
+      "ing": "Single espresso, 100-120 ml heavy cream, 1-2 teaspoons vanilla sugar.",
+      "how": "Steam all ingredients together in a pitcher to 60-65°C until uniformly foamy; serve hot.",
+      "src": "https://www.caffeatlas.com/coffee/coffee-raf"
+    },
+    {
+      "id": "recipe:ge-db930e3e",
+      "n": "Sokhumi coffee on sand",
+      "ing": "Fine-ground coffee finer than espresso, cold water, optional sugar, served with cold water, churchkhela and honey.",
+      "how": "Push a copper jezve into hot sand, heat until a thick foam rises, lift before spilling, let it settle and rise again, then pour into a small cup.",
+      "src": "https://winilia.com/culinary-hub/sokhumi-coffee/"
+    },
+    {
+      "id": "recipe:ge-3ed570bd",
+      "n": "Spanish-style coffee",
+      "ing": "Frozen double espresso balls and hot milk.",
+      "how": "Melt frozen espresso balls into hot milk.",
+      "src": "https://radiocafe.ge/en/kofeynaya-istoriya-gruzii"
+    },
+    {
+      "id": "recipe:ge-dfd54de3",
+      "n": "Traditional Georgian Turkish-style coffee",
+      "ing": "Finely ground coffee and cold water; a glass of water to serve.",
+      "how": "Stir finely ground coffee into cold water in a small metal pot, brew it over heat, and serve with a glass of water.",
+      "src": "https://www.dailysabah.com/life/food/istanbul-to-tbilisi-turkish-coffee-in-georgia"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cezve / džezva",
+      "use": "Brews unfiltered coffee, such as Batumi-style coffee.",
+      "src": "https://www.investor.ge/2021/12/12/georgias-coffee-market-small-beans-big-innovations/",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Hot-sand tray",
+      "use": "Tray of heated sand used to brew Sokhumi-style coffee gently and evenly.",
+      "src": "https://winilia.com/culinary-hub/sokhumi-coffee/",
+      "std": "Coffee tray",
+      "m": "sand"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ge-beanbourbon_roasters-tbilisi",
+      "n": "Beanbourbon Roasters",
+      "city": "Tbilisi",
+      "kind": "Family micro-roastery and café",
+      "t": "roastery",
+      "why": "Two-table family micro-roastery that won Georgia's top specialty café award in 2026.",
+      "order": "Flat white and ask which origin is in the hopper",
+      "addr": "6/9 Ovanes Tumaniani St",
+      "x": 1.94,
+      "y": -1.206,
+      "lat": 41.68987,
+      "lon": 44.80685,
+      "prec": "venue",
+      "hours": "Daily 08:30–19:00",
+      "rail": "Liberty Square (740 m)",
+      "bus": "Sioni Street (90 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.689867%2C44.806845",
+      "src": "https://tbilisi.day/collections/specialty-coffee/"
+    },
+    {
+      "id": "venue:ge-coffee_point-batumi",
+      "n": "Coffee Point",
+      "city": "Batumi",
+      "kind": "Specialty roastery and café",
+      "t": "roastery",
+      "why": "Small-batch Batumi roaster with single-origin cups in two Georgian cities.",
+      "order": "Ethiopia Yirgacheffe filter coffee",
+      "addr": "128 V. Gorgasali St",
+      "x": -2.44,
+      "y": -1.283,
+      "lat": 41.64327,
+      "lon": 41.62483,
+      "prec": "venue",
+      "hours": "Mon–Sun 09:00–22:00",
+      "web": "https://coffeepoint.ge/",
+      "bus": "Zurab Gorgiladze Street (140 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.643271%2C41.624827",
+      "src": "https://coffeepoint.ge/"
+    },
+    {
+      "id": "venue:ge-erti_kava-mestia",
+      "n": "ERTI KAVA",
+      "city": "Mestia",
+      "kind": "Mountain specialty café",
+      "t": "cafe",
+      "why": "Specialty coffee in the Svaneti mountain town of Mestia, far from Tbilisi.",
+      "order": "Pour-over coffee",
+      "addr": "Seti Square 5",
+      "x": -0.905,
+      "y": 1.275,
+      "lat": 43.04331,
+      "lon": 42.72459,
+      "prec": "venue",
+      "hours": "Mon–Sun 09:00–18:00",
+      "web": "https://taplink.cc/ertikava",
+      "said": "A visitor called it the finest coffee in all of Svaneti.",
+      "saidSrc": "https://madloba.info/en/mestia/cafe/erti-kava-no-2/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.043314%2C42.72459",
+      "src": "https://madloba.info/en/mestia/cafe/erti-kava-no-2/"
+    },
+    {
+      "id": "venue:ge-kopi_specialty_coffee_roasters-batumi",
+      "n": "Kopi Specialty Coffee Roasters",
+      "city": "Batumi",
+      "kind": "Specialty roastery and café",
+      "t": "roastery",
+      "why": "Spacious Batumi roastery with a record player and working-friendly atmosphere.",
+      "order": "V60 Burundi coffee or espresso tonic",
+      "addr": "8 Lermontov Str",
+      "x": -2.441,
+      "y": -1.279,
+      "lat": 41.6452,
+      "lon": 41.62429,
+      "prec": "venue",
+      "hours": "Mon–Sun 09:00–22:00",
+      "web": "https://kopiroasters.ge/",
+      "bus": "Zurab Gorgiladze Street (90 m)",
+      "said": "Reviewers call it the best specialty-coffee spot in town, with friendly service and many bean choices.",
+      "saidSrc": "https://madloba.info/en/batumi/cafe/kopi-specialty-coffee-roasters-in-georgia/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.645201%2C41.624294",
+      "src": "https://madloba.info/en/batumi/cafe/kopi-specialty-coffee-roasters-in-georgia/"
+    },
+    {
+      "id": "venue:ge-shavi_coffee_roasters-tbilisi",
+      "n": "Shavi Coffee Roasters",
+      "city": "Tbilisi",
+      "kind": "Specialty roastery and café",
+      "t": "roastery",
+      "why": "Award-winning original Tbilisi roastery known for rotating single origins in Vera.",
+      "order": "V60 single-origin coffee",
+      "addr": "40 Mikheil Zandukeli St",
+      "x": 1.908,
+      "y": -1.181,
+      "lat": 41.70411,
+      "lon": 44.78419,
+      "prec": "venue",
+      "hours": "Daily 08:00–21:00",
+      "web": "https://www.shavi.coffee/",
+      "rail": "Rustaveli (460 m)",
+      "bus": "Alexi Machavariani Street (20 m)",
+      "said": "A visitor praised the excellent coffee, stylish space and friendly staff.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/1861695/best-coffee-roasters-in-tbilisi",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.704112%2C44.784186",
+      "src": "https://tbilisi.day/collections/specialty-coffee/"
+    },
+    {
+      "id": "venue:ge-urban_roastery-batumi",
+      "n": "Urban Roastery",
+      "city": "Batumi",
+      "kind": "Specialty roastery and café",
+      "t": "roastery",
+      "why": "Central Batumi café with in-house roasting and brewing equipment for purchase.",
+      "order": "Ethiopia Limu single-origin coffee",
+      "addr": "Melikishvili 40",
+      "x": -2.429,
+      "y": -1.284,
+      "lat": 41.64287,
+      "lon": 41.63293,
+      "prec": "venue",
+      "hours": "Daily 08:30–18:30",
+      "web": "https://urbanroastery.ge/en/",
+      "bus": "Petre Melikishvili Street (10 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.642865%2C41.632932",
+      "src": "https://urbanroastery.ge/en/"
+    },
+    {
+      "id": "venue:ge-bnkr_specialty_roasters-tbilisi",
+      "n": "BNKR Specialty Roasters",
+      "city": "Tbilisi",
+      "kind": "Specialty roastery",
+      "t": "roastery",
+      "why": "New-wave laneway roastery under a courtyard mulberry tree, ranked in Europe's top 100.",
+      "order": "House red coffee with pomegranate juice",
+      "addr": "19 Giorgi Atoneli St courtyard",
+      "x": 1.932,
+      "y": -1.2,
+      "lat": 41.69346,
+      "lon": 44.80145,
+      "prec": "city",
+      "said": "A visitor recommended the pomegranate Chemex and praised the baristas.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/1861695/best-coffee-roasters-in-tbilisi",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=BNKR%20Specialty%20Roasters%2C%2019%20Giorgi%20Atoneli%20St%20courtyard%2C%20Georgia",
+      "src": "https://tbilisi.day/collections/specialty-coffee/"
+    },
+    {
+      "id": "venue:ge-cityhikers_specialty_coffee-tbilisi",
+      "n": "Cityhikers Specialty Coffee",
+      "city": "Tbilisi",
+      "kind": "Riverside specialty café",
+      "t": "cafe",
+      "why": "Georgian-run specialty café in a glass pavilion with river views in Dedaena Park.",
+      "order": "Specialty coffee and lime-coconut cookie",
+      "addr": "Dedaena Park glass pavilion",
+      "x": 1.932,
+      "y": -1.2,
+      "lat": 41.69346,
+      "lon": 44.80145,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cityhikers%20Specialty%20Coffee%2C%20Dedaena%20Park%20glass%20pavilion%2C%20Georgia",
+      "src": "https://tbilisi.day/collections/specialty-coffee/"
+    },
+    {
+      "id": "venue:ge-coffee_lab_lisi_lake-tbilisi",
+      "n": "Coffee LAB — Lisi Lake",
+      "city": "Tbilisi",
+      "kind": "Roastery café by a lake",
+      "t": "roastery",
+      "why": "Greenhouse café beside the roasting facility, after a walk around Lisi Lake.",
+      "order": "House-roasted cappuccino or filter coffee",
+      "addr": "Lisi Lake park",
+      "x": 1.932,
+      "y": -1.2,
+      "lat": 41.69346,
+      "lon": 44.80145,
+      "prec": "city",
+      "hours": "Daily 09:00–22:00",
+      "web": "http://www.coffeelab.ge/",
+      "said": "A visitor called it a go-to spot with warm staff and great coffee.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/1861695/best-coffee-roasters-in-tbilisi",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20LAB%20%E2%80%94%20Lisi%20Lake%2C%20Lisi%20Lake%20park%2C%20Georgia",
+      "src": "https://tbilisi.day/collections/specialty-coffee/"
+    },
+    {
+      "id": "venue:ge-brewio-tbilisi",
+      "n": "Brewio",
+      "city": "Tbilisi",
+      "kind": "Specialty brew bar",
+      "t": "cafe",
+      "why": "Finnish-owned brew bar with a daily-changing list of local and rare coffees.",
+      "order": "V60 filter coffee",
+      "addr": "57 Arnold Chikobava St",
+      "x": 1.924,
+      "y": -1.165,
+      "lat": 41.71247,
+      "lon": 44.7956,
+      "prec": "venue",
+      "hours": "Mon–Sat 10:30–19:30; Sun 12:00–18:00",
+      "web": "https://brewio.ge/",
+      "rail": "Marjanishvili (340 m)",
+      "bus": "Georgy Tovstonogov Street (130 m)",
+      "said": "A visitor said it had the best coffee they had tasted in Tbilisi.",
+      "saidSrc": "https://specialtycoffeemap.com/coffeeshop/brewio-brew-bar-coffee-shop_aANSqvc",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=41.712473%2C44.795599",
+      "src": "https://specialtycoffeemap.com/coffeeshop/brewio-brew-bar-coffee-shop_aANSqvc"
+    }
+  ],
+  "towns": [["Tbilisi", 1.977, -1.203, 1049498], ["Batumi", -2.432, -1.288, 186949], ["Mestia", -0.907, 1.276, 1689]],
+  "num": {
+    "imports": [
+      ["2014", 10092.0],
+      ["2015", 11012.0],
+      ["2016", 11239.0],
+      ["2017", 11715.0],
+      ["2018", 11567.0],
+      ["2019", 12622.0],
+      ["2020", 13482.0],
+      ["2021", 14122.0],
+      ["2022", 16593.0],
+      ["2023", 15969.0]
+    ],
+    "per_capita_consumption": [["2019", 3.26], ["2020", 3.37], ["2021", 3.47], ["2022", 3.73]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Ask for the bill",
+      "d": "Staff will not bring the bill until you ask for it.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Cezve drinking",
+      "d": "Cezve coffee arrives with grounds; let it settle and drink the top two-thirds.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Greet staff",
+      "d": "A friendly gamarjoba to staff is appreciated in cafés.",
+      "src": "https://georgia.to/en/language-and-etiquette/"
+    },
+    {
+      "n": "Long-session café rule",
+      "d": "For long stays, order roughly every 90 minutes and avoid taking a four-person table alone at weekend midday.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Sweet by default",
+      "d": "Ordinary cafés serve coffee sweet unless you ask otherwise; roasters generally do not.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Tip",
+      "d": "Leaving about 10% for good service is customary in cafés and restaurants.",
+      "src": "https://georgia.to/en/language-and-etiquette/"
+    }
+  ],
+  "words": [
+    {
+      "n": "bodishi",
+      "d": "excuse me / sorry",
+      "use": "Get a waiter's attention lightly.",
+      "src": "https://georgia.to/en/language-and-etiquette/"
+    },
+    {
+      "n": "erti q'ava, tu sheidzleba",
+      "d": "one coffee, please",
+      "use": "Basic polite order.",
+      "src": "https://kargi.app/georgian-phrases/cafe"
+    },
+    {
+      "n": "gemrielia",
+      "d": "it's delicious",
+      "use": "Praise the coffee politely.",
+      "src": "https://kargi.app/georgian-phrases/cafe"
+    },
+    {
+      "n": "gt'khovt / gtxovt",
+      "d": "please",
+      "use": "Polite requests in cafés.",
+      "src": "https://georgia.to/en/language-and-etiquette/"
+    },
+    {
+      "n": "madloba",
+      "d": "thank you",
+      "use": "Thank the barista or waiter.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "minda",
+      "d": "I want",
+      "use": "Simple ordering formula: erti q'ava minda.",
+      "src": "https://kargi.app/georgian-phrases/cafe"
+    },
+    {
+      "n": "q'ava / qava",
+      "d": "coffee",
+      "use": "Name the drink when ordering.",
+      "src": "https://kargi.app/georgian-phrases/cafe"
+    },
+    {
+      "n": "q'ava rdzit",
+      "d": "coffee with milk",
+      "use": "Order a milky coffee.",
+      "src": "https://kargi.app/georgian-phrases/cafe"
+    },
+    {
+      "n": "q'ava tu chai?",
+      "d": "coffee or tea?",
+      "use": "Common staff question when ordering.",
+      "src": "https://kargi.app/georgian-phrases/cafe"
+    },
+    {
+      "n": "ushaqro",
+      "d": "without sugar",
+      "use": "Ask for coffee without sugar.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Tbilisi Coffee Festival",
+      "d": "Fourth edition at Expo Georgia with roaster tastings, championships, workshops and cupping.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Tbilisi",
+      "x": 1.977,
+      "y": -1.203,
+      "src": "https://georgiatoday.ge/tbilisi-coffee-festival-to-return-on-september-26-27/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "around 10 GEL",
+      "y": 2025,
+      "city": "Tbilisi",
+      "src": "https://www.cafeography.com/georgia"
+    },
+    {
+      "n": "Cappuccino at specialty cafés",
+      "p": "9-12 GEL",
+      "y": 2026,
+      "city": "Tbilisi",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Classic cappuccino at LEVEL Beach",
+      "p": "10 GEL",
+      "y": 2026,
+      "city": "Batumi",
+      "src": "https://levelbar.ge/en/blog/coffee-by-the-sea-batumi"
+    },
+    {
+      "n": "Espresso tonic at LEVEL Beach",
+      "p": "12 GEL",
+      "y": 2026,
+      "city": "Batumi",
+      "src": "https://levelbar.ge/en/blog/coffee-by-the-sea-batumi"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Coffee LAB",
+      "city": "Tbilisi",
+      "d": "Buy freshly roasted beans, grinders and French presses.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Coffee Point Georgia",
+      "city": "Batumi",
+      "d": "Buy small-batch Batumi-roasted Ethiopia Yirgacheffe and Colombia Supremo.",
+      "web": "https://coffeepoint.ge/",
+      "src": "https://coffeepoint.ge/"
+    },
+    {
+      "n": "Kopi Coffee Roasters",
+      "city": "Batumi",
+      "d": "Buy Batumi-roasted Kenya filter, Colombia espresso and brewing gear.",
+      "web": "https://www.kopiroasters.ge/",
+      "src": "https://www.kopiroasters.ge/"
+    },
+    {
+      "n": "OKRO Coffee Roastery",
+      "city": "Tbilisi",
+      "d": "Buy in-house roasted beans from Guatemala, Colombia and Ethiopia.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Shavi Coffee Roasters",
+      "city": "Tbilisi",
+      "d": "Buy award-winning single-origin espresso and pour-over bags, from 39 GEL.",
+      "web": "https://shavi.coffee/",
+      "src": "https://shavi.coffee/"
+    },
+    {
+      "n": "Tsvari Roasters",
+      "city": "Tbilisi",
+      "d": "Buy rotating single-origin beans roasted in house.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Café Gabriadze opens",
+      "y": "1996",
+      "s": 1996,
+      "d": "Café Gabriadze opened beside the Gabriadze Theater in old Tbilisi.",
+      "src": "https://www.cafeography.com/georgia"
+    },
+    {
+      "n": "Early Tbilisi roasting",
+      "y": "2010",
+      "s": 2010,
+      "d": "Ruben Avetisian installed a roaster at Le Café du Monde on Akhvlediani Street.",
+      "src": "https://www.cafeography.com/georgia"
+    },
+    {
+      "n": "Coffee Lab opens",
+      "y": "2016",
+      "s": 2016,
+      "d": "Coffee Lab opened in Saburtalo and became a landmark first specialty roaster-café.",
+      "src": "https://www.cafeography.com/georgia"
+    },
+    {
+      "n": "Shavi opens",
+      "y": "2021",
+      "s": 2021,
+      "d": "Shavi opened its first café as local in-house roasting was still rare.",
+      "src": "https://thegeorgianguide.com/food-wine/tbilisi-cafe-coffee-guide/"
+    },
+    {
+      "n": "Tbilisi Coffee Festival starts",
+      "y": "2023",
+      "s": 2023,
+      "d": "The Tbilisi Coffee Festival began and its 2025 edition drew about 50 companies and 5,000 visitors.",
+      "src": "https://www.cafeography.com/georgia"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:ge-db930e3e"}
+}

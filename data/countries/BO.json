@@ -1,0 +1,995 @@
+{
+  "iso": "BO",
+  "name": "Bolivia",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "yes",
+  "culture": "Coffee reached Bolivia's Yungas valleys in the 18th century and was prized in Europe by the 1900s; commercial growing boomed after the 1953 land reform resettled highland families around Caranavi. In the 1980s coffee was promoted as a lower-return alternative to coca, and output has since fallen as trees aged and farmers switched crops. A small group of specialty exporters now buys quality cherry, keeping Bolivia on the world map despite tiny volume. Sultana, a tea from dried coffee-cherry hulls, is a distinctive local drink.",
+  "cultureSrc": "https://www.slowfood.com/es/blog-and-news/mil-y-una-formas-de-consumir-la-sultana/",
+  "growing": "Bolivia produced about 23,600 tonnes (23.6 mil tons) of coffee in 2023 from ~25,000-26,000 hectares, 96% in La Paz (mainly Caranavi), per IBCE; FAO/FAOSTAT reports 23,064 tonnes in 2024.",
+  "growingSrc": "https://ibce.org.bo/images/publicaciones/CE-327-Cafe-boliviano-para-el-mundo.pdf",
+  "capital": "Sucre",
+  "lang": "es-MX",
+  "top": 4874,
+  "beans": [
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Yungas / Caranavi",
+      "note": "Most-named traditional variety; basis of local 'Criollo' selections",
+      "src": "https://coffeeholic.me/atlas/bolivia",
+      "shape": "typica"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Coffea arabica",
+      "where": "Yungas / Caranavi",
+      "note": "Traditional variety, red and yellow forms",
+      "src": "https://coffeeholic.me/atlas/bolivia",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catuai",
+      "sp": "Coffea arabica",
+      "where": "Yungas / Caranavi",
+      "note": "Often Red Catuai; a core planted variety",
+      "src": "https://coffeeholic.me/atlas/bolivia",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Catimor",
+      "note": "Robusta-cross variety present in plantings",
+      "src": "https://www.ilo.org/es/media/369336/download",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Coffea arabica",
+      "where": "Caranavi / Samaipata",
+      "note": "Recently introduced high-quality specialty variety",
+      "src": "https://www.ilo.org/es/media/369336/download",
+      "shape": "geisha"
+    },
+    {
+      "n": "Java",
+      "where": "Santa Cruz",
+      "note": "Grown at experimental Fincas Los Rodriguez",
+      "src": "https://agricafe.com.bo/wp-content/uploads/2021/12/2-BROCHURE-AGRICAFE-baja.pdf",
+      "shape": "geisha"
+    },
+    {
+      "n": "Bourbon",
+      "where": "Santa Cruz",
+      "note": "Grown at experimental Fincas Los Rodriguez",
+      "src": "https://agricafe.com.bo/wp-content/uploads/2021/12/2-BROCHURE-AGRICAFE-baja.pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Castillo",
+      "where": "La Paz",
+      "note": "Listed among La Paz arábica varieties",
+      "src": "https://www.ilo.org/es/media/369336/download",
+      "shape": "arabica"
+    },
+    {
+      "n": "Pacas",
+      "where": "Yungas",
+      "note": "Named among common Yungas varieties",
+      "src": "https://reveries.coffee/grounds/origins/bolivia",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Batian",
+      "sp": "Coffea arabica",
+      "where": "Samaipata, Santa Cruz",
+      "note": "Kenyan variety released in 2010; rust-resistant and early-producing, grown in four Samaipata farms.",
+      "src": "https://melbournecoffeemerchants.com.au/coffee/los-rodriguez-batian-samaipata/",
+      "shape": "sl"
+    },
+    {
+      "n": "Pacamara",
+      "sp": "Coffea arabica",
+      "where": "Samaipata and Caranavi",
+      "note": "Grown in Fincas Los Rodríguez; micro-lots reached USD 120 per pound at 2021 auctions.",
+      "src": "https://ozonecoffee.co.uk/pages/coffee-producer-daniela-and-pedro-rodriguez",
+      "shape": "pacamara",
+      "par": [["hybrid of", "Maragogype"], ["hybrid of", "Pacas"]]
+    },
+    {
+      "n": "SL28",
+      "sp": "Coffea arabica",
+      "where": "Samaipata, Santa Cruz",
+      "note": "Kenyan cultivar trialled and grown by Fincas Los Rodríguez; signature lot at Floripondio.",
+      "src": "https://ozonecoffee.co.uk/pages/coffee-producer-daniela-and-pedro-rodriguez",
+      "shape": "sl"
+    },
+    {
+      "n": "SL34",
+      "sp": "Coffea arabica",
+      "where": "Samaipata and Caranavi",
+      "note": "Kenyan cultivar grown across Fincas Los Rodríguez farms alongside Batian and SL28.",
+      "src": "https://ozonecoffee.co.uk/pages/coffee-producer-daniela-and-pedro-rodriguez",
+      "shape": "sl"
+    },
+    {
+      "n": "Ethiosar",
+      "sp": "Coffea arabica",
+      "where": "Caranavi, La Paz",
+      "note": "100% Ethiosar natural lot from seven Rodríguez farms at 1,400–1,800 m.",
+      "src": "https://www.rumblecoffee.com.au/blogs/transparency-project/bolivia-los-rodriguez",
+      "shape": "arabica"
+    },
+    {
+      "n": "Paraíso",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas trial station, Caranavi introduction",
+      "note": "Brazil-origin cultivar introduced in Caranavi; highest three-year trial yield at 1,673 kg/ha.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica",
+      "par": [["hybrid of", "Hybrido de Timor"], ["hybrid of", "Yellow Catuai"]]
+    },
+    {
+      "n": "Icatu Precoz",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas, La Paz",
+      "note": "Brazil cultivar reproduced in Buena Vista and trialled at Sapecho experimental station.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica"
+    },
+    {
+      "n": "Tupi",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas, La Paz",
+      "note": "Brazil cultivar trialled at Sapecho; scored 83.7 in cup and had smaller first-size grain share.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica"
+    },
+    {
+      "n": "CEPAC-1",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas, La Paz",
+      "note": "Brazil IPR-98 cultivar trialled at Sapecho; strong second-year yield at 2,034 kg/ha.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica"
+    },
+    {
+      "n": "CEPAC-2",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas, La Paz",
+      "note": "Brazil IPR-59 cultivar trialled at Sapecho; cup score 83.1 in the three-year trial.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica"
+    },
+    {
+      "n": "CEPAC-3",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas, La Paz",
+      "note": "Catucai-based CEPAC line; average trial yield 1,300 kg/ha over three years.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica"
+    },
+    {
+      "n": "CEPAC-4",
+      "sp": "Coffea arabica",
+      "where": "Sud Yungas, La Paz",
+      "note": "IPR-98 × Icatu Precoz cross; second-best trial yield at 1,549 kg/ha.",
+      "src": "http://revistasbolivianas.ciencia.bo/scielo.php?lng=pt&nrm=iso&pid=S2409-16182017000200005&script=sci_arttext",
+      "shape": "arabica",
+      "par": [["hybrid of", "Icatu"], ["hybrid of", "IPR-98"]]
+    },
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {"n": "SL-34", "shape": "sl", "par": [["selected from", "Bourbon"], ["selected from", "French Mission"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:alto-beni-bolivia",
+      "n": "Alto Beni",
+      "x": -2.753,
+      "y": -0.15,
+      "area": "Alto Beni municipality, La Paz",
+      "alt": "800–1,400 m",
+      "lo": 800,
+      "hi": 1400,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed",
+      "vars": "Typica and Caturra common in Yungas",
+      "cup": "Lower-altitude, more commodity-oriented profile",
+      "near": "La Paz",
+      "lat": -16.5,
+      "lon": -68.15,
+      "visit": "Lower, wetter Yungas zone; less developed for coffee tourism than Caranavi",
+      "src": "https://jayarr.coffee/blog/bolivia-coffee-rare-hidden-gem/"
+    },
+    {
+      "id": "region:beni-bolivia",
+      "n": "Beni",
+      "x": -0.847,
+      "y": 1.464,
+      "alt": "155m (500ft)",
+      "lo": 155,
+      "hi": 155,
+      "harvest": "July–November",
+      "months": [7, 8, 9, 10, 11],
+      "lat": -14.0,
+      "lon": -65.0
+    },
+    {
+      "id": "region:caranavi-bolivia",
+      "n": "Caranavi",
+      "x": -2.406,
+      "y": 0.28,
+      "area": "Caranavi province, La Paz; town of Caranavi and surrounding smallholder farms",
+      "alt": "1,200–2,000 m",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "May–September, stretching to November on highest farms",
+      "months": [5, 6, 7, 8, 9, 11],
+      "proc": "Washed, natural and honey; small wet mills, raised-bed drying",
+      "vars": "Typica, Caturra and Catuaí, often under shade",
+      "cup": "Delicate floral and citrus notes, caramel and honeyed sweetness, clean gentle acidity",
+      "near": "Caranavi",
+      "lat": -15.83403,
+      "lon": -67.56586,
+      "visit": "Drive from La Paz via Coroico; arrange farm visits in advance, ideally during harvest",
+      "src": "https://www.greenplantation.com/coffee-atlas/yungas-and-caranavi"
+    },
+    {
+      "id": "region:cochabamba-chapare-bolivia",
+      "n": "Cochabamba / Chapare",
+      "x": -1.535,
+      "y": -0.689,
+      "area": "Chapare and Andean edge of Cochabamba department",
+      "alt": "1,200–2,000 m",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed",
+      "vars": "Caturra, Catuaí and Typica",
+      "cup": "Sweet, stone fruit and chocolate; clean when carefully dried",
+      "near": "Cochabamba",
+      "lat": -17.38195,
+      "lon": -66.15995,
+      "visit": "Smaller, emerging specialty area; best reached via Cochabamba with local producer contacts",
+      "src": "https://www.coffeerambler.com/country-guide-bolivia"
+    },
+    {
+      "id": "region:coroico-nor-yungas-bolivia",
+      "n": "Coroico / Nor Yungas",
+      "x": -2.501,
+      "y": 0.05,
+      "area": "Yungas valleys around Coroico, La Paz",
+      "alt": "1,200–2,000 m",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "Mostly June-September (May-October by altitude)",
+      "months": [5, 6, 7, 8, 9, 10],
+      "proc": "Washed",
+      "cup": "Chocolate, caramel and red fruit",
+      "near": "Coroico",
+      "lat": -16.19386,
+      "lon": -67.72998,
+      "visit": "Use Coroico as an overnight stop on the La Paz-to-Yungas road and combine with Caranavi",
+      "src": "https://kaffeefindr.de/en/know/producing-countries/bolivia.html"
+    },
+    {
+      "id": "region:la-asunta-bolivia",
+      "n": "La Asunta",
+      "x": -2.753,
+      "y": -0.15,
+      "area": "La Asunta municipality in La Paz department",
+      "alt": "1,200–2,000 m",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "April–September",
+      "months": [4, 5, 6, 7, 8, 9],
+      "proc": "Washed",
+      "vars": "Typica, Caturra and Catuaí",
+      "cup": "Caramel, milk chocolate and rounded body with mild citrus acidity",
+      "near": "La Paz",
+      "lat": -16.5,
+      "lon": -68.15,
+      "visit": "Visit through a La Paz operator; farm arrangements are informal, so confirm locally",
+      "src": "https://www.bolivianlife.com/travel-tips/bolivia-coffee-guide-where-to-taste-local-coffee-yungas-to-sucre/"
+    },
+    {
+      "id": "region:los-cintis-tarija-bolivia",
+      "n": "Los Cintis / Tarija",
+      "x": -0.653,
+      "y": -3.316,
+      "area": "Nor and Sur Cinti, Tarija",
+      "alt": "1,500–2,200 m",
+      "lo": 1500,
+      "hi": 2200,
+      "harvest": "June–September",
+      "months": [6, 7, 8, 9],
+      "proc": "Washed",
+      "vars": "Arabica; Caturra and Catuaí common nationally",
+      "cup": "Small, high and dry origin; clean washed profile",
+      "near": "Tarija",
+      "lat": -21.53549,
+      "lon": -64.72956,
+      "visit": "Small and remote; best visited with a Tarija-based operator or producer host",
+      "src": "https://www.coffeerambler.com/country-guide-bolivia"
+    },
+    {
+      "id": "region:samaipata-bolivia",
+      "n": "Samaipata",
+      "x": -0.151,
+      "y": -1.184,
+      "area": "Samaipata and Agua Rica, Florida province, Santa Cruz",
+      "alt": "1,500–1,900 m",
+      "lo": 1500,
+      "hi": 1900,
+      "harvest": "June–October",
+      "months": [6, 7, 8, 9, 10],
+      "proc": "Washed and natural; Fincas Los Rodríguez trials include honey and carbonic lots",
+      "vars": "Batian, Pacamara, SL28, SL34, Java and Geisha on Rodríguez farms",
+      "cup": "Rich, bold, full mouthfeel with red fruit and milk chocolate",
+      "near": "Samaipata",
+      "lat": -18.17754,
+      "lon": -63.87563,
+      "visit": "Visit specialty farms such as Floripondio or El Fuerte through importer-arranged tours",
+      "src": "https://melbournecoffeemerchants.com.au/origin/bolivia/"
+    },
+    {
+      "id": "region:santa-cruz-bolivia",
+      "n": "Santa Cruz",
+      "x": 0.268,
+      "y": -0.934,
+      "area": "Higher Andean edge of Santa Cruz department, excluding lowland core",
+      "alt": "410m (1340ft)",
+      "lo": 410,
+      "hi": 410,
+      "harvest": "July–November",
+      "months": [7, 8, 9, 10, 11],
+      "proc": "Washed",
+      "cup": "Lower, warmer and more commodity-oriented, with some specialty lots",
+      "near": "Santa Cruz (Santa Cruz de la Sierra)",
+      "lat": -17.78342,
+      "lon": -63.18209,
+      "visit": "Visit through Santa Cruz specialty cafés or producer contacts; lowland scene is more commercial"
+    },
+    {
+      "id": "region:sud-yungas-bolivia",
+      "n": "Sud Yungas",
+      "x": -2.377,
+      "y": -0.084,
+      "area": "Sud Yungas, including Chulumani and Irupana, La Paz",
+      "alt": "1,200–2,000 m",
+      "lo": 1200,
+      "hi": 2000,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed",
+      "vars": "Typica, Caturra and Catuaí",
+      "cup": "Chocolate, caramel and red fruit; cleaner, sweeter washed profile",
+      "near": "Chulumani",
+      "lat": -16.40855,
+      "lon": -67.5294,
+      "visit": "Access via La Paz road network; arrange visits through local cooperatives or operators",
+      "src": "https://kaffeefindr.de/en/know/producing-countries/bolivia.html"
+    },
+    {
+      "id": "region:yungas-bolivia",
+      "n": "Yungas",
+      "x": -2.358,
+      "y": -0.142,
+      "alt": "800−2,300m (2,600–7,600ft)",
+      "lo": 800,
+      "hi": 2300,
+      "harvest": "July–November",
+      "months": [7, 8, 9, 10, 11],
+      "lat": -16.5,
+      "lon": -67.5
+    },
+    {
+      "id": "region:yungas-cloud-forest-bolivia",
+      "n": "Yungas cloud forest",
+      "x": -2.753,
+      "y": -0.15,
+      "area": "Yungas cloud-forest valleys northeast of La Paz",
+      "alt": "1,400–2,300 m",
+      "lo": 1400,
+      "hi": 2300,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed primary; natural and honey increasingly used",
+      "vars": "Old Typica dominant, Caturra moderate",
+      "cup": "Sweet, clean, complex with malic acidity, stone fruit and milk chocolate",
+      "near": "La Paz",
+      "lat": -16.5,
+      "lon": -68.15,
+      "visit": "Travel from La Paz into steep valleys; slow cherry maturation makes farm walks rewarding",
+      "src": "https://jayarr.coffee/blog/bolivia-coffee-rare-hidden-gem/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bo-b229167d",
+      "n": "Café Boliviano (coffee with cinnamon)",
+      "ing": "2 cups strong brewed coffee (or 4 espresso shots), 1 cup milk, 1 cinnamon stick, 2 tbsp sugar, 1/4 tsp vanilla (optional)",
+      "how": "Heat milk with cinnamon until steaming, steep 5 min, add sugar/vanilla, strain over coffee and stir.",
+      "src": "https://sophieathome.com/traditional-bolivian-drinks/"
+    },
+    {
+      "id": "recipe:bo-47d9bbe8",
+      "n": "Café a la olla",
+      "ing": "Fine-ground coffee, cinnamon, orange peel, brown sugar, water",
+      "how": "Boil water with cinnamon and orange peel, add 4 tbsp coffee, heat, pull off just before boiling twice, cool, strain and serve.",
+      "src": "https://www.lostiempos.com/doble-click/vida/20211116/toda-intensidad-del-cafe-cuatro-recetas"
+    },
+    {
+      "id": "recipe:bo-f5a9a9f2",
+      "n": "Café tinto",
+      "ing": "Sugar-roasted coffee grounds",
+      "how": "Brew as an intensely black, sweetened traditional coffee.",
+      "src": "https://royalcoffee.com/blogs/blog/specialty-coffee-in-boliviathe-growth-of-an-industry"
+    },
+    {
+      "id": "recipe:bo-0adc4dcc",
+      "n": "Cola de Mono (coffee eggnog)",
+      "ing": "1 can condensed milk, 1 vanilla stick, 3-4 cloves, 3 tsp instant coffee, 1 cup hot water, brandy (optional)",
+      "how": "Boil condensed milk with water, vanilla, cloves 3-4 min; strain; add dissolved instant coffee, cool, add brandy, serve chilled.",
+      "src": "https://www.boliviabella.com/traditional-bolivian-christmas-recipes-cola-de-mono-eggnog.html"
+    },
+    {
+      "id": "recipe:bo-c74255f6",
+      "n": "Cortado",
+      "ing": "Double espresso and steamed milk",
+      "how": "Combine roughly equal parts for a stronger milky coffee.",
+      "src": "https://bushop.com/bolivia/guides/bolivian-coffee-guide-what-to-try-and-where-to-drink-it/"
+    },
+    {
+      "id": "recipe:bo-10465631",
+      "n": "Cremolada de Café",
+      "ing": "2 cups water, 1 cup sugar, 3 cups coffee, 1/2 tsp cinnamon, 300 ml whipped cream, 50 g cocoa, 2 cups warm milk, 2 g nutmeg",
+      "how": "Mix milk, coffee, sugar, cinnamon, nutmeg; add water and blend; freeze until frosted; serve topped with whipped cream and cocoa.",
+      "src": "https://www.bolivia.com/el-sabor-de-bolivia/asi-sabe-bolivia/cremolada-de-cafe-r988"
+    },
+    {
+      "id": "recipe:bo-1936753c",
+      "n": "Sultana (coffee-hull infusion)",
+      "ing": "1 cup dried coffee hulls (sultana), hot water, cinnamon, cloves, cane sugar",
+      "how": "Steep roasted sultana (dried coffee cherry skin) in hot water as a tea with cinnamon, cloves and sugar.",
+      "src": "https://www.slowfood.com/es/blog-and-news/mil-y-una-formas-de-consumir-la-sultana/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Prensa francesa (French press)",
+      "use": "Immersion brewing; grounds bloomed with hot water and rested 5 minutes",
+      "src": "https://www.reduno.com.bo/nota/2018-7-9-21-0-0-show-del-cafe",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Cafetera italiana / moka",
+      "use": "Stovetop distillation for espresso-style coffee and afogados",
+      "src": "https://www.reduno.com.bo/nota/2018-7-9-21-0-0-show-del-cafe",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "Cafetera turca (Turkish pot)",
+      "use": "Fine-ground stovetop boiling",
+      "src": "https://www.reduno.com.bo/nota/2018-7-9-21-0-0-show-del-cafe",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Molinillo",
+      "use": "Hand whisk to foam milk and coffee drinks",
+      "src": "https://www.opinion.com.bo/especiales/revista-asi/bebidas-tradicionales-noche-san-juan/20240623000033948460.html",
+      "std": "Hand coffee grinder",
+      "m": "whisk",
+      "l": "molinillo"
+    },
+    {
+      "n": "Licuadora (blender)",
+      "use": "Blending iced frappé-style coffee drinks",
+      "src": "https://www.reduno.com.bo/nota/2018-7-9-21-0-0-show-del-cafe",
+      "std": "Blender",
+      "m": "shaker"
+    },
+    {
+      "n": "V60 / Chemex / AeroPress filters",
+      "use": "Specialty manual pour-over brewing",
+      "src": "https://www.filternotes.com/la-paz/roaster-specialty-coffee",
+      "std": "AeroPress",
+      "m": "aeropress"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bo-arcoiris_cafe-coroico",
+      "n": "Arcoiris Café",
+      "city": "Coroico",
+      "kind": "Yungas specialty café",
+      "t": "cafe",
+      "why": "Yungas valley café proud of the region's coffee, en route from La Paz to Caranavi",
+      "order": "Decent filter coffee; beans for sale",
+      "x": -2.5,
+      "y": 0.052,
+      "lat": -16.18999,
+      "lon": -67.72704,
+      "prec": "venue",
+      "bus": "Español (40 m)",
+      "said": "Travelers found it the place for a decent coffee in town, with a proud owner who also sells beans.",
+      "saidSrc": "https://www.una-noche-mas.com/best-cafes-in-bolivia/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-16.189989%2C-67.727038",
+      "src": "https://www.una-noche-mas.com/best-cafes-in-bolivia/"
+    },
+    {
+      "id": "venue:bo-cafe_typica_sopocachi-la_paz",
+      "n": "Café Typica (Sopocachi)",
+      "city": "La Paz",
+      "kind": "Specialty roaster-café",
+      "t": "roastery",
+      "why": "One of La Paz's specialty pioneers, named for the variety central to Bolivian coffee",
+      "order": "Filter coffee choosing bean and method",
+      "addr": "Av. 6 de Agosto 2460, Sopocachi",
+      "x": -2.737,
+      "y": -0.157,
+      "lat": -16.51105,
+      "lon": -68.12452,
+      "prec": "venue",
+      "hours": "7:30 AM - 10:00 PM",
+      "web": "https://www.typicabolivia.com/",
+      "bus": "PumaKatari - Plaza Isabel La Católica (San Pedro) (170 m)",
+      "said": "Named after the Typica cultivar; a seed-to-cup pioneer roasting on-site with detailed origin info.",
+      "saidSrc": "https://latamcoffeetrip.com/cafes/cafe-typica",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-16.511046%2C-68.124516",
+      "src": "https://latamcoffeetrip.com/cafes/cafe-typica"
+    },
+    {
+      "id": "venue:bo-cafe_yanaloma_cotahuma-la_paz",
+      "n": "Café Yanaloma (Cotahuma)",
+      "city": "La Paz",
+      "kind": "Specialty café & roaster",
+      "t": "roastery",
+      "why": "Roasts its own coffee, filling the Cotahuma shop with an incredible aroma",
+      "order": "Chocolatey house-roasted filter and beans for hiking",
+      "x": -2.74,
+      "y": -0.157,
+      "lat": -16.5122,
+      "lon": -68.12905,
+      "prec": "venue",
+      "web": "http://cafeyanaloma.com/",
+      "bus": "PumaKatari - Plaza Avaroa (Achumani) (240 m)",
+      "said": "Travelers loved its chocolaty house-roasted coffee, buying beans cheap for a Pico Austria hike.",
+      "saidSrc": "https://www.una-noche-mas.com/best-cafes-in-bolivia/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-16.512201%2C-68.129049",
+      "src": "https://www.una-noche-mas.com/best-cafes-in-bolivia/"
+    },
+    {
+      "id": "venue:bo-coffee_roasters_bolivia-santa_cruz_de_la_sie",
+      "n": "Coffee Roasters Bolivia",
+      "city": "Santa Cruz de la Sierra",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Central Santa Cruz roastery roasting beans on-site in the Piraí district",
+      "order": "On-site roasted specialty beans and drinks",
+      "addr": "calle Tucumán 23, Equipetrol",
+      "x": 0.261,
+      "y": -0.923,
+      "lat": -17.76539,
+      "lon": -63.19234,
+      "prec": "venue",
+      "hours": "Mon-Sat 9 AM-10 PM, closed Sunday",
+      "web": "https://coffeeroasters.bo/",
+      "bus": "Línea 38 Parada Final (470 m)",
+      "said": "High-quality coffee with friendly service, though the hidden shop can lack staff during the day.",
+      "saidSrc": "https://exa.ai/library/place/ggd58mb6c9g",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.765392%2C-63.192339",
+      "src": "https://www.restaurants10.com/BO/Santa-Cruz-de-la-Sierra/100373228504782/Coffee-Roasters.-Bolivia"
+    },
+    {
+      "id": "venue:bo-hb_bronze_coffeebar-la_paz",
+      "n": "HB Bronze Coffeebar",
+      "city": "La Paz",
+      "kind": "Specialty coffee bar",
+      "t": "cafe",
+      "why": "Reclaimed-wood-and-brone interior serving Geisha, Typica and Bourbon with coffee cocktails",
+      "order": "Guided Geisha tasting and tableside Cafegroni coffee cocktail",
+      "addr": "Plaza Tomás Frías 1570, Avenida Illimani",
+      "x": -2.741,
+      "y": -0.148,
+      "lat": -16.49804,
+      "lon": -68.13054,
+      "prec": "venue",
+      "hours": "Mon-Fri 8:30-22:00, Sat-Sun 9:00-21:00",
+      "bus": "PumaKatari-Plaza Camacho (R-Villa Salomé-IDA) (270 m)",
+      "said": "A fan praised the attention to detail in the Geisha preparation and the tableside Cafegroni.",
+      "saidSrc": "https://www.filternotes.com/la-paz/hb-bronze-coffeebar",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-16.498038%2C-68.130541",
+      "src": "https://www.filternotes.com/la-paz/hb-bronze-coffeebar"
+    },
+    {
+      "id": "venue:bo-llama_cafe-uyuni",
+      "n": "Llama Café",
+      "city": "Uyuni",
+      "kind": "Unusual themed café",
+      "t": "cafe",
+      "why": "Cute llama-themed spot on the Salar de Uyuni tour circuit",
+      "order": "Americano",
+      "x": -1.902,
+      "y": -2.648,
+      "lat": -20.45961,
+      "lon": -66.82115,
+      "prec": "venue",
+      "hours": "Closed Sundays",
+      "rail": "Uyuni (520 m)",
+      "bus": "Parada a Atocha (590 m)",
+      "said": "Travelers stayed an extra night for its llama photos, books and Salar-tour hub feel.",
+      "saidSrc": "https://www.una-noche-mas.com/best-cafes-in-bolivia/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-20.459607%2C-66.821152",
+      "src": "https://www.una-noche-mas.com/best-cafes-in-bolivia/"
+    },
+    {
+      "id": "venue:bo-parlawi_cafe-cochabamba",
+      "n": "Parlawi Café",
+      "city": "Cochabamba",
+      "kind": "Specialty roaster & lab",
+      "t": "roastery",
+      "why": "Cochabamba specialty roaster also promoting coffee from Colomi and Villa Tunari",
+      "order": "Specialty roasted coffee above 1,500 m origin",
+      "x": -1.542,
+      "y": -0.694,
+      "lat": -17.39063,
+      "lon": -66.17046,
+      "prec": "venue",
+      "hours": "Mon-Sat 9:00 AM-11:00 PM, Sun 9:00 AM-2:00 PM",
+      "web": "https://parlawi.com/",
+      "bus": "La Merced (260 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.390626%2C-66.170459",
+      "src": "https://parlawi.com/"
+    },
+    {
+      "id": "venue:bo-alto_tostado_coffee_roasters-santa_cruz_de_la_sie",
+      "n": "Alto Tostado Coffee Roasters",
+      "city": "Santa Cruz de la Sierra",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Top-ranked Santa Cruz roastery outside the capital, small-batch artisan roasting",
+      "order": "Pour-over specialty coffee",
+      "addr": "Bolivar 61",
+      "x": 0.268,
+      "y": -0.934,
+      "lat": -17.78259,
+      "lon": -63.18104,
+      "prec": "venue",
+      "hours": "Mon-Fri 07:00-20:00, Sat 08:00-21:00, Sun 08:00-20:00",
+      "web": "https://www.altotostado.com",
+      "bus": "Bus 21 to Lomas de Arena (430 m)",
+      "said": "Ranked second among Bolivia's coffee shops in the 2026 national best-coffee-shops ranking.",
+      "saidSrc": "https://worldcoffeemap.com/reviews/santa-cruz-de-la-sierra/alto-tostado-coffee-roasters",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.782586%2C-63.181037",
+      "src": "https://worldcoffeemap.com/reviews/santa-cruz-de-la-sierra/alto-tostado-coffee-roasters"
+    },
+    {
+      "id": "venue:bo-roaster_specialty_coffee_san_miguel-la_paz",
+      "n": "Roaster Specialty Coffee (San Miguel)",
+      "city": "La Paz",
+      "kind": "Specialty roaster-café & farm",
+      "t": "farm",
+      "why": "Farm-to-cup pioneer growing Typica, Catuaí and Geisha at its Kantutani farm in Caranavi",
+      "order": "Bolivian filter (V60/Chemex) and retail beans",
+      "addr": "Calle Gabriel René Moreno, Bloque E #20, San Miguel",
+      "x": -2.71,
+      "y": -0.175,
+      "lat": -16.54145,
+      "lon": -68.08025,
+      "prec": "street",
+      "hours": "Daily 7:30-22:00",
+      "web": "http://www.roasterspecialtycoffee.com/",
+      "bus": "PumaKatari-Calacoto Calle 18 (Irpavi II Sur-VUELTA) (130 m)",
+      "said": "Visitors praise its named Bolivian lots, house roasting and bakery, though food can be slow when busy.",
+      "saidSrc": "https://www.filternotes.com/la-paz/roaster-specialty-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Roaster%20Specialty%20Coffee%20%28San%20Miguel%29%2C%20Calle%20Gabriel%20Ren%C3%A9%20Moreno%2C%20Bloque%20E%20%2320%2C%20San%20Miguel%2C%20Bolivia",
+      "src": "https://www.filternotes.com/la-paz/roaster-specialty-coffee"
+    },
+    {
+      "id": "venue:bo-coffee_bike_bici_cafe-sucre",
+      "n": "Coffee Bike (Bici Café)",
+      "city": "Sucre",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "In Sucre, Bolivia's self-styled capital of cafés, near the main square and MUSEF",
+      "order": "V60 Geisha pour-over",
+      "x": -0.981,
+      "y": -1.74,
+      "lat": -19.04772,
+      "lon": -65.25943,
+      "prec": "city",
+      "reach": "Just near the main square and MUSEF museum",
+      "said": "A couple loved its V60 Geisha and outdoor plus second-floor work space with sockets everywhere.",
+      "saidSrc": "https://www.una-noche-mas.com/best-cafes-in-bolivia/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20Bike%20%28Bici%20Caf%C3%A9%29%2C%20Sucre%2C%20Bolivia",
+      "src": "https://www.una-noche-mas.com/best-cafes-in-bolivia/"
+    }
+  ],
+  "towns": [
+    ["La Paz", -2.753, -0.15, 2004652],
+    ["Santa Cruz de la Sierra", 0.268, -0.936, 1831434],
+    ["Cochabamba", -1.535, -0.689, 841276],
+    ["Sucre", -0.983, -1.731, 224838],
+    ["Caranavi", -2.406, 0.28, 45747],
+    ["Uyuni", -1.904, -2.648, 10293],
+    ["Coroico", -2.501, 0.05, 2361],
+    ["Santa Cruz", 0.268, -0.936, 0]
+  ],
+  "customs": [
+    {
+      "n": "Altitude-adjusted espresso",
+      "d": "At 3,600 m, lower boiling water changes espresso extraction.",
+      "src": "https://www.bolivianlife.com/travel-tips/bolivia-coffee-guide-where-to-taste-local-coffee-yungas-to-sucre/"
+    },
+    {
+      "n": "Coffee with visitors",
+      "d": "Hosts traditionally serve guests a small cup of black coffee.",
+      "src": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bolivians"
+    },
+    {
+      "n": "Lowland espresso habit",
+      "d": "In Santa Cruz, espresso drinks are a common breakfast profile.",
+      "src": "https://lovebolivia.com/es/guia-desayuno-boliviano/"
+    },
+    {
+      "n": "Market courtesy",
+      "d": "Market breakfast counters expect small notes and a relaxed 20–30 minute sit.",
+      "src": "https://lovebolivia.com/es/guia-desayuno-boliviano/"
+    },
+    {
+      "n": "Yungas morning coffee",
+      "d": "Breakfast often includes freshly made Yungas coffee with bread and jam.",
+      "src": "https://lovebolivia.com/es/guia-desayuno-boliviano/"
+    }
+  ],
+  "words": [
+    {
+      "n": "La cuenta",
+      "d": "The bill, please.",
+      "use": "Ask to pay.",
+      "src": "https://spanishforbolivia.com/espanol/ordering-food"
+    },
+    {
+      "n": "Para llevar",
+      "d": "To take away.",
+      "use": "Specify a takeaway order.",
+      "src": "https://spanishforbolivia.com/espanol/ordering-food"
+    },
+    {
+      "n": "Quiero",
+      "d": "I would like.",
+      "use": "Direct ordering phrase.",
+      "src": "https://spanishforbolivia.com/espanol/ordering-food"
+    },
+    {
+      "n": "Un café, por favor",
+      "d": "A basic polite request for coffee.",
+      "use": "Use at counters and cafés.",
+      "src": "https://spanishforbolivia.com/espanol/ordering-food"
+    },
+    {
+      "n": "¿Cuánto es?",
+      "d": "How much is it?",
+      "use": "Ask the price.",
+      "src": "https://spanishforbolivia.com/espanol/ordering-food"
+    }
+  ],
+  "fests": [
+    {
+      "n": "1er Festival Turístico del Café",
+      "d": "First coffee tourism festival with ten La Paz producer municipalities.",
+      "when": "September 2014",
+      "m": 9,
+      "city": "Caranavi",
+      "x": -2.406,
+      "y": 0.28,
+      "src": "https://www.noticiasfides.com/nacional/sociedad/el-municipio-de-caranavi-sera-testigo-del-1er-festival-turistico-del-cafe-345618-345602"
+    },
+    {
+      "n": "Catando el Pico de la Montaña",
+      "d": "International cupping event highlighting Bolivian specialty coffee.",
+      "when": "September 2003",
+      "m": 9,
+      "city": "Coroico",
+      "x": -2.501,
+      "y": 0.05,
+      "src": "https://www.agrositio.com.ar/noticia/21547-el-cafe-especial-boliviano-gana-imagen-en-el-mundo.html"
+    },
+    {
+      "n": "Taza de Calidad Café Presidencial 2016",
+      "d": "Final international phase of the national quality cup and taster competition.",
+      "when": "October 2016",
+      "m": 10,
+      "city": "Caranavi",
+      "x": -2.406,
+      "y": 0.28,
+      "src": "https://www.bolivia.com/actualidad/economia/sdi/140011/torneo-nacional-busca-consolidar-presencia-del-cafe-boliviano-en-el-mundo"
+    }
+  ],
+  "prices": [
+    {
+      "n": "250 g specialty single-origin beans",
+      "p": "60–120 bolivianos",
+      "y": 2026,
+      "city": "La Paz",
+      "src": "https://bushop.com/bolivia/guides/bolivian-coffee-guide-what-to-try-and-where-to-drink-it/"
+    },
+    {
+      "n": "Condor Café coffee",
+      "p": "15–25 bolivianos",
+      "y": 2026,
+      "city": "Sucre",
+      "src": "https://bushop.com/bolivia/guides/bolivian-coffee-guide-what-to-try-and-where-to-drink-it/"
+    },
+    {
+      "n": "HB Bronze filter coffee",
+      "p": "20–30 bolivianos",
+      "y": 2026,
+      "city": "La Paz",
+      "src": "https://bushop.com/bolivia/guides/bolivian-coffee-guide-what-to-try-and-where-to-drink-it/"
+    },
+    {
+      "n": "Typica Café coffee",
+      "p": "18–28 bolivianos",
+      "y": 2026,
+      "city": "La Paz",
+      "src": "https://bushop.com/bolivia/guides/bolivian-coffee-guide-what-to-try-and-where-to-drink-it/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "4 Llamas Coffee",
+      "city": "Cochabamba",
+      "d": "Bolivian roaster based in Tiquipaya; buy specialty beans.",
+      "src": "https://worldcoffeemap.com/reviews/santa-cruz-de-la-sierra"
+    },
+    {
+      "n": "Alquimia Specialty Coffee Shop",
+      "city": "Santa Cruz",
+      "d": "Buy Ambar, Aire or Aura micro-lots.",
+      "web": "https://alquimiacoffeelab.com/",
+      "src": "https://alquimiacoffeelab.com/"
+    },
+    {
+      "n": "Alto Tostado Coffee Roasters",
+      "city": "Santa Cruz",
+      "d": "Santa Cruz roastery café; buy local roaster bags.",
+      "src": "https://worldcoffeemap.com/reviews/santa-cruz-de-la-sierra"
+    },
+    {
+      "n": "Café Buena Vista",
+      "city": "Santa Cruz",
+      "d": "Agricafé family coffee from Samaipata and Caranavi.",
+      "src": "https://worldcoffeemap.com/reviews/santa-cruz-de-la-sierra"
+    },
+    {
+      "n": "La Colmena",
+      "city": "La Paz",
+      "d": "Wood-roasted organic Yungas coffee, 500 g Bs 77.",
+      "web": "https://lacolmenacoffee.com/en/home/",
+      "src": "https://lacolmenacoffee.com/en/home/"
+    },
+    {
+      "n": "Ocheto Coffee",
+      "city": "La Paz",
+      "d": "Own-farm Yungas coffee with house-made alfajores.",
+      "src": "https://roasterroute.com/bolivia/"
+    },
+    {
+      "n": "Roaster Specialty Coffee",
+      "city": "La Paz",
+      "d": "House-roasted seasonal Bolivian coffees and retail beans.",
+      "src": "https://roasterroute.com/bolivia/"
+    },
+    {
+      "n": "Typica Café",
+      "city": "La Paz",
+      "d": "Pioneering roaster; buy direct-trade Yungas beans.",
+      "src": "https://roasterroute.com/bolivia/"
+    }
+  ],
+  "history": [
+    {
+      "n": "1953 Agrarian Reform settlement",
+      "y": "1953",
+      "s": 1953,
+      "d": "Agrarian Reform and Brazil frost-driven prices moved thousands of Altiplano families into Yungas and Caranavi coffee country.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "ICO membership",
+      "y": "1962",
+      "s": 1962,
+      "d": "Bolivia joined the International Coffee Organization with an initial 110,000-bag quota.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "COBOLCA established",
+      "y": "1972",
+      "s": 1972,
+      "d": "COBOLCA was created to manage coffee quotas and certificates of origin.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "ANPROCA founded",
+      "y": "1976",
+      "s": 1976,
+      "d": "ANPROCA became the first institutional voice for Bolivia's small-scale coffee growers.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "Peak production",
+      "y": "1990",
+      "s": 1990,
+      "d": "Physical production reached a historic peak of 157,000 bags.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "Cup of Excellence",
+      "y": "2004",
+      "s": 2004,
+      "d": "Bolivia joined the Cup of Excellence program, running through 2009.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "First Cup of Excellence",
+      "y": "2004",
+      "s": 2004,
+      "d": "Bolivia joined Cup of Excellence, transforming the international perception of its coffee.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "World-record cupping",
+      "y": "2005",
+      "s": 2005,
+      "d": "A Caranavi lot scored a record 93.52 SCA points.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "World-record cupping score",
+      "y": "2005",
+      "s": 2005,
+      "d": "A Caranavi lot achieved a record-breaking 93.52 SCA points.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "Taza Presidencial begins",
+      "y": "2015",
+      "s": 2015,
+      "d": "National Café Presidencial quality competition was launched.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    },
+    {
+      "n": "Specialty auction milestone",
+      "y": "2021",
+      "s": 2021,
+      "d": "Geisha and Pacamara micro-lots reached USD 120 per pound at auction.",
+      "src": "https://cooperativaorigen.com/en/cafe-en-bolivia/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:bo-47d9bbe8"}
+}

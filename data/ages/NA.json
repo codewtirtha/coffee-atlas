@@ -1,0 +1,142 @@
+{
+  "ages": {
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#eae0c8",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "l": {"k": "artic", "c": "#567f4d", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Blouse and skirt",
+          "Light cotton short-sleeved blouse, dark knee-length skirt; bareheaded, hair tied back, flat sandals, small earrings.",
+          "B",
+          [44, 45]
+        ],
+        "m": [
+          "",
+          "Plain short-sleeved T-shirt and blue jeans; bareheaded, short hair, clean-shaven, dark everyday shoes.",
+          "B",
+          [44, 45]
+        ],
+        "h": [
+          "Brick house",
+          "Compact, single-storey rectangular dwelling, pale plastered walls, door and windows, shallow corrugated-zinc roof.",
+          "B",
+          [43]
+        ],
+        "s": [
+          "Slowtown",
+          "Ground-floor café below FNB Headquarters on Independence Avenue; sparkling-glass frontage, wood-and-copper trim framing coffee displays, warmly lit interior with olive-green couch.",
+          "A",
+          [42]
+        ],
+        "l": [
+          "Road-freight lorry",
+          "Articulated diesel tractor with box trailer, multi-axle black tyres, white cab and trailer.",
+          "B",
+          [46, 47]
+        ],
+        "b": ["", "Atlantic cargo ship: Steel container vessel.", "B", [46, 47]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "scoop", "r": "roaster"}, {"g": "serve", "h": "box", "r": "worker"}],
+      "th": ["roaster", "bottle", "packets"],
+      "sky": "grey",
+      "wx": ["mist"],
+      "snd": ["fire", "steam", "beans", "cups"],
+      "sg": "Slowtown",
+      "at": [-22.678, 14.527],
+      "say": {
+        "t": [
+          "Diedrich 12-kg drum roaster",
+          "Waist-high steel, gas-heated, with top hopper, turning cylindrical drum, front cooling tray and stirring arms; fills a forearm-high rectangular stand-up kraft-and-foil pouch, sealed at top, with a valve, brown and black.",
+          "C",
+          [33, 34]
+        ],
+        "x": [0, "2011; Swakopmund; first shop September, roasting department October 13.", [34, 0]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "scoop", "r": "worker"}, {"g": "serve", "h": "box", "r": "worker"}],
+      "th": ["roaster", "packets", "bottle"],
+      "sky": "day",
+      "snd": ["fire", "wheels", "beans", "machine"],
+      "nm": "Namibian Coffee Roasters, Windhoek",
+      "sg": "Namibian Coffee Roasters",
+      "at": [-22.582, 17.082],
+      "say": {
+        "p": [
+          "Namibian Coffee Roasters, Windhoek",
+          "At 64 Julius K. Nyerere Street in Southern Industrial, a broad, single-storey warehouse front; off-white walls, shallow metal roof, large loading door and small high windows, neighboring workshops, concrete apron.",
+          "B",
+          [35, 36]
+        ],
+        "x": [0, "2014; 64 Julius K. Nyerere Street, Southern Industrial Area, Windhoek.", [35, 0]]
+      }
+    },
+    "2": {
+      "in": "office",
+      "who": [{"g": "lift", "h": "box", "r": "proprietor"}, {"g": "pour", "h": "scoop", "r": "worker"}],
+      "th": ["packets", "cups"],
+      "sky": "day",
+      "snd": ["paper", "cups", "street", "music"],
+      "at": [-22.566, 17.083]
+    },
+    "3": {
+      "who": [{"g": "serve"}, {"g": "crank"}, {"g": "pour", "h": "scoop"}],
+      "th": ["bottle", "roaster"],
+      "sky": "day",
+      "snd": ["fire", "machine", "beans"],
+      "sg": "Fired-Up Coffee",
+      "at": [-21.983, 16.917],
+      "say": {"x": [0, "2018; Fired-Up Coffee began in Okahandja.", [35, 38]]}
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "scoop", "r": "roaster"}, {"g": "serve", "h": "box", "r": "worker"}],
+      "th": ["bottle", "sack", "roaster", "packets", "chairs"],
+      "sky": "day",
+      "snd": ["fire", "steam", "beans", "machine"],
+      "at": [-22.582, 17.082],
+      "say": {"x": [0, "2022, Deon Vermeulen, Windhoek.", [35, 39]]}
+    }
+  },
+  "f": [[2000, 9999, "flag-of-namibia", "Flag of Namibia", 0]]
+}

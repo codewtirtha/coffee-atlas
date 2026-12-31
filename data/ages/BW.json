@@ -1,0 +1,464 @@
+{
+  "ages": {
+    "2000": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "wide",
+        "z": "l"
+      },
+      "say": {
+        "h": [
+          "Ntlo",
+          "Detached, modest rectangular house; conventional brick or block walls, corrugated-metal roof, glazed windows, pale plaster or exposed masonry.",
+          "B",
+          [48]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "crank", "w": 1}, {"g": "pour", "h": "pot", "w": 1}],
+      "pw": {"g": "dress", "c": "#bccbca", "n": "M", "s": "s", "h": "headwrap", "e": "#bccbca", "f": "sandal"},
+      "sex": "w",
+      "th": ["mortar", "pot", "cups"],
+      "sky": "dawn",
+      "snd": ["mortar", "sack", "fire", "cups"],
+      "nm": "Tshepo Tokong's home, Kokong",
+      "at": [-24.345, 23.117],
+      "say": {
+        "p": [
+          "Tshepo Tokong's home, Kokong",
+          "A modest, single-storey detached house, brick walls and corrugated-iron roof, a doorway and square windows; pale earth-colored front, packed-soil yard, shade tree to the left and open yard to the right.",
+          "B",
+          [32]
+        ],
+        "w": [
+          "",
+          "One woman bends over the preparation, pestle in hand; a modest calf-length cotton dress, loose sleeves, headscarf covering her hair, and flat sandals.",
+          "B",
+          [33]
+        ],
+        "t": [
+          "Motlopi-root coffee",
+          "Pale shepherd-tree roots, cleaned and chopped, pounded in a mortar with a wooden pestle, sun-dried, browned in a pot, ground on a stone, then brewed and served in a small cup.",
+          "B",
+          [8]
+        ]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#6b5138",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "plant", "r": "worker"}, {"g": "plant"}],
+      "th": ["shrub", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Hills Agrochemicals coffee plot, Pandamatenga",
+      "o": "ZW",
+      "at": [-18.532, 25.654],
+      "say": {
+        "p": [
+          "Hills Agrochemicals coffee plot, Pandamatenga",
+          "A wide open farm plot, young trees in rows on dark black-cotton soil, flat horizon and no building within the planting area.",
+          "B",
+          [6, 35]
+        ],
+        "t": [
+          "Arabica coffee trees",
+          "300 young Coffea arabica trees from Ethiopia and Kenya, green foliage on slim stems in field rows; a steel planting spade with a wooden shaft beside the row.",
+          "B",
+          [6]
+        ],
+        "x": [1, "2015 planting; first commercial crop reported December 2016.", [6, 26]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#4a4548",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "plant"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "wheels", "birds", "machine"],
+      "nm": "Hills Agrochemicals farm field, Pandamatenga",
+      "o": "ZW",
+      "at": [-18.528, 25.627],
+      "say": {
+        "p": [
+          "Hills Agrochemicals farm field, Pandamatenga",
+          "Broad, flat black-cotton ground in separated rows; behind it a compact, single-storey grey breeze-block store with a corrugated-metal roof, broad door and small windows; a pale dirt lane to one side, open crop ground to the other.",
+          "B",
+          [6, 26]
+        ],
+        "x": [1, "300 trees reported in 2015; first commercial crop planting in 2016.", [6, 26]]
+      }
+    },
+    "3": {
+      "who": [{"g": "plant", "h": "plant"}, {"g": "plant", "w": 0}],
+      "no": ["sack"],
+      "th": ["seeds", "tins"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "beans", "birds"],
+      "at": [-20.533, 27.588]
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "w": 1}],
+      "th": ["packets", "bottle", "tray", "roaster"],
+      "sky": "day",
+      "snd": ["machine", "grinder", "beans", "paper"],
+      "sg": "Romatic Coffee",
+      "at": [-24.655, 25.909],
+      "say": {"x": [0, "June 2018; Gaborone.", [37, 38]]}
+    },
+    "5": {
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "pour", "h": "kettle", "w": 0}],
+      "th": ["seedling", "tins", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "birds", "voices"]
+    },
+    "6": {
+      "in": "works",
+      "who": [{"g": "crank", "r": "worker"}, {"g": "point", "h": "sieve", "r": "partner"}],
+      "no": ["espresso"],
+      "th": ["mortar", "sieve", "bottle"],
+      "sky": "day",
+      "snd": ["sack", "paper", "steam", "type"],
+      "at": [-25.214, 25.681]
+    },
+    "7": {
+      "who": [
+        {"g": "point", "h": "branch", "r": "picker"},
+        {"g": "rake", "h": "branch", "r": "worker"},
+        {"g": "lift", "h": "sack"}
+      ],
+      "th": ["basket", "branch", "drying", "sack"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "o": "ZW",
+      "at": [-18.532, 25.654],
+      "say": {
+        "t": [
+          "Hill's Roasts Arabica",
+          "300 trees planted in 2015, shoulder-high leafy shrubs in spaced rows, red fruit; hands pick into shallow woven baskets. A rubber-wheeled farm tractor with open steel trailer, larger than a person, waits at row end.",
+          "B",
+          [6, 40]
+        ],
+        "x": [1, "First commercial harvest was 2021, not 2022.", [6, 40]]
+      }
+    },
+    "8": {
+      "who": [{"g": "point"}],
+      "no": ["roaster"],
+      "sky": "day",
+      "snd": ["type", "machine", "street"],
+      "sg": "Perfect Pour",
+      "wd": "Perfect Pour",
+      "at": [-24.628, 25.923],
+      "say": {"x": [0, "28 November 2022; Gaborone, Botswana.", [41, 42]]}
+    },
+    "9": {
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "driver"},
+        {"g": "point", "h": "pot", "r": "clerk"},
+        {"g": "point", "h": "box"}
+      ],
+      "th": ["letter", "crate"],
+      "sky": "day",
+      "snd": ["steps", "paper"],
+      "o": "ZA",
+      "at": [-25.28, 25.71],
+      "say": {"x": [0, "2022; Botswana, coffee largely from South Africa.", [43, 44]]}
+    },
+    "10": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "shutter",
+        "z": "l"
+      },
+      "who": [{"g": "walk", "r": "driver"}, {"g": "point"}, {"g": "serve"}],
+      "th": ["packets"],
+      "l_l": {"k": "truck", "c": "#efe9da"},
+      "sky": "day",
+      "snd": ["wheels", "beans"],
+      "nm": "Commerce Industrial Park warehouse, Gaborone",
+      "at": [-24.655, 25.909],
+      "say": {
+        "p": [
+          "Commerce Industrial Park warehouse, Gaborone",
+          "A broad, one-storey shed with pale lower walls, grey corrugated-metal cladding and a shallow sheet-metal roof; one tall roller shutter and office windows face a paved loading apron, a truck to the left and pallets to the right.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "Roasted-coffee cartons",
+          "Silver or white gusseted valve pouches, 250 g–1 kg, stacked in corrugated cartons on wooden pallets; a 4.5-ton forklift and jack trolley move them. A four-ton rigid truck, cab ahead of box, stands taller than a person at the bay.",
+          "B",
+          [47, 45]
+        ]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-botswana", "Flag of Botswana", 0]],
+  "far": {
+    "ZW": {
+      "n": "Zimbabwe",
+      "r": "Africa",
+      "s": "Eastern Africa",
+      "l": "en",
+      "la": -18.912,
+      "g": "yes",
+      "f": [
+        [1920, 1923, "flag-of-the-british-south-africa-company", "British South Africa Company flag", 3],
+        [1923, 1958, "flag-of-the-united-kingdom", "British Union Flag", 0],
+        [1924, 1953, "flag-of-southern-rhodesia-19241964", "Flag of Southern Rhodesia", 0],
+        [
+          1953,
+          1958,
+          "flag-of-the-federation-of-rhodesia-and-nyasaland-19531963",
+          "Flag of the Federation of Rhodesia and Nyasaland",
+          0
+        ],
+        [1960, 1963, "flag-of-the-federation-of-rhodesia-and-nyasaland", "Federation of Rhodesia and Nyasaland", 0],
+        [1960, 1968, "flag-of-the-united-kingdom", "British Union Flag", 0],
+        [1964, 1968, "flag-of-rhodesia-19641968", "Southern Rhodesian flag", 0],
+        [1968, 1979, "flag-of-rhodesia-19681979", "Rhodesian flag", 0],
+        [1979, 1979, "flag-of-zimbabwe-rhodesia-1979", "Zimbabwe Rhodesia flag", 0],
+        [1979, 1980, "flag-of-the-united-kingdom", "British Union Flag", 0],
+        [1980, 1992, "flag-of-zimbabwe", "Zimbabwe flag", 0],
+        [2000, 9999, "flag-of-zimbabwe", "Zimbabwe national flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "tee", "c": "#dbb79c", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "brick",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a86a50",
+            "o": "sash",
+            "z": "l"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#b0493a",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a86a50",
+            "o": "sash",
+            "x": ["sign", "tab"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "truck", "c": "#c8a04a"},
+          "say": {
+            "w": [
+              "Mukadzi",
+              "T-shirt or top with jeans or sweatpants, finished with sneakers; inexpensive second-hand everyday streetwear rather than ceremonial dress.",
+              "A",
+              [
+                "https://www.aljazeera.com/features/2024/9/30/how-secondhand-clothes-took-zimbabwe-by-storm-and-hammered-retail",
+                "https://www.ynyoo.com/destinations/africa/110407.html"
+              ]
+            ],
+            "h": [
+              "Imba",
+              "Modest multiroom urban house, burnt-brick or cement-block walls, corrugated-metal or tiled roof, rectangular openings, brick or pale plaster exterior.",
+              "B",
+              [
+                "https://www.ynyoo.com/destinations/africa/126961.html",
+                "https://www.zimstat.co.zw/wp-content/uploads/Census/2022_PHC_Report_27012023_Final.pdf"
+              ]
+            ],
+            "s": [
+              "Freshly Ground",
+              "Red-brick shopfront with a coffee-bar sign above a shaded terrace; white chairs and a planted bed at the frontage.",
+              "A",
+              ["https://themenu.co.zw/listings/cafes/freshly-ground-sam-levy-s-village.html"]
+            ],
+            "l": [
+              "Chinese two-tonne truck",
+              "Small motor truck used for agricultural loads and market deliveries.",
+              "B",
+              [
+                "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/report_trade_and_transport_cost_analysis_in_zimbabwe.pdf",
+                "https://teamzimbabwe.org/on-the-move-transporting-agricultural-goods-in-zimbabwe"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "ZA": {
+      "n": "South Africa",
+      "r": "Africa",
+      "s": "Southern Africa",
+      "l": "af",
+      "la": -29.709,
+      "g": "yes",
+      "f": [
+        [1652, 1795, "flag-of-the-dutch-east-india-company", "Dutch East India Company (VOC) flag", 3],
+        [1854, 1875, "flag-of-the-united-kingdom", "British Union Flag (Union Jack)", 0],
+        [1857, 1902, "flag-of-the-orange-free-state", "Orange Free State flag", 1],
+        [1960, 1982, "flag-of-south-africa-19281994-dark-colors", "Flag of South Africa", 0],
+        [1982, 1988, "flag-of-south-africa-19281994-bright-colors", "Flag of South Africa", 0],
+        [2000, 9999, "flag-of-south-africa", "National flag of South Africa", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["ear", "#d9a93c"]]
+          },
+          "m": {"g": "tee", "c": "#f6f0e1", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+          "h": {
+            "n": 1,
+            "p": "round",
+            "f": 1,
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "cone",
+            "m": "tin",
+            "t": "#a7adab",
+            "o": "tiny",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#b0493a",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a7adab",
+            "o": "sash",
+            "x": ["noawn"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#a5382b"},
+          "b": {"k": "box"},
+          "t": ["kettle", "m", "#fffaf0"],
+          "say": {
+            "w": [
+              "Everyday outfit",
+              "White cotton T-shirt or blouse, straight blue denim jeans, uncovered head with dark hair tied back, flat clean sneakers and small earrings.",
+              "A",
+              [
+                "https://www.bona.co.za/fashion-and-beauty/how-to-style-basics-for-work-and-weekend-south-africa",
+                "https://www.eighty20.co.za/denim-endures-south-african-consumers-keep-classic-fabric-in-fashion"
+              ]
+            ],
+            "m": [
+              "Everyday outfit",
+              "White cotton T-shirt, blue denim jeans, uncovered head, short dark hair and clean low-cut sneakers; a plain, comfortable city-casual working-day look.",
+              "A",
+              [
+                "https://www.capetownmagazine.com/fashion/the-low-down-on-male-fashion-in-cape-town/181_22_17584",
+                "https://www.bona.co.za/fashion-and-beauty/how-to-style-basics-for-work-and-weekend-south-africa"
+              ]
+            ],
+            "h": [
+              "Rondavel",
+              "Modest circular brick-and-cement dwelling, zinc-sheet roof, a single door and small windows; plain earth-coloured or pale-plastered walls, beside newer rectangular homes.",
+              "B",
+              [
+                "https://theconversation.com/south-africas-modern-rondavels-family-homes-may-be-changing-but-traditions-remain-242247",
+                "https://www.nature.com/articles/s41599-024-03649-3"
+              ]
+            ],
+            "s": [
+              "Origin Coffee",
+              "Multi-level red-brick warehouse front, black flag above the entrance, street-facing café doorway and benches on the pavement; broad industrial openings, no awning or exterior lamp shown.",
+              "A",
+              [
+                "https://coffeedash.com/cape-town",
+                "https://www.google.com/maps/place?q=place_id:ChIJsf7bhfhp1h0RXcxh-mAfb_0"
+              ]
+            ],
+            "l": [
+              "Articulated truck",
+              "Diesel tractor cab with black wheels pulling a tri-axle curtainsider trailer.",
+              "A",
+              [
+                "https://blog.ctrack.com/hubfs/Ctrack%20-%20Transport%20Freight%20Index%20Q3%202026.pdf",
+                "https://www.capetown.gov.za/media/xqjo25vu/freight_management_strategy.pdf"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Steel ocean-going vessel carrying stacked containers at Cape Town harbour.",
+              "A",
+              [
+                "https://blog.ctrack.com/hubfs/Ctrack%20-%20Transport%20Freight%20Index%20Q3%202026.pdf",
+                "https://www.capetown.gov.za/media/xqjo25vu/freight_management_strategy.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

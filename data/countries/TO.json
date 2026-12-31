@@ -1,0 +1,833 @@
+{
+  "iso": "TO",
+  "name": "Tonga",
+  "region": "Oceania",
+  "sub": "Polynesia",
+  "grows": "yes",
+  "culture": "Coffee is a small, modern part of Tongan drink culture alongside tea and kava. 19th-century landowners kept small plots, French and New Zealand support expanded it from 1970s, and urban cafés now serve local and imported coffee. Everyday home coffee is often simple and sweetened with condensed milk.",
+  "cultureSrc": "https://en.wikipedia.org/wiki/Culture_of_Tonga",
+  "growing": "Tonga produced about 15 tonnes of green coffee in 2024, an FAOSTAT-imputed figure; harvested area was about 11 ha. Main growing area is Tongatapu, with smaller growth historically on 'Eua and Ha'apai.",
+  "growingSrc": "https://beanesis.com/origins/tonga/",
+  "capital": "Nuku'alofa",
+  "lang": "en-GB",
+  "top": 273,
+  "beans": [
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Tongatapu",
+      "note": "Listed among Tonga's 100% Arabica Royal Tonga varieties; grown near the sea at about 400 m.",
+      "src": "https://www.mon-cafe.com/blog/les-cafes-rares-et-meconnus-le-cafe-exotique-des-iles-tonga-b230.html",
+      "shape": "typica"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Tongatapu",
+      "note": "Arabica Bourbon mutation planted in Tonga; part of the rare local crop.",
+      "src": "https://www.mon-cafe.com/blog/les-cafes-rares-et-meconnus-le-cafe-exotique-des-iles-tonga-b230.html",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "where": "Tongatapu",
+      "note": "Rust-resistance-associated Arabica group named in Tonga's Royal Tonga coffee; planted at Vaini per another account.",
+      "src": "https://www.mon-cafe.com/blog/les-cafes-rares-et-meconnus-le-cafe-exotique-des-iles-tonga-b230.html",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:eua-tonga",
+      "n": "'Eua",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "'Eua, volcanic island southeast of Tongatapu; plantation-grown Arabica for Tupuʻanga.",
+      "harvest": "January–August for Tonga generally.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8],
+      "proc": "Organic, handpicked cherries processed and roasted within the Tupuʻanga network.",
+      "vars": "Arabica.",
+      "cup": "Mild, soft-acid, good-body cup associated with Tupuʻanga’s organic farms.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Identified as a Tupuʻanga production island; no public farm-tour page found—arrange via local contacts or Tupuʻanga.",
+      "src": "https://www.javawithoutborders.com/tonga-coffee/"
+    },
+    {
+      "id": "region:be-tonga-estate-tonga",
+      "n": "Be Tonga Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Be Tonga Estate, Tongatapu; 3.5 ha owned by Harry Waalkens.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:haamea-estate-tonga",
+      "n": "Haamea Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Haamea Estate, Tongatapu; 4 ha owned by Hale Witte.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:haateiho-estate-tonga",
+      "n": "Haateiho Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Haateiho Estate, Tongatapu; 3 ha owned by Tootoon Schaaf.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:haapai-tonga",
+      "n": "Haʻapai",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Haʻapai island group between Tongatapu and Vavaʻu; low coral and volcanic islands.",
+      "harvest": "January–August for Tonga generally.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8],
+      "proc": "Organic, handpicked cherries processed and roasted within the Tupuʻanga network.",
+      "vars": "Arabica.",
+      "cup": "Potentially distinct cup from separate soils and microclimates; Tupuʻanga cup is mild with soft acidity.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Identified as a Tupuʻanga production zone; no public farm-tour page found—arrange via local contacts or Tupuʻanga.",
+      "src": "https://www.javawithoutborders.com/tonga-coffee/"
+    },
+    {
+      "id": "region:homa-estate-tonga",
+      "n": "Homa Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Homa Estate, Tongatapu; 3.5 ha owned by Tuivanuabou Beare.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:kauvai-royal-estate-tonga",
+      "n": "Kauvai Royal Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Kauvai Royal Estate, Tongatapu; 3 ha owned by the King of Tonga.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:liahona-estate-tonga",
+      "n": "Liahona Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Liahona Estate, Tongatapu; 2 ha owned by Mapa Proca.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:longoteeme-estate-tonga",
+      "n": "Longoteeme Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Longoteeme Estate, Tongatapu; 3.5 ha owned by Trevor Simpson.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:pelehake-estate-tonga",
+      "n": "Pelehake Estate",
+      "x": -0.107,
+      "y": 0.813,
+      "area": "Pelehake Estate, Tongatapu; 3.5 ha managed by the Matas cooperative.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Pelehake",
+      "lat": -21.21283,
+      "lon": -175.14328,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:tongatapu-kingdom-koffee-plantation-tonga",
+      "n": "Tongatapu: Kingdom Koffee plantation",
+      "x": -0.663,
+      "y": 1.167,
+      "area": "Vaini, Tongatapu; 6-hectare monoculture plantation associated with Kingdom Koffee.",
+      "alt": "About 400 m.",
+      "lo": 400,
+      "hi": 400,
+      "harvest": "January–August for Tonga generally.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8],
+      "proc": "Processed and roasted for local cafés; supplied to cafés throughout Tonga.",
+      "vars": "Arabica.",
+      "cup": "Strong cup with fine acidity and good body, distinctive from near-sea cultivation.",
+      "near": "Vainī",
+      "lat": -21.19292,
+      "lon": -175.17678,
+      "visit": "Kingdom Koffee beans are sold in gift stores and supermarkets; Café Tropicana on Vavaʻu distributes it.",
+      "src": "https://bunaa.de/en/tonga-2/"
+    },
+    {
+      "id": "region:tongatapu-maufanga-umusi-tonga",
+      "n": "Tongatapu: Maʻufanga / ʻUmusi",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Maʻufanga and ʻUmusi, eastern Nukuʻalofa, Tongatapu; Tupuʻanga roastery and cooperative farms.",
+      "alt": "About 400 m.",
+      "lo": 400,
+      "hi": 400,
+      "harvest": "January–August; harvest season adds up to 20 staff.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8],
+      "proc": "Handpicked, processed, roasted, ground and packaged locally; organic system.",
+      "vars": "Arabica.",
+      "cup": "Mild flavour, soft acidity and good body; described as strong with fine acidity.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Visit Tupuʻanga’s café and roastery near Maʻufanga/ʻUmusi for coffee, informal roasting-area tour and packaged beans.",
+      "src": "https://www.javawithoutborders.com/tonga-coffee/"
+    },
+    {
+      "id": "region:tongatapu-vaini-malapo-tonga",
+      "n": "Tongatapu: Vaini & Malapo",
+      "x": -0.663,
+      "y": 1.167,
+      "area": "Vaini Village and Malapo, western Tongatapu; Tinopai Farm and historic Royal Coffee estates.",
+      "alt": "About 400 m.",
+      "lo": 400,
+      "hi": 400,
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft acidity, good body, distinctive coastal character; Tinopai serves farm-roasted coffee with coconut cream.",
+      "near": "Vainī",
+      "lat": -21.19292,
+      "lon": -175.17678,
+      "visit": "Book the 2-hour Tinopai Estate tour in Vaini/Malapo: plantation walk among 200+ trees, coconut workshop, and farm-roasted coffee tasting.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "id": "region:tropa-estate-tonga",
+      "n": "Tropa Estate",
+      "x": -1.078,
+      "y": 2.119,
+      "area": "Tropa Estate, Tongatapu; 3.5 ha owned by Lisiate Akolo.",
+      "harvest": "January–August; flowering September–December.",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Full washed and natural fermentation; 100% sun-dried.",
+      "vars": "Arabica.",
+      "cup": "Soft, sweet aroma and rustic flavour; medium roast.",
+      "near": "Tongatapu (Nuku'alofa)",
+      "lat": -21.13938,
+      "lon": -175.2018,
+      "visit": "Listed among 15 Royal Tonga small estates; no standalone public visit details found.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:to-d5cb4091",
+      "n": "Coffee with condensed milk",
+      "ing": "Brewed or instant coffee, tinned condensed milk; quantities not stated",
+      "how": "Serve simple coffee with condensed milk stirred to taste, a common Tongan home style.",
+      "src": "https://en.wikipedia.org/wiki/Culture_of_Tonga"
+    },
+    {
+      "id": "recipe:to-ee8ab392",
+      "n": "Tinopai Estate coffee with coconut cream",
+      "ing": "Farm-roasted Tongan Arabica coffee; freshly scraped coconut cream",
+      "how": "Coffee brewed fresh at Vaini estate and served with a side of fresh coconut cream to sip alongside",
+      "src": "https://www.tongatourism.travel/see-and-do/tinopai-tour"
+    },
+    {
+      "id": "recipe:to-62a278dd",
+      "n": "Tongan plunger coffee",
+      "ing": "Tongan Arabica beans (Tupu'anga or Kingdom Koffie), hot water",
+      "how": "Blooms and presses in a French press, the French-influenced home standard in Tonga",
+      "src": "https://bunaa.de/en/tonga-2/"
+    },
+    {
+      "id": "recipe:to-42d90b1c",
+      "n": "Utuongo coconut cappuccino",
+      "ing": "Espresso, steamed milk, coconut syrup",
+      "how": "Cappuccino made at Utuongo Cafe with coconut syrup added in place of vanilla",
+      "src": "https://www.connollycove.com/tonga-your-comprehensive-guide-11-ideas/"
+    },
+    {
+      "id": "recipe:to-e2a898df",
+      "n": "Veihalo (served with coffee at Weta trailer)",
+      "ing": "Juice and flesh of 3 young green coconuts, 1 cup tapioca flour, raw sugar, lemon",
+      "how": "Blend coconut flesh with juice, simmer, thicken with tapioca slurry; serve in coconut shells alongside coffee",
+      "src": "https://www.pacificislandfoodrevolution.com/recipes/francis-and-tupous-veihalo/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press",
+      "use": "Makes plunger coffee from local beans",
+      "src": "https://www.love2drinkcoffee.com/coffee-around-the-world/tonga",
+      "m": "press"
+    },
+    {
+      "n": "Drip brewer",
+      "use": "Brews drip coffee in homes and cafés",
+      "src": "https://www.love2drinkcoffee.com/coffee-around-the-world/tonga",
+      "std": "Drip coffee machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Espresso setup",
+      "use": "Prepares short black, flat white and latte",
+      "src": "https://www.love2drinkcoffee.com/coffee-around-the-world/tonga",
+      "std": "Espresso machine",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:to-cafe_tropicana-neiafu",
+      "n": "Cafe Tropicana",
+      "city": "Neiafu",
+      "kind": "Espresso café and travel hub",
+      "t": "cafe",
+      "why": "Vava'u's famous multi-service café distributing Kingdom Koffie and serving real espresso.",
+      "order": "Vanilla Coffee or Kingdom Koffie espresso",
+      "addr": "Fatafehi Road, opposite Jetsave, Neiafu",
+      "x": -3.309,
+      "y": 0.392,
+      "lat": -18.65194,
+      "lon": -173.98353,
+      "prec": "venue",
+      "hours": "Mon–Fri 07:00–14:00; Sat 07:00–13:00",
+      "web": "http://www.vavau.to/tropicana",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-18.651942%2C-173.983535",
+      "src": "https://www.tongatourism.travel/see-and-do/cafe-tropicana"
+    },
+    {
+      "id": "venue:to-coffee_post-nuku_alofa",
+      "n": "Coffee Post",
+      "city": "Nuku'alofa",
+      "kind": "Specialty coffee bar",
+      "t": "cafe",
+      "why": "Coffee bar inside the historic Tonga Post Office with local artwork and local beans.",
+      "order": "Freshly ground local coffee or Tonga Toast",
+      "addr": "Post Office Building, Taufa'ahau Road",
+      "x": -1.047,
+      "y": 2.23,
+      "lat": -21.13317,
+      "lon": -175.19994,
+      "prec": "venue",
+      "hours": "Mon–Fri 06:30–16:00; Sat 06:30–12:30",
+      "web": "https://www.facebook.com/coffeeposttonga",
+      "said": "A 2024 traveller called the coffee at both Friends and Coffee Post awesome.",
+      "saidSrc": "https://wiwi.kiwi/2024/03/19/my-first-trip-to-tonga.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-21.133174%2C-175.199938",
+      "src": "https://www.tongatourism.travel/see-and-do/coffee-post-cafe"
+    },
+    {
+      "id": "venue:to-friends_cafe-nuku_alofa",
+      "n": "Friends Café",
+      "city": "Nuku'alofa",
+      "kind": "Historic café-restaurant",
+      "t": "heritage",
+      "why": "Café in a 100+-year-old colonial building and a central Nuku'alofa institution.",
+      "order": "Cappuccino or latte with cake",
+      "addr": "Taufa'ahau Road, opposite New Zealand High Commission",
+      "x": -1.046,
+      "y": 2.22,
+      "lat": -21.13372,
+      "lon": -175.19989,
+      "prec": "venue",
+      "hours": "Mon–Sat 07:00–22:00; closed Sun",
+      "web": "http://www.friendstonga.com/",
+      "reach": "Street parking at Taufa'ahau Road",
+      "said": "A 2025 reviewer called it the only decent café in Tonga for great coffee.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g294142-d1905517-Reviews-Friends_Cafe-Nuku_alofa_Tongatapu_Island.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-21.133721%2C-175.199892",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g294142-d1905517-Reviews-Friends_Cafe-Nuku_alofa_Tongatapu_Island.html"
+    },
+    {
+      "id": "venue:to-moli_green_cafe-nuku_alofa",
+      "n": "Moli Green Cafe",
+      "city": "Nuku'alofa",
+      "kind": "Health café with drive-thru",
+      "t": "cafe",
+      "why": "Industrial-style café serving locally roasted Kingdom Koffie beside health-focused smoothies.",
+      "order": "Banana Buzz coffee smoothie or Kingdom Koffie",
+      "addr": "Corner of Fatafehi Road and Laifone Road, Kolofo'ou",
+      "x": -1.05,
+      "y": 2.148,
+      "lat": -21.1378,
+      "lon": -175.20011,
+      "prec": "venue",
+      "hours": "Mon–Fri 07:00–16:00; Sat 07:00–13:00",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-21.137797%2C-175.20011",
+      "src": "https://tongapocketguide.com/best-cafes-in-tonga"
+    },
+    {
+      "id": "venue:to-tupu_anga_coffee_factory_and_cafe-nuku_alofa",
+      "n": "Tupu'anga Coffee Factory and Cafe",
+      "city": "Nuku'alofa",
+      "kind": "Farm-to-cup roastery café",
+      "t": "roastery",
+      "why": "Integrated Tongan roaster with free roasting-area tours and farm-made manioke chips.",
+      "order": "House-roasted coffee and Lu Sipi pie",
+      "addr": "Umusi Road, Ma'ufanga",
+      "x": -0.628,
+      "y": 1.89,
+      "lat": -21.15226,
+      "lon": -175.1747,
+      "prec": "venue",
+      "hours": "Mon–Fri 08:00–16:00; Sat 08:00–13:00; closed Sun",
+      "web": "http://www.madeintonga.com/tupuanga",
+      "said": "Visitors praise the hidden garden café, friendly staff, in-house chips and a short plant-to-cup tour.",
+      "saidSrc": "https://to.near-place.com/tupuanga-coffee-factory-and-cafe-nukualofa",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-21.152263%2C-175.174703",
+      "src": "https://to.near-place.com/tupuanga-coffee-factory-and-cafe-nukualofa"
+    },
+    {
+      "id": "venue:to-bellavista_cafe_restaurant-neiafu",
+      "n": "Bellavista Cafe & Restaurant",
+      "city": "Neiafu",
+      "kind": "Plaza café-restaurant",
+      "t": "cafe",
+      "why": "Italian-flavoured Vava'u plaza café with espresso drinks and fresh local seafood.",
+      "order": "Espresso coffee with fish of the day",
+      "addr": "Guttenbeil Plaza, Fatafehi Road",
+      "x": -3.309,
+      "y": 0.393,
+      "lat": -18.65155,
+      "lon": -173.98331,
+      "prec": "city",
+      "hours": "Mon–Sat 08:00–21:00",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bellavista%20Cafe%20%26%20Restaurant%2C%20Guttenbeil%20Plaza%2C%20Fatafehi%20Road%2C%20Tonga",
+      "src": "https://tongapocketguide.com/guide-to-the-best-eats-restaurants-in-vavau"
+    },
+    {
+      "id": "venue:to-coffee_tees-neiafu",
+      "n": "Coffee & Tees",
+      "city": "Neiafu",
+      "kind": "Café inside print shop",
+      "t": "cafe",
+      "why": "Compact Neiafu café where double shots are standard beside custom local printwear.",
+      "order": "Double-shot flat white or iced coffee",
+      "addr": "BSP building, corner of Fatafehi and Pouono Roads",
+      "x": -3.309,
+      "y": 0.393,
+      "lat": -18.65155,
+      "lon": -173.98331,
+      "prec": "city",
+      "hours": "Mon–Fri 08:30–16:00; Sat 08:30–12:00",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20%26%20Tees%2C%20BSP%20building%2C%20corner%20of%20Fatafehi%20and%20Pouono%20Roads%2C%20Tonga",
+      "src": "https://tongapocketguide.com/guide-to-the-best-eats-restaurants-in-vavau"
+    },
+    {
+      "id": "venue:to-kingdom_koffie-nuku_alofa",
+      "n": "Kingdom Koffie",
+      "city": "Nuku'alofa",
+      "kind": "Coffee plantation and brand",
+      "t": "farm",
+      "why": "Long-running Tongan plantation brand whose beans supply cafés across the islands.",
+      "order": "Freshly roasted medium or dark blend",
+      "addr": "Veitongo, Nuku'alofa 7110",
+      "x": -1.078,
+      "y": 2.209,
+      "lat": -21.13434,
+      "lon": -175.20181,
+      "prec": "city",
+      "hours": "Mon–Fri 09:00–17:00",
+      "web": "https://www.facebook.com/805069772862423/",
+      "said": "A 2014 reviewer said staff were friendly and showed visitors how the plantation works.",
+      "saidSrc": "https://www.tripadvisor.ca/ShowUserReviews-g294142-d4587796-r331692843-Kingdomkoffie-Nuku_alofa_Tongatapu_Island.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kingdom%20Koffie%2C%20Veitongo%2C%20Nuku%27alofa%207110%2C%20Tonga",
+      "src": "https://www.restaurants10.com/TO/Nuku%60alofa/805069772862423/Kingdom-Koffie"
+    },
+    {
+      "id": "venue:to-kuinita_s_coffee-nuku_alofa",
+      "n": "Kuinita's Coffee",
+      "city": "Nuku'alofa",
+      "kind": "Container café",
+      "t": "cafe",
+      "why": "Container café with a large undercover deck on the west-side route.",
+      "order": "Iced coffee or lemon frappé",
+      "addr": "Hihifo Road, west side of Nuku'alofa",
+      "x": -1.078,
+      "y": 2.209,
+      "lat": -21.13434,
+      "lon": -175.20181,
+      "prec": "city",
+      "hours": "Mon–Fri 06:00–18:00; Sat 13:00–19:00; closed Sun",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kuinita%27s%20Coffee%2C%20Hihifo%20Road%2C%20west%20side%20of%20Nuku%27alofa%2C%20Tonga",
+      "src": "https://tongapocketguide.com/best-cafes-in-tonga"
+    },
+    {
+      "id": "venue:to-siva_s_dream_cafe-nuku_alofa",
+      "n": "Siva's Dream Cafe",
+      "city": "Nuku'alofa",
+      "kind": "Village café",
+      "t": "cafe",
+      "why": "Locally run west-Tongatapu village café worth leaving Nuku'alofa to visit.",
+      "order": "Coffee with Waimanalo Burger or chicken pasta",
+      "addr": "Signposted off Hihifo Road, Te'ekiu village",
+      "x": -1.078,
+      "y": 2.209,
+      "lat": -21.13434,
+      "lon": -175.20181,
+      "prec": "city",
+      "hours": "Tue–Sat 08:00–20:00",
+      "reach": "Signposted off Hihifo Road to Te'ekiu village",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Siva%27s%20Dream%20Cafe%2C%20Signposted%20off%20Hihifo%20Road%2C%20Te%27ekiu%20village%2C%20Tonga",
+      "src": "https://tongapocketguide.com/best-cafes-in-tonga"
+    }
+  ],
+  "towns": [
+    ["Nuku‘alofa", -1.067, 2.165, 22400],
+    ["Neiafu", -3.309, 0.393, 3825],
+    ["Vainī", -0.663, 1.167, 3295],
+    ["Veitongo", -1.255, 1.311, 1411]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.06], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Coffee as hospitality",
+      "d": "Serving kofi to guests signals welcome and respect; it accompanies visits and community gatherings.",
+      "src": "https://sagedatum.com/blogs/languages/what-is-coffee-in-tongan"
+    },
+    {
+      "n": "Condensed-milk everyday coffee",
+      "d": "Away from Nuku'alofa, everyday coffee is often cheap instant served with tinned condensed milk.",
+      "src": "https://en.wikipedia.org/wiki/Culture_of_Tonga"
+    },
+    {
+      "n": "French press habit",
+      "d": "French-influenced plunger (French press) brewing is the traditional home method rather than espresso.",
+      "src": "https://bunaa.de/en/tonga-2/"
+    },
+    {
+      "n": "Kava over coffee",
+      "d": "Kava is the ceremonial drink, consumed before/after Sunday church; coffee owns morning, breakfast and work occasions instead.",
+      "src": "https://www.javawithoutborders.com/coffee-in-tonga/"
+    },
+    {
+      "n": "Regional difference",
+      "d": "Vava'u has fewer espresso spots (Café Tropicana, Coffee and Tees); Tongatapu's capital holds the specialty scene.",
+      "src": "https://www.vavau.to/Cruising_Guide3.pdf"
+    },
+    {
+      "n": "Sunday closures",
+      "d": "Most Nuku'alofa cafés (Kuinita's, Tupu'anga) close Sundays; no trade allowed, so plan coffee runs Mon–Sat.",
+      "src": "https://www.workfromanywhere.co/cities/nukualofa/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Ko e tohi totongi, kātaki",
+      "d": "The bill, please",
+      "use": "Request the bill when finished",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "Ko ʻeni",
+      "d": "This one",
+      "use": "Point at a menu item or bean bag",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "Kofi",
+      "d": "Coffee",
+      "use": "Say at any counter to order a coffee",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "Taʻe",
+      "d": "Without...",
+      "use": "Prefix to omit an ingredient, e.g. taʻe suka (no sugar)",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "ʻAki e kaati",
+      "d": "By card",
+      "use": "Choose card payment",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "ʻAki e paʻanga",
+      "d": "In cash",
+      "use": "Pay in Tongan paʻanga; some cafés are cash-only",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "ʻOku fiha?",
+      "d": "How much is it?",
+      "use": "Ask the price of beans or a drink",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    },
+    {
+      "n": "ʻOku ou loto ke maʻu",
+      "d": "I would like...",
+      "use": "Polite opener before naming your drink",
+      "src": "https://worldly.academy/words/tongan/ordering"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Chocolate & Coffee Show Pacific Hub",
+      "d": "Tup'u'anga and other Pacific producers exhibit Tonga coffee on the PTI Pacific stand.",
+      "when": "September",
+      "m": 9,
+      "city": "Auckland",
+      "src": "https://www.rnz.co.nz/news/pacific/340002/chocolate-and-coffee-from-the-pacific-on-show-new-zealand"
+    },
+    {
+      "n": "Heilala Best Chef & Bartender Competition",
+      "d": "Heilala Festival's best bartender/chef competition, part of Tonga's biggest July festival week.",
+      "when": "June",
+      "m": 6,
+      "city": "Nuku'alofa",
+      "x": -1.067,
+      "y": 2.165,
+      "src": "https://matangitonga.to/2024/06/25/prizes-all-best-chef-and-bartender-competition-2024"
+    },
+    {
+      "n": "Royal Agricultural and Industrial Show",
+      "d": "National farming fair where island growers compete with produce; coffee among local crops shown.",
+      "when": "November",
+      "m": 11,
+      "city": "Nuku'alofa",
+      "x": -1.067,
+      "y": 2.165,
+      "src": "https://thingstodointonga.com/events/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "7.00 TOP",
+      "y": 2026,
+      "city": "Nuku'alofa",
+      "src": "https://hikersbay.com/prices/tonga/nuku%60alofa?lang=en"
+    },
+    {
+      "n": "Espresso at Kuinita's Coffee",
+      "p": "4 TOP",
+      "y": 2026,
+      "city": "Nuku'alofa",
+      "src": "https://www.workfromanywhere.co/cities/nukualofa/"
+    },
+    {
+      "n": "Small café coffee",
+      "p": "7–10 TOP",
+      "y": 2024,
+      "city": "Tonga (Nuku'alofa)",
+      "src": "https://tongapocketguide.com/what-is-the-cost-of-food-in-tonga"
+    },
+    {
+      "n": "Tupu'anga whole bean 1kg",
+      "p": "100 TOP",
+      "y": 2021,
+      "city": "Nuku'alofa",
+      "src": "https://koryogroup.com/blog/best-coffee-in-tonga-tonga-travel-guide"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Tropicana",
+      "city": "Neiafu, Vava'u",
+      "d": "Vava'u's espresso stop; retail Kingdom Koffee in extra-dark, dark or medium roast",
+      "src": "https://www.vavau.to/Cruising_Guide3.pdf"
+    },
+    {
+      "n": "Coffee Post",
+      "city": "Nuku'alofa CBD",
+      "d": "Post Office Building café serving freshly ground local coffee; try their standard espresso drinks",
+      "src": "https://www.tongatourism.travel/see-and-do/coffee-post-cafe"
+    },
+    {
+      "n": "Kingdom Koffie",
+      "city": "Veitongo/Vaini, Tongatapu",
+      "d": "Tonga's longest-running local brand (~25 yrs); buy medium/dark roast black-bag beans",
+      "src": "https://koryogroup.com/blog/best-coffee-in-tonga-tonga-travel-guide"
+    },
+    {
+      "n": "Tinopai Estate",
+      "city": "Vaini, Tongatapu",
+      "d": "Family farm roasting its own beans; farm tour with coffee and coconut cream tasting",
+      "src": "https://www.tongatourism.travel/see-and-do/tinopai-tour"
+    },
+    {
+      "n": "Tupu'anga Coffee",
+      "city": "Nuku'alofa (Popua, Umusi Rd)",
+      "d": "100% organic Tongan Arabica; buy whole bean or vanilla-flavoured ground, plus on-site café",
+      "web": "https://tupuanga.com/",
+      "src": "https://tupuanga.com/our-story/"
+    },
+    {
+      "n": "Weta Coffee",
+      "city": "Nuku'alofa",
+      "d": "NZ artisan roaster's trailer; pricey specialty espresso, also serves veihalo",
+      "src": "https://koryogroup.com/blog/best-coffee-in-tonga-tonga-travel-guide"
+    }
+  ],
+  "history": [
+    {
+      "n": "1870s plantation mandate",
+      "y": "1870s",
+      "s": 1870,
+      "d": "Missionary Shirley Baker had landowners plant at least 50 coffee trees each under King George Tupou I.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "n": "19th-century planting mandate",
+      "y": "1870s",
+      "s": 1870,
+      "d": "Rev. Shirley Baker, prime minister under King George Tupou I, required landowners to plant at least 500 cotton and 50 coffee trees; coffee never became commercial.",
+      "src": "https://www.specialtycoffee.jp/beans/252.html"
+    },
+    {
+      "n": "Government coffee project begins",
+      "y": "1973",
+      "s": 1973,
+      "d": "MAF research director Haniteli Fa'anu'us began export-crop trials; Caturra planted at Vaini with French help.",
+      "src": "https://bunaa.de/en/tonga-2/"
+    },
+    {
+      "n": "Research-led coffee revival",
+      "y": "1973",
+      "s": 1973,
+      "d": "Hanuteli Fa’anunus, Director of the Research Department of Tonga’s Ministry of Agriculture, Forestry and Food, led work on export crops; French-assisted variety trials followed over the next five years.",
+      "src": "https://bunaa.de/en/tonga-2/"
+    },
+    {
+      "n": "French coffee project starts",
+      "y": "1980",
+      "s": 1980,
+      "d": "A French-backed coffee project began, with Arabica trials, botanical collections and processing work running through the early 1990s.",
+      "src": "https://www.javawithoutborders.com/coffee-in-tonga/"
+    },
+    {
+      "n": "French coffee mission",
+      "y": "1983",
+      "s": 1983,
+      "d": "French-backed CIRAD mission ran Arabica trials and the Lafalafa demonstration plot.",
+      "src": "https://agritrop.cirad.fr/351617"
+    },
+    {
+      "n": "Lafalafa trial plot visited",
+      "y": "1983",
+      "s": 1983,
+      "d": "The first Lafalafa demonstration parcel was inspected under a French coffee mission; coffee was seen as a possible intercrop in coconut plantations.",
+      "src": "https://agritrop.cirad.fr/351617"
+    },
+    {
+      "n": "End of French support",
+      "y": "1999",
+      "s": 1999,
+      "d": "French assistance ended with about 40 growers and 21,000 trees; South Seas Coffee took over.",
+      "src": "https://beanesis.com/origins/tonga/"
+    },
+    {
+      "n": "Privatisation to South Seas Coffee",
+      "y": "1999",
+      "s": 1999,
+      "d": "South Seas Coffee bought the scheme in October 1999, when about 20,000 trees remained; France ended its assistance the same year.",
+      "src": "https://www.adb.org/sites/default/files/project-documents/37124-ton-tacr.pdf"
+    },
+    {
+      "n": "44,000 trees planted",
+      "y": "2000",
+      "s": 2000,
+      "d": "South Seas Coffee Company had planted 44,000 trees, planning 500,000 and US$2.5M exports.",
+      "src": "https://www.javawithoutborders.com/coffee-in-tonga/"
+    },
+    {
+      "n": "Tupu'anga founded",
+      "y": "2010",
+      "s": 2010,
+      "d": "Emeline and Alipate Mafile'o bought the former Royal Tongan Coffee Company, founding organic Tupu'anga.",
+      "src": "https://tupuanga.com/our-story/"
+    },
+    {
+      "n": "Tupu’anga acquisition",
+      "y": "2010",
+      "s": 2010,
+      "d": "Alipate and Emeline Mafile’o bought the former Royal Coffee business by tender and renamed it Tupu’anga Coffee.",
+      "src": "https://www.javawithoutborders.com/tonga-coffee/"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:to-62a278dd"}
+}

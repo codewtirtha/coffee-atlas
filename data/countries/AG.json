@@ -1,0 +1,632 @@
+{
+  "iso": "AG",
+  "name": "Antigua and Barbuda",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "no",
+  "culture": "Antigua’s coffee life blends home-style brewed coffee with a tourist-facing café scene centered on St. John’s. Coffee is usually imported and locally roasted, while daily drink culture also includes sweetened coffee, espresso drinks and bush teas. Local roasters supply many hotels and cafés, making fresh-roast coffee a distinctive island experience.",
+  "cultureSrc": "https://www.love2drinkcoffee.com/coffee-around-the-world/antigua-and-barbuda",
+  "growing": "Antigua and Barbuda does not commercially grow coffee; reported coffee exports are largely repackaged imports. A 2023 IICA project report cited in 2026 found the country exports virtually no domestically grown food.",
+  "growingSrc": "https://www.cijn.org/growing-imports-shrinking-farms-antiguas-food-security-challenges/",
+  "capital": "St. John's",
+  "lang": "en-GB",
+  "top": 246,
+  "recipes": [
+    {
+      "id": "recipe:ag-524baadc",
+      "n": "Bulletproof Coffee",
+      "ing": "Espresso blended with unrefined cold-pressed coconut oil.",
+      "how": "Served as a liquid-breakfast style coffee.",
+      "src": "https://kaffeine10.ps.me/"
+    },
+    {
+      "id": "recipe:ag-ba595a23",
+      "n": "Cafe Calypso",
+      "ing": "Coffee, rum and whipped cream.",
+      "how": "Served as a specialty coffee drink.",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {
+      "id": "recipe:ag-24ba2ace",
+      "n": "Espresso Cocktail",
+      "ing": "Espresso, vanilla ice cream and Bailey's.",
+      "how": "Espresso served with vanilla ice cream topped with Bailey's.",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {
+      "id": "recipe:ag-b6cbf4d3",
+      "n": "Hemingways Coffee",
+      "ing": "Coffee, rum and vanilla ice cream.",
+      "how": "Served as a specialty coffee cocktail at Hemingways.",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {
+      "id": "recipe:ag-53aec32b",
+      "n": "Ruminiscing",
+      "ing": "2 oz coffee or espresso, 1 oz melted chocolate, 2 oz English Harbour rum, 5 dashes Angostura bitters, 1 oz Frangelico, ice, foamed milk, nutmeg",
+      "how": "Shake with ice for a couple of minutes, strain into a coupe, top with foamed milk and grated nutmeg.",
+      "src": "https://www.uncommoncaribbean.com/antigua/ruminiscing-chocolate-coffee-rum-cocktail-sugar-ridge-antigua/"
+    },
+    {
+      "id": "recipe:ag-cf1c8181",
+      "n": "Spanish Latte",
+      "ing": "Espresso, condensed milk and cold milk.",
+      "how": "Shaken over ice for a creamy sweet coffee drink.",
+      "src": "https://kaffeine10.ps.me/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Brews espresso, including from Primo Espresso, a signature blend of local roaster Carib Bean.",
+      "src": "https://visitantiguabarbuda.com/destinations/carib-bean-coffee-roasters",
+      "m": "espresso"
+    },
+    {
+      "n": "Cocktail shaker",
+      "use": "Shakes coffee, rum and chocolate together for the Ruminiscing.",
+      "src": "https://www.uncommoncaribbean.com/antigua/ruminiscing-chocolate-coffee-rum-cocktail-sugar-ridge-antigua/",
+      "m": "shaker"
+    },
+    {
+      "n": "Coupe glass",
+      "use": "Serves the strained Ruminiscing coffee cocktail.",
+      "src": "https://www.uncommoncaribbean.com/antigua/ruminiscing-chocolate-coffee-rum-cocktail-sugar-ridge-antigua/",
+      "std": "Cup, mug or glass",
+      "m": "glass",
+      "l": "coupe"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ag-cafe_bella-st_john_s",
+      "n": "Café Bella",
+      "city": "St. John's",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Bright modern St. John’s café popular for value lunches and all-day coffee.",
+      "order": "Coffee, cappuccino, salad or breakfast",
+      "addr": "Friars Hill Road",
+      "x": 1.604,
+      "y": -1.932,
+      "lat": 17.1316,
+      "lon": -61.83583,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:00–16:00; Sat 8:00–15:00; closed Sun",
+      "web": "https://facebook.com/861203803943818",
+      "said": "A visitor said the coffee arrives hot and the salads are excellent.",
+      "saidSrc": "https://exa.ai/library/place/tmswj5vfx82",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.131598%2C-61.835827",
+      "src": "https://www.visitantiguabarbuda.com/culinary/cafe-bella/"
+    },
+    {
+      "id": "venue:ag-ground_up_cafe-antigua",
+      "n": "Ground Up Cafe",
+      "city": "Antigua",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Inexpensive neighbourhood café praised for bagels and pleasant ambiance.",
+      "order": "Bagel delight, pastries or coffee",
+      "addr": "Tyrell's Main Road",
+      "x": 1.983,
+      "y": -2.779,
+      "lat": 17.04466,
+      "lon": -61.79516,
+      "prec": "venue",
+      "hours": "Mon 6:00–16:00; Tue–Wed 6:00–16:30; Thu–Sun 6:00–19:00",
+      "said": "Visitors described the food and coffee as delicious with friendly service.",
+      "saidSrc": "https://exa.ai/library/place/v4j4xm1h3b1",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.044665%2C-61.795156",
+      "src": "https://www.antiguasearch.com/blog/ground-up-cafe-antigua-complete-2026-coffee-all-day-dining-guide"
+    },
+    {
+      "id": "venue:ag-kaffeine-cedar_grove",
+      "n": "Kaffeine",
+      "city": "Cedar Grove",
+      "kind": "Micro-roastery café",
+      "t": "roastery",
+      "why": "Cedar Grove café now includes a small-batch micro roastery on site.",
+      "order": "Espresso, signature iced drink or matcha",
+      "addr": "Bay Gardens, Hodges Bay Main Road",
+      "x": 1.783,
+      "y": -1.588,
+      "lat": 17.16697,
+      "lon": -61.81657,
+      "prec": "venue",
+      "hours": "Mon–Sat 7:00–17:00; Sun 9:00–14:00",
+      "web": "https://kaffeine10.ps.me/",
+      "said": "Visitors found well-balanced espresso, creative specialty drinks and fresh pastries.",
+      "saidSrc": "https://exa.ai/library/place/nh8qcygz6yw",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.166969%2C-61.816566",
+      "src": "https://wanderboat.ai/restaurants/antigua-and-barbuda/antigua/kaffeine/GAZt_3C7RmKBdtWVkIO7LQ"
+    },
+    {
+      "id": "venue:ag-petal_s_cafe-jolly_harbour",
+      "n": "Petal's Cafe",
+      "city": "Jolly Harbour",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Locally owned container-village café serving Caribbean breakfasts and quality coffee.",
+      "order": "Cappuccino, latte, pancakes or roti",
+      "addr": "3478+R6V",
+      "x": 1.159,
+      "y": -2.581,
+      "lat": 17.06506,
+      "lon": -61.88362,
+      "prec": "venue",
+      "hours": "Mon–Sat 7:00–16:00; closed Sun",
+      "web": "https://m.facebook.com/petalcafe1/",
+      "reach": "Container village in Jolly Harbour",
+      "said": "Visitors noted high-quality coffee and lattes in a casual shaded setting.",
+      "saidSrc": "https://exa.ai/library/place/llf5cjyctvr",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.065061%2C-61.883619",
+      "src": "https://petalscafeantigua.com/"
+    },
+    {
+      "id": "venue:ag-likealatte_antigua-st_john_s",
+      "n": "Likealatte Antigua",
+      "city": "St. John's",
+      "kind": "Café restaurant",
+      "t": "cafe",
+      "why": "Home-style café close to the airport with full meals and extensive drink menu.",
+      "order": "Latte, iced coffee, omelette or brunch plate",
+      "addr": "Sir George Walter Highway, On Airport Road",
+      "x": 1.888,
+      "y": -1.935,
+      "lat": 17.13131,
+      "lon": -61.80525,
+      "prec": "address",
+      "hours": "Closed Sun; Mon 8:00–20:00; Tue–Thu 8:00–22:00; Fri–Sat 8:00–22:00",
+      "reach": "On Airport Road near the airport",
+      "said": "A reviewer praised friendly staff, cozy atmosphere and reliable service across visits.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g147243-d23746899-Reviews-Likealatte_Antigua-St_John_s_Saint_John_Parish_Antigua_Antigua_and_Barbuda.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.131313%2C-61.80525",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g147243-d23746899-Reviews-Likealatte_Antigua-St_John_s_Saint_John_Parish_Antigua_Antigua_and_Barbuda.html"
+    },
+    {
+      "id": "venue:ag-hot_spot_cafe-english_harbour",
+      "n": "Hot Spot Café",
+      "city": "English Harbour",
+      "kind": "Waterfront café",
+      "t": "cafe",
+      "why": "Historic dockyard setting with direct views of super yachts entering English Harbour.",
+      "order": "Coffee with smooth creamy topping and English breakfast muffin",
+      "addr": "265P+78F, Nelson's Dockyard",
+      "x": 2.272,
+      "y": -3.134,
+      "lat": 17.00819,
+      "lon": -61.7642,
+      "prec": "venue",
+      "hours": "Sun–Tue, Fri–Sat 7:00–15:30; Wed–Thu 7:00–22:00",
+      "web": "https://www.facebook.com/Hot-Spot-Cafe-244780285865022/",
+      "reach": "Quayside in Nelson's Dockyard",
+      "said": "A guest called the waterfront location outstanding and the coffee exceptional with a creamy topping.",
+      "saidSrc": "https://wanderlog.com/place/details/7853944/hot-spot-caf%C3%A9",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.008187%2C-61.764203",
+      "src": "https://wanderlog.com/place/details/7853944/hot-spot-caf%C3%A9"
+    },
+    {
+      "id": "venue:ag-street_blends-st_john_s",
+      "n": "Street Blends",
+      "city": "St. John's",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Trendy window-side café near the pier with creative frappe and matcha drinks.",
+      "order": "Iced matcha, black ice coffee or Caramel Toffee Mocha frappe",
+      "addr": "45F4+784, Newgate St",
+      "x": 1.526,
+      "y": -2.015,
+      "lat": 17.12314,
+      "lon": -61.84417,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:00–17:00; Sat 8:00–17:00; Sun 9:00–15:00",
+      "web": "https://streetblends.com/",
+      "reach": "Short walk from cruise ship docks",
+      "said": "A visitor called the iced matcha with coconut milk and hazelnut a top matcha experience.",
+      "saidSrc": "https://wanderlog.com/place/details/9051682/street-blends--newgate-st",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.123137%2C-61.844172",
+      "src": "https://wanderlog.com/place/details/9051682/street-blends--newgate-st"
+    },
+    {
+      "id": "venue:ag-the_larder-st_john_s",
+      "n": "The Larder",
+      "city": "St John's",
+      "kind": "Cafe and deli",
+      "t": "cafe",
+      "why": "Cafe, pizza and ice cream",
+      "order": "Coffee with oat milk",
+      "addr": "Friars Hill Road",
+      "x": 1.607,
+      "y": -1.854,
+      "lat": 17.13963,
+      "lon": -61.83542,
+      "prec": "venue",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.139627%2C-61.835423",
+      "src": "https://www.luxurylocations.com/magazine/discover-365/d365-1-coffee-time"
+    },
+    {
+      "id": "venue:ag-carib_bean_coffee_roasters-english_harbour",
+      "n": "Carib Bean Coffee Roasters",
+      "city": "English Harbour",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Working fluid-bed roastery overlooking Falmouth Harbour where beans are roasted daily.",
+      "order": "Primo Espresso, iced coffee, rum frappe or freshly roasted beans",
+      "addr": "Horsford Hill, Liberta",
+      "x": 2.277,
+      "y": -3.127,
+      "lat": 17.00887,
+      "lon": -61.76364,
+      "prec": "city",
+      "hours": "Nov–May Mon–Fri 8:00–3:30; Jun–Oct Tue–Fri 8:00–2; closed weekends",
+      "web": "https://www.caribbeancoffeeroasters.com/roastery",
+      "reach": "Hilltop near Falmouth Harbour, Antigua",
+      "said": "Visitors enjoyed iced coffee on a scenic verandah while watching the roastery machinery.",
+      "saidSrc": "https://www.tripadvisor.ie/Attraction_Review-g1006156-d3676641-Reviews-Carib_Bean_Coffee_Company-Falmouth_Saint_Paul_Parish_Antigua_Antigua_and_Barbuda.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Carib%20Bean%20Coffee%20Roasters%2C%20Horsford%20Hill%2C%20Liberta%2C%20Antigua%20and%20Barbuda",
+      "src": "https://www.caribbeancoffeeroasters.com/roastery"
+    },
+    {
+      "id": "venue:ag-marble_sweets-st_john_s",
+      "n": "Marble Sweets",
+      "city": "St John's",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Tucked-away spot with its own drinks",
+      "order": "Marble Macchiato",
+      "addr": "Marble Suites complex",
+      "x": 1.52,
+      "y": -2.06,
+      "lat": 17.11846,
+      "lon": -61.84485,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Marble%20Sweets%2C%20Marble%20Suites%20complex%2C%20Antigua%20and%20Barbuda",
+      "src": "https://luxurylocations.com/magazine/discover-365/d365-4-put-a-little-island-in-your-cup"
+    },
+    {
+      "id": "venue:ag-roca-jolly_harbour",
+      "n": "Roca",
+      "city": "Jolly Harbour",
+      "kind": "Bakery cafe",
+      "t": "cafe",
+      "why": "On-site bakery and food shop",
+      "order": "Coffee and an almond croissant",
+      "addr": "Sugar Ridge",
+      "x": 1.138,
+      "y": -2.583,
+      "lat": 17.06485,
+      "lon": -61.88591,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Roca%2C%20Sugar%20Ridge%2C%20Antigua%20and%20Barbuda",
+      "src": "https://luxurylocations.com/magazine/discover-365/d365-4-put-a-little-island-in-your-cup"
+    },
+    {
+      "id": "venue:ag-sips_tips-cedar_grove",
+      "n": "Sips & Tips",
+      "city": "Cedar Grove",
+      "kind": "Café lounge",
+      "t": "cafe",
+      "why": "Lively café-lounge known for coffee, cocktails, live music and reservations.",
+      "order": "Expertly crafted coffee, Caribbean brunch or rum punch",
+      "addr": "#102 North Walk Commercial Center, Cedar Grove Main Rd",
+      "x": 1.737,
+      "y": -1.637,
+      "lat": 17.16194,
+      "lon": -61.82151,
+      "prec": "city",
+      "web": "https://sipsandtips268.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sips%20%26%20Tips%2C%20%23102%20North%20Walk%20Commercial%20Center%2C%20Cedar%20Grove%20Main%20Rd%2C%20Antigua%20and%20Barbuda",
+      "src": "https://sipsandtips268.com/"
+    },
+    {
+      "id": "venue:ag-sips_tips-st_john_s",
+      "n": "Sips & Tips",
+      "city": "St John's",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "A place to slow down",
+      "addr": "End of Friars Hill Road",
+      "x": 1.52,
+      "y": -2.06,
+      "lat": 17.11846,
+      "lon": -61.84485,
+      "prec": "city",
+      "reach": "End of Friars Hill Road",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sips%20%26%20Tips%2C%20End%20of%20Friars%20Hill%20Road%2C%20Antigua%20and%20Barbuda",
+      "src": "https://luxurylocations.com/magazine/discover-365/d365-4-put-a-little-island-in-your-cup"
+    },
+    {
+      "id": "venue:ag-the_espresso_house-northern_antigua",
+      "n": "The Espresso House",
+      "city": "Northern Antigua",
+      "kind": "Grab-and-go bar",
+      "t": "cafe",
+      "why": "Creative coffees with doughnuts",
+      "order": "Coffee and a doughnut",
+      "x": 1.782,
+      "y": -1.59,
+      "lat": 17.16667,
+      "lon": -61.81667,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Espresso%20House%2C%20Northern%20Antigua%2C%20Antigua%20and%20Barbuda",
+      "src": "https://luxurylocations.com/magazine/discover-365/d365-4-put-a-little-island-in-your-cup"
+    },
+    {
+      "id": "venue:ag-tipsy_toast_cafe-st_john_s",
+      "n": "Tipsy Toast Cafe",
+      "city": "St. John's",
+      "kind": "Café-bar",
+      "t": "cafe",
+      "why": "Combines a coffee shop with a cocktail bar and boardwalk waterfront seating.",
+      "order": "Coffee with breakfast or tapas",
+      "addr": "Nevis Street, Redcliffe Quay",
+      "x": 1.547,
+      "y": -2.049,
+      "lat": 17.11963,
+      "lon": -61.84191,
+      "prec": "street",
+      "hours": "09:00–17:00",
+      "web": "https://tipsytoastcafe.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tipsy%20Toast%20Cafe%2C%20Nevis%20Street%2C%20Redcliffe%20Quay%2C%20Antigua%20and%20Barbuda",
+      "src": "https://tipsytoastcafe.com/"
+    },
+    {
+      "id": "venue:ag-the_cork_and_basket-english_harbour",
+      "n": "The Cork and Basket",
+      "city": "English Harbour",
+      "kind": "Deli cafe",
+      "t": "cafe",
+      "why": "Coffee, deli and afternoon wine",
+      "order": "Coffee and pecan pie",
+      "x": 2.277,
+      "y": -3.127,
+      "lat": 17.00887,
+      "lon": -61.76364,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Cork%20and%20Basket%2C%20English%20Harbour%2C%20Antigua%20and%20Barbuda",
+      "src": "https://www.luxurylocations.com/magazine/discover-365/d365-1-coffee-time"
+    }
+  ],
+  "towns": [
+    ["Saint John’s", 1.534, -2.036, 51737],
+    ["Northern Antigua", 1.782, -1.59, 6000],
+    ["Jolly Harbour", 1.133, -2.57, 855],
+    ["Cedar Grove", 1.771, -1.634, 789],
+    ["Falmouth", 2.112, -2.947, 619],
+    ["Antigua", 1.983, -2.779, 0],
+    ["English Harbour", 2.277, -3.127, 0],
+    ["St. John's area", 1.534, -2.036, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 125.0],
+      ["2015", 170.0],
+      ["2016", 112.0],
+      ["2017", 270.0],
+      ["2018", 267.0],
+      ["2019", 317.0],
+      ["2020", 272.0],
+      ["2021", 294.0],
+      ["2022", 349.0],
+      ["2023", 308.0]
+    ],
+    "per_capita_consumption": [["2019", 3.28], ["2020", 2.76], ["2021", 2.95], ["2022", 3.43]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Breakfast pairing",
+      "d": "Coffee commonly accompanies breakfast, pastries and marina-side meals rather than standing alone.",
+      "src": "https://www.javawithoutborders.com/antigua-and-barbuda-coffee/"
+    },
+    {
+      "n": "Check ABST",
+      "d": "ABST and service charges may be added; check the bill before tipping extra.",
+      "src": "https://swap.menu/guides/antigua-and-barbuda-food-guide"
+    },
+    {
+      "n": "Confirm currency",
+      "d": "Ask whether a price is EC$ or US$ because both use the $ sign.",
+      "src": "https://swap.menu/guides/antigua-and-barbuda-food-guide"
+    },
+    {
+      "n": "Greet first",
+      "d": "A time-of-day greeting before any request is basic politeness at counters and shops.",
+      "src": "https://swap.menu/guides/antigua-and-barbuda-food-guide"
+    },
+    {
+      "n": "Setting changes style",
+      "d": "St. John’s serves quick café coffee, while English Harbour and Falmouth lean to leisurely waterfront service.",
+      "src": "https://www.javawithoutborders.com/antigua-and-barbuda-coffee/"
+    },
+    {
+      "n": "Sweeten to taste",
+      "d": "Sugar is usually available and coffee is often sweetened to taste.",
+      "src": "https://www.javawithoutborders.com/antigua-and-barbuda-coffee/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Americano",
+      "d": "Espresso softened with hot water.",
+      "use": "Choose a lighter brewed-espresso taste.",
+      "src": "https://kaffeine10.ps.me/"
+    },
+    {
+      "n": "Bulletproof coffee",
+      "d": "Espresso blended with coconut oil.",
+      "use": "Ask for a richer liquid-breakfast drink.",
+      "src": "https://kaffeine10.ps.me/"
+    },
+    {
+      "n": "Cappuccino",
+      "d": "Espresso with steamed milk and foam.",
+      "use": "Classic café order, hot or iced.",
+      "src": "https://kaffeine10.ps.me/"
+    },
+    {
+      "n": "Crushed ice coffee",
+      "d": "Coffee served over crushed ice.",
+      "use": "Order a chilled everyday coffee.",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {
+      "n": "Double espresso",
+      "d": "Two espresso shots.",
+      "use": "Ask for extra strength.",
+      "src": "https://pekoe.ag/menu/street-blends"
+    },
+    {
+      "n": "EC or US?",
+      "d": "Ask whether the quoted price is Eastern Caribbean or US dollars.",
+      "use": "Clarify currency before paying.",
+      "src": "https://swap.menu/guides/antigua-and-barbuda-food-guide"
+    },
+    {
+      "n": "Espresso",
+      "d": "Small concentrated espresso shot.",
+      "use": "Order as a base drink or for coffee cocktails.",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {
+      "n": "Good morning / Good afternoon",
+      "d": "Time-of-day greeting expected before ordering.",
+      "use": "Say it to staff before making a request.",
+      "src": "https://swap.menu/guides/antigua-and-barbuda-food-guide"
+    },
+    {
+      "n": "Hemingways Coffee",
+      "d": "Espresso, rum and vanilla ice cream.",
+      "use": "Order a signature coffee cocktail.",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {
+      "n": "Latte",
+      "d": "Espresso with silky steamed milk.",
+      "use": "Order creamy, often with milk alternatives.",
+      "src": "https://kaffeine10.ps.me/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Carib Bean Open Roast Days",
+      "d": "Visitors can watch the fluid-bed roasting process at Carib Bean on Wednesday sessions.",
+      "when": "Weekly Wednesdays",
+      "city": "Falmouth",
+      "x": 2.112,
+      "y": -2.947,
+      "src": "https://day9.coffee/roasters/carib-bean-coffee"
+    },
+    {
+      "n": "FAB Fest",
+      "d": "Culinary Month’s signature food, art and beverage festival with chef and mixologist demos.",
+      "when": "May 2026",
+      "m": 5,
+      "city": "St. John's area",
+      "x": 1.534,
+      "y": -2.036,
+      "src": "https://www.antiguabarbudaculinarymonth.com/food-art-and-beverage-festival"
+    }
+  ],
+  "prices": [
+    {"n": "Cappuccino", "p": "$18", "y": 2026, "city": "Hodges Bay", "src": "https://kaffeine10.ps.me/"},
+    {
+      "n": "Cappuccino or latte",
+      "p": "EC$12",
+      "y": 2026,
+      "city": "St. John's",
+      "src": "https://hemingwayantigua.com/drinks-menu/"
+    },
+    {"n": "Espresso", "p": "EC$10", "y": 2026, "city": "St. John's", "src": "https://hemingwayantigua.com/drinks-menu/"},
+    {"n": "Latte", "p": "EC$14", "y": 2026, "city": "St. John's", "src": "https://pekoe.ag/menu/street-blends"}
+  ],
+  "roasters": [
+    {
+      "n": "Carib Bean Coffee Roasters",
+      "city": "Falmouth",
+      "d": "Buy Primo Espresso, Hurricane Brew or Classic Yachtsman beans.",
+      "web": "https://www.caribbeancoffeeroasters.com/",
+      "src": "https://www.caribbeancoffeeroasters.com/"
+    },
+    {
+      "n": "Kaffeine Micro Roastery",
+      "city": "Hodges Bay",
+      "d": "Buy island-roasted The Fix or First Ting 12oz bags.",
+      "web": "https://kaffeine10.ps.me/",
+      "src": "https://kaffeine10.ps.me/"
+    },
+    {
+      "n": "Petal's Café",
+      "city": "Jolly Harbour",
+      "d": "Locally owned café for coffee with Caribbean breakfast and lunch.",
+      "src": "https://www.luxurylocations.com/magazine/discover-365/d365-4-start-your-day-right-with-coffee-and-so-much-more"
+    },
+    {
+      "n": "Street Blends",
+      "city": "St. John's",
+      "d": "Try latte, flat white or iced cold brew at a quick-serve café.",
+      "web": "https://streetblends.com/",
+      "src": "https://pekoe.ag/menu/street-blends"
+    },
+    {
+      "n": "The Cork and Basket",
+      "city": "English Harbour",
+      "d": "Food emporium serving tea, coffee and fresh baked pastries.",
+      "src": "https://www.luxurylocations.com/magazine/discover-365/d365-4-start-your-day-right-with-coffee-and-so-much-more"
+    }
+  ],
+  "history": [
+    {
+      "n": "Carib Bean founded",
+      "y": "1997",
+      "s": 1997,
+      "d": "Carib Bean began roasting specialty coffee on Antigua, becoming its main commercial roaster.",
+      "src": "https://day9.coffee/roasters/carib-bean-coffee"
+    },
+    {
+      "n": "Hurricane Brew developed",
+      "y": "1998",
+      "s": 1998,
+      "d": "Carib Bean created Hurricane Brew, a five-Arabica blend, after Hurricane George.",
+      "src": "https://www.caribbeancoffeeroasters.com/coffee"
+    },
+    {
+      "n": "Cafe Go Go launched",
+      "y": "2015",
+      "s": 2015,
+      "d": "Carib Bean launched a scooter-based mobile espresso service called Cafe Go Go.",
+      "src": "https://antiguanice.com/client.php?id=1107&news=newslist"
+    },
+    {
+      "n": "Peruvian coffee added",
+      "y": "2024",
+      "s": 2024,
+      "d": "Carib Bean added certified fair-trade organic single-origin Peruvian coffee.",
+      "src": "https://antiguanice.com/client.php?id=1107&news=newslist"
+    },
+    {
+      "n": "Roastery refresh",
+      "y": "2024",
+      "s": 2024,
+      "d": "Carib Bean unveiled its revamped roastery space.",
+      "src": "https://antiguanice.com/client.php?id=1107&news=newslist"
+    }
+  ],
+  "ritual": {"k": "espresso", "recipe": "recipe:ag-ba595a23"}
+}

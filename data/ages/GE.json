@@ -1,0 +1,273 @@
+{
+  "ages": {
+    "1960": {
+      "w": {"g": "blouse", "c": "#cbbfd0", "l": "trouser", "d": "#6f6558", "x": [["jacket", "#433f49"], ["ear", "#d9a93c"]]},
+      "m": {"g": "jumper", "c": "#8a5a38", "l": "trouser", "d": "#8a5a38", "r": "crop", "b": 1, "x": [["jacket", "#6f6558"]]},
+      "h": {
+        "n": 6,
+        "p": "block",
+        "f": 1,
+        "w": "brick",
+        "c": "#a9a8a2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["bal", "orn"],
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["bal", "tab", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Ordinary woman: a plain bluza blouse tucked into a knee-length qvedakaba skirt, dark jacket, woven cloth, tights and medium heels; uncovered long hair, light make-up, small earrings.",
+          "B",
+          [43, 44]
+        ],
+        "m": [
+          "",
+          "Ordinary man: a Soviet-cut jacket over a shirt or logo sweatshirt, straight trousers and leather shoes; short uncovered hair, clean-shaven or moustached, mixing Soviet leftovers with Western sportswear.",
+          "B",
+          [44, 45]
+        ],
+        "h": [
+          "Stalinka",
+          "A modest three-storey brick-and-cinder-block apartment house, plain plastered walls, rectangular windows, balconies and a flat roof; restrained gray or ochre finish, larger decorated versions rising five or six storeys.",
+          "B",
+          [41, 42]
+        ],
+        "s": [
+          "Café Gabriadze",
+          "A street-level café front in a low-rise old-town masonry building, pale plaster, tall windows and a timber door beneath a deep wooden balcony; its terrace faces the clock tower, with a simple wall lamp.",
+          "B",
+          [2, 40]
+        ],
+        "l": [
+          "KamAZ",
+          "Boxy Soviet low-capacity cargo lorry, flatbed, six wheels, faded blue-green paint, carrying sacks or crates.",
+          "B",
+          [46, 47]
+        ],
+        "b": ["", "Black Sea cargo freighter.", "B", [46, 47]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#50719a", "x": [["jacket", "#8a6a4a"]]},
+      "m": {"g": "tee", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["jacket", "#a99c86"]]},
+      "h": {"n": 4, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "lamp", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "",
+          "A plain dark top, dark denim jeans or loose trousers, a season-layer jacket, and low-profile walking shoes; black and other dark neutrals are common, with denim and lighter shades among younger women.",
+          "A",
+          [51]
+        ],
+        "m": [
+          "",
+          "A dark or neutral jacket over a plain shirt or T-shirt, jeans or trousers, and comfortable sneakers: casual city wear, usually without a suit outside work or special occasions.",
+          "A",
+          [52]
+        ],
+        "h": [
+          "Khrushchyovka",
+          "Compact four- or five-storey apartment block, brick or reinforced-concrete panels, neutral-toned walls, small rectangular windows, flat roof; modest flats of about 31–58 m².",
+          "A",
+          [49, 50]
+        ],
+        "s": [
+          "Shavi",
+          "Street-level brick front, glass entrance with decorative artwork, round sign, and sticker-covered lamppost nearby; red-brown brick, clear glass.",
+          "A",
+          [48]
+        ],
+        "l": ["Road-freight lorry", "A 20-ton truck for flexible door-to-door loads.", "A", [53, 54]],
+        "b": ["", "Black Sea container ship, serving Georgian seaports.", "A", [53, 54]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "x": ["stp"]
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "keeper"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "th": ["cups", "computer"],
+      "sky": "day",
+      "snd": ["cups", "type", "voices", "music"],
+      "nm": "Gabriadze Theatre, Tbilisi",
+      "sg": "Café Gabriadze",
+      "wd": "არ იდარდო!",
+      "at": [41.696, 44.807],
+      "say": {
+        "p": [
+          "Gabriadze Theatre, Tbilisi",
+          "Nineteenth-century building on narrow cobbled Shavteli Lane; the adjoining café was one small room. Tile-faced steps carried its name, an overturned cart hung above the door, summer greenery crowded the entry.",
+          "B",
+          [26, 27]
+        ],
+        "x": [0, "Official opening 1995; some guides say 1996.", [28, 29]]
+      }
+    },
+    "1": {
+      "who": [{"g": "point", "h": "scoop", "r": "roaster"}, {"g": "rake", "h": "scoop", "r": "worker"}],
+      "th": ["roaster", "bottle", "sack", "packets"],
+      "sky": "day",
+      "snd": ["beans", "fire", "machine", "paper"],
+      "sg": "Le Café du Monde",
+      "wd": "Le Café du Monde",
+      "at": [41.705, 44.791],
+      "say": {"x": [1, "2010 installation reported; another account dates roasting to 2016.", [2, 30]]}
+    },
+    "2": {
+      "in": "lab",
+      "b": {"n": 2, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "flat", "o": "wide", "x": ["stp", "tab"], "z": "s"},
+      "who": [
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "lift", "r": "guest"},
+        {"g": "point", "h": "pot", "r": "roaster"}
+      ],
+      "pm": {
+        "g": "jumper",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#5f6672",
+        "r": "long",
+        "f": "sneak",
+        "x": [["apron", "#dccaa4"]]
+      },
+      "th": ["roaster", "bottle"],
+      "sky": "day",
+      "snd": ["grinder", "water", "cups", "voices"],
+      "nm": "Coffee Lab, Saburtalo, Tbilisi",
+      "at": [41.726, 44.755],
+      "say": {
+        "p": [
+          "Coffee Lab, Saburtalo, Tbilisi",
+          "Two-storey modern café, broad windows, glass door and flat roof; dark, brick and timber interior, seats upstairs. A paved terrace with communal tables faces a small park.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "A barista grinds and serves; local guests sit or work at communal tables. The barista in a dark cotton shirt, apron, trousers and trainers, hair tied back; guests in casual coats, sweaters, jeans and trainers.",
+          "B",
+          [33, 31]
+        ]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s"},
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "roaster"},
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "lift", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {"g": "jumper", "c": "#cbbfd0", "l": "trouser", "d": "#5f6672", "f": "sneak", "x": [["apron", "#433f49"]]},
+      "th": ["roaster", "bottle", "packets", "cups", "certificate"],
+      "sky": "day",
+      "snd": ["machine", "beans", "grinder", "cups"],
+      "nm": "Shavi Coffee Roasters, Vera, Tbilisi",
+      "sg": "Shavi Coffee Roasters",
+      "at": [41.704, 44.784],
+      "say": {
+        "p": [
+          "Shavi Coffee Roasters, Vera, Tbilisi",
+          "Compact ground-floor street frontage, pale rendered walls, glazed door and windows, flat roof; Hello Breakfast stands immediately left.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Owners attend the opening; a barista works the central counter as guests sit, work or watch a pour-over. Workers in cotton shirts, dark aprons, trousers and sneakers, hair uncovered; guests in coats, sweaters, jeans and sneakers.",
+          "B",
+          [35, 32]
+        ],
+        "t": [
+          "Giesen drum roaster",
+          "Boxy dark-steel body, top hopper and cooling tray, taller than a person’s waist; white Sanremo Café Racer at the bar. A hand-high kraft-brown, heat-sealed valve pouch with roasted beans; its label blank.",
+          "B",
+          [32, 33]
+        ],
+        "x": [1, "Beans came from abroad.", [33, 32]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#6b5138", "r": "flat", "o": "wide", "x": ["ver", "tab"], "z": "l"},
+      "who": [
+        {"g": "serve", "h": "cezve", "w": 0, "r": "barista"},
+        {"g": "serve", "h": "cup", "r": "visitor"},
+        {"g": "point", "h": "pot"}
+      ],
+      "pw": {"g": "blouse", "c": "#ece1c8", "l": "trouser", "d": "#50719a", "x": [["jacket", "#eae0c8"]]},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["apron", "#2f2b30"]]},
+      "th": ["espresso", "crate", "cezve", "grinder2", "sack"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Underwheel Club, Tbilisi",
+      "at": [41.695, 44.781],
+      "say": {
+        "p": [
+          "Underwheel Club, Tbilisi",
+          "A broad, low 1,200-m² event hall beneath the giant Ferris wheel; its front veranda faces the city. For a frontal set, a flat roof, dark walls, glazed doors and windows, paved terrace, park rides at either side and skyline beyond.",
+          "C",
+          [36, 37]
+        ],
+        "w": [
+          "Several baristas, exhibitors, visitors and children",
+          "Staff brew and explain; visitors taste, buy and watch; a DJ plays the terrace. A woman in a pale cotton shirt, blue jeans, light jacket, loose uncovered hair, flat shoes.",
+          "C",
+          [36, 38]
+        ],
+        "t": [
+          "Espresso machine",
+          "Waist-high, boxy metal case, group head, portafilter, steam wand, grinder; bags of beans and sample cups at the stand. A small copper, long-handled cezve sits in hot sand.",
+          "B",
+          [36, 38]
+        ],
+        "x": [0, "2023; opened 22 September at Underwheel Club, after postponement from May.", [38, 36]]
+      }
+    }
+  },
+  "f": [
+    [1990, 2004, "flag-of-georgia-19902004", "National flag of Georgia", 0],
+    [2000, 2004, "flag-of-georgia-19902004", "Georgian national flag (1990–2004 design)", 0],
+    [2004, 9999, "flag-of-georgia", "Five-Cross Flag of Georgia", 0]
+  ]
+}

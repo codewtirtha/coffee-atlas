@@ -1,0 +1,708 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "dress",
+        "c": "#efe4c9",
+        "n": "L",
+        "h": "veil",
+        "e": "#dbb79c",
+        "r": "bun",
+        "x": [["beads", "#c8952f"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "b": 1,
+        "x": [["sash", "#8a5a38"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["ver", "tab"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "t": ["espresso", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Vestido",
+          "Close-fitted, front-buttoned satin dress over a high-neck blouse, narrow sleeves opening at the cuffs, long skirt; mantilla over pinned hair with forehead curls, long earrings, gold watch chain, low black shoes.",
+          "B",
+          [83, 84]
+        ],
+        "m": [
+          "",
+          "Camisa sin cuello, roomy cotton bombacha, short dark corralera blouse, faja and leather botas; short-brimmed felt sombrero, short hair and moustache.",
+          "B",
+          [85, 86]
+        ],
+        "h": [
+          "Casa chorizo",
+          "One-storey, narrow brick house, pale plastered walls and flat azotea; tall street door and three windows, with rooms in a row opening onto a patio gallery.",
+          "B",
+          [81, 82]
+        ],
+        "s": [
+          "Café Tortoni",
+          "Ground-floor café in an Italianate two-storey townhouse; masonry front, street door and tall windows below the upper dwelling, a simple awning and wall lanterns.",
+          "B",
+          [30]
+        ],
+        "l": ["Ferrocarril del Oeste", "Steam locomotive pulling freight wagons on iron rails.", "B", [87, 88]],
+        "b": ["Vapor", "Steam vessel on the Río de la Plata.", "B", [87, 88]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a6a4a", "n": "M"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["ver", "tab", "yard", "orn"],
+        "z": "l"
+      },
+      "say": {
+        "w": [
+          "",
+          "Rural woman: camisa, bata and pollera—a shirt, loose dress and skirt—in light linen or canvas; canvas zapatillas.",
+          "B",
+          [92]
+        ],
+        "h": [
+          "Casa de patio",
+          "Earth-built rooms open onto a central courtyard; the traditional La Rioja corner house has a decorated façade with pilasters and cornices, and a gallery on masonry, timber and metal supports.",
+          "B",
+          [91]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "long",
+        "x": [["cardigan", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "polo",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {"n": 8, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {"n": 1, "p": "row", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da", "t": "#8a8d8c"},
+      "b": {"k": "box"},
+      "t": ["moka", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Mujer porteña",
+          "Bareheaded, hair loose; a cotton blouse or T-shirt with dark straight jeans, a light knit cardigan, low leather flats or platform shoes, muted colours and small earrings.",
+          "B",
+          [95, 96]
+        ],
+        "m": [
+          "Varón porteño",
+          "Bareheaded, short hair, clean-shaven; cotton polo or button-down shirt, dark straight jeans, light jacket in cool weather, clean leather shoes or sneakers, restrained colours.",
+          "B",
+          [97, 98]
+        ],
+        "h": [
+          "Departamento",
+          "Compact one-room flat in a modern apartment tower, with a separate small kitchen, bathroom and small balcony.",
+          "B",
+          [94]
+        ],
+        "s": [
+          "Café Tortoni",
+          "Street-front entrance beneath an iron-and-glass façade, with broad glazed panels and iron framing; the present frontage was added in 1918.",
+          "B",
+          [93]
+        ],
+        "l": [
+          "Camión semirremolque",
+          "White tractor cab, long grey box trailer, black multi-axle tyres; the main land-freight mode.",
+          "B",
+          [99, 100]
+        ],
+        "b": ["Buque portacontenedores", "Steel ocean-going ship serving Buenos Aires port.", "B", [99, 100]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "w": 0, "r": "waiter"},
+        {"g": "lift", "h": "cup", "w": 0, "r": "patron"},
+        {"g": "point", "h": "lamp"}
+      ],
+      "pw": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#2f2b30", "x": [["vest", "#433f49"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "x": [["vest", "#433f49"], ["apron", "#f6f0e1"], ["tie", "#7a2f2a"]]
+      },
+      "th": ["pot", "tray", "sugar", "lamp", "newspaper"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "chairs", "steps"],
+      "nm": "Café Tortoni, Buenos Aires",
+      "sg": "Tortoni",
+      "at": [-34.609, -58.378],
+      "say": {
+        "p": [
+          "Café Tortoni, Buenos Aires",
+          "At Rivadavia–Esmeralda, a modest one-storey limewashed masonry corner shop, tiled roof, timber door and tall street windows, low houses adjoining it, unpaved street.",
+          "C",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Touan tends the counter; one waiter carries cups to male patrons. Dark wool levitas and waistcoats, white cotton shirts, dark cravats, straight trousers and black leather shoes; short, neatly parted hair, hats removed indoors.",
+          "C",
+          [30, 32]
+        ],
+        "t": [
+          "Coffee pot",
+          "A hand-sized metal pot with rounded body, short spout, loop handle and lid; a pale ceramic cup and saucer, teaspoon, sugar bowl and flat metal tray; folded newspaper and water glass on the plain wooden table, each small beside a seated adult.",
+          "C",
+          [32, 33]
+        ],
+        "x": [1, "1858; first site at Rivadavia–Esmeralda, not Avenida de Mayo 825.", [30, 34]]
+      }
+    },
+    "1": {
+      "in": "office",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"},
+        {"g": "serve", "h": "scroll", "w": 0},
+        {"g": "point", "h": "pot", "w": 0, "r": "director"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "x": [["frock", "#433f49"], ["vest", "#f6f0e1"], ["neck", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["ink", "ledger"],
+      "sky": "day",
+      "snd": ["pen", "paper", "steps", "chairs"],
+      "nm": "Provincial Statistical Office, San Miguel de Tucumán",
+      "at": [-26.83, -65.203],
+      "say": {
+        "p": [
+          "Provincial Statistical Office, San Miguel de Tucumán",
+          "Near the main plaza, a compact one-storey plastered masonry office, tiled roof, timber door and shuttered windows; adjoining offices and shops, on a packed-earth street.",
+          "C",
+          [35, 36]
+        ],
+        "w": [
+          "Three male office workers",
+          "A director checks figures, one clerk writes, and an orderly carries papers. Dark wool levita or coat, waistcoat, white cotton shirt, dark neckcloth, trousers, leather shoes; short hair, bareheaded indoors.",
+          "B",
+          [36, 37]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {"n": 6, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["tab", "orn"], "z": "l"},
+      "who": [{"g": "pick", "h": "scroll", "r": "operator"}],
+      "th": ["map", "presswork", "ink"],
+      "sky": "day",
+      "snd": ["press", "wheels", "paper"],
+      "nm": "Editorial Atlántida, Buenos Aires",
+      "wd": "Mapa ilustrado d la Provincia de la Rioja",
+      "at": [-34.617, -58.374],
+      "say": {
+        "p": [
+          "Editorial Atlántida, Buenos Aires",
+          "Azopardo–México corner; broad, six-storey classical masonry frontage, regular windows and ironwork entrance, pale stone, flat roof terrace; paved city street and adjoining blocks.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "1933 Billiken La Rioja map",
+          "Thin landscape paper sheet, about 43 × 29 cm, colored pictorial map with Spanish text and index; heavy brown-paper album cover; iron press with turning cylinder, ink rollers, metal type and paper stack beside a standing worker.",
+          "B",
+          [40, 41]
+        ]
+      }
+    },
+    "3": {
+      "who": [{"g": "plant"}, {"g": "walk"}, {"g": "pour"}],
+      "th": ["tins"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["insects", "birds", "water", "leaves"],
+      "at": [-22.693, -64.562]
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "arch",
+        "x": ["ver", "bal", "arc"],
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "w": 0}, {"g": "point", "h": "scroll", "w": 0}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#8a6a4a", "n": "M"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44"},
+      "sex": "m",
+      "th": ["packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "chairs", "voices", "street"],
+      "nm": "Casa de Gobierno (former Club 20 de Febrero), Salta",
+      "wd": "Plan Cafeto",
+      "at": [-24.79, -65.411],
+      "say": {
+        "p": [
+          "Casa de Gobierno (former Club 20 de Febrero), Salta",
+          "Two main storeys in Paris-stone finish beneath a slate mansard; a double-height arcaded loggia frames the entrance, with upper openings onto a continuous balcony. It faces Plaza 9 de Julio across the paved plaza.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "Two men: Domingo Jakúlica hands the proposal to provincial interventor Ferdinando Pedrini. Both wear dark wool suits, white cotton shirts, subdued ties and black leather shoes; short, combed hair, no hats indoors.",
+          "C",
+          [47, 48]
+        ],
+        "t": [
+          "Plan Cafeto",
+          "A thin typewritten report, several off-white paper sheets with black text, held in a plain brown folder; a slim rectangular packet about forearm-width beside a seated man.",
+          "C",
+          [47, 49]
+        ]
+      }
+    },
+    "5": {
+      "in": "hall",
+      "b": {
+        "n": 7,
+        "p": "block",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["arc", "bal", "col", "orn", "twr"],
+        "z": "l"
+      },
+      "who": [{"g": "write", "h": "pen"}, {"g": "serve"}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#8a6a4a", "n": "M", "r": "curl"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44"},
+      "th": ["ink", "letter"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "voices", "chairs"],
+      "nm": "Palacio de la Legislatura de la Ciudad de Buenos Aires, Buenos Aires",
+      "wd": "LEY N° 35",
+      "at": [-34.61, -58.374],
+      "say": {
+        "p": [
+          "Palacio de la Legislatura de la Ciudad de Buenos Aires, Buenos Aires",
+          "Seven levels in French neoclassical style, gray-granite façade with Corinthian colonnades, balustraded balconies and rows of windows; its clock tower rises above the roofline.",
+          "B",
+          [51, 52]
+        ],
+        "w": [
+          "Two signatories",
+          "Aníbal Ibarra signs the law; parliamentary secretary Miguel Orlando Grillo handles the pages. Both wear dark wool suits, white cotton shirts, muted ties, short neat hair, no hats and black leather shoes.",
+          "C",
+          [53, 54]
+        ],
+        "t": [
+          "Ley 35",
+          "Several thin rectangular white sheets, black printed legal text with a signature block, stacked in an official folder beside a pen; pages about forearm-width beside a seated official.",
+          "C",
+          [55, 53]
+        ],
+        "x": [1, "The commission itself was not yet constituted.", [55, 56]]
+      }
+    },
+    "6": {
+      "in": "hall",
+      "b": {
+        "n": 7,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "wide",
+        "x": ["bal", "col", "twr"],
+        "z": "l"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "official"}, {"g": "point", "h": "scroll", "w": 0}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a6a4a"},
+      "sex": "m",
+      "th": ["letter", "ink", "cake"],
+      "sky": "day",
+      "snd": ["pen", "paper", "voices"],
+      "nm": "Palacio Legislativo de Buenos Aires, Monserrat",
+      "wd": "LEY N° 511",
+      "at": [-34.61, -58.374],
+      "say": {
+        "p": [
+          "Palacio Legislativo de Buenos Aires, Monserrat",
+          "Broad, seven-storey pale-stone façade, Corinthian columns, balconies and upper sculptures; a corner timber door, broad windows and high clock tower.",
+          "B",
+          [57, 58]
+        ],
+        "w": [
+          "",
+          "Two male officials sign the act, one writing and one checking the sheet; dark wool business suits, white cotton shirts, subdued ties, neat hair, no hats, polished leather shoes, papers in hand.",
+          "B",
+          [57]
+        ],
+        "t": [
+          "Ley 511",
+          "A white legal sheet with black type and signatures; the cafés it honored served espresso in small pocillos or handled jarritos, with soda water and a small biscuit.",
+          "B",
+          [57, 59]
+        ],
+        "x": [0, "2000; Buenos Aires City Legislature; the day honors Tortoni’s 1894 Avenida de Mayo entrance.", [57, 60]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "w": 0, "r": "grower"}, {"g": "plant", "h": "plant", "w": 0}],
+      "pm": {"g": "shirt", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "h": "cap", "e": "#433f49"},
+      "sex": "m",
+      "no": ["rows"],
+      "th": ["seeds", "shrub", "seedling"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "birds", "voices"],
+      "nm": "Lomas de Imbaud, Yerba Buena",
+      "wd": "cinco semillas de café",
+      "at": [-26.812, -65.298],
+      "say": {
+        "p": [
+          "Lomas de Imbaud, Yerba Buena",
+          "A shaded patio on the wooded piedmont, large trees sheltering a small coffee patch; a typical one-storey plastered masonry house behind it, pale walls, low tile roof, timber door and broad windows; fruit trees flank the bare-earth garden.",
+          "C",
+          [61, 62]
+        ],
+        "w": [
+          "",
+          "One male grower transplants the sprouts in his family garden. Typical workwear: cotton shirt, blue denim trousers, dark cloth cap over his hair, belt and sturdy leather shoes; he carries a seedling and hand trowel.",
+          "B",
+          [61, 62]
+        ],
+        "t": [
+          "Arabica Bourbon",
+          "Five Costa Rican seeds yielded three small green shoots, with paired leaves, moved beneath large trees; a short steel hand trowel opens the soil.",
+          "B",
+          [61, 62]
+        ],
+        "x": [0, "2010; Yerba Buena, Tucumán; seeds brought from Costa Rica.", [63, 64]]
+      }
+    },
+    "8": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "mansard",
+        "m": "slate",
+        "t": "#6d7480",
+        "i": 1,
+        "o": "sash",
+        "z": "l",
+        "sh": 1,
+        "x": ["col"]
+      },
+      "who": [{"g": "point", "h": "filter", "r": "barista"}, {"g": "drink", "h": "cup", "r": "visitor"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a6a4a", "x": [["jacket", "#8a7560"], ["apron", "#433f49"]]},
+      "th": ["espresso", "grinder2", "tray"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Four Seasons Hotel Buenos Aires, Buenos Aires",
+      "sg": "Exigí Buen Café",
+      "at": [-34.59, -58.383],
+      "say": {
+        "p": [
+          "Four Seasons Hotel Buenos Aires, Buenos Aires",
+          "Three-storey pale-stone mansion with red-brick vertical bands, paired Corinthian columns, tall windows and slate mansard roof beside a twelve-storey tower; a hotel salon holds tasting tables and coffee stands.",
+          "B",
+          [65, 66]
+        ],
+        "w": [
+          "",
+          "Two baristas face off; exhibitors explain their coffees as visitors sample. Baristas wear white cotton shirts, dark aprons, trousers and closed shoes, bareheaded.",
+          "B",
+          [65, 67]
+        ],
+        "t": [
+          "Espresso machine",
+          "Boxy stainless-steel commercial unit, waist-high, with group heads and handled portafilters; beside it a burr grinder with clear bean hopper and metal base.",
+          "B",
+          [68, 65]
+        ],
+        "x": [0, "25 September 2013; Buenos Aires, Argentina.", [65, 69]]
+      }
+    },
+    "9": {
+      "out": "street",
+      "b": {"n": 4, "p": "rect", "w": "plaster", "c": "#dfd0b0", "r": "flat", "o": "sash", "z": "m"},
+      "who": [
+        {"g": "serve", "r": "delegate"},
+        {"g": "read", "h": "ledger", "r": "chair"},
+        {"g": "point", "r": "member", "s": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a5a38"}}
+      ],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a5a38"},
+      "th": ["chairs", "letter"],
+      "sky": "grey",
+      "snd": ["paper", "voices"],
+      "nm": "International Coffee Organization headquarters, London",
+      "o": "GB",
+      "at": [51.517, -0.136],
+      "say": {
+        "p": [
+          "International Coffee Organization headquarters, London",
+          "A plain multi-storey mid-century office frontage on Berners Street; the ground-floor Council Chamber held the meeting, with a working room rather than a plaza, stage or market stalls.",
+          "B",
+          [70, 71]
+        ],
+        "w": [
+          "",
+          "About 210 delegates discuss and agree the proposed date, with chair Jawaid Akhtar presiding; member-government representatives and observers wear conventional business suits, shirts, ties or blouses, trousers or skirts and leather shoes, using papers and interpretation headsets.",
+          "B",
+          [70, 72]
+        ],
+        "x": [0, "7 March 2014 decision, London.", [73, 70]]
+      }
+    },
+    "10": {
+      "out": "square",
+      "who": [{"g": "lift", "h": "cup", "r": "server"}, {"g": "point", "h": "tool", "r": "barista"}, {"g": "shake"}],
+      "th": ["espresso", "drum"],
+      "sky": "night",
+      "snd": ["cups", "voices", "steam", "music"],
+      "nm": "Plaza República del Perú, Buenos Aires",
+      "at": [-34.577, -58.404],
+      "say": {
+        "p": [
+          "Plaza República del Perú, Buenos Aires",
+          "Flat open green beneath shade trees; a Tortoni salon replica and photo display sit beside café stalls and five or six food trucks, facing a temporary auditorium.",
+          "B",
+          [74, 75]
+        ],
+        "t": [
+          "Antique copper espresso machine",
+          "Upright counter-height boiler, group head, lever and steam spout; small porcelain pocillo and saucer serve espresso. A recreated salon and photo panels decorate the stand.",
+          "B",
+          [74, 76]
+        ],
+        "x": [0, "2018; Plaza República del Perú, Buenos Aires.", [75, 77]]
+      }
+    },
+    "11": {
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "point", "h": "pot", "r": "grower"}],
+      "th": ["basket", "branch"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "at": [-26.801, -65.323],
+      "say": {"x": [0, "2024; Lomas de Imbaud, Yerba Buena; third-generation fruit.", [78, 79]]}
+    }
+  },
+  "f": [
+    [1860, 1884, "flag-of-argentina", "Argentine national flag", 0],
+    [1861, 9999, "flag-of-argentina", "Argentine state flag, blue-white-blue with the Sun of May", 1],
+    [1861, 9999, "flag-of-argentina-civil", "Argentine civil flag, blue-white-blue without the sun", 1],
+    [1960, 1998, "flag-of-argentina-18181819-18201829-18612010", "National flag of Argentina", 0],
+    [2000, 9999, "flag-of-argentina", "Flag of Argentina", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#48464a",
+            "s": "s",
+            "b": 2,
+            "f": "sneak",
+            "x": [["jacket", "#2d3d5c"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+          "s": {
+            "n": 5,
+            "p": "block",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "wide",
+            "x": ["awn", "sign"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "t": ["kettle", "m", "#8d959a"],
+          "say": {
+            "w": [
+              "Everyday clothes",
+              "Cotton T-shirt under a light waterproof jacket, relaxed blue jeans, socks and low trainers; bareheaded, hair tied back, small stud earrings.",
+              "C",
+              [
+                "https://womanarounduk.co.uk/capsule-wardrobe-women-uk",
+                "https://fmmagazine.co.uk/casual-clothes-for-women"
+              ]
+            ],
+            "m": [
+              "Everyday clothes",
+              "Plain T-shirt under a navy lightweight jacket, straight dark jeans, socks and trainers; bareheaded, short hair, close stubble.",
+              "C",
+              ["https://fashion.dhgate.com/uk-men-s-fashion-key-styles-and-how-to-start-exploring-them"]
+            ],
+            "h": [
+              "London flat",
+              "One home in a low-rise block of two to five storeys, with pale brick or rendered walls, a flat roof, rectangular windows and a shared entrance.",
+              "B",
+              [
+                "https://www.london.gov.uk/sites/default/files/2024-11/London%27s%20Housing%20Stock%20-%20Research%20Unit%20-%20November%202024.pdf"
+              ]
+            ],
+            "s": [
+              "Coffee shop",
+              "Ground-floor shopfront beneath flats, with a pale-green painted frontage, broad glazed windows and door, three awnings, and an illuminated sign.",
+              "A",
+              ["https://mglprojects.com/portfolio/blank-street-coffee-long-acre"]
+            ],
+            "l": [
+              "Articulated HGV",
+              "Tractor cab with a long white box trailer on black multi-axle wheels, carrying palletised freight.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Long steel hull with stacked containers.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

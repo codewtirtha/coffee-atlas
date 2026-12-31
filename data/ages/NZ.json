@@ -1,0 +1,723 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "dress",
+        "c": "#dccaa4",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "m": 1,
+        "r": "bun",
+        "x": [["vest", "#7c5a44"], ["apron", "#8d7c68"]]
+      },
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#4b6fa0", "h": "round", "e": "#6b5a45", "b": 2, "f": "boot"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["sign", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "bale"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "",
+          "Working woman: plain cotton gown, close bodice, long sleeves and full ankle-length skirt over a petticoat, with work apron; muted blue or brown print, linen cap indoors, bonnet outdoors, centre-parted hair in a bun, leather shoes, little jewellery.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "",
+          "Settler man: moleskin trousers, blue jumper over a plain shirt, floppy felt cheese-cutter cap; short hair, long beard, sturdy leather boots with hobnails, in muted blue, brown and grey.",
+          "B",
+          [34, 67]
+        ],
+        "h": [
+          "Whare",
+          "Small, low, rectangular one-room dwelling, with dark raupō walls and a steep thatched gable roof; tiny doorway and little window, a short porch, earth floor, brown and straw-gold.",
+          "B",
+          [63, 64]
+        ],
+        "s": [
+          "Coffee shop",
+          "One low, crude timber shop on Lambton Beach, plain brown walls beneath a simple pitched roof; narrow door, small windows, hanging sign, no awning, and a lamp-post outside.",
+          "B",
+          [32, 62]
+        ],
+        "l": ["Packhorse", "Sturdy brown horse with a simple pack saddle and paired bundles.", "B", [68, 69]],
+        "b": ["", "Coastal sailing ship, with small boats ferrying goods between vessel and shore.", "B", [68, 69]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "dress",
+        "c": "#ccd2b3",
+        "n": "M",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "bun",
+        "x": [["vest", "#2f7d74"], ["cardigan", "#ccd2b3"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "p": "check",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "cap",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "boot"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "step",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#46403c"},
+      "b": {"k": "sloop"},
+      "t": ["siphon", "c", "#5a8fb0"],
+      "say": {
+        "w": [
+          "Day frock",
+          "Fitted-bodice, nipped-waist calf-length shirtwaister in printed cotton, with cardigan, small Princess-style hat, pinned hair, stockings and low-heeled leather shoes; modest earrings.",
+          "B",
+          [74, 75]
+        ],
+        "m": [
+          "Labourer",
+          "Cloth cap over short hair, clean-shaven; open-neck checked wool shirt, sleeves rolled, wool trousers belted at the waist, and heavy leather work boots.",
+          "B",
+          [76, 34]
+        ],
+        "h": [
+          "Bungalow",
+          "Modest single-storey timber-framed house, bevel-back weatherboards, shallow gabled corrugated-iron roof, timber casement windows with top lights, usually pale-painted walls.",
+          "B",
+          [72, 73]
+        ],
+        "s": [
+          "Shop",
+          "Two-storey brick-and-plaster Queen Street shop, corrugated-iron roof, glazed display windows and recessed door beneath a stepped verandah; pale plaster, dark brick, electric entry lamp.",
+          "B",
+          [70, 71]
+        ],
+        "l": ["NZR goods train", "Dark steam locomotive hauling timber-sided freight wagons on steel wheels.", "B", [77, 78]],
+        "b": ["Coastal motor coaster", "Compact steel cargo vessel with a low hull and deck cargo.", "B", [77, 78]]
+      }
+    },
+    "1960": {
+      "w": {"g": "tee", "c": "#dccaa4", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "tee",
+        "c": "#bccbca",
+        "p": "check",
+        "l": "trouser",
+        "d": "#50719a",
+        "q": "check",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "x": ["sign", "tab", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "t": ["filter", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "T-shirt",
+          "A plain cotton tee under a loose hooded sweatshirt, straight blue jeans, bare head, hair tied back, small earrings or none, and flat lace-up sneakers.",
+          "B",
+          [82, 83]
+        ],
+        "m": [
+          "T-shirt",
+          "A casual cotton tee beneath a hooded sweatshirt or checked shirt, loose straight jeans, bareheaded short hair, usually clean-shaven, and practical lace-up sneakers.",
+          "B",
+          [82, 36]
+        ],
+        "h": [
+          "Weatherboard house",
+          "A modest detached timber-framed home, pale-painted overlapping boards, low-pitched corrugated-metal roof, rectangular aluminium-framed windows and a glazed front door.",
+          "B",
+          [22, 73]
+        ],
+        "s": [
+          "Midnight Espresso",
+          "A ground-floor Cuba Street café in a two-storey commercial terrace, painted frontage, broad shop windows and glazed door, simple sign above, plain electric street lighting.",
+          "C",
+          [81, 47]
+        ],
+        "l": [
+          "Articulated freight lorry",
+          "A high cab with a long box trailer, black rubber wheels and a light-painted cab.",
+          "C",
+          [84, 85]
+        ],
+        "b": ["", "Coastal cargo ship.", "C", [84, 85]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#8a7560"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#e3bd62", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["filter", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Everyday wear: a cotton T-shirt or knit top, straight jeans or trousers, and a light hoodie or jacket; bareheaded, hair loose or tied back, low sneakers, small earrings.",
+          "B",
+          [91, 92]
+        ],
+        "m": [
+          "",
+          "Everyday wear: a plain cotton T-shirt or polo, straight jeans or trousers, and a hoodie or light jacket; bareheaded, short hair, clean-shaven or light beard, low sneakers.",
+          "B",
+          [93, 91]
+        ],
+        "h": [
+          "Whare",
+          "A detached, timber-framed house with weatherboard or fibre-cement walls, metal or tiled pitched roof, aluminium-framed windows, light neutral paint; usually one or two storeys on a small section.",
+          "B",
+          [89, 90]
+        ],
+        "s": [
+          "Flight Coffee Hangar",
+          "Street-level café with a yellow-and-white façade, broad glass windows and glass shopfront; outdoor tables under black umbrellas.",
+          "A",
+          [88]
+        ],
+        "l": ["Truck", "White medium rigid box truck, cab-over cab and six wheels.", "A", [94, 95]],
+        "b": ["Coastal container ship", "Steel-hulled cargo vessel carrying freight between ports.", "A", [94, 95]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [
+        {"g": "pour", "h": "pot", "w": 0},
+        {"g": "drink", "h": "cup", "w": 0, "r": "customer"},
+        {"g": "point", "h": "news", "w": 0, "r": "page"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#4b6fa0",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "round",
+        "e": "#8a5a38",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pot", "newspaper", "cups"],
+      "sky": "day",
+      "snd": ["cups", "steam", "steps", "water"],
+      "nm": "James Allen’s Coffee Shop, Wellington",
+      "at": [-41.288, 174.776],
+      "say": {
+        "p": [
+          "James Allen’s Coffee Shop, Wellington",
+          "Southern Lambton Quay; a narrow, single-storey white weatherboard frontage, about 20–24 feet wide, central door, two small windows, pitched shingle roof, packed-earth street, timber shops alongside.",
+          "C",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Two men: James Allen keeps the shop and serves; one male customer waits at the counter. Allen wears a blue wool jumper, shirt, moleskin trousers, felt cheese-cutter cap and leather boots.",
+          "C",
+          [32, 34]
+        ],
+        "x": [0, "1840: James Allen’s shop was on Lambton Quay after the move from Petone.", [32]]
+      }
+    },
+    "1": {
+      "in": "store",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "ledger", "w": 0},
+        {"g": "write", "h": "pen", "w": 0},
+        {"g": "point", "h": "pot", "w": 0, "r": "roaster"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "h": "felt", "e": "#6b5a45"},
+      "sex": "m",
+      "no": ["roaster", "espresso"],
+      "th": ["ledger", "bottle"],
+      "sky": "day",
+      "snd": ["pen", "beans", "paper", "machine"],
+      "at": [-41.293, 174.776],
+      "say": {
+        "p": [
+          "",
+          "A modest ground-floor shopfront with plain brick-and-timber walls, street door, display window, paved footpath and adjoining shops.",
+          "C",
+          [35]
+        ],
+        "w": [
+          "",
+          "Two men: Fagg transfers the business and John Calvin buys it. Both as 1949 Wellington businessmen: dark wool suits and trousers, white shirts, ties, leather shoes, neat short hair; felt hats set aside.",
+          "C",
+          [35, 36]
+        ],
+        "x": [0, "1949: John Calvin bought Fagg’s Coffee.", [35, 32]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "wave", "r": "grower"}, {"g": "pour", "h": "hoe"}],
+      "th": ["shrub", "crate", "hoe", "tins", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["insects", "birds", "leaves", "hoe"],
+      "nm": "Graveson’s orchard, Darwin Road, Kerikeri",
+      "at": [-35.224, 173.951],
+      "say": {
+        "p": [
+          "Graveson’s orchard, Darwin Road, Kerikeri",
+          "Citrus rows and shelter trees flank a small coffee plot on dark soil and short grass; behind it, a narrow one-storey timber pack shed, cream weatherboards, grey corrugated roof, plank door and two sash windows.",
+          "C",
+          [37, 38]
+        ],
+        "t": [
+          "Samoan coffee shrub",
+          "Upright woody stems, paired glossy oval leaves and small white blossoms, chest-high beside the grower; a steel spade and galvanized watering can complete the ordinary garden tools.",
+          "C",
+          [39, 37]
+        ]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point", "r": "clerk"}],
+      "no": ["sack"],
+      "th": ["shrub", "crate", "scale", "crane"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "handcart"},
+      "sky": "grey",
+      "snd": ["gulls", "ship", "train", "beans"],
+      "nm": "Fagg’s Coffee, Wellington",
+      "at": [-41.286, 174.776],
+      "say": {
+        "p": [
+          "Fagg’s Coffee, Wellington",
+          "Cuba Street shop with its small roasting room; a narrow two-storey commercial frontage, brick-and-plaster walls, parapet roof, recessed timber door and broad display window; neighboring shop fronts and paved footpath.",
+          "C",
+          [35, 41]
+        ],
+        "t": [
+          "PNG Arabica green coffee",
+          "Rough tan jute sacks, stitched seams and tied necks, about chest-high beside a worker; iron platform scales, a two-wheeled timber handcart and a ship’s rope winch at the quay.",
+          "C",
+          [35, 42]
+        ],
+        "x": [0, "1952; John Calvin; Papua New Guinea to New Zealand.", [35, 43]]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "server"}, {"g": "walk", "h": "tool", "r": "guest"}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#50719a"},
+      "no": ["roaster"],
+      "th": ["espresso", "crate", "chairs", "tray", "newspaper"],
+      "sky": "night",
+      "wx": ["rain", "wet"],
+      "snd": ["machine", "steam", "cups", "voices"],
+      "nm": "The Hob, Wellington",
+      "at": [-41.295, 174.775],
+      "say": {
+        "p": [
+          "The Hob, Wellington",
+          "A narrow Cuba Street shopfront in a two-storey commercial row, plain painted walls, parapet, broad glazed window and door, pavement against adjoining shops.",
+          "B",
+          [44, 32]
+        ],
+        "w": [
+          "",
+          "A mixed gathering of students, musicians, suited workers and older locals talks at tables; a server works the espresso counter. Women wear jeans or skirts, cotton tops or wool jumpers, trainers.",
+          "B",
+          [45, 44]
+        ],
+        "t": [
+          "Espresso machine",
+          "Imported electric pump model, boxy metal case, group head and steam wand, counter-high beside the server; small white ceramic cups and saucers, spoons, water glasses, shallow metal tray, folded menus and newspapers on timber tables.",
+          "B",
+          [44, 32]
+        ],
+        "x": [1, "1988 corrected: 14 March 1989, Havana Midnight Espresso. Roasting began in 1990.", [44, 46]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}],
+      "no": ["roaster"],
+      "th": ["tins"],
+      "sky": "grey",
+      "snd": ["machine", "beans", "type"],
+      "nm": "Midnight Espresso, Wellington",
+      "sg": "Midnight Espresso",
+      "at": [-41.295, 174.775],
+      "say": {
+        "p": [
+          "Midnight Espresso, Wellington",
+          "The first roast works occupied a small space above the Cuba Street café, under a two-storey commercial row; plain painted shopfront, glazed door and window, pavement below.",
+          "B",
+          [44, 47]
+        ],
+        "x": [0, "1990, on the roof above Midnight Espresso.", [44, 46]]
+      }
+    },
+    "6": {
+      "who": [{"g": "serve", "h": "plant", "r": "grower"}, {"g": "pour", "r": "partner"}],
+      "pm": {"g": "jumper", "c": "#bccbca", "p": "check", "l": "trouser", "d": "#5f6672", "f": "boot"},
+      "th": ["seedling", "tins"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "river"],
+      "at": [-35.115, 173.264],
+      "say": {
+        "w": [
+          "",
+          "Two growers plant the five trees, one opens holes with a spade while the other steadies and waters each plant; checked cotton shirts under lightweight fleece, hard-wearing trousers, broad-brim hats and gumboots; one holds the spade, the other a watering can.",
+          "B",
+          [48, 49]
+        ],
+        "x": [0, "1998; Pekerau Hills, Kaitaia, Northland.", [23, 50]]
+      }
+    },
+    "7": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}, {"g": "point"}],
+      "th": ["scale", "sack", "roaster"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["sack", "type", "wheels", "gulls"],
+      "nm": "Mojo Coffee Central, Shed 13, Wellington",
+      "at": [-41.283, 174.779],
+      "say": {
+        "p": [
+          "Mojo Coffee Central, Shed 13, Wellington",
+          "10.3 metres wide, one storey, red-brown brick and plaster, cream lintels, low hipped corrugated roof, four large sliding doors; Shed 11 alongside, harbour railings beyond, paved quay.",
+          "B",
+          [51, 52]
+        ],
+        "x": [0, "Te Ara reports 4 kg/person in 2009; FAOSTAT per-capita series peaks in 2007.", [53, 54]]
+      }
+    },
+    "8": {
+      "who": [{"g": "lift", "h": "scoop", "r": "operator"}],
+      "th": ["bottle", "sack", "roaster"],
+      "sky": "day",
+      "snd": ["fire", "steam", "machine", "grinder"],
+      "at": [-35.045, 173.381]
+    },
+    "9": {
+      "who": [{"g": "serve", "h": "box", "r": "bearer"}, {"g": "point"}],
+      "th": ["seeds", "crate", "letter"],
+      "sky": "day",
+      "snd": ["birds", "wind", "leaves", "hoe"],
+      "at": [-35.045, 173.381],
+      "say": {
+        "x": [
+          1,
+          "2014 planting; Laurina seed from New Caledonia. A mature commercial Laurina crop was not yet present.",
+          [7, 23]
+        ]
+      }
+    },
+    "10": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["awn"],
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "seller"}, {"g": "point", "h": "pot", "r": "seller"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#b3c9d4",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["apron", "#efe4c9"], ["bag", "#8a5a38"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#b3c9d4",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "x": [["apron", "#cbbfd0"], ["bag", "#8a5a38"]]
+      },
+      "no": ["packets", "sack"],
+      "sky": "day",
+      "snd": ["voices", "steps", "paper"],
+      "nm": "Kaitaia Farmers Market, Kaitaia",
+      "at": [-35.115, 173.265],
+      "say": {
+        "p": [
+          "Kaitaia Farmers Market, Kaitaia",
+          "Open-air stalls fill a council car park near the Warehouse; rows of vendor tables under canvas awnings, flat asphalt underfoot and open sky above, no enclosed hall.",
+          "C",
+          [56, 57]
+        ],
+        "w": [
+          "Two growers",
+          "One woman hands over the 130 g bag while one man takes payment. Cotton sunhats, tied-back hair and short hair, short-sleeved shirts in pale blue and white, canvas aprons, dark trousers, closed flat shoes; a bag and card reader in hand.",
+          "C",
+          [56, 58]
+        ],
+        "t": [
+          "Pekerau Hills Laurina bag",
+          "130 g roasted coffee in a hand-sized upright foil-lined paper pouch, heat-sealed top, brown outer face; the pouch fits one seller’s palm.",
+          "C",
+          [23, 58]
+        ],
+        "x": [0, "2022; Pekerau Hills, Northland.", [23, 58]]
+      }
+    },
+    "11": {
+      "in": "office",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "drink", "h": "cup", "r": "grower"}, {"g": "point"}, {"g": "drink", "h": "cup"}],
+      "pm": {"g": "jumper", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "x": [["jacket", "#eae0c8"]]},
+      "no": ["packets"],
+      "th": ["kettle", "cups"],
+      "sky": "day",
+      "snd": ["voices", "chairs", "cups"],
+      "nm": "Ngawha Innovation & Enterprise Park, Kaikohe",
+      "at": [-35.394, 173.838],
+      "say": {
+        "p": [
+          "Ngawha Innovation & Enterprise Park, Kaikohe",
+          "Broad, modern single-storey Mahinga Innovation Centre, pale cladding and low metal roof, glazed entrance and long windows; paved parking in front, trees along the road, grass beyond; meeting room within.",
+          "B",
+          [59, 60]
+        ],
+        "w": [
+          "",
+          "A group of growers, horticulturalists, researchers and coffee specialists: growers share experience; specialists present trading and quality updates; attendees discuss trials and taste coffee.",
+          "C",
+          [59, 60]
+        ],
+        "t": [
+          "Coffee cupping set",
+          "Metal kettle with handle and spout, small white ceramic bowls and spoons in rows; a brewed cup beside each taster’s hand; comparison tasting.",
+          "C",
+          [60]
+        ],
+        "x": [0, "2025; Ngawha, Kaikohe.", [59, 60]]
+      }
+    }
+  },
+  "f": [
+    [1834, 1840, "flag-of-the-united-tribes-of-new-zealand", "Flag of the United Tribes of New Zealand", 0],
+    [1840, 1902, "flag-of-the-united-kingdom", "Union Jack", 0],
+    [1902, 9999, "flag-of-new-zealand", "New Zealand national flag", 0],
+    [1949, 1952, "flag-of-new-zealand", "New Zealand Ensign", 3],
+    [1949, 1952, "flag-of-the-united-kingdom", "Union Jack", 0],
+    [2000, 9999, "flag-of-new-zealand", "New Zealand Flag", 0]
+  ]
+}

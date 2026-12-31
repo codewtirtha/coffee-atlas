@@ -1,0 +1,551 @@
+{
+  "iso": "RO",
+  "name": "Romania",
+  "region": "Europe",
+  "sub": "Eastern Europe",
+  "grows": "no",
+  "culture": "Romanian coffee is rooted in Ottoman Turkish-style brewing, where finely ground arabica is boiled in an ibric with water and sugar, the foam—caimac—is spooned into small cups, and the drink is served hot with water. Coffee historically framed hospitality and long social conversation, with dregs used for fortune-telling. After 16th-century Ottoman contact, the ritual entered Bucharest and Iași households and later cafés; 1980s shortages produced surrogate “nechezol,” but traditional ibric coffee remains the national signature alongside modern espresso and specialty coffee.",
+  "cultureSrc": "https://www.imperialtransilvania.com/read-more/argomenti/local-products-1/articolo/how-do-romanians-drink-their-coffee.html",
+  "growing": "Romania does not commercially grow coffee; FAO 2024 green-bean data reports no Romanian production. A 2008 industry source put the domestic coffee market at 37,000 tonnes of imports in 2008, with no domestic bean production.",
+  "growingSrc": "https://www.zf.ro/zf-english/cafea-fortuna-sales-can-be-encouraged-by-exports-to-western-markets-3521520",
+  "capital": "Bucharest",
+  "lang": "ro-RO",
+  "top": 1782,
+  "recipes": [
+    {
+      "id": "recipe:ro-03ed6316",
+      "n": "Cafea la ibric cu caimac (Romanian Turkish-style coffee)",
+      "ing": "100 ml water per cup, 2 teaspoons finely ground coffee, 1 teaspoon sugar (optional)",
+      "how": "Add sugar to cold water in ibric, add coffee, heat on low flame, remove before full boil, spoon caimac into cup, add a little more coffee, simmer briefly, rest to settle, pour with dregs and serve with cold water.",
+      "src": "https://www.imperialtransilvania.com/read-more/argomenti/local-products-1/articolo/how-do-romanians-drink-their-coffee.html"
+    },
+    {
+      "id": "recipe:ro-5aeacebd",
+      "n": "Cafea la ibric pentru două ceșcuțe",
+      "ing": "140 ml cold water, 14 g extra-fine coffee for two 70 ml cups, 10 g sugar optional, 2 glasses cold water",
+      "how": "Measure water, add coffee and sugar, mix 10–15 seconds, heat on low flame 3–4 minutes, remove when foam rises, divide caimac between cups, reheat 10–20 seconds until foam rises again, pour slowly, rest 1–2 minutes and serve.",
+      "src": "https://metodic.ro/retete/cafea-la-ibric-cum-o-faci-corect"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Ibric (cezve/ibrik)",
+      "use": "Copper or brass long-handled pot for boiling coffee over low heat or sand",
+      "src": "https://g4food.ro/cum-se-prepara-o-veritabila-cafea-turceasca-cafeaua-s-a-raspandit-in-europa-dinspre-imperiul-otoman/",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Ceșcuță (small coffee cup)",
+      "use": "Small cup for serving dense coffee with caimac and dregs",
+      "src": "https://gastroart.ro/2017/03/06/prepararea-si-servirea-cafelei-sfaturi-din-1931/",
+      "std": "Demitasse / espresso cup",
+      "m": "demitasse"
+    },
+    {
+      "n": "Linguriță (small spoon)",
+      "use": "Spoon off the caimac foam into cups and stir",
+      "src": "https://g4food.ro/cum-se-prepara-o-veritabila-cafea-turceasca-cafeaua-s-a-raspandit-in-europa-dinspre-imperiul-otoman/",
+      "std": "Spoon or ladle",
+      "m": "spoon"
+    },
+    {
+      "n": "Farfurioară/saucer",
+      "use": "Serves under the cup and for upside-down dregs reading",
+      "src": "https://gastroart.ro/2017/03/06/prepararea-si-servirea-cafelei-sfaturi-din-1931/",
+      "std": "Saucer",
+      "m": "demitasse"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ro-112_coffeehouse-targu_mures",
+      "n": "112 Coffeehouse",
+      "city": "Târgu Mureș",
+      "kind": "Specialty coffeehouse and roastery",
+      "t": "heritage",
+      "why": "Long-running Transylvanian specialty roastery with an award-winning city-centre coffeehouse.",
+      "order": "Batch brew with origin card or specialty espresso",
+      "addr": "Strada George Enescu 2, 540015",
+      "x": -0.457,
+      "y": 0.842,
+      "lat": 46.54348,
+      "lon": 24.55722,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30 AM–8 PM; Sat 8 AM–8 PM; Sun 9 AM–8 PM",
+      "web": "http://www.112coffee.com/",
+      "rail": "Târgu Mureș (1280 m)",
+      "bus": "Piața Trandafirilor (240 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.54348%2C24.55722",
+      "src": "https://112coffee.com/pages/112-coffeehouse"
+    },
+    {
+      "id": "venue:ro-brewkai_coffee_club-cluj_napoca",
+      "n": "Brewkai Coffee Club",
+      "city": "Cluj-Napoca",
+      "kind": "Japanese-inspired specialty café",
+      "t": "cafe",
+      "why": "Unusual Japanese-ritual-inspired specialty café with signature drinks like Red Cappuccino.",
+      "order": "Red Cappuccino or Amazake Oat Latte",
+      "addr": "Bulevardul Eroilor 47, 400129",
+      "x": -1.419,
+      "y": 1.186,
+      "lat": 46.77051,
+      "lon": 23.59539,
+      "prec": "venue",
+      "hours": "Mon–Fri 8 AM–5 PM; Sat–Sun 9 AM–6 PM",
+      "web": "https://brewkai.com/",
+      "rail": "G. Barițiu (670 m)",
+      "bus": "Teatru (110 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.77051%2C23.59539",
+      "src": "https://brewkai.com/en/pages/about-us"
+    },
+    {
+      "id": "venue:ro-ch9_specialty_coffee-brasov",
+      "n": "CH9 Specialty Coffee",
+      "city": "Brașov",
+      "kind": "Historic specialty café",
+      "t": "heritage",
+      "why": "Specialty café in a historic house directly across from Brașov’s Black Church.",
+      "order": "Cortado or filtered coffee with Black Church view",
+      "addr": "Curtea Honterus 9, 500025",
+      "x": 0.589,
+      "y": -0.478,
+      "lat": 45.64094,
+      "lon": 25.58736,
+      "prec": "venue",
+      "hours": "Mon–Tue 8 AM–7 PM; Wed 9 AM–7 PM; Thu 8 AM–7 PM; Fri 8 AM–8 PM; Sat 9 AM–8 PM; Sun 9 AM–7 PM",
+      "web": "https://www.facebook.com/CH9SpecialtyCoffee",
+      "bus": "Biserica Neagră (150 m)",
+      "said": "A visitor loved the cozy old-house atmosphere and called the filtered coffee and carrot cake excellent beside the Black Church.",
+      "saidSrc": "https://www.postcard.inc/places/ch9-specialty-coffee-brasov",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=45.64094%2C25.58736",
+      "src": "https://www.postcard.inc/places/ch9-specialty-coffee-brasov"
+    },
+    {
+      "id": "venue:ro-ovride_coffee_shop-timisoara",
+      "n": "OVRIDE Coffee Shop",
+      "city": "Timișoara",
+      "kind": "Specialty coffee shop and roastery",
+      "t": "roastery",
+      "why": "Pioneer Timișoara specialty café known for experimental brews and own roastery.",
+      "order": "Fruity acidic espresso or batch brew",
+      "addr": "Strada Lucian Blaga 6, 300002",
+      "x": -3.861,
+      "y": -0.222,
+      "lat": 45.75432,
+      "lon": 21.22756,
+      "prec": "venue",
+      "hours": "Daily 8 AM–5 PM",
+      "web": "https://ovride.coffee",
+      "rail": "Liberty Square (200 m)",
+      "bus": "Bd. I.C. Brătianu (160 m)",
+      "said": "A long-time customer praises its pioneering Timișoara specialty coffee, experimental fermentations and consistently balanced espresso.",
+      "saidSrc": "https://www.postcard.inc/places/ovride-specialty-coffee-timisoara-2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=45.75432%2C21.22756",
+      "src": "https://www.postcard.inc/places/ovride-specialty-coffee-timisoara-2"
+    },
+    {
+      "id": "venue:ro-olivo_coffee_culture_muzeului-cluj_napoca",
+      "n": "Olivo Coffee Culture (Muzeului)",
+      "city": "Cluj-Napoca",
+      "kind": "Award-winning roastery café",
+      "t": "museum",
+      "why": "Cluj landmark roastery near Muzeului Square known for rare origins and alternative brewing.",
+      "order": "Slow single-origin manual brew",
+      "addr": "7 Octavian Petrovici Street, 400018",
+      "x": -1.428,
+      "y": 1.188,
+      "lat": 46.77177,
+      "lon": 23.58674,
+      "prec": "venue",
+      "web": "https://olivocoffeeculture.com/",
+      "reach": "About a 5-minute walk from Unirii Square",
+      "rail": "G. Barițiu (210 m)",
+      "bus": "Central (210 m)",
+      "said": "Visitors praise its highly rated rare-origin coffee, knowledgeable staff and tasty brunch in a tight historic-centre space.",
+      "saidSrc": "https://cluj.com/en/locuri/olivo-coffee-culture-muzeului/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.771768%2C23.586738",
+      "src": "https://cluj.com/en/locuri/olivo-coffee-culture-muzeului/"
+    },
+    {
+      "id": "venue:ro-origo-bucuresti",
+      "n": "Origo",
+      "city": "București",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Early Bucharest specialty spot serving specialty coffee by day and cocktails by night.",
+      "order": "Hot latte with Peruvian beans or iced oat cold brew",
+      "addr": "Strada Lipscani 9, 050971",
+      "x": 1.131,
+      "y": -2.198,
+      "lat": 44.46124,
+      "lon": 26.09385,
+      "prec": "venue",
+      "web": "https://origocoffee.ro",
+      "rail": "Aviatorilor (800 m)",
+      "bus": "Piața Dorobanți (20 m)",
+      "said": "A visitor called it the best coffee tried in Bucharest and praised expert barista recommendations on the terrace.",
+      "saidSrc": "https://www.postcard.inc/places/origo-bucuresti-YNJNTmNmcGD",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=44.461243%2C26.093847",
+      "src": "https://www.postcard.inc/places/origo-bucuresti-YNJNTmNmcGD"
+    },
+    {
+      "id": "venue:ro-pressco-baia_mare",
+      "n": "Pressco",
+      "city": "Baia Mare",
+      "kind": "Specialty roastery-café",
+      "t": "roastery",
+      "why": "Northern Romania specialty roaster that roasts imported raw beans in-house.",
+      "order": "Flat white or V60 single origin",
+      "addr": "Bulevardul Regele Mihai I 2, 430281",
+      "x": -1.42,
+      "y": 2.482,
+      "lat": 47.65622,
+      "lon": 23.57043,
+      "prec": "venue",
+      "hours": "Mon–Fri 7 AM–5 PM; Sat 8:30 AM–4 PM; Sun 9 AM–3 PM",
+      "web": "http://www.pressco.ro",
+      "bus": "Piața Revoluției (130 m)",
+      "said": "A visitor who expected only Bucharest, Brașov and Cluj to have top coffee was surprised that Pressco belongs in Romania’s top five.",
+      "saidSrc": "https://www.postcard.inc/places/pressco-baia-mare-hsMXQ5067u4",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.656218%2C23.570433",
+      "src": "https://www.postcard.inc/places/pressco-baia-mare-hsMXQ5067u4"
+    },
+    {
+      "id": "venue:ro-nod_prajitoria_de_cafea-sibiu",
+      "n": "NOD Prăjitoria de Cafea",
+      "city": "Sibiu",
+      "kind": "Micro-roastery café",
+      "t": "roastery",
+      "why": "Sibiu micro-roastery near Piața Aurarilor where roasting is visible to guests.",
+      "order": "V60 or cortado",
+      "addr": "Strada Movilei 2, 550184",
+      "x": -0.876,
+      "y": -0.243,
+      "lat": 45.79911,
+      "lon": 24.15247,
+      "prec": "venue",
+      "hours": "Mon–Thu 9 AM–6 PM; Fri–Sat 9 AM–7 PM; Sun 9 AM–6 PM",
+      "web": "http://www.nodprajitorie.ro/",
+      "rail": "Sibiu (730 m)",
+      "bus": "Podul Minciunilor (160 m)",
+      "said": "A visitor found the V60 excellent and the interior beautiful, with a direct view of the roasting equipment.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/291848/best-coffee-shops-and-best-cafes-in-central-romania",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=45.799112%2C24.152472",
+      "src": "https://wanderlog.com/list/geoCategory/291848/best-coffee-shops-and-best-cafes-in-central-romania"
+    },
+    {
+      "id": "venue:ro-up_specialty_coffee-sighisoara",
+      "n": "UP Specialty Coffee",
+      "city": "Sighișoara",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Highly rated specialty café in the medieval citadel centre of Sighișoara.",
+      "order": "Seasonal specialty coffee",
+      "addr": "Strada Octavian Goga 6, 545400",
+      "x": -0.219,
+      "y": 0.367,
+      "lat": 46.2191,
+      "lon": 24.79456,
+      "prec": "venue",
+      "hours": "Mon–Fri 7 AM–7 PM; Sat 8:30 AM–7 PM; Sun 9 AM–7 PM",
+      "reach": "A few steps from the Clock Tower and Church on the Hill",
+      "bus": "MIU (310 m)",
+      "said": "The guide highlights experienced baristas, minimalist wooden decor and specialty coffees prepared as small works of art.",
+      "saidSrc": "https://visitromania.ro/en/attraction/sighisoara/up-specialty-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.219104%2C24.79456",
+      "src": "https://visitromania.ro/en/attraction/sighisoara/up-specialty-coffee"
+    },
+    {
+      "id": "venue:ro-the_bean_specialty_coffee-medias",
+      "n": "The Bean Specialty Coffee",
+      "city": "Mediaș",
+      "kind": "Small specialty coffee shop",
+      "t": "cafe",
+      "why": "Small, highly rated specialty spot in Mediaș with freshly roasted local coffee.",
+      "order": "V60 Ethiopia or cappuccino",
+      "addr": "Strada Petofi Sandor nr 2, 551003",
+      "x": -0.671,
+      "y": 0.288,
+      "lat": 46.16337,
+      "lon": 24.34903,
+      "prec": "street",
+      "hours": "Mon–Fri 7 AM–8 PM; Sat 8 AM–8 PM; Sun 9 AM–8 PM",
+      "reach": "Close to the central square",
+      "rail": "Mediaș (380 m)",
+      "bus": "Piata (120 m)",
+      "said": "A visitor enjoyed different freshly roasted coffees on the outside terrace with friendly service in central Mediaș.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g793332-d12612203-Reviews-The_Bean_Specialty_Coffee-Medias_Sibiu_County_Central_Romania_Transylvania.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Bean%20Specialty%20Coffee%2C%20Strada%20Petofi%20Sandor%20nr%202%2C%20551003%2C%20Romania",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g793332-d12612203-Reviews-The_Bean_Specialty_Coffee-Medias_Sibiu_County_Central_Romania_Transylvania.html"
+    }
+  ],
+  "towns": [
+    ["Bucharest", 1.144, -2.24, 1877155],
+    ["Iaşi", 2.575, 1.795, 378954],
+    ["Cluj-Napoca", -1.414, 1.18, 286598],
+    ["Braşov", 0.609, -0.466, 253200],
+    ["Timişoara", -3.863, -0.223, 250849],
+    ["Târgu Mureş", -0.457, 0.841, 212752],
+    ["Sibiu", -0.879, -0.242, 134309],
+    ["Baia Mare", -1.423, 2.484, 108759],
+    ["Mediaş", -0.67, 0.292, 53040],
+    ["Sighișoara", -0.221, 0.37, 34537]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 57509.0],
+      ["2015", 60699.0],
+      ["2016", 68022.0],
+      ["2017", 69274.0],
+      ["2018", 70449.0],
+      ["2019", 69904.0],
+      ["2020", 77392.0],
+      ["2021", 76320.0],
+      ["2022", 77222.0],
+      ["2023", 75758.0]
+    ],
+    "imports_from_india": [["2023-24", 1558.0]],
+    "per_capita_consumption": [["2019", 3.42], ["2020", 3.85], ["2021", 3.76], ["2022", 3.65]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Ask for the bill",
+      "d": "In table-service cafés the bill is not automatic; say “Nota, vă rog” when ready to leave.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "Home ibric tradition",
+      "d": "Dark-roasted Turkish-style coffee remains a common family method, often strong and unfiltered.",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {
+      "n": "Home-first coffee",
+      "d": "Nine in ten Romanians drink coffee at home, about 3.3 kg per person yearly.",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {
+      "n": "Settle the grounds",
+      "d": "With ibric coffee, pause so grounds settle; do not drink the final sediment.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "Urban specialty scene",
+      "d": "Cluj-Napoca, Bucharest and Brașov concentrate most of the country’s specialty cafés.",
+      "src": "https://www.cafeography.com/romania"
+    }
+  ],
+  "words": [
+    {
+      "n": "Cafea la ibric",
+      "d": "A coffee brewed in a small ibric pot, often Turkish-style.",
+      "use": "Ask for traditional unfiltered coffee when it is on the menu.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "Cu lapte",
+      "d": "With milk.",
+      "use": "Add milk to a coffee order.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "Fără zahăr",
+      "d": "Without sugar.",
+      "use": "Specify an unsweetened drink, especially in specialty coffee.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "La pachet",
+      "d": "To take away, please.",
+      "use": "Answer “here or to go?” when ordering at the counter.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "Nota, vă rog",
+      "d": "The bill, please.",
+      "use": "Ask for the bill in a table-service café.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    },
+    {
+      "n": "O cafea, vă rog",
+      "d": "A coffee, please.",
+      "use": "General order; in many modern cafés it often means espresso.",
+      "src": "https://romaniahandbook.com/romanian-cafe-culture-and-how-coffee-is-served/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Bucharest Coffee Festival",
+      "d": "National barista, latte-art, ibric and coffee-cocktail competitions plus 250+ exhibitors.",
+      "when": "March 2025",
+      "m": 3,
+      "city": "Bucharest",
+      "x": 1.144,
+      "y": -2.24,
+      "src": "https://buletin.de/bucuresti/bucharest-coffee-festival/"
+    },
+    {
+      "n": "COFFeEAST",
+      "d": "Eastern European festival with GreatEast Cup, roasters, workshops and live music.",
+      "when": "April 2025",
+      "m": 4,
+      "city": "Bucharest",
+      "x": 1.144,
+      "y": -2.24,
+      "src": "https://www.artaalba.ro/en/coffeeast-returns--the-Eastern-European-festival-dedicated-to-coffee-culture-is-preparing-a-new-edition/"
+    },
+    {
+      "n": "Iași Coffee Festival",
+      "d": "SCA Romania season opener with latte art, cup tasters, ibric and roasting events.",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Iași",
+      "x": 2.575,
+      "y": 1.795,
+      "src": "https://scaromania.coffee/ro/campioni"
+    },
+    {
+      "n": "Transylvania Coffee Festival",
+      "d": "Open-air specialty festival by a lake in Iulius Park, free entry.",
+      "when": "August 2025",
+      "m": 8,
+      "city": "Cluj-Napoca",
+      "x": -1.414,
+      "y": 1.18,
+      "src": "https://www.fest.ro/ro/cluj/evenimente/festivaluri/transylvania-coffee-festival"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Average café coffee",
+      "p": "about 9 lei",
+      "y": 2026,
+      "city": "Romania",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {"n": "Flat white", "p": "26–27 lei", "y": 2026, "city": "Bucharest", "src": "https://www.cafeography.com/romania"},
+    {"n": "Flat white", "p": "16 lei", "y": 2025, "city": "Bucharest", "src": "https://www.cafeography.com/romania"},
+    {
+      "n": "Typical specialty bean",
+      "p": "€43 per kg",
+      "y": 2026,
+      "city": "Bucharest",
+      "src": "https://www.dailyroast.eu/countries/ro"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "BOB Coffee Lab",
+      "city": "Bucharest",
+      "d": "Champion-built roastery; try its café-style espresso and competition-grade roasts.",
+      "web": "https://coffeedash.com/bucharest/",
+      "src": "https://coffeedash.com/bucharest/"
+    },
+    {
+      "n": "Florian Le Café",
+      "city": "Bucharest",
+      "d": "Heritage 1992 brand; buy specialty singles, house blends or flavoured beans.",
+      "web": "https://florianlecafe.ro/",
+      "src": "https://florianlecafe.ro/"
+    },
+    {
+      "n": "Guido Coffee Roastery",
+      "city": "Bucharest",
+      "d": "Fresh twice-weekly roaster; choose chocolatey, fruity or floral single origins.",
+      "web": "https://boabe.ro/en",
+      "src": "https://boabe.ro/en"
+    },
+    {
+      "n": "MABÓ",
+      "city": "Bucharest",
+      "d": "World vice-champion roastery; buy single origins or Panama geisha competition lots.",
+      "web": "https://mabo.coffee/en",
+      "src": "https://mabo.coffee/en"
+    },
+    {
+      "n": "Meron",
+      "city": "Cluj-Napoca",
+      "d": "Cluj-born café chain roastery; good for chain-café espresso and barista-champion coffee.",
+      "web": "https://www.dailyroast.eu/countries/ro",
+      "src": "https://www.dailyroast.eu/countries/ro"
+    },
+    {
+      "n": "Origo",
+      "city": "Bucharest",
+      "d": "Pioneer specialty roaster; try its light-roast espresso blends or high-score microlots.",
+      "web": "https://coffeedash.com/bucharest/",
+      "src": "https://coffeedash.com/bucharest/"
+    },
+    {
+      "n": "Pressco",
+      "city": "Baia Mare",
+      "d": "Direct-trade regional roastery; try rare lots such as Yemenia.",
+      "web": "https://www.dailyroast.eu/countries/ro",
+      "src": "https://www.dailyroast.eu/countries/ro"
+    },
+    {
+      "n": "Sloane Coffee",
+      "city": "Bucharest",
+      "d": "Brewers Cup champion roaster; buy omni-roast single origins and experimental rarities.",
+      "web": "https://coffeedash.com/bucharest/",
+      "src": "https://coffeedash.com/bucharest/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Bucharest cafenea",
+      "y": "1667",
+      "s": 1667,
+      "d": "First documented coffee house in Wallachia or Moldavia opened in Bucharest under Prince Radu Leon.",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {
+      "n": "Court coffee in Moldavia",
+      "y": "1700",
+      "s": 1700,
+      "d": "A Polish ambassador was served coffee, sherbet and sweets at Antioh Cantemir’s Moldavian court.",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {
+      "n": "Capșa café opens",
+      "y": "1891",
+      "s": 1891,
+      "d": "Grigore Capșa opened the Capșa café beside the family pastry shop on Calea Victoriei.",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {
+      "n": "Ness Amigo arrives",
+      "y": "1982",
+      "s": 1982,
+      "d": "Brazilian instant coffee arrived and became an unofficial currency alongside Kent cigarettes.",
+      "src": "https://www.cafeography.com/romania"
+    },
+    {
+      "n": "Origo opens",
+      "y": "2013",
+      "s": 2013,
+      "d": "Origo opened in Bucharest, usually named Romania’s first specialty shop with its own roastery.",
+      "src": "https://www.dailyroast.eu/countries/ro"
+    },
+    {
+      "n": "World roasting title",
+      "y": "2016",
+      "s": 2016,
+      "d": "Alexandru Niculae won the World Coffee Roasting Championship, putting Romanian roasting on the map.",
+      "src": "https://www.dailyroast.eu/countries/ro"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:ro-03ed6316"}
+}

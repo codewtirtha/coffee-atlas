@@ -1,0 +1,524 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#f6f0e1",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#dbb79c",
+        "r": "braid",
+        "f": "sandal",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "fur",
+        "e": "#8a5a38",
+        "b": 2,
+        "f": "sandal",
+        "x": [["sash", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8", "n": 4},
+      "b": {"k": "row"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Cămașă and fustă",
+          "White homespun shirt, gathered wool skirt, woven brâu, plain headscarf over braided hair, leather opinci.",
+          "B",
+          [51, 52]
+        ],
+        "m": [
+          "Cămașă and ițari",
+          "White homespun shirt, narrow white trousers, woven wool brâu, coarse wool suman, lambskin căciulă, leather opinci, short hair and a short beard.",
+          "C",
+          [51, 52]
+        ],
+        "h": [
+          "Casă",
+          "Small, one-storey dwelling with earth-and-timber walls, a shingle roof, small unglazed windows and a plain wooden door; pale limewashed exterior.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Cofetăria Mancini",
+          "Low, one-storey shop, pale plastered walls, shingle roof, wooden door, small unglazed windows with shutters, no awning, a simple oil lamp by the entrance.",
+          "C",
+          [48, 49]
+        ],
+        "l": ["", "Car cu boi.", "C", [53, 54]],
+        "b": ["Luntre", "A narrow, shallow wooden river boat on the Prut or Dniester.", "C", [53, 54]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#d9c8a2",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#efe4c9",
+        "r": "bun",
+        "f": "sandal",
+        "x": [["sash", "#6f6558"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#d9c8a2",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal",
+        "x": [["vest", "#8a5a38"], ["sash", "#8a5a38"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["lamp", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Cămașă",
+          "Coarse homespun chemise, gathered wool skirt (catrință), woven sash, kerchief covering the hair, and leather opinci; plain everyday wear with little decoration.",
+          "B",
+          [59, 58]
+        ],
+        "m": [
+          "Cămașă",
+          "Long white homespun shirt over white wool ițari gathered at the ankles; woven belt and broad leather chimir, fur waistcoat, straw hat, leather opinci.",
+          "B",
+          [60, 61]
+        ],
+        "h": [
+          "Casă țărănească",
+          "Single-storey, wattle walls coated with clay; two-pitched cane roof, small pillars, central tinde linking kemara and casa-mare.",
+          "B",
+          [58]
+        ],
+        "s": [
+          "Cofetăria Mankov",
+          "One storey, richly ornamented façade and two small domes; its purpose-built building opened in 1905 and had electric light by 1907.",
+          "B",
+          [31, 57]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#433f49", "n": "M", "r": "curl"},
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "cap",
+        "e": "#3b3a40",
+        "r": "crop",
+        "x": [["jacket", "#7c5a44"]]
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn", "tab", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Rochie de zi",
+          "A long, softly shaped dress in light or dark cloth; short hair waved with a heated iron; moderately high heels.",
+          "B",
+          [63, 64]
+        ],
+        "m": [
+          "",
+          "Cămașă, trousers and a neat double-breasted jacket; a summer hat or peaked cap; short hair, clean-shaven face and plain leather shoes.",
+          "B",
+          [65, 63]
+        ],
+        "s": [
+          "Zamfirescu",
+          "Cafenea-bombonerie on the ground floor of the Eparchial House; display window, entrance marked by a hazy white-globe lamp, pavement tables shaded by large multicoloured canvas umbrellas.",
+          "A",
+          [33, 62]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "x": [["jacket", "#433f49"]]},
+      "m": {
+        "g": "jumper",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["tab", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da", "t": "#a5382b"},
+      "b": {"k": "barge"},
+      "t": ["espresso", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Femeie",
+          "Dark jeans or trousers, a plain top and practical dark jacket, flat walking shoes; in cold weather a knitted căciulă, hair tied back, small or no jewellery.",
+          "B",
+          [69, 70]
+        ],
+        "m": [
+          "Bărbat",
+          "Plain cotton tricou under a dark jacket or hoodie, straight jeans or cotton trousers, simple sneakers; short hair, bare head in mild weather, clean-shaven or short stubble.",
+          "C",
+          [71, 72]
+        ],
+        "h": ["Bloc locativ", "Modest one- to three-room flats.", "B", [67, 68]],
+        "s": [
+          "Cafenea",
+          "Ground-floor glass-fronted shop with broad windows and a simple glazed door, pale milky plaster, minimalist frontage, compact terrace tables and greenery; a small electric wall lamp by the entrance.",
+          "B",
+          [66]
+        ],
+        "l": [
+          "Camion cu prelată",
+          "Multi-axle road lorry with a high covered trailer, typically a white cab and grey or blue tarp.",
+          "B",
+          [73, 74]
+        ],
+        "b": ["Barjă", "Long, low steel cargo barge on the Danube.", "B", [73, 74]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "tray", "w": 1, "r": "daughter"}, {"g": "serve", "h": "cup", "r": "guest"}],
+      "pw": {"g": "dress", "c": "#b7c6b0", "n": "L", "r": "bun", "f": "sandal", "x": [["shawl", "#dccaa4"]]},
+      "pm": {"g": "gown", "c": "#8a6a4a", "n": "L", "l": "trouser", "d": "#dccaa4", "f": "boot"},
+      "no": ["espresso"],
+      "th": ["tray", "cake"],
+      "sky": "day",
+      "snd": ["cups", "voices", "steps"],
+      "nm": "Mancini Confectionery, Chișinău",
+      "at": [47.011, 28.864],
+      "say": {
+        "p": [
+          "Mancini Confectionery, Chișinău",
+          "A narrow, one-storey timber shop with a limewashed front, shallow shingle roof, street door and two display windows; low wooden houses flank it, with packed earth underfoot.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One young woman, Mancini’s daughter, talks with a small cluster of officers, nobles and visitors. Men wear dark wool frock coats or long caftans, waistcoats, high collars, trousers, boots and hats.",
+          "B",
+          [28, 30]
+        ],
+        "t": [
+          "Mancini’s coffee service",
+          "A tiny, handleless white porcelain cup nested in a silver holder, on a small tray; dense, finely ground coffee beside Italian pastries and Eastern sweets on plates.",
+          "B",
+          [28, 29]
+        ]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["dom", "lamp", "orn", "tab"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "lift", "h": "cup", "r": "guest"},
+        {"g": "read", "h": "ledger"}
+      ],
+      "pw": {"g": "blouse", "c": "#b7c6b0", "l": "skirt", "d": "#5f6672", "n": "L", "r": "bun"},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "felt",
+        "e": "#3b3a40",
+        "x": [["frock", "#433f49"], ["vest", "#8a6a4a"], ["apron", "#b7c6b0"]]
+      },
+      "th": ["tray", "pot", "sugar", "cake", "newspaper"],
+      "sky": "grey",
+      "snd": ["cups", "type", "paper", "chairs"],
+      "nm": "Cafeneaua Mankov, Chișinău",
+      "at": [47.011, 28.864],
+      "say": {
+        "p": [
+          "Cafeneaua Mankov, Chișinău",
+          "A compact one-storey café on Fontannîi Lane, with a richly ornamented façade, two small domes and a street terrace; pale plaster, tall glass windows, a central door, stone paving, bentwood chairs, marble-topped tables, tiled floor and oil lamps.",
+          "B",
+          [31, 28]
+        ],
+        "w": [
+          "",
+          "Several guests talk at tables; Mankov oversees the room and one waiter serves. Men wear dark wool frock coats, waistcoats, stiff collars, ties, trousers, leather shoes and brimmed hats.",
+          "B",
+          [28, 30]
+        ],
+        "t": [
+          "Mankov’s coffee service",
+          "A hand-high, lidded silver-plated pot with spout and handle; white porcelain cups and saucers, teaspoons, sugar bowl and tray; cakes on plates, Swiss chocolate, water glasses and newspapers on marble tables.",
+          "C",
+          [28]
+        ],
+        "x": [0, "4 September 1905, Fontannîi Lane 11 (now Veronica Micle Street).", [31, 28]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["col", "dom", "orn", "ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "waiter"},
+        {
+          "g": "drink",
+          "h": "cup",
+          "w": 0,
+          "r": "guest",
+          "s": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#8a5a38", "x": [["vest", "#433f49"]]}
+        },
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#2f2b30", "x": [["vest", "#433f49"], ["apron", "#2f2b30"]]},
+      "sex": "m",
+      "th": ["tray"],
+      "sky": "dusk",
+      "snd": ["cups", "type", "voices", "street"],
+      "nm": "Paris Café Mankov, Chișinău",
+      "sg": "Paris Café Mankov",
+      "say": {
+        "p": [
+          "Paris Café Mankov, Chișinău",
+          "At Fântânilor Lane 11, a compact purpose-built café with an ornate historicist façade, central Corinthian-column porch and two roof cupolas; a narrow lane front, glazed shop windows and entry, adjoining urban frontage, hard paving, pale plaster and dark roof.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Three men: a waiter sets coffee and Swiss chocolate before two patrons. Guests wear dark wool suits, waistcoats, high white collars, ties, trousers, polished leather shoes; brimmed felt hats rest on chair backs.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "Swiss-chocolate coffee service",
+          "Dark coffee in a small glazed porcelain cup and saucer beside broken chocolate squares; a clear incandescent bulb in a ceiling socket, wooden café table at waist height, each serving hand-sized.",
+          "B",
+          [33]
+        ]
+      }
+    },
+    "3": {
+      "out": "square",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "i": 1,
+        "o": "arch",
+        "x": ["orn", "tab", "twr"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "w": 0, "r": "waiter"},
+        {"g": "rake", "h": "news", "r": "patron"},
+        {"g": "point", "h": "pot"}
+      ],
+      "pw": {"g": "dress", "c": "#8d7c68", "n": "M", "h": "felt", "e": "#6b5a45", "r": "curl", "x": [["bag", "#8a5a38"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["jacket", "#7c5a44"], ["vest", "#433f49"], ["apron", "#cbbfd0"], ["tie", "#4a5a3a"]]
+      },
+      "th": ["tins", "newspaper", "cake", "radio"],
+      "sky": "day",
+      "snd": ["voices", "cups", "street", "wheels"],
+      "nm": "Eparchial House, Chișinău",
+      "sg": "Zamfirescu",
+      "wd": "Cafe-Bombonerie Zamfirescu",
+      "at": [47.025, 28.832],
+      "say": {
+        "p": [
+          "Eparchial House, Chișinău",
+          "Monumental three-storey stone-and-brick corner block, neo-Byzantine and eclectic, with rounded windows, pointed gables and a high central tower above a dark roof.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Three figures: a male waiter carries a plate to a seated man and woman. Waiter in white shirt, dark waistcoat and apron, trousers, black shoes; man in wool suit, starched shirt, tie, straw hat.",
+          "B",
+          [36, 37]
+        ],
+        "t": [
+          "Hand-cranked ice-cream freezer",
+          "Wooden ice-and-salt tub around a metal canister; lid, central paddle and side crank, which turns. Small glass dessert coupe beside a palm-wide, cellophane-wrapped pastry from Făgăraș; cream-and-yolk ice cream.",
+          "C",
+          [32, 38]
+        ],
+        "x": [0, "1930; Chișinău, then Romania.", [39, 40]]
+      }
+    },
+    "4": {
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "walk"}],
+      "th": ["cups"],
+      "sky": "grey",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "sg": "CoffeMolka",
+      "at": [47.025, 28.837],
+      "say": {"x": [0, "2002: Coffee House at Sun City; CoffeeMolka began in 2012 elsewhere.", [41, 42]]}
+    },
+    "5": {
+      "in": "hall",
+      "b": {"n": 4, "p": "court", "w": "glass", "c": "#9fb6b8", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "who": [
+        {"g": "point", "h": "filter", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "judge"},
+        {"g": "lift", "h": "medal", "r": "winner"}
+      ],
+      "th": ["espresso", "trophy"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Digital Park, Chișinău",
+      "wd": "Julius Meinl Barista Cup",
+      "at": [47.039, 28.826],
+      "say": {
+        "p": [
+          "Digital Park, Chișinău",
+          "Broad multistorey office block with ventilated cladding and glass curtain walls, glazed entrance, planted balconies and roof, landscaped green forecourt.",
+          "B",
+          [43, 44]
+        ],
+        "x": [0, "22 June 2024, Digital Park, Chișinău.", [43, 45]]
+      }
+    }
+  },
+  "f": [
+    [1812, 1918, "flag-of-russia", "Russian national flag", 0],
+    [
+      1925,
+      1932,
+      "flag-of-the-moldavian-autonomous-soviet-socialist-republic-19251932",
+      "Moldavian Autonomous Soviet Socialist Republic state flag",
+      1
+    ],
+    [2000, 2026, "flag-of-moldova", "Flag of Moldova", 0]
+  ]
+}

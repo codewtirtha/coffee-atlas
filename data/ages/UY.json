@@ -1,0 +1,380 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "M",
+        "r": "braid",
+        "x": [["shawl", "#b7c6b0"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "turban",
+        "e": "#efe4c9",
+        "b": 2,
+        "x": [["frock", "#6f6558"], ["poncho", "#efe4c9"], ["shawl", "#bccbca"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#bf9160",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8"},
+      "say": {
+        "w": [
+          "",
+          "Camisa of white cotton, round-necked and elbow-sleeved; full gathered pollera below mid-calf over linen enaguas, wool-bayeta rebozo; braided hair and small comb, cotton stockings, low leather shoes, simple earrings.",
+          "B",
+          [41, 42]
+        ],
+        "m": [
+          "",
+          "Plain shirt, worn outer coat and breeches, wool poncho over the shoulders; simple cotton headcloth, short natural hair, light stubble, and plain leather shoes.",
+          "B",
+          [43, 44]
+        ],
+        "h": [
+          "Rancho",
+          "Small, low oxhide cabin on a rough timber frame, with a two-sided thatch roof and simple openings; hide-brown walls and straw-brown roof.",
+          "B",
+          [40]
+        ],
+        "s": [
+          "Pulpería de Gronardo",
+          "Humble, plain-fronted adobe shop with a roof of hides and a single-leaf door; earth-brown walls and roof, without conspicuous ornament.",
+          "A",
+          [39]
+        ],
+        "l": [
+          "Carreta de bueyes",
+          "Heavy timber freight cart with large wooden wheels, yoked oxen and hide harness, natural brown; small sailing boat: low wooden hull and plain sail.",
+          "B",
+          [45, 46]
+        ]
+      }
+    },
+    "1850": {
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "baggy",
+        "d": "#4b6fa0",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "boot",
+        "x": [["neck", "#bccbca"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "l": {"k": "horsecart", "c": "#7a4a2e"},
+      "b": {"k": "schooner"},
+      "say": {
+        "m": ["Peón", "White shirt, black or blue bombachas, neck kerchief, sombrero, horsehide boots.", "B", [49]],
+        "h": [
+          "Conventillo",
+          "Cramped rented room in shared courtyard housing, about four metres square, with a door opening onto the patio and at most one window.",
+          "A",
+          [47, 48]
+        ],
+        "l": ["", "Carretilla: Mule-drawn cargo cart.", "B", [50, 51]],
+        "b": ["", "Sailing vessels or a heavy lanchón.", "B", [50, 51]]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["tab", "orn"],
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "say": {
+        "h": ["", "Casa de patios.", "B", [52]],
+        "s": [
+          "El Chaná",
+          "Two storeys; symmetrical frontage, projecting central block and a tower topped by a lamp; five broad openings per floor. Three central ground-floor openings served the sales hall; side entrances had iron grilles.",
+          "B",
+          [36]
+        ],
+        "l": ["Freight train", "Black steam locomotive hauling freight wagons on iron rails.", "B", [53, 54]],
+        "b": ["", "Cargo steamship at Montevideo harbour.", "B", [53, 54]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#bccbca", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "b": 2, "f": "sneak"},
+      "l": {"k": "artic", "c": "#c8a04a", "t": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Remera",
+          "Short-sleeved cotton, with straight blue jeans and low dark sneakers; uncovered head, hair tied back, small earrings, no conspicuous jewellery.",
+          "C",
+          [55]
+        ],
+        "m": [
+          "Remera",
+          "Short-sleeved cotton, straight dark-blue jeans and low leather or canvas sneakers; uncovered head, short hair, clean-shaven or close-trimmed beard.",
+          "C",
+          [56]
+        ],
+        "l": [
+          "Camión semirremolque",
+          "A diesel road tractor with a long box trailer, black rubber tyres, commonly white cab and pale trailer.",
+          "C",
+          [57, 58]
+        ],
+        "b": ["Buque carguero", "A steel-hulled powered vessel serving the port.", "C", [57, 58]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "settler"}, {"g": "pour", "h": "scoop", "w": 1}, {"g": "crank", "r": "children"}],
+      "th": ["sack", "sugar"],
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["surf", "ship", "chairs", "fire"],
+      "nm": "Puerto de Montevideo, Montevideo",
+      "at": [-34.9, -56.21],
+      "say": {
+        "p": [
+          "Puerto de Montevideo, Montevideo",
+          "An open bay landing; behind it the small earth-and-wattle Fuerte de San José and chapel, with scattered low stone or adobe houses, timber doors, small openings and tile or straw roofs; bare, uneven shore ground.",
+          "B",
+          [28]
+        ],
+        "x": [0, "1726 Montevideo; torrado link is a later tradition.", [29, 28]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "brick", "c": "#ecd9b4", "r": "flat", "o": "sash", "x": ["tab"], "z": "s"},
+      "who": [{"g": "lift", "h": "sack", "r": "worker"}, {"g": "point", "h": "scroll", "r": "packer"}],
+      "th": ["roaster", "sack", "bottle", "packets"],
+      "sky": "day",
+      "snd": ["machine", "steam", "beans", "grinder"],
+      "nm": "Dos Americanos, first Arapey Street site (now Río Branco), Montevideo",
+      "sg": "Dos Americanos",
+      "at": [-34.907, -56.192],
+      "say": {
+        "p": [
+          "Dos Americanos, first Arapey Street site (now Río Branco), Montevideo",
+          "A modest one-storey brick-and-plaster house, narrow street frontage, flat azotea behind a parapet, barred windows and timber door; the sales room faces the street, bedrooms serve as offices, and the steam machinery stands in the rear patio.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Dos Americanos",
+          "Early steam-driven coffee works; iron roasting cylinder with hopper, belt and flywheel, feeding a separate grinding mill; the drum turns. Plain brown folded paper packets, palm-sized beside a worker, without a mark.",
+          "C",
+          [30]
+        ],
+        "x": [0, "1875; Arapey Street, now Río Branco.", [30]]
+      }
+    },
+    "2": {
+      "in": "office",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "tiny",
+        "x": ["bal", "sign", "lamp"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "cup", "w": 0, "r": "waiter"}, {"g": "crank", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "x": [["jacket", "#433f49"], ["vest", "#6f6558"], ["apron", "#f6f0e1"]]
+      },
+      "sex": "m",
+      "th": ["handmill", "cups", "packets"],
+      "sky": "night",
+      "snd": ["grinder", "cups", "voices", "street"],
+      "nm": "Al Tupí Nambá, Montevideo",
+      "sg": "Al Tupí Nambá",
+      "wd": "Al Tupi Nambá",
+      "say": {
+        "p": [
+          "Al Tupí Nambá, Montevideo",
+          "Narrow two-storey corner shop; timber-clad front, upper balcony and signboard, two entrances and four small windows; low hidden roof, dark-stained wood; gas lamps flanked the doors.",
+          "B",
+          [32]
+        ],
+        "w": [
+          "",
+          "Two men behind the counter—Francisco San Román and Casiano Estévez—serve; three waiters tend three seated patrons. The staff in white shirts, dark jackets and waistcoats, trousers, short white aprons and leather shoes.",
+          "C",
+          [33]
+        ],
+        "t": [
+          "Molinillo del Tupí Nambá",
+          "Late-1800s hand mill, covered metal hopper, side crank and wooden catch-box; the crank turns, beans fall into the drawer. About 35 cm high beside a person; ground coffee goes into a small, plain brown paper packet.",
+          "C",
+          [34, 35]
+        ],
+        "x": [0, "8 May 1889; Juncal and Buenos Aires, facing Teatro Solís.", [32, 33]]
+      }
+    },
+    "3": {
+      "who": [{"g": "pour", "h": "scoop", "w": 0, "r": "boy"}, {"g": "pour", "h": "pot", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#8a5a38", "x": [["vest", "#6f6558"]]},
+      "sex": "m",
+      "th": ["handmill", "packets"],
+      "sky": "day",
+      "snd": ["machine", "beans", "paper", "wheels"],
+      "sg": "El Chaná",
+      "say": {
+        "w": [
+          "",
+          "Juan Pastorino leads several boys, none older than thirteen; the boys grind and gather coffee. They wear cotton shirts, wool waistcoats, plain trousers and leather shoes, bareheaded with short hair; a small male work group in the shed.",
+          "C",
+          [29]
+        ],
+        "t": [
+          "Molinillo manual de El Chaná",
+          "Late-1800s tabletop grinder, covered metal hopper, side crank and wooden catch-box; the handle turns, ground beans collect below. About 35 cm high beside a person; plain brown paper packets hold the ground coffee.",
+          "C",
+          [29, 35]
+        ],
+        "x": [
+          1,
+          "1899; Juan Pastorino’s Cordón startup on Chaná Street. The 1915–20 Colonia factory is later, not this shed.",
+          [29]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "who": [
+        {"g": "walk", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "read", "h": "news", "r": "guest"},
+        {"g": "pour", "h": "pot", "r": "keeper"}
+      ],
+      "th": ["tray", "newspaper", "pot"],
+      "sky": "grey",
+      "snd": ["cups", "paper", "voices"],
+      "sg": "Café Carioca"
+    },
+    "5": {
+      "in": "hall",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "x": ["twr"]
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "worker"}, {"g": "point"}, {"g": "serve", "h": "box", "r": "packer"}],
+      "no": ["roaster"],
+      "th": ["bottle", "fire", "scale", "sack", "packets"],
+      "sky": "day",
+      "snd": ["beans", "chairs", "fire", "paper"],
+      "nm": "El Chaná Gran Emporio, Montevideo",
+      "wd": "EL CHANÁ",
+      "at": [-34.901, -56.164],
+      "say": {
+        "p": [
+          "El Chaná Gran Emporio, Montevideo",
+          "Broad two-storey façade, five openings a level, central raised block and clock tower, pale stucco, parapet and balustrade; sales hall between barred vehicle gate left and office doorway right; paved court, 120-metre passage, marble office walls and oak joinery.",
+          "B",
+          [36, 29]
+        ],
+        "t": [
+          "Roasting globe",
+          "Metal spherical drum, waist-high, turned over a wood-and-coal fire; five globes, 30- or 50-kilo capacity, rotate for roasting, then empty onto a cooling table. Plain folded paper packets, small enough for one hand.",
+          "B",
+          [29, 36]
+        ],
+        "x": [0, "Emporium opened 1920; façade clock indicates 1922.", [37, 29]]
+      }
+    }
+  },
+  "f": [
+    [1506, 1785, "flag-of-cross-of-burgundy", "Spanish Monarchy, Cross of Burgundy", 0],
+    [1830, 9999, "flag-of-uruguay", "National flag of Uruguay", 0],
+    [1875, 1916, "flag-of-uruguay", "National flag of Uruguay (Pabellón Nacional)", 0],
+    [2000, 2026, "flag-of-uruguay", "Pabellón Nacional", 0],
+    [2000, 2026, "flag-of-artigas", "Bandera de Artigas", 0]
+  ]
+}

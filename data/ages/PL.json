@@ -1,0 +1,619 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "boubou", "c": "#ccd2b3", "n": "L", "h": "kerchief", "e": "#ebe0c5", "x": [["apron", "#efe4c9"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "round",
+        "e": "#6b5a45",
+        "b": 2,
+        "x": [["frock", "#8d8d8a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["awn", "sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#54403a", "n": 4},
+      "b": {"k": "sloop"},
+      "t": ["pot", null, "#5a8fb0"],
+      "say": {
+        "w": [
+          "",
+          "Koszula of linen, wool skirt and apron, with a plain kaftan in cold weather; muted brown, blue or red cloth, linen headscarf over tucked hair, leather trzewiki, little or no jewellery.",
+          "B",
+          [60]
+        ],
+        "m": [
+          "",
+          "Koszula of linen, loose portki, a plain wool suk(m)ana coat in grey or navy, leather shoes and a simple felt cap; short hair, moustache or beard, no ornament.",
+          "B",
+          [61, 62]
+        ],
+        "h": [
+          "Dom drewniany",
+          "Small, single-storey log house, pale or unpainted walls, steep gabled shingle roof, a few small timber-framed windows and a plain wooden door.",
+          "B",
+          [59]
+        ],
+        "s": [
+          "Kawiarnia na Starym Rynku",
+          "Three-storey plastered brick frontage, steep red-tiled roof, central timber door, small multipane windows with dark shutters, simple canvas awning and hanging sign.",
+          "C",
+          [40, 58]
+        ],
+        "l": [
+          "Horse-drawn wóz",
+          "Heavy four-wheeled wooden wagon, movable forecarriage and dark iron fittings, usually driven by horses.",
+          "B",
+          [63, 64]
+        ],
+        "b": ["Szkuta", "Broad, long wooden Vistula cargo boat with mast and sail.", "B", [63, 64]]
+      }
+    },
+    "1850": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "skirt", "d": "#433f49", "n": "L", "r": "bun", "x": [["apron", "#433f49"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "round",
+        "e": "#4a3b2f",
+        "b": 1,
+        "f": "boot",
+        "x": [["vest", "#433f49"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["sign", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4},
+      "b": {"k": "barge", "w": 1},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Bluzka",
+          "High-necked cotton blouse, full dark skirt and waist-tied apron; a dark patterned chustka covers pinned hair. Plain stockings and leather shoes; little jewellery.",
+          "B",
+          [69]
+        ],
+        "m": [
+          "Koszula",
+          "Light shirt under a dark wool kamizelka and simple marynarka, with straight dark spodnie; a felt cap, short hair, plain leather boots and a modest moustache.",
+          "B",
+          [70, 69]
+        ],
+        "h": [
+          "Dom parterowy",
+          "A compact, low brick house with pale plastered walls, a pitched shingle or tile roof, small rectangular street windows and a plain timber door; one storey, with a narrow street frontage.",
+          "B",
+          [67, 68]
+        ],
+        "s": [
+          "Kawiarnia",
+          "A ground-floor entrance in a two-storey brick kamienica, pale plastered street façade, pitched tiled roof, tall multi-pane windows, glazed timber door, simple painted sign, dark shutters and a wall lamp.",
+          "C",
+          [66, 44]
+        ],
+        "l": [
+          "Furmanka",
+          "A two-horse, four-wheeled wooden freight cart with iron-rimmed wheels and a plain brown load-bed.",
+          "C",
+          [71, 72]
+        ],
+        "b": ["Galar", "A long, low wooden Vistula cargo barge.", "C", [71, 72]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#ccd2b3", "l": "skirt", "d": "#8a6a4a", "n": "K", "r": "bun", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "r": "crop",
+        "x": [["jacket", "#433f49"], ["tie", "#2f3d5c"]]
+      },
+      "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s"},
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Garsonka",
+          "A plain wool jacket over a blouse and knee-covering skirt, belted waist; muted gray or navy, stockings, low leather shoes; short pinned hair, usually bareheaded, small earrings.",
+          "B",
+          [78, 79]
+        ],
+        "m": [
+          "Męski garnitur",
+          "Dark soft-cut jacket and straight trousers, stiff-collared white shirt, narrow plain tie; bareheaded, short combed hair, clean-shaven, black leather lace-up shoes.",
+          "B",
+          [80, 81]
+        ],
+        "h": [
+          "Blok mieszkalny",
+          "A compact city flat in a multi-storey postwar block, pale plaster over brick, repeated rectangular windows and a flat roof; small rooms.",
+          "B",
+          [76, 77]
+        ],
+        "s": [
+          "Kawiarnia Zgoda",
+          "An eleven-storey modernist building; the café occupied the fully glazed ground floor and mezzanine, with a broad glass frontage opening onto the street.",
+          "A",
+          [75]
+        ],
+        "l": ["Star 25", "Polish two-axle rigid goods lorry, boxy cab and cargo bed on four road wheels.", "B", [82, 83]],
+        "b": ["Barka rzeczna", "Low, flat cargo barge on the Vistula.", "B", [82, 83]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s", "r": "long", "f": "sneak"},
+      "m": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e2c36c",
+        "r": "flat",
+        "i": -1,
+        "o": "wide",
+        "x": ["noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#46403c"},
+      "b": {"k": "box"},
+      "t": ["moka", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Polka",
+          "Czapka z daszkiem, T-shirt, loose bluza z kapturem, broad-leg jeans, white sneakers, small jewelry; muted neutrals, with hair worn loose.",
+          "B",
+          [87, 88]
+        ],
+        "m": [
+          "Polak",
+          "Czapka z daszkiem, T-shirt, roomy bluza z kapturem, jeans or chinos, white sneakers; muted colors, short hair and a clean-shaven face.",
+          "B",
+          [87, 89]
+        ],
+        "h": [
+          "Dom jednorodzinny",
+          "Detached brick house, pale plastered walls, rectangular windows, pitched gable roof, about 100–150 m², often one main floor with a usable attic.",
+          "B",
+          [85, 86]
+        ],
+        "s": [
+          "Kawiarnia Muszelka",
+          "Ground-floor café in a modernist pavilion; broad, bright glazed shopfront and street door, light rendered surround, low flat roof, no awning or shutters.",
+          "B",
+          [84]
+        ],
+        "l": [
+          "TIR",
+          "Articulated tractor and enclosed semitrailer, several axles, dark tires and commonly a white cab.",
+          "B",
+          [90, 91]
+        ],
+        "b": ["Baltic container ship", "Steel hull, aft bridge and stacked freight containers.", "B", [90, 91]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "who": [{"g": "lift", "h": "pot", "r": "server"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#dccaa4",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "L",
+        "f": "boot",
+        "x": [["jacket", "#433f49"], ["vest", "#8a6a4a"], ["sash", "#8a6a4a"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#ece1c8",
+        "r": "long",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["vest", "#6f6558"], ["sash", "#8a7560"]]
+      },
+      "no": ["espresso", "cups"],
+      "th": ["pot"],
+      "sky": "grey",
+      "snd": ["cups", "type", "voices", "wheels"],
+      "nm": "Duval Coffee House, Warsaw",
+      "sg": "Duval Coffee House",
+      "at": [52.25, 21.012],
+      "say": {
+        "p": [
+          "Duval Coffee House, Warsaw",
+          "Three-axis, three-storey brick townhouse, plastered and painted; stone portal, upper windows, steep roof behind an attic; adjoining façades stand close on both sides, muddy rutted street.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Several male guests sit holding cups; the keeper pours, one attendant carries a tray. Guests wear dark wool justaucorps, colored waistcoats, white linen shirts, knee breeches, pale stockings, black buckled shoes, powdered wigs.",
+          "B",
+          [37, 38]
+        ],
+        "x": [1, "1724; Henryk Duval at the Old Town Market, not Meyerhofer’s Iron Gate café.", [35, 39]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "serve", "h": "tray", "r": "server"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}],
+      "pw": {"g": "dress", "c": "#433f49", "n": "K", "f": "boot", "x": [["jacket", "#433f49"], ["sash", "#8a6a4a"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "breeches",
+        "d": "#8a7560",
+        "r": "long",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["sash", "#8a7560"]]
+      },
+      "no": ["espresso"],
+      "th": ["tray", "chairs"],
+      "sky": "grey",
+      "snd": ["steps", "cups", "voices", "street"],
+      "nm": "Old Town Coffee House, Warsaw",
+      "at": [52.251, 21.012],
+      "say": {
+        "p": [
+          "Old Town Coffee House, Warsaw",
+          "Three-axis, three-storey brick townhouse, plastered and painted; stone doorway, upper windows, steep roof behind an attic; adjoining façades frame the narrow lane, muddy uneven ground.",
+          "B",
+          [40, 36]
+        ],
+        "w": [
+          "",
+          "A few male guests sit with cups; the keeper pours, one attendant carries a tray. Mixes dark wool justaucorps and knee breeches with Polish kontusz over pale żupan, bright sash, portki, high leather boots and kołpak.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "1763; Old Town café at Gołębia and Krzywe Koło.", [40, 41]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "crank", "r": "operator"}, {"g": "pour", "h": "scoop", "w": 0}, {"g": "point", "w": 0}],
+      "th": ["packets"],
+      "sky": "day",
+      "snd": ["fire", "beans", "paper"],
+      "nm": "Pluton, Warsaw",
+      "sg": "PLUTON",
+      "wd": "PLUTON",
+      "at": [52.235, 21.009],
+      "say": {
+        "p": [
+          "Pluton, Warsaw",
+          "At Świętokrzyska 9, a narrow, roughly eight-metre, three-storey masonry townhouse, pale stucco walls, tiled pitched roof; wooden shop door left, broad shop window right, upper sash windows; attached façades flank it, cobbled road and stone paving; roasting room behind.",
+          "B",
+          [42, 43]
+        ],
+        "x": [0, "1882; Świętokrzyska 9, Warszawa.", [44, 42]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["sack", "scale", "crane"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "sky": "grey",
+      "snd": ["ship", "chairs", "sack", "gulls"],
+      "nm": "Port of Gdynia, Gdynia",
+      "at": [54.533, 18.567],
+      "say": {
+        "p": [
+          "Port of Gdynia, Gdynia",
+          "Beniowski Quay's broad cargo apron fronts a long, low, single-storey grey-brick shed, shallow gabled roof, high windows and sliding doors; rail siding left, steel crane and cargo ship right; concrete ground.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "Jute coffee sack",
+          "Coarse tan weave, stitched mouth, about 60 kg and waist-high, black shipping stencil; platform scale; steel quay crane with trolley, cable and hook; steel cargo ship with deck derrick beside a freight wagon on rails.",
+          "B",
+          [47, 48]
+        ]
+      }
+    },
+    "4": {
+      "in": "hall",
+      "who": [{"g": "lift", "h": "cup", "r": "barista"}, {"g": "walk", "h": "medal", "r": "finalist"}],
+      "th": ["cups", "trophy", "grinder2"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "clap"],
+      "wd": "WORLD BARISTA CHAMPIONSHIP",
+      "o": "NL",
+      "at": [52.339, 4.891]
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 1, "p": "court", "w": "panel", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "point", "h": "pot"}, {"g": "serve", "h": "cup"}, {"g": "drink", "h": "cup", "r": "judge"}],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["machine", "cups", "clap"],
+      "nm": "Allianz MiCo, Milan",
+      "wd": "WORLD COFFEE IN GOOD SPIRITS",
+      "o": "IT",
+      "at": [45.481, 9.153],
+      "say": {
+        "p": [
+          "Allianz MiCo, Milan",
+          "Broad connected congress wings beneath a sweeping comet-shaped roof with metal panels; pale modern walls, glazed lobby doors and a hard forecourt; CityLife park fronts the venue.",
+          "B",
+          [53, 54]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1858, 1883, "flag-of-russia-18581896", "Russian Empire", 0],
+    [1927, 1980, "flag-of-poland-19281980", "National flag, white over red", 0],
+    [2000, 2026, "flag-of-poland", "Biało-czerwona (national flag)", 0],
+    [2000, 2026, "flag-of-poland-with-coat-of-arms", "State flag of Poland with coat of arms", 1]
+  ],
+  "far": {
+    "NL": {
+      "n": "Netherlands",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "nl",
+      "la": 52.422,
+      "g": "no",
+      "f": [
+        [1572, 1795, "prinsenvlag", "Prince's Flag (Prinsenvlag)", 0],
+        [1652, 1806, "statenvlag", "States' Flag (Statenvlag)", 0],
+        [1661, 1699, "statenvlag", "States Flag (Statenvlag)", 0],
+        [1937, 9999, "flag-of-the-netherlands", "National flag of the Netherlands", 0],
+        [2000, 9999, "flag-of-the-netherlands", "Dutch national flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "r": "long",
+            "f": "sneak",
+            "x": [["jacket", "#50719a"], ["bag", "#8a5a38"]]
+          },
+          "m": {"g": "tee", "c": "#f6f0e1", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#e6cfae",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#efe6d2",
+            "r": "flat",
+            "o": "wide",
+            "a": "#7d9b72",
+            "x": ["awn"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#567f4d"},
+          "b": {"k": "barge"},
+          "say": {
+            "w": [
+              "Dameslook",
+              "Bare head, loose hair; white cotton T-shirt, light-wash wide-leg jeans and denim jacket, white sneakers; small crossbody bag, no prominent jewellery.",
+              "B",
+              [
+                "https://www.peek-cloppenburg.nl/nl/s/tips/modelexicon/streetstyle",
+                "https://www.visitingthedutchcountryside.com/general-information/packing-list-holland-netherlands-women"
+              ]
+            ],
+            "m": [
+              "Herenlook",
+              "Uncovered head, short hair; white T-shirt under a grey hoodie, blue straight-leg jeans and low white sneakers; casual cotton jersey and denim, clean-shaven, no prominent jewellery.",
+              "B",
+              [
+                "https://www.peek-cloppenburg.nl/nl/s/tips/modelexicon/streetstyle",
+                "https://dutchreview.com/culture/dutch-quirk-8-dress-the-same"
+              ]
+            ],
+            "h": [
+              "Rijtjeshuis",
+              "Modest two- or three-storey family house in a continuous row, sharing side walls, with its own street door and front and back gardens; repeated, compact rectangular façades.",
+              "A",
+              [
+                "https://longreads.cbs.nl/the-netherlands-in-numbers-2025/how-many-homes-are-there-in-the-netherlands",
+                "https://access-nl.org/housing-netherlands/housing"
+              ]
+            ],
+            "s": [
+              "Lot Sixty One",
+              "Compact, street-level corner coffee bar; angled glass entrance, tall windows along canal and street, broad dark-green awning over the canal window, benches outside.",
+              "A",
+              [
+                "https://www.brian-coffee-spot.com/2019/04/04/lot-sixty-one-coffee-roasters",
+                "https://caffeinehunter.com/city/amsterdam"
+              ]
+            ],
+            "l": [
+              "Vrachtwagen",
+              "Articulated tractor and closed semi-trailer on rubber tyres, the leading land-freight mode.",
+              "A",
+              [
+                "https://www.kimnet.nl/mobiliteitsbeeld/kerncijfers-mobiliteit-2026/goederenvervoer",
+                "https://www.cbs.nl/en-gb/news/2026/27/lower-volume-of-goods-transported-by-road-in-2025"
+              ]
+            ],
+            "b": [
+              "Binnenvaartschip",
+              "Long cargo barge on the inland waterways.",
+              "A",
+              [
+                "https://www.kimnet.nl/mobiliteitsbeeld/kerncijfers-mobiliteit-2026/goederenvervoer",
+                "https://www.cbs.nl/en-gb/news/2026/27/lower-volume-of-goods-transported-by-road-in-2025"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "IT": {
+      "n": "Italy",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "it",
+      "la": 44.732,
+      "g": "trial",
+      "f": [
+        [697, 1797, "flag-of-the-republic-of-venice", "Republic of Venice", 0],
+        [1160, 1805, "flag-of-lucca", "Republic of Lucca", 0],
+        [1177, 1797, "flag-of-the-republic-of-venice", "Banner of Saint Mark", 1],
+        [1545, 1731, "flag-of-the-duchy-of-parma", "Duchy of Parma and Piacenza", 0],
+        [1569, 1737, "flag-of-the-grand-duchy-of-tuscany-medici-period", "Grand Duchy of Tuscany (Medici)", 0],
+        [1861, 1946, "flag-of-italy-18611946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [1861, 1946, "flag-of-italy-1861-1946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [
+          1861,
+          1946,
+          "flag-of-italy-1861-1946-crowned",
+          "Kingdom of Italy state flag, tricolour with crowned Savoy shield",
+          1
+        ],
+        [1925, 1946, "flag-of-italy-18611946", "Kingdom of Italy state flag with crowned Savoy arms", 1],
+        [2000, 9999, "flag-of-italy", "Italian Tricolour", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

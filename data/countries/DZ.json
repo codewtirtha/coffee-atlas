@@ -1,0 +1,658 @@
+{
+  "iso": "DZ",
+  "name": "Algeria",
+  "region": "Africa",
+  "sub": "Northern Africa",
+  "grows": "trial",
+  "culture": "Coffee arrived via Ottoman trade by the 16th century, shaping male café maure sociability. Homes brew sweet djezwa coffee, while coastal cities also drink espresso. Mazagran, born near Mostaganem, became the world's first iced coffee.",
+  "cultureSrc": "https://www.dunemagazine.net/articles/the-culture-of-tea-and-coffee-in-algeria",
+  "growing": "Algeria has no commercial coffee farming; it imported about 114,000 metric tons of green coffee in 2024, valued near $356 million.",
+  "growingSrc": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf",
+  "capital": "Algiers",
+  "lang": "ar-SA",
+  "top": 1769,
+  "beans": [
+    {
+      "n": "Arabica (trial)",
+      "sp": "Coffea arabica",
+      "where": "Bouzeghaia, Chlef",
+      "note": "Small acclimatisation trial",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:dz-0559e742",
+      "n": "Aflou coffee",
+      "ing": "Coffee, ginger and Artemisia plant called shīeḥ",
+      "how": "Make a specialized High Plains coffee associated with Aflou and the desert plateaus.",
+      "src": "https://www.dunemagazine.net/articles/the-culture-of-tea-and-coffee-in-algeria"
+    },
+    {
+      "id": "recipe:dz-da21d548",
+      "n": "Café crème",
+      "ing": "Instant coffee powder, milk foam or whipped cream",
+      "how": "Serve as white coffee with a creamy foam top, a common traditional café item.",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "id": "recipe:dz-86b86c76",
+      "n": "Café naïli",
+      "ing": "Coffee, wormwood, black pepper and cinnamon bark",
+      "how": "Spice the coffee in the Ouled Naïl style around Bou Saâda and Djelfa.",
+      "src": "https://shunculture.com/dish/qahwa"
+    },
+    {
+      "id": "recipe:dz-7a4af601",
+      "n": "Coffee in the djezwa",
+      "ing": "1 heaped tsp extra-fine coffee per cup; 70 ml cold water per cup",
+      "how": "Add coffee to cold water in djezwa, stir once, heat low, lift before boil and pour gently.",
+      "src": "https://qahwetna.cafe/recipes/djezwa/"
+    },
+    {
+      "id": "recipe:dz-0beb3518",
+      "n": "Mazagran",
+      "ing": "25 g coffee; 330 g water; ice; brown sugar, lemon or rose water",
+      "how": "Cold-brew in the fridge for 12-14 hours, then serve over ice with sweetener and lemon or rose water.",
+      "src": "https://qahwetna.cafe/recipes/mazagran/"
+    },
+    {
+      "id": "recipe:dz-2a069b01",
+      "n": "Nos nos",
+      "ing": "1 cup strong moka or espresso coffee; 1 cup hot milk",
+      "how": "Brew strong coffee, heat milk just below boil, pour equal parts into a glass.",
+      "src": "https://qahwetna.cafe/recipes/nos-nos/"
+    },
+    {
+      "id": "recipe:dz-af0ca485",
+      "n": "Qahwa maâtra",
+      "ing": "Espresso coffee, orange blossom water, vanilla, cinnamon and optional sugar",
+      "how": "Pull a short espresso, then stir in orange blossom water and vanilla, sprinkle cinnamon and drink without milk.",
+      "src": "https://qahwetna.cafe/recipes/qahwa-maatra/"
+    },
+    {
+      "id": "recipe:dz-960abc45",
+      "n": "Qahwet el-djezoua",
+      "ing": "Fine coffee 50-90 g/L, typically 70 g/L; sugar; cinnamon; orange blossom water; vanilla",
+      "how": "Mix cinnamon into coffee, add cold water and sugar, simmer in djezwa, lift three times, add orange blossom and vanilla off heat, pour half-full.",
+      "src": "https://coffeehq.app/preparations/algerian-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Djezwa",
+      "use": "Small long-handled pot for simmering fine coffee.",
+      "src": "https://coffeehq.app/preparations/algerian-coffee",
+      "std": "Cezve / ibrik",
+      "m": "cezve",
+      "l": "kanaka"
+    },
+    {
+      "n": "Kanoun",
+      "use": "Charcoal brazier that heats the djezwa slowly.",
+      "src": "https://coffeehq.app/preparations/algerian-coffee",
+      "std": "Charcoal brazier",
+      "m": "brazier"
+    },
+    {
+      "n": "Small cups",
+      "use": "Serve about half-full to hold sweet, strong coffee.",
+      "src": "https://coffeehq.app/preparations/algerian-coffee",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    },
+    {
+      "n": "Moka pot",
+      "use": "Makes strong household coffee for nos nos.",
+      "src": "https://qahwetna.cafe/recipes/nos-nos/",
+      "m": "moka"
+    },
+    {
+      "n": "Djezwa (briq)",
+      "use": "Long-handled pot for finely ground coffee",
+      "src": "https://qahwetna.cafe/algerian-coffee/",
+      "std": "Cezve / ibrik",
+      "m": "cezve",
+      "l": "kanaka"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:dz-alaraby_coffee-annaba",
+      "n": "Alaraby coffee",
+      "city": "Annaba",
+      "kind": "coffee retail",
+      "t": "cafe",
+      "why": "Highly rated Annaba coffee shop focused on aroma and flavour.",
+      "order": "House coffee",
+      "addr": "WP2J+MVC, Annaba, 23000",
+      "x": 2.256,
+      "y": 4.243,
+      "lat": 36.90169,
+      "lon": 7.73214,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 6:30-20:30; Fri 16:30-20:30",
+      "said": "Visitors praise excellent service, professionalism and the aroma and flavour of the coffee.",
+      "saidSrc": "https://exa.ai/library/place/1vc4gpw6kd3",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.901688%2C7.732141",
+      "src": "https://www.zupermar.com/DZ/Annaba/117092151253915/Alaraby-coffee-%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A"
+    },
+    {
+      "id": "venue:dz-cafe_malakoff-algiers",
+      "n": "Café Malakoff",
+      "city": "Algiers",
+      "kind": "historic Casbah café",
+      "t": "heritage",
+      "why": "Historic lower-Casbah café with traditional decorations and urban heritage.",
+      "order": "Coffee, pastries or minty lemon drink",
+      "addr": "Q3P6+9MH, Rue du Vieux Palais, Algiers, 16000",
+      "x": 0.478,
+      "y": 4.132,
+      "lat": 36.78594,
+      "lon": 3.06173,
+      "prec": "venue",
+      "reach": "Easily accessible from the metro and near museums.",
+      "rail": "Place des Martyrs (Martyrs Square) (60 m)",
+      "bus": "Place des Martyrs ساحة الشهداء (120 m)",
+      "said": "Visitors enjoy the nostalgic lower-Casbah atmosphere and traditional décor, though outdoor service can be patchy.",
+      "saidSrc": "https://exa.ai/library/place/ng8310ym6lc",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.785937%2C3.061734",
+      "src": "https://www.horizons.dz/2025/01/horizons-dz-culture-concert-de-chaabi-devant-le-cafe-malakoff/"
+    },
+    {
+      "id": "venue:dz-cafe_historique_tlemcani-algiers",
+      "n": "Café historique Tlemçani",
+      "city": "Algiers",
+      "kind": "historic coffee shop",
+      "t": "heritage",
+      "why": "Historic café offering an authentic traditional setting near a major Algiers mosque.",
+      "order": "Espresso or fresh juice",
+      "addr": "Q3P7+6VF, Algiers",
+      "x": 0.479,
+      "y": 4.132,
+      "lat": 36.78556,
+      "lon": 3.06467,
+      "prec": "venue",
+      "web": "https://facebook.com/1500375033596182",
+      "reach": "Near the Jamaâ El Kebir mosque.",
+      "rail": "Place des Martyrs (Martyrs Square) (210 m)",
+      "bus": "Place des Martyrs ساحة الشهداء (140 m)",
+      "said": "Reviewers like the authentic traditional atmosphere and affordable espressos near the mosque.",
+      "saidSrc": "https://exa.ai/library/place/n6hf20vw4np",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.785562%2C3.064672",
+      "src": "https://www.dzevent.com/events/qa-da-cha-bi-soir-e-musicale-avec-hamid-delhoum-et-chere-rahmani-mx364xfi"
+    },
+    {
+      "id": "venue:dz-chemex_cafe-oran",
+      "n": "Chemex Cafe",
+      "city": "Oran",
+      "kind": "specialty café",
+      "t": "cafe",
+      "why": "Oran's standout specialty café with European-style drinks, cakes and brunch.",
+      "order": "Americano, flat white or brunch",
+      "addr": "Boulevard des lions, Bir El Djir, Oran",
+      "x": -0.919,
+      "y": 3.63,
+      "lat": 35.71123,
+      "lon": -0.56792,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 8-21; closed Friday",
+      "web": "https://facebook.com/111854751748833",
+      "rail": "Bd Pépinière (780 m)",
+      "bus": "102, 11eto (600 m)",
+      "said": "A visitor found the crowd worth the wait and the americano good, though filter coffee was unavailable in the evening.",
+      "saidSrc": "https://winrouh.com/restaurant/chemex-cafe",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.711227%2C-0.567917",
+      "src": "https://winrouh.com/restaurant/chemex-cafe"
+    },
+    {
+      "id": "venue:dz-el_hyl_coffee-algiers",
+      "n": "El Hyl Coffee",
+      "city": "Algiers",
+      "kind": "specialty café",
+      "t": "cafe",
+      "why": "Hydra specialty café treating coffee as art with local roasting and board games.",
+      "order": "Specialty espresso or locally roasted pour-over",
+      "addr": "36 Rue Hadj Ahmed Mohamed, Paradou, Algeria",
+      "x": 0.468,
+      "y": 4.114,
+      "lat": 36.74729,
+      "lon": 3.03437,
+      "prec": "venue",
+      "hours": "Mon-Thu 8:30-20:30; Fri 9-13, 14-21; Sat 9-21; Sun 8:30-20:30",
+      "web": "https://www.instagram.com/el_hyl_coffee/",
+      "bus": "Place El Qods (510 m)",
+      "said": "Visitors praise the cozy, rustic setting, polite staff and quality coffee, though it can get crowded.",
+      "saidSrc": "https://exa.ai/library/place/2swk8r433m8",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.747291%2C3.034365",
+      "src": "https://thirddesk.co/algeria/algiers/el-hyl-coffee"
+    },
+    {
+      "id": "venue:dz-relai_casbah-algiers",
+      "n": "Relai Casbah",
+      "city": "Algiers",
+      "kind": "Casbah coffee shop",
+      "t": "cafe",
+      "why": "Compact Casbah coffee shop with long daily hours and high rating.",
+      "order": "Coffee in the Casbah setting",
+      "addr": "Casbah 16000, Algiers",
+      "x": 0.477,
+      "y": 4.132,
+      "lat": 36.78542,
+      "lon": 3.05947,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 7-23; Fri 9-22",
+      "web": "https://www.facebook.com/",
+      "rail": "Place des Martyrs (Martyrs Square) (260 m)",
+      "bus": "Place des Martyrs (260 m)",
+      "said": "The source lists a 4.5 rating from recent visitors, indicating a well-regarded Casbah stop.",
+      "saidSrc": "https://exa.ai/library/place/jzfc3vt3p0g",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.785424%2C3.059468",
+      "src": "https://dotryvisit.com/algiers/p/relai-casbah-1jwv"
+    },
+    {
+      "id": "venue:dz-narcoffee_roasters-algiers",
+      "n": "narcoffee roasters",
+      "city": "Algiers",
+      "kind": "specialty roaster",
+      "t": "roastery",
+      "why": "Specialty roaster-café offering Aeropress and educational coffee preparation.",
+      "order": "Aeropress or specialty filter coffee",
+      "addr": "Blv Sidi Yahia, Algiers, 16000",
+      "x": 0.469,
+      "y": 4.11,
+      "lat": 36.73961,
+      "lon": 3.03756,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 7-23; Fri 17-23",
+      "bus": "PLACE AL SMAA (570 m)",
+      "said": "Staff are friendly and explain brewing techniques in a clean, pleasant boulevard-view café.",
+      "saidSrc": "https://exa.ai/library/place/y7vgdr06kqz",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.739614%2C3.037565",
+      "src": "https://www.algerie360.com/les-meilleurs-cafes-a-alger-selon-un-voyageur-americain/"
+    },
+    {
+      "id": "venue:dz-cafe_riche-tlemcen",
+      "n": "Café riche",
+      "city": "Tlemcen",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Long-hours Tlemcen coffee shop on Boulevard 1er Novembre.",
+      "order": "Coffee",
+      "addr": "VMJR+W9P, Boulevard 1er Novembre, Tlemcen",
+      "x": -1.218,
+      "y": 3.243,
+      "lat": 34.88219,
+      "lon": -1.30919,
+      "prec": "venue",
+      "hours": "Daily 6-22",
+      "rail": "Tlemcen (800 m)",
+      "caution": "Found only in a listing of several places; confirm the details",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=34.882194%2C-1.309188",
+      "src": "https://exa.ai/library/places?ids=ng8310ym6lc%2C29zcv8gy8mp%2Cy61mp84m90t%2C255q3m2yy2h%2Cn6hf20vw4np%2Ckh4j715htbm%2C40mxfrd2p7c%2Ct54mxglwfcp%2Cswzw77ykw48%2Cqg1p1bm1dh1"
+    },
+    {
+      "id": "venue:dz-coffee-constantine",
+      "n": "Coffee +",
+      "city": "Constantine",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Constantine coffee shop handy for transit and open late daily.",
+      "order": "Coffee or pizza",
+      "addr": "8JXR+7P5, Constantine",
+      "x": 1.853,
+      "y": 3.961,
+      "lat": 36.34814,
+      "lon": 6.64186,
+      "prec": "venue",
+      "hours": "Daily 10-22",
+      "reach": "Near the bus stop.",
+      "rail": "Sidi Mabrouk (1230 m)",
+      "said": "Visitors call the food delicious, with the pizza especially tasty, in a café near the bus stop.",
+      "saidSrc": "https://exa.ai/library/place/cqdfdwrd3rz",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.348137%2C6.641859",
+      "src": "https://exa.ai/library/place/cqdfdwrd3rz"
+    },
+    {
+      "id": "venue:dz-tweek_coffee-annaba",
+      "n": "Tweek Coffee",
+      "city": "Annaba",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Boutique Annaba coffee shop with a dedicated website and short hours.",
+      "order": "Coffee shop drink",
+      "addr": "22 Rue Rachi, Annaba",
+      "x": 2.262,
+      "y": 4.24,
+      "lat": 36.89316,
+      "lon": 7.74901,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 8-20; Fri 14-20",
+      "web": "https://tweekcoffee.business.site/?utm_source=gmb&utm_medium=referral",
+      "rail": "Annaba (910 m)",
+      "bus": "نوميديا (500 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.89316%2C7.749012",
+      "src": "https://exa.ai/library/place/nt1076h1vt0"
+    },
+    {
+      "id": "venue:dz-la_habana-mansourah",
+      "n": "La Habana",
+      "city": "Mansourah",
+      "kind": "Literary cafe",
+      "t": "heritage",
+      "why": "Books and lounge seating instead of an espresso bar",
+      "x": -1.226,
+      "y": 3.239,
+      "lat": 34.87332,
+      "lon": -1.33027,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=La%20Habana%2C%20Mansourah%2C%20Algeria",
+      "src": "https://thecoffeevine.com/blog/4-excellent-coffee-shops-to-visit-in-algeria/"
+    },
+    {
+      "id": "venue:dz-qahwa_the_coffee-algiers",
+      "n": "Qahwa - The Coffee",
+      "city": "Algiers",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Picked by a specialist guide",
+      "x": 0.477,
+      "y": 4.126,
+      "lat": 36.77293,
+      "lon": 3.05884,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Qahwa%20-%20The%20Coffee%2C%20Algiers%2C%20Algeria",
+      "src": "https://thecoffeevine.com/blog/4-excellent-coffee-shops-to-visit-in-algeria/"
+    }
+  ],
+  "towns": [
+    ["Algiers", 0.488, 4.107, 2364230],
+    ["Oran", -0.946, 3.624, 803329],
+    ["Constantine", 1.843, 3.969, 448028],
+    ["Annaba", 2.269, 4.243, 342703],
+    ["Blida", 0.39, 3.982, 331779],
+    ["Skikda", 1.943, 4.216, 182903],
+    ["Tlemcen", -1.22, 3.242, 173531],
+    ["Baraki", 0.492, 4.076, 105402],
+    ["Cheraga", 0.439, 4.123, 27835],
+    ["El Harrach", 0.488, 4.107, 0],
+    ["Mansourah", -1.226, 3.239, 0]
+  ],
+  "num": {
+    "imports_from_india": [["2023-24", 1964.0]],
+    "per_capita_consumption": [["2019", 3.12], ["2020", 2.91], ["2021", 3.69], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Greeting first",
+      "d": "Greet with Salam alikoum before ordering; skipping it can seem rude even in a quick café transaction.",
+      "src": "https://www.targumi.com/en/blog/basic-vocabulary-algerian-darija"
+    },
+    {
+      "n": "Guest coffee",
+      "d": "Serving coffee to guests is a non-negotiable hospitality ritual, usually Turkish-style in a cezve called kanaka or rakwa.",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Male café sociability",
+      "d": "Traditional qahwa spaces are mainly male social clubs for football, cards, dominoes and conversation.",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "North-south divide",
+      "d": "Coffee is strongest in coastal cities, while mint tea is central in the south, especially poured from height and taken in three glasses.",
+      "src": "https://shunculture.com/dish/qahwa"
+    },
+    {
+      "n": "Ramadan night rhythm",
+      "d": "Cafés are quiet by day in Ramadan and fill after ftour and tarawih, with late-night coffee, cards and sweets.",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "Sugar preference",
+      "d": "Staff often ask B sukkar? so specify sugar level: with, without, little or very sweet.",
+      "src": "https://www.targumi.com/en/blog/basic-vocabulary-algerian-darija"
+    }
+  ],
+  "words": [
+    {
+      "n": "b sukkar?",
+      "d": "With sugar?",
+      "use": "Staff ask this to confirm sweetness.",
+      "src": "https://www.targumi.com/en/blog/basic-vocabulary-algerian-darija"
+    },
+    {
+      "n": "baraka lahou fik",
+      "d": "Thank you very much / may God bless you.",
+      "use": "Warm thanks after receiving the coffee.",
+      "src": "https://www.targumi.com/en/blog/basic-vocabulary-algerian-darija"
+    },
+    {
+      "n": "bla sukkar",
+      "d": "Without sugar.",
+      "use": "Order black or unsweetened coffee.",
+      "src": "https://www.targumi.com/en/blog/basic-vocabulary-algerian-darija"
+    },
+    {
+      "n": "crème / café crème",
+      "d": "White coffee, often instant coffee with cream or foam.",
+      "use": "Order a lighter, creamy coffee.",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "jibli qahwa b lehlib",
+      "d": "Bring me a coffee with milk.",
+      "use": "Direct Darija way to ask for coffee with milk.",
+      "src": "https://sa9si.com/en/algerian/9ahwa/"
+    },
+    {
+      "n": "kahwa kahla bla sokkar",
+      "d": "Black coffee without sugar.",
+      "use": "Specify a traditional or strong unsweetened cup.",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "noss-noss",
+      "d": "Half coffee, half milk.",
+      "use": "Popular milky coffee order in many cafés.",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "qahwa / kahwa",
+      "d": "Coffee drink, or the café itself.",
+      "use": "Basic word for ordering coffee or saying you are at the café.",
+      "src": "https://sa9si.com/en/algerian/9ahwa/"
+    },
+    {
+      "n": "un presse / café presse",
+      "d": "Short, strong espresso-style coffee.",
+      "use": "Fast neighbourhood café order, often served in a small glass or cup.",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "wahd kawa, 3afak",
+      "d": "One coffee, please.",
+      "use": "Simple counter order in Algiers.",
+      "src": "https://www.targumi.com/en/blog/basic-vocabulary-algerian-darija"
+    }
+  ],
+  "fests": [
+    {
+      "n": "CHOCAF",
+      "d": "Algeria's leading chocolate and coffee fair with professional competitions, demonstrations and roaster exhibitors.",
+      "when": "January 2027",
+      "m": 1,
+      "city": "Oran",
+      "x": -0.946,
+      "y": 3.624,
+      "src": "https://chocaf.dz/"
+    },
+    {
+      "n": "CHOCAF 7th edition",
+      "d": "7th edition held at Centre des conventions Mohamed Ben Ahmed with national and international exhibitors.",
+      "when": "February 2026",
+      "m": 2,
+      "city": "Oran",
+      "x": -0.946,
+      "y": 3.624,
+      "src": "https://chocaf.dz/"
+    },
+    {
+      "n": "HORECA Expo Algeria",
+      "d": "Hospitality trade show including a coffee culture panel titled Coffee Culture, Algerian Style.",
+      "when": "March 2027",
+      "m": 3,
+      "city": "Algiers",
+      "x": 0.488,
+      "y": 4.107,
+      "src": "https://www.horecaexpodz.com/en/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cup of coffee after margin regulation",
+      "p": "30 DA in many cafés; some central Algiers still charged 50 DA",
+      "y": 2025,
+      "city": "Algiers",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "Cup of coffee in popular cafés",
+      "p": "50 DA in early 2024; 60 DA in some places that summer",
+      "y": 2024,
+      "city": "Algiers",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "LaBelle professional coffee",
+      "p": "1,000 DA per kg, sold to café owners only",
+      "y": 2025,
+      "city": "Six wilayas",
+      "src": "https://360menu.me/en/learn/cafes/algeria"
+    },
+    {
+      "n": "Robusta coffee consumer cap",
+      "p": "1,000 DA per kg",
+      "y": 2024,
+      "city": "National",
+      "src": "https://algeriaconnect.com/the-algerian-coffee-houses-four-centuries-of-sociability-politics-and-community/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Algo Food",
+      "city": "Baraki, Algiers",
+      "d": "Roasting and trading; Aroma Café mid-range supermarket coffee",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Café Hafsi",
+      "city": "El Harrach, Algiers",
+      "d": "Local coffee roasting company",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Café Sidi Bouanaba",
+      "city": "Constantine",
+      "d": "Regional roaster",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Cafés Benosman El Amel",
+      "city": "Oran",
+      "d": "Coffee roasting and trading",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Femoka",
+      "city": "Algiers",
+      "d": "Artisanal roaster using green beans from Ethiopia, Zambia, Uganda and Mexico",
+      "src": "https://www.horizons.dz/2024/09/horizons-societe-la-torrefaction-artisanale-en-algerie/"
+    },
+    {
+      "n": "Frères Kerkouche – Café Mazounia",
+      "city": "Blida",
+      "d": "Local roaster",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Groupe Ammar",
+      "city": "Skikda",
+      "d": "Coffee roasting and distribution",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Medcaps Café",
+      "city": "Chéraga, Algiers",
+      "d": "Local roaster",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    }
+  ],
+  "history": [
+    {
+      "n": "Early Ottoman-era spread",
+      "y": "1633",
+      "s": 1633,
+      "d": "Scholarly research cited by Algeria Connect says coffee was already widespread in Algeria around 1633.",
+      "src": "https://algeriaconnect.com/the-algerian-coffee-houses-four-centuries-of-sociability-politics-and-community/"
+    },
+    {
+      "n": "French conquest of Algiers",
+      "y": "1830",
+      "s": 1830,
+      "d": "French troops conquered Algiers, beginning the colonial period that reshaped café culture.",
+      "src": "https://algeriaconnect.com/the-algerian-coffee-houses-four-centuries-of-sociability-politics-and-community/"
+    },
+    {
+      "n": "Mazagran invention",
+      "y": "1840",
+      "s": 1840,
+      "d": "The Coffee Board survey credits Algeria with inventing the Mazagran, the original iced coffee, in 1840.",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    },
+    {
+      "n": "Rural café expansion",
+      "y": "1948",
+      "s": 1948,
+      "d": "Colonial-era counts suggested rural cafés, the café des champs, outnumbered urban centres by 1948.",
+      "src": "https://algeriaconnect.com/the-algerian-coffee-houses-four-centuries-of-sociability-politics-and-community/"
+    },
+    {
+      "n": "Independence",
+      "y": "1962",
+      "s": 1962,
+      "d": "The café continued as a core public space after independence, adapting to new political and social conditions.",
+      "src": "https://algeriaconnect.com/the-algerian-coffee-houses-four-centuries-of-sociability-politics-and-community/"
+    },
+    {
+      "n": "Coffee quality decree",
+      "y": "1992",
+      "s": 1992,
+      "d": "A decree published in the official journal set binding definitions and quality standards for coffee sold in Algeria.",
+      "src": "https://coffeeboard.gov.in/Publications/REPORT_Market%20survey%20on%20Coffee%20in%20Algeria%2019_02_2026.pdf"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:dz-960abc45"}
+}

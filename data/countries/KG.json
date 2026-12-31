@@ -1,0 +1,663 @@
+{
+  "iso": "KG",
+  "name": "Kyrgyzstan",
+  "region": "Asia",
+  "sub": "Central Asia",
+  "grows": "no",
+  "culture": "Kyrgyzstan is historically a tea-drinking nation, but coffee culture grew rapidly after the first specialized café opened in 2006. Bishkek now has hundreds of coffee points, while Osh, Karakol and Jalal-Abad also have expanding scenes. Cappuccino and latte lead city menus, instant coffee remains common at home, and Turkish-style cezve coffee is a popular traditional preparation.",
+  "cultureSrc": "https://kaktus.media/doc/522528_skolko_kofe_put_kyrgyzstancy.html",
+  "growing": "Kyrgyzstan does not commercially grow coffee; all coffee is imported. National statistics reported 505 tons of coffee imported in 2025.",
+  "growingSrc": "https://gazeta.kg/en/economika/174115-v-2025-godu-import-kofe-v-kyrgyzstan-uvelichilsja-na-32.html",
+  "capital": "Bishkek",
+  "lang": "ru-RU",
+  "top": 5168,
+  "recipes": [
+    {
+      "id": "recipe:kg-f2c26127",
+      "n": "Espresso with miso, caramel and milk",
+      "ing": "Espresso, miso, caramel, milk.",
+      "how": "Combine for a sweet, bitter, umami espresso drink at Loaf.",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/kofeyni-bishkeka-chast-2"
+    },
+    {
+      "id": "recipe:kg-659016c7",
+      "n": "Kölökö hot kurut drink",
+      "ing": "Melted kurut, diluted with hot liquid; exact recipe not stated.",
+      "how": "Serve as a warm kurut drink at Kölökö.",
+      "src": "https://www.meganstarr.com/bishkek-cafes-coffee-shops/"
+    },
+    {
+      "id": "recipe:kg-b11d32b1",
+      "n": "Mican Tonic",
+      "ing": "Espresso, mango, tonic.",
+      "how": "Serve as a sweet tonic drink at Roku.",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/kofeyni-bishkeka-chast-2"
+    },
+    {
+      "id": "recipe:kg-aab1aff8",
+      "n": "Spiced Apple",
+      "ing": "Espresso, reduced apple juice, spices.",
+      "how": "Serve hot as an Americano variation at Loaf.",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/kofeyni-bishkeka-chast-2"
+    },
+    {
+      "id": "recipe:kg-0cc8e6d5",
+      "n": "Turkish-style coffee (Kyrgyzstan popular preparation)",
+      "ing": "2 g pulverized coffee, 4 g sugar and 60 g water per serving; sugar optional.",
+      "how": "Stir coffee and sugar into a cezve, add water, heat on low heat until frothy without boiling, pour off foam, heat to a second rise, then serve hot in a small cup.",
+      "src": "https://www.ktb.gov.tr/EN-98850/turkish-coffee.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cezve",
+      "use": "Small long-handled pot for slowly brewing Turkish-style coffee.",
+      "src": "https://gazeta.kg/en/exclusive/241927-shuhrat-apsalamov-horoshij-tureckij-kofe-trebuet-vnimanija-i-terpenija.html",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Chini / piyala",
+      "use": "Small handleless Central Asian ceramic bowl used for serving tea and other drinks.",
+      "src": "https://en.wikipedia.org/wiki/Piy%C4%81la",
+      "std": "Cup, mug or glass",
+      "m": "finjan",
+      "l": "piala"
+    },
+    {
+      "n": "Brass coffee mill",
+      "use": "Traditional hand grinder for pulverizing roasted coffee beans.",
+      "src": "https://www.ktb.gov.tr/EN-98850/turkish-coffee.html",
+      "std": "Hand coffee grinder",
+      "m": "handmill"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:kg-coffee_house_brio-osh",
+      "n": "Coffee House \"Brio\"",
+      "city": "Osh",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Large, popular Osh coffee hub with many vegan milk and vegetarian options.",
+      "order": "Barista coffee with plant milk, granola or vegetarian burger",
+      "addr": "211 Kurmanjan-Datka Street, 723500",
+      "x": -1.591,
+      "y": -0.789,
+      "lat": 40.52689,
+      "lon": 72.79462,
+      "prec": "venue",
+      "hours": "Daily 8 AM–10 PM",
+      "web": "http://brio.kg/",
+      "bus": "Aravanskiy (150 m)",
+      "said": "A 2026 visitor called it a good Osh option for coffee and vegan breakfast choices.",
+      "saidSrc": "https://www.happycow.net/reviews/brio-osh-169291",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.526892%2C72.794616",
+      "src": "https://www.tripadvisor.ie/Restaurant_Review-g800374-d10370439-Reviews-Brio-Osh.html"
+    },
+    {
+      "id": "venue:kg-da_vinci_coffee_lab-osh",
+      "n": "Da Vinci coffee lab",
+      "city": "Osh",
+      "kind": "Café",
+      "t": "roastery",
+      "why": "Smaller Osh café offering a more experimental coffee-lab experience.",
+      "order": "Espresso-based specialty drink",
+      "addr": "299 Kurmanjan-Datka Street, 723500",
+      "x": -1.589,
+      "y": -0.789,
+      "lat": 40.52678,
+      "lon": 72.79698,
+      "prec": "venue",
+      "hours": "Daily 9 AM–11 PM",
+      "web": "https://instagram.com/davinci_coffeelab",
+      "bus": "Kirova School (120 m)",
+      "said": "Cozy, relaxed cafe for work or meetings; coffee variations with chili or kurt, friendly staff, good Wi-Fi, prices on the high side.",
+      "saidSrc": "https://urbanplaces.su/kg_osh/osh/card-461146-da-vinci",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.52678%2C72.79698",
+      "src": "https://urbanplaces.su/kg_osh/osh/card-461146-da-vinci"
+    },
+    {
+      "id": "venue:kg-duet_coffee-karakol",
+      "n": "Duet Coffee",
+      "city": "Karakol",
+      "kind": "Hostel-attached coffee shop",
+      "t": "cafe",
+      "why": "Unofficial backpacker basecamp with shared tables, travel intel and hearty meals.",
+      "order": "Chocolate-banana pancakes, burger or local manti",
+      "addr": "86A Jusaev Street",
+      "x": 3.135,
+      "y": 1.476,
+      "lat": 42.4834,
+      "lon": 78.40353,
+      "prec": "venue",
+      "hours": "Daily 8 AM–11 PM",
+      "web": "http://duet.coffee/",
+      "bus": "Коенкозова (270 m)",
+      "said": "A visitor found it a cozy backpacker hub with strong coffee and trekking advice.",
+      "saidSrc": "https://www.wheregoesrose.com/restaurants-karakol/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.483398%2C78.403532",
+      "src": "https://duet.kg/coffee-shop/"
+    },
+    {
+      "id": "venue:kg-flask_coffee-bishkek",
+      "n": "Flask Coffee",
+      "city": "Bishkek",
+      "kind": "Specialty cafe group",
+      "t": "cafe",
+      "why": "The city's early specialty shop, now with several branches and three more in Almaty",
+      "addr": "34 Erkindik Ave (also 1 Isanov St)",
+      "x": -0.044,
+      "y": 1.847,
+      "lat": 42.87088,
+      "lon": 74.59135,
+      "prec": "venue",
+      "rail": "завод имени Ленина (910 m)",
+      "bus": "Skver Togolok Moldo (130 m)",
+      "said": "Recommended for serious coffee lovers",
+      "saidSrc": "https://www.wander-lust.nl/best-places-in-bishkek/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.870876%2C74.591355",
+      "src": "https://www.meganstarr.com/bishkek-cafes-coffee-shops/"
+    },
+    {
+      "id": "venue:kg-koloko-bishkek",
+      "n": "Kölökö",
+      "city": "Bishkek",
+      "kind": "Neighbourhood cafe",
+      "t": "cafe",
+      "why": "A local writer's first pick among the city's cafes",
+      "addr": "229 Abdymomunov St",
+      "x": -0.042,
+      "y": 1.857,
+      "lat": 42.88033,
+      "lon": 74.59407,
+      "prec": "venue",
+      "bus": "Spartak stadium (200 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.880334%2C74.594065",
+      "src": "https://www.meganstarr.com/bishkek-cafes-coffee-shops/"
+    },
+    {
+      "id": "venue:kg-lighthouse_coffeediningbakery-karakol",
+      "n": "Lighthouse Coffee•Dining•Bakery",
+      "city": "Karakol",
+      "kind": "Café, bakery and coffee shop",
+      "t": "cafe",
+      "why": "Modern café-bakery near Karakol's Dungan Mosque with wide dietary options.",
+      "order": "Flat white, baked trout or brunch",
+      "addr": "127 Abdrahmanov Street, 722200",
+      "x": 3.124,
+      "y": 1.49,
+      "lat": 42.49603,
+      "lon": 78.39086,
+      "prec": "venue",
+      "hours": "Daily 9 AM–10 PM",
+      "web": "https://instagram.com/lighthousekarakol?igshid=YmMyMTA2M2Y=",
+      "reach": "Located near the Dungan Mosque.",
+      "bus": "Абдрахманова (60 m)",
+      "said": "A traveler repeated visits for its global menu, sea buckthorn lemonade and good coffee.",
+      "saidSrc": "https://www.wheregoesrose.com/restaurants-karakol/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.49603%2C78.39086",
+      "src": "https://www.meganstarr.com/karakol-travel-guide/"
+    },
+    {
+      "id": "venue:kg-sierra_coffee_karakol-karakol",
+      "n": "SIERRA Coffee Karakol",
+      "city": "Karakol",
+      "kind": "Café and coffee shop",
+      "t": "cafe",
+      "why": "Spacious hotel-annex café mixing specialty coffee, Dungan dishes and traveler comforts.",
+      "order": "Chai Tea Latte, cappuccino or Mexican-style brunch",
+      "addr": "201 Toktogul Street, 722360",
+      "x": 3.118,
+      "y": 1.477,
+      "lat": 42.48491,
+      "lon": 78.38257,
+      "prec": "venue",
+      "hours": "Daily roughly 7 AM–11 PM",
+      "web": "http://www.sierra.cafe/",
+      "reach": "It is on the edge of town; a Yandex taxi is suggested.",
+      "said": "A visitor found stylish décor, friendly staff and great coffee, though orders could arrive separately.",
+      "saidSrc": "https://yandex.com/maps/org/coffee_house_sierra_coffee_karakol/238200103594/reviews/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.484907%2C78.38257",
+      "src": "https://destinationkarakol.com/directory/listing/sierra-coffee-karakol/"
+    },
+    {
+      "id": "venue:kg-sayaban-karakol",
+      "n": "Sayaban",
+      "city": "Karakol",
+      "kind": "Dessert café",
+      "t": "cafe",
+      "why": "Small family-run spot known especially for freshly baked filled croissants.",
+      "order": "Fresh pistachio croissant and coffee",
+      "addr": "Lenin Street, building number unlisted, 722200",
+      "x": 3.126,
+      "y": 1.484,
+      "lat": 42.49003,
+      "lon": 78.39273,
+      "prec": "venue",
+      "hours": "Daily 8 AM–8 PM",
+      "web": "https://www.instagram.com/sayaban_coffee?igsh=aG93bWh3ZGxrd200",
+      "bus": "Токтогула (140 m)",
+      "said": "A visitor called its warm pistachio croissant one of the best of the trip.",
+      "saidSrc": "https://www.wheregoesrose.com/restaurants-karakol/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.49003%2C78.39273",
+      "src": "https://silkway.travel/restaurants/karakol/752ab5b098f6d9b3"
+    },
+    {
+      "id": "venue:kg-sierra_coffee_manas_avenue-bishkek",
+      "n": "Sierra Coffee, Manas Avenue",
+      "city": "Bishkek",
+      "kind": "Roaster and cafe chain",
+      "t": "roastery",
+      "why": "One of the capital's largest coffee chains; it roasts its own beans",
+      "addr": "57/1 Manas Ave",
+      "x": -0.047,
+      "y": 1.851,
+      "lat": 42.87458,
+      "lon": 74.58857,
+      "prec": "venue",
+      "rail": "завод имени Ленина (1080 m)",
+      "bus": "Токтогул (130 m)",
+      "said": "Students rate it the city's best roaster",
+      "saidSrc": "https://srasstudents.org/best-coffee-shops-in-bishkek-kyrgyzstan/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.874577%2C74.588565",
+      "src": "https://srasstudents.org/best-coffee-shops-in-bishkek-kyrgyzstan/"
+    },
+    {
+      "id": "venue:kg-tunduk_coffee-barskoon",
+      "n": "Tunduk Coffee",
+      "city": "Barskoon",
+      "kind": "Village coffee shop",
+      "t": "cafe",
+      "why": "Rare quality coffee stop in rural Barskoon, useful for travelers exploring gorges.",
+      "order": "Cappuccino, cake or coffee for the road",
+      "addr": "57 Lenin Street, Barskoon, 722005",
+      "x": 2.485,
+      "y": 1.089,
+      "lat": 42.16381,
+      "lon": 77.60919,
+      "prec": "venue",
+      "hours": "Daily 8 AM–11 PM",
+      "web": "https://www.instagram.com/tunduk_barskoon?igsh=MWdoeGc1eGg5bjdpag==",
+      "reach": "A few minutes' walk from the Yurt Factory.",
+      "said": "A visitor was glad to find a clean, friendly café serving good coffee in the small village.",
+      "saidSrc": "https://yandex.com/maps/org/tunduk/204975197057/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.163813%2C77.609188",
+      "src": "https://yandex.com/maps/org/tunduk/204975197057/"
+    },
+    {
+      "id": "venue:kg-white_night-osh",
+      "n": "White Night",
+      "city": "Osh",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Osh specialty shop importing beans from South America and Africa, with matcha.",
+      "order": "Espresso, cold brew, matcha or pastry",
+      "addr": "6 Muhammed Ali Djinnah Street, 723500",
+      "x": -1.579,
+      "y": -0.805,
+      "lat": 40.51257,
+      "lon": 72.80915,
+      "prec": "venue",
+      "hours": "Daily 8 AM–11 PM",
+      "said": "A regular praised its bright espresso, large filter-bean selection and 24/7 terrace option.",
+      "saidSrc": "https://2gis.kg/ky/osh/firm/70000001116529539/tab/reviews",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.512572%2C72.809148",
+      "src": "https://2gis.kg/osh/firm/70000001099920422"
+    },
+    {
+      "id": "venue:kg-14_59_coffee-bishkek",
+      "n": "14:59 Coffee",
+      "city": "Bishkek",
+      "kind": "Specialty roaster café",
+      "t": "roastery",
+      "why": "First local specialty roaster brand Gorelka, with a quiet, mosque-facing setting.",
+      "order": "Micro-lot espresso, V60, Aeropress or raf",
+      "addr": "191 Gogol Street",
+      "x": -0.021,
+      "y": 1.861,
+      "lat": 42.88346,
+      "lon": 74.61913,
+      "prec": "address",
+      "reach": "Opposite the Imam Sarakshi Central Mosque; expect waits during prayer times.",
+      "bus": "Central Mosque (210 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.883464%2C74.619134",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/best-coffee-bishkek"
+    },
+    {
+      "id": "venue:kg-aldo_coffee-bishkek",
+      "n": "Aldo Coffee",
+      "city": "Bishkek",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Late-opening specialty shop",
+      "order": "Americano, its best-rated drink",
+      "addr": "19 Gorky St",
+      "x": -0.027,
+      "y": 1.831,
+      "lat": 42.85699,
+      "lon": 74.61236,
+      "prec": "venue",
+      "hours": "07:30-02:00 (Thu-Sun listed)",
+      "rail": "Bishkek 2 (930 m)",
+      "bus": "Gorky (70 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.856988%2C74.612356",
+      "src": "https://discoverkava.com/location/aldo-coffee/"
+    },
+    {
+      "id": "venue:kg-just_coffee_place-bishkek",
+      "n": "Just Coffee Place",
+      "city": "Bishkek",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Small specialty shop that brings in beans from roasteries in Novgorod and Almaty",
+      "addr": "26a Logvinenko St",
+      "x": -0.038,
+      "y": 1.852,
+      "lat": 42.87552,
+      "lon": 74.59906,
+      "prec": "venue",
+      "rail": "Bishkek 2 (1410 m)",
+      "bus": "Voyentorg (190 m)",
+      "said": "A visitor called it the best coffee of three months in Central Asia",
+      "saidSrc": "https://www.tripadvisor.com/ShowUserReviews-g293948-d15061196-r693993190-Just_Coffee_Place-Bishkek.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.875521%2C74.599061",
+      "src": "https://www.tripadvisor.com/ShowUserReviews-g293948-d15061196-r693993190-Just_Coffee_Place-Bishkek.html"
+    },
+    {
+      "id": "venue:kg-karakol_coffee-karakol",
+      "n": "Karakol Coffee",
+      "city": "Karakol",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Traveler favorite with quality espresso, souvenirs and a ceiling display of world banknotes.",
+      "order": "Freshly ground espresso drink, brownie or lunchbox",
+      "addr": "112A Toktogul Street, 722200",
+      "x": 3.125,
+      "y": 1.483,
+      "lat": 42.49,
+      "lon": 78.39153,
+      "prec": "venue",
+      "hours": "Daily 10 AM–8 PM",
+      "web": "http://www.facebook.com/karakolcoffee",
+      "bus": "Токтогул (170 m)",
+      "said": "A visitor said the coffee aroma and cozy interior make it one of Karakol's best cafés.",
+      "saidSrc": "https://www.tripadvisor.co.uk/Restaurant_Review-g815340-d3411437-Reviews-Karakol_Coffee-Karakol_Issyk_Kul_Province.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=42.49%2C78.39153",
+      "src": "https://www.tripadvisor.co.uk/Restaurant_Review-g815340-d3411437-Reviews-Karakol_Coffee-Karakol_Issyk_Kul_Province.html"
+    },
+    {
+      "id": "venue:kg-rodem_coffee_bakery-bishkek",
+      "n": "Rodem Coffee & Bakery",
+      "city": "Bishkek",
+      "kind": "Bakery cafe",
+      "t": "cafe",
+      "why": "Coffee and bakery named in a long-running local guide",
+      "addr": "109 T. Umetaliev St",
+      "x": -0.053,
+      "y": 1.853,
+      "lat": 42.87631,
+      "lon": 74.58135,
+      "prec": "street",
+      "rail": "завод имени Ленина (1150 m)",
+      "bus": "Law Academy (150 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Rodem%20Coffee%20%26%20Bakery%2C%20109%20T.%20Umetaliev%20St%2C%20Kyrgyzstan",
+      "src": "https://www.meganstarr.com/bishkek-cafes-coffee-shops/"
+    }
+  ],
+  "towns": [
+    ["Bishkek", -0.046, 1.846, 900000],
+    ["Osh", -1.588, -0.787, 322164],
+    ["Karakol", 3.125, 1.484, 84351],
+    ["Barskoon", 2.485, 1.089, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1190.0],
+      ["2015", 1286.0],
+      ["2016", 2387.0],
+      ["2017", 1319.0],
+      ["2018", 1236.0],
+      ["2019", 1684.0],
+      ["2020", 1133.0],
+      ["2021", 1443.0],
+      ["2022", 1701.0],
+      ["2023", 1760.0]
+    ],
+    "per_capita_consumption": [["2019", 0.26], ["2020", 0.17], ["2021", 0.22], ["2022", 0.25]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Default instant style",
+      "d": "In Kyrgyzstan, coffee is commonly served as instant and without milk, especially outside modern city cafés.",
+      "src": "https://www.best-country.com/en/asia/kyrgyzstan/coffee_tea"
+    },
+    {
+      "n": "Free first-cup trial",
+      "d": "Early Bishkek cafés used free first cups to persuade instant-coffee drinkers to try espresso-style drinks.",
+      "src": "https://doi.org/10.1080/09668136.2022.2144620"
+    },
+    {
+      "n": "Morning takeaway habit",
+      "d": "Morning weekday sales peak from 06:00 to 12:00, and most cafe coffee is bought to go.",
+      "src": "https://report.kg/obschestvo/20681-skolko-kofe-pjut-kyrgyzstancy.html"
+    },
+    {
+      "n": "Regional gap",
+      "d": "Outside Bishkek, fresh coffee is thinner; in rural and small-town settings instant coffee remains the norm.",
+      "src": "https://report.kg/obschestvo/20681-skolko-kofe-pjut-kyrgyzstancy.html"
+    },
+    {
+      "n": "Third-place etiquette",
+      "d": "Cafés are treated as status-bearing third places, with quieter, polite behaviour and space to linger.",
+      "src": "https://doi.org/10.1080/09668136.2022.2144620"
+    }
+  ],
+  "words": [
+    {
+      "n": "Men kofe algym kelet (Мен кофе алгым келет)",
+      "d": "I would like coffee.",
+      "use": "Basic Kyrgyz café order.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENKY/ENKY031.HTM"
+    },
+    {
+      "n": "Men süt menen kofe algym kelet (Мен сүт менен кофе алгым келет)",
+      "d": "I would like coffee with milk.",
+      "use": "Ask for a milky coffee.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENKY/ENKY031.HTM"
+    },
+    {
+      "n": "Sheker menen, suranych (Шекер менен, сураныч)",
+      "d": "With sugar, please.",
+      "use": "Request sugar with the drink.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENKY/ENKY031.HTM"
+    },
+    {
+      "n": "alyp ketesizbi? (алып кетесизби?)",
+      "d": "Will you take it to go?",
+      "use": "Confirm takeaway service.",
+      "src": "https://getsoz.com/en/kyrgyz-for-cafes/"
+    },
+    {
+      "n": "chong (чоң)",
+      "d": "Large size.",
+      "use": "Choose cup size.",
+      "src": "https://getsoz.com/en/kyrgyz-for-cafes/"
+    },
+    {
+      "n": "kantsyz (кантсыз)",
+      "d": "Without sugar.",
+      "use": "Remove sugar from an order.",
+      "src": "https://getsoz.com/en/kyrgyz-for-cafes/"
+    },
+    {
+      "n": "kichine (кичине)",
+      "d": "Small size.",
+      "use": "Choose cup size.",
+      "src": "https://getsoz.com/en/kyrgyz-for-cafes/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Bishkek Coffee Fest 2.0",
+      "d": "Bishkek Coffee Fest 2.0 New Wave at Asia Mall with six zones, competitions and home-brewing workshops.",
+      "when": "November 2021",
+      "m": 11,
+      "city": "Bishkek",
+      "x": -0.046,
+      "y": 1.846,
+      "src": "https://24.kg/en/article/212570"
+    },
+    {
+      "n": "COFFEE FEST KG",
+      "d": "Large festival at K. Kojomkul Sports Palace with barista championships, roaster exhibitions and tasting zones.",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Bishkek",
+      "x": -0.046,
+      "y": 1.846,
+      "src": "https://www.bishkek.gov.kg/en/post/32587"
+    },
+    {
+      "n": "Festival Kofe (Coffee Festival)",
+      "d": "Outdoor coffee festival at ololoYurt offering free Brew Place cups, latte-art classes and brewing lessons.",
+      "when": "May 2024",
+      "m": 5,
+      "city": "Bishkek",
+      "x": -0.046,
+      "y": 1.846,
+      "src": "https://bishkek.events/event/festival-kofe/"
+    },
+    {
+      "n": "KofeFest (Coffee Fest)",
+      "d": "Asia Mall festival with latte-art contests, tastings and Kyrgyz barista association involvement.",
+      "when": "November 2023",
+      "m": 11,
+      "city": "Bishkek",
+      "x": -0.046,
+      "y": 1.846,
+      "src": "https://vesti.kg/obshchestvo/item/116752-v-stolichnom-tts-aziya-moll-projdet-kofejnyj-festival.html"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino, 0.5 L at Dorodoy Arabica stall",
+      "p": "180 som",
+      "y": 2026,
+      "city": "Bishkek",
+      "src": "https://2gis.kg/ky/bishkek/firm/70000001065471995/tab/prices"
+    },
+    {
+      "n": "Latte at Loaf on Erkindik Boulevard",
+      "p": "340 som",
+      "y": 2026,
+      "city": "Bishkek",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/kofeyni-bishkeka-chast-2"
+    },
+    {
+      "n": "Natural instant coffee, 100 g in shops",
+      "p": "over 300 som",
+      "y": 2024,
+      "city": "Bishkek",
+      "src": "https://report.kg/obschestvo/20681-skolko-kofe-pjut-kyrgyzstancy.html"
+    },
+    {
+      "n": "Roots Bread pour-over, 300 ml",
+      "p": "from 460 som",
+      "y": 2026,
+      "city": "Bishkek",
+      "src": "https://openkitchen.eda.yandex/article/places/guides/kofeyni-bishkeka-chast-2"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Capito Bishkek",
+      "city": "Bishkek",
+      "d": "Known for freshly roasted Capito beans used in its espresso and latte-art events.",
+      "src": "https://www.practicuma.online/events/2468/"
+    },
+    {
+      "n": "Flask Coffee",
+      "city": "Bishkek",
+      "d": "Buy single-origin, direct-trade beans and Quantum Series competition-grade coffee.",
+      "web": "https://flaskglobal.com/",
+      "src": "https://flaskglobal.com/"
+    },
+    {
+      "n": "Gorelka Coffee Roasters",
+      "city": "Bishkek",
+      "d": "Buy Fenix High 80/20, Brazil Mouana or Ethiopia Sidamo beans.",
+      "web": "https://www.gorelkacoffee.com/",
+      "src": "https://www.gorelkacoffee.com/lapsha_na_ushi/"
+    },
+    {
+      "n": "SIERRA Coffee / Bishkek Coffee Roasters",
+      "city": "Bishkek",
+      "d": "Heritage Bishkek roaster behind SIERRA cafés; buy locally roasted specialty coffee.",
+      "web": "https://www.sierra.kg",
+      "src": "https://weproject.media/articles/detail/bredli-brenneman-o-tom-kak-pereekhal-v-tsentralnuyu-aziyu-26-let-nazad-sozdal-semyu-i-otkryl-set-kof/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First small Bishkek coffeehouse",
+      "y": "2006",
+      "s": 2006,
+      "d": "A six-table Bishkek café opened, introducing locals to espresso and cappuccino.",
+      "src": "https://report.kg/obschestvo/20681-skolko-kofe-pjut-kyrgyzstancy.html"
+    },
+    {
+      "n": "SIERRA Coffee launch",
+      "y": "2012",
+      "s": 2012,
+      "d": "SIERRA Coffee opened in Bishkek after Bishkek Coffee Roasters was established.",
+      "src": "https://weproject.media/articles/detail/bredli-brenneman-o-tom-kak-pereekhal-v-tsentralnuyu-aziyu-26-let-nazad-sozdal-semyu-i-otkryl-set-kof/"
+    },
+    {
+      "n": "First Bishkek coffee festival",
+      "y": "2017",
+      "s": 2017,
+      "d": "Bishkek hosted its first declared coffee festival bringing together coffee professionals and enthusiasts.",
+      "src": "https://24.kg/en/article/212570"
+    },
+    {
+      "n": "Second major Bishkek coffee festival",
+      "y": "2021",
+      "s": 2021,
+      "d": "Bishkek Coffee Fest 2.0 New Wave was held at Asia Mall.",
+      "src": "https://24.kg/en/article/212570"
+    },
+    {
+      "n": "Green-bean import milestone",
+      "y": "2023",
+      "s": 2023,
+      "d": "Kyrgyzstan imported more than 470 tonnes of natural coffee beans.",
+      "src": "https://report.kg/obschestvo/20681-skolko-kofe-pjut-kyrgyzstancy.html"
+    },
+    {
+      "n": "280-plus Bishkek coffee shops",
+      "y": "2025",
+      "s": 2025,
+      "d": "Bishkek City Hall said more than 280 coffee shops were operating in the capital.",
+      "src": "https://www.bishkek.gov.kg/en/post/32587"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:kg-0cc8e6d5"}
+}

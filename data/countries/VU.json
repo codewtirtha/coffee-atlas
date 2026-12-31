@@ -1,0 +1,916 @@
+{
+  "iso": "VU",
+  "name": "Vanuatu",
+  "region": "Oceania",
+  "sub": "Melanesia",
+  "grows": "yes",
+  "culture": "Arabica arrived in Tanna around 1852, collapsed after 1909 coffee leaf rust, then was revived through smallholder programmes and rust-resistant plantings. Tanna’s volcanic-soil arabica became the national brand, while Santo and other islands grew coffee at smaller scale. Coffee is now marketed as organic and tied to farmer cooperatives, roastery tours and community development.",
+  "cultureSrc": "https://beanesis.com/origins/vanuatu/",
+  "growing": "About 13 tonnes of green coffee in 2024, mainly from Tanna, with smaller growing areas on Santo, Erromango, Epi, Malo and Efate.",
+  "growingSrc": "https://beanesis.com/origins/vanuatu/",
+  "capital": "Port Vila",
+  "lang": "en-GB",
+  "top": 1002,
+  "intro": {"year": "1852", "sort": 1852},
+  "beans": [
+    {
+      "n": "Catimor 129",
+      "sp": "Coffea arabica",
+      "where": "Tanna and main producing islands",
+      "note": "Rust-resistant semi-dwarf arabica line now central to Vanuatu's revival and national coffee strategy.",
+      "src": "https://beanesis.com/origins/vanuatu/",
+      "shape": "arabica",
+      "par": [["form of", "Catimor"]]
+    },
+    {
+      "n": "Arusha",
+      "sp": "Coffea arabica",
+      "where": "Tanna",
+      "note": "Historical tall arabica introduced from Tanzania after earlier rust damage.",
+      "src": "https://beanesis.com/origins/vanuatu/",
+      "shape": "arabica",
+      "par": [["selected from", "Bourbon"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Tanna",
+      "note": "Early arabica line recorded in Tanna's historic plantings.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Tanna",
+      "note": "Early arabica line recorded among Tanna's imported tall arabica plantings.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Santo and Aore",
+      "note": "Grown at smaller scale, including on Santo and in Aore forest plantations.",
+      "src": "https://vanuatupocketguide.com/best-foodie-experiences-in-vanuatu",
+      "shape": "robusta"
+    },
+    {
+      "n": "Dwarf Catimor",
+      "sp": "Arabica",
+      "where": "Tanna Middle Bush",
+      "note": "Rust-resistant, the main export variety; preferred by Taloa co-op at ~600 m",
+      "src": "https://mojo.coffee/blogs/journal/building-relationships-with-vanuatu-coffee-farmers",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor F5, F6, 1668, 1702-2",
+      "sp": "Arabica",
+      "where": "Tanna estate trials",
+      "note": "CIRAD-selected lines; F5 and 1668 deemed most suitable for TCDC",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor T5175, T5296",
+      "sp": "Arabica",
+      "where": "Tanna trials",
+      "note": "Only lines with 100% uniform tip/fruit colour in Tanna 1 trial; T5296 top yield",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor T-lines (T5155, T5159, T12870, T15xxx, T16xxx)",
+      "sp": "Arabica",
+      "where": "Tanna trials",
+      "note": "19 Catimor lines imported from Costa Rica in Tanna 1 varietal trial",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor NG9256-NG9265",
+      "sp": "Arabica",
+      "where": "Tanna trials",
+      "note": "10 PNG Coffee Research Institute lines in Tanna 3A/3B/4 split-plot trials",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor (Cardimo)",
+      "sp": "Arabica",
+      "where": "South Epi",
+      "note": "Sourced from Tanna for Epi growers; promoted for resistance and price",
+      "src": "https://www.dailypost.vu/news/tanna-coffee-promoting-epi-coffee/article_2c22015f-97b4-5cf5-bff1-5d1c466ba21b.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor (national target)",
+      "sp": "Arabica",
+      "where": "All main producing islands",
+      "note": "Strategy aims to grow 40,000 Catimor seedlings by 2025 across main islands",
+      "src": "https://www.dailypost.vu/news/national-coffee-strategy-a-roadmap-for-coffee-industry-development/article_48777840-cb22-5041-b990-8bc17431c866.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catuai T5267",
+      "sp": "Arabica",
+      "where": "Tanna trials",
+      "note": "Border line in Tanna trials; 100% CLR-susceptible, retained for trial structure",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Tanna trials",
+      "note": "Compared in Tanna 1 trial; 97.8% of trees CLR-susceptible",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Java",
+      "sp": "Arabica",
+      "where": "Tanna trials",
+      "note": "Tall Arabica line from CIRAD Cameroun in Latin Square trial",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "shape": "geisha"
+    },
+    {
+      "n": "Hybrid Arabica (survivor)",
+      "sp": "Arabica",
+      "where": "Tanna",
+      "note": "Accidentally discovered pest/disease-resistant hybrid, basis of replanting 750,000+ trees",
+      "src": "https://www.investvanuatu.org/wp-content/uploads/2025/11/Tanna-Coffee-Success-Story.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Arabica (Fiji origin)",
+      "sp": "Arabica",
+      "where": "Nationwide",
+      "note": "One of two arabica types introduced to Vanuatu, from Fiji",
+      "src": "https://www.fao.org/fileadmin/templates/ess/ess_test_folder/World_Census_Agriculture/Country_info_2010/Reports/VAN_ENG_REP_2007.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Heirloom Typica/Bourbon descendants",
+      "sp": "Arabica",
+      "where": "Pentecost, Ambrym, Santo highlands",
+      "note": "Old unclassified seedlings in central-island gardens, never catalogued",
+      "src": "https://b2b.caffelleria.com/category/List/MV8zNTlfNDQxXzQ2MA%3D%3D",
+      "shape": "heirloom"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {"n": "Heirloom varieties", "shape": "heirloom"},
+    {"n": "T 5175", "shape": "arabica"}
+  ],
+  "regions": [
+    {
+      "id": "region:aore-buoro-espiritu-santo-vanuatu",
+      "n": "Aore – Buoro (Espiritu Santo)",
+      "x": -1.242,
+      "y": 1.451,
+      "area": "Buoro area, south-east Aore Island (20-min boat from Luganville)",
+      "harvest": "Picking season, on request",
+      "proc": "Grown, pulped, fermented, dried, husked and roasted on-site",
+      "vars": "Arabica and Robusta",
+      "cup": "Rich aroma, roasted on-site; not detailed",
+      "near": "Luganville",
+      "lat": -15.51989,
+      "lon": 167.16235,
+      "visit": "Aore Coffee Producers Tour, ~2h nursery-to-cup with boat from Luganville",
+      "src": "https://vanuatupocketguide.com/best-foodie-experiences-in-vanuatu"
+    },
+    {
+      "id": "region:central-islands-pentecost-ambrym-vanuatu",
+      "n": "Central islands (Pentecost, Ambrym)",
+      "area": "Pentecost, Ambrym and other central islands",
+      "alt": "Scattered village gardens",
+      "proc": "Rudimentary; dried on bamboo mats, family/community scale",
+      "vars": "Old unclassified Arabica, likely Typica/Bourbon descendants",
+      "cup": "Robust, earthy, wood-smoke and dark-cocoa notes (local brew)",
+      "near": "Port Vila",
+      "lat": -17.73648,
+      "lon": 168.31366,
+      "visit": "Village gardens and nakamals; Lonorore (Pentecost), Ranon (Ambrym) markets",
+      "src": "https://b2b.caffelleria.com/category/List/MV8zNTlfNDQxXzQ2MA%3D%3D",
+      "rough": 1
+    },
+    {
+      "id": "region:efate-mele-port-vila-roastery-vanuatu",
+      "n": "Efate – Mele / Port Vila roastery",
+      "x": 0.164,
+      "y": -1.359,
+      "area": "Mele Bay, west of Port Vila, Efate",
+      "harvest": "Tanna beans roasted year-round",
+      "proc": "Green beans roasted at roastery in restored 1903 chapel",
+      "vars": "100% Arabica from Tanna",
+      "cup": "Smooth, full-bodied, hazelnut, milk chocolate",
+      "near": "Port-Vila",
+      "lat": -17.73648,
+      "lon": 168.31366,
+      "visit": "Free Tanna Coffee Factory tour at Devil's Point Rd, Mele Bay, 8am-5pm",
+      "src": "https://vanuatupocketguide.com/best-foodie-experiences-in-vanuatu"
+    },
+    {
+      "id": "region:epi-south-island-vanuatu",
+      "n": "Epi – south island",
+      "area": "South Epi",
+      "proc": "Pulping machines provided; organic aim",
+      "vars": "Catimor (sourced from Tanna)",
+      "cup": "Confirmed same quality as Tanna by Tanna Coffee",
+      "near": "Port Vila",
+      "lat": -17.73648,
+      "lon": 168.31366,
+      "visit": "Epi Coffee Growers Association, ~20 growers",
+      "src": "https://www.dailypost.vu/news/tanna-coffee-promoting-epi-coffee/article_2c22015f-97b4-5cf5-bff1-5d1c466ba21b.html",
+      "rough": 1
+    },
+    {
+      "id": "region:erromango-vanuatu",
+      "n": "Erromango",
+      "x": 1.302,
+      "y": -3.664,
+      "area": "Erromango, Tafea; villages Port Narvin and Dillon's Bay (Upongkor)",
+      "vars": "Arabica (one of seven main producing islands)",
+      "near": "Tafea (Isangel)",
+      "lat": -19.55,
+      "lon": 169.26667,
+      "visit": "Largely unpopulated; Upongkor guesthouse near Dillon's Bay airstrip",
+      "src": "https://vanuatucitizenshipbyinvestment.com/wp-content/uploads/2026/07/Vanuatu-Provinces-Guide.pdf"
+    },
+    {
+      "id": "region:malo-vanuatu",
+      "n": "Malo",
+      "area": "Malo Island, central Vanuatu",
+      "vars": "Arabica (one of seven main producing islands)",
+      "near": "Port Vila",
+      "lat": -17.73648,
+      "lon": 168.31366,
+      "src": "https://vanclimatefutures.gov.vu/assets/docs/Coffee%20Infobyte.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:santo-butmas-highlands-vanuatu",
+      "n": "Santo – Butmas highlands",
+      "x": -1.242,
+      "y": 1.451,
+      "area": "Highlands around Butmas and central mountain spine, Santo",
+      "alt": "Higher, cool misty highlands",
+      "proc": "Microlots, more meticulous processing emerging",
+      "vars": "Arabica",
+      "cup": "Crisper acidity (green apple/citrus), tea-like body, stone fruit and florals",
+      "near": "Luganville",
+      "lat": -15.51989,
+      "lon": 167.16235,
+      "visit": "Inland highland frontier from Luganville",
+      "src": "https://news.caffelleria.com/blog/articles/details/Espiritu_Santo_Island-Mzk4"
+    },
+    {
+      "id": "region:santo-luganville-west-vartc-vanuatu",
+      "n": "Santo – Luganville west / VARTC",
+      "x": -1.242,
+      "y": 1.451,
+      "area": "West of Luganville; VARTC farm ~10 km north of Luganville",
+      "alt": "Coastal plains",
+      "proc": "Hand-picked and hand-processed, whole operation by hand",
+      "vars": "Arabica",
+      "cup": "Quality arabica, hand-processed",
+      "near": "Luganville",
+      "lat": -15.51989,
+      "lon": 167.16235,
+      "visit": "VARTC farm near Luganville; beans at LCM supermarket",
+      "src": "https://www.murraylloyd.com/blog/vanuatu-coffee"
+    },
+    {
+      "id": "region:santo-saraoutou-east-coast-vanuatu",
+      "n": "Santo – Saraoutou (east coast)",
+      "x": -1.242,
+      "y": 1.451,
+      "area": "Saraoutou region, east coast of Espiritu Santo",
+      "alt": "Steep forested hillsides to ocean; wet, lush climate",
+      "proc": "Smallholder gardens; part of Santo commercial grade",
+      "vars": "Arabica; old heirloom Typica/Bourbon trees",
+      "cup": "Full rounded body, brown-sugar/caramel sweetness, dark chocolate, toasted nuts",
+      "near": "Luganville",
+      "lat": -15.51989,
+      "lon": 167.16235,
+      "visit": "Remote smallholder heartland; via Luganville",
+      "src": "https://news.caffelleria.com/blog/articles/details/Espiritu_Santo_Island-Mzk4"
+    },
+    {
+      "id": "region:tanna-middle-bush-lakahap-imanaka-vanuatu",
+      "n": "Tanna – Middle Bush (Lakahap / Imanaka)",
+      "area": "Middle Bush Tanna around Mt Yasur; Lakahap estate and Imanaka near White Grass",
+      "alt": "Plateau ~350-400 m; smallholder gardens to ~600 m",
+      "lo": 350,
+      "hi": 600,
+      "harvest": "May to September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Semi-washed; pulped within 6h, ~24h fermentation, sun-dried",
+      "vars": "Dwarf Catimor (rust-resistant)",
+      "cup": "Full-bodied, nutty, milk-chocolate, smooth non-bitter aftertaste",
+      "near": "Port Vila",
+      "lat": -17.73648,
+      "lon": 168.31366,
+      "visit": "Tanna Gardens factory tour at Imanaka, 5-min walk from White Grass Airport",
+      "src": "https://mojo.coffee/blogs/journal/building-relationships-with-vanuatu-coffee-farmers",
+      "rough": 1
+    },
+    {
+      "id": "region:tanna-north-west-dry-coast-vanuatu",
+      "n": "Tanna – North-West dry coast",
+      "area": "North-West Tanna, west side / dry coast",
+      "alt": "Dry-coast plateau, ~800 mm less rainfall than estate",
+      "harvest": "May to September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Dry factory with huller-grader (5 t/day) and rotary dryer",
+      "vars": "Catimor lines F5, F6, 1668, 1702-2",
+      "cup": "Catimor cup comparable to tall Arabica",
+      "near": "Port Vila",
+      "lat": -17.73648,
+      "lon": 168.31366,
+      "visit": "By arrangement; rough road travel to TCDC site",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:vu-0e69c2e1",
+      "n": "Iced coffee",
+      "ing": "Coffee, vanilla ice cream and cream.",
+      "how": "Serve iced as a cold coffee drink with ice cream and cream.",
+      "src": "https://hotspotsvanuatu.com/wp-content/uploads/2024/09/Breakfast-menu-19.09.2022docx.pdf"
+    },
+    {
+      "id": "recipe:vu-71ecb3bb",
+      "n": "Irish coffee",
+      "ing": "Hot coffee, Irish whiskey, sugar and fresh cream.",
+      "how": "Serve as a hot coffee cocktail with whiskey, sugar and cream.",
+      "src": "https://hotspotsvanuatu.com/wp-content/uploads/2024/09/Breakfast-menu-19.09.2022docx.pdf"
+    },
+    {
+      "id": "recipe:vu-cae3feb0",
+      "n": "Tanna Coffee",
+      "ing": "60 g roasted Tanna arabica beans, 700 ml fresh water heated to about 94°C; optional sugar, coconut milk or grated nutmeg.",
+      "how": "Grind coarse for a plunger pot or medium for pour-over, wet the grounds, bloom for 30 seconds, steep or pour, then serve black or with local milk additions.",
+      "src": "https://bakukitchen.com/tanna-coffee/"
+    },
+    {
+      "id": "recipe:vu-312c87e9",
+      "n": "Tanna Coffee Colada",
+      "ing": "45 ml white rum, 30 ml strong cold Tanna coffee, 60 ml coconut cream, 30 ml pineapple juice, grated nutmeg.",
+      "how": "Shake hard with plenty of ice, strain into a chilled coupe or over crushed ice, and grate nutmeg across the top.",
+      "src": "https://kaufmann.wtf/countries/vanuatu.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Plunger pot",
+      "use": "Steeps coarsely ground Tanna coffee for about four minutes before plunging and pouring.",
+      "src": "https://bakukitchen.com/tanna-coffee/",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Pour-over cone",
+      "use": "Brews medium-ground coffee with hot water for a cleaner cup.",
+      "src": "https://bakukitchen.com/tanna-coffee/",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Paper or metal filter",
+      "use": "Separates grounds from the brewed coffee in pour-over or filtered preparation.",
+      "src": "https://bakukitchen.com/tanna-coffee/",
+      "m": "v60"
+    },
+    {
+      "n": "Heavy pan or drum",
+      "use": "Roasts green Tanna beans at home while stirring until cracking begins.",
+      "src": "https://bakukitchen.com/tanna-coffee/",
+      "std": "Roasting pan",
+      "m": "pan"
+    },
+    {
+      "n": "Metal colander",
+      "use": "Cools freshly roasted beans quickly and catches falling chaff.",
+      "src": "https://bakukitchen.com/tanna-coffee/",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Moka pot",
+      "use": "Makes a stronger, more concentrated stovetop cup from finely ground beans.",
+      "src": "https://bakukitchen.com/tanna-coffee/",
+      "m": "moka"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:vu-attar_cafe-luganville",
+      "n": "Attar Café",
+      "city": "Luganville",
+      "kind": "Budget café and bakery",
+      "t": "cafe",
+      "why": "Casual Luganville favourite for simple coffee, juices, rice dishes and inexpensive cakes.",
+      "order": "Iced coffee, toasted sandwich or cake",
+      "addr": "Main Street, Luganville, Vanuatu",
+      "x": -1.225,
+      "y": 1.457,
+      "lat": -15.51473,
+      "lon": 167.17618,
+      "prec": "venue",
+      "reach": "On Main Street in Luganville.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-15.514725%2C167.176178",
+      "src": "https://vanuatupocketguide.com/the-food-guide-to-espiritu-santo-places-to-eat-food-tours"
+    },
+    {
+      "id": "venue:vu-coco_co-port_vila",
+      "n": "Coco & Co",
+      "city": "Port Vila",
+      "kind": "Modern café",
+      "t": "cafe",
+      "why": "Bright central café with harbour-side window seating, brunch bowls and a polished Port Vila coffee menu.",
+      "order": "Coffee and tuna poke bowl",
+      "addr": "Boulevard Building, Kumul Hwy, Vanuatu",
+      "x": 0.164,
+      "y": -1.368,
+      "lat": -17.74393,
+      "lon": 168.3142,
+      "prec": "venue",
+      "hours": "Mon-Fri 7 AM-4 PM; Sat 7 AM-2 PM; Sun 7:30 AM-1:30 PM",
+      "web": "https://www.facebook.com/share/1FbfUctqe7/?mibextid=wwXIfr",
+      "reach": "Central Port Vila on Kumul Highway in the Boulevard Building.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.743931%2C168.3142",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g294144-d34707841-Reviews-Coco_Co_Port_Vila-Port_Vila_Efate.html"
+    },
+    {
+      "id": "venue:vu-natangora_cafe-luganville",
+      "n": "Natangora Cafe",
+      "city": "Luganville",
+      "kind": "Café with courtyard",
+      "t": "cafe",
+      "why": "Long-running Luganville café mixing Japanese-inspired dishes, Western breakfast and a quiet courtyard escape.",
+      "order": "Coffee, bento box or omelette",
+      "addr": "Main St, Vanuatu",
+      "x": -1.223,
+      "y": 1.458,
+      "lat": -15.5145,
+      "lon": 167.17806,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30 AM-3:30 PM; Sat 7:30 AM-2 PM; Sun closed",
+      "web": "https://facebook.com/1583764688562394",
+      "reach": "On Main Street in central Luganville.",
+      "said": "Relaxed café with excellent service, daily bento boxes, good burgers, muffins and cookies.",
+      "saidSrc": "https://www.tripadvisor.com.au/Restaurant_Review-g1207993-d2351175-Reviews-Natangora_Cafe-Luganville_Espiritu_Santo.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-15.514498%2C167.178055",
+      "src": "https://www.tripadvisor.com.au/Restaurant_Review-g1207993-d2351175-Reviews-Natangora_Cafe-Luganville_Espiritu_Santo.html"
+    },
+    {
+      "id": "venue:vu-tanna_coffee-port_vila",
+      "n": "Tanna Coffee",
+      "city": "Port Vila",
+      "kind": "Roastery cafe and historic chapel",
+      "t": "heritage",
+      "why": "Historic 1900s chapel-roastery where visitors watch Tanna beans roasted and buy direct from the national coffee brand.",
+      "order": "Flat white, dark-roast coffee or pancakes",
+      "addr": "Devil's Point Rd, Vanuatu",
+      "x": 0.096,
+      "y": -1.293,
+      "lat": -17.68433,
+      "lon": 168.25805,
+      "prec": "venue",
+      "hours": "Mon-Fri 8:30 AM-5 PM; Sat 8:30 AM-3 PM; Sun 8:30 AM-4 PM",
+      "web": "https://www.tannacoffee.com/",
+      "reach": "About 15 minutes by car from downtown Port Vila along Devil's Point Road near Mele.",
+      "said": "A visitor called it the best coffee on Efate, praising the flat white, blueberry muffin and on-site roastery.",
+      "saidSrc": "https://www.postcard.inc/places/tanna-coffee-shefa-Ki6VToVuADR",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.684334%2C168.258046",
+      "src": "https://www.postcard.inc/places/tanna-coffee-shefa-Ki6VToVuADR"
+    },
+    {
+      "id": "venue:vu-tanna_gardens_nasituan-tanna",
+      "n": "Tanna Gardens (Nasituan)",
+      "city": "Tanna",
+      "kind": "Community roastery and factory tour",
+      "t": "roastery",
+      "why": "Nasituan-run social enterprise near Tanna's airport where parchment from local farmers is processed, roasted and tasted.",
+      "order": "Medium-roast espresso, dark roast or light-medium coffee",
+      "addr": "Imanaka, Tanna, Vanuatu",
+      "x": 1.26,
+      "y": -3.553,
+      "lat": -19.46287,
+      "lon": 169.23074,
+      "prec": "venue",
+      "hours": "Mon-Fri 9 AM-4 PM; Sat 10 AM-3 PM; Sun closed",
+      "web": "http://www.nasituan.org/",
+      "reach": "Five-minute walk from White Grass Airport by the main road.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-19.46287%2C169.230736",
+      "src": "https://www.nasituan.org/"
+    },
+    {
+      "id": "venue:vu-jill_s_cafe-port_vila",
+      "n": "Jill's Café",
+      "city": "Port Vila",
+      "kind": "Long-standing café",
+      "t": "cafe",
+      "why": "Reliable Port Vila breakfast café known for hearty from-scratch plates alongside coffee.",
+      "order": "Café coffee, pancakes or burrito",
+      "addr": "Kumul Highway, Nambatu, Vanuatu",
+      "x": 0.166,
+      "y": -1.376,
+      "lat": -17.74994,
+      "lon": 168.31582,
+      "prec": "street",
+      "reach": "On Kumul Highway in Nambatu.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Jill%27s%20Caf%C3%A9%2C%20Kumul%20Highway%2C%20Nambatu%2C%20Vanuatu%2C%20Vanuatu",
+      "src": "https://vanuatupocketguide.com/the-food-guide-to-vanuatu-places-to-eat-food-tours"
+    },
+    {
+      "id": "venue:vu-regenerative_vanua-port_vila",
+      "n": "Regenerative Vanua",
+      "city": "Port Vila",
+      "kind": "Open-air garden dining and coffee",
+      "t": "cafe",
+      "why": "Garden collective pairing locally roasted coffee with grilled seafood, root vegetables and traditional sides.",
+      "order": "Locally roasted coffee and island-staple dishes",
+      "addr": "Elluk Road, Nambatri, Vanuatu",
+      "x": 0.154,
+      "y": -1.393,
+      "lat": -17.76346,
+      "lon": 168.30601,
+      "prec": "street",
+      "reach": "On Elluk Road in Nambatri, Port Vila.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Regenerative%20Vanua%2C%20Elluk%20Road%2C%20Nambatri%2C%20Vanuatu%2C%20Vanuatu",
+      "src": "https://vanuatupocketguide.com/the-food-guide-to-vanuatu-places-to-eat-food-tours"
+    },
+    {
+      "id": "venue:vu-aore_island_coffee-aore_island",
+      "n": "Aore Island Coffee",
+      "city": "Aore Island",
+      "kind": "Small-batch roastery and farm tour",
+      "t": "farm",
+      "why": "Remote Aore roastery where a couple of hosts run a nursery-to-cup tour through Robusta and Arabica plants.",
+      "order": "Tour coffee and traditional simboro snack",
+      "addr": "Avenue du Cafe, Espiritu Santo, Vanuatu",
+      "x": -1.23,
+      "y": 1.386,
+      "lat": -15.57091,
+      "lon": 167.17243,
+      "prec": "city",
+      "hours": "Usually open Sundays; book tours for other days",
+      "web": "https://www.facebook.com/aorecoffee/",
+      "reach": "Aore Island is a 20-minute boat crossing from Luganville.",
+      "said": "A family praised Sue and Timmy's tour, coffee, and cassava-turmeric simboro served with the cup.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g3692953-d17437533-Reviews-Aore_Island_Coffee-Aore_Island_Espiritu_Santo.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Aore%20Island%20Coffee%2C%20Avenue%20du%20Cafe%2C%20Espiritu%20Santo%2C%20Vanuatu%2C%20Vanuatu",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g3692953-d17437533-Reviews-Aore_Island_Coffee-Aore_Island_Espiritu_Santo.html"
+    },
+    {
+      "id": "venue:vu-mataweli_cafe-luganville",
+      "n": "Mataweli Café",
+      "city": "Luganville",
+      "kind": "All-day café and restaurant",
+      "t": "cafe",
+      "why": "Local Santo all-day spot with diverse plates and free WiFi, useful for a longer coffee stop.",
+      "order": "Coffee and a diverse menu dish",
+      "addr": "Canal Road, Luganville, Vanuatu",
+      "x": -1.223,
+      "y": 1.461,
+      "lat": -15.51211,
+      "lon": 167.17844,
+      "prec": "city",
+      "reach": "On Canal Road in Luganville.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mataweli%20Caf%C3%A9%2C%20Canal%20Road%2C%20Luganville%2C%20Vanuatu%2C%20Vanuatu",
+      "src": "https://vanuatupocketguide.com/the-food-guide-to-espiritu-santo-places-to-eat-food-tours"
+    },
+    {
+      "id": "venue:vu-nambawan_cafe-port_vila",
+      "n": "Nambawan Café",
+      "city": "Port Vila",
+      "kind": "Waterfront cafe",
+      "t": "cafe",
+      "why": "Easy harbourfront stop for Tanna coffee, smoothies and sunrise-to-sunset café service in the capital.",
+      "order": "Hot or iced Tanna coffee and fresh juice",
+      "addr": "Seafront, Port, Port Vila, Vanuatu",
+      "x": 0.165,
+      "y": -1.365,
+      "lat": -17.7415,
+      "lon": 168.31502,
+      "prec": "city",
+      "web": "https://www.nambawan.com/",
+      "reach": "Walkable on the Port Vila waterfront near the arts and craft market.",
+      "said": "A guest liked the bay views, friendly staff and a serving of Tanna coffee that could be switched hot to cold.",
+      "saidSrc": "https://www.postcard.inc/places/nambawan-cafe-port-vila",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Nambawan%20Caf%C3%A9%2C%20Seafront%2C%20Port%2C%20Port%20Vila%2C%20Vanuatu%2C%20Vanuatu",
+      "src": "https://www.postcard.inc/places/nambawan-cafe-port-vila"
+    }
+  ],
+  "towns": [
+    ["Port-Vila", 0.164, -1.359, 35901],
+    ["Luganville", -1.242, 1.451, 13397],
+    ["Aore Island", -1.23, 1.386, 0],
+    ["Tanna", 1.26, -3.553, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.45], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "No tipping",
+      "d": "Tipping and bargaining are not expected; a smile and “tangkyu tumas” is enough.",
+      "src": "https://swap.menu/guides/vanuatu-food-guide"
+    },
+    {
+      "n": "Paying locally",
+      "d": "Menu prices normally include VAT; pay in vatu, and carry cash for markets and outer islands.",
+      "src": "https://swap.menu/guides/vanuatu-food-guide"
+    },
+    {
+      "n": "Quiet evenings",
+      "d": "Nakamals are quiet; speak softly and avoid bright phone screens during evening drink customs.",
+      "src": "https://swap.menu/guides/vanuatu-food-guide"
+    },
+    {
+      "n": "Tanna respect",
+      "d": "Tanna travelers should seek out local coffee and respect village customs, including asking before joining.",
+      "src": "https://swap.menu/guides/vanuatu-food-guide"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bil, plis",
+      "d": "The check, please.",
+      "use": "Ask to pay the bill.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "Halo",
+      "d": "Hello.",
+      "use": "Friendly greeting before ordering.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "Hamas long hem?",
+      "d": "How much is it?",
+      "use": "Ask the price before paying.",
+      "src": "https://swap.menu/guides/vanuatu-food-guide"
+    },
+    {
+      "n": "Mi wantem kofi",
+      "d": "I want coffee.",
+      "use": "Simple ordering phrase in a cafe or shop.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "Plis",
+      "d": "Please.",
+      "use": "Makes a coffee request polite.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "Skiusmi weita",
+      "d": "Excuse me, waiter.",
+      "use": "Get a server's attention politely.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "Tangkyu tumas",
+      "d": "Thank you very much.",
+      "use": "Thank staff after service.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "Wan kap kofi, plis",
+      "d": "A cup of coffee, please.",
+      "use": "Polite way to ask for one coffee.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    },
+    {
+      "n": "kofi",
+      "d": "Coffee.",
+      "use": "Basic word for ordering a coffee drink.",
+      "src": "https://en.wikivoyage.org/wiki/Bislama_phrasebook"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Barista Vanuatu",
+      "d": "Annual international barista competition held at Le Lagon Resort with international judging and travel prizes.",
+      "when": "November 2008",
+      "m": 11,
+      "city": "Port Vila",
+      "x": 0.164,
+      "y": -1.359,
+      "src": "https://www.prlog.org/10137883-vanuatu-host-to-international-barista-competition.html"
+    },
+    {
+      "n": "Tanna Coffee Festival",
+      "d": "Harvest-season gathering near Lenakel for tasting single-origin roasts, plantation tours and processing demos.",
+      "when": "May",
+      "m": 5,
+      "city": "Lenakel",
+      "src": "https://thingstodoinvanuatu.com/events/"
+    },
+    {
+      "n": "Vanuatu Barista Championship",
+      "d": "ICO-approved championship categories included best espresso, flat white, cappuccino and latte.",
+      "when": "September 2017",
+      "m": 9,
+      "city": "Port Vila",
+      "x": 0.164,
+      "y": -1.359,
+      "src": "https://www.dailypost.vu/news/celebrating-international-coffee-day/article_25aaaa74-1503-5c78-a9dc-796067c842be.html"
+    },
+    {
+      "n": "Vanuatu National Barista Competition",
+      "d": "National barista competition at Seafront Stage, judged over two days with competitors from across Vanuatu.",
+      "when": "June 2013",
+      "m": 6,
+      "city": "Port Vila",
+      "x": 0.164,
+      "y": -1.359,
+      "src": "https://aptc.edu.au/news/latest-news/2013/news/2013/06/19/the-vanuatu-national-barrista-competition-draws-competitors-across-vanuatu"
+    }
+  ],
+  "prices": [
+    {
+      "n": "American Iced Coffee with vanilla ice cream",
+      "p": "950 VT",
+      "y": 2025,
+      "city": "Port Vila",
+      "src": "https://hotspotsvanuatu.com/wp-content/uploads/2025/10/SG001-Drinks-Menu-SEPT2025_LR.pdf"
+    },
+    {
+      "n": "Espresso-style coffee range",
+      "p": "350–550 VT",
+      "y": 2026,
+      "city": "Port Vila",
+      "src": "https://tristanbalme.com/best-cafes-in-port-vila-vanuatu/"
+    },
+    {
+      "n": "Flat White at Coco & Co",
+      "p": "350 VT",
+      "y": 2026,
+      "city": "Port Vila",
+      "src": "https://www.kaikaikoko.com/bi/kitchens/coco-n-co/"
+    },
+    {
+      "n": "Flat white at Nasituan Cafétaria",
+      "p": "400 VT",
+      "city": "Tanna",
+      "src": "https://www.vanuatu.travel/en/nasituan-caf-taria"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Aore 250g Coffee Bean",
+      "city": "Aore",
+      "d": "Buy 250g locally grown Aore beans, 1,700 VUV, earthy and full-bodied.",
+      "src": "https://wildharvestvanuatu.com/products/250g-coffee-bean"
+    },
+    {
+      "n": "Aore Coffee Producers",
+      "city": "Aore",
+      "d": "Buy small-batch Robusta and Arabica beans roasted on Aore Island.",
+      "src": "https://www.vanuatu.travel/en/aore-coffee-producers-tour"
+    },
+    {
+      "n": "Dynamic Vanuatu",
+      "city": "Port Vila",
+      "d": "Buy Tanna Coffee medium, dark or espresso roast beans and ground coffee.",
+      "web": "https://dynamicvanuatu.com/collections/tanna-coffee",
+      "src": "https://dynamicvanuatu.com/collections/tanna-coffee"
+    },
+    {
+      "n": "Nasituan / Tanna Gardens",
+      "city": "Tanna",
+      "d": "Buy community-produced Tanna single-origin coffee and visit the Imanaka roastery.",
+      "web": "https://www.nasituan.org/",
+      "src": "https://www.nasituan.org/"
+    },
+    {
+      "n": "Nasituan coffee beans",
+      "city": "Tanna",
+      "d": "Buy 1,700 VT smallholder Tanna beans with smooth balanced flavour.",
+      "src": "https://wildharvestvanuatu.com/products/coffee-beans"
+    },
+    {
+      "n": "No Label Coffee",
+      "city": "Sydney",
+      "d": "Buy direct-trade Tanna single origin, semi-washed and sun-dried.",
+      "web": "https://nolabelcoffee.com/",
+      "src": "https://nolabelcoffee.com/products/vanuatu-single-origin"
+    },
+    {
+      "n": "Tanna Coffee",
+      "city": "Port Vila",
+      "d": "Buy single-origin Tanna Arabica beans, ground coffee or espresso roast.",
+      "web": "https://tanna-coffee.com/",
+      "src": "https://tanna-coffee.com/"
+    },
+    {
+      "n": "Tanna Coffee Development Company",
+      "city": "Port Vila",
+      "d": "Buy Fairtrade single-origin Tanna Arabica roasted in Port Vila.",
+      "src": "https://www.day9.coffee/roasters/tanna-coffee-vanuatu"
+    }
+  ],
+  "history": [
+    {
+      "n": "Arabica arrival",
+      "y": "1852",
+      "s": 1852,
+      "d": "Arabica coffee was first introduced to Vanuatu, with early records from Tanna.",
+      "src": "https://tanna-coffee.com/pages/about"
+    },
+    {
+      "n": "First Arabica planting",
+      "y": "1852",
+      "s": 1852,
+      "d": "Arabica first brought to Vanuatu (Tanna/Port Resolution); Captain James Paddon likely the trader who first planted it.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "Coffee leaf rust crisis",
+      "y": "1909",
+      "s": 1909,
+      "d": "Coffee leaf rust destroyed much of Vanuatu's Arabica plantation area over the following decade.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "Coffee leaf rust outbreak",
+      "y": "1909",
+      "s": 1909,
+      "d": "Coffee leaf rust (Hemileia vastatrix) hit, destroying most Arabica plantations within a decade.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "Middle Bush Tanna smallholder program",
+      "y": "1960",
+      "s": 1960,
+      "d": "Long-term smallholder Arabica program began at Lamenatu, Middle Bush Tanna; seeds from PNG (Arusha) and Fiji.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "Smallholder Arabica programme",
+      "y": "1960",
+      "s": 1960,
+      "d": "A long-term Arabica development programme began in Middle Bush Tanna at Lamenatu.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "TCDC agreement",
+      "y": "1984",
+      "s": 1984,
+      "d": "Tanna landowners and CDC signed the agreement establishing Tanna Coffee Development Company.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "TCDC established",
+      "y": "1984",
+      "s": 1984,
+      "d": "Tanna Coffee Development Company Ltd signed with CDC at Lakahap, Middle Bush; nucleus estate planting of 400 ha planned.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "Catimor trials begin",
+      "y": "1986",
+      "s": 1986,
+      "d": "CLR-resistant Catimor found free of rust in a 1986 collection; 5-year Catimor trials (1989–1994) launched, stabilising production.",
+      "src": "https://agritrop.cirad.fr/312649/1/document_312649.pdf"
+    },
+    {
+      "n": "Cyclone Uma setback",
+      "y": "1986",
+      "s": 1986,
+      "d": "Cyclone Uma totally destroyed plantations, after which coffee-leaf rust spread in the early 1990s.",
+      "src": "https://tanna-coffee.com/pages/about"
+    },
+    {
+      "n": "Cyclone Pam",
+      "y": "2015",
+      "s": 2015,
+      "d": "Cyclone Pam destroyed about 90% of Tanna coffee trees, affecting 650 farmers.",
+      "src": "https://vanclimatefutures.gov.vu/assets/docs/Coffee%20Infobyte.pdf"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:vu-cae3feb0"}
+}

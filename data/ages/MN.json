@@ -1,0 +1,89 @@
+{
+  "ages": {},
+  "pages": {
+    "0": {
+      "in": "office",
+      "b": {"n": 5, "p": "block", "w": "plaster", "c": "#dfd0b0", "r": "flat", "o": "wide", "x": ["sign", "tab"], "z": "l"},
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "customer"}],
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "Max Mall, Ulaanbaatar",
+      "sg": "Caffe Bene",
+      "wd": "Caffe Bene",
+      "at": [47.915, 106.892],
+      "say": {
+        "p": [
+          "Max Mall, Ulaanbaatar",
+          "Five-storey retail block with two basement levels in Bayangol; a broad glazed shop frontage, entrance doors and display windows under the Caffe Bene sign, adjoining retail frontage and paved sidewalk.",
+          "B",
+          [23, 24]
+        ],
+        "x": [1, "2013 Max Mall entry; Metro Mall franchise opening was 2014. It began in 2017.", [23, 25]]
+      }
+    },
+    "1": {
+      "in": "works",
+      "who": [
+        {"g": "plant", "r": "barista"},
+        {"g": "lift", "h": "filter", "r": "server"},
+        {"g": "lift", "h": "cup", "r": "guest"}
+      ],
+      "th": ["kettle", "filter", "cups"],
+      "sky": "grey",
+      "snd": ["steam", "water", "chairs", "bell"],
+      "sg": "Jack's Coffee",
+      "wd": "Jack's Coffee",
+      "at": [47.919, 106.918],
+      "say": {"x": [1, "2013 means hand-brewed café service, not a roastery opening. Factory began in 2016.", [26, 27]]}
+    },
+    "2": {
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "founder"},
+        {"g": "lift", "h": "cup", "r": "barista"},
+        {"g": "serve", "h": "cup", "r": "guest"}
+      ],
+      "th": ["roaster", "bottle", "siphon", "pot", "tray"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "beans", "fire"],
+      "say": {
+        "t": [
+          "Probat P5",
+          "Person-high steel drum roaster with hopper, burner, cooling tray and exhaust; two Probat machines were bought. Siphon brewer has glass bulbs on a stand; porcelain cups, saucers, spoons, tasting bowls and water glasses on a metal tray.",
+          "C",
+          [28, 29]
+        ],
+        "x": [0, "May 2016; ROC Caffeine Bar, Zaisan, Ulaanbaatar.", [28, 30]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "worker"},
+        {"g": "point", "h": "pot", "r": "operator"},
+        {"g": "pour", "h": "sack", "r": "packer"}
+      ],
+      "th": ["bottle", "roaster", "sack"],
+      "sky": "dawn",
+      "snd": ["wheels", "beans"],
+      "say": {"x": [0, "2017, Mongolia’s largest modern coffee roastery came online.", [31]]}
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "lift", "h": "cup"}],
+      "th": ["sack", "bottle", "cups"],
+      "sky": "grey",
+      "snd": ["beans", "fire", "machine", "cups"],
+      "sg": "Caffe Fonte",
+      "at": [47.896, 106.924],
+      "say": {
+        "x": [
+          0,
+          "Fonte chain introduced in 2023; roastery commissioned in 2010, with modern plant expertise recorded in 2017.",
+          [32, 2]
+        ]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-mongolia", "State Flag of Mongolia", 1]]
+}

@@ -1,0 +1,755 @@
+{
+  "iso": "SR",
+  "name": "Suriname",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "yes",
+  "culture": "Coffee arrived with Dutch colonial plantations, especially along the Commewijne, and Suriname once exported large quantities before soil exhaustion and shifting crops. Instant coffee remains common at home, while modern cafés in Paramaribo now serve espresso, latte and specialty brews. Coffee is a hospitality symbol, and a small revival around Katwijk and new roasters has renewed local pride.",
+  "cultureSrc": "https://www.dbsuriname.com/2025/05/23/de-surinaamse-koffiecultuur-groeit/",
+  "growing": "FAOSTAT records 6 tonnes of green coffee in 2024, an imputed national estimate; cultivation is associated with Commewijne and a Brokopondo Arabica trial.",
+  "growingSrc": "https://invokely.ai/en/coffee-production/suriname",
+  "capital": "Paramaribo",
+  "lang": "nl-NL",
+  "top": 604,
+  "intro": {"year": "1712", "sort": 1712, "frm": "netherlands"},
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Commewijne; Brokopondo",
+      "note": "Historically major colonial export and now grown at Katwijk and in Brokopondo trials",
+      "src": "https://destinito.com/guide/suriname/plantage-katwijk",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "note": "Commonly grown locally and used in traditional preparations and blends",
+      "src": "https://www.dwtonline.com/toename-productie-koffiebonen-in-suriname-verwacht/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Commewijne",
+      "note": "Planted from 1881 and associated with Katwijk's historic production",
+      "src": "https://coffeetipszone.com/brands/katwijk-suriname/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Catimor",
+      "note": "Listed as an imported cultivated variety",
+      "src": "https://surinamedude.com/surinames-coffee-culture-a-blend-of-traditions/",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "KW Arabica",
+      "sp": "Arabica",
+      "where": "Katwijk, Commewijne",
+      "note": "Flagship 100% Arabica product of Plantage Katwijk, sold under the KW Koffie brand; chocolate and nutty cup",
+      "src": "https://ownerowner-coffee.com/blog/suriname-commewijne/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Suriname blue bean (blauwe boon)",
+      "sp": "Arabica",
+      "where": "Commewijne river plantations",
+      "note": "Historic market name for the local Arabica variety; ripe cherries dropped from the tree, so harvests needed many workers in a short window",
+      "src": "https://www.nl.wikisage.org/wiki/Koffieproductie_in_Suriname",
+      "shape": "arabica"
+    },
+    {
+      "n": "Arabusta",
+      "sp": "Arabica-Robusta hybrid",
+      "where": "Commewijne (La Solitude)",
+      "note": "Arabica-Robusta hybrid to be imported from Costa Rica and grown cooperatively with local farmers, centred on former plantation La Solitude",
+      "src": "https://stadsherstel.nl/nieuws/koffiebranderij-terug-in-surinaams-pand-van-stadsherstel/",
+      "shape": "robusta",
+      "par": [["hybrid of", "Coffea arabica"], ["hybrid of", "Coffea canephora (Robusta)"]]
+    },
+    {
+      "n": "Jamaican Arabica",
+      "sp": "Arabica",
+      "where": "Brownsberg, Brokopondo",
+      "note": "First plant put in on Brownsberg by Coffee Mama with the TUMAW women's organization and Conservation International",
+      "src": "https://www.dwtonline.com/toename-productie-koffiebonen-in-suriname-verwacht/",
+      "shape": "arabica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:brownsberg-brokopondo-suriname",
+      "n": "Brownsberg, Brokopondo",
+      "x": 1.887,
+      "y": 2.052,
+      "area": "Brokopondo district, with the TUMAW women's organization",
+      "alt": "Brownsberg highland area",
+      "harvest": "First harvest expected in two to three years after planting",
+      "proc": "Greenhouse and controlled cultivation, leaf fertilization technique",
+      "vars": "Brazilian Arabica trial (200 seedlings) and a Jamaica Arabica plant",
+      "near": "Brokopondo",
+      "lat": 5.05594,
+      "lon": -54.98043,
+      "visit": "Trial plot of 10 farmers; watch for openings of the planned Coffee Mama unit",
+      "src": "https://www.dwtonline.com/toename-productie-koffiebonen-in-suriname-verwacht/"
+    },
+    {
+      "id": "region:commewijne-coffee-belt-river-plantations-suriname",
+      "n": "Commewijne coffee belt (river plantations)",
+      "x": 1.818,
+      "y": 3.486,
+      "area": "Commewijne district river plantations: Peperpot, Katwijk, Alkmaar, Wederzorg, Jagtlust, Spieringshoek, Vriendsbeleid",
+      "alt": "coastal lowlands",
+      "harvest": "Peak rainy season May to July",
+      "months": [5, 6, 7],
+      "proc": "Washed historically; cherries pulped, washed and sun- or mechanically dried",
+      "vars": "Arabica and Robusta; Liberica in the second period",
+      "cup": "Chocolate, nuts, body, low acidity, heavy mouthfeel",
+      "near": "Alkmaar",
+      "lat": 5.84905,
+      "lon": -55.01773,
+      "visit": "Drive or boat east from Paramaribo; MTB tours link ~14 ghost estates along the Commewijne dike road",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    },
+    {
+      "id": "region:cottica-matapica-river-belt-suriname",
+      "n": "Cottica / Matapica river belt",
+      "area": "Cottica, Matapica and upper river plantations (e.g. Liefdenshoek, Boven-Suriname)",
+      "harvest": "Twice a year historically",
+      "proc": "Same washed system as Commewijne",
+      "vars": "Arabica, later Liberica",
+      "near": "Paramaribo",
+      "lat": 5.86638,
+      "lon": -55.16682,
+      "visit": "River trips up the Cottica and Matapica pass the old plantation lands",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/",
+      "rough": 1
+    },
+    {
+      "id": "region:frederiksdorp-commewijne-suriname",
+      "n": "Frederiksdorp, Commewijne",
+      "x": 1.7,
+      "y": 3.548,
+      "area": "Commewijne, short ride from Katwijk",
+      "proc": "Former coffee and cacao estate, now restored",
+      "vars": "Formerly coffee and cacao",
+      "near": "Commewijne (Nieuw Amsterdam)",
+      "lat": 5.88333,
+      "lon": -55.08333,
+      "visit": "Riverside hotel and restaurant a short ride from Katwijk; good for lunch and seeing a reimagined plantation",
+      "src": "https://destinito.com/guide/suriname/plantage-katwijk"
+    },
+    {
+      "id": "region:katwijk-plantage-katwijk-commewijne-suriname",
+      "n": "Katwijk (Plantage Katwijk), Commewijne",
+      "x": 1.818,
+      "y": 3.486,
+      "area": "Alkmaar resort, south bank of Commewijne River, ~45-60 min from Paramaribo",
+      "alt": "10-30 m coastal plain",
+      "lo": 10,
+      "hi": 30,
+      "harvest": "Historically twice a year, first crop May-June, second October-November",
+      "months": [5, 6, 10, 11],
+      "proc": "Washed: pulp removed, fermentation and washing, sun drying",
+      "vars": "Arabica (KW Arabica), Robusta, plus Liberica",
+      "cup": "Mellow chocolate and nutty, gentle sweetness, low acidity",
+      "near": "Alkmaar",
+      "lat": 5.84905,
+      "lon": -55.01773,
+      "visit": "Guided plantation loop with tent-boat crossing from Leonsberg to Rust en Werk, or the Katwijk MTB tour; factory tour, hand-sorting and drying beds, cup of roasted KW coffee",
+      "src": "https://destinito.com/guide/suriname/plantage-katwijk"
+    },
+    {
+      "id": "region:la-solitude-commewijne-suriname",
+      "n": "La Solitude, Commewijne",
+      "x": 1.7,
+      "y": 3.548,
+      "area": "Former La Solitude coffee plantation, Commewijne district",
+      "alt": "low-lying Caribbean conditions",
+      "proc": "Planned processing facility alongside large-scale planting",
+      "vars": "Planned Arabica-Robusta hybrid (Arabusta)",
+      "near": "Commewijne (Nieuw Amsterdam)",
+      "lat": 5.88333,
+      "lon": -55.08333,
+      "visit": "Planned Coffee Mama farm; follow the roastery at Koffieloods, Costerstraat, Paramaribo, which runs the project",
+      "src": "https://coffeemama.com/en/pages/coffee-mama-farm"
+    },
+    {
+      "id": "region:nickerie-coronie-lowlands-suriname",
+      "n": "Nickerie / Coronie lowlands",
+      "x": -1.72,
+      "y": 3.669,
+      "area": "Nickerie and Coronie districts",
+      "alt": "lowlands",
+      "vars": "Robusta",
+      "cup": "Bold and earthy",
+      "near": "Nickerie (Nieuw Nickerie)",
+      "lat": 5.95,
+      "lon": -56.98333,
+      "src": "https://surinamedude.com/surinames-coffee-plantations-a-tourists-guide/"
+    },
+    {
+      "id": "region:peperpot-suriname-river-suriname",
+      "n": "Peperpot, Suriname River",
+      "area": "Upper Suriname River, Boven Suriname",
+      "alt": "coastal river lowland",
+      "proc": "Washed; dried on stone coffee floor in the 1808 coffee warehouse (koffieloods)",
+      "vars": "Historically Arabica, then Liberica; factory produced coffee 1720-1998",
+      "near": "Paramaribo",
+      "lat": 5.86638,
+      "lon": -55.16682,
+      "visit": "Now a ~700 ha nature reserve: walk, cycle, canoe, stay on the property and visit the discovery center interpreting its coffee history",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:sr-0d2b0b93",
+      "n": "Es kopi (iced coffee)",
+      "ing": "Instant coffee, condensed (or coconut) milk, coconut milk, cold and hot water, ice",
+      "how": "Dissolve instant coffee in hot water, mix condensed and coconut milk, pour over ice.",
+      "src": "https://www.eetspiratie.nl/es-kopi-ijskoffie/"
+    },
+    {
+      "id": "recipe:sr-bb4c4d5f",
+      "n": "Kawina coffee",
+      "ing": "Ground coffee, water, cinnamon, cardamom, banana leaf filter",
+      "how": "Boil water with cinnamon and cardamom, then steep ground coffee in the spiced water and serve strong.",
+      "src": "https://surinamedude.com/surinames-coffee-culture-a-blend-of-traditions/"
+    },
+    {
+      "id": "recipe:sr-047bc209",
+      "n": "Surinamese spiced coffee",
+      "ing": "Dark-roast coffee, cloves, cinnamon, nutmeg, sugar, milk",
+      "how": "Grind beans, steep in boiling water ~5 minutes, strain, add sugar and milk to taste.",
+      "src": "https://keeshaskitchen.com/best-food-from-suriname/"
+    },
+    {
+      "id": "recipe:sr-e246c6dc",
+      "n": "Trekkoffie",
+      "ing": "Ground coffee beans, water",
+      "how": "Brew from ground beans (not instant) by drip/filter; served black, then milk and sugar added.",
+      "src": "https://kunst-en-cultuur.infonu.nl/taal/112158-surinaams-nederlandse-woordenlijst.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Koffie sok",
+      "use": "Handmade fabric filter bag for slow brewing",
+      "src": "https://surinamedude.com/surinames-coffee-culture-a-blend-of-traditions/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Wooden mortar and pestle",
+      "use": "Grinding roasted beans before brewing",
+      "src": "https://surinamedude.com/surinames-coffee-culture-a-blend-of-traditions/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Traditional coffee cup and saucer",
+      "use": "Serving coffee at special occasions",
+      "src": "https://surinamedude.com/surinames-coffee-culture-a-blend-of-traditions/",
+      "std": "Cup, mug or glass",
+      "m": "demitasse",
+      "l": "widecup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:sr-coffee_mama-paramaribo",
+      "n": "Coffee Mama",
+      "city": "Paramaribo",
+      "kind": "Restaurant and coffee brand",
+      "t": "cafe",
+      "why": "Historic Paramaribo restaurant tied to a local roaster and Brokopondo Arabica project.",
+      "order": "House coffee blend",
+      "addr": "Costerstraat 62",
+      "x": 1.575,
+      "y": 3.458,
+      "lat": 5.83366,
+      "lon": -55.15268,
+      "prec": "venue",
+      "hours": "Mon-Tue 08:00-19:00, Wed 08:00-21:00, Thu-Fri 08:00-19:00, Sat 08:00-21:00, Sun closed",
+      "web": "http://www.coffeemamaparamaribo.com/",
+      "said": "Relaxed outdoor coffee bar with vegan milk and food options; loved the chickpea bites and vegan pom.",
+      "saidSrc": "https://www.happycow.net/reviews/coffee-mama-paramaribo-503015",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.833655%2C-55.152678",
+      "src": "https://travelparamaribo.com/places/coffee-mama"
+    },
+    {
+      "id": "venue:sr-plantage_katwijk-commewijne",
+      "n": "Plantage Katwijk",
+      "city": "Commewijne",
+      "kind": "Working coffee plantation",
+      "t": "farm",
+      "why": "Suriname's last working coffee plantation, with drying beds and a still-turning mill.",
+      "order": "Freshly brewed KW Arabica or Robusta",
+      "addr": "Ds. Legene Weg, Alkmaar",
+      "x": 1.856,
+      "y": 3.512,
+      "lat": 5.86339,
+      "lon": -54.99653,
+      "prec": "venue",
+      "hours": "Guided tours; best Feb-Apr and Aug-Nov",
+      "reach": "About 45-60 minutes from Paramaribo by road, riverboat or guided MTB tour",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.863395%2C-54.996534",
+      "src": "https://destinito.com/guide/suriname/plantage-katwijk"
+    },
+    {
+      "id": "venue:sr-sweetie_coffee_suriname-paramaribo",
+      "n": "Sweetie Coffee Suriname",
+      "city": "Paramaribo",
+      "kind": "Micro-roastery cafe",
+      "t": "roastery",
+      "why": "Family-run cabana roasts its own beans beside a palm garden and canal.",
+      "order": "Cappuccino or house-roasted blend",
+      "addr": "Grote Combeweg, Waka Pasi, next to Palmentuin",
+      "x": 1.58,
+      "y": 3.45,
+      "lat": 5.82914,
+      "lon": -55.15023,
+      "prec": "venue",
+      "hours": "Mon 10:00-18:00, Wed-Thu 10:00-18:00, Fri-Sun 10:00-22:00, Tue closed",
+      "web": "https://www.sweetiecoffee.nl/",
+      "reach": "Next to Palmentuin in central Paramaribo",
+      "said": "A visitor found the cappuccino delicious and the staff eager to explain the beans and roasting.",
+      "saidSrc": "https://www.tripadvisor.com/Attraction_Review-g294082-d24160386-Reviews-Sweetie_Coffee_Suriname-Paramaribo_Paramaribo_District.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.829138%2C-55.150234",
+      "src": "https://www.tripadvisor.com/Attraction_Review-g294082-d24160386-Reviews-Sweetie_Coffee_Suriname-Paramaribo_Paramaribo_District.html"
+    },
+    {
+      "id": "venue:sr-the_coffee_box-paramaribo",
+      "n": "The Coffee Box",
+      "city": "Paramaribo",
+      "kind": "Cafe and restaurant",
+      "t": "cafe",
+      "why": "Popular multi-outlet Paramaribo café known for terrace seating and coffee.",
+      "order": "Coffee, sandwich or brunch plate",
+      "addr": "Lalla Rookhweg 22A",
+      "x": 1.593,
+      "y": 3.461,
+      "lat": 5.83491,
+      "lon": -55.14302,
+      "prec": "venue",
+      "hours": "Sun 09:00-23:00, Mon 17:00-23:00, Tue-Sat 08:00-23:00",
+      "web": "http://www.facebook.com/thecoffeeboxsu/",
+      "said": "A visitor praised the coffee, food and service for a lunch visit.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294082-d14007871-Reviews-The_Coffee_Box-Paramaribo_Paramaribo_District.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.834914%2C-55.143016",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294082-d14007871-Reviews-The_Coffee_Box-Paramaribo_Paramaribo_District.html"
+    },
+    {
+      "id": "venue:sr-plantage_resort_frederiksdorp-commewijne",
+      "n": "Plantage Resort Frederiksdorp",
+      "city": "Commewijne",
+      "kind": "Restored plantation resort",
+      "t": "farm",
+      "why": "Restored 18th-century coffee estate, first monument outside Paramaribo, with Boni Trail.",
+      "order": "Heritage visit and resort meal",
+      "addr": "Frederiksdorp, Commewijne River",
+      "x": 1.79,
+      "y": 3.556,
+      "lat": 5.88738,
+      "lon": -55.03305,
+      "prec": "address",
+      "hours": "No verified published hours",
+      "web": "https://www.frederiksdorp.com/",
+      "reach": "River trip in Commewijne, usually as a day trip",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.887379%2C-55.033049",
+      "src": "https://travelparamaribo.com/places/plantage-resort-frederiksdorp"
+    },
+    {
+      "id": "venue:sr-c_y_coffee_roasters-paramaribo",
+      "n": "C&Y Coffee + Roasters",
+      "city": "Paramaribo",
+      "kind": "Coffee roaster and cafe",
+      "t": "roastery",
+      "why": "Large wood, glass and concrete roastery that roasts the coffee it serves.",
+      "order": "Cappuccino or pour-over",
+      "addr": "Gompertstraat 38",
+      "x": 1.592,
+      "y": 3.475,
+      "lat": 5.84302,
+      "lon": -55.14316,
+      "prec": "venue",
+      "hours": "Mon 16:00-22:00, Tue-Thu 09:30-22:00, Fri-Sun 09:30-23:00",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.843019%2C-55.143161",
+      "src": "https://worldcoffeemap.com/reviews/paramaribo/c-and-y-coffee-roasters"
+    },
+    {
+      "id": "venue:sr-cafe_rosi-para",
+      "n": "Café Rosi",
+      "city": "Para",
+      "kind": "Rural coffee shop",
+      "t": "cafe",
+      "why": "Large rural café near the jungle with event tent and hammock stays.",
+      "order": "Coffee with mango side",
+      "addr": "Redi Doti, Joden Savanna",
+      "x": 1.892,
+      "y": 2.725,
+      "lat": 5.42843,
+      "lon": -54.97759,
+      "prec": "venue",
+      "hours": "Tue 09:00-17:00, Wed-Fri 11:00-20:00, Sat 10:00-22:00, Sun 11:00-20:00, Mon closed",
+      "reach": "Good laterite road to the village near forest and jungle",
+      "said": "Rosi runs the local eatery and was mentioned warmly by a guest in the Redi Doti community.",
+      "saidSrc": "https://www.grietjebie.org/en/verblijf/eco-resort-miano/eco-resort-miano-ruimere-eco-accommodatie",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.428434%2C-54.977589",
+      "src": "https://exa.ai/library/place/zgcjxw8bgt9"
+    },
+    {
+      "id": "venue:sr-the_coffee_hobbyist-paramaribo",
+      "n": "The Coffee Hobbyist",
+      "city": "Paramaribo",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Colonial-style setting with single-origin beans and manual brewing.",
+      "order": "Filter coffee or espresso",
+      "addr": "Burenstraat 41",
+      "x": 1.553,
+      "y": 3.448,
+      "lat": 5.82778,
+      "lon": -55.16482,
+      "prec": "address",
+      "hours": "Mon-Tue 08:00-18:00, Thu-Fri 08:00-18:00, Sat 09:00-17:00, Sun 09:00-14:00, Wed closed",
+      "bus": "PKM / PGV (150 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.827781%2C-55.164824",
+      "src": "https://exploresuriname.com/listing/the-coffee-hobbyist/"
+    },
+    {
+      "id": "venue:sr-dutch_radjahs_coffee-paramaribo",
+      "n": "Dutch Radjahs Coffee",
+      "city": "Paramaribo",
+      "kind": "Micro-roastery coffee bar",
+      "t": "roastery",
+      "why": "Small Dutch-Surinamese roastery serving freshly roasted local Katwijk beans.",
+      "order": "Katwijk single origin or flat white",
+      "addr": "Alberga Straat 21",
+      "x": 1.523,
+      "y": 3.454,
+      "lat": 5.8315,
+      "lon": -55.18187,
+      "prec": "street",
+      "hours": "Varies; confirm before visiting",
+      "reach": "Walkable from downtown hotels and the UNESCO wooden-architecture district",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Dutch%20Radjahs%20Coffee%2C%20Alberga%20Straat%2021%2C%20Suriname",
+      "src": "https://destinito.com/guide/suriname/dutch-radjahs-coffee"
+    },
+    {
+      "id": "venue:sr-peperpot_coffee_house-commewijne",
+      "n": "Peperpot Coffee House",
+      "city": "Commewijne",
+      "kind": "Heritage plantation cafe",
+      "t": "farm",
+      "why": "Cafe inside a former coffee and cacao estate near Peperpot Nature Park.",
+      "order": "Coffee, cacao drink or cake",
+      "addr": "Peperpot Nature Park entrance",
+      "x": 1.986,
+      "y": 3.47,
+      "lat": 5.84012,
+      "lon": -54.92444,
+      "prec": "city",
+      "hours": "Tied to park hours; from around 08:00",
+      "reach": "Twenty minutes by taxi from central Paramaribo",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Peperpot%20Coffee%20House%2C%20Peperpot%20Nature%20Park%20entrance%2C%20Suriname",
+      "src": "https://quartzmountain.org/place/suriname/commewijne/peperpot-coffee-house"
+    }
+  ],
+  "towns": [
+    ["Paramaribo", 1.55, 3.517, 223757],
+    ["Mariënburg", 1.772, 3.537, 4427],
+    ["Commewijne", 1.7, 3.548, 0],
+    ["Para", 1.892, 2.725, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1105.0],
+      ["2015", 970.0],
+      ["2016", 926.0],
+      ["2017", 582.0],
+      ["2018", 812.0],
+      ["2019", 583.0],
+      ["2020", 660.0],
+      ["2021", 1070.0],
+      ["2022", 1150.0],
+      ["2023", 946.0]
+    ],
+    "per_capita_consumption": [["2019", 0.91], ["2020", 1.09], ["2021", 1.75], ["2022", 1.86]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Coffee as hospitality",
+      "d": "Serving coffee to guests is a long-standing hospitality tradition and a mark of welcome.",
+      "src": "https://www.dbsuriname.com/2025/05/23/de-surinaamse-koffiecultuur-groeit/"
+    },
+    {
+      "n": "Milky preference",
+      "d": "Urban Surinamers still prefer milder, milky coffees — more latte than cappuccino.",
+      "src": "https://www.dbsuriname.com/2025/05/23/de-surinaamse-koffiecultuur-groeit/"
+    },
+    {
+      "n": "No 'bakkie koffie doen'",
+      "d": "Unlike the Dutch 'bakkie koffie doen', coffee is rarely a spontaneous social invite; it is drunk at home or work in the morning.",
+      "src": "https://www.gfcnieuws.com/nederlandse-gewoonte-van-bakkie-koffie-doen-minder-populair-in-suriname/"
+    },
+    {
+      "n": "Tropical drinking habit",
+      "d": "In the heat, people favour cold drinks; coffee sits with a meal or snacks rather than as a standalone break.",
+      "src": "https://www.gfcnieuws.com/nederlandse-gewoonte-van-bakkie-koffie-doen-minder-populair-in-suriname/"
+    },
+    {
+      "n": "Very sweet by default",
+      "d": "Most households take coffee very sweet — two to four spoons of sugar per cup is normal at breakfast or visits.",
+      "src": "https://www.gfcnieuws.com/de-suikergewoonte-in-suriname-tijd-om-koffie-en-thee-eindelijk-puur-te-drinken/"
+    }
+  ],
+  "words": [
+    {
+      "n": "koffie sok",
+      "d": "Fabric filter bag used to brew coffee slowly.",
+      "use": "Describing traditional home brewing.",
+      "src": "https://surinamedude.com/surinames-coffee-culture-a-blend-of-traditions/"
+    },
+    {
+      "n": "kofi",
+      "d": "Coffee (Sranan Tongo).",
+      "use": "Everyday word for coffee in Sranan.",
+      "src": "https://suriname-languages.sil.org/assets/pdf/STEng.pdf"
+    },
+    {
+      "n": "merki",
+      "d": "Milk.",
+      "use": "Asking for milk with coffee.",
+      "src": "https://swititaki.app/eten-in-het-surinaams"
+    },
+    {
+      "n": "oploskoffie",
+      "d": "Instant / soluble coffee, the most common at home.",
+      "use": "Referring to the default home coffee.",
+      "src": "https://kunst-en-cultuur.infonu.nl/taal/112158-surinaams-nederlandse-woordenlijst.html"
+    },
+    {
+      "n": "sukru",
+      "d": "Sugar.",
+      "use": "Asking for sugar with coffee.",
+      "src": "https://swititaki.app/eten-in-het-surinaams"
+    },
+    {
+      "n": "trekkoffie",
+      "d": "Filter coffee brewed from ground beans, distinct from instant.",
+      "use": "Ordering brewed (not instant) coffee.",
+      "src": "https://kunst-en-cultuur.infonu.nl/taal/112158-surinaams-nederlandse-woordenlijst.html"
+    },
+    {
+      "n": "zetten",
+      "d": "To make/prepare (used for coffee, 'koffie zetten').",
+      "use": "Asking someone to make coffee.",
+      "src": "https://kunst-en-cultuur.infonu.nl/taal/112158-surinaams-nederlandse-woordenlijst.html"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Katwijk plantation coffee tasting",
+      "d": "Guided visit and fresh coffee tasting at the last working coffee plantation, tours at 10:00, 12:00, 14:00.",
+      "when": "Year-round",
+      "city": "Commewijne (Katwijk)",
+      "x": 1.7,
+      "y": 3.548,
+      "src": "https://www.suforyou.nl/trips-tours/commewijne-plantage-roadtrip"
+    },
+    {
+      "n": "Suriname Tourism & Food Festival",
+      "d": "Food and tourism festival with Taste Plaza; coffee among local flavours. 27–29 Nov 2026, Torarica Resort.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Paramaribo",
+      "x": 1.55,
+      "y": 3.517,
+      "src": "https://surinaamsegids.com/events/suriname-tourism-food-festival"
+    },
+    {
+      "n": "Sweetie Coffee workshop",
+      "d": "Recurring free coffee workshop by micro-roaster Radjen Battja at Sweetie Coffee Cabana, Waka Pasi.",
+      "when": "Monthly",
+      "city": "Paramaribo",
+      "x": 1.55,
+      "y": 3.517,
+      "src": "https://www.dbsuriname.com/2025/05/23/de-surinaamse-koffiecultuur-groeit/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Canned coffee drink, shop",
+      "p": "over SRD 100 (≈€2.20)",
+      "y": 2026,
+      "city": "Paramaribo",
+      "src": "https://www.gfcnieuws.com/koffiedranken-winnen-snel-terrein-in-paramaribo-ondanks-hoge-prijzen/"
+    },
+    {
+      "n": "Espresso at Coffee Mama",
+      "p": "≈USD 2.50",
+      "y": 2026,
+      "city": "Paramaribo",
+      "src": "https://destinito.com/guide/suriname/coffee-mama"
+    },
+    {
+      "n": "Plantage Katwijk guided tour",
+      "p": "SRD 50 adult",
+      "y": 2026,
+      "city": "Marienburg (Katwijk)",
+      "src": "https://www.petitfute.co.uk/v70388-marienburg/c1173-visites-points-d-interet/c976-archeologie-artisanat-science-et-technique/c979-histoire-locale-culture/1426579-plantage-katwijk.html"
+    },
+    {
+      "n": "Specialty coffee, café cup",
+      "p": "SRD 200–320 (≈€4.40–6.70)",
+      "y": 2026,
+      "city": "Paramaribo",
+      "src": "https://www.gfcnieuws.com/koffiedranken-winnen-snel-terrein-in-paramaribo-ondanks-hoge-prijzen/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "C&Y Coffee + Roasters",
+      "city": "Paramaribo",
+      "d": "Large café-roastery on Gompertstraat 38; espresso and pour-over, specialty beans.",
+      "src": "https://worldcoffeemap.com/reviews/paramaribo/c-and-y-coffee-roasters"
+    },
+    {
+      "n": "Coffee Mama",
+      "city": "Paramaribo",
+      "d": "Reviving Surinamese coffee; buy locally roasted house blend (chocolate/nutty notes).",
+      "src": "https://destinito.com/guide/suriname/coffee-mama"
+    },
+    {
+      "n": "Dutch Radjahs Coffee",
+      "city": "Paramaribo",
+      "d": "Micro-roastery roasting Katwijk single origin; buy date-stamped bags.",
+      "src": "https://destinito.com/guide/suriname/dutch-radjahs-coffee"
+    },
+    {
+      "n": "KW Koffie (Plantage Katwijk)",
+      "city": "Commewijne (Katwijk)",
+      "d": "Suriname's last working plantation; buy artisanal KW Arabica/Robusta, sold in Paramaribo.",
+      "web": "https://www.facebook.com/Plantage.Katwijk.Suriname",
+      "src": "https://historicalvagabond.com/2025/09/07/katwijk-the-last-coffee-plantation-of-suriname/"
+    },
+    {
+      "n": "Sweetie Coffee",
+      "city": "Paramaribo",
+      "d": "Family micro-roaster by the Palmentuin; house-roasted Arabica/Robusta blends — buy fresh beans.",
+      "web": "https://www.sweetiecoffee.nl/",
+      "src": "https://worldcoffeemap.com/reviews/paramaribo/sweetie-coffee-suriname"
+    },
+    {
+      "n": "The Coffee Hobbyist",
+      "city": "Paramaribo",
+      "d": "Single-origin beans, manual brewing; buy filter coffee.",
+      "src": "https://exploresuriname.com/listing/the-coffee-hobbyist/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced via Amsterdam",
+      "y": "1712",
+      "s": 1712,
+      "d": "Coffee plants raised in Amsterdam's Hortus Medicus were brought to Suriname, beginning cultivation.",
+      "src": "https://stadsherstel.nl/nieuws/koffiebranderij-terug-in-surinaams-pand-van-stadsherstel/"
+    },
+    {
+      "n": "First harvest shipped",
+      "y": "1718",
+      "s": 1718,
+      "d": "First Suriname-grown coffee shipped to Amsterdam on the vessel 'De Vrijheid'.",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    },
+    {
+      "n": "Coffee arrives in Suriname",
+      "y": "1724",
+      "s": 1724,
+      "d": "Coffee introduced from Amsterdam greenhouses; first plantings in the 1710s–1720s.",
+      "src": "https://www.canonvannederland.nl/nl/suriname/suriname/koffie"
+    },
+    {
+      "n": "First plantings by Neal",
+      "y": "1724",
+      "s": 1724,
+      "d": "Englishman Neal reportedly planted the first coffee seedlings in Suriname.",
+      "src": "https://www.canonvannederland.nl/nl/suriname/suriname/koffie"
+    },
+    {
+      "n": "Plantations reach ~140",
+      "y": "1745",
+      "s": 1745,
+      "d": "Around 140 coffee plantations operating by this year.",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    },
+    {
+      "n": "Coffee overtakes sugar",
+      "y": "1770",
+      "s": 1770,
+      "d": "About 295 plantations; coffee overtakes sugar in export value.",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    },
+    {
+      "n": "Peak coffee export",
+      "y": "1775",
+      "s": 1775,
+      "d": "Peak export year to the Netherlands (~13.3 million pounds).",
+      "src": "https://www.canonvannederland.nl/nl/suriname/suriname/koffie"
+    },
+    {
+      "n": "Peak coffee exports",
+      "y": "1775",
+      "s": 1775,
+      "d": "Peak export year to the Netherlands; production peaked around 1775-1777 with ~295 plantations.",
+      "src": "https://www.canonvannederland.nl/nl/suriname/suriname/koffie"
+    },
+    {
+      "n": "Liberica introduced",
+      "y": "1881",
+      "s": 1881,
+      "d": "Liberica coffee planted, starting the second coffee period that ran to 1974.",
+      "src": "https://kingcoffee.nl/en/working-on-a-dream/"
+    },
+    {
+      "n": "Peperpot factory closed",
+      "y": "1998",
+      "s": 1998,
+      "d": "Peperpot's coffee factory ceased operation, ending that estate's ~280 years of coffee processing.",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    },
+    {
+      "n": "Peperpot production ends",
+      "y": "1998",
+      "s": 1998,
+      "d": "Plantation Peperpot's coffee factory stops operating, ending continuous production there.",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    },
+    {
+      "n": "Coffee Mama founded",
+      "y": "2020",
+      "s": 2020,
+      "d": "Daphne Breuker founds Coffee Mama to rebuild a Surinamese coffee chain.",
+      "src": "https://www.javawithoutborders.com/coffee-in-suriname/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:sr-e246c6dc"}
+}

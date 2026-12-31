@@ -1,0 +1,441 @@
+{
+  "iso": "NE",
+  "story": {
+    "headline": ["Niamey’s espresso machines share space with sachet coffee", [0, 1]],
+    "story": [
+      "Coffee in Niamey sits between the household pantry and a small espresso-equipment trade. A 2018 food-purchasing study across Niamey, Bamako and Ouagadougou lists coffee among goods some households buy in bulk; it also describes portion-sized soluble coffee as a product that helps stretch tight budgets. In Koira Kano, Fodé Madé Mahamadou opened Planète des Cafés Niger in 2017 after first encountering coffee on a 2004 trip to Italy. The business sells espresso machines alongside capsules, whole beans, ground and soluble coffee. In February 2026, organizers announced that Niamey was due to host the first NICATFEST in April, bringing together farmers, roasters and brewers. These records show a commercial evolution, not a documented older Nigerien coffee origin.",
+      [0, 1]
+    ],
+    "beans": [
+      "In 2023 Niger imported 6,172 kg of unroasted, non-decaffeinated coffee; China and France together accounted for most of the reported volume. The trade record identifies suppliers, not a typical roast preference or cup flavor.",
+      [2]
+    ],
+    "fact_2": [
+      "Planète des Cafés Niger began in Koira Kano in 2017; its founder said a 2004 trip to Italy first introduced him to coffee and ice cream.",
+      [1]
+    ],
+    "fact_3": [
+      "In 2024 Niger imported 3.7 billion CFA francs’ worth of coffee and tea from UEMOA partners, 6.8% of the value of imports from that bloc.",
+      [3]
+    ]
+  },
+  "nation": {
+    "creature": ["Dama gazelle (Nanger dama)", [4, 5]],
+    "creature_look": [
+      "Large, slender antelope, about 88–108 cm at shoulder; long neck and legs, short tail; Niger animals have a russet neck, mostly pale body, white head, underside and rump, and short backward-curving ringed horns.",
+      [6, 7]
+    ],
+    "tree": [
+      "Gao (Faidherbia albida): tall, spreading silhouette; grey-brown fissured trunk; broad rounded crown, grey-green dry-season leaves, bare in rains.",
+      [8, 9]
+    ],
+    "landmark": ["Great Mosque of Niamey, central Niamey.", [10]],
+    "landmark_look": [
+      "A pale adobe building with a lattice of arches, a single tall minaret and green dome, set prominently against the low, sprawling city.",
+      [11, 12]
+    ],
+    "pattern": ["Téra-Téra: narrow white bands with black and red geometric motifs, woven in cotton.", [13, 14]],
+    "emblem": [
+      "Adopted in 1959, the flag has equal horizontal orange, white and green bands and an orange sun disk: orange evokes the Sahara, white purity and hope, and green the fertile southern valleys. Introduced in 1962, the arms show a gold sun, Tuareg spear and crossed swords, millet ears and a zebu head on a green shield backed by four flags, signifying sovereignty, bravery, agriculture and livestock.",
+      [15, 16]
+    ],
+    "care": [
+      "Avoid flag/arms as generic pattern filler and mosque/prayer imagery as casual decoration: these are state emblems and an active worship place; respect prayer times and modest dress.",
+      [17, 10]
+    ],
+    "un": ["creature"]
+  },
+  "look": {
+    "landscape_look": [
+      "Niamey sits on a sandy plateau beside the Niger River; red laterite and bare earth, walled compounds with flat or corrugated roofs, scattered neem and mango shade, and greener strips near the river.",
+      [18, 19]
+    ],
+    "craft_look": [
+      "Zarma pottery: white-and-black geometric marks on red clay; local woven cloth also uses monochrome blue or brown geometric motifs.",
+      [20]
+    ]
+  },
+  "pages": {
+    "p_1900_colonial_introduction_3195": {
+      "moves": {
+        "how": ["An editor slides the false coffee caption away", "the scene card holds still"],
+        "light": "dry-season daylight; fair sky",
+        "sound": "paper slide; quiet river sound"
+      },
+      "exact": [{"never": "Groundnuts and cotton, not a Niger coffee-plantation scene", "at": [13.514, 2.11]}, [21, 22]],
+      "i": 0
+    },
+    "p_1942_wartime_halt_acfb": {
+      "moves": {
+        "how": ["An editor removes the coffee-halt caption", "a 1940 food-shortage card moves in", "hold the queue-free frame"],
+        "light": "dry-season daylight; clear sky",
+        "sound": "paper scrape; quiet river sound"
+      },
+      "exact": [{"never": "Depict food shortage, not a coffee-plantation halt or ration scene", "at": [13.514, 2.11]}, [21, 22]],
+      "i": 1
+    },
+    "p_1960_rehabilitation_programme_880e": {
+      "place": [
+        "Ministry of Rural Economy, Niamey: a modest 7-metre-wide, single-storey rendered-concrete office, shallow flat roof, shaded central door, two barred windows, pale ochre walls; a neem tree to the left, sandy yard to the right, hard-packed earth.",
+        "C",
+        [23, 13]
+      ],
+      "people": [
+        "Three figures: one extension worker hands improved millet seed to two farmers. The agent wears a pale cotton shirt, dark trousers and leather sandals; the man farmer a loose light boubou, trousers, cap and sandals; the woman a long patterned cotton dress, headscarf and sandals, holding a basket.",
+        "B",
+        [24, 23]
+      ],
+      "things": [
+        "Improved millet seed: small pale grains in a tied, knee-high burlap sack; a shallow woven basket holds grain for sowing, beside a ruled paper ledger. Show no coffee seedlings: Niger's documented 1960s crops here are millet, sorghum, groundnuts and cotton.",
+        "B",
+        [23]
+      ],
+      "moves": {
+        "how": [
+          "Agent raises the seed sack from ground to farmer's hands",
+          "farmer pours a handful into the woman's basket",
+          "woman turns toward the field at a measured walk"
+        ],
+        "light": "first rains, early morning, warm cloud-filtered light",
+        "sound": "sack rustle, seed patter, sandals on earth, quiet greetings"
+      },
+      "exact": [
+        {
+          "never": "Coffee seedlings are wrong here; show millet seed",
+          "fix": "1960–1973: state agricultural development, not coffee rehabilitation",
+          "at": [13.51, 2.122]
+        },
+        [24, 23]
+      ],
+      "i": 2
+    },
+    "p_2017_planete_des_cafes_founded_7e32": {
+      "place": [
+        "Planète des Cafés Niger, Koira Kano, Niamey: a narrow, single-storey showroom, about 5 metres wide, pale rendered walls, low corrugated-metal roof, glazed metal-framed door and display window; neighboring shops on both sides, concrete apron. Inside: tile floor, counter, shelves, two chairs and ceiling lights.",
+        "C",
+        [1, 25]
+      ],
+      "people": [
+        "Seven figures: Fodé Madé Mahamadou, five young team members and one browsing customer; he demonstrates an espresso machine while staff arrange coffee. Men wear cotton shirts, trousers and closed shoes; a woman wears a long patterned cotton dress, headscarf and sandals; short hair or covered hair.",
+        "B",
+        [1, 26]
+      ],
+      "things": [
+        "Planète des Cafés Niger: a waist-high chrome espresso machine, rectangular, with group heads, black knobs, steam wand and drip tray; hand-sized white ceramic cups and saucers on a metal tray; capsules, ground coffee, beans, soluble coffee and chocolate displayed on shelves.",
+        "C",
+        [1]
+      ],
+      "moves": {
+        "how": [
+          "Staff seats the portafilter in the machine and turns its control",
+          "customer lifts a small cup and sets it back",
+          "another staffer slides a coffee packet across the counter"
+        ],
+        "light": "dry-season late morning, bright shade",
+        "sound": "grinder whirr, steam hiss, cup clink, low conversation"
+      },
+      "exact": [
+        {
+          "never": "Do not depict a documented seated café: this was chiefly a coffee-machine and coffee retailer",
+          "fix": "Founded 2017, Koira Kano, Niamey",
+          "at": [13.537, 2.07]
+        },
+        [1, 27]
+      ],
+      "i": 3
+    },
+    "p_2024_import_structure_1536": {
+      "place": [
+        "Bureau Niamey Route, Niamey: broad customs yard, single-storey pale masonry office, shallow metal roof, small high windows and a wide truck gate; inspection space and parked lorries inside, hard dusty ground outside.",
+        "B",
+        [28, 29]
+      ],
+      "people": [
+        "Fifty customs staff serve the post in shifts; inspectors check T1 papers while drivers wait and porters unload. Men wear loose cotton tunics and trousers, light skullcaps and leather sandals; the clerk holds a docket, the porter a carton.",
+        "B",
+        [28, 30]
+      ],
+      "things": [
+        "Coffee cargo: a small green-bean lot in coarse jute sacks, with the much larger soluble-coffee trade in sealed retail cartons; a road tractor and box trailer stand for checks, with T1 papers and a handcart beside the load.",
+        "B",
+        [28, 31]
+      ],
+      "moves": {
+        "how": [
+          "Clerk takes the manifest from driver to desk",
+          "porter carries a carton from trailer to stack",
+          "lorry rolls slowly into the inspection bay"
+        ],
+        "light": "dry-season morning, clear dusty sun",
+        "sound": "diesel idle, paper rustle, footsteps, cart wheels"
+      },
+      "exact": [{"never": "No ship at Niamey; road freight", "at": [13.473, 2.18]}, [32, 29]],
+      "i": 4
+    },
+    "p_2026_nicatfest_announced_216d": {
+      "place": [
+        "Palais du 29 Juillet, Niamey: broad single-storey sports-hall frontage, pale walls, high metal roof, wide entry doors and high vents; a large hall with temporary exhibition stalls, opening onto a hard forecourt.",
+        "B",
+        [33, 34]
+      ],
+      "people": [
+        "An open public crowd; 91 people signaled attendance on the listing. Farmers, roasters, brewers, hosts and cultural performers meet visitors. Women wear bright cotton robes, headscarves and sandals; men embroidered boubous, caps and sandals; vendors hold tasting cups.",
+        "B",
+        [35, 34]
+      ],
+      "things": [
+        "Tasting table: low wooden trestles under printed cloth, cups and a kettle; boil water, brew coffee in a pot and pour small tasting cups beside traditional tea, tisanes and milk. A hand drum marks cultural performances.",
+        "B",
+        [34]
+      ],
+      "moves": {
+        "how": [
+          "Host lifts a cup from table to visitor",
+          "performer beats a steady drum while visitors move between stalls",
+          "server pours from pot into cups"
+        ],
+        "light": "early October morning, warm bright daylight",
+        "sound": "conversation, drumbeat, kettle hiss, cups clink"
+      },
+      "exact": [{"words": "NICATFEST 2026", "fix": "Final listing: Oct 2–4, not Apr 9–11", "at": [13.525, 2.109]}, [33, 35]],
+      "i": 5
+    }
+  },
+  "ages": {
+    "1850": {
+      "house": [
+        "Banco: a compact square earthen house, brown mud walls, a low flat roof, one doorway and few small windows.",
+        "B",
+        [13, 36]
+      ],
+      "woman": [
+        "Zani: a cotton wrapper worn as a long skirt with a loose blouse; a light headscarf covers braided hair, with simple leather sandals and little jewellery.",
+        "B",
+        [37, 38]
+      ],
+      "man": [
+        "Boubou: a loose, long cotton tunic over roomy trousers, in plain light cloth; a small cap or headwrap, short hair, a close beard and simple leather sandals.",
+        "B",
+        [38, 37]
+      ]
+    },
+    "1920": {
+      "house": [
+        "Gida: one-storey Hausa courtyard compound, thick sun-dried earth walls, high enclosing wall, single gate and few small street openings; flat or shallow domed earthen roof, ochre-brown.",
+        "B",
+        [39, 40]
+      ],
+      "woman": [
+        "Pagne: Hausa cotton wrapper wound to the ankles, with a loose cotton blouse and headscarf; hair gathered beneath it, leather sandals, small simple earrings; plain or lightly patterned woven cloth.",
+        "B",
+        [41, 38]
+      ],
+      "man": [
+        "Riga: long loose cotton gown over a short Hausa shirt and loose trousers; round hula cap, plain light cloth, leather sandals, close-cropped hair and a short beard.",
+        "B",
+        [42, 38]
+      ],
+      "land": ["Donkey: pack donkey with rope halter and balanced woven panniers;", "B", [21, 43]],
+      "boat": ["Niger River: a simple pirogue, used seasonally", "B", [21, 43]]
+    },
+    "1960": {
+      "house": [
+        "Case: a small, single-storey round house of ochre banco, with a conical thatch roof, one low doorway and few or no windows.",
+        "B",
+        [44, 45]
+      ],
+      "woman": [
+        "Boubou: loose ankle-length robe over a wrapped pagne, in printed cotton; a large scarf covers tied-back hair, with plain sandals and small metal earrings.",
+        "B",
+        [41, 46]
+      ],
+      "man": [
+        "Boubou: a loose long robe over full trousers, with a wrapped headcloth and leather sandals; short hair and a close beard.",
+        "B",
+        [41, 46]
+      ],
+      "land": [
+        "Camion: a 5–25-ton freight lorry with a forward cab, open bed and rubber tyres, hauling sacks on dusty roads",
+        "B",
+        [47, 48]
+      ],
+      "boat": ["Small boats on the Niger seasonally", "B", [47, 48]]
+    },
+    "2000": {
+      "house": [
+        "Maison de cour: a one-storey family dwelling inside a perimeter wall, with rooms opening inward to a courtyard, small shaded openings, pale plastered block walls and a flat roof.",
+        "B",
+        [49, 50]
+      ],
+      "woman": [
+        "Robe: loose, ankle-length patterned cotton over a pagne, with a matching headscarf covering the hair; flat sandals and small earrings complete the practical, modest outfit.",
+        "B",
+        [30, 38]
+      ],
+      "man": [
+        "Chemise: a light button-front shirt with long trousers; short hair, a simple foula cap or headwrap, a closely trimmed beard, and leather sandals make an ordinary working outfit.",
+        "B",
+        [26, 51]
+      ],
+      "land": [
+        "Camion porteur: three-axle road freight truck with a cab, black tyres and a tarpaulin-covered load",
+        "B",
+        [52, 53]
+      ],
+      "boat": ["Pirogue: long, narrow wooden motor canoe carrying goods on the Niger River", "B", [52, 53]]
+    }
+  },
+  "drinks": {
+    "recipe:ne-cbb4d2ba": {"o": {"v": "small", "L": [["#2a1209", 56, "Coffee"]]}},
+    "new-1": {"o": {"v": "cup", "s": 0.85, "L": [["#b58252", 56, "Coffee with milk"]], "t": ["milk", "#fbf1de", 1]}},
+    "new-2": {"o": {"v": "cup", "L": [["#2a1209", 56, "Coffee"]], "s": 0.85}},
+    "new-3": {"o": {"v": "cup", "L": [["#b58252", 56, "Coffee with milk"]], "t": ["cream", "#fffaf0"], "s": 0.85}}
+  },
+  "tools": {
+    "Mortar and pestle": [
+      "A wooden mortar with a long, thick wooden pestle; the set is heavy and smooth, and comes in varied sizes, including small household sizes.",
+      [54, 55]
+    ]
+  },
+  "customs": {
+    "Fixed-stall espresso": [
+      "At Lami Café on Plateau, a customer can order a single or double espresso; the café’s menu lists both, but does not show the server’s gesture or cup.",
+      [56]
+    ]
+  },
+  "fests": {
+    "NICATFEST": [
+      "At Palais du 29 Juillet, NICATFEST was listed to open at 9 a.m.; announced programming includes coffee-and-tea exhibitions, tastings, workshops, B2B meetings and cultural performances.",
+      [33, 35]
+    ]
+  },
+  "from": [[], ["CN", "FR"]],
+  "new": {
+    "recipes": [
+      {
+        "n": "Cappuccino",
+        "ing": "25 ml espresso, 85 ml fresh milk",
+        "how": "Brew the espresso; steam and foam the milk to about 65°C until its volume doubles, then pour it over the espresso.",
+        "s": [56, 57],
+        "id": "new-1"
+      },
+      {
+        "n": "Americano",
+        "ing": "1 double espresso (about 2 fl oz), 8 fl oz hot water",
+        "how": "Pull the double espresso and add the hot water.",
+        "s": [56, 58],
+        "id": "new-2"
+      },
+      {
+        "n": "Mocha",
+        "ing": "1 double espresso, 6–8 fl oz milk, 2–4 tbsp chocolate sauce or cocoa powder; whipped cream and cocoa to finish",
+        "how": "Steam the milk; stir chocolate into the espresso, add the steamed milk, then top with whipped cream and cocoa.",
+        "s": [56, 58],
+        "id": "new-3"
+      }
+    ],
+    "words": [
+      {
+        "n": "Espresso simple",
+        "d": "A single espresso",
+        "use": "Say it when ordering one espresso shot rather than a double at Lami Café.",
+        "s": [56]
+      },
+      {
+        "n": "Cappuccino",
+        "d": "Espresso with steamed milk and foam",
+        "use": "Say it when ordering that drink at Lami Café.",
+        "s": [56, 57]
+      },
+      {
+        "n": "Américano",
+        "d": "Espresso lengthened with hot water",
+        "use": "Say it when ordering an Americano at Lami Café.",
+        "s": [56, 58]
+      }
+    ],
+    "tools": [
+      {
+        "n": "French press",
+        "use": "A plunger pot for brewing coffee. Steep ground coffee in hot water in its carafe, lower the plunger to separate the grounds, then serve.",
+        "s": [56],
+        "m": "press"
+      },
+      {
+        "n": "Machine à café expresso",
+        "use": "An espresso machine sold by a Nigerien coffee business. It forces hot water under pressure through finely ground coffee to make espresso, the base for the espresso drinks served at a Niamey café.",
+        "s": [1, 56],
+        "m": "espresso"
+      }
+    ]
+  },
+  "acts": {
+    "Fixed-stall espresso": ["street"],
+    "Right-hand pour": ["right"],
+    "Street-coffee cooling": ["pull"],
+    "Three small cups": ["rounds", {"names": ["Sahara", "Mosque", "Amitié"]}]
+  },
+  "fk": {"NICATFEST": ["fair"]},
+  "say": {"hi": "Bonjour", "thanks": "Merci", "order": "Un café, s’il vous plaît", "bill": "L’addition, s’il vous plaît"},
+  "src": [
+    "https://gret.org/wp-content/uploads/2022/08/CAP-06-MERIEM-Sahel_WEB.pdf",
+    "https://www.lesahel.org/m-fode-made-mahamadou-promoteur-de-planete-des-cafes-niger-une-jeune-entreprise-pour-satisfaire-les-amateurs-du-cafe",
+    "https://wits.worldbank.org/trade/comtrade/en/country/NER/year/2023/tradeflow/Imports/partner/ALL/product/090111",
+    "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/bulletin/Bulletin_des_Statistiques_annuelles_definitives_2024_VF.pdf",
+    "https://theanimalmap.com/en/countries/niger",
+    "http://fr.mongabay.com/2026/05/niger-sauver-la-gazelle-dama-un-combat-entre-menaces-et-efforts-de-conservation",
+    "https://saharaconservation.org/wp-content/uploads/2025/02/Feuille_route_dama_rnnat_VF_Web.pdf",
+    "https://obapao.org/sites/default/files/2019-04/Atlas%20de%20la%20R%C3%A9serve%20Naturelle%20Nationale%20de%20Termit%20et%20Tin-Toumma.pdf",
+    "http://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=1",
+    "https://www.communitiesregreenthesahel.org/en/story-faidherbia-albida",
+    "https://travelercenter.com/niger/niamey",
+    "https://www.alluringworld.com/grand-mosque-of-niamey",
+    "https://wanderpast.com/niger-6-places-to-see",
+    "https://snl.no/Kunst_og_arkitektur_i_Niger",
+    "https://www.lesahel.org/artisanat-nos-textiles-locaux-pour-la-confection-des-sacs-et-des-chaussures",
+    "https://presidence.ne/pages/symboles-republique",
+    "https://embassyofniger-usa.org/le-niger-2",
+    "https://www.wipo.int/wipolex/en/legislation/details/11401",
+    "https://geographyworlds.com/blog/niamey-capital-city",
+    "https://www.mdpi.com/2413-8851/3/2/63",
+    "https://core.ac.uk/download/pdf/52828701.pdf",
+    "https://dn720003.ca.archive.org/0/items/fuglestad-niger/fuglestad-niger_text.pdf",
+    "https://www.geonames.org/2440485/niamey.html",
+    "https://documents1.worldbank.org/curated/en/115541468324581501/pdf/multi0page.pdf",
+    "https://pnin.ins.ne/wp-content/uploads/2025/06/123-Les-politiques-agricoles-au-Niger-1960-2015-55-ans-a-la-recherche-de-la-securite-alimentaire-et-de-la-reduction-de-la-pauvrete.pdf",
+    "https://www.iied.org/sites/default/files/pdfs/2023-09/f21836g.pdf",
+    "https://www.vagabondjourney.com/clothing-in-niger",
+    "https://www.google.com/maps/place?q=place_id:ChIJC1-kXg6f2hERtVN1aDGg0xc",
+    "https://unctad.org/system/files/official-document/aldc2024d5_fr.pdf",
+    "https://www.google.com/maps/place?q=place_id:ChIJXWK19CcL0BER3TsRAkOKuvU",
+    "https://www.lesahel.org/mode-vestimentaire-a-niamey-des-robes-tendances-confectionnees-a-base-de-tissus-bon-marche-prisees-par-les-niameennes",
+    "https://oec.world/en/profile/bilateral-product/coffee-extracts-and-coffee-based-preparations/reporter/ner",
+    "https://commerce.gouv.tg/wp-content/uploads/2024/09/Protocole-daccord-de-cooperation-sur-le-commerce-le-transport-et-le-transit-entre-le-Niger-et-le-Togo.pdf",
+    "https://tickax-ne.com/evenement/nicatfest-2026",
+    "https://anp.ne/aes-lancement-le-lundi-a-niamey-de-la-grande-foire-economique-et-institutionnelle-des-epouses-des-fds-de-laes-2026",
+    "https://www.lesahel.org/organisation-de-la-premiere-edition-du-nicatfest-la-date-du-9-avril-retenue-pour-la-tenue-de-levenement",
+    "https://unitedcultures.org/center/niger/architecture?uc_lang=et",
+    "https://www.outfiten.com/niger-traditional-clothing",
+    "https://fashiongtonpost.com/niger-traditional-clothing",
+    "https://www.mariamissoufou.com/news-1/7b9dzw3hmraclywgaba93rjmzw5k5d",
+    "https://www.si.edu/object/archives/components/sova-eepa-1973-001-ref37019",
+    "https://ecommons.cornell.edu/server/api/core/bitstreams/f6583295-8fa4-4fad-8707-11f4385fe811/content",
+    "https://api.repository.cam.ac.uk/server/api/core/bitstreams/b5b74b4e-0df4-447d-86b5-a7cc408ef6be/content",
+    "https://en.wikipedia.org/wiki/Transport_in_Niger",
+    "https://www.memoireonline.com/10/12/6283/Mobilites-residentielles-et-habitat-spontane--Niamey.html",
+    "https://images.cnrs.fr/video/852",
+    "https://www.lesahel.org/le-tawakass-un-style-alliant-elegance-et-savoir-faire-artisanal",
+    "https://documents1.worldbank.org/curated/en/606121468097467910/pdf/multi0page.pdf",
+    "https://www.dirzon.com/Zon/DownloadFile?converted=False&target=telegram%3AThe%20Alhazai%20of%20Maradi.pdf",
+    "https://inhabitat.com/a-project-in-niger-hopes-to-create-affordable-urban-housing",
+    "https://africancitiesjournal.org/index.php/africancitiesjournal/article/download/106/36/545",
+    "https://www.lesahel.org/culture-lavage-et-entretien-du-bonnet-traditionnel-un-savoir-faire-bien-preserve",
+    "https://www.f2in.ne/wp-content/uploads/fiches-sectorielles/F2IN-2026-fiche-S07-transport-logistique.pdf",
+    "https://aictem.org/files/publications/trade/NER_report.pdf",
+    "https://www.lesahel.org/ustensiles-traditionnels-de-cuisine-et-pratiques-culinaires-nigeriennes-une-richesse-culturelle-a-preserver-pour-les-generations-futures",
+    "http://amoveablekitchen.blogspot.com/2011/03/igname-pile-pounded-igname.html",
+    "https://www.lami-cafe.com/menu",
+    "https://illy.com.au/blogs/recipes/cappuccino",
+    "https://home.lamarzoccousa.com/the-beginners-guide-to-espresso-drinks-2"
+  ]
+}

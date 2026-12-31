@@ -1,0 +1,519 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "skirt",
+        "d": "#f6f0e1",
+        "q": "print",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#433f49",
+        "m": 1,
+        "r": "braids",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Enagua",
+          "A plain white or flowered skirt tied at the waist; the torso bare or partly covered by a neck handkerchief. Long dark hair in two braids, no headwear, bare feet or simple sandals, and a rosary with a small cross.",
+          "B",
+          [61, 62]
+        ],
+        "h": [
+          "Casa de paja",
+          "A low, single-storey dwelling with earth-and-cane walls, a palm-thatch roof, a plain timber door and small window openings; unpainted earth-brown walls and a straw-gold roof.",
+          "B",
+          [59, 60]
+        ],
+        "l": [
+          "Carreta de bueyes",
+          "Rough brown timber freight cart, solid-section hardwood wheels, two pairs of compact oxen fastened by a forehead bar and horns, carrying coffee sacks.",
+          "B",
+          [63, 11]
+        ],
+        "b": ["", "Velero Chambon, a small sailing vessel.", "B", [63, 11]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "skirt",
+        "d": "#f6f0e1",
+        "q": "print",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#2f2b30",
+        "m": 1,
+        "r": "braids",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Enagua",
+          "A plain white or flowered cotton skirt tied at the waist, with a loose huipil or neck-handkerchief; long black hair in two braids, sometimes flowers, bare feet or simple sandals, and a small cross rosary.",
+          "B",
+          [34, 61]
+        ],
+        "h": [
+          "Casa de adobe",
+          "A compact, one-storey rectangular home with thick earth walls, limewashed white or ochre, a red clay-tile roof, wooden door and shuttered windows, often arranged around a small patio.",
+          "B",
+          [64, 65]
+        ],
+        "l": [
+          "Carreta de bueyes",
+          "A rough wooden two-wheel cart with solid hardwood wheels, drawn by two yokes of oxen and carrying coffee sacks.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["", "Vapor lacustre, a small steamship carrying freight across Lake Nicaragua.", "B", [66, 67]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "polo", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "sash", "x": ["sign"], "z": "m", "sh": 1},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Blusa",
+          "Light short-sleeved cotton; jeans: straight-cut blue denim; uncovered head, neatly arranged dark hair, sturdy sneakers and small earrings.",
+          "B",
+          [71, 72]
+        ],
+        "m": [
+          "Camisa polo",
+          "Light short-sleeved cotton; jeans: straight-cut dark-blue denim; short dark hair, clean-shaven face, no hat, closed black shoes.",
+          "B",
+          [71, 72]
+        ],
+        "h": [
+          "Casa de bloque",
+          "Modest, one-storey rectangular house, cement-block walls, corrugated zinc roof, simple barred windows and plain pale-painted exterior.",
+          "B",
+          [69, 70]
+        ],
+        "s": [
+          "Mindset Coffee",
+          "First-floor plaza module, gold storefront sign and illuminated flower-of-life emblem beside the entrance.",
+          "A",
+          [68]
+        ],
+        "l": ["Camión de carga", "Heavy six-wheel road truck carrying boxed goods.", "B", [73, 74]],
+        "b": ["", "Buque carguero serving the Pacific and Caribbean ports.", "B", [73, 74]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "h": "pot", "r": "bearer"}, {"g": "lift", "h": "box"}],
+      "th": ["pot", "crate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["surf", "ship", "steps", "leaves"]
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "box", "w": 0, "r": "friend"}, {"g": "plant", "w": 0}],
+      "pw": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "L",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "curl",
+        "f": "bare"
+      },
+      "pm": {"g": "shirt", "c": "#ccd2b3", "l": "breeches", "d": "#7c5a44", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["packets", "mule", "basket", "seeds"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "dawn",
+      "snd": ["paper", "hoe", "birds"],
+      "nm": "La Ceiba finca, near Jinotepe, Nicaragua",
+      "at": [11.85, -86.2],
+      "say": {
+        "p": [
+          "La Ceiba finca, near Jinotepe, Nicaragua",
+          "A low one-storey farmhouse with earthen walls, timber framing and a steep straw roof; central plank door, small dark openings, brown walls and pale thatch; scattered trees left, cleared planting ground right, packed earth underfoot.",
+          "C",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Two men: the Costa Rican friend hands over the parchment coffee; Manuel Matus Torrez kneels to sow it. Both wear plain cotton shirts, knee-length cotton drawers, straw hats, short dark hair and sandals or bare feet.",
+          "B",
+          [32, 34]
+        ],
+        "x": [1, "La Ceiba near Jinotepe, not Jinotega; 1825 planting tradition, rival 1848 account.", [32, 33]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "lift", "h": "ledger", "r": "clerk"}, {"g": "pour"}],
+      "th": ["sack", "ledger", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["ship", "chairs", "water", "gulls"],
+      "nm": "Aduana de Mazatlán, Mazatlán",
+      "say": {
+        "p": [
+          "Aduana de Mazatlán, Mazatlán",
+          "Low, one-storey earth-brown customs house, with adobe-and-reed walls, palm-leaf roof, a wide dark doorway and small shutter openings; flat sandy shore, low huts to the left, anchored ships and rocky El Crestón behind right.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "The Chambon",
+          "Wooden sailing trader, high bow and stern, dark hull, mast, furled canvas and rope rigging, anchored under El Crestón; a coarse-fibre sack, torso-high, represents a 100-lb quintal; hand balance and small rowing launch beside it.",
+          "B",
+          [37, 35]
+        ]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "worker"}, {"g": "pour", "h": "box"}],
+      "th": ["seedling", "tins", "hoe", "mule", "basket"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "snd": ["hoe", "water", "river", "leaves"],
+      "nm": "La Ceiba, Jinotepe",
+      "at": [11.848, -86.199],
+      "say": {
+        "p": [
+          "La Ceiba, Jinotepe",
+          "Gentle Carazo plateau, dark volcanic soil and cleared nursery rows under plantain shade. Beside them, a low one-storey cane shelter, about five metres wide, has a palm-thatch roof, open front, earthen floor, no glass.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Knee-high, about 10–12 months old, in rows roughly 3×2 varas; green leaves and damp earth clinging to roots. Iron hoe, machete, pointed dibble, shallow palm-fibre basket, water jar; a saddled mule stands nearby.",
+          "B",
+          [2, 38]
+        ],
+        "x": [
+          0,
+          "Smithsonian dates mass cultivation to 1850; broad histories place large-scale growth in the 1850s.",
+          [2, 40]
+        ]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {
+          "g": "lift",
+          "h": "sack",
+          "w": 0,
+          "r": "porter",
+          "s": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "trouser",
+            "d": "#4b6fa0",
+            "h": "straw",
+            "e": "#dcbd7c",
+            "r": "crop",
+            "f": "bare",
+            "x": [["jacket", "#8a6a4a"]]
+          }
+        },
+        {
+          "g": "write",
+          "h": "pen",
+          "w": 0,
+          "r": "clerk",
+          "s": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "trouser",
+            "d": "#6f6558",
+            "h": "straw",
+            "e": "#dcbd7c",
+            "x": [["frock", "#f6f0e1"], ["sash", "#8a5a38"]]
+          }
+        }
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#4b6fa0",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare",
+        "x": [["jacket", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "th": ["sack", "ink", "ledger"],
+      "l_b": {"k": "barge", "w": 1},
+      "l_l": {"k": "train", "c": "#3a3634"},
+      "sky": "dawn",
+      "snd": ["sack", "ship", "chairs", "surf"],
+      "nm": "Puerto de Corinto, Corinto",
+      "at": [12.483, -87.174],
+      "say": {
+        "p": [
+          "Puerto de Corinto, Corinto",
+          "Low sandy island; a short, narrow, open-sided timber pier runs into the sheltered bay, with shore customs offices behind and shallow water beside the sand.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "Three men: two porters in worn cotton shirts and thin jackets, coarse brown or blue knee trousers, palm hats, cropped hair and bare feet heave sacks; a clerk in white coat and trousers, sash, Panama hat and leather shoes tallies the load.",
+          "C",
+          [43, 44]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Coarse woven jute, waist-high when full, tied tops without visible marks; low, open wooden lighters carry them from pier to steamship, with ropes at the rail.",
+          "C",
+          [41, 45]
+        ],
+        "x": [1, "1871: fourth in one account; principal in another.", [46, 40]]
+      }
+    },
+    "5": {
+      "in": "office",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "w": 0, "r": "clerk"}, {"g": "read", "h": "ledger", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["vest", "#2f2b30"]]},
+      "sex": "m",
+      "th": ["ledger", "ink", "lamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "wheels"],
+      "nm": "Government Statistical Office, Managua",
+      "sg": "Censo cafetalero",
+      "wd": "Censo cafetalero",
+      "at": [12.136, -86.251],
+      "say": {
+        "p": [
+          "Government Statistical Office, Managua",
+          "Modest one-storey frontage, adobe and wattle walls, clay-tile roof, pale limewash, wooden door and shuttered windows; packed-earth street, low houses to either side, central square nearby.",
+          "C",
+          [38, 47]
+        ],
+        "w": [
+          "",
+          "One male clerk sits bent over the register, short dark hair; white cotton shirt, dark trousers, plain vest, black leather shoes, no hat indoors; his right hand holds a dip pen, left steadies the page.",
+          "C",
+          [38, 44]
+        ],
+        "t": [
+          "Censo Cafetalero",
+          "Steel-nib pen, glass inkwell, wooden desk and an oil lamp beside the folio.",
+          "C",
+          [38, 48]
+        ],
+        "x": [0, "1909 census, published in 1910.", [38, 48]]
+      }
+    },
+    "6": {
+      "who": [{"g": "lift", "h": "scroll", "r": "grower"}, {"g": "drink", "h": "cup"}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "x": [["jacket", "#8a6a4a"]]},
+      "th": ["certificate", "crate", "scale", "sack", "cups"],
+      "sky": "day",
+      "snd": ["cups", "type", "paper", "voices"],
+      "wd": "Taza de la Excelencia",
+      "at": [13.091, -86.002],
+      "say": {
+        "w": [
+          "",
+          "Twenty-three winning growers or representatives, with Arturo González and Eliseo Lumbí prominent, face the international jury as cuppers taste and score samples.",
+          "C",
+          [49, 50]
+        ]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe", "r": "worker"}],
+      "th": ["seedling", "basket", "hoe", "mule"],
+      "l_l": {"k": "donkey", "c": "#8f8a82"},
+      "sky": "day",
+      "snd": ["leaves", "hoe", "sack", "birds"],
+      "nm": "Nueva Guinea, Nicaragua",
+      "wd": "café robusta",
+      "at": [11.687, -84.456],
+      "say": {
+        "p": [
+          "Nueva Guinea, Nicaragua",
+          "Lowland, rain-fed ground with planted rows and surrounding tropical growth; a one-storey timber-board farmhouse on a dirt yard, corrugated-zinc roof, simple door and open windows, a seedling nursery on one side and cleared plot on the other.",
+          "B",
+          [52, 53]
+        ],
+        "x": [1, "Planting began in 2006.", [52, 54]]
+      }
+    },
+    "8": {
+      "who": [{"g": "walk"}, {"g": "lift", "h": "scroll", "w": 0, "r": "official"}, {"g": "point", "h": "pot", "r": "judge"}],
+      "pw": {"g": "blouse", "c": "#dccaa4", "l": "trouser", "d": "#7c5a44"},
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#433f49", "x": [["jacket", "#8a5a38"]]},
+      "th": ["certificate", "trophy", "cups"],
+      "sky": "day",
+      "snd": ["clap", "voices", "chairs", "cups"],
+      "at": [12.927, -85.917],
+      "say": {
+        "w": [
+          "",
+          "Fifteen international judges and national cuppers assess; Olman Valladarez receives the Natural-category recognition; ACE’s Gabriela Saucedo, officials, producers and media look on.",
+          "C",
+          [55, 56]
+        ],
+        "x": [0, "2026; Natural & Honey, Los Alpes, Dipilto.", [57, 58]]
+      }
+    }
+  },
+  "f": [
+    [1796, 1821, "flag-of-spain-17851873-18751931", "Spanish flag", 0],
+    [1822, 1823, "bandera-del-primer-imperio-mexicano", "First Mexican Empire", 0],
+    [1823, 1824, "flag-of-the-united-provinces-of-central-america", "United Provinces of Central America", 0],
+    [
+      1824,
+      1848,
+      "flag-of-the-federal-republic-of-central-america",
+      "Federal Republic of Central America, retained by Nicaragua",
+      0
+    ],
+    [1850, 1854, "flag-of-nicaragua-1839-1858", "Flag of Nicaragua", 0],
+    [1854, 1858, "state-flag-of-nicaragua-1854-1858", "Flag of Nicaragua", 0],
+    [1856, 1857, "flag-of-nicaragua-under-william-walker-1856-1857", "Flag under William Walker", 0],
+    [1858, 1889, "flag-of-nicaragua-1858-1889-and-1893-1896", "Flag of Nicaragua", 0],
+    [1889, 1893, "flag-of-nicaragua-1889-1893", "Flag of Nicaragua", 0],
+    [1893, 1895, "flag-of-nicaragua-1858-1889-and-1893-1896", "Flag of Nicaragua", 0],
+    [
+      1895,
+      1898,
+      "flag-of-the-greater-republic-of-central-america-1898",
+      "Flag of the Greater Republic of Central America",
+      0
+    ],
+    [1896, 1908, "flag-of-nicaragua-1896-1908", "Flag of Nicaragua", 0],
+    [1908, 1909, "flag-of-nicaragua-1908-1971", "Flag of Nicaragua", 0],
+    [2000, 9999, "flag-of-nicaragua", "Nicaraguan national flag (blue and white)", 0],
+    [2025, 9999, "red-and-black-flag", "Rojinegra, Sandino and Sandinista flag", 0]
+  ]
+}

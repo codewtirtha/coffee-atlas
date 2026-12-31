@@ -1,0 +1,784 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccaa4",
+        "l": "skirt",
+        "d": "#4b6fa0",
+        "n": "L",
+        "r": "bun",
+        "x": [["vest", "#4b6fa0"], ["shawl", "#eae0c8"], ["apron", "#dccaa4"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "cap",
+        "e": "#7d5636",
+        "r": "long",
+        "x": [["frock", "#433f49"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["sign", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Camisa, fitted jubón, plain blue guardapiés and work apron; hair tied in a bun under a redecilla or cofia, a light neck pañuelo, and simple flat shoes.",
+          "A",
+          [89, 90]
+        ],
+        "m": [
+          "",
+          "Camisa of linen, dark wool casaca and chupa, knee-length calzones, wool stockings and leather shoes; a brown cloth capa and felt hat, hair tied back, face clean-shaven.",
+          "B",
+          [91, 92]
+        ],
+        "h": [
+          "Casa terrera",
+          "A small, one-storey rectangular dwelling of rubble masonry, whitewashed walls, a low hipped red-tile roof, wooden door and one or two wooden windows.",
+          "B",
+          [87, 88]
+        ],
+        "s": [
+          "Café Imperial",
+          "A ground-floor room opening from a taller Madrid house; pale plastered walls, tiled roof above, broad wooden door, small shuttered windows, painted sign and a wall lantern.",
+          "C",
+          [85, 86]
+        ],
+        "l": [
+          "Mule",
+          "A sturdy brown-gray pack mule with a leather aparejo and paired sacks slung across its back.",
+          "C",
+          [93, 94]
+        ],
+        "b": ["", "Small wooden coastal sailing ship with mast and canvas sail.", "C", [93, 94]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "skirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#cbbfd0",
+        "r": "bun",
+        "f": "sandal",
+        "x": [["apron", "#ccd2b3"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#7d5636",
+        "h": "beret",
+        "e": "#433f49",
+        "b": 1,
+        "x": [["jacket", "#2f2b30"], ["vest", "#7d5636"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "",
+          "Blusa and long, full saya of plain or printed cotton, with an apron; head pañuelo over hair pinned in a rodete, espadrilles, and small plain earrings.",
+          "B",
+          [99]
+        ],
+        "m": [
+          "",
+          "Camisa with a high collar, closed chaleco, long trousers and rough brown or black wool jacket, socks and leather shoes; dark beret, short hair and neat moustache.",
+          "B",
+          [100, 101]
+        ],
+        "h": [
+          "Casa terrera",
+          "A small, single-family farm dwelling, one storey, whitewashed masonry, low roof, plain wooden door and small windows, among Agaete’s white houses on the valley slopes.",
+          "B",
+          [97, 98]
+        ],
+        "l": [
+          "Mule",
+          "A sturdy brown pack mule with a leather aparejo and paired panniers carrying farm sacks.",
+          "B",
+          [102, 98]
+        ],
+        "b": ["", "Small coastal sailing boat serving Agaete’s port.", "B", [102, 98]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#433f49", "n": "M", "r": "bun"},
+      "m": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#6f6558",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {
+        "n": 5,
+        "p": "block",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "panel",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#46403c"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "",
+          "Vestido camisero of reused dark wool or rayon, high round collar, long sleeves, marked waist and below-knee skirt.",
+          "C",
+          [105, 106]
+        ],
+        "m": [
+          "Traje de diario",
+          "Dark worn wool-rayon jacket, plain cotton shirt and high-waisted trousers, no waistcoat; short side-parted hair, felt fedora, clean-shaven face, plain black or brown leather Oxford shoes.",
+          "B",
+          [107, 108]
+        ],
+        "h": [
+          "Piso",
+          "Modest multi-storey apartment house, ceramic-brick walls, rooms lit from a central patio and reinforced-concrete slab construction; pale plastered street face and a tiled roof.",
+          "B",
+          [104]
+        ],
+        "s": [
+          "Café Lepanto",
+          "Single street-level front, exposed-brick surround to one broad glazed window, two-leaf doorway framed in granite, pale painted wall and a semicircular name panel above.",
+          "A",
+          [103]
+        ],
+        "l": [
+          "Tren de mercancías",
+          "Steam locomotive hauling freight wagons, dark iron engine and wood-sided cars.",
+          "B",
+          [109, 110]
+        ],
+        "b": ["", "Coastal cargo steamer for cabotage.", "B", [109, 110]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {"n": 4, "p": "row", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["tab"], "z": "s"},
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["sign"], "z": "s", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Vaqueros",
+          "Straight blue denim trousers, a cotton camiseta or camisa, and a dark jersey or light chaqueta; bareheaded, hair loose or tied back, low trainers, small earrings.",
+          "B",
+          [113, 114]
+        ],
+        "m": [
+          "Vaqueros",
+          "Blue or dark denim trousers, cotton camiseta or button-front camisa, with a fitted chaqueta in cool weather; bareheaded, short hair, clean-shaven, low trainers and a wristwatch.",
+          "B",
+          [113, 114]
+        ],
+        "h": [
+          "Casa de pueblo",
+          "Attached to neighboring houses, several storeys high, pale plastered walls, rectangular street windows and a central patio or roof terrace; a compact urban home.",
+          "B",
+          [112]
+        ],
+        "s": [
+          "Cafetería",
+          "A compact street-level specialty coffee bar in a nineteenth-century Madrid street block, with an island bar inside; plain shopfront, glazed door and broad window, small sign above.",
+          "B",
+          [111]
+        ],
+        "l": [
+          "Camión articulado de carga general",
+          "Tractor cab and box semitrailer on black rubber tires, typically white.",
+          "B",
+          [115, 116]
+        ],
+        "b": ["", "Cargo ship.", "B", [115, 116]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 4,
+        "p": "row",
+        "w": "plaster",
+        "c": "#dfa79a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "lift", "h": "pot", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "read", "h": "ledger", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#ece1c8",
+        "h": "tricorn",
+        "e": "#3b3a40",
+        "x": [["frock", "#6f6558"], ["apron", "#ccd2b3"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pot", "tray", "games", "letter"],
+      "sky": "late",
+      "snd": ["cups", "voices", "chairs", "wheels"],
+      "nm": "Fonda de San Sebastián, Madrid",
+      "wd": "Prohibido hablar de política",
+      "at": [40.414, -3.701],
+      "say": {
+        "p": [
+          "Fonda de San Sebastián, Madrid",
+          "On Calle de Atocha, a typical main-street house of three or four floors, plastered rose or ochre, tiled roof, uneven windows and balconies, low door, adjoining houses and paved street; inside, a rented room with chairs, tables, writing desk, service table, hard floor and oil lamp.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "Several male guests sit, talk, read or recite; the keeper supervises and a server carries coffee.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "Cafetera",
+          "Small upright lidded copper pot with rounded body, narrow spout and handle; small glazed cups and saucers; shallow wooden tray. Plain tables hold water glasses, printed sheets and cards.",
+          "C",
+          [39, 41]
+        ],
+        "x": [0, "1765: Fonda de San Sebastián; 1764 is also cited.", [42, 38]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["stp", "yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "h": "box", "w": 0, "r": "sailor"},
+        {"g": "lift", "w": 0, "r": "porter"},
+        {"g": "serve", "h": "plant", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a5a38", "x": [["vest", "#6f6558"]]},
+      "sex": "m",
+      "th": ["packets", "seedling", "pot"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["ship", "chairs", "surf", "steps"],
+      "nm": "Muelle de Santa Cruz de Tenerife, Santa Cruz",
+      "at": [28.468, -16.246],
+      "say": {
+        "p": [
+          "Muelle de Santa Cruz de Tenerife, Santa Cruz",
+          "Low stone landing quay with access steps, breakwater, paved apron and a small dock-officials’ house; the ship lies offshore. The destination called La Orotava garden was inland at Puerto de la Cruz.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "Sailors unload; local porters carry boxes; a garden steward receives them for Alonso de Nava’s project. The men wear linen shirts, plain waistcoats, knee breeches, stockings and leather shoes; sailors add working kerchiefs or caps.",
+          "C",
+          [43, 45]
+        ],
+        "t": [
+          "San Bernardo",
+          "Spanish correo sailing navío, deep wooden hull, high stern, deck, masts, square canvas and rigging; seeds travel in paper packets within wooden chests, seedlings rooted in soil in small pots inside protective crates.",
+          "B",
+          [46, 45]
+        ],
+        "x": [1, "1788 landing at Santa Cruz; garden site at Puerto de la Cruz. The garden was not yet planted.", [46, 47]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "branch", "r": "picker"}, {"g": "hoe", "h": "hoe", "r": "gardener"}],
+      "no": ["pulper"],
+      "th": ["basket", "branch", "hoe", "mule"],
+      "l_l": {"k": "donkey", "c": "#8f8a82"},
+      "sky": "day",
+      "snd": ["leaves", "paper", "hoe", "chairs"],
+      "nm": "Jardín de Aclimatación de La Orotava, Puerto de la Cruz",
+      "wd": "En Tenerife han prosperado",
+      "at": [28.411, -16.536],
+      "say": {
+        "p": [
+          "Jardín de Aclimatación de La Orotava, Puerto de la Cruz",
+          "Sloping trial beds behind low volcanic-stone walls; a one-storey whitewashed service house, two-pitch red-tile roof, timber door and small shutters; bare-earth paths, planted plots on both sides.",
+          "C",
+          [46, 48]
+        ],
+        "x": [0, "Jardín de La Orotava is in Puerto de la Cruz.", [46, 48]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["bal", "tab", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "pour", "h": "basket", "r": "carrier"}],
+      "pw": {"g": "blouse", "c": "#433f49", "l": "skirt", "d": "#433f49", "n": "L", "h": "straw", "e": "#dcbd7c"},
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "trouser", "d": "#7c5a44", "x": [["vest", "#8a7560"], ["sash", "#6f6558"]]},
+      "th": ["hoe", "basket", "branch", "mule", "sack"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "day",
+      "snd": ["leaves", "birds", "hoe", "chairs"],
+      "nm": "Hacienda de Sotomayor, Argual, Los Llanos de Aridane",
+      "wd": "el café",
+      "at": [28.65, -17.92],
+      "say": {
+        "p": [
+          "Hacienda de Sotomayor, Argual, Los Llanos de Aridane",
+          "Sloping irrigated plot with coffee beneath banana shade; broad two-storey masonry house, whitewashed front, tiled roof, timber balcony, central door and shuttered windows; courtyard, vines and terraces.",
+          "B",
+          [49, 50]
+        ],
+        "w": [
+          "Two free day-laborers",
+          "A woman picks ripe berries into a palm basket; a man carries the harvest. She wears a cotton blouse, long dark skirt, head scarf beneath a palm-fibre hat, leather shoes.",
+          "B",
+          [49, 50]
+        ],
+        "t": [
+          "Coffea arabica, likely Typica",
+          "2–3 m laurel-shaped shrubs beneath banana leaves; iron hoe and pruning knife; red cherries in a shallow woven basket; one mule with paired wicker panniers.",
+          "B",
+          [50, 46]
+        ],
+        "x": [1, "1867, not 1897.", [50, 49]]
+      }
+    },
+    "4": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "z": "l"
+      },
+      "who": [{"g": "walk", "h": "medal"}, {"g": "read", "h": "ledger", "r": "official"}],
+      "pw": {"g": "dress", "c": "#e3cf9f", "n": "L", "h": "felt", "e": "#3b3a40", "r": "bun"},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#6f6558",
+        "h": "tophat",
+        "e": "#8a5a38",
+        "x": [["frock", "#433f49"], ["vest", "#f6f0e1"]]
+      },
+      "no": ["cups"],
+      "th": ["trophy"],
+      "sky": "day",
+      "snd": ["steps", "market", "voices", "clap"],
+      "nm": "Palais de l’Industrie, Paris",
+      "o": "FR",
+      "at": [48.857, 2.352],
+      "say": {
+        "p": [
+          "Palais de l’Industrie, Paris",
+          "At the 29 September awards, a stone-faced hall about 252 metres long, two tiers of windows, monumental arched door, iron ribs beneath a broad glazed roof, a high nave and lower side aisles; level forecourt, other fair buildings nearby.",
+          "B",
+          [51, 52]
+        ],
+        "w": [
+          "",
+          "Other men and women sit behind. He wears dark wool frock coat, waistcoat, white shirt, trousers, top hat, leather shoes; she wears a long silk dress, bustle, gloves, small hat, pinned hair, low shoes.",
+          "C",
+          [7, 53]
+        ],
+        "t": [
+          "Bronze award medal",
+          "Thin circular relief-bearing disc, about five centimetres across, palm-sized; display a small sample of Agaete coffee beans in a shallow glass dish.",
+          "C",
+          [7, 54]
+        ],
+        "x": [
+          1,
+          "1889 account names José de Armas; the separate 1878 register lists Antonio de Armas Jiménez, Agaete, café caracolillo, bronze.",
+          [7, 55]
+        ]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "lava",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "r": "picker"}, {"g": "serve", "h": "basket", "r": "worker"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#433f49",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["apron", "#e3cf9f"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "felt",
+        "e": "#8a5a38",
+        "x": [["jacket", "#5f6672"]]
+      },
+      "no": ["rows"],
+      "th": ["basket", "branch", "drying", "mule", "sugar"],
+      "l_l": {"k": "donkey", "c": "#8f8a82", "l": "basket"},
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Valle de Agaete, Agaete",
+      "at": [28.102, -15.701],
+      "say": {
+        "p": [
+          "Valle de Agaete, Agaete",
+          "Steep volcanic valley, irrigated terraces, scattered coffee under banana, orange and mango shade. A one-storey farmhouse, five to six metres wide, has whitewashed masonry, a timber door, small windows and a pitched tile roof.",
+          "B",
+          [56, 30]
+        ],
+        "w": [
+          "Two family cultivators",
+          "A woman picks red cherries into a basket; a man carries it toward the drying yard. She wears a cotton blouse, long dark skirt, apron and straw sunhat; he wears a coarse shirt, drill jacket, work trousers, felt hat and leather shoes.",
+          "C",
+          [57, 58]
+        ],
+        "t": [
+          "Coffea arabica Typica",
+          "Evergreen plants about 2–8 metres high, irregularly scattered under fruit-tree shade, not rows; ripe cherries go into a woven basket, then dry on roofs and are hulled with a wooden mallet and hollow log; a donkey carries the crop in panniers.",
+          "B",
+          [30, 59]
+        ],
+        "x": [0, "1901: José Gómez Tejedor filed the torrefacción patent.", [60, 61]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "grower"}, {"g": "serve", "h": "ledger"}],
+      "th": ["shrub", "book", "lamp"],
+      "sky": "late",
+      "snd": ["leaves", "steam", "wind", "hoe"],
+      "nm": "Santa Cruz de Tenerife province coffee plots",
+      "wd": "DECRETO de 6 de abril de 1943",
+      "say": {
+        "p": [
+          "Santa Cruz de Tenerife province coffee plots",
+          "Rough lava-earth path, little terraces and mixed plots on both sides. The coffee shrubs sparse.",
+          "B",
+          [46, 62]
+        ],
+        "x": [0, "1945–47; 16,150 plants; Santa Cruz de Tenerife province.", [63, 46]]
+      }
+    },
+    "7": {
+      "in": "cafe",
+      "b": {"n": 4, "p": "row", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s", "sh": 1},
+      "who": [{"g": "pick", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "no": ["roaster"],
+      "th": ["espresso", "tray", "cake", "crate", "letter", "sack"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "street"],
+      "nm": "Toma Café, Madrid",
+      "sg": "TOMA CAFÉ",
+      "wd": "TOMA CAFÉ",
+      "at": [40.426, -3.706],
+      "say": {
+        "p": [
+          "Toma Café, Madrid",
+          "Inside: wood counter, pastry case, sack-cushioned bench, hanging bicycle, espresso machine, compact seats, hard floor and ceiling lights.",
+          "B",
+          [64, 65]
+        ],
+        "t": [
+          "La Marzocco",
+          "Polished-metal commercial espresso machine, boxy counter-high body, group heads, portafilters and steam wands; palm-sized white ceramic demitasse and saucer, narrow metal tray, paper takeaway cup; small pastry case and coffee sacks.",
+          "B",
+          [64, 65]
+        ],
+        "x": [0, "Madrid, Calle de la Palma 49; opened 2011.", [64, 66]]
+      }
+    },
+    "8": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "serve", "h": "cup", "r": "guest"}],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Toma Café, Madrid",
+      "sg": "Toma Café",
+      "wd": "Toma Café",
+      "at": [40.427, -3.706],
+      "say": {
+        "p": [
+          "Toma Café, Madrid",
+          "La Palma 49, a narrow ground-floor storefront in a taller attached block; pale stucco upper walls, tiled roof, glazed door and window, pavement and neighboring façades.",
+          "C",
+          [67, 68]
+        ]
+      }
+    },
+    "9": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "pour"}, {"g": "point"}, {"g": "drink", "h": "cup", "r": "judge"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#8a7560",
+        "s": "s",
+        "f": "sneak",
+        "x": [["apron", "#eae0c8"]]
+      },
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["grinder", "water", "market", "voices"],
+      "nm": "Espacio 88, Barcelona",
+      "at": [41.397, 2.191],
+      "say": {
+        "p": [
+          "Espacio 88, Barcelona",
+          "C/ Pamplona 88, refurbished industrial hall with street entry; a plain warehouse frontage and windows. Inside: white walls, dark concrete floor, about 320 m², 7 m high, wood-framed pitched roof and rooflights.",
+          "B",
+          [70, 71]
+        ],
+        "w": [
+          "",
+          "Sixteen contestants brew, including champion Carlos Zavala; judges sample cups as festival visitors gather. Contestants in plain shirts, light aprons, trousers and trainers; visiting guests in ordinary street clothes.",
+          "C",
+          [72, 70]
+        ],
+        "x": [0, "Spain’s first AeroPress championship was 2014; Lara San Miguel won it, Zavala won in 2016.", [73, 74]]
+      }
+    },
+    "10": {
+      "in": "hall",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "dome", "i": 1, "o": "sash", "z": "l"},
+      "who": [
+        {"g": "pour", "h": "kettle", "r": "barista"},
+        {"g": "drink", "h": "cup"},
+        {"g": "serve", "h": "cup", "r": "judge"}
+      ],
+      "th": ["crate", "pot", "tray", "roaster", "cake"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "market"],
+      "nm": "MEEU Espacios Demo, Madrid",
+      "say": {
+        "p": [
+          "MEEU Espacios Demo, Madrid",
+          "Broad, one-level industrial halls divided into open bays under high vaulted roofs; natural light enters, with temporary coffee stands flanking an open exhibition floor.",
+          "B",
+          [75, 76]
+        ],
+        "w": [
+          "",
+          "10,000 visitors across three days; baristas demonstrate and compete, speakers teach, visitors taste. Typical Madrid event wear: women and men in cotton jackets or knits, denim and trainers.",
+          "C",
+          [77, 78]
+        ],
+        "t": [
+          "De’Longhi Eletta Explore",
+          "Compact countertop automatic brewer, upright black-and-silver case, bean hopper, controls, cup spout and drip tray; serves hot or cold coffee. Espresso and latte-art tastings use cups.",
+          "C",
+          [79, 80]
+        ]
+      }
+    },
+    "11": {
+      "out": "farm",
+      "who": [{"g": "serve"}, {"g": "point", "h": "pot"}, {"g": "serve", "h": "scroll"}],
+      "th": ["pot", "letter"],
+      "sky": "day",
+      "snd": ["paper", "pen", "type", "water"],
+      "nm": "Valle de Agaete, Agaete",
+      "say": {
+        "p": [
+          "Valle de Agaete, Agaete",
+          "A flat-bottomed ravine with coffee groves shaded by citrus and tropical fruit; cultivated plots fill the valley floor, with steep Tamadaba slopes and pine-covered heights behind.",
+          "B",
+          [81, 82]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1765, 1799, "flag-of-cross-of-burgundy", "Cross of Burgundy military flag", 0],
+    [1867, 1889, "flag-of-spain-17851873-18751931", "Spanish national flag, red-yellow-red", 0],
+    [1936, 1939, "flag-of-spain-19311939", "Second Spanish Republic", 0],
+    [1938, 1945, "flag-of-spain-19381945", "Francoist Spain", 0],
+    [1945, 1945, "flag-of-spain-19451977", "Francoist Spain, 1945 regulation", 0],
+    [2000, 2026, "flag-of-spain", "Spanish National Flag (la rojigualda)", 0]
+  ],
+  "far": {
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

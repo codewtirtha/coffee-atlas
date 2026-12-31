@@ -1,0 +1,527 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "wrap", "c": "#d9912f", "p": "print", "s": "n"},
+      "m": {"g": "bare", "c": "#dbb79c", "l": "sarong", "d": "#3f8450", "q": "print", "n": "L", "s": "n", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#5f5a58", "b": "buffalo"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "ผ้านุ่ง (pha nung)",
+          "Printed cotton cloth wrapped between the legs and tucked behind; for river work, a close white jacket; bare head, closely shorn hair with a small top tuft, bare legs and feet.",
+          "B",
+          [39, 64]
+        ],
+        "m": [
+          "ผ้านุ่ง (pha nung)",
+          "A long printed cotton waist-cloth passed between the thighs and tucked behind; bare upper body, head uncovered, closely shorn hair with a short tuft, bare legs and feet.",
+          "B",
+          [39, 65]
+        ],
+        "h": [
+          "เรือนแพ (ruean pha)",
+          "A compact timber or bamboo home on piles or a raft, with a raised floor, front veranda and palm-leaf roof; natural brown wood and tan thatch, facing the river.",
+          "B",
+          [62]
+        ],
+        "s": [
+          "เรือนแพ (ruean pha)",
+          "A low floating shop of boards or bamboo on a raft, with a palm-leaf roof; its river-facing front opens fully to display goods to passing boats, and a small lamp glows at night.",
+          "B",
+          [62, 63]
+        ],
+        "l": [
+          "เกวียนควาย (kwian khwai)",
+          "A simple wooden two-wheeled cart with bamboo sides, drawn by yoked buffalo on inland tracks.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["เรือท้องแบน (ruea thong baen)", "A low flat cargo boat on the river.", "B", [66, 67]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "wrapskirt",
+        "d": "#cbbfd0",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ccd2b3",
+        "m": 1,
+        "f": "bare"
+      },
+      "m": {"g": "bare", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44", "s": "n", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Pha nung",
+          "Coloured cotton waist-wrap, passed between the legs and tucked; a plain pha hom scarf across the chest, bareheaded, short black hair, barefoot, little jewellery.",
+          "B",
+          [71, 72]
+        ],
+        "m": [
+          "Pha nung",
+          "Coloured cotton strip twisted into loose knee-length folds and tucked at the waist; bare-chested, bareheaded, short black hair, clean-shaven, barefoot.",
+          "B",
+          [71, 73]
+        ],
+        "h": [
+          "Ruean Thai",
+          "A small raised hardwood dwelling on timber posts, open shaded undercroft, plank walls, small shuttered openings, steep gabled clay-tile roof; natural brown wood and pale walls.",
+          "C",
+          [69, 70]
+        ],
+        "s": [
+          "Kopi tiam",
+          "A low one-storey Chinese shop-house, timber-and-masonry walls, pitched clay-tile roof, broad folding timber shop doors and small upper windows; shaded frontage, dark wood against pale limewash.",
+          "B",
+          [61, 68]
+        ],
+        "l": ["Two-ox cart", "Wooden bed on two large spoked wheels, yoked cattle hauling sacks.", "B", [74, 75]],
+        "b": ["", "Shallow wooden fishing-and-trading boat, open deck with cargo baskets.", "B", [74, 75]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "wrapskirt",
+        "d": "#dbb79c",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#36487a", "l": "trouser", "d": "#6f6558", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["cezve", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Sinh",
+          "Ankle-length woven cotton wrap skirt with a darker patterned hem, round-neck cotton blouse in a modest color, bareheaded with dark hair tied in a bun, simple sandals and little jewellery.",
+          "B",
+          [80, 81]
+        ],
+        "m": [
+          "Mor hom",
+          "Indigo cotton short-sleeved, round-neck shirt opening at the front with buttons, loose three-quarter-length cotton teaw sado trousers, bareheaded, short hair, clean-shaven, plain sandals.",
+          "B",
+          [80, 81]
+        ],
+        "h": [
+          "Heuan",
+          "Compact, low-raised northern village house on timber posts, plank and bamboo walls, steep pitched roof of thatch or wood shingles, small openings; unpainted brown timber and straw.",
+          "B",
+          [78, 79]
+        ],
+        "s": [
+          "Sapha Kafae",
+          "Low, single-storey village coffee shop of timber and plywood, an open serving front beneath a simple pitched roof, broad doorway, few small windows, no awning; dark weathered brown boards and a hanging lamp.",
+          "B",
+          [76, 77]
+        ],
+        "l": ["Rot khok mu", "Small four-wheel open-bed farm truck, faded paint, carrying sacks and produce.", "B", [82, 83]],
+        "b": ["Wooden river barge", "Long, low brown cargo hull, usually towed in a convoy.", "B", [82, 83]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#cbbfd0", "l": "shorts", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "pickup", "c": "#567f4d"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "",
+          "A light short-sleeved T-shirt or sleeveless top, casual shorts or a simple skirt, and flat sandals; dark hair tied back, no head covering, and small everyday earrings.",
+          "C",
+          [89, 90]
+        ],
+        "m": [
+          "",
+          "A short-sleeved T-shirt, casual shorts and sandals or sneakers; short dark hair, bareheaded and usually clean-shaven, in plain everyday street clothes.",
+          "C",
+          [89, 91]
+        ],
+        "h": [
+          "Baan",
+          "A compact one- or two-storey family house, with reinforced-concrete structure, plastered brick or block walls, a shallow pitched tile roof, rectangular aluminum-framed windows and doors, in pale cement or white.",
+          "B",
+          [87, 88]
+        ],
+        "s": [
+          "Kafae boran",
+          "A narrow two-storey shophouse, with an open street-facing ground floor, colored tile facing below, a lit coffee counter and ceiling fans; a simple electric light hangs above the counter.",
+          "C",
+          [85, 86]
+        ],
+        "l": [
+          "Rot krap",
+          "A four-wheel pickup truck, with a pale cab and open rear bed carrying crates or sacks.",
+          "B",
+          [92, 93]
+        ],
+        "b": ["River cargo boat", "A low working vessel on the Chao Phraya.", "B", [92, 93]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "gardener"}, {"g": "serve", "h": "basket"}],
+      "no": ["sack"],
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "river", "birds"],
+      "nm": "Grand Palace, Bangkok",
+      "wd": "ข้าวแฝ่",
+      "at": [13.75, 100.492],
+      "say": {
+        "p": [
+          "Grand Palace, Bangkok",
+          "A broad walled royal compound, low halls behind a tall pale boundary wall, layered tiled roofs and gated entry; temple court to the left, audience halls to the right, and level alluvial garden ground with coffee beds inside.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Coffee seedlings",
+          "Small green, paired-leaf saplings set in separate loose rows; a short iron hoe with wooden handle and a woven bamboo seedling basket.",
+          "C",
+          [35, 36]
+        ],
+        "x": [0, "Palace planting began in 1824; the 5,000-seedling east-wall order was 1842.", [36, 37]]
+      }
+    },
+    "1": {
+      "fr": 1,
+      "who": [{"g": "walk", "h": "plant", "r": "carrier"}, {"g": "plant", "h": "plant"}, {"g": "point", "h": "plant"}],
+      "no": ["sack"],
+      "th": ["seedling", "basket"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["chairs", "river", "hoe"],
+      "at": [12.5, 102.167],
+      "say": {
+        "w": [
+          "",
+          "A trader carries Arabica seedlings to the garden; local cultivators receive them, set them into beds and water them.",
+          "C",
+          [38, 39]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Low green saplings with paired leaves, carried in a damp woven basket; a narrow, low-sided wooden riverboat propelled by oars serves the river landing; bamboo water wheel turns beside the planted rows.",
+          "C",
+          [38, 39]
+        ],
+        "x": [1, "Research article: 1849; Thai account: Arabica planting at Chanthaburi in 1850.", [38, 36]]
+      }
+    },
+    "2": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "w": 0}, {"g": "plant", "w": 0}, {"g": "serve", "h": "plant", "w": 0}],
+      "sex": "m",
+      "th": ["crate", "seedling"],
+      "sky": "dawn",
+      "snd": ["birds", "insects", "hoe", "type"],
+      "nm": "Niti Mun’s Home Garden, Ban Huai Bon, Saba Yoi, Songkhla",
+      "at": [6.637, 101.046],
+      "say": {
+        "p": [
+          "Niti Mun’s Home Garden, Ban Huai Bon, Saba Yoi, Songkhla",
+          "A small, uneven plot around a well; seeds were first sown beside it, seedlings later moved to the fence. A traditional southern Thai timber house and mixed garden trees stand behind; this is a hillside homestead.",
+          "B",
+          [40]
+        ],
+        "w": [
+          "",
+          "One man, the Muslim planter Tee Moon (Niti Mun), sows seeds by the well and moves seedlings to the fence.",
+          "C",
+          [40, 41]
+        ],
+        "t": ["Matchbox", "Palm-sized brown wooden box, held in one hand, with a few seeds inside.", "B", [40]],
+        "x": [1, "1904; family account says Perak, conflicting with the Mecca story.", [40, 42]]
+      }
+    },
+    "3": {
+      "who": [
+        {"g": "point", "h": "plant", "w": 0, "r": "king"},
+        {"g": "lift", "h": "basket", "r": "farmer"},
+        {"g": "point", "r": "researcher"}
+      ],
+      "th": ["seedling", "basket", "crate", "branch"],
+      "sky": "dawn",
+      "wx": ["mist"],
+      "snd": ["birds", "voices", "steps", "hoe"],
+      "wd": "โครงการพระบรมราชานุเคราะห์ชาวเขา",
+      "at": [18.816, 98.883],
+      "say": {
+        "t": [
+          "Peach-grafting trial",
+          "Local peach rootstocks with improved-variety grafts, living saplings in an experimental orchard, slender green shoots and leaves, shorter than a person.",
+          "B",
+          [43, 44]
+        ],
+        "x": [
+          1,
+          "Royal Project began in 1969; Foundation became a legal entity in 1992. Arabica trials began in 1972, not at the founding.",
+          [45, 46]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "read", "h": "scroll", "r": "secretary"}, {"g": "walk", "h": "pot", "r": "driver"}],
+      "th": ["typewriter", "ledger", "seeds", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "pen", "birds", "machine"],
+      "nm": "Crop Replacement and Community Development Project Headquarters, Chiang Mai",
+      "at": [18.79, 98.985],
+      "say": {
+        "p": [
+          "Crop Replacement and Community Development Project Headquarters, Chiang Mai",
+          "About 9 m wide, two-storey house with dark walls and pale vertical gable trim, steep broad roof, right-hand porch and door; shrubs screen the low windows, trees flank a grassy forecourt and low stone edge.",
+          "B",
+          [47, 48]
+        ],
+        "t": [
+          "Project Work Plan",
+          "A thin cream-paper folio of typed sheets with signature lines, open beside a ruled ledger and pencil on a waist-high desk; coffee seed samples in a small paper packet, thumb-sized beside a person.",
+          "B",
+          [47, 49]
+        ],
+        "x": [
+          1,
+          "1971 agreement; 1972–79 Thai/UN Crop Replacement and Community Development pilot. Chang Khian station construction began in 1973.",
+          [47, 49]
+        ]
+      }
+    },
+    "5": {
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point"}],
+      "th": ["shrub", "sack", "scale", "crane"],
+      "l_b": {"k": "box"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "snd": ["sack", "beans", "ship", "chairs"],
+      "at": [13.706, 100.575],
+      "say": {
+        "t": [
+          "Robusta export sacks",
+          "Tan, woven-jute 60-kg bags, bulging taper-sided bodies with stitched seams and tied mouths, thigh-high beside a porter; platform scale, hand trolley, lorry and conventional river cargo ship with derrick.",
+          "C",
+          [50, 51]
+        ],
+        "x": [0, "1976: first official export, 850 tons of Robusta.", [50, 52]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Doi Tung coffee plot, Mae Fah Luang District, Chiang Rai",
+      "at": [20.346, 99.834],
+      "say": {
+        "p": [
+          "Doi Tung coffee plot, Mae Fah Luang District, Chiang Rai",
+          "An exposed highland slope, reddish soil in new coffee rows; scattered trees and surviving forest stand left and right; uneven ground falls away behind the plants.",
+          "B",
+          [53, 54]
+        ],
+        "t": [
+          "Doi Tung Arabica seedlings",
+          "Slim brown stems, paired green oval leaves and fresh shoots rooted in small dark-soil mounds; knee-high beside a standing farmer, set into hillside rows.",
+          "C",
+          [53, 55]
+        ],
+        "x": [0, "1988 (B.E. 2531); project area, Mae Fah Luang and Mae Sai, Chiang Rai.", [56, 54]]
+      }
+    },
+    "7": {
+      "out": "nursery",
+      "who": [{"g": "write", "h": "pen", "r": "researcher"}, {"g": "point", "r": "assistant"}],
+      "th": ["seeds", "branch", "letter"],
+      "sky": "day",
+      "snd": ["pen", "leaves", "insects", "birds"],
+      "nm": "Khun Wang coffee trial plot, Mae Wang, Chiang Mai",
+      "at": [18.628, 98.507],
+      "say": {
+        "p": [
+          "Khun Wang coffee trial plot, Mae Wang, Chiang Mai",
+          "A steep highland field with shaded Arabica rows, natural trees and macadamia at either side; dark soil, green mountain ridges behind, open to the sky.",
+          "B",
+          [57, 58]
+        ],
+        "t": [
+          "Chiang Mai 80 Arabica",
+          "Upright trunk, compact pyramid crown, glossy oval leaves; ripe fruit round-oval and red, seeds oval gray-green. A hand-held vernier caliper and paper field sheet with pencil are small beside an adult.",
+          "B",
+          [58, 59]
+        ],
+        "x": [0, "Certified 31 August 2007 (B.E. 2550); Khun Wang, Mae Wang, Chiang Mai.", [60, 58]]
+      }
+    }
+  },
+  "f": [
+    [1824, 1839, "flag-of-thailand-1817", "Siamese royal/state ensign, white elephant within a white chakra on re", 3],
+    [1840, 1849, "flag-of-siam-1855", "Siam flag, white elephant on red", 0],
+    [1969, 1988, "flag-of-thailand", "Thai national flag (Thong Trairong)", 0],
+    [2000, 2026, "flag-of-thailand", "Thong Trairong (Thai national flag)", 0]
+  ]
+}

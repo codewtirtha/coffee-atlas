@@ -1,0 +1,593 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "kameez",
+        "c": "#bccbca",
+        "l": "skirt",
+        "d": "#7d5636",
+        "n": "L",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "m": 1,
+        "r": "braids"
+      },
+      "m": {"g": "gown", "c": "#ebe0c5", "n": "L", "h": "straw", "e": "#dcbd7c", "m": 1},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Livre",
+          "Plain grey, blue or brown chambray, wrapped as a skirt or loose three-hole tunic, tied with rope; hair in short plaits, broad-brimmed straw field hat.",
+          "B",
+          [51, 49]
+        ],
+        "m": [
+          "Habit",
+          "Plain linen casaque and calçon, a simple jacket and breeches; broad-brimmed straw field hat.",
+          "B",
+          [24, 51]
+        ],
+        "h": [
+          "Case",
+          "Small one-room, single-storey dwelling of sticks and thatch or wattle-and-daub, with rough earth-brown walls, a plain door and small unglazed openings under a thatch roof.",
+          "B",
+          [49, 50]
+        ],
+        "l": ["Porter", "A person carries goods on foot over poor, hilly routes.", "B", [52, 36]],
+        "b": ["Pirogue", "Wooden dugout canoe paddled along the coast.", "B", [52, 36]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#bccbca",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#dbb79c",
+        "f": "bare"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#4b6fa0",
+        "l": "trouser",
+        "d": "#4b6fa0",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#e3bd62",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "none"},
+      "b": {"k": "canoe", "s": 1},
+      "say": {
+        "w": [
+          "Wrapper",
+          "Plain short jacket over a wrapped skirt and petticoat, coarse cotton or linen, faded blue or brown; cloth headwrap over bound hair, bare feet, no jewellery.",
+          "C",
+          [54, 55]
+        ],
+        "m": [
+          "Frock",
+          "Plain work shirt, jacket and trousers of coarse faded blue or brown cloth; broad-brimmed straw hat, short tied hair, clean-shaven, bare feet.",
+          "C",
+          [54, 55]
+        ],
+        "h": [
+          "Case",
+          "A small one-room dwelling of sticks and wattle-and-daub, with a thatch roof, low door and few unglazed openings; brown wood and earth-colored walls.",
+          "B",
+          [49]
+        ],
+        "s": [
+          "Shop",
+          "One storey, detached brick or masonry front, steep red clay-tile roof, plank door, shuttered windows, iron lantern; yellow or pale walls.",
+          "C",
+          [53]
+        ],
+        "l": ["Porter", "Enslaved carrier bearing portable produce on foot down steep paths.", "B", [56, 36]],
+        "b": ["Pirogue", "Dugout gommier canoe, paddled or sail-rigged for coastal cargo.", "B", [56, 36]]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#ebe0c5", "p": "check", "n": "L", "h": "headwrap", "e": "#efe4c9", "f": "bare"},
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "baggy", "d": "#5f6672", "h": "felt", "e": "#4a3b2f", "b": 1, "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#b98f66", "n": 4},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Field dress",
+          "Coarse linen shift and petticoat, checked cotton headcloth tied over her hair, bare feet; plain, roomy working clothes.",
+          "B",
+          [60]
+        ],
+        "m": [
+          "Field clothes",
+          "Loose coarse shirt and trousers, rough hat, short hair and moustache, bare feet; plain workwear without a coat.",
+          "B",
+          [60, 61]
+        ],
+        "h": [
+          "Thatched hut",
+          "Small, low rural dwelling with a palm-thatch roof, plain walls, and palms close around it.",
+          "B",
+          [59]
+        ],
+        "s": [
+          "Beckwith's Stores",
+          "Market Square grocery in a tall red-brick street frontage, with three-storey shop houses, doors and windows beneath clay-tile roofs.",
+          "B",
+          [57, 58]
+        ],
+        "l": ["Bullock wagon", "Wooden wagon drawn by a team of bullocks along an unsurfaced road.", "C", [62, 63]],
+        "b": ["", "Coastal sailing schooner.", "C", [62, 63]]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#e0a86a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": 1,
+        "o": "louvre",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "schooner"},
+      "say": {
+        "h": [
+          "Chattel house",
+          "A small, brightly painted wooden home on loose stones or timber supports, with a steep corrugated-zinc roof and shutter-like jalousie windows.",
+          "B",
+          [65]
+        ],
+        "s": [
+          "Shop",
+          "A detached brick or masonry town-front under a clay-tile roof, facing the street near the market.",
+          "B",
+          [53, 64]
+        ],
+        "l": ["Motor lorry", "A road vehicle carrying loads up to five tons.", "A", [66]],
+        "b": ["", "Auxiliary schooner for traders’ goods between islands.", "A", [66]]
+      }
+    },
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a9bd84",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": 1,
+        "o": "louvre",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "schooner"},
+      "say": {
+        "h": [
+          "Chattel house",
+          "A small, symmetrical timber-board house raised on loose stones, steep corrugated-zinc roof with short eaves, louvered jalousie windows, wooden door, brightly painted walls.",
+          "B",
+          [65, 49]
+        ],
+        "l": [
+          "Motor lorry",
+          "A plain painted cab-and-bed truck on black rubber tires, carrying produce in sacks.",
+          "B",
+          [0, 67]
+        ],
+        "b": ["Wooden schooner", "A small timber-hulled sailing vessel, sometimes motor-assisted.", "B", [0, 67]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#eae0c8",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "polo", "c": "#433f49", "l": "shorts", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Blouse-and-skirt",
+          "Light cotton short-sleeved blouse and knee-length skirt in a small print; bare head, tied-back hair, small earrings, flat sandals.",
+          "C",
+          [70, 71]
+        ],
+        "m": [
+          "Polo-and-shorts",
+          "Short-sleeved cotton polo, knee-length dark shorts, bare head, short hair, clean-shaven face, plain leather sandals.",
+          "C",
+          [70, 71]
+        ],
+        "h": [
+          "Concrete-block house",
+          "Compact, one storey, pale rendered walls, galvanized corrugated-metal pitched roof, rectangular glass windows and a plain door.",
+          "B",
+          [68, 69]
+        ],
+        "l": [
+          "Truck",
+          "Medium cargo lorry with flatbed, sacks of produce, dark rubber wheels and a pale cab.",
+          "B",
+          [72, 73]
+        ],
+        "b": ["Port cargo vessel", "Working steel ship at the quay.", "B", [72, 73]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "q": 1,
+      "who": [{"g": "hoe", "h": "hoe", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["hoe", "basket", "sugar"],
+      "sky": "dawn",
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "at": [12.175, -61.627],
+      "say": {
+        "w": [
+          "",
+          "Two enslaved African fieldworkers, a man hoeing and a woman gathering weeds—not coffee pickers. Rough pale linen: his knee-length culottes and loose chemise; her short skirt and chemise/casaque.",
+          "C",
+          [23, 24]
+        ],
+        "x": [0, "1696: Jean Hervier first owns Belmont Estate.", [25, 26]]
+      }
+    },
+    "1": {
+      "who": [{"g": "lift", "h": "box", "r": "worker"}, {"g": "serve", "h": "pot"}, {"g": "point"}],
+      "th": ["seeds", "packets"],
+      "sky": "day",
+      "snd": ["water", "surf", "ship", "chairs"],
+      "say": {"x": [0, "1714: commonly repeated introduction date.", [27, 26]]}
+    },
+    "2": {
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "serve", "h": "pot", "r": "commissioner"}],
+      "th": ["ink", "letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "paper", "voices", "birds"],
+      "at": [12.053, -61.752]
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a9a8a2",
+        "u": "stone",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["tab"],
+        "z": "m"
+      },
+      "q": 1,
+      "who": [
+        {"g": "lift", "h": "branch", "r": "picker"},
+        {"g": "walk", "h": "basket", "r": "carrier"},
+        {"g": "point", "h": "pot"}
+      ],
+      "pw": {"g": "blouse", "c": "#ebe0c5", "l": "wrapskirt", "d": "#bccbca", "n": "L", "h": "headwrap", "e": "#dbb79c"},
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#6f6558"},
+      "th": ["basket", "hoe", "branch"],
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["leaves", "steam", "steps", "birds"],
+      "nm": "Richmond and Digue Estates, St. Andrew Parish, Grenada",
+      "say": {
+        "p": [
+          "",
+          "Richmond and Digue Estates, St. Andrew Parish, Grenada: 160- and 104-acre coffee grounds, bounded by La Baye and neighboring holdings.",
+          "B",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "74 enslaved men, women and children were included in the sale; adults hand-picking cherries into woven baskets, one carrying a basket.",
+          "C",
+          [29, 24]
+        ],
+        "t": [
+          "Coffee shrubs",
+          "Probably Coffea arabica, about six feet high in spaced, terraced rows beneath shade trees; iron hoes with wooden shafts, cherries in cane baskets, nine horned cattle beside the plots.",
+          "C",
+          [29, 30]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver", "tab"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "serve", "h": "basket", "r": "picker"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#6f6558", "f": "bare"},
+      "th": ["hoe", "basket", "sock", "branch", "sack"],
+      "l_l": {"k": "porter", "l": "head"},
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["birds", "leaves", "paper", "steps"],
+      "nm": "Cavelan’s 28-acre coffee grounds, Gouyave",
+      "at": [12.165, -61.73],
+      "say": {
+        "p": [
+          "Cavelan’s 28-acre coffee grounds, Gouyave",
+          "Terraced hillside, irregular coffee bushes under shade trees, cassava between them. Uphill stands a long two-storey verandah house, pale timber walls, red-tile roof, broad front door and shuttered windows.",
+          "C",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Ten enslaved people at the holding: pickers pluck ripe cherries into baskets; others weed. Men wear coarse whitish linen shirts, knee-length drawers and broad hats, hair tucked beneath, barefoot.",
+          "C",
+          [31, 32]
+        ],
+        "t": [
+          "Coffea arabica",
+          "Six-foot shrubs in loose, irregular clusters; hoes, scrapers and bills; cherries in coarse woven baskets, then cloth bags. Porters carry loads on their heads rather than carts.",
+          "C",
+          [32, 33]
+        ],
+        "x": [0, "1772: Cavelan’s 28-acre Gouyave coffee holding; ten enslaved workers.", [31, 34]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#6f6558", "f": "bare"},
+      "sex": "m",
+      "th": ["sock", "sack", "scale", "sugar"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["gulls", "water", "cups", "pen"],
+      "nm": "Port of Saint George, St George’s",
+      "at": [12.05, -61.75],
+      "say": {
+        "p": [
+          "Port of Saint George, St George’s",
+          "The half-mile, roughly 500-yard-wide sheltered basin lies below steep slopes. A long one-storey masonry storehouse with red clay tiles and wide timber doors faces the shore.",
+          "C",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "African harbor workers, enslaved and free, carry sacks toward local buyers; merchants and clerks weigh and enter sales. Enslaved porters are forced laborers.",
+          "C",
+          [37, 38]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Tapered, bulging coarse-cloth bags, torso-long and tied at the neck; a portable balance and weights rest on a waist-high table. Porters carry them to the shore store.",
+          "C",
+          [39, 35]
+        ],
+        "x": [
+          1,
+          "Late-1780s island production approached 1 million cwt; in 1787 coffee sold locally, not exported.",
+          [39, 35]
+        ]
+      }
+    },
+    "6": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "smith"}, {"g": "pour", "h": "plant", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#b9a472"},
+      "sex": "m",
+      "th": ["seedling", "tins", "pot"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "water", "hoe"],
+      "nm": "Grenada Botanic Station, St. George’s",
+      "at": [12.054, -61.749],
+      "say": {
+        "p": [
+          "",
+          "Grenada Botanic Station, St. George’s: steep, lush hillside garden; a small one-storey timber station house faces front, pale plank walls under a pitched shingle roof, one door and shuttered windows; seedling beds to the left, orchid shade to the right, sloping red earth.",
+          "C",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "One man, curator G. W. Smith, bends to inspect seedling rows. He wears a white cotton shirt, khaki trousers, leather shoes and pale pith helmet over dark hair; he carries a ledger and hand trowel.",
+          "C",
+          [42, 43]
+        ],
+        "x": [0, "1892; Grenada Botanic Station, St. George’s.", [44, 40]]
+      }
+    },
+    "7": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "r": "farmer"}, {"g": "lift", "h": "scroll"}],
+      "th": ["branch", "letter"],
+      "sky": "night",
+      "wx": ["wet"],
+      "snd": ["rain", "water", "beans", "paper"],
+      "nm": "Perseverance Estate, Grenada (inland from Halifax Harbour)",
+      "at": [12.1, -61.75],
+      "say": {
+        "p": [
+          "Perseverance Estate, Grenada (inland from Halifax Harbour)",
+          "A small one-storey timber farm house, board walls and corrugated-metal roof partly peeled back, plain door and shuttered windows; fallen shade trees flank coffee rows on soaked red earth.",
+          "C",
+          [45, 46]
+        ],
+        "t": [
+          "Coffee and nutmeg",
+          "Mixed shrubs with torn green leaves, snapped shade-tree limbs and peeled roofing; brown waterlogged earth after fifteen inches of rain in nine hours.",
+          "B",
+          [0, 47]
+        ],
+        "x": [0, "1955; Hurricane Janet, Grenada.", [0, 45]]
+      }
+    },
+    "9": {
+      "who": [{"g": "lift", "h": "scoop", "r": "worker"}, {"g": "stamp", "h": "box", "r": "packer"}],
+      "th": ["bottle", "sack", "grinder2", "packets"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["fire", "steam", "machine", "beans"],
+      "at": [12.123, -61.625],
+      "say": {"x": [0, "1976; Grenville, Grenada.", [0, 48]]}
+    }
+  },
+  "f": [
+    [1650, 1762, "royal-standard-of-the-king-of-france", "Royal flag of the Kingdom of France", 1],
+    [1714, 1762, "royal-standard-of-the-king-of-france", "French royal flag", 1],
+    [1762, 1779, "flag-of-great-britain-17071800", "Great Britain", 0],
+    [1779, 1780, "royal-standard-of-the-king-of-france", "French royal flag", 1],
+    [1801, 1967, "flag-of-the-united-kingdom-1-2", "Union Jack", 0],
+    [1875, 1903, "flag-of-grenada-18751903", "Colonial flag of British Grenada, Blue Ensign", 3],
+    [1903, 1967, "flag-of-grenada-19031967", "British Grenada", 0],
+    [1953, 1958, "flag-of-the-british-windward-islands-19531958", "British Windward Islands", 0],
+    [1970, 1974, "flag-of-grenada-19671974", "Grenada Associated State flag", 1],
+    [1974, 1976, "flag-of-grenada", "Grenada national flag", 0],
+    [2000, 9999, "flag-of-grenada", "Flag of Grenada", 0]
+  ]
+}

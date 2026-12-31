@@ -1,0 +1,474 @@
+{
+  "iso": "KP",
+  "name": "North Korea",
+  "region": "Asia",
+  "sub": "Eastern Asia",
+  "grows": "no",
+  "culture": "Coffee was long a capitalist luxury confined to elites and diplomats; it spread after South Korean instant-coffee sticks entered via the Kaesong Industrial Complex. From 2012, when Kim Jong-un was seen drinking at a cafe, Western-style shops offering espresso, cappuccino and hand-drip opened in Pyongyang and big cities. Today coffee signals sophistication, is used to host guests and as a bribe, and instant 'stick' coffee dominates outside the capital.",
+  "cultureSrc": "http://rki.kbs.co.kr/service/contents_view.htm?board_code=korea_today&board_seq=446808&id=&lang=e&menu_cate=northkorea&page=5",
+  "growing": "North Korea does not grow coffee; its cold continental climate makes commercial coffee farming unrealistic. It is a net importer: per ICO/UN data cited by KBS, imports averaged about 19,000 bags per year around 2012, with per-capita consumption near seven cups a year.",
+  "growingSrc": "http://rki.kbs.co.kr/service/contents_view.htm?board_code=korea_today&board_seq=446808&id=&lang=e&menu_cate=northkorea&page=5",
+  "capital": "Pyongyang",
+  "lang": "ko-KR",
+  "top": 1982,
+  "recipes": [
+    {
+      "id": "recipe:kp-4242c3ae",
+      "n": "Dutch coffee",
+      "ing": "Slow-extracted dark coffee",
+      "how": "Extracted drop by drop over 5-6 hours at Pyongyang Hotel Observatory cafe.",
+      "src": "https://www.joongang.co.kr/article/17534782"
+    },
+    {
+      "id": "recipe:kp-9350f4fe",
+      "n": "Ginseng coffee",
+      "ing": "Coffee, honey, ginseng",
+      "how": "Brewed coffee sweetened with honey and ginseng, served with a side of water.",
+      "src": "https://www.ganjingworld.com/video/1hsikskhs062D8zkwC2wq7W2k1sn1c"
+    },
+    {
+      "id": "recipe:kp-ef5e146d",
+      "n": "Goguma Latte (sweet potato latte)",
+      "ing": "Roasted sweet potato, milk, sugar, frothed milk",
+      "how": "Blend sweet potato and milk, warm with sugar, top with frothed milk.",
+      "src": "https://www.joongang.co.kr/article/17543941"
+    },
+    {
+      "id": "recipe:kp-93f885ed",
+      "n": "Hand-drip coffee",
+      "ing": "Freshly ground coffee; hot water; filter",
+      "how": "Slowly pour hot water over ground coffee in a filter to brew",
+      "src": "https://www.chosonexchange.org/our-blog/2052"
+    },
+    {
+      "id": "recipe:kp-9119c242",
+      "n": "Kaesong Koryo Ginseng Coffee",
+      "ing": "Koryo ginseng, instant coffee, sugar, creamer",
+      "how": "North Korean instant ginseng coffee stick dissolved in hot water.",
+      "src": "https://www.dailynk.com/english/north-korea-coffee-culture-grows-more-mainstream/"
+    },
+    {
+      "id": "recipe:kp-8811e530",
+      "n": "Milk coffee / latte",
+      "ing": "Espresso, steamed milk",
+      "how": "Espresso-based milk drink, popular at cafes like Pyolmuri with German-imported milk.",
+      "src": "https://www.globaltimes.cn/content/894339.shtml"
+    },
+    {
+      "id": "recipe:kp-da4e97f7",
+      "n": "Sambok instant 'stick' coffee",
+      "ing": "One 12g Sambok stick: 13.3% dried coffee, sugar, creamer; hot water",
+      "how": "Empty stick into a cup and add hot water; stir to dissolve",
+      "src": "https://www.koreajoongangdaily.com/lifestyle/coffee-culture-spreading-in-north-korea/11826094"
+    },
+    {
+      "id": "recipe:kp-a616f888",
+      "n": "Vienna (wiener) coffee",
+      "ing": "Strong brewed coffee (espresso-based); unsweetened whipped cream",
+      "how": "Serve strong coffee topped with a generous dollop of whipped cream",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Pulls espresso shots for cappuccino and latte",
+      "src": "https://cafesba.com/en/node/127",
+      "m": "espresso"
+    },
+    {
+      "n": "Coffee grinder",
+      "use": "Grinds fresh beans for brewing",
+      "src": "https://cafesba.com/en/node/127",
+      "std": "Hand coffee grinder",
+      "m": "handmill",
+      "l": "boxmill"
+    },
+    {
+      "n": "Small roasting machine",
+      "use": "On-site roasting of single-origin beans at Pyongyang Hotel cafe",
+      "src": "https://www.chosonexchange.org/our-blog/2052",
+      "std": "Drum roaster",
+      "m": "drum"
+    },
+    {
+      "n": "Hand-drip pour-over set",
+      "use": "Slow pour-over brewing of filtered coffee",
+      "src": "https://www.chosonexchange.org/our-blog/2052",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:kp-pyolmuri_cafe-pyongyang",
+      "n": "Pyolmuri Café",
+      "city": "Pyongyang",
+      "kind": "ADRA bakery-cafe",
+      "t": "cafe",
+      "why": "Pyongyang's first international-style cafe, run by ADRA since 2005",
+      "order": "Swiss-style bakery items and Western dishes",
+      "addr": "Near Koryo Hotel, central Pyongyang",
+      "x": -1.94,
+      "y": -2.028,
+      "lat": 39.00932,
+      "lon": 125.73875,
+      "prec": "venue",
+      "rail": "Pyongyang Station (390 m)",
+      "bus": "평양역 (380 m)",
+      "g": "B",
+      "since": 2005,
+      "map": "https://www.google.com/maps/search/?api=1&query=39.009321%2C125.738747",
+      "src": "https://adventist.news/news/north-korea-adra-opens-bakerycafe-in-pyongyang"
+    },
+    {
+      "id": "venue:kp-helmut_sachers_ryongwang_coffee_shop-pyongyang",
+      "n": "Helmut Sachers / Ryongwang Coffee Shop",
+      "city": "Pyongyang",
+      "kind": "Viennese joint-venture cafe",
+      "t": "cafe",
+      "why": "Austrian-style steam coffee shop beside the capital's main square",
+      "order": "Wiener coffee with whipped cream, ~$4",
+      "addr": "Kim Il Sung Square, next to Central Art Museum",
+      "x": -1.923,
+      "y": -2.012,
+      "lat": 39.0197,
+      "lon": 125.75339,
+      "prec": "street",
+      "rail": "Sŭngri (310 m)",
+      "bus": "대동문 (1) (50 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Helmut%20Sachers%20/%20Ryongwang%20Coffee%20Shop%2C%20Kim%20Il%20Sung%20Square%2C%20next%20to%20Central%20Art%20Museum%2C%20North%20Korea",
+      "src": "https://www.uritours.com/blog/coffee-in-north-korea-pyongyang-hotel-cafe/"
+    },
+    {
+      "id": "venue:kp-haedanghwa_round_wonyeong_coffee_shop_6t-pyongyang",
+      "n": "Haedanghwa Round (Wonyeong) Coffee Shop, 6th floor",
+      "city": "Pyongyang",
+      "kind": "shopping-mall cafe",
+      "t": "cafe",
+      "why": "Round 24-hour cafe atop a 6-storey leisure mall with sauna and water park",
+      "order": "Coffee after the sauna-and-meal 'Haedanghwa course'",
+      "addr": "Munsu Street, Taedonggang District",
+      "x": -1.897,
+      "y": -1.996,
+      "lat": 39.0305,
+      "lon": 125.77535,
+      "prec": "street",
+      "hours": "24 hours",
+      "said": "6th-floor cafe of the 2013 six-story complex; sauna, meal then coffee is the classic Haedanghwa course; great for families.",
+      "saidSrc": "https://www.joongang.co.kr/article/21581067",
+      "caution": "Latest dated sign that it is open is from 2017",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Haedanghwa%20Round%20%28Wonyeong%29%20Coffee%20Shop%2C%206th%20floor%2C%20Munsu%20Street%2C%20Taedonggang%20District%2C%20North%20Korea",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "id": "venue:kp-gold_cup_coffeeshop-pyongyang",
+      "n": "Gold Cup Coffeeshop",
+      "city": "Pyongyang",
+      "kind": "retro cafe",
+      "t": "cafe",
+      "why": "Retro touchscreen-menu cafe attached to the Gold Cup restaurant",
+      "order": "Double espresso, $3.50",
+      "addr": "Attached to Gold Cup Restaurant, Pyongyang, North Korea",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "said": "A visitor found the double shot well-pulled, tasting of burnt chocolate and toast",
+      "saidSrc": "https://www.chosonexchange.org/our-blog/2014/7/29/gold-cup-coffeeshop",
+      "caution": "Latest dated sign that it is open is from 2014",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Gold%20Cup%20Coffeeshop%2C%20Attached%20to%20Gold%20Cup%20Restaurant%2C%20Pyongyang%2C%20North%20Korea%2C%20North%20Korea",
+      "src": "https://www.chosonexchange.org/our-blog/2014/7/29/gold-cup-coffeeshop"
+    },
+    {
+      "id": "venue:kp-kumrung_coffee_shop_kumrung_leisure_cent-pyongyang",
+      "n": "Kumrung Coffee Shop, Kumrung Leisure Centre",
+      "city": "Pyongyang",
+      "kind": "hipster cafe",
+      "t": "cafe",
+      "why": "North Korea's first stylish 'hipster' cafe with exposed brick, chalkboard menu and a China-trained barista",
+      "order": "Double espresso or vanilla latte with latte art",
+      "addr": "East bank of Taedong River, across Okryu Bridge",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "reach": "Between Ryugyong Restaurant and Golden Lane Bowling Alley, opposite Ryugyong Health Complex",
+      "said": "A Melbourne coffee snob found it 'pretty damn good,' with velvety crema and Instagram-worthy lattes",
+      "saidSrc": "https://www.youngpioneertours.com/inside-pyongyangs-first-hipster-cafe/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kumrung%20Coffee%20Shop%2C%20Kumrung%20Leisure%20Centre%2C%20East%20bank%20of%20Taedong%20River%2C%20across%20Okryu%20Bridge%2C%20North%20Korea",
+      "src": "https://cafesba.com/en/node/127"
+    },
+    {
+      "id": "venue:kp-mansugyo_soft_drink_shop-pyongyang",
+      "n": "Mansugyo Soft Drink Shop",
+      "city": "Pyongyang",
+      "kind": "soft-drink shop",
+      "t": "cafe",
+      "why": "Cozy riverside shop with a distinctive flower-petal-shaped roof",
+      "order": "Coffee and tea with river views",
+      "addr": "Pothong River bank",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mansugyo%20Soft%20Drink%20Shop%2C%20Pothong%20River%20bank%2C%20North%20Korea",
+      "src": "http://rki.kbs.co.kr/service/contents_view.htm?board_code=korea_today&board_seq=446808&id=&lang=e&menu_cate=northkorea&page=5"
+    },
+    {
+      "id": "venue:kp-pyongyang_hotel_observatory_coffee_shop-pyongyang",
+      "n": "Pyongyang Hotel Observatory Coffee Shop",
+      "city": "Pyongyang",
+      "kind": "specialty cafe",
+      "t": "cafe",
+      "why": "Pioneer of hand-drip coffee on the 5th floor with Taedong River views",
+      "order": "Hand-drip or Dutch coffee",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Pyongyang%20Hotel%20Observatory%20Coffee%20Shop%2C%20Pyongyang%2C%20North%20Korea",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "id": "venue:kp-silver_bells_eunbangul_coffee_shop_choso-pyongyang",
+      "n": "Silver Bells (Eunbangul) Coffee Shop, Choson Central History Museum",
+      "city": "Pyongyang",
+      "kind": "Viennese cafe",
+      "t": "museum",
+      "why": "Serves strong Viennese 'wiener' coffee that out-of-town visitors seek out",
+      "order": "Vienna (Wiener) coffee with whipped cream",
+      "addr": "Choson Central History Museum, Kim Il-sung Square, Pyongyang, North Korea",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "said": "Serves Viennese (\"winna\") coffee — strong coffee topped with whipped cream, soft and sweet; a must-visit for visitors coming to Pyongyang.",
+      "saidSrc": "https://www.joongang.co.kr/article/21581067",
+      "caution": "Latest dated sign that it is open is from 2017",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Silver%20Bells%20%28Eunbangul%29%20Coffee%20Shop%2C%20Choson%20Central%20History%20Museum%2C%20Choson%20Central%20History%20Museum%2C%20Kim%20Il-sung%20Square%2C%20Pyongyang%2C%20North%20Korea%2C%20North%20Korea",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "id": "venue:kp-sunan_international_airport_coffee_shop-pyongyang",
+      "n": "Sunan International Airport Coffee Shop",
+      "city": "Pyongyang",
+      "kind": "airport cafe",
+      "t": "cafe",
+      "why": "Surprisingly modern coffee shop at the country's only international airport",
+      "order": "Cappuccino served with a vanilla wafer",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sunan%20International%20Airport%20Coffee%20Shop%2C%20Pyongyang%2C%20North%20Korea",
+      "src": "https://www.uritours.com/blog/coffee-in-north-korea-pyongyang-hotel-cafe/"
+    },
+    {
+      "id": "venue:kp-sunrise_haemaji_restaurant_coffee_shop_c-pyongyang",
+      "n": "Sunrise (Haemaji) Restaurant Coffee Shop, Changjon Street",
+      "city": "Pyongyang",
+      "kind": "restaurant cafe",
+      "t": "cafe",
+      "why": "Where Kim Jong-un was seen drinking coffee with Ri Sol-ju in 2012",
+      "order": "Black coffee plus world-famous breads",
+      "addr": "Changjon Street, Pyongyang, North Korea (Haemaji Restaurant)",
+      "x": -1.924,
+      "y": -2.012,
+      "lat": 39.01966,
+      "lon": 125.75262,
+      "prec": "city",
+      "said": "Cappuccino cost 4.60 USD; a Singaporean coffee expert rated the coffee 8/10, impressed by well-trained baristas and professional machine.",
+      "saidSrc": "https://dprk360.com/inside-north-korea/changjon-street/651/",
+      "caution": "Latest dated sign that it is open is from 2017",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sunrise%20%28Haemaji%29%20Restaurant%20Coffee%20Shop%2C%20Changjon%20Street%2C%20Changjon%20Street%2C%20Pyongyang%2C%20North%20Korea%20%28Haemaji%20Restaurant%29%2C%20North%20Korea",
+      "src": "http://rki.kbs.co.kr/service/contents_view.htm?board_code=korea_today&board_seq=446808&id=&lang=e&menu_cate=northkorea&page=5"
+    }
+  ],
+  "towns": [["Pyongyang", -1.921, -1.991, 3222000], ["Kaesŏng", -0.999, -3.607, 338155], ["Sunan", -1.988, -1.734, 36671]],
+  "customs": [
+    {
+      "n": "Coffee as a bribe",
+      "d": "In provincial cities, officials buy coffee and sugar in turn and use imported coffee as a bribe replacing cigarettes.",
+      "src": "https://www.rfa.org/english/news/korea/north-korea-coffee-04172024172822.html"
+    },
+    {
+      "n": "Coffee as hospitality status",
+      "d": "Coffee was long derided as the taste of capitalism; now offering it to guests at home or a factory is a sign of respect among officials.",
+      "src": "https://www.rfa.org/english/news/korea/north-korea-coffee-04172024172822.html"
+    },
+    {
+      "n": "Haedanghwa course",
+      "d": "At Haedanghwa complex the ritual is sauna, then meal, then the 6th-floor coffee shop, open 24 hours.",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "n": "Prefer foreign coffee",
+      "d": "Foreign-made or South Korean instant coffee is prized over domestic; traders bribe customs to smuggle it in, claiming a chosonjok factory made it.",
+      "src": "https://www.dailynk.com/english/north-korea-coffee-culture-grows-more-mainstream/"
+    },
+    {
+      "n": "Regional price gap",
+      "d": "In South Hamgyong a cup costs 3,000-5,000 won, more than a bottle of soju, so ordinary residents rarely dare drink it.",
+      "src": "https://www.rfa.org/english/news/korea/north-korea-coffee-04172024172822.html"
+    },
+    {
+      "n": "Two-tier pricing",
+      "d": "Foreigners are charged at the official rate, around US$5 per cup, far above the local 3,000-5,000 won price.",
+      "src": "https://www.rfa.org/english/news/korea/north-korea-coffee-04172024172822.html"
+    }
+  ],
+  "words": [
+    {
+      "n": "eoreummul dun amerikano (얼음물 둔 아메리카노)",
+      "d": "Americano with ice water - iced americano",
+      "use": "Ordering iced americano",
+      "src": "https://www.donga.com/news/Politics/article/all/20200720/102069829/1"
+    },
+    {
+      "n": "계산해 주십시오 (kyesanhe jusipsio)",
+      "d": "The bill, please",
+      "use": "Requesting the check",
+      "src": "https://koryotalk.com/en/news/korean-phrasebook-russian/"
+    },
+    {
+      "n": "막대 커피 (makdae kopi)",
+      "d": "Stick coffee - South Korean instant mix sachets",
+      "use": "Ordering instant mix coffee",
+      "src": "https://www.donga.com/news/Politics/article/all/20200720/102069829/1"
+    },
+    {
+      "n": "메뉴 주십시오 (menyu jusipsio)",
+      "d": "The menu, please",
+      "use": "Asking to see options",
+      "src": "https://koryotalk.com/en/news/korean-phrasebook-russian/"
+    },
+    {
+      "n": "윈나커피 (winna kopi)",
+      "d": "Viennese coffee, strong black topped with cream",
+      "use": "Ordering the Vienna-style drink",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "n": "커피 한잔 주십시오 (k'ŏphi hanjan jusipsio)",
+      "d": "A cup of coffee, please (DPRK polite form)",
+      "use": "Ordering a single coffee",
+      "src": "https://koryotalk.com/en/news/korean-phrasebook-russian/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Cafe Kumrung",
+      "p": "600 KPW",
+      "y": 2018,
+      "city": "Pyongyang",
+      "src": "https://www.koreaherald.com/article/1829555"
+    },
+    {
+      "n": "Cup of coffee in general shop",
+      "p": "5,000 KPW (~US$0.60)",
+      "y": 2019,
+      "city": "Pyongyang",
+      "src": "https://www.dailynk.com/english/north-korea-coffee-culture-grows-more-mainstream/"
+    },
+    {
+      "n": "Espresso at Cafe Kumrung",
+      "p": "400 KPW",
+      "y": 2018,
+      "city": "Pyongyang",
+      "src": "https://www.koreaherald.com/article/1829555"
+    },
+    {
+      "n": "Ground coffee 200g",
+      "p": "50,000-80,000 KPW (US$6-10)",
+      "y": 2024,
+      "city": "South Hamgyong",
+      "src": "https://www.rfa.org/english/news/korea/north-korea-coffee-04172024172822.html"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Haedanghwa Complex cafe",
+      "city": "Pyongyang",
+      "d": "24-hour espresso bar on the 6th floor",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "n": "Kaesong Koryo Ginseng Coffee",
+      "city": "Kaesong",
+      "d": "Ginseng-flavoured instant coffee; a domestic specialty",
+      "src": "https://www.dailynk.com/english/north-korea-coffee-culture-grows-more-mainstream/"
+    },
+    {
+      "n": "Pyongyang Hotel Observatory Cafe",
+      "city": "Pyongyang",
+      "d": "Roasts fresh single-origin beans; try Dutch and hand-drip coffee",
+      "src": "https://www.joongang.co.kr/article/17543941"
+    },
+    {
+      "n": "Sambok (Myo Hyang Sae Hoe JV)",
+      "city": "Pyongyang",
+      "d": "Domestic instant stick coffee mix; buy the 12g packets",
+      "src": "https://www.dailynk.com/english/north-korea-coffee-culture-grows-more-mainstream/"
+    },
+    {
+      "n": "Taedong River cafe",
+      "city": "Pyongyang",
+      "d": "Espresso-machine coffee; also sells waffles",
+      "src": "https://www.yna.co.kr/view/AKR20131015072300014"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Pyongyang coffee shop",
+      "y": "2011",
+      "s": 2011,
+      "d": "First Western-style coffee shop opens at Pyongyang Hotel.",
+      "src": "https://www.donga.com/news/Politics/article/all/20200720/102069829/1"
+    },
+    {
+      "n": "Leader's cafe visit",
+      "y": "2012",
+      "s": 2012,
+      "d": "Kim Jong-un and Ri Sol-ju seen at Haemaji Restaurant coffee shop, broadcast on state TV.",
+      "src": "https://www.donga.com/news/Politics/article/all/20200720/102069829/1"
+    },
+    {
+      "n": "First artisan cafe",
+      "y": "2013",
+      "s": 2013,
+      "d": "First artisan third-wave cafe with single-origin beans and a roaster opens at Pyongyang Hotel.",
+      "src": "https://en.antaranews.com/news/88512/first-artisan-coffee-shop-opens-in-n-korea"
+    },
+    {
+      "n": "Airport coffee shops",
+      "y": "2015",
+      "s": 2015,
+      "d": "Coffee shops at Sunan International Airport open after terminal expansion.",
+      "src": "https://www.joongang.co.kr/article/21581067"
+    },
+    {
+      "n": "Sambok brand launch",
+      "y": "2016",
+      "s": 2016,
+      "d": "Sambok instant stick coffee launched in Kaesong, Sinuiju and Pyongyang.",
+      "src": "https://www.joongang.co.kr/article/20408026"
+    }
+  ],
+  "ritual": {"k": "pour", "recipe": "recipe:kp-93f885ed"}
+}

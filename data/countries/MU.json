@@ -1,0 +1,644 @@
+{
+  "iso": "MU",
+  "name": "Mauritius",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Coffee first reached Mauritius in 1715 as Mocha Arabica from Yemen, planted near the village of Moka, before rust and sugar cane displaced it. The Chamarel estate revived it in 1967, hand-harvesting at 280 m on volcanic soil. Home-made caramelised, mortar-pounded coffee remains a family tradition in the highlands.",
+  "cultureSrc": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/",
+  "growing": "About 35,000 kg of coffee cherries per year (2025), from a ~12–16 ha Arabica plantation in Chamarel, southwest Mauritius; roughly one tonne of finished beans. Source year 2025.",
+  "growingSrc": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/",
+  "capital": "Port Louis",
+  "lang": "fr-FR",
+  "top": 701,
+  "intro": {"year": "1715", "sort": 1715, "frm": "yemen", "by": "French East India Company"},
+  "beans": [
+    {
+      "n": "Arabica K7",
+      "sp": "Coffea arabica",
+      "where": "Chamarel",
+      "note": "Main variety, from Kenya, grown at ~280 m on volcanic soil.",
+      "src": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Chamarel",
+      "note": "About 2% of the crop; smoky, bold, leathery notes.",
+      "src": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Coffea mauritiana",
+      "sp": "Coffea mauritiana",
+      "note": "Wild, naturally caffeine-free endemic (also Réunion), found in native forest.",
+      "src": "https://www.fao.org/fileadmin/templates/agphome/documents/PGR/SoW1/asia/MAURITIU.PDF",
+      "shape": "wild"
+    },
+    {
+      "n": "Coffea macrocarpa",
+      "sp": "Coffea macrocarpa",
+      "note": "Endemic wild shrub with very large cherries.",
+      "src": "https://www.fao.org/fileadmin/templates/agphome/documents/PGR/SoW1/asia/MAURITIU.PDF",
+      "shape": "arabica"
+    },
+    {
+      "n": "Coffea myrtifolia",
+      "sp": "Coffea myrtifolia",
+      "note": "Endemic wild tall shrub with small leaves.",
+      "src": "https://www.fao.org/fileadmin/templates/agphome/documents/PGR/SoW1/asia/MAURITIU.PDF",
+      "shape": "arabica"
+    },
+    {
+      "n": "Cattura",
+      "sp": "Arabica",
+      "where": "Chamarel",
+      "note": "Listed with K7 on an importer's washed Chamarel lot from the southwestern highlands.",
+      "src": "https://www.tumbukacoffee.com/en/products/mauritius-chamarel-washed",
+      "shape": "arabica"
+    },
+    {
+      "n": "Excelsa",
+      "where": "Chamarel",
+      "note": "Grown at the Chamarel plantation alongside Arabica and Liberica, with Arabica as the largest share.",
+      "src": "https://chamarel7colouredearth.com/blog/chamarel-coffee-story-mauritius/",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Mocha",
+      "sp": "Arabica",
+      "where": "Moka",
+      "note": "Early Mauritian coffee came from Mocha in Yemen and was associated with the Moka growing area.",
+      "src": "https://belombrepedia.belombre.com/en/content/chamarel-land-coffee",
+      "shape": "mokka"
+    },
+    {"n": "Caturra", "shape": "bourbon", "par": [["mutation of", "Bourbon"]]},
+    {"n": "Mokka", "shape": "mokka", "par": [["mutation of", "Bourbon"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:case-noyale-processing-station-mauritius",
+      "n": "Case Noyale processing station",
+      "x": -2.552,
+      "y": -2.859,
+      "area": "Case Noyale, coastal village south of Chamarel",
+      "proc": "Cherries are soaked, fermented, dried and roasted at about 200-205 °C.",
+      "near": "Chamarel",
+      "lat": -20.4225,
+      "lon": 57.38389,
+      "visit": "No public tour was stated; it is the downstream processing site for Chamarel cherries.",
+      "src": "https://belombrepedia.belombre.com/en/content/chamarel-land-coffee"
+    },
+    {
+      "id": "region:chamarel-les-rouleaux-mauritius",
+      "n": "Chamarel / Les Rouleaux",
+      "x": -2.552,
+      "y": -2.859,
+      "area": "Chamarel, Les Rouleaux, near Seven Coloured Earth, Black River district",
+      "alt": "About 280 m",
+      "lo": 280,
+      "hi": 280,
+      "harvest": "May to September, picked in several passes",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed, honey or natural; pulped, fermented, washed, dried to about 11% moisture",
+      "vars": "Arabica K7, Cattura, Liberica and Excelsa",
+      "cup": "Cupping notes include vanilla, cocoa, tropical fruit, bergamot, plum, milk chocolate and almonds.",
+      "near": "Chamarel",
+      "lat": -20.4225,
+      "lon": 57.38389,
+      "visit": "Book a guided plantation walk and cupping at 7 Coloured Earth Road, Chamarel, daily at 09:00, 11:00, 13:00 or 15:00.",
+      "src": "https://labelleilemaurice.com/en/things-to-do/riviere-noire/visite-plantation-de-cafe-chamarel-1088184"
+    },
+    {
+      "id": "region:moka-historical-coffee-area-mauritius",
+      "n": "Moka historical coffee area",
+      "x": -0.6,
+      "y": 0.482,
+      "area": "Moka region",
+      "vars": "Mocha landrace",
+      "near": "Moka",
+      "lat": -20.21904,
+      "lon": 57.51083,
+      "visit": "Historic site only; no current coffee-farm visit was stated.",
+      "src": "https://belombrepedia.belombre.com/en/content/chamarel-land-coffee"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:mu-e35d2fe8",
+      "n": "Café fait maison (Chamarel home-made coffee)",
+      "ing": "Dried Chamarel coffee beans, white sugar, water",
+      "how": "Roast beans in a cast-iron pan over wood fire until carbon black; add sugar to make caramel, cool into hard pieces, pound fine in a forged-iron mortar, then filter and brew hot.",
+      "src": "https://tasting.mu/street-food-restaurants-ile-maurice/chamarel-ou-lart-de-preparer-du-cafe-fait-maison/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Karaye lafont",
+      "use": "Cast-iron pan for roasting dried beans over wood fire until carbonised",
+      "src": "https://tasting.mu/street-food-restaurants-ile-maurice/chamarel-ou-lart-de-preparer-du-cafe-fait-maison/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "pan"
+    },
+    {
+      "n": "Mortier en fer forgé",
+      "use": "Forged-iron mortar to pound caramelised coffee into powder",
+      "src": "https://tasting.mu/street-food-restaurants-ile-maurice/chamarel-ou-lart-de-preparer-du-cafe-fait-maison/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "hawan"
+    },
+    {
+      "n": "Filtre en tissu",
+      "use": "Cloth filter and jug to draw the brewed café à la mauricienne",
+      "src": "https://tasting.mu/street-food-restaurants-ile-maurice/chamarel-ou-lart-de-preparer-du-cafe-fait-maison/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mu-chamarel_coffee_plantation-chamarel",
+      "n": "Chamarel Coffee Plantation",
+      "city": "Chamarel",
+      "kind": "Coffee plantation & tour",
+      "t": "farm",
+      "why": "Mauritius' only coffee farm; the source of the island's homegrown Arabica.",
+      "order": "Cupping of the Grand Cru K7 blend",
+      "addr": "Chamarel 7 Coloured Earth Geopark, Les Rouleaux",
+      "x": -2.464,
+      "y": -3.136,
+      "lat": -20.43935,
+      "lon": 57.38957,
+      "prec": "venue",
+      "hours": "Coffee tour by booking",
+      "web": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-20.439353%2C57.38957",
+      "src": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/"
+    },
+    {
+      "id": "venue:mu-kuumba_coffee-black_river",
+      "n": "Kuumba Coffee",
+      "city": "Black River",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "West-coast specialty roaster with poolside seating and ethically sourced beans.",
+      "order": "Dirty chai or specialty espresso",
+      "addr": "La Petite Palmeraie, Rivière Noire (m937+9M)",
+      "x": -2.856,
+      "y": -1.613,
+      "lat": -20.34656,
+      "lon": 57.36419,
+      "prec": "venue",
+      "web": "https://kuumba.mu/",
+      "reach": "On the main road, away from the noise",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-20.346563%2C57.364187",
+      "src": "https://kuumba.mu/"
+    },
+    {
+      "id": "venue:mu-artisan_coffee-port_louis",
+      "n": "Artisan Coffee",
+      "city": "Port Louis",
+      "kind": "Coffee chain",
+      "t": "cafe",
+      "why": "Island-wide Mauritian coffee chain with a Port Louis heritage location.",
+      "order": "Espresso or eggtart",
+      "addr": "16 Sir William Newton St",
+      "x": -0.712,
+      "y": 1.416,
+      "lat": -20.1621,
+      "lon": 57.50354,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30–16:30, Sat 9:00–16:00, Sun closed",
+      "web": "https://www.artisancoffee.mu/",
+      "rail": "Place d'Armes (310 m)",
+      "bus": "Port Louis Immigration (270 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-20.162101%2C57.50354",
+      "src": "https://www.artisancoffee.mu/location"
+    },
+    {
+      "id": "venue:mu-cafe_de_la_presse-port_louis",
+      "n": "Café de la Presse",
+      "city": "Port Louis",
+      "kind": "Historic industrial-chic café",
+      "t": "heritage",
+      "why": "Loft café in a heritage stone building at the capital's heart.",
+      "order": "Café with a cheesecake or red velvet",
+      "addr": "RGP2+F6P, La Chaussée",
+      "x": -0.758,
+      "y": 1.389,
+      "lat": -20.16379,
+      "lon": 57.50058,
+      "prec": "venue",
+      "hours": "Mon–Fri 8:30–16:30, Sat 8:30–12:30, Sun closed",
+      "web": "https://m.facebook.com/cafedelapressemauritius/",
+      "reach": "Up a staircase in an old stone building, across from Dragon Electronics",
+      "rail": "Place d'Armes (280 m)",
+      "bus": "Air Mauritius (110 m)",
+      "said": "A chic, cosy loft-style oasis in chaotic Port Louis, lovely decor and good coffee.",
+      "saidSrc": "https://wanderlog.com/place/details/2451255/cafe-de-la-presse",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-20.163788%2C57.500578",
+      "src": "https://wanderlog.com/place/details/2451255/cafe-de-la-presse"
+    },
+    {
+      "id": "venue:mu-coffee_shore-tamarin",
+      "n": "Coffee Shore",
+      "city": "Tamarin",
+      "kind": "Beachside café",
+      "t": "cafe",
+      "why": "Early-morning beachside gem using JIVA beans, toes-in-the-sand brew.",
+      "order": "Cappuccino",
+      "addr": "Anthurium Ln, Tamarin (near Veranda Tamarin Hotel)",
+      "x": -2.665,
+      "y": -1.314,
+      "lat": -20.32838,
+      "lon": 57.37664,
+      "prec": "street",
+      "hours": "Mon–Sat 6:30–12:00, Sun 8:00–12:00",
+      "web": "https://www.instagram.com/coffeeshoretamarin/",
+      "reach": "On the main lane leading to the beach, near Veranda Tamarin",
+      "said": "The only early-opening spot with real beans and a proper machine; daily morning stop.",
+      "saidSrc": "https://restaurants.mu/restaurant/coffee-shore-tamarin-bay--ChIJyyjIOwBDfCERisIKu7KzXk4",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20Shore%2C%20Anthurium%20Ln%2C%20Tamarin%20%28near%20Veranda%20Tamarin%20Hotel%29%2C%20Mauritius",
+      "src": "https://restaurants.mu/restaurant/coffee-shore-tamarin-bay--ChIJyyjIOwBDfCERisIKu7KzXk4"
+    },
+    {
+      "id": "venue:mu-kind_coffee-la_gaulette",
+      "n": "Kind Coffee",
+      "city": "La Gaulette",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Quiet hidden village spot serving Bluebird single-origin and April-brewed filter.",
+      "order": "Flat white or iced americano",
+      "addr": "MU, La Gaulette 91101",
+      "x": -2.962,
+      "y": -3.007,
+      "lat": -20.43148,
+      "lon": 57.35722,
+      "prec": "street",
+      "hours": "Daily 8:00–16:00",
+      "web": "https://www.instagram.com/drinkkindcoffee/",
+      "said": "A hidden village gem worth the drive, with superb, consistent coffee.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g1639466-d27940775-Reviews-Kind_Coffee-La_Gaulette.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kind%20Coffee%2C%20MU%2C%20La%20Gaulette%2091101%2C%20Mauritius",
+      "src": "https://roasterroute.com/mauritius/kind-coffee/"
+    },
+    {
+      "id": "venue:mu-palais_de_barbizon-chamarel",
+      "n": "Palais de Barbizon",
+      "city": "Chamarel",
+      "kind": "Traditional home-made coffee venue",
+      "t": "heritage",
+      "why": "Family table d'hôte still roasting and pounding coffee by the ancestral method.",
+      "order": "The home-made Chamarel coffee",
+      "addr": "Route Sainte Anne",
+      "x": -2.438,
+      "y": -2.905,
+      "lat": -20.42531,
+      "lon": 57.39127,
+      "prec": "city",
+      "hours": "Daily 12:00–16:00",
+      "reach": "Off the small main road leading to Saint Anne church",
+      "said": "Rico roasts, caramelises and pounds local beans by the old method for a caramel-note cup.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g1168948-d1733765-Reviews-or15-Le_Palais_de_Barbizon-Chamarel.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Palais%20de%20Barbizon%2C%20Route%20Sainte%20Anne%2C%20Mauritius",
+      "src": "https://tasting.mu/street-food-restaurants-ile-maurice/chamarel-ou-lart-de-preparer-du-cafe-fait-maison/"
+    },
+    {
+      "id": "venue:mu-jiva_coffee_and_roastery-black_river",
+      "n": "JIVA Coffee and Roastery",
+      "city": "Black River",
+      "kind": "Roastery & café",
+      "t": "roastery",
+      "why": "On-island roastery with 'Made in Moris' certified, self-roasted beans.",
+      "order": "Cortado or cappuccino",
+      "addr": "Black River Road, La Preneuse",
+      "x": -2.804,
+      "y": -1.791,
+      "lat": -20.35743,
+      "lon": 57.3676,
+      "prec": "street",
+      "hours": "Mon–Fri 8:00–16:15, Sat 8:00–15:45, Sun closed",
+      "web": "https://www.jivacoffee.mu/",
+      "reach": "Next to London Way",
+      "bus": "La Preneuse (280 m)",
+      "said": "A relaxed hidden-gem roastery whose locally roasted coffee and cortado are superb.",
+      "saidSrc": "https://wanderlog.com/place/details/15813332/jiva-coffee-and-roastery",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=JIVA%20Coffee%20and%20Roastery%2C%20Black%20River%20Road%2C%20La%20Preneuse%2C%20Mauritius",
+      "src": "https://wanderlog.com/place/details/15813332/jiva-coffee-and-roastery"
+    },
+    {
+      "id": "venue:mu-cafe_la_fournaise-riche_terre",
+      "n": "Café La Fournaise",
+      "city": "Riche Terre",
+      "kind": "Specialty roastery",
+      "t": "roastery",
+      "why": "The island's first specialty roastery, operating in Riche Terre since 1990.",
+      "order": "Freshly roasted single-origin beans",
+      "addr": "Royal Road, Zone Industrielle, Riche Terre 21814",
+      "x": -0.53,
+      "y": 1.964,
+      "lat": -20.12872,
+      "lon": 57.51539,
+      "prec": "city",
+      "hours": "Mon–Fri 8:00–17:00",
+      "web": "https://cafelafournaise.com/",
+      "g": "C",
+      "since": 1990,
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20La%20Fournaise%2C%20Royal%20Road%2C%20Zone%20Industrielle%2C%20Riche%20Terre%2021814%2C%20Mauritius",
+      "src": "https://cafelafournaise.com/"
+    },
+    {
+      "id": "venue:mu-ifu_coffee_breakfast_co-trou_aux_biches",
+      "n": "IFU Coffee, Breakfast & Co",
+      "city": "Trou aux Biches",
+      "kind": "Beachside specialty café",
+      "t": "cafe",
+      "why": "Highly rated beachside specialty spot with homemade cakes and cinnamon rolls.",
+      "order": "Cold brew or filter coffee",
+      "addr": "Morcellement Jhuboo, 22308",
+      "x": -0.201,
+      "y": 3.353,
+      "lat": -20.04413,
+      "lon": 57.53675,
+      "prec": "city",
+      "hours": "Tue–Fri 7:00–16:00, Sat–Sun 8:00–17:00, Mon closed",
+      "reach": "A short walk from the shore",
+      "said": "High-quality filter coffee, smooth espresso and excellent cold brew near the shore.",
+      "saidSrc": "https://exa.ai/library/place/wg44xqw1x14",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=IFU%20Coffee%2C%20Breakfast%20%26%20Co%2C%20Morcellement%20Jhuboo%2C%2022308%2C%20Mauritius",
+      "src": "https://exa.ai/library/place/wg44xqw1x14"
+    }
+  ],
+  "towns": [
+    ["Port Louis", -0.784, 1.419, 155226],
+    ["Trou aux Biches", 0.009, 3.536, 14706],
+    ["Grand Baie", 0.468, 3.779, 12173],
+    ["Moka", -0.6, 0.482, 9364],
+    ["Tamarin", -2.759, -1.268, 4371],
+    ["Chamarel", -2.552, -2.859, 723],
+    ["Black River", -1.6, 0.868, 0],
+    ["La Gaulette", -2.962, -3.007, 0],
+    ["Riche Terre", -0.53, 1.964, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 836.0],
+      ["2015", 659.0],
+      ["2016", 1035.0],
+      ["2017", 1664.0],
+      ["2018", 1705.0],
+      ["2019", 1606.0],
+      ["2020", 1601.0],
+      ["2021", 1417.0],
+      ["2022", 2065.0],
+      ["2023", 1559.0]
+    ],
+    "per_capita_consumption": [["2019", 1.26], ["2020", 1.26], ["2021", 1.12], ["2022", 1.63]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Ask for fresh brew",
+      "d": "In smaller towns you may be served instant coffee unless you ask for filter or espresso.",
+      "src": "https://mauritiusassist.com/blog/mauritian-tea-and-coffee"
+    },
+    {
+      "n": "Coastal café habit",
+      "d": "Beach cafés in Grand Baie and Flic en Flac serve coffee and cold drinks.",
+      "src": "https://mauritiusassist.com/blog/mauritian-tea-and-coffee"
+    },
+    {
+      "n": "Confirm sweetness",
+      "d": "Milk and sugar are often added by default; ask if you want it plain or less sweet.",
+      "src": "https://mauritiusassist.com/blog/mauritian-tea-and-coffee"
+    },
+    {
+      "n": "Port Louis waterfront",
+      "d": "Cafés around Caudan Waterfront are a typical urban coffee pause in Port Louis.",
+      "src": "https://mauritiusassist.com/blog/mauritian-tea-and-coffee"
+    }
+  ],
+  "words": [
+    {
+      "n": "Ki ou pou pran?",
+      "d": "What will you have?",
+      "use": "What a waiter asks.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "Mo kapav komann?",
+      "d": "Can I order?",
+      "use": "Ask to order; komann means to order.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "Mo pou pran enn kafe, silvouple",
+      "d": "I'll have a coffee, please.",
+      "use": "Natural polite order.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "Vwala!",
+      "d": "Here you are!",
+      "use": "Heard when the drink arrives.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "dile",
+      "d": "Milk.",
+      "use": "Ask for a little milk: Enn tigit dile, silvouple.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "disik",
+      "d": "Sugar.",
+      "use": "Ask or decline sugar: Ou pran disik? / Mo pa pran disik.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "kafe",
+      "d": "Coffee.",
+      "use": "Basic word for coffee.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    },
+    {
+      "n": "silvouple",
+      "d": "Please.",
+      "use": "Add to any request.",
+      "src": "https://creolemauritius.com/lesson/ordering-food-at-the-cafe/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Coffee & Co. / Mauritius Coffee Festival",
+      "d": "Island's first dedicated coffee festival, with latte-art competition, talks and tastings.",
+      "when": "August 2025",
+      "m": 8,
+      "city": "Moka",
+      "x": -0.6,
+      "y": 0.482,
+      "src": "https://platformafrica.com/2025/09/15/mauritius-coffee-festival-brews-the-islands-first-ever-coffee-celebration-coffee-co/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino regular at Artisan Coffee",
+      "p": "Rs 110",
+      "y": 2026,
+      "city": "Port Louis",
+      "src": "https://restaurants.mu/restaurant/artisan-coffee-sir-william-newton-port-louis--ChIJ0cHAyVRQfCERKCZQUi-Skpk"
+    },
+    {
+      "n": "Espresso regular at Artisan Coffee",
+      "p": "Rs 100",
+      "y": 2026,
+      "city": "Port Louis",
+      "src": "https://restaurants.mu/restaurant/artisan-coffee-sir-william-newton-port-louis--ChIJ0cHAyVRQfCERKCZQUi-Skpk"
+    },
+    {"n": "JIVA Cardinal 225g beans", "p": "Rs 440", "y": 2026, "city": "Black River", "src": "https://jivacoffee.mu/"},
+    {
+      "n": "Tumbuka Mauritius Chamarel washed, entry size",
+      "p": "MUR 980",
+      "y": 2026,
+      "city": "Mauritius",
+      "src": "https://www.tumbukacoffee.com/en"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café La Fournaise",
+      "city": "Mauritius",
+      "d": "Weekly-roasted specialty coffee from Brazil, Colombia, Ethiopia and others.",
+      "web": "https://cafelafournaise.com",
+      "src": "https://cafelafournaise.com/"
+    },
+    {
+      "n": "Café de Chamarel",
+      "city": "Chamarel / Case Noyale",
+      "d": "Buy Grand Cru, Premium or Grand Matin, the island's home-grown Arabica ranges.",
+      "web": "https://agria.mu",
+      "src": "https://agria.mu/en/chamarel-coffee-the-only-coffee-grown-in-mauritius/"
+    },
+    {
+      "n": "Dodo Café",
+      "city": "Riche-Terre",
+      "d": "Artisan roasted blends and compostable coffee capsules.",
+      "web": "https://www.dodocafemauritius.com",
+      "src": "https://www.dodocafemauritius.com/pages/notre-histoire-1"
+    },
+    {
+      "n": "JIVA Coffee",
+      "city": "Black River",
+      "d": "Fair-trade Arabica blends such as Cardinal and Organica.",
+      "web": "https://jivacoffee.mu",
+      "src": "https://jivacoffee.mu/"
+    },
+    {
+      "n": "Mission Coffee",
+      "city": "Mauritius",
+      "d": "Small-batch single origins and milk-friendly blends.",
+      "web": "https://www.missioncoffee.mu",
+      "src": "https://www.missioncoffee.mu/"
+    },
+    {
+      "n": "Tumbuka Coffee",
+      "city": "Mauritius",
+      "d": "Small-batch specialty beans, including washed Mauritius Chamarel.",
+      "web": "https://www.tumbukacoffee.com",
+      "src": "https://www.tumbukacoffee.com/en"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee arrives",
+      "y": "1715",
+      "s": 1715,
+      "d": "Coffee was first introduced to Mauritius by the French East India Company.",
+      "src": "https://www.business-magazine.mu/industrie-locale/the-directory-of-the-local-industry-le-cafe-de-chamarel-c-o-case-noyale-ltd/"
+    },
+    {
+      "n": "First coffee introduction",
+      "y": "1715",
+      "s": 1715,
+      "d": "Mocha coffee plants from Yemen reached Mauritius under the French East India Company, brought by Guillaume Dufresne.",
+      "src": "https://belombrepedia.belombre.com/en/content/chamarel-land-coffee"
+    },
+    {
+      "n": "Moka coffee concessions",
+      "y": "1723",
+      "s": 1723,
+      "d": "Thirteen coffee-growing land concessions were granted in the Moka area, making it an early coffee micro-region.",
+      "src": "https://belombrepedia.belombre.com/en/content/chamarel-land-coffee"
+    },
+    {
+      "n": "Colonial coffee decline",
+      "y": "1740s",
+      "s": 1740,
+      "d": "Labourdonnais discouraged coffee planting as world prices fell and Bourbon consolidated coffee production.",
+      "src": "https://belombrepedia.belombre.com/en/content/chamarel-land-coffee"
+    },
+    {
+      "n": "Bel Ombre acquisition",
+      "y": "1961",
+      "s": 1961,
+      "d": "Bel Ombre Sugar Company acquired the Chamarel and Case Noyale lands, later launching the modern coffee project.",
+      "src": "https://chamarel7colouredearth.com/blog/chamarel-coffee-story-mauritius/"
+    },
+    {
+      "n": "Bel Ombre restart",
+      "y": "1961",
+      "s": 1961,
+      "d": "Bel Ombre acquired Chamarel and Case Noyale land and began the coffee project.",
+      "src": "https://www.business-magazine.mu/industrie-locale/the-directory-of-the-local-industry-le-cafe-de-chamarel-c-o-case-noyale-ltd/"
+    },
+    {
+      "n": "Chamarel replanting",
+      "y": "1967",
+      "s": 1967,
+      "d": "First Arabica coffee trees were planted at Chamarel after advice from Belgian-Congolese coffee specialist Oswald du Chasteleer.",
+      "src": "https://chamarel7colouredearth.com/blog/chamarel-coffee-story-mauritius/"
+    },
+    {
+      "n": "Planting begins",
+      "y": "1967",
+      "s": 1967,
+      "d": "First coffee trees were planted and the Café de Chamarel factory started processing.",
+      "src": "https://www.business-magazine.mu/industrie-locale/the-directory-of-the-local-industry-le-cafe-de-chamarel-c-o-case-noyale-ltd/"
+    },
+    {
+      "n": "First harvest",
+      "y": "1970",
+      "s": 1970,
+      "d": "Case Noyale made the first coffee harvest.",
+      "src": "https://www.business-magazine.mu/industrie-locale/the-directory-of-the-local-industry-le-cafe-de-chamarel-c-o-case-noyale-ltd/"
+    },
+    {
+      "n": "First modern harvest",
+      "y": "1970",
+      "s": 1970,
+      "d": "The Chamarel plantation produced its first harvest, establishing Mauritius' surviving coffee production.",
+      "src": "https://chamarel7colouredearth.com/blog/chamarel-coffee-story-mauritius/"
+    },
+    {
+      "n": "Expansion",
+      "y": "2008-2013",
+      "s": 2008,
+      "d": "The plantation area was doubled to expand the market.",
+      "src": "https://www.business-magazine.mu/industrie-locale/the-directory-of-the-local-industry-le-cafe-de-chamarel-c-o-case-noyale-ltd/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:mu-e35d2fe8"}
+}

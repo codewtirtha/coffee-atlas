@@ -1,0 +1,553 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "r": "braid",
+        "f": "sandal",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "say": {
+        "w": [
+          "Cămașă",
+          "Plain white linen or hemp shirt, wool catrință skirt, narrow woven belt, braided hair under a năframă, opincă sandals.",
+          "B",
+          [57, 58]
+        ]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccca4",
+        "l": "wrapskirt",
+        "d": "#b7c6b0",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#e3cf9f",
+        "f": "sandal",
+        "x": [["sash", "#5f6672"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "fur",
+        "e": "#dccbaa",
+        "b": 2,
+        "f": "sandal",
+        "x": [["sash", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#f6eedc",
+        "r": "hip",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Cămașă",
+          "Long plain hemp or linen shirt, fotă wrapped at the waist, woven belt, kerchief over tied hair, leather opinci over foot-wraps; plain working clothes, without jewelry.",
+          "C",
+          [60, 61]
+        ],
+        "m": [
+          "Cămașă",
+          "White hemp shirt worn outside tight white wool cioareci, brâu at the waist, sheepskin cojoc and fur cap; leather opinci over wraps, short hair and a plain beard.",
+          "B",
+          [62, 61]
+        ],
+        "h": [
+          "Casă țărănească",
+          "Small timber dwelling, clay-plastered whitewashed walls, four-sided shingle roof, two rooms and a central entry, with a small porch; dark exposed beam ends.",
+          "B",
+          [59]
+        ],
+        "l": ["Căruță", "Plain timber two- or four-wheeled cart with a draught horse and unpainted body.", "B", [63, 64]],
+        "b": ["", "Danube: Low wooden cargo boat.", "B", [63, 64]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#8a5a38",
+        "x": [["apron", "#dbb79c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#6b5a45",
+        "b": 2,
+        "x": [["jacket", "#8a5a38"], ["vest", "#433f49"]]
+      },
+      "l": {"k": "ox", "c": "#80593c", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["pot", "c", "#5a8fb0"],
+      "say": {
+        "w": [
+          "",
+          "Ie: plain white linen or cotton blouse, long sleeves, dark ankle-length skirt and work apron; married women cover bound hair with a kerchief; simple leather shoes, little or no jewellery.",
+          "B",
+          [65, 61]
+        ],
+        "m": [
+          "Cămașă",
+          "Plain white linen work shirt worn over dark wool poturi, with a dark wool waistcoat or short jacket and leather belt; felt hat, short hair, moustache or beard, sturdy leather shoes.",
+          "B",
+          [60, 66]
+        ],
+        "l": [
+          "Căruță cu boi",
+          "Wooden four-wheel freight wagon, loaded with sacks or produce, pulled by yoked brown or dark oxen.",
+          "C",
+          [67, 68]
+        ],
+        "b": ["Șlep", "Long, low iron Danube cargo barge.", "C", [67, 68]]
+      }
+    },
+    "1960": {
+      "w": {"g": "dress", "c": "#8d7c68", "n": "M", "r": "curl", "x": [["jacket", "#433f49"], ["ear", "#d9a93c"]]},
+      "m": {"g": "jumper", "c": "#433f49", "l": "trouser", "d": "#2d3d5c", "r": "crop", "x": [["jacket", "#2d3d5c"]]},
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["ver", "bal"], "z": "s"},
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "barge"},
+      "t": ["kettle", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Rochie de zi",
+          "Modest straight-cut day dress or blouse and skirt in muted or pastel cloth; dark nylon jacket and knitted sweater, simple low shoes, short uncovered hair, and small earrings.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "Ținută de stradă",
+          "Classic shirt and trousers under a navy nylon sports jacket, often with a knitted sweater; dark practical shoes, short hair, usually bareheaded and clean-shaven.",
+          "B",
+          [75, 76]
+        ],
+        "h": [
+          "Bloc de locuințe",
+          "Multi-storey concrete apartment block, often gray exposed concrete or pale plaster, repeated small rectangular windows, narrow balconies or loggias, and compact flats.",
+          "B",
+          [71, 72]
+        ],
+        "l": ["", "Autocamion DAC 12.215: Romanian-built freight lorry.", "B", [77, 78]],
+        "b": ["", "Barjă de mărfuri on the Danube.", "B", [77, 78]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 5,
+        "p": "block",
+        "f": 1,
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "flat",
+        "m": "concrete",
+        "o": "wide",
+        "x": ["bal", "tab"],
+        "z": "l"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "barge"},
+      "t": ["espresso", "m", "#fffaf0"],
+      "say": {
+        "h": [
+          "Bloc de apartamente",
+          "A multi-storey concrete apartment block, with repeated windows, projecting balconies, insulated rendered walls, replacement PVC windows and a flat roof terrace; balcony enclosures are often white.",
+          "B",
+          [71, 83]
+        ],
+        "s": [
+          "Cafenea",
+          "Origo occupies a compact ground-floor room on pedestrian Lipscani in the Old Town; the café is minimalist, with a small sidewalk terrace and white cups suspended above the bar.",
+          "A",
+          [81, 82]
+        ],
+        "l": [
+          "MAN road tractor",
+          "A white cab hauling a gray curtain-sided semitrailer on black multi-axle wheels.",
+          "B",
+          [84, 85]
+        ],
+        "b": ["Danube", "A pusher towing a convoy of dry-cargo barges.", "B", [84, 85]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#6b5138",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "cezve", "w": 0}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "baggy",
+        "d": "#8a6a4a",
+        "h": "fur",
+        "e": "#5a4434",
+        "f": "sandal",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["cezve", "fire", "tray", "games"],
+      "sky": "dusk",
+      "wx": ["wet"],
+      "snd": ["fire", "cups", "type", "voices"],
+      "nm": "Kara Hamie’s kahvehane, Bucharest",
+      "sg": "Kara Hamie’s kahvehane",
+      "at": [44.433, 26.1],
+      "say": {
+        "p": [
+          "Kara Hamie’s kahvehane, Bucharest",
+          "Roughly three metres across, one storey; unpainted plank walls, reed or shingle roof, street door and shuttered window, dark timber; narrow timber stalls beside it, muddy market ground.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Hamie, the single keeper, roasts, grinds and pours; male patrons sit, talk, smoke pipes and play dice or backgammon. Men wear modest cotton shirts, woollen anteri and loose trousers, plain sashes, soft fur caps, leather slippers.",
+          "C",
+          [36, 37]
+        ],
+        "t": [
+          "Brass-lined copper ibrik",
+          "Palm-high pear-shaped body, narrow neck, pouring lip, long handle; set on coals. Palm-sized handleless glazed fincans fit metal zarfs on a round brass tray; a low table holds dice or backgammon and pipes.",
+          "B",
+          [38, 39]
+        ],
+        "x": [0, "1667, Radu Leon; Kara Hamie/Hamie, Târgul de Sus near the site of the later Șerban Vodă Inn.", [40, 41]]
+      }
+    },
+    "1": {
+      "in": "palace",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "x": ["chi", "lamp", "yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "r": "attendant"},
+        {"g": "serve", "h": "cup"},
+        {"g": "drink", "h": "cup", "r": "envoy"}
+      ],
+      "pw": {
+        "g": "boubou",
+        "c": "#4b6fa0",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#e3cf9f",
+        "r": "afro",
+        "f": "boot",
+        "x": [["sash", "#5f6672"]]
+      },
+      "pm": {
+        "g": "gown",
+        "c": "#4b6fa0",
+        "n": "L",
+        "h": "fur",
+        "e": "#5a4434",
+        "r": "crop",
+        "b": 2,
+        "f": "boot",
+        "x": [["sash", "#8a6a4a"]]
+      },
+      "no": ["espresso"],
+      "th": ["cezve", "tray", "fire", "cake"],
+      "sky": "day",
+      "wx": ["snow"],
+      "snd": ["steps", "cups", "fire", "voices"],
+      "nm": "Curtea Domnească of Antioh Cantemir, Iași",
+      "at": [47.157, 27.587],
+      "say": {
+        "p": [
+          "Curtea Domnească of Antioh Cantemir, Iași",
+          "A walled court with gate tower and bastions; low mixed stone-and-timber palace, shingle roof, wooden door, small windows, packed-earth yard.",
+          "B",
+          [34, 42]
+        ],
+        "w": [
+          "",
+          "Two principals—the Moldavian prince and Polish envoy—sit in the back room; a court attendant serves. The host wears red anteri, blue open-sleeved kaftan, fur cap, sash and slippers.",
+          "B",
+          [34, 43]
+        ],
+        "t": [
+          "Brass-lined copper ibrik",
+          "Palm-high pear-shaped body, long handle and spout, warmed at the hearth; small handleless ceramic fincans in metal holders on a tray. Nearby: sherbet, sweets, spirits and perfumed hand-water; cups are palm-sized, not mugs.",
+          "B",
+          [39, 34]
+        ],
+        "x": [0, "1700, Iași; Antioh Cantemir receives Rafał Leszczyński.", [34, 44]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "dome",
+        "o": "sash",
+        "x": ["dom", "orn", "tab"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {
+          "g": "drink",
+          "h": "cup",
+          "w": 0,
+          "r": "guest",
+          "s": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#433f49",
+            "h": "felt",
+            "e": "#6b5a45",
+            "x": [["frock", "#433f49"], ["vest", "#8a6a4a"]]
+          }
+        }
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "sarong",
+        "d": "#2f2b30",
+        "n": "L",
+        "x": [["jacket", "#433f49"], ["vest", "#2f2b30"]]
+      },
+      "sex": "m",
+      "th": ["tray"],
+      "sky": "day",
+      "snd": ["cups", "chairs", "voices", "wheels"],
+      "nm": "Casa Capșa, Bucharest",
+      "sg": "Casa Capșa",
+      "at": [44.435, 26.098],
+      "say": {
+        "p": [
+          "Casa Capșa, Bucharest",
+          "Broad corner block at Calea Victoriei and Edgar Quinet, shops at ground level and two upper storeys; neoclassical stucco, tall framed windows, roofline behind an openwork parapet, no corner dome.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "Young male politicians sit and talk; a waiter serves. The guests wear dark wool frock coats or long jackets, waistcoats, stiff white shirts, ties, dark trousers, leather shoes and felt hats.",
+          "B",
+          [45, 47]
+        ],
+        "x": [0, "Café opened in 1891; hotel-restaurant in 1886.", [45, 46]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "sash", "z": "l"},
+      "who": [{"g": "serve", "h": "box", "r": "stevedore"}, {"g": "serve", "r": "clerk"}],
+      "no": ["tins", "sack"],
+      "th": ["crate", "crane", "ledger"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "sky": "grey",
+      "wx": ["wind"],
+      "snd": ["ship", "machine", "train", "chairs"],
+      "nm": "Port of Constanța, Constanța",
+      "wd": "Amigo",
+      "at": [44.158, 28.643],
+      "say": {
+        "p": [
+          "Port of Constanța, Constanța",
+          "Long concrete cargo quay, low warehouses with loading doors, rail tracks along the apron and cranes beside the basin; sea to one side, stores and sidings behind, broad paved hardstanding underfoot.",
+          "B",
+          [48, 49]
+        ],
+        "t": [
+          "Amigo cargo",
+          "Typical long, low steel general-cargo ship, raised aft bridge, mast and derricks, taller than a person; hand-sized lidded metal tins bearing Amigo, packed in corrugated cartons for transit.",
+          "C",
+          [50, 51]
+        ],
+        "x": [0, "1982: first imports through state operations.", [50, 51]]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "who": [{"g": "lift", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "th": ["bottle", "lamp", "espresso"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "sg": "Origo",
+      "wd": "Coffee wonderland",
+      "at": [44.433, 26.095],
+      "say": {
+        "t": [
+          "V60 brewer",
+          "Hand-sized flared cone with spiral ribs; red ceramic flat-white cup with espresso and milk; white cups hang overhead, dripper lamps descend.",
+          "B",
+          [52, 53]
+        ]
+      }
+    },
+    "5": {
+      "in": "hall",
+      "who": [{"g": "walk"}, {"g": "lift", "h": "cup", "r": "judge"}, {"g": "point", "h": "pot", "r": "visitor"}],
+      "th": ["cups", "map"],
+      "sky": "day",
+      "snd": ["machine", "grinder", "cups", "market"],
+      "o": "CN",
+      "at": [31.209, 121.565]
+    }
+  },
+  "f": [
+    [1867, 1947, "flag-of-romania", "National flag and ensign of Romania", 3],
+    [1965, 1989, "flag-of-romania-19651989", "Socialist Republic of Romania", 0],
+    [2000, 9999, "flag-of-romania", "Romanian tricolour", 0]
+  ],
+  "far": {
+    "CN": {
+      "n": "China",
+      "r": "Asia",
+      "s": "Eastern Asia",
+      "l": "zh",
+      "la": 32.498,
+      "g": "yes",
+      "f": [
+        [1886, 1888, "flag-of-china-18621889", "Qing triangular Yellow Dragon Flag", 0],
+        [1888, 1904, "flag-of-china-18891912", "Qing rectangular Yellow Dragon Flag", 0],
+        [1935, 1949, "flag-of-the-republic-of-china", "Flag of the Republic of China", 0],
+        [
+          1940,
+          1943,
+          "flag-of-the-republic-of-china-nanjing-peace-anti-communism-national-co",
+          "Flag of the Reorganized National Government of the Republic of China",
+          0
+        ],
+        [1949, 1955, "flag-of-the-people-s-republic-of-china", "Flag of the People’s Republic of China", 0],
+        [1988, 1999, "flag-of-the-people-s-republic-of-china", "Flag of the People’s Republic of China", 0],
+        [2000, 9999, "flag-of-the-people-s-republic-of-china", "Five-Star Red Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#2f2b30", "l": "trouser", "d": "#48464a", "f": "sneak"},
+          "m": {
+            "g": "shirt",
+            "c": "#cbbfd0",
+            "l": "trouser",
+            "d": "#50719a",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#2f2b30"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "f": 1,
+            "w": "brick",
+            "c": "#a9a8a2",
+            "r": "eaves",
+            "m": "tile",
+            "t": "#77797a",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#f0e2c2",
+            "r": "flat",
+            "o": "wide",
+            "x": ["tab"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "barge"},
+          "t": ["filter", "c", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "便装: Black mid-calf padded down coat over a knit top, straight dark jeans and low trainers; bareheaded, dark hair tied back, little jewellery.",
+              "B",
+              ["https://36kr.com/p/3532615197629319"]
+            ],
+            "m": [
+              "",
+              "便装: Black padded down jacket over a plain top, straight jeans and low trainers; bareheaded, short dark hair, clean-shaven.",
+              "B",
+              ["https://36kr.com/p/3532615197629319"]
+            ],
+            "h": [
+              "",
+              "民居: In coffee-growing Xinzhai, a modest two-storey brick village house; plain grey or whitewashed walls, small rectangular windows, and a shallow pitched tile roof.",
+              "B",
+              ["http://www.t-a-o.cn/xinzhai-coffee-manor", "http://www.moa.gov.cn/xw/qg/202301/t20230110_6418555.htm"]
+            ],
+            "s": [
+              "JM Cafe 白塔寺店",
+              "Single-storey hutong café with roof terrace; broad stainless-steel façade fades from mirrored to frosted, then recessed full-height glass frontage; silver, grey and white, with a rain-sheltered threshold.",
+              "A",
+              ["https://b-l-u-e.net/zh/works-cn/jm-cafe-white-pagoda-temple-in-beijing_cn"]
+            ],
+            "l": [
+              "",
+              "货车: White six-wheel box lorry, cab and enclosed cargo body.",
+              "B",
+              ["https://xxgk.mot.gov.cn/2020/jigou/zhghs/202606/t20260618_4207752.html"]
+            ],
+            "b": [
+              "Cargo ship",
+              "Steel river/coastal freighter.",
+              "B",
+              ["https://xxgk.mot.gov.cn/2020/jigou/zhghs/202606/t20260618_4207752.html"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

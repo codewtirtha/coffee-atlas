@@ -1,0 +1,527 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "wrap", "c": "#ccd2b3", "s": "n", "f": "bare", "x": [["beads", "#3f8450"]]},
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "sarong", "d": "#dccaa4", "n": "L", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "l"
+      },
+      "l": {"k": "porter", "l": "head"},
+      "say": {
+        "w": [
+          "",
+          "Chagga woman: a cowhide garment, with imported cloth wraps and bead ornaments increasingly available through contact and trade.",
+          "B",
+          [55]
+        ],
+        "m": [
+          "",
+          "Chagga man: a simple hide or cloth wrap, with imported cloth becoming available through trade; locally made clothing was modest and lightly covering.",
+          "B",
+          [56, 55]
+        ],
+        "h": [
+          "Msonge",
+          "A large circular, conical wattle frame under thick grass thatch; one door, no windows; about 25 feet across and over 20 feet high.",
+          "B",
+          [31]
+        ],
+        "l": ["Human porter", "A head-loaded bundle or shoulder pole carried along the caravan path.", "B", [57, 58]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "wrapskirt",
+        "d": "#345f9c",
+        "q": "print",
+        "n": "L",
+        "f": "bare",
+        "x": [["shawl", "#e3cf9f"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Kanga",
+          "Printed cotton wraps, one tied at the waist as a long straight skirt and another over the shoulders and head; colorful cloth, hair covered.",
+          "B",
+          [21, 61]
+        ],
+        "h": [
+          "Chagga house",
+          "Small, round and conical, with a low vegetal roof and no projecting entrance porch; local poles, mud and thatch, a small doorway and few tiny ventilation openings, earth-brown.",
+          "B",
+          [59, 60]
+        ],
+        "l": [
+          "Tanganyika steam goods train",
+          "Locomotive with freight wagons carried coffee from the northern highlands toward the coast.",
+          "B",
+          [62, 63]
+        ],
+        "b": ["Dhow", "Wooden sailing vessel for coastal and lake trade.", "B", [62, 63]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "f": "sandal",
+        "x": [["shawl", "#ccd2b3"]]
+      },
+      "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b98a5a", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "s"},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Kanga",
+          "Printed cotton cloth wrapped as a long skirt, with a second matching piece over the shoulders or head; a simple blouse beneath, hair covered, and plain sandals.",
+          "B",
+          [66, 67]
+        ],
+        "h": [
+          "Nyumba ya Kiswahili",
+          "A compact, single-storey rectangular house, commonly self-built in Dar es Salaam; modest mud-and-wattle walls and a simple roof, with small openings.",
+          "B",
+          [64, 65]
+        ],
+        "l": ["Scania lorry", "Heavy multi-wheel freight truck used on road routes for goods.", "B", [68, 69]],
+        "b": ["Dhow", "A coastal sailing boat on the Indian Ocean.", "B", [68, 69]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "wrapskirt",
+        "d": "#eae0c8",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#bccbca", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Kanga",
+          "A light cotton blouse with a long, brightly printed kanga wrap skirt; a second kanga or mtandio covers the hair and shoulders, with flat sandals and simple small earrings.",
+          "B",
+          [71, 72]
+        ],
+        "m": [
+          "Shati na suruali",
+          "A light short-sleeved cotton shirt or T-shirt, straight trousers and a belt; low shoes or sandals, short cropped hair, usually a clean-shaven face, and no conspicuous jewellery.",
+          "B",
+          [73, 74]
+        ],
+        "h": [
+          "Nyumba",
+          "A small detached family house, usually one or two sleeping rooms, with red-brown brick or cement-block walls, a grey corrugated-iron roof, a wooden door and small window openings.",
+          "B",
+          [70, 1]
+        ],
+        "l": [
+          "Lori la mizigo",
+          "A rigid 4×2 cargo lorry, box or flatbed body, six black wheels and a painted cab.",
+          "B",
+          [75, 76]
+        ],
+        "b": ["Dhow", "A cargo dhow serving the coastal and island ports.", "B", [75, 76]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "hoe", "h": "hoe"}, {"g": "plant", "w": 1}, {"g": "point"}],
+      "th": ["hoe"],
+      "sky": "day",
+      "snd": ["hoe", "water", "river", "birds"],
+      "nm": "Kilema hillside garden, Kilema",
+      "at": [-3.304, 37.494],
+      "say": {
+        "p": [
+          "Kilema hillside garden, Kilema",
+          "On the cultivated southern slope, banana groves followed mountain-water furrows. A typical Chagga house was round, 25 feet wide and over 20 feet high, wattle-framed, grass-thatched, with one doorway and no windows.",
+          "B",
+          [29, 30]
+        ]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "missionary"}, {"g": "plant"}, {"g": "plant"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["hoe", "water", "voices", "birds"],
+      "nm": "Kilema Mission garden, Kilema",
+      "at": [-3.304, 37.494],
+      "say": {
+        "p": [
+          "Kilema Mission garden, Kilema",
+          "The station stood on the southern mountain slope amid banana gardens and water furrows. A usual Chagga house was circular, wattle-framed, thick grass-thatch, one doorway, no windows; coffee planting is dated broadly to the 1890s.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Spiritan missionaries farmed Arabica; Chagga cultivators worked local plots, men in coffee and women in adjacent food crops. A group in cowhide wraps, bareheaded and barefoot.",
+          "C",
+          [32, 33]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "sack", "w": 0, "r": "grower"},
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"},
+        {"g": "pour", "w": 0, "r": "farmer"}
+      ],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "shorts", "d": "#5f6672", "r": "crop"},
+      "sex": "m",
+      "th": ["pulper", "chairs", "sack", "scale", "ledger"],
+      "sky": "day",
+      "snd": ["beans", "sack", "pen"],
+      "nm": "Moshi, Kilimanjaro",
+      "at": [-3.335, 37.34],
+      "say": {
+        "p": [
+          "Moshi, Kilimanjaro",
+          "A roughly five-metre, single-storey board-front shop-office; galvanized-iron roof over a shallow baraza, broad sill-window and one door, dark weathered timber; market path left, adjoining shop right, packed earth.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "At least two officers with a growers’ group: Joseph Merinyo chairs; Stefano Lema records the coffee lots; growers bring parchment. Chagga men wear workday khaki trousers or shorts, shirts, often shoes; short hair, bareheaded.",
+          "B",
+          [36, 37]
+        ],
+        "t": [
+          "KNPA coffee lot",
+          "Dry parchment in a tied, coarse-fibre sisal sack, calf-to-waist high beside a grower; a simple balance has a dark wooden upright, iron beam and hanging pan, knee-high.",
+          "C",
+          [34, 38]
+        ],
+        "x": [1, "1925: Kilimanjaro Native Planters’ Association (KNPA), not KNCU. KNCU came later.", [34, 39]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "point"}, {"g": "serve", "h": "sack", "r": "grower"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["scale", "sack"],
+      "sky": "day",
+      "snd": ["beans", "sack", "pen"],
+      "nm": "Moshi Boma, Moshi",
+      "at": [-3.335, 37.34],
+      "say": {
+        "p": [
+          "Moshi Boma, Moshi",
+          "Former German-era district office under British administration; a modest one-storey rendered block, low corrugated roof, shaded veranda, broad door and tall shutters on an earth yard.",
+          "C",
+          [35, 34]
+        ],
+        "x": [
+          0,
+          "1925 was no German-law year; Native Authority Ordinance No. 18 (1926), KNPA monopoly effective 1929.",
+          [34, 36]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "sack", "r": "grower"}, {"g": "read", "h": "ledger", "r": "clerk"}],
+      "pw": {"g": "dress", "c": "#8a3f78", "p": "print", "n": "M", "f": "bare", "x": [["shawl", "#e3cf9f"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#b9a472",
+        "h": "felt",
+        "e": "#3b3a40",
+        "m": 1,
+        "r": "crop",
+        "f": "sandal"
+      },
+      "th": ["pulper", "sack", "ledger", "ink"],
+      "sky": "day",
+      "snd": ["steps", "sack", "beans", "paper"],
+      "nm": "Kilimanjaro Native Co-operative Union headquarters, Moshi",
+      "wd": "Kilimanjaro Native Co-operative Union",
+      "at": [-3.35, 37.34],
+      "say": {
+        "p": [
+          "Kilimanjaro Native Co-operative Union headquarters, Moshi",
+          "A low, wide, one-storey masonry block, pale limewashed walls, corrugated-metal pitched roof, shaded front veranda, plain timber door and shuttered windows; small shop doors to either side, packed-earth yard.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Several Chagga growers carry coffee while a union clerk receives it. The men wear khaki trousers, pale cotton shirts, simple brimmed hats or bare heads, short hair and sandals or shoes.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "Sisal parchment sack",
+          "Coarse tan woven, bulging and tied at the mouth, knee-high beside a person; ledger: small dark cloth-bound paper book with ruled columns and ink, held open at the receiving table.",
+          "B",
+          [42, 38]
+        ],
+        "x": [1, "Registration month varies: January or 29 December 1933.", [29, 44]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "point", "h": "scroll", "r": "clerk"}, {"g": "lift", "h": "scroll", "r": "member"}],
+      "pw": {"g": "dress", "c": "#efe4c9", "n": "M", "s": "s"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop"},
+      "th": ["scroll", "book", "flag", "drum"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "voices"],
+      "nm": "Karimjee Hall, Dar es Salaam",
+      "at": [-6.812, 39.296],
+      "say": {
+        "p": [
+          "Karimjee Hall, Dar es Salaam",
+          "A broad, low civic hall with pale masonry walls, shallow roof, central double doors and tall windows; open forecourt, low civic buildings to left and right.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "A compact assembly of lawmakers and clerks; a minister presents the Act, clerks handle papers. Men wear light shirts or suits, dark trousers, ties and leather shoes.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "Specified Coffee Estates Act",
+          "Thin white printed booklet with black type, stapled spine, hand-sized beside a seated member; Tanzania's green-and-blue flag, black diagonal band edged yellow, rests on a chamber stand.",
+          "B",
+          [45, 46]
+        ],
+        "x": [0, "Effective 22 October 1973; Act No. 31.", [45, 46]]
+      }
+    },
+    "6": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "z": "l",
+        "x": ["stp"]
+      },
+      "who": [{"g": "weigh", "h": "sack", "r": "grower"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["scroll", "scale", "ledger", "sack"],
+      "sky": "day",
+      "snd": ["sack", "cups", "pen", "voices"],
+      "nm": "National Assembly, Dar es Salaam",
+      "wd": "Coffee Industry 1977 No. 5",
+      "at": [-6.792, 39.208],
+      "say": {
+        "p": [
+          "National Assembly, Dar es Salaam",
+          "A broad, low two-storey public block with pale masonry, shaded entry, rectangular windows, a shallow tiled roof and central double doors; steps meet a paved forecourt, with a flagstaff left and open drive right.",
+          "C",
+          [47, 29]
+        ],
+        "w": [
+          "",
+          "Growers bring coffee; cooperative agents collect it and officials weigh, record and auction it. A man wears a pale cotton shirt, dark trousers, close-cropped hair, bare head and leather sandals.",
+          "C",
+          [29, 21]
+        ],
+        "t": [
+          "Coffee Industry Act, 1977",
+          "Thin paper booklet, flat cream cover and stitched spine, hand-sized; a ruled ledger lies open beside a black iron balance with beam, pan and sliding weights; burlap sack, long rounded body, sewn mouth, tan rough weave, waist-high.",
+          "C",
+          [29, 47]
+        ]
+      }
+    },
+    "7": {
+      "out": "nursery",
+      "b": {"n": 5, "p": "block", "w": "plank", "c": "#a87a4c", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "lift", "h": "plant", "r": "researcher"}, {"g": "point", "h": "scroll", "r": "official"}],
+      "pw": {"g": "blouse", "c": "#dccaa4", "l": "wrapskirt", "d": "#b83a5a", "q": "print", "n": "L", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#8a5a38", "s": "s", "r": "crop"},
+      "th": ["scroll", "book", "seedling", "tray", "chairs", "bottle"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["paper", "leaves", "steps", "voices"],
+      "nm": "TaCRI Lyamungu, Hai, and Kahawa House, Moshi",
+      "wd": "NO. 23 OF 2001",
+      "at": [-3.244, 37.246],
+      "say": {
+        "w": [
+          "",
+          "Board members handle the Act; researchers prepare seedlings and advise growers. Men wear cotton shirts, trousers, short hair and leather shoes; women wear printed kanga wraps, blouses, tied scarves and flat sandals.",
+          "C",
+          [50, 48]
+        ],
+        "t": [
+          "",
+          "Coffee Industry Act No. 23 of 2001: thin printed paper booklet, rectangular leaves, dark type; beside it a coffee seedling with paired leaves in a black polythene nursery sleeve, ankle-high beside a standing researcher; clipboard and glass soil-testing bottles.",
+          "C",
+          [51, 29]
+        ],
+        "x": [0, "TaCRI operational September 2001; TCB Act assented 28 January 2002 and commenced 1 July 2002.", [51, 52]]
+      }
+    },
+    "8": {
+      "in": "office",
+      "who": [{"g": "serve", "h": "scroll", "r": "minister"}, {"g": "serve", "h": "ledger", "r": "delegate"}],
+      "th": ["crate", "ledger", "scale"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "voices", "beans"],
+      "at": [-6.163, 35.752],
+      "say": {"x": [1, "2018 meeting: Dodoma, not Dar es Salaam.", [49, 53]]}
+    }
+  },
+  "f": [
+    [1885, 1891, "flagge-doag1885", "German East Africa Company flag", 3],
+    [1923, 1961, "flag-of-tanganyika-19231961", "Tanganyika Territory Red Ensign", 4],
+    [1964, 9999, "flag-of-tanzania", "National flag of Tanzania", 0],
+    [2000, 9999, "flag-of-tanzania", "Flag of Tanzania", 0],
+    [2005, 9999, "flag-of-zanzibar", "Zanzibar regional flag", 0]
+  ]
+}

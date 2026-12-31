@@ -1,0 +1,449 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 2,
+        "p": "court",
+        "w": "plank",
+        "c": "#b0835a",
+        "u": "brick",
+        "r": "flat",
+        "o": "lattice",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "s": {"n": 2, "p": "rect", "w": "brick", "c": "#e3bd62", "r": "flat", "o": "sash", "x": ["lamp"], "z": "s", "sh": 1},
+      "say": {
+        "h": [
+          "Hosh",
+          "One or two storeys, earth-yellow brick lower walls and timber upper storey; flat mud-and-straw roof, high lattice windows and wooden door, inward around an open courtyard.",
+          "B",
+          [42, 43]
+        ],
+        "s": [
+          "Qahwa-khana",
+          "Two-storey yellow-brick riverside house, many windows facing the Tigris and two galleries; plain wooden door, flat earth-plastered roof, small oil lamp after dark.",
+          "B",
+          [22, 42]
+        ]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#433f49", "n": "L", "h": "veil", "e": "#dbb79c", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#2f2b30",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "b": 1,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "row", "f": 1, "w": "mudbrick", "c": "#e3bd62", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#b0835a",
+        "r": "flat",
+        "o": "lattice",
+        "x": ["noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#d0ab74", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "",
+          "Baghdadi woman: plain long cotton dress beneath a loose dark abayā; a street veil (pushi) covers head and face, hair concealed; simple leather slippers, no conspicuous jewellery.",
+          "B",
+          [46, 47]
+        ],
+        "m": [
+          "",
+          "Baghdadi man: loose cotton dishdāsha to the ankles over sirwāl, plain keffiyeh held by a black agal; hair covered, short moustache, leather slippers, no conspicuous jewellery.",
+          "B",
+          [28, 48]
+        ],
+        "h": [
+          "Dar Baghdadi",
+          "Modest one- or two-storey sun-dried yellow-brick and plaster house; flat parapeted roof, mostly blank street wall, narrow door and high timber shanāshīl windows; rooms enclose a shaded courtyard.",
+          "A",
+          [45, 42]
+        ],
+        "s": [
+          "Maqha al-Shabandar",
+          "Modest two-storey brick-and-gypsum Baghdadi frontage, earth plaster, a wood-and-glass door, high lattice windows, flat parapeted roof, no awning, one hanging lamp; ochre walls, dark wood.",
+          "B",
+          [44, 3]
+        ],
+        "l": [
+          "Dromedary",
+          "Sandy-coated camel under a simple pack saddle, coarse-fibre sacks and bundles secured across its back.",
+          "B",
+          [49, 50]
+        ],
+        "b": ["Tigris steamer", "River steamship carrying cargo between Baghdad and Basra.", "B", [49, 50]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "h": "hijab",
+        "e": "#eae0c8",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "polo", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "b": 2, "f": "sneak"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eed9a0",
+        "r": "flat",
+        "o": "arch",
+        "x": ["sign", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da", "t": "#a5382b"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Hijab",
+          "A light cotton scarf covers the hair; a loose long-sleeved tunic over straight trousers or jeans, in muted or small-print colours, with flat sandals and small earrings.",
+          "B",
+          [53, 54]
+        ],
+        "m": [
+          "Qamīṣ",
+          "A plain cotton shirt or polo with long trousers or jeans, dark trainers, short hair and a close-trimmed beard.",
+          "B",
+          [55, 56]
+        ],
+        "s": [
+          "Maqha al-Shabandar",
+          "A carved wooden entrance door and Arabic name sign face the street; high arched windows rise above pale-yellow walls, with framed photographs visible inside.",
+          "A",
+          [51, 52]
+        ],
+        "l": ["Truck", "A modern multi-axle road lorry with a white cab and covered metal cargo body.", "B", [57, 58]],
+        "b": ["Cargo ship", "A freighter serving Umm Qasr on the Gulf.", "B", [57, 58]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "h": "cup", "w": 0, "r": "attendant"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}],
+      "pm": {
+        "g": "gown",
+        "c": "#8a6a4a",
+        "n": "L",
+        "l": "baggy",
+        "d": "#dbb79c",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["cups"],
+      "sky": "dawn",
+      "snd": ["voices", "cups", "fire", "market"],
+      "at": [33.339, 44.39],
+      "say": {
+        "w": [
+          "",
+          "A few male guests sit talking; the keeper tends the counter and an attendant carries cups. Guests shirts, loose trousers, woollen robes, broad white turbans and leather slippers; the young server wears a brighter silk-brocade caftan.",
+          "C",
+          [22, 23]
+        ],
+        "x": [0, "1590: Khan Jahan, also called Khan Jaghan, behind Mustansiriya.", [5, 24]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "f": 1, "w": "brick", "c": "#dfd0b0", "r": "flat", "o": "tiny", "z": "l", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "attendant"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#8a6a4a",
+        "n": "L",
+        "l": "baggy",
+        "d": "#dbb79c",
+        "h": "turban",
+        "e": "#8a5a38",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["kettle", "tray", "games"],
+      "sky": "day",
+      "snd": ["voices", "music", "cups", "beans"],
+      "nm": "Hassan Pasha Café, Baghdad",
+      "sg": "Hassan Pasha Café",
+      "at": [33.339, 44.389],
+      "say": {
+        "p": [
+          "Hassan Pasha Café, Baghdad",
+          "A fine riverside building beside Al-Wazir Mosque, with a broad southern face, many windows over the Tigris and two river-facing galleries; brick-and-plaster walls, flat roof and wooden entrance.",
+          "B",
+          [25, 26]
+        ],
+        "w": [
+          "",
+          "Male guests of different ranks sit in order and converse; the keeper oversees service while richly dressed young male attendants carry coffee and collect payment.",
+          "B",
+          [26, 25]
+        ],
+        "t": [
+          "Coffee pot",
+          "Small rounded copper kettle with short spout, lid and long handle; shallow metal tray, handleless Chinese porcelain cups holding about 120–150 ml, a wooden tavla board, dice and domino tiles.",
+          "B",
+          [25, 26]
+        ],
+        "x": [1, "Built about 1601 in Teixeira’s account; he visited in December 1604.", [25, 22]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "brick", "c": "#eddfc0", "r": "dome", "o": "sash", "z": "l"},
+      "who": [
+        {"g": "walk", "h": "tray", "w": 0, "r": "server"},
+        {"g": "serve", "h": "cup", "w": 0, "r": "patron"},
+        {"g": "pour", "w": 0}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#6f6558",
+        "p": "check",
+        "n": "L",
+        "l": "baggy",
+        "d": "#dccaa4",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 1,
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["tray", "samovar", "pipe", "games"],
+      "sky": "day",
+      "snd": ["cups", "steam", "voices", "market"],
+      "nm": "Baghdad, Iraq",
+      "say": {
+        "p": [
+          "Baghdad, Iraq",
+          "A one-bay café-shop in a covered bazaar row; pale brick-and-plaster front, shallow vault, broad wooden doorway, adjoining shopfronts and packed-earth floor; inside, low wooden takht benches, small tables, a tea counter and oil lamps.",
+          "B",
+          [27]
+        ],
+        "w": [
+          "",
+          "Several men: patrons sit and sip; the keeper tends the kettle and a server carries a tray. Cotton ankle-length dishdashas, loose trousers, wool abayas, white or checked keffiyehs under black agals, short hair, leather slippers.",
+          "B",
+          [28, 29]
+        ],
+        "t": [
+          "Quri",
+          "A small glazed-ceramic teapot, rounded belly, short spout, loop handle and lid; clear palm-sized istikan glasses; brass samovar with domed top and tap; wooden takhts, low tables, tray, water glasses, shisha and backgammon pieces.",
+          "B",
+          [30, 31]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 3, "p": "rect", "f": 1, "w": "brick", "c": "#f0e2c2", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+      "fr": 1,
+      "who": [
+        {"g": "serve", "w": 0, "r": "waiter"},
+        {"g": "lift", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "pour", "h": "cup", "w": 0, "r": "keeper"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#6f6558",
+        "p": "check",
+        "n": "L",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 1,
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["samovar", "tray", "newspaper", "pipe", "chairs"],
+      "sky": "day",
+      "snd": ["cups", "voices", "street"],
+      "nm": "Shabandar Café, Baghdad",
+      "sg": "Shabandar Café",
+      "at": [33.34, 44.388],
+      "say": {
+        "p": [
+          "Shabandar Café, Baghdad",
+          "The former printing-house café at Al-Mutanabbi Street opposite the Qushla; Baghdadi brick-and-gypsum walls, plastered street front, timber-and-glass entry and shop windows; ground-floor tea room, wooden benches and tables, book-market shops beside it, dusty street.",
+          "B",
+          [32, 2]
+        ],
+        "w": [
+          "",
+          "Several male visitors, including clerks and traders, sit with tea; the keeper serves and a waiter bears a tray.",
+          "B",
+          [32, 28]
+        ],
+        "t": [
+          "Quri",
+          "A rounded glazed-ceramic teapot with lid, handle and short spout; palm-high clear istikan glasses; brass samovar, domed and tap-fitted; serving tray, water glasses, tea, newspapers and a shisha on low tables beside wooden benches.",
+          "B",
+          [2, 31]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "scroll", "r": "delegate"}, {"g": "point", "h": "pot", "r": "chair"}],
+      "th": ["chairs", "letter"],
+      "sky": "day",
+      "snd": ["voices", "paper", "chairs"],
+      "nm": "Windhoek Country Club and Resort, Windhoek, Namibia",
+      "wd": "Arabic coffee, a symbol of generosity",
+      "o": "NA",
+      "at": [-22.619, 17.073],
+      "say": {
+        "p": [
+          "Windhoek Country Club and Resort, Windhoek, Namibia",
+          "A broad, low conference wing with pale walls, a long glazed entrance, low roof and window bays; paved forecourt opens to clipped golf-course lawn.",
+          "C",
+          [35, 36]
+        ],
+        "x": [1, "2015; Windhoek, Namibia, not Iraq.", [37, 35]]
+      }
+    },
+    "5": {
+      "in": "hall",
+      "who": [{"g": "serve"}, {"g": "drink", "h": "cup", "r": "judge"}],
+      "no": ["espresso"],
+      "th": ["pot", "grinder2", "cups"],
+      "sky": "day",
+      "snd": ["grinder", "water", "market"],
+      "at": [33.265, 44.363],
+      "say": {"x": [0, "Iraq’s first national AeroPress, 2025; Baghdad.", [38, 39]]}
+    }
+  },
+  "f": [
+    [1590, 1604, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire flag", 0],
+    [1882, 1917, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire flag", 0],
+    [2000, 2004, "flag-of-iraq-19912004", "Iraqi national flag, three stars with handwritten takbir", 0],
+    [2004, 2008, "flag-of-iraq-20042008", "Iraqi national flag, three stars with Kufic takbir", 0],
+    [2008, 2026, "flag-of-iraq", "Iraqi national flag", 0]
+  ],
+  "far": {
+    "NA": {
+      "n": "Namibia",
+      "r": "Africa",
+      "s": "Southern Africa",
+      "l": "af",
+      "la": -20.575,
+      "g": "no",
+      "f": [[2000, 9999, "flag-of-namibia", "Flag of Namibia", 0]],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#eae0c8",
+            "l": "skirt",
+            "d": "#eae0c8",
+            "n": "K",
+            "s": "s",
+            "f": "sandal",
+            "x": [["ear", "#d9a93c"]]
+          },
+          "m": {"g": "tee", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+          "l": {"k": "artic", "c": "#567f4d", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "Blouse and skirt",
+              "Light cotton short-sleeved blouse, dark knee-length skirt; bareheaded, hair tied back, flat sandals, small earrings.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "m": [
+              "",
+              "Plain short-sleeved T-shirt and blue jeans; bareheaded, short hair, clean-shaven, dark everyday shoes.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "h": [
+              "Brick house",
+              "Compact, single-storey rectangular dwelling, pale plastered walls, door and windows, shallow corrugated-zinc roof.",
+              "B",
+              [
+                "https://nsa.org.na/cms-media/api/media/file/2023-Population-and-Housing-Census-Main-Report-28-Oct-2024.pdf"
+              ]
+            ],
+            "s": [
+              "Slowtown",
+              "Ground-floor café below FNB Headquarters on Independence Avenue; sparkling-glass frontage, wood-and-copper trim framing coffee displays, warmly lit interior with olive-green couch.",
+              "A",
+              ["https://www.namibian.com.na/slowtown-in-the-cbd"]
+            ],
+            "l": [
+              "Road-freight lorry",
+              "Articulated diesel tractor with box trailer, multi-axle black tyres, white cab and trailer.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ],
+            "b": [
+              "",
+              "Atlantic cargo ship: Steel container vessel.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

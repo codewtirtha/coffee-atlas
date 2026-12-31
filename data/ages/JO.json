@@ -1,0 +1,345 @@
+{
+  "ages": {
+    "1920": {
+      "w": {"g": "dress", "c": "#433f49", "p": "embr", "n": "L", "h": "kerchief", "e": "#2f2b30"},
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "trouser",
+        "d": "#b0392f",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 1,
+        "b": 2
+      },
+      "h": {"n": 2, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["ver"], "z": "l"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#efe6d2",
+        "r": "flat",
+        "o": "shutter",
+        "x": ["bal"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#857465", "l": "sack"},
+      "say": {
+        "w": [
+          "Shirsh",
+          "Ankle-length, one-piece dark cotton dress with close sleeves and a low embroidered V-neck; plain black headscarf, hair covered, simple leather shoes, little visible jewellery.",
+          "B",
+          [51, 52]
+        ],
+        "m": [
+          "Dishdashah",
+          "Long, straight white cotton robe with side slits over plain trousers; red-and-white checked kufiyah under a black goat-hair agal, short dark hair, neat beard, worn leather shoes.",
+          "B",
+          [35]
+        ],
+        "h": [
+          "Three-bay house",
+          "Modest two-storey block of pale local limestone, rough-faced walls with dark joints, flat roof, central covered verandah, timber door and broad windows; cream stone and dark frames.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Balat al-Rasheed",
+          "Upstairs café above King Faisal Street, reached by a side-alley stair; its street-facing balcony has a parapet painted with colored flags above a compact stone-fronted shop, dark doorway and shuttered windows.",
+          "B",
+          [28, 48]
+        ],
+        "l": ["Mule", "Sturdy brown-grey pack mule with a leather pannier saddle and paired burlap sacks.", "B", [53]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#50719a",
+        "h": "hijab",
+        "e": "#d2b03a",
+        "m": 1,
+        "f": "sneak"
+      },
+      "m": {"g": "tee", "c": "#bccbca", "l": "trouser", "d": "#50719a", "s": "s"},
+      "h": {"n": 4, "p": "block", "w": "stone", "c": "#f7f0e0", "r": "flat", "o": "shutter", "z": "s"},
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["sign"], "z": "m", "sh": 1},
+      "say": {
+        "w": [
+          "حجاب (hijab)",
+          "A patterned or plain scarf over the hair, or uncovered hair; a loose long top or blouse with jeans, a long skirt or loose trousers, often colorful, and flat shoes or sneakers.",
+          "A",
+          [58, 59]
+        ],
+        "m": [
+          "قميص (qamis)",
+          "A long-sleeved button shirt with full-length jeans; short-sleeved shirts and T-shirts are also common, with ordinary trousers and casual shoes.",
+          "A",
+          [59]
+        ],
+        "h": [
+          "شَقّة (shaqqa)",
+          "A family apartment in a four-storey block; concrete frame, block infill and white limestone cladding, small aluminium windows, exterior roller shutters, and a flat roof.",
+          "A",
+          [56, 57]
+        ],
+        "s": [
+          "مقهى (maqha)",
+          "Rumi Café’s street-level front has a glass shop window with Arabic lettering, a flowering vine at one side, and a warm-lit interior visible at night.",
+          "A",
+          [54, 55]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {"n": 2, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["bal"], "z": "s", "sh": 1},
+      "who": [{"g": "pour", "h": "pot", "w": 0, "r": "server"}, {"g": "serve", "w": 0, "r": "patron"}, {"g": "point", "w": 0}],
+      "pm": {"g": "gown", "c": "#cbbfd0", "n": "L", "l": "trouser", "d": "#efe4c9", "h": "keffiyeh", "e": "#f6f0e1", "k": 0},
+      "sex": "m",
+      "no": ["cups", "flag"],
+      "th": ["dallah", "games", "tray", "newspaper"],
+      "sky": "day",
+      "snd": ["cups", "type", "fire", "street"],
+      "nm": "Balat al-Rasheed Café, Amman",
+      "sg": "Balat al-Rasheed Café",
+      "at": [31.952, 35.933],
+      "say": {
+        "p": [
+          "Balat al-Rasheed Café, Amman",
+          "A compact two-storey stone shop-house faces the commercial street; a side stair climbs to the upper café and balcony. Upper wooden doors and windows, flat roof, shops close on both sides, dusty street below.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Male customers sit talking, smoking argileh and playing cards or backgammon; a keeper serves tiny coffee cups. They wear cotton dishdashahs or shirts, trousers and waistcoats.",
+          "B",
+          [28, 30]
+        ],
+        "t": [
+          "Dallah",
+          "Hand-high brass pot, round belly, narrow neck, lid, long curved spout and handle; small glazed handleless finjans rest on a round brass tray. Wooden card or backgammon pieces, water glass, newspaper and pipe occupy the tables.",
+          "B",
+          [31, 32]
+        ],
+        "x": [
+          0,
+          "1924 is cited for Balat al-Rasheed; early-1920s Amman already had other cafés, so ‘oldest’ is unsettled.",
+          [28, 30]
+        ]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#dfd0b0", "r": "flat", "o": "sash", "z": "l"},
+      "who": [{"g": "crank", "w": 0, "r": "worker"}, {"g": "point", "h": "tray", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "x": [["vest", "#433f49"], ["apron", "#e3cf9f"]]
+      },
+      "sex": "m",
+      "no": ["roaster"],
+      "th": ["tray", "packets", "handmill"],
+      "sky": "day",
+      "snd": ["machine", "beans", "paper", "street"],
+      "nm": "Al-Hamawi, Amman",
+      "at": [31.954, 35.911],
+      "say": {
+        "p": [
+          "Al-Hamawi, Amman",
+          "A modest street-level roastery in a low-rise commercial house, shop door and broad window opening onto the lane, flat roof and plain masonry; neighboring shopfronts crowd close. A back room holds a workbench, roasting area and sacks.",
+          "B",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "Men working the roaster sort and roast fresh nuts; cotton shirts, loose trousers, dark waistcoats or aprons, leather shoes, red-white shemagh with black agal or a tarbush; scoop and sack in hand.",
+          "B",
+          [34, 35]
+        ],
+        "x": [
+          0,
+          "1942 is Al-Hamawi’s founding; early-1940s Ethiopian coffee roasting belongs to al-Homsi Mill on al-Rida Street.",
+          [33, 34]
+        ]
+      }
+    },
+    "2": {
+      "in": "works",
+      "b": {"n": 2, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "point", "h": "scoop", "r": "roaster"}, {"g": "crank"}],
+      "no": ["roaster"],
+      "th": ["sack", "chairs"],
+      "sky": "day",
+      "snd": ["grinder", "beans", "steam", "paper"],
+      "nm": "Samra' Aden coffee mill, Amman",
+      "sg": "Samra' Aden coffee mill",
+      "at": [31.952, 35.932],
+      "say": {
+        "p": [
+          "Samra' Aden coffee mill, Amman",
+          "Ground-floor shop beside the Arab Bank lane, beneath an upper telegraph/post-office floor. Hall behind.",
+          "B",
+          [36, 37]
+        ],
+        "x": [1, "1948; Amman, Jordan—not Aden.", [36, 38]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "who": [{"g": "walk", "r": "barista"}, {"g": "point", "h": "pot"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "th": ["bottle", "pot", "cups"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "say": {"x": [0, "2005; first Starbucks in Amman's embassy district.", [39, 40]]}
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "lift", "h": "scoop", "r": "worker"}, {"g": "pour", "h": "scoop", "r": "worker"}],
+      "th": ["bottle", "sack", "tray", "packets", "roaster"],
+      "sky": "day",
+      "snd": ["machine", "wheels", "beans", "sack"],
+      "sg": "Dimitri",
+      "at": [31.955, 35.945]
+    },
+    "5": {
+      "who": [{"g": "pour", "h": "pot", "r": "server"}, {"g": "point", "h": "cup", "r": "guest"}],
+      "no": ["trophy"],
+      "th": ["dallah", "cups"],
+      "sky": "dusk",
+      "snd": ["voices", "water", "cups", "clap"],
+      "o": "PY",
+      "at": [-25.261, -57.515],
+      "say": {
+        "t": [
+          "Arabic coffee service",
+          "A large copper brewing pot and smaller narrow-necked dallah with long spout pour bitter coffee into palm-sized, handleless cups, each filled one-quarter.",
+          "B",
+          [43, 44]
+        ],
+        "x": [0, "2024; Jordan joined the existing multinational inscription.", [45, 44]]
+      }
+    }
+  },
+  "f": [
+    [1928, 1948, "flag-of-jordan", "Transjordan/Jordan flag, with white seven-pointed star", 0],
+    [2000, 9999, "flag-of-jordan", "Flag of Jordan", 0]
+  ],
+  "far": {
+    "PY": {
+      "n": "Paraguay",
+      "r": "Americas",
+      "s": "South America",
+      "l": "es",
+      "la": -21.675,
+      "g": "yes",
+      "f": [
+        [1842, 1954, "flag-of-paraguay-1842-1954", "Flag of the Republic of Paraguay (obverse and reverse)", 0],
+        [1960, 1969, "flag-of-paraguay-1957-1970", "Flag of Paraguay", 0],
+        [1970, 1974, "flag-of-paraguay-1970-2013", "Flag of Paraguay", 0],
+        [2000, 2013, "flag-of-paraguay-19902013", "Paraguayan national flag, former version", 0],
+        [2013, 9999, "flag-of-paraguay", "Flag of the Republic of Paraguay", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "f": "sandal"},
+          "m": {"g": "polo", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#9a5238",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["ver", "yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#ad6246",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a7adab",
+            "o": "wide",
+            "x": ["ver"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da"},
+          "b": {"k": "barge"},
+          "say": {
+            "w": [
+              "Mujer",
+              "Fitted remera or light blouse, straight jeans or light trousers, sandals or sneakers; everyday city dress is casual, with shorts uncommon.",
+              "B",
+              [
+                "https://peacecorps.gov/paraguay/packing-guidance",
+                "https://journeywoman.com/solo-travel-advice/culture-etiquette/what-to-wear/what-to-wear-in-paraguay"
+              ]
+            ],
+            "m": [
+              "Hombre",
+              "Light collared button-up shirt or short-sleeved polo, straight casual trousers or jeans, and sneakers; a breathable long-sleeved shirt is common for sun.",
+              "B",
+              [
+                "https://peacecorps.gov/paraguay/packing-guidance",
+                "https://fashiongtonpost.com/paraguay-traditional-clothing"
+              ]
+            ],
+            "h": [
+              "Casa con galería",
+              "A compact, single-storey 60–80 m² family home, with red-brown brick walls, a pitched clay-tile roof, door and window openings, and a shaded open gallery beside a backyard.",
+              "B",
+              [
+                "https://www.tekoharq.com/2026/01/modelos-de-casas-en-paraguay-tipos-estilos-y-ejemplos.html",
+                "https://publications.iadb.org/publications/spanish/document/Cadena-de-valor-de-la-vivienda-en-Paraguay.pdf"
+              ]
+            ],
+            "s": [
+              "Café Consulado",
+              "Small café at the rear of a commercial gallery; an open passage has tables, a glass window, an exposed brick wall and displayed art; the entrance is inside, not directly on the street.",
+              "B",
+              ["https://asuguide.com.py/categoria/cafes", "https://asuguide.com.py/lugares/consulado-cafe"]
+            ],
+            "l": [
+              "Camión semirremolque",
+              "Road tractor hauling a box or curtain-sided trailer on multiple axles.",
+              "B",
+              [
+                "https://www.transred.com.py/?lang=en",
+                "https://www.mic.gov.py/wp-content/uploads/2023/12/PNL_PY-Producto-4-publicable-e290921-2_compressed-1.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Convoy of barcazas pushed by a remolcador on the Paraguay–Paraná waterway.",
+              "B",
+              [
+                "https://www.transred.com.py/?lang=en",
+                "https://www.mic.gov.py/wp-content/uploads/2023/12/PNL_PY-Producto-4-publicable-e290921-2_compressed-1.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "iso": "KH",
+  "name": "Cambodia",
+  "region": "Asia",
+  "sub": "South-Eastern Asia",
+  "grows": "yes",
+  "culture": "Coffee arrived through France in the 19th century; dark robusta and condensed-milk iced coffee became street habits, while arabica is often drunk black in the eastern highlands.",
+  "cultureSrc": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+  "growing": "Cambodia produced 1,333 tonnes of coffee in 2025 from 563 hectares; main growing provinces include Mondulkiri, Ratanakiri, Pursat, Pailin and Tboung Khmum.",
+  "growingSrc": "https://cambodianess.com/article/cambodian-coffee-producers-seek-global-markets-as-imports-outstrip-local-output",
+  "capital": "Phnom Penh",
+  "lang": "km-KH",
+  "top": 1054,
+  "intro": {"year": "2018", "sort": 2018, "frm": "laos"},
+  "beans": [
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Mondulkiri, Ratanakiri, Pursat, Pailin and Tboung Khmum",
+      "note": "Main cultivated variety; commonly dark-roasted and served sweet and iced.",
+      "src": "https://cambodianess.com/article/cambodian-coffee-producers-seek-global-markets-as-imports-outstrip-local-output",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Mondulkiri and Ratanakiri",
+      "note": "Also cultivated, especially in cooler highland areas.",
+      "src": "https://cambodianess.com/article/cambodian-coffee-producers-seek-global-markets-as-imports-outstrip-local-output",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica hybrid",
+      "where": "Mondulkiri, Laoka / Sen Monorom",
+      "note": "Arabica hybrid introduced to Mondulkiri in 2018 and grown in small plots",
+      "src": "https://www.pidacoffeefarm.com/explore-coffee-world/world-and-cambodia-coffee-history",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Excelsa",
+      "sp": "Excelsa",
+      "where": "Mondulkiri, Laoka / Sen Monorom",
+      "note": "Old forest trees shown at Pida’s open living coffee museum",
+      "src": "https://www.pidacoffeefarm.com/explore-coffee-world/world-and-cambodia-coffee-history",
+      "shape": "excelsa"
+    },
+    {
+      "n": "TR-9",
+      "sp": "Robusta",
+      "where": "Ratanakiri, Yeak Laom",
+      "note": "Robusta lot sold as Yeak Laom Khmer Robusta at 340 m",
+      "src": "https://thebeanembassy.com/product/yeak-laom-khmer-robusta-1kg/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Liberica",
+      "where": "Cambodia generally",
+      "note": "Named as a low-altitude hybrid option alongside Catimor",
+      "src": "https://brewlogy.com/country/cambodia/",
+      "shape": "liberica"
+    },
+    {"n": "TR9", "shape": "arabica"}
+  ],
+  "regions": [
+    {
+      "id": "region:banlung-highlands-ratanakiri-cambodia",
+      "n": "Banlung highlands, Ratanakiri",
+      "x": 3.0,
+      "y": 1.801,
+      "area": "Banlung and surrounding highlands, Ratanakiri",
+      "vars": "Hill-grown Robusta and smallholder coffee",
+      "cup": "Earthy and fruity notes are described for the region",
+      "near": "Banlung",
+      "lat": 13.73939,
+      "lon": 106.98727,
+      "visit": "Stay in Banlung, hire a guide, and take day trips to villages and Yeak Laom",
+      "src": "https://unrushtravel.com/en/cambodia/on-the-ground/ratanakiri-banlung-yeak-laom-slow-travel-cambodia"
+    },
+    {
+      "id": "region:busra-pech-chreada-cambodia",
+      "n": "Busra, Pech Chreada",
+      "area": "Busra Commune, Pech Chreada District, Mondulkiri",
+      "proc": "Natural processing facility reported in Bou Sra commune",
+      "vars": "Indigenous-community beans sold to Kiri Coffee",
+      "near": "Phnom Penh",
+      "lat": 11.56245,
+      "lon": 104.91601,
+      "visit": "Reachable as part of Mondulkiri farm and community visits",
+      "src": "https://phnompenhpost.com/bean-counters-demand-sees-surge-in-coffee-production/",
+      "rough": 1
+    },
+    {
+      "id": "region:kampong-cham-and-marginal-lowland-farms-cambodia",
+      "n": "Kampong Cham and marginal lowland farms",
+      "x": 0.747,
+      "y": -0.874,
+      "area": "Kampong Cham province and other provinces named by the company",
+      "vars": "Robusta named as grown in Kampong Cham",
+      "near": "Kampong Cham",
+      "lat": 11.99339,
+      "lon": 105.4635,
+      "visit": "Not a main coffee-tourism route; visit via local farm contacts",
+      "src": "https://www.industrysourcing.com/article/time-instant-coffee"
+    },
+    {
+      "id": "region:koh-kong-smallholding-cambodia",
+      "n": "Koh Kong smallholding",
+      "x": -2.957,
+      "y": -1.44,
+      "area": "Koh Kong province",
+      "proc": "Family learning to roast and process beans",
+      "vars": "More than 1,000 Robusta trees from Thai seedlings",
+      "near": "Koh Kong",
+      "lat": 11.61531,
+      "lon": 102.9838,
+      "visit": "Visit through the owner’s Phnom Penh and Koh Kong coffee shops",
+      "src": "https://2017-2020.usaid.gov/sites/default/files/documents/1861/Women_in_Coffee_report6.pdf"
+    },
+    {
+      "id": "region:memot-tbong-khmum-cambodia",
+      "n": "Memot, Tbong Khmum",
+      "x": 1.82,
+      "y": -1.121,
+      "area": "Memot district, Tbong Khmum; Kokir commune",
+      "harvest": "Once a year",
+      "vars": "Coffee revived on red soil after decades of absence",
+      "near": "Mémót",
+      "lat": 11.82883,
+      "lon": 106.18206,
+      "visit": "Visit smallholder farms in Memot as the district re-establishes production",
+      "src": "https://cambodianess.com/article/coffee-farming-returns-to-tbong-khmum"
+    },
+    {
+      "id": "region:osoam-veal-veng-pursat-cambodia",
+      "n": "O’Soam, Veal Veng, Pursat",
+      "x": -1.554,
+      "y": -0.039,
+      "area": "O’Soam commune, Veal Veng district, Pursat; Chhay Louk village",
+      "alt": "300 m",
+      "lo": 300,
+      "hi": 300,
+      "harvest": "First yields after about three years",
+      "proc": "Drying equipment and roasting facilities are being developed",
+      "vars": "Robusta and Arabica",
+      "near": "Pursat",
+      "lat": 12.53878,
+      "lon": 103.9192,
+      "visit": "Plantation owner plans agricultural tourism for visitors to explore production",
+      "src": "https://phnompenhpost.com/national/pursat-the-new-mondulkiri-coffee-plantation-looks-to-expand/"
+    },
+    {
+      "id": "region:pailin-highlands-cambodia",
+      "n": "Pailin highlands",
+      "x": -3.5,
+      "y": 0.446,
+      "area": "Ou Ta Vao district and Toul Lovea district, Pailin",
+      "harvest": "First contemporary yield around 2014",
+      "vars": "Robusta and other seedlings from Thailand and Vietnam",
+      "near": "Pailin",
+      "lat": 12.84895,
+      "lon": 102.60928,
+      "visit": "Visit small farms in western Pailin; irrigation limits are a local theme",
+      "src": "https://phnompenhpost.com/lifestyle/room-growth-coffee-production/"
+    },
+    {
+      "id": "region:pida-coffee-farm-laoka-cambodia",
+      "n": "Pida Coffee Farm, Laoka",
+      "area": "Laoka Village, Shokdom Commune, Saen Monorom",
+      "alt": "700 m or higher",
+      "lo": 700,
+      "hi": 700,
+      "harvest": "Peak-ripe cherries hand-picked; drying follows harvest",
+      "proc": "Same-day delivery to farm processing, specialty sorting and hot-air roasting",
+      "vars": "Robusta, Excelsa and Arabica Catimor",
+      "cup": "Deep sweetness, vibrant acidity, bold body or floral tea-like finish",
+      "near": "Phnom Penh",
+      "lat": 11.56245,
+      "lon": 104.91601,
+      "visit": "Visit the farmstay, nursery, rows, processing station and tasting barn",
+      "src": "https://www.pidacoffeefarm.com/explore-coffee-world/mondulkiri-highland-cambodia",
+      "rough": 1
+    },
+    {
+      "id": "region:sen-monorom-plateau-mondulkiri-cambodia",
+      "n": "Sen Monorom plateau, Mondulkiri",
+      "x": 3.314,
+      "y": -0.155,
+      "area": "Sen Monorom town and surrounding hills",
+      "alt": "600–800 m plateau",
+      "lo": 600,
+      "hi": 800,
+      "harvest": "November–February",
+      "months": [1, 2, 11, 12],
+      "proc": "Natural sun-drying for about two weeks, then hulling and roasting",
+      "vars": "Mainly Robusta; some Arabica hybrids",
+      "cup": "Robusta-forward; local drinks are often dark, sweet and milky",
+      "near": "Sen Monorom",
+      "lat": 12.45583,
+      "lon": 107.18811,
+      "visit": "Take a 1–2 hour guided plantation tour and tasting from Sen Monorom",
+      "src": "https://www.tour-cambodia.com/guide/attraction/mondulkiri-coffee-plantations"
+    },
+    {
+      "id": "region:yeak-laom-ratanakiri-cambodia",
+      "n": "Yeak Laom, Ratanakiri",
+      "x": 2.994,
+      "y": 1.417,
+      "area": "Yeak Laom lake area, Ratanakiri",
+      "alt": "340 m at Norm Coffee Farm",
+      "lo": 340,
+      "hi": 340,
+      "proc": "Natural process",
+      "vars": "TR-9 Robusta",
+      "cup": "Nutty, caramel, dark chocolate and earthy",
+      "near": "Ratanakiri (Lumphat)",
+      "lat": 13.48784,
+      "lon": 106.98158,
+      "visit": "Use Banlung as a base and taste hill-grown coffee in local cafés",
+      "src": "https://thebeanembassy.com/product/yeak-laom-khmer-robusta-1kg/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:kh-94771746",
+      "n": "Kafe Tuk Doh Ko",
+      "ing": "60 g coarsely ground dark-roast coffee, 400 ml near-boiling water, 4 tbsp sweetened condensed milk, ice for two tall glasses",
+      "how": "Rinse a cloth sock, add coffee, bloom with hot water for 30 seconds, drip the remaining water slowly, layer condensed milk and ice in glasses, pour hot coffee over and stir.",
+      "src": "https://cambodiancookbook.com/recipes/kafe-tuk-doh-ko/"
+    },
+    {
+      "id": "recipe:kh-3c05a7f2",
+      "n": "Kampot Iced Coffee",
+      "ing": "Espresso, condensed milk, sea salt, steamed milk, ice.",
+      "how": "Layer espresso and condensed milk with steamed milk, salt and ice.",
+      "src": "https://javacreativecafe.com/digital-menu-coffee-tea/"
+    },
+    {
+      "id": "recipe:kh-9f4a68e8",
+      "n": "Mondulkiri Iced Coffee",
+      "ing": "Espresso, WAT chocolate powder, chocolate syrup, steamed milk, ice.",
+      "how": "Mix rich espresso with chocolate elements and steamed milk over ice.",
+      "src": "https://javacreativecafe.com/digital-menu-coffee-tea/"
+    },
+    {
+      "id": "recipe:kh-794597f0",
+      "n": "Phnom Penh Iced Coffee",
+      "ing": "Double espresso, fresh milk, condensed milk, ice, coconut popsicle.",
+      "how": "Serve espresso and milks over ice; top with coconut popsicle.",
+      "src": "https://javacreativecafe.com/digital-menu-coffee-tea/"
+    },
+    {
+      "id": "recipe:kh-685a31fe",
+      "n": "Pursat Iced Coffee",
+      "ing": "Espresso, condensed milk, sea salt, steamed milk, ice.",
+      "how": "Serve bitter-sweet espresso and condensed milk with steamed milk over ice.",
+      "src": "https://javacreativecafe.com/digital-menu-coffee-tea/"
+    },
+    {
+      "id": "recipe:kh-d0026fc2",
+      "n": "Siem Reap Iced Coffee",
+      "ing": "Whipped coffee, sugar syrup, fresh milk, ice.",
+      "how": "Combine whipped coffee and syrup with fresh milk, serve on ice.",
+      "src": "https://javacreativecafe.com/digital-menu-coffee-tea/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "tuk doh ko cloth sock",
+      "use": "Traditional cloth filter for slow-dripping strong coffee",
+      "src": "https://cambodiancookbook.com/recipes/kafe-tuk-doh-ko/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "kopisock"
+    },
+    {
+      "n": "phin",
+      "use": "Metal drip filter used as an alternative brewer",
+      "src": "https://cambodiancookbook.com/recipes/kafe-tuk-doh-ko/",
+      "std": "Vietnamese phin",
+      "m": "phin"
+    },
+    {
+      "n": "long spoon",
+      "use": "Serving stirrer for mixing condensed milk through iced coffee",
+      "src": "https://cambodiancookbook.com/recipes/kafe-tuk-doh-ko/",
+      "std": "Spoon or ladle",
+      "m": "spoon"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:kh-familycraft_and_roastery-battambang",
+      "n": "FamilyCraft and Roastery",
+      "city": "Battambang",
+      "kind": "Family roastery",
+      "t": "roastery",
+      "why": "Family-run Khmer wooden house roasting its own blend on site.",
+      "order": "European-style coffee from its house roast",
+      "addr": "Phum 20 Ousphea",
+      "x": -2.625,
+      "y": 0.824,
+      "lat": 13.10121,
+      "lon": 103.19559,
+      "prec": "venue",
+      "hours": "Daily roughly 7 AM–5:30 PM",
+      "rail": "Battambang (390 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.101215%2C103.195589",
+      "src": "https://roasterroute.com/cambodia/familycraft-and-roastery/"
+    },
+    {
+      "id": "venue:kh-new_leaf-siem_reap",
+      "n": "New Leaf",
+      "city": "Siem Reap",
+      "kind": "Social-impact café",
+      "t": "cafe",
+      "why": "Uses northern Cambodian beans and donates profits to education.",
+      "order": "Cold-brew iced Americano or Khmer-style sweet-milk iced coffee",
+      "addr": "#306 Street 9",
+      "x": -1.642,
+      "y": 1.205,
+      "lat": 13.3545,
+      "lon": 103.85626,
+      "prec": "venue",
+      "hours": "Daily 7:30 AM–9:30 PM",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.354501%2C103.856257",
+      "src": "https://www.siemreap.net/going-out/siem-reaps-best-coffee-shops-and-cafes/"
+    },
+    {
+      "id": "venue:kh-peace_cafe-siem_reap",
+      "n": "Peace Café",
+      "city": "Siem Reap",
+      "kind": "Garden café",
+      "t": "cafe",
+      "why": "Tropical garden setting with fair-trade food, meditation and yoga.",
+      "order": "Local coffee with vegetarian snacks",
+      "addr": "East River Road",
+      "x": -1.631,
+      "y": 1.227,
+      "lat": 13.36854,
+      "lon": 103.86379,
+      "prec": "venue",
+      "hours": "Daily 7 AM–9 PM",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.368544%2C103.863793",
+      "src": "https://www.siemreap.net/going-out/siem-reaps-best-coffee-shops-and-cafes/"
+    },
+    {
+      "id": "venue:kh-the_bean_embassy_roastery_specialty_coff-siem_reap",
+      "n": "The Bean Embassy Roastery & Specialty Coffee",
+      "city": "Siem Reap",
+      "kind": "Specialty roastery-café",
+      "t": "roastery",
+      "why": "Roasts on site and offers a Mondulkiri Robusta option.",
+      "order": "Mondulkiri Robusta or house-blend pour-over",
+      "addr": "52 Chocolate Rd",
+      "x": -1.631,
+      "y": 1.193,
+      "lat": 13.34639,
+      "lon": 103.86373,
+      "prec": "venue",
+      "hours": "Daily 6 AM–9 PM",
+      "web": "http://www.facebook.com/The-Bean-Embassy-112117457207961",
+      "said": "A quiet Chocolate Road roastery with garden seating, strong coffee and helpful staff.",
+      "saidSrc": "https://wanderlog.com/place/details/4350527/the-bean-embassy-roastery--specialty-coffee",
+      "caution": "The source link may be mistyped",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.346387%2C103.863734",
+      "src": "https://thebeanembassy.com/"
+    },
+    {
+      "id": "venue:kh-brother_bong_cafe-siem_reap",
+      "n": "Brother Bong Café",
+      "city": "Siem Reap",
+      "kind": "Independent roaster café",
+      "t": "roastery",
+      "why": "Cambodian-owned café with an award-winning barista and plastic-free service.",
+      "order": "Iced latte or house-roasted coffee",
+      "addr": "Street 20",
+      "x": -1.632,
+      "y": 1.212,
+      "lat": 13.35895,
+      "lon": 103.86313,
+      "prec": "street",
+      "hours": "Daily 7 AM–7 PM",
+      "said": "A Siem Reap local says Brother Bong is one of their favorite coffee stops.",
+      "saidSrc": "https://reddit.sentinel-team.org/posts/1sq2bpp/snapshots/2026-04-24T18%3A56%3A51.05828Z",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Brother%20Bong%20Caf%C3%A9%2C%20Street%2020%2C%20Cambodia",
+      "src": "https://www.siemreap.net/going-out/siem-reaps-best-coffee-shops-and-cafes/"
+    },
+    {
+      "id": "venue:kh-founan_cafe_coffee_roaster-phnom_penh",
+      "n": "Founan Café Coffee Roaster",
+      "city": "Phnom Penh",
+      "kind": "Roaster and gear shop",
+      "t": "roastery",
+      "why": "Roasts Cambodian and imported specialty beans while selling brewing equipment.",
+      "order": "Mondulkiri single origin or espresso drink",
+      "addr": "117 Street 95, Boeng Keng Kang",
+      "x": -0.064,
+      "y": -1.545,
+      "lat": 11.55402,
+      "lon": 104.92009,
+      "prec": "street",
+      "hours": "Mon–Sat 7:30 AM–8 PM; closed Sun",
+      "web": "http://founancafe.com/",
+      "bus": "Preah Yukunthor High School (100 m)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Founan%20Caf%C3%A9%20Coffee%20Roaster%2C%20117%20Street%2095%2C%20Boeng%20Keng%20Kang%2C%20Cambodia",
+      "src": "https://worldcoffeemap.com/reviews/phnom-penh/founan-cafe-coffee-roaster"
+    },
+    {
+      "id": "venue:kh-brown_coffee_bakery_roastery-siem_reap",
+      "n": "Brown Coffee & Bakery Roastery",
+      "city": "Siem Reap",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "On-site roasting in a distinctive Road 6 café.",
+      "order": "Espresso drink or freshly roasted brew",
+      "addr": "#260 National Road 6",
+      "x": -1.638,
+      "y": 1.216,
+      "lat": 13.36176,
+      "lon": 103.85903,
+      "prec": "city",
+      "hours": "Daily 6:30 AM–9 PM",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Brown%20Coffee%20%26%20Bakery%20Roastery%2C%20%23260%20National%20Road%206%2C%20Cambodia",
+      "src": "https://www.siemreap.net/going-out/siem-reaps-best-coffee-shops-and-cafes/"
+    },
+    {
+      "id": "venue:kh-cafe_espresso_rumble_fish_roastery-kampot",
+      "n": "Cafe Espresso / Rumble Fish Roastery",
+      "city": "Kampot",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Southern Cambodian roastery showcasing regional beans with manual brews.",
+      "order": "Pour-over, siphon or AeroPress",
+      "x": -1.245,
+      "y": -2.95,
+      "lat": 10.63148,
+      "lon": 104.13264,
+      "prec": "city",
+      "hours": "Tue–Fri 8:15 AM–4 PM; Sat–Sun 9 AM–4:30 PM; closed Mon",
+      "web": "https://kampotcoffee.wixsite.com/espresso/rumblefish",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20Espresso%20/%20Rumble%20Fish%20Roastery%2C%20Kampot%2C%20Cambodia",
+      "src": "https://kampotcoffee.wixsite.com/espresso/rumblefish"
+    },
+    {
+      "id": "venue:kh-joycup_coffee_roasters-phnom_penh",
+      "n": "Joycup Coffee Roasters",
+      "city": "Phnom Penh",
+      "kind": "Specialty roasters",
+      "t": "roastery",
+      "why": "Small quiet roaster that also bakes its own pastries.",
+      "order": "Single-origin hand drip or espresso drink",
+      "addr": "N 80C St 103",
+      "x": -0.157,
+      "y": -1.516,
+      "lat": 11.57304,
+      "lon": 104.85781,
+      "prec": "city",
+      "hours": "Mon–Sat 7:30 AM–3 PM; closed Sun",
+      "reach": "Street 103, south of the Russian Market",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Joycup%20Coffee%20Roasters%2C%20N%2080C%20St%20103%2C%20Cambodia",
+      "src": "https://worldcoffeemap.com/reviews/phnom-penh/joycup-coffee-roasters"
+    },
+    {
+      "id": "venue:kh-pida_coffee_farm-sen_monorom",
+      "n": "PIDA Coffee Farm",
+      "city": "Sen Monorom",
+      "kind": "Coffee farm lodge",
+      "t": "farm",
+      "why": "Working Mondulkiri farm with mountain views, lodge and farm-to-cup tour.",
+      "order": "Farm-roasted coffee after a plantation tour",
+      "addr": "Laoka Village, Shokdom Commune, Saen Monourom",
+      "x": 3.272,
+      "y": -0.176,
+      "lat": 12.44202,
+      "lon": 107.15964,
+      "prec": "city",
+      "web": "https://www.pidacoffeefarm.com/",
+      "reach": "380 km from Phnom Penh via National Roads 8 and 76; bus then tuk-tuk from Sen Monorom.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=PIDA%20Coffee%20Farm%2C%20Laoka%20Village%2C%20Shokdom%20Commune%2C%20Saen%20Monourom%2C%20Cambodia",
+      "src": "https://www.pidacoffeefarm.com/"
+    }
+  ],
+  "towns": [
+    ["Phnom Penh", -0.07, -1.532, 1573544],
+    ["Siem Reap", -1.636, 1.216, 139458],
+    ["Battambang", -2.621, 0.827, 119251],
+    ["Kampong Chhnang", -0.441, -0.483, 75244],
+    ["Kampot", -1.172, -2.982, 22691],
+    ["Sen Monorom", 3.314, -0.155, 7944]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1494.0],
+      ["2015", 1416.0],
+      ["2016", 2159.0],
+      ["2017", 1540.0],
+      ["2018", 1407.0],
+      ["2019", 1417.0],
+      ["2020", 1630.0],
+      ["2021", 2082.0],
+      ["2022", 2624.0],
+      ["2023", 2768.0]
+    ],
+    "per_capita_consumption": [["2019", 0.09], ["2020", 0.1], ["2021", 0.13], ["2022", 0.16]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Ask sweetness early",
+      "d": "Say no sugar while ordering, because a mixed drink may be hard to change afterwards.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    },
+    {
+      "n": "Bag coffee on the move",
+      "d": "Street coffee may arrive in a tied plastic bag with a straw, meant to be carried on the finger.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Carry small riel",
+      "d": "Street carts often quote small riel amounts, so small notes are easier than dollars at stalls.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Changing social drink",
+      "d": "Coffee moved from a mostly male morning drink to one consumed by women and young people at any hour.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Morning coffee habit",
+      "d": "Coffee is a first-morning ritual, often paired with noodles; older habits avoided it after lunch for sleep.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Stir first",
+      "d": "Condensed milk can settle at the bottom of an iced glass, so stir before drinking.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    }
+  ],
+  "words": [
+    {
+      "n": "kafe tuk doh ko tuk kak",
+      "d": "Iced coffee with milk.",
+      "use": "Classic sweet local-style order at stalls or cafés.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    },
+    {
+      "n": "កាហ្វេ / kafe",
+      "d": "Coffee, from French café.",
+      "use": "Base word for any coffee order.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "កាហ្វេខ្មៅ / kafe khmao",
+      "d": "Black coffee.",
+      "use": "Order coffee without milk.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    },
+    {
+      "n": "ក្ដៅ / kdaw",
+      "d": "Hot.",
+      "use": "Order kafe kdaw for hot coffee.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "ទឹកកក / tuk kak",
+      "d": "Ice.",
+      "use": "Add after coffee to request an iced drink.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "ទឹកដោះគោ / tuk doh ko",
+      "d": "Milk, literally cow’s milk.",
+      "use": "Request milk coffee; often means condensed milk at street stalls.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "មួយ / muoy",
+      "d": "One.",
+      "use": "Add after the drink name to order a single cup.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    },
+    {
+      "n": "ស្ករ / skor",
+      "d": "Sugar.",
+      "use": "Adjust sweetness, usually before the drink is mixed.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "អត់ទឹកកក / ot tuk kak",
+      "d": "No ice.",
+      "use": "Avoid ice, useful for heat-sensitive travellers.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    },
+    {
+      "n": "អត់ស្ករ / ot skor",
+      "d": "No sugar.",
+      "use": "Request black or less-sweet coffee.",
+      "src": "https://www.visitkohrong.com/cambodian-coffee-guide/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Cafe Cambodia",
+      "d": "First international café and bakery trade show at Koh Pich Convention Center, with barista competition and equipment exhibits.",
+      "when": "May 2017",
+      "m": 5,
+      "city": "Phnom Penh",
+      "x": -0.07,
+      "y": -1.532,
+      "src": "https://english.cambodiadaily.com/2017/05/05/brewing-coffee-culture-brings-cafe-expo-to-phnom-penh/"
+    },
+    {
+      "n": "Cambodia Barista Competition",
+      "d": "National barista contest at Koh Pich Exhibition Center; 47 entrants, judged on espresso and presentation.",
+      "when": "October 2016",
+      "m": 10,
+      "city": "Phnom Penh",
+      "x": -0.07,
+      "y": -1.532,
+      "src": "https://english.cambodiadaily.com/2016/10/25/contest-highlights-baristas-pride-perfect-pours/"
+    },
+    {
+      "n": "Cambodia-China Caffè Latte Art Competition",
+      "d": "First Cambodia-China latte art competition at Oakwood Premier, with supply-chain booths and 700–1,000 expected visitors.",
+      "when": "March 2026",
+      "m": 3,
+      "city": "Phnom Penh",
+      "x": -0.07,
+      "y": -1.532,
+      "src": "https://www.khmertimeskh.com/501865072/cambodia-china-to-brew-investment-ties-through-2026-latte-art-contest/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café Bora Khmer coffee with milk",
+      "p": "$2.00 / 8,000 riel",
+      "y": 2026,
+      "city": "Phnom Penh",
+      "src": "https://bongnham.com/restaurant/cafe-bora/"
+    },
+    {
+      "n": "Java Creative Phnom Penh Iced Coffee",
+      "p": "$4.00 / 16,000 riel",
+      "y": 2026,
+      "city": "Phnom Penh",
+      "src": "https://javacreativecafe.com/digital-menu-coffee-tea/"
+    },
+    {
+      "n": "Riverside mobile-cart coffee",
+      "p": "3,000–3,500 riel",
+      "y": 2023,
+      "city": "Siem Reap",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Street-stall Cambodian iced coffee",
+      "p": "$1–1.50",
+      "y": 2026,
+      "city": "Siem Reap",
+      "src": "https://www.siemreap-trip.com/guides/siem-reap-coffee-and-cafes/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Apsara Coffee",
+      "city": "Phnom Penh",
+      "d": "Buy Boran 100% robusta or Samai arabica-robusta, Mondulkiri-grown and honey processed.",
+      "web": "https://apsaragoldlabel.com/",
+      "src": "https://apsaragoldlabel.com/"
+    },
+    {
+      "n": "Crush Coffee",
+      "city": "Kampong Chhnang",
+      "d": "Buy Single-Origin Kampot, Cambodian Arabica, or Angkor-Royal Dark Roast 250g bags.",
+      "web": "https://crush-coffee.com/",
+      "src": "https://crush-coffee.com/"
+    },
+    {
+      "n": "F Café",
+      "city": "Phnom Penh",
+      "d": "Buy organic Mondulkiri robusta beans, ground coffee or drip bags.",
+      "web": "https://www.kabasconceptstore.com/en/cambodian-coffee-chocolate-online",
+      "src": "https://www.kabasconceptstore.com/en/cambodian-coffee-chocolate-online"
+    },
+    {
+      "n": "Feel Good Coffee",
+      "city": "Phnom Penh",
+      "d": "Ask for Khmer Blend or Feel Good Blend, roasted from Cambodia, Laos and Vietnam beans.",
+      "web": "https://www.feelgoodcoffee.com.kh/",
+      "src": "https://www.feelgoodcoffee.com.kh/coffees-and-teas"
+    },
+    {
+      "n": "Founan Coffee Roastery",
+      "city": "Phnom Penh",
+      "d": "Buy Founan Bousra, Gourmet Blend, or dark-roast Founan Gold.",
+      "web": "https://founancafe.com/",
+      "src": "https://founancafe.com/founan-coffee/"
+    },
+    {
+      "n": "The Bean Embassy",
+      "city": "Siem Reap",
+      "d": "Buy Yeak Laom Khmer Robusta 500g, natural-process Ratanakiri beans.",
+      "web": "https://thebeanembassy.com/",
+      "src": "https://thebeanembassy.com/product/yeak-laom-khmer-robusta-500g/"
+    }
+  ],
+  "history": [
+    {
+      "n": "French colonial introduction",
+      "y": "mid-1800s",
+      "s": 1800,
+      "d": "French introduced coffee cultivation to Indochina, including Cambodia, during the colonial era.",
+      "src": "https://www.prestigeonline.com/kh/lifestyle/the-evolution-of-coffee-culture-in-cambodia-a-conversation-with-joshua-jones-of-three-corner-coffee/"
+    },
+    {
+      "n": "Ratanakiri early smallholder programme",
+      "y": "1998",
+      "s": 1998,
+      "d": "767 hill-tribe families were growing coffee on 123 hectares after UNDP training.",
+      "src": "https://english.cambodiadaily.com/1998/12/16/ratanakkiri-wakes-up-to-growing-potential-of-coffee-crop/"
+    },
+    {
+      "n": "Mondulkiri planting",
+      "y": "2008",
+      "s": 2008,
+      "d": "Modern coffee planting began in Mondulkiri’s red-soil highlands, later worked by hundreds of farming families.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Brown Coffee founded",
+      "y": "2009",
+      "s": 2009,
+      "d": "Brown Coffee opened, becoming Cambodia’s best-known homegrown café chain and social space.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Specialty roasting begins",
+      "y": "2010",
+      "s": 2010,
+      "d": "Three Corner Coffee Roaster became the first high-quality roaster and helped launch national barista competitions.",
+      "src": "https://www.prestigeonline.com/kh/lifestyle/the-evolution-of-coffee-culture-in-cambodia-a-conversation-with-joshua-jones-of-three-corner-coffee/"
+    },
+    {
+      "n": "Pida Coffee Farm founded",
+      "y": "2016",
+      "s": 2016,
+      "d": "A Cambodian couple created Pida Coffee Farm near Sen Monorom.",
+      "src": "https://www.pidacoffeefarm.com/about"
+    },
+    {
+      "n": "Catimor introduced to Mondulkiri",
+      "y": "2018",
+      "s": 2018,
+      "d": "Arabica Catimor trees from Laos were planted at Pida Coffee Farm.",
+      "src": "https://www.pidacoffeefarm.com/explore-coffee-world/world-and-cambodia-coffee-history"
+    },
+    {
+      "n": "Fine Robusta rating",
+      "y": "2024",
+      "s": 2024,
+      "d": "Coffee Quality Institute rated Mondulkiri robusta Fine Robusta after processing assessment.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    },
+    {
+      "n": "Fine Robusta recognition",
+      "y": "2024",
+      "s": 2024,
+      "d": "Mondulkiri Robusta processed by Kofi received CQI Fine Robusta recognition.",
+      "src": "https://origincafekh.com/blog/cambodia-specialty-robusta-coffee-guide"
+    },
+    {
+      "n": "National expansion benchmark",
+      "y": "2025",
+      "s": 2025,
+      "d": "Cambodia had 705 coffee hectares, with 563 hectares under harvest.",
+      "src": "https://www.lesmerveillesducambodge.com/guide-les-plantations-de-cafe-au-cambodge/"
+    },
+    {
+      "n": "Production scale",
+      "y": "2025",
+      "s": 2025,
+      "d": "Cambodia harvested 1,333 tonnes while importing about 12,000 tonnes of green beans.",
+      "src": "https://www.cafeography.com/guides/cambodian-coffee"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:kh-94771746"}
+}

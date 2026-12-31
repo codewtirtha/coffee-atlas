@@ -1,0 +1,630 @@
+{
+  "iso": "VC",
+  "name": "Saint Vincent and the Grenadines",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "yes",
+  "culture": "Coffee was introduced to Saint Vincent by French colonists in the 1700s, but today only a few farmers grow tiny local amounts. Most coffee consumed is imported, with cafés concentrated in Kingstown, Bequia and resort islands. A 2017 government-supported programme restarted commercial planting, and Shenton Farms produced its first specialty harvest at Orange Hill in 2019. Daily drinking often pairs brewed coffee with sugar, milk or condensed milk.",
+  "cultureSrc": "https://seaislandcoffee.com/products/st-vincent-unroasted",
+  "growing": "FAOSTAT records 190 tonnes of green coffee in 2024, an imputed value, with 574 hectares harvested. Historical planting is associated with the Saint Vincent mainland, including Orange Hill and Congo Valley under a 2017 Shenton Farms programme.",
+  "growingSrc": "https://husfarm.com/production/coffee/saint-vincent-and-the-grenadines/",
+  "capital": "Kingstown",
+  "lang": "en-GB",
+  "top": 1051,
+  "beans": [
+    {
+      "n": "Arabica Kona",
+      "sp": "Arabica",
+      "where": "Orange Hill, Saint Vincent",
+      "note": "Planted through a government-supported coffee development programme.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-svg-produces-its-first-super-premium-coffee/",
+      "shape": "typica"
+    },
+    {
+      "n": "Gesha",
+      "sp": "Arabica",
+      "where": "Orange Hill, Saint Vincent",
+      "note": "Planted alongside Kona in the restarted commercial coffee programme.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-svg-produces-its-first-super-premium-coffee/",
+      "shape": "geisha"
+    },
+    {
+      "n": "Mixed Arabica",
+      "sp": "Arabica",
+      "where": "Saint Vincent",
+      "note": "Washed-process coffee from the island's largest small farm, sourced in 2024.",
+      "src": "https://seaislandcoffee.com/products/st-vincent-unroasted",
+      "shape": "arabica"
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "La Soufrière area, northern Saint Vincent",
+      "note": "More than 70,000 Typica trees were planted over three farms by 2022.",
+      "src": "https://www.linkedin.com/posts/peter-gibson-7547a727_st-vincent-coffee-project-on-the-caribbean-activity-6932684756249669632-xRIe",
+      "shape": "typica"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {"n": "Geisha", "shape": "geisha"}
+  ],
+  "regions": [
+    {
+      "id": "region:congo-valley-saint-vincent-and-the-grenadines",
+      "n": "Congo Valley",
+      "area": "Congo Valley, linked to a Park Hill farmer.",
+      "harvest": "First crop expected about three years after the 2017 planting.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "Reach it by a five-to-10 minute dirt-track drive; access was described as poor in 2017.",
+      "src": "https://www.searchlight.vc/news/2017/07/28/coffee-plants-taking-root-in-congo-valley/",
+      "rough": 1
+    },
+    {
+      "id": "region:grand-bonhomme-hills-saint-vincent-and-the-grenadines",
+      "n": "Grand Bonhomme hills",
+      "area": "Foot of Grand Bonhomme Mountain; Blue Lagoon marine centre used for sales.",
+      "vars": "Arabica.",
+      "cup": "Described as fine, legendary Arabica; no detailed cup profile given.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "Coffee was sold at Barefoot Marine Centre in Blue Lagoon; enquiries by phone or email.",
+      "src": "https://www.yumpu.com/en/document/view/39892300/caribbean-compass-yachting-magazine-july-2015",
+      "rough": 1
+    },
+    {
+      "id": "region:historic-leeward-coffee-valleys-saint-vincent-and-the-grenadines",
+      "n": "Historic Leeward coffee valleys",
+      "area": "Upper Cumberland and Wallilabou River valleys in St David and St Patrick parishes.",
+      "vars": "Historic coffee estates; cultivar not named.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "Historic production zone on the north Leeward coast; no modern tour is stated.",
+      "src": "https://doi.org/10.5962/bhl.title.42377",
+      "rough": 1
+    },
+    {
+      "id": "region:kingstown-area-farms-saint-vincent-and-the-grenadines",
+      "n": "Kingstown-area farms",
+      "x": 0.736,
+      "y": 2.013,
+      "area": "Farms scattered around Saint Vincent, many near Kingstown.",
+      "harvest": "Dry season, December to May, is recommended for tours.",
+      "months": [1, 2, 3, 4, 5, 12],
+      "proc": "Tours may cover harvesting, processing, roasting and brewing.",
+      "vars": "Arabica.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "Book guided farm tours directly; Buccaneer Beach Resort offers a coffee-tasting tour.",
+      "src": "https://islandtimevibes.com/dining-food/coffee-farms-plantations/unveiling-st-vincent-s-secret-coffee-farm-gems"
+    },
+    {
+      "id": "region:la-soufriere-typica-farms-saint-vincent-and-the-grenadines",
+      "n": "La Soufrière Typica farms",
+      "area": "Farms in the shadow of La Soufrière volcano.",
+      "harvest": "Trees were starting to fruit by 2022 after 2021 eruption setbacks.",
+      "vars": "Typica; over 70,000 trees across three farms.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "No public visitor route stated; contact the St Vincent Coffee Project.",
+      "src": "https://www.linkedin.com/posts/peter-gibson-7547a727_st-vincent-coffee-project-on-the-caribbean-activity-6932684756249669632-xRIe",
+      "rough": 1
+    },
+    {
+      "id": "region:la-soufriere-area-saint-vincent-and-the-grenadines",
+      "n": "La Soufrière area",
+      "area": "Slopes around La Soufrière volcano in northern Saint Vincent.",
+      "proc": "Hand-processed: grow, ferment, dry, mill and roast on island.",
+      "vars": "100% Vincentian Arabica.",
+      "cup": "Full City roast",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "Seek out ES Vincentian, the documented producer-roaster on the volcano's slopes.",
+      "src": "https://www.day9.coffee/roasters/es-vincentian",
+      "rough": 1
+    },
+    {
+      "id": "region:orange-hill-saint-vincent-and-the-grenadines",
+      "n": "Orange Hill",
+      "area": "Orange Hill Agricultural Station and nearby planting land.",
+      "harvest": "First super-premium coffee reported in 2019 from trees planted in 2017.",
+      "cup": "Scored 84/100 on the SCAA scale in 2019.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "Visit via the Shenton Farms offices at Blue Lagoon, Ratho Mill, Monday–Friday 8:30–4:00.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-svg-produces-its-first-super-premium-coffee/",
+      "rough": 1
+    },
+    {
+      "id": "region:saint-vincent-largest-farm-saint-vincent-and-the-grenadines",
+      "n": "Saint Vincent largest farm",
+      "area": "Main island of Saint Vincent",
+      "alt": "300–350 masl",
+      "lo": 300,
+      "hi": 350,
+      "proc": "Washed; hand-picked, hand-sorted and slowly dried.",
+      "vars": "Washed Arabica; the importer's lot label says Mixed Arabica.",
+      "cup": "Earthy, nutty and chocolatey, with minimal acidity, silky mouthfeel and hazelnut aroma.",
+      "near": "Kingstown",
+      "lat": 13.15527,
+      "lon": -61.22742,
+      "visit": "A UK importer toured the farm in 2024; no public tour schedule is stated.",
+      "src": "https://seaislandcoffee.com/products/st-vincent-unroasted?_fid=325d82956&_pos=5&_ss=c",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:vc-1f3eb70d",
+      "n": "Caribbean Cocoa Tea",
+      "ing": "20g cocoa powder, 1 cinnamon stick, 1 bay leaf, 1-2 orange-peel strips, 225ml water, 300ml coconut milk, 8 tsp sugar, pinch of salt",
+      "how": "Boil water with spices and peel, simmer cocoa 5 minutes, add coconut milk, sugar and salt, boil gently, strain and serve hot.",
+      "src": "https://www.islandschocolate.com/blogs/recipes/caribbean-cocoa-tea"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Saucepan",
+      "use": "Boils water and infusions for traditional hot cocoa drinks",
+      "src": "https://www.islandschocolate.com/blogs/recipes/caribbean-cocoa-tea",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "saucepan"
+    },
+    {
+      "n": "Sieve",
+      "use": "Strains spiced cocoa tea into mugs",
+      "src": "https://www.islandschocolate.com/blogs/recipes/caribbean-cocoa-tea",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Whisk",
+      "use": "Mixes cocoa, coconut milk and sugar",
+      "src": "https://www.islandschocolate.com/blogs/recipes/caribbean-cocoa-tea",
+      "m": "whisk"
+    },
+    {
+      "n": "Nespresso machine",
+      "use": "Makes espresso and cappuccino at Dock Side Cafe",
+      "src": "https://wanderlog.com/place/details/10723357/dock-side-cafe",
+      "std": "Capsule machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Espresso equipment",
+      "use": "Serves espresso and cappuccino with bakery items at Foxy Jacks",
+      "src": "https://slycr.com/dining/",
+      "std": "Espresso machine",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:vc-carib_beans_superfoods_coffee_house-kingstown",
+      "n": "Carib-Beans Superfoods Coffee House",
+      "city": "Kingstown",
+      "kind": "specialty coffee house",
+      "t": "cafe",
+      "why": "Described as SVG's specialist coffee house at the cruise terminal, with superfood-focused drinks.",
+      "order": "Specialty coffee, superfood latte, bagel sandwich",
+      "addr": "Cruise Ship Terminal, Kingstown",
+      "x": 0.777,
+      "y": 1.931,
+      "lat": 13.1482,
+      "lon": -61.22384,
+      "prec": "venue",
+      "hours": "Mon-Sat 7:30 AM-4 PM; Fri until 4:30 PM; Sunday closed",
+      "web": "https://carib-beans.vc/",
+      "said": "Visitors find a relaxed shaded garden setting with friendly service and fair prices, though coffee quality can vary.",
+      "saidSrc": "https://exa.ai/library/place/38dc9zvp4lk",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.148204%2C-61.223837",
+      "src": "https://www.iwnsvg.com/2025/01/15/carib-beans-opens-coffee-house-at-paradise-beach-hotel/"
+    },
+    {
+      "id": "venue:vc-carib_beans_at_paradise_beach_hotel-villa",
+      "n": "Carib-Beans at Paradise Beach Hotel",
+      "city": "Villa",
+      "kind": "beachfront coffee shop",
+      "t": "cafe",
+      "why": "A scenic Villa Beach location offering a calmer alternative to the cruise-terminal café.",
+      "order": "High-quality coffee, smoothie, bagel or wrap",
+      "addr": "Villa Beach, VC1000",
+      "x": 1.034,
+      "y": 1.771,
+      "lat": 13.13449,
+      "lon": -61.20131,
+      "prec": "venue",
+      "hours": "Mon-Sat 8 AM-4 PM; Fri until 7:30 PM; Sun 9 AM-4 PM",
+      "web": "https://carib-beans.vc/",
+      "said": "Guests describe a colorful, quiet café with warm service, lush scenery and well-presented food.",
+      "saidSrc": "https://exa.ai/library/place/q6ry33bw71m",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.134486%2C-61.201307",
+      "src": "https://www.iwnsvg.com/2025/01/15/carib-beans-opens-coffee-house-at-paradise-beach-hotel/"
+    },
+    {
+      "id": "venue:vc-dawn_s_creole_restaurant-lower_bay",
+      "n": "Dawn's Creole Restaurant",
+      "city": "Lower Bay",
+      "kind": "garden restaurant and café",
+      "t": "cafe",
+      "why": "An intimate Lower Bay garden spot combining coffee with traditional Creole cooking.",
+      "order": "Breakfast coffee with home-cooked local dishes",
+      "addr": "Lower Bay, Bequia",
+      "x": 0.509,
+      "y": 0.141,
+      "lat": 12.99503,
+      "lon": -61.24739,
+      "prec": "venue",
+      "hours": "Closed Monday; Tue-Sun 8 AM-10 PM",
+      "web": "https://www.tripadvisor.com/Restaurant_Review-g3555871-d1046804-Reviews-Dawn_s_Creole-Lower_Bay_Bequia_St_Vincent_and_the_Grenadines.html",
+      "said": "Visitors praise excellent food, a relaxed garden atmosphere and friendly service, though only cash is accepted.",
+      "saidSrc": "https://exa.ai/library/place/m2rbwr962ln",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.995028%2C-61.247391",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g3555871-d1046804-Reviews-Dawn_s_Creole-Lower_Bay_Bequia_St_Vincent_and_the_Grenadines.html"
+    },
+    {
+      "id": "venue:vc-gingerbread_hotel_bequia-bequia",
+      "n": "Gingerbread Hotel Bequia",
+      "city": "Bequia",
+      "kind": "waterfront hotel café",
+      "t": "cafe",
+      "why": "A traditional Caribbean waterfront property in Bequia with sea-facing balconies and café service.",
+      "order": "Coffee, cake or cappuccino",
+      "addr": "Belmont, Port Elizabeth",
+      "x": 0.622,
+      "y": 0.292,
+      "lat": 13.00794,
+      "lon": -61.23747,
+      "prec": "venue",
+      "web": "http://www.gingerbreadhotel.com/",
+      "said": "Guests describe a friendly, spacious island property within walking distance of beaches, bars and restaurants.",
+      "saidSrc": "https://exa.ai/library/place/d0j7067gf3n",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.007938%2C-61.237473",
+      "src": "https://caribconnect.biz/listings/gingerbread-hotel/"
+    },
+    {
+      "id": "venue:vc-grant_s_cafe-calliaqua",
+      "n": "Grant's Cafe",
+      "city": "Calliaqua",
+      "kind": "viewpoint café",
+      "t": "cafe",
+      "why": "A quiet café noted for breakfast value and an outstanding view.",
+      "order": "Veggie sandwich, focaccia and coffee",
+      "addr": "4RH4+MFP",
+      "x": 1.119,
+      "y": 1.709,
+      "lat": 13.12921,
+      "lon": -61.1938,
+      "prec": "venue",
+      "hours": "Daily 7 AM-7 PM",
+      "web": "http://www.grantscafe.com/",
+      "said": "Reviewers call the coffee high quality and praise the relaxing atmosphere and unbeatable view.",
+      "saidSrc": "https://exa.ai/library/place/bnl5h1xzhfy",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.129212%2C-61.193797",
+      "src": "https://pointbayresorts.com/eat-drink"
+    },
+    {
+      "id": "venue:vc-espresso-calliaqua",
+      "n": "Espresso",
+      "city": "Calliaqua",
+      "kind": "ocean-view café",
+      "t": "cafe",
+      "why": "A small waterfront spot for espresso and breakfast with a sea view.",
+      "order": "Espresso drink and bagel",
+      "addr": "Ratho Mill, VC0100",
+      "x": 1.118,
+      "y": 1.713,
+      "lat": 13.12959,
+      "lon": -61.19389,
+      "prec": "venue",
+      "hours": "Daily 7 AM-7 PM",
+      "said": "Visitors value the ocean view and bagels, with friendly staff although arrivals are sometimes overlooked.",
+      "saidSrc": "https://exa.ai/library/place/6w56lfkpq0r",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.129588%2C-61.193887",
+      "src": "https://exa.ai/library/place/6w56lfkpq0r"
+    },
+    {
+      "id": "venue:vc-b_cafe-villa",
+      "n": "B Cafe",
+      "city": "Villa",
+      "kind": "air-conditioned hotel café",
+      "t": "cafe",
+      "why": "A cool air-conditioned beachside café serving premium Nespresso coffee and cakes.",
+      "order": "Nespresso espresso or oat-milk latte",
+      "addr": "Beachcombers Hotel, Villa Beach, Villa",
+      "x": 1.022,
+      "y": 1.78,
+      "lat": 13.13528,
+      "lon": -61.20235,
+      "prec": "address",
+      "hours": "Daily 8 AM-5 PM",
+      "web": "https://www.beachcombershotel.com/dining/cafe.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.135278%2C-61.202353",
+      "src": "https://www.beachcombershotel.com/dining/cafe.html"
+    },
+    {
+      "id": "venue:vc-foxy_jacks-canouan",
+      "n": "Foxy Jacks",
+      "city": "Canouan",
+      "kind": "yacht-club bakery and restaurant",
+      "t": "cafe",
+      "why": "A marina terrace in the southern Grenadines where fresh bakery items pair with espresso.",
+      "order": "Espresso or cappuccino with fresh pastry",
+      "addr": "Sandy Lane Yacht Club, Glossy Bay, Canouan VC0450",
+      "x": -0.378,
+      "y": -3.122,
+      "lat": 12.71581,
+      "lon": -61.32527,
+      "prec": "city",
+      "hours": "Breakfast 7:30 AM-11 AM; bakery 7:30 AM-1 PM",
+      "web": "http://www.slycr.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Foxy%20Jacks%2C%20Sandy%20Lane%20Yacht%20Club%2C%20Glossy%20Bay%2C%20Canouan%20VC0450%2C%20Saint%20Vincent%20and%20the%20Grenadines",
+      "src": "https://slycr.com/dining/"
+    },
+    {
+      "id": "venue:vc-cafe_soleil-ratho_mill",
+      "n": "Café Soleil",
+      "city": "Ratho Mill",
+      "kind": "marina restaurant and café",
+      "t": "cafe",
+      "why": "A casual Blue Lagoon Marina setting with local-farm ingredients and strong coffee service.",
+      "order": "Boutique coffee and café-made pastry",
+      "addr": "Blue Lagoon Marina, Ratho Mill",
+      "x": 1.055,
+      "y": 1.712,
+      "lat": 13.12944,
+      "lon": -61.19944,
+      "prec": "city",
+      "hours": "Daily 7 AM-10 PM",
+      "said": "It is presented as a popular waterside spot pairing local produce with boutique coffee and pastries.",
+      "saidSrc": "https://www.insandoutsofsvg.com/listing/cafe-soleil",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Soleil%2C%20Blue%20Lagoon%20Marina%2C%20Ratho%20Mill%2C%20Saint%20Vincent%20and%20the%20Grenadines",
+      "src": "https://www.insandoutsofsvg.com/listing/cafe-soleil"
+    },
+    {
+      "id": "venue:vc-dock_side_cafe-soufriere",
+      "n": "Dock Side Cafe",
+      "city": "Soufriere",
+      "kind": "waterfront café",
+      "t": "cafe",
+      "why": "Noted for a working Nespresso machine, uncommon in local drip-coffee settings.",
+      "order": "Double-shot cappuccino",
+      "addr": "Ratho Mill",
+      "x": 1.285,
+      "y": 4.184,
+      "lat": 13.34095,
+      "lon": -61.17914,
+      "prec": "city",
+      "web": "https://www.facebook.com/docksidesvg",
+      "said": "A visitor was delighted to find a working Nespresso machine and a much-needed proper espresso.",
+      "saidSrc": "https://wanderlog.com/place/details/10723357/dock-side-cafe",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Dock%20Side%20Cafe%2C%20Ratho%20Mill%2C%20Saint%20Vincent%20and%20the%20Grenadines",
+      "src": "https://wanderlog.com/place/details/10723357/dock-side-cafe"
+    }
+  ],
+  "towns": [
+    ["Kingstown", 0.736, 2.013, 24518],
+    ["Calliaqua", 1.142, 1.703, 24205],
+    ["Ratho Mill", 1.055, 1.712, 6000],
+    ["Bequia", 0.622, 0.292, 0],
+    ["Canouan", -0.378, -3.122, 0],
+    ["Lower Bay", 0.509, 0.141, 0],
+    ["Soufriere", 1.285, 4.184, 0],
+    ["Villa", 1.022, 1.78, 0]
+  ],
+  "customs": [
+    {
+      "n": "Cold-drink bias",
+      "d": "Hot weather makes iced coffee and blended drinks common through the day, especially in Grenadine tourist cafés.",
+      "src": "https://www.javawithoutborders.com/saint-vincent-and-the-grenadines-coffee/"
+    },
+    {
+      "n": "Early coffee stop",
+      "d": "Early breakfast is typical, with coffee served alongside bakes, coconut rolls and other bakery items.",
+      "src": "https://www.voykit.com/kingstown/eat/bakery-cafe-halifax-street"
+    },
+    {
+      "n": "Greet first",
+      "d": "Use “Good morning” or “Good afternoon” before asking for coffee or a price in shops and cafés.",
+      "src": "https://swap.menu/guides/saint-vincent-and-the-grenadines-food-guide"
+    },
+    {
+      "n": "Pay local currency",
+      "d": "Kingstown and village cafés normally take EC$ cash; keep small notes for bakery counters and market stalls.",
+      "src": "https://www.voykit.com/kingstown/eat/bakery-cafe-halifax-street"
+    },
+    {
+      "n": "Read the bill",
+      "d": "Check whether 16% VAT and a 10% service charge are listed; tip 10–15% when no service charge is added.",
+      "src": "https://swap.menu/guides/saint-vincent-and-the-grenadines-food-guide"
+    }
+  ],
+  "words": [
+    {
+      "n": "EC or US?",
+      "d": "Ask whether a quoted price is in EC$ or US$.",
+      "use": "Clarify currency, especially in the Grenadines.",
+      "src": "https://swap.menu/guides/saint-vincent-and-the-grenadines-food-guide"
+    },
+    {
+      "n": "Good morning / Good afternoon",
+      "d": "A polite greeting used before ordering or asking a question.",
+      "use": "Open a café or vendor interaction.",
+      "src": "https://swap.menu/guides/saint-vincent-and-the-grenadines-food-guide"
+    },
+    {
+      "n": "It sweet!",
+      "d": "“It’s delicious,” used to praise food or drink.",
+      "use": "Comment warmly on a coffee or pastry.",
+      "src": "https://swap.menu/guides/saint-vincent-and-the-grenadines-food-guide"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Bakery coffee",
+      "p": "XCD 6–12",
+      "y": 2026,
+      "city": "Kingstown",
+      "src": "https://www.voykit.com/kingstown/eat/bakery-cafe-halifax-street"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "EC$12–13",
+      "y": 2026,
+      "city": "Kingstown",
+      "src": "https://www.jarniascyril.com/expatriation/moving-to-saint-vincent-and-the-grenadines-expat-guide/expat-culinary-guide-saint-vincent-grenadines-local-gastronomy/"
+    },
+    {
+      "n": "Carib-Beans coffee beans",
+      "p": "$10.00",
+      "y": 2026,
+      "city": "Kingstown",
+      "src": "https://carib-beans.vc/store/product/carib-beans-superfoods-coffee-house-coffee-beans"
+    },
+    {
+      "n": "Quarter-kilo local coffee",
+      "p": "EC$48",
+      "y": 2011,
+      "city": "Saint Vincent",
+      "src": "http://svgblog.blogspot.com/2011/02/vincentian-coffee.html"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Carib-Beans Superfoods Coffee House",
+      "city": "Kingstown",
+      "d": "Buy its freshly roasted Caribbean Arabica blend, priced at $10.00.",
+      "web": "https://carib-beans.vc/",
+      "src": "https://carib-beans.vc/store/product/carib-beans-superfoods-coffee-house-coffee-beans"
+    },
+    {
+      "n": "ES Vincentian",
+      "city": "La Soufrière area",
+      "d": "Buy 100% Vincentian arabica, hand-processed and roasted on-island.",
+      "web": "https://esvincentian.com/",
+      "src": "https://www.day9.coffee/roasters/es-vincentian"
+    },
+    {
+      "n": "Sea Island Coffee St Vincent Island",
+      "city": "Saint Vincent",
+      "d": "Buy rare washed Saint Vincent Arabica in bag or tin, whole bean or ground.",
+      "web": "https://seaislandcoffee.com/products/st-vincent",
+      "src": "https://seaislandcoffee.com/products/st-vincent"
+    },
+    {
+      "n": "Shenton Farms",
+      "city": "Orange Hill",
+      "d": "Buy the first super-premium Vincentian specialty coffee after its 2019 harvest.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-svg-produces-its-first-super-premium-coffee/"
+    },
+    {
+      "n": "Vincentian supermarket coffee",
+      "city": "Saint Vincent",
+      "d": "Buy quarter-kilo foil bags of locally grown, roasted coffee as a souvenir.",
+      "src": "http://svgblog.blogspot.com/2011/02/vincentian-coffee.html"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee plantation labour era begins",
+      "y": "1719",
+      "s": 1719,
+      "d": "Africans were deported to work on coffee, tobacco and sugar plantations from this year.",
+      "src": "https://bunaa.de/en/saint-vincent-and-the-grenadines/"
+    },
+    {
+      "n": "Abolition disrupts plantation coffee",
+      "y": "1834",
+      "s": 1834,
+      "d": "Slavery was abolished, causing labour shortages that helped drive plantations into decline.",
+      "src": "https://bunaa.de/en/saint-vincent-and-the-grenadines/"
+    },
+    {
+      "n": "IICA feasibility project",
+      "y": "2016",
+      "s": 2016,
+      "d": "Government-backed feasibility work with IICA began to test whether commercial coffee production was viable.",
+      "src": "https://www.javawithoutborders.com/saint-vincent-and-the-grenadines-coffee/"
+    },
+    {
+      "n": "Modern seedling production begins",
+      "y": "2016",
+      "s": 2016,
+      "d": "Shenton Farms began producing coffee seedlings at Orange Hill Agricultural Station.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-reintroduce-coffee-planting-to-svg/"
+    },
+    {
+      "n": "Congo Valley mass planting",
+      "y": "2017",
+      "s": 2017,
+      "d": "A Park Hill farmer planted 6,000 coffee trees at Congo Valley, the largest single planting reported.",
+      "src": "https://www.searchlight.vc/news/2017/07/28/coffee-plants-taking-root-in-congo-valley/"
+    },
+    {
+      "n": "National seedling push",
+      "y": "2017",
+      "s": 2017,
+      "d": "Shenton Farms distributed thousands of seedlings; a Congo Valley farmer began planting 6,000 trees.",
+      "src": "https://www.javawithoutborders.com/saint-vincent-and-the-grenadines-coffee/"
+    },
+    {
+      "n": "Expansion milestone",
+      "y": "2018",
+      "s": 2018,
+      "d": "Shenton Farms reported about 30 planted acres and 90,000 nursery seedlings.",
+      "src": "https://www.javawithoutborders.com/saint-vincent-and-the-grenadines-coffee/"
+    },
+    {
+      "n": "IICA technical support completed",
+      "y": "2018",
+      "s": 2018,
+      "d": "IICA completed phase two and supplied two commercial coffee varieties for local research.",
+      "src": "https://iica.int/en/press/news/iica-strengthens-coffee-sector-dominica-and-saint-vincent-and-grenadines/"
+    },
+    {
+      "n": "First specialty harvest",
+      "y": "2019",
+      "s": 2019,
+      "d": "Shenton Farms produced its first super-premium coffee, scoring 84/100 on the SCAA scale.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-svg-produces-its-first-super-premium-coffee/"
+    },
+    {
+      "n": "First super-premium harvest",
+      "y": "2019",
+      "s": 2019,
+      "d": "Shenton Farms reported an 84/100 SCAA score from its own Orange Hill trees planted in 2017.",
+      "src": "https://www.stvincenttimes.com/shenton-farms-svg-produces-its-first-super-premium-coffee/"
+    },
+    {
+      "n": "First recorded specialty export",
+      "y": "2024",
+      "s": 2024,
+      "d": "Sea Island Coffee sourced green beans from the island’s largest farm for export to the UK.",
+      "src": "https://seaislandcoffee.com/products/st-vincent"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:vc-1f3eb70d"}
+}

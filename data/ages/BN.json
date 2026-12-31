@@ -1,0 +1,488 @@
+{
+  "ages": {
+    "1960": {
+      "w": {"g": "blouse", "c": "#dbb79c", "l": "wrapskirt", "d": "#3f8450", "q": "print", "n": "L", "s": "s", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "louvre",
+        "x": ["stilt"],
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "shutter",
+        "x": ["sign", "lamp", "noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Baju kebaya",
+          "Loose cotton blouse with fuller sleeves and a long printed cotton sarong; hair tied back, usually uncovered around 1970, flat sandals, little jewellery.",
+          "B",
+          [46, 47]
+        ],
+        "m": [
+          "Baju and seluar",
+          "Plain short-sleeved cotton button shirt with straight dark trousers, no headwear; short dark hair, clean-shaven, simple sandals or leather shoes, no jewellery.",
+          "B",
+          [46, 48]
+        ],
+        "h": [
+          "Rumah Melayu",
+          "Modest single-storey raised timber dwelling on belian piles, plank walls, corrugated-metal roof, louvered wooden windows and shutters; weathered brown boards, dark posts.",
+          "B",
+          [44, 45]
+        ],
+        "s": [
+          "Kedai kopi",
+          "Two-storey Bandar shophouse, solid pale masonry walls, street-level door and upper shuttered windows, shallow corrugated-metal roof, plain signboard, entrance lamp, dark timber trim, no deep awning.",
+          "B",
+          [42, 43]
+        ],
+        "l": ["Lorry", "Commercial goods truck with cab and open load bed, black rubber road wheels.", "B", [49, 50]],
+        "b": [
+          "Perahu gubang",
+          "Narrow, low-sided wooden river boat for trade, paddled or small-motor driven.",
+          "B",
+          [49, 50]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "h": "hijab",
+        "e": "#b7c6b0",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "tee",
+        "c": "#4b6fa0",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "h": "visor",
+        "e": "#ccd2b3",
+        "m": 1,
+        "r": "crop",
+        "f": "sneak"
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "wide",
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "wide",
+        "x": ["awn", "sign", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Baju kurung",
+          "Light cotton, loose long-sleeved knee-length tunic over an ankle-length skirt, plain or printed; tudung covers the hair, flat sandals, little jewellery.",
+          "B",
+          [46, 55]
+        ],
+        "m": [
+          "T-shirt",
+          "Plain cotton short-sleeved shirt, blue jeans and sneakers; short dark hair, usually bareheaded or in a sports cap, clean-shaven.",
+          "B",
+          [56, 46]
+        ],
+        "h": [
+          "Rumah kediaman",
+          "A medium-large detached, two-storey family house; pale plastered concrete walls, pitched dark-tiled roof, broad glass windows and a glazed front door.",
+          "B",
+          [53, 54]
+        ],
+        "s": [
+          "Kedai kopi",
+          "Ground-floor shop unit in a concrete commercial block, with a broad glazed door and windows, a simple signboard, pale walls, shallow awning and bright electric lamps.",
+          "B",
+          [51, 52]
+        ],
+        "l": [
+          "Lori penghantaran",
+          "Small white two-axle box lorry with a metal cab, covered cargo body and black rubber tires.",
+          "C",
+          [57, 58]
+        ],
+        "b": ["Perahu tambang", "Narrow motorized wooden water taxi carrying passengers and light goods.", "C", [57, 58]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "front",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "louvre",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "crank", "r": "merchant"}],
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#433f49", "s": "s", "f": "sandal"},
+      "th": ["grinder2", "tray", "fire", "packets"],
+      "sky": "day",
+      "snd": ["beans", "fire", "grinder", "chairs"],
+      "nm": "Kopi Cap Kapak, Bandar Seri Begawan",
+      "sg": "Kopi Cap Kapak",
+      "wd": "Kopi Cap Kapak",
+      "at": [4.887, 114.941],
+      "say": {
+        "p": [
+          "Kopi Cap Kapak, Bandar Seri Begawan",
+          "Narrow two-storey shop-workroom in the commercial blocks beside Kampong Sultan Lama and Pemancha Lama; pale plaster walls, corrugated gable roof, double timber doors, louvered upper windows, adjoining shopfronts, hard-packed roadside ground.",
+          "C",
+          [22, 23]
+        ],
+        "w": [
+          "Chinese merchant-roasters work the Singapore-imported beans",
+          "Tending the roast, hand-grinding and filling packets. Plain short-sleeved cotton shirts, dark long trousers and sandals, sleeves rolled, bareheaded; a long paddle and grinder crank in hand.",
+          "C",
+          [22, 24]
+        ],
+        "t": [
+          "Manual coffee grinder",
+          "Small iron-and-wood box, top hopper and side crank turning the burrs; beside it a 3–4-foot steel roasting wok over fire. Unmarked, hand-sized folded kraft-paper packets.",
+          "C",
+          [24, 22]
+        ],
+        "x": [0, "Bandar Seri Begawan, renamed from Bandar Brunei in 1970.", [22, 25]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#7c5a44", "s": "s", "h": "cap", "e": "#6b5a45", "f": "boot"},
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "sack", "leaves"],
+      "nm": "Syarikat Pertanian Tropikal Utama farm, Rampayoh, Labi",
+      "at": [4.377, 114.461],
+      "say": {
+        "p": [
+          "Syarikat Pertanian Tropikal Utama farm, Rampayoh, Labi",
+          "Broad 19-hectare hillside plot of young coffee rows; a narrow, single-storey open-sided timber shed, galvanized roof, no windows, bare earth, planted rows to either side.",
+          "C",
+          [22, 26]
+        ],
+        "w": [
+          "Farm crew",
+          "16 hired workers, 10 local, plant the young trees and tend the rows. Practical short-sleeved cotton shirts, long trousers, cloth caps and rubber boots; workers carry seedlings, spades and hoes.",
+          "C",
+          [22, 26]
+        ],
+        "x": [
+          1,
+          "Rampayoh, Labi, Brunei (farm begun 2012). Labi Coffee finished product and branded pack came later.",
+          [22, 26]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "pour", "h": "box", "r": "worker"}],
+      "no": ["roaster"],
+      "th": ["packets", "bottle"],
+      "sky": "day",
+      "snd": ["machine", "wheels", "beans", "grinder"],
+      "nm": "Kapra Coffee, Bandar Seri Begawan",
+      "sg": "Kapra Coffee",
+      "at": [4.959, 114.976],
+      "say": {
+        "p": [
+          "Kapra Coffee, Bandar Seri Begawan",
+          "Wide ground-floor shop bay in a commercial block, tucked behind shop-houses beside The German Shop; pale concrete walls, flat roof, glazed door and display window, neighboring units either side, paved forecourt; inside, a long central table and viewing window onto roasting.",
+          "B",
+          [27, 28]
+        ]
+      }
+    },
+    "4": {
+      "who": [{"g": "rake", "h": "branch", "r": "worker"}, {"g": "crank"}, {"g": "stamp", "h": "box"}],
+      "th": ["branch", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "leaves", "fire"],
+      "at": [4.377, 114.461],
+      "say": {"x": [1, "2017, not 2016.", [30, 22]]}
+    },
+    "5": {
+      "in": "office",
+      "who": [{"g": "lift", "r": "seller"}, {"g": "point", "h": "pot", "r": "visitor"}, {"g": "serve", "r": "seller"}],
+      "sky": "day",
+      "snd": ["voices", "steps", "paper"],
+      "o": "CN",
+      "at": [22.808, 108.379],
+      "say": {"x": [0, "2017; Nanning, China; 14th CAEXPO.", [26, 31]]}
+    },
+    "7": {
+      "in": "hall",
+      "b": {
+        "n": 4,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "dome",
+        "o": "sash",
+        "x": ["col", "dom", "orn"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "wave", "w": 1, "r": "member"},
+        {"g": "write", "h": "pen", "w": 1, "r": "minister"},
+        {"g": "serve", "h": "scroll", "w": 1, "r": "clerk"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "hijab",
+        "e": "#b7c6b0",
+        "x": [["jacket", "#433f49"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "skull",
+        "e": "#6b2f2f",
+        "x": [["jacket", "#433f49"]]
+      },
+      "sex": "w",
+      "th": ["letter"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["voices", "paper", "chairs"],
+      "nm": "State Legislative Council Building (Dewan Majlis), Bandar Seri Begawan",
+      "at": [4.914, 114.949],
+      "say": {
+        "p": [
+          "State Legislative Council Building (Dewan Majlis), Bandar Seri Begawan",
+          "Four storeys rise symmetrically on a hill; exterior columns flank the central block beneath a dominant dome topped by five small circles. The carved main doorway and patterned walls face landscaped grounds and a lake.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "Two participants",
+          "A minister speaks and a council member raises the coffee question. Formal council dress: long-sleeved shirt, dark blazer, trousers and formal shoes, or Baju Melayu with sinjang and songkok.",
+          "B",
+          [4, 34]
+        ],
+        "x": [0, "7 August 2025; 21st Legislative Council; Bandar Seri Begawan.", [4, 35]]
+      }
+    },
+    "8": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "plant", "h": "plant"}],
+      "pw": {"g": "dress", "c": "#dccaa4", "n": "M", "h": "hijab", "e": "#b7c6b0"},
+      "th": ["seedling", "sack", "crate"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["hoe", "voices", "clap", "birds"],
+      "nm": "Tungku Agricultural Development Area (KKP Tungku), Tungku",
+      "wd": "GROUNDBREAKING CEREMONY",
+      "at": [4.94, 114.881],
+      "say": {
+        "p": [
+          "Tungku Agricultural Development Area (KKP Tungku), Tungku",
+          "Front-on stage with seven participants behind a large rectangular wooden planter filled with soil; a green, gray, brown and purple geometric backdrop stands behind.",
+          "A",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "Seven ceremony participants—five women, two men—each hold a potted seedling; several wear white gloves. Formal Bruneian dress: women in long-sleeved baju kurung, long skirts and tudung.",
+          "B",
+          [37, 38]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Small green plants in black nursery bags; seven potted plants over a wooden soil-filled rectangular planter, with about fourteen more bags on the ground. Solar panels were planned as future shade.",
+          "A",
+          [37, 39]
+        ],
+        "x": [0, "5 August 2026; Tungku Agricultural Development Area, Brunei.", [37, 36]]
+      }
+    }
+  },
+  "f": [
+    [1959, 9999, "flag-of-brunei", "Brunei Darussalam State Flag", 1],
+    [2000, 9999, "flag-of-brunei", "Brunei Darussalam State Flag", 1]
+  ],
+  "far": {
+    "CN": {
+      "n": "China",
+      "r": "Asia",
+      "s": "Eastern Asia",
+      "l": "zh",
+      "la": 32.498,
+      "g": "yes",
+      "f": [
+        [1886, 1888, "flag-of-china-18621889", "Qing triangular Yellow Dragon Flag", 0],
+        [1888, 1904, "flag-of-china-18891912", "Qing rectangular Yellow Dragon Flag", 0],
+        [1935, 1949, "flag-of-the-republic-of-china", "Flag of the Republic of China", 0],
+        [
+          1940,
+          1943,
+          "flag-of-the-republic-of-china-nanjing-peace-anti-communism-national-co",
+          "Flag of the Reorganized National Government of the Republic of China",
+          0
+        ],
+        [1949, 1955, "flag-of-the-people-s-republic-of-china", "Flag of the People’s Republic of China", 0],
+        [1988, 1999, "flag-of-the-people-s-republic-of-china", "Flag of the People’s Republic of China", 0],
+        [2000, 9999, "flag-of-the-people-s-republic-of-china", "Five-Star Red Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#2f2b30", "l": "trouser", "d": "#48464a", "f": "sneak"},
+          "m": {
+            "g": "shirt",
+            "c": "#cbbfd0",
+            "l": "trouser",
+            "d": "#50719a",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#2f2b30"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "f": 1,
+            "w": "brick",
+            "c": "#a9a8a2",
+            "r": "eaves",
+            "m": "tile",
+            "t": "#77797a",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#f0e2c2",
+            "r": "flat",
+            "o": "wide",
+            "x": ["tab"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "barge"},
+          "t": ["filter", "c", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "便装: Black mid-calf padded down coat over a knit top, straight dark jeans and low trainers; bareheaded, dark hair tied back, little jewellery.",
+              "B",
+              ["https://36kr.com/p/3532615197629319"]
+            ],
+            "m": [
+              "",
+              "便装: Black padded down jacket over a plain top, straight jeans and low trainers; bareheaded, short dark hair, clean-shaven.",
+              "B",
+              ["https://36kr.com/p/3532615197629319"]
+            ],
+            "h": [
+              "",
+              "民居: In coffee-growing Xinzhai, a modest two-storey brick village house; plain grey or whitewashed walls, small rectangular windows, and a shallow pitched tile roof.",
+              "B",
+              ["http://www.t-a-o.cn/xinzhai-coffee-manor", "http://www.moa.gov.cn/xw/qg/202301/t20230110_6418555.htm"]
+            ],
+            "s": [
+              "JM Cafe 白塔寺店",
+              "Single-storey hutong café with roof terrace; broad stainless-steel façade fades from mirrored to frosted, then recessed full-height glass frontage; silver, grey and white, with a rain-sheltered threshold.",
+              "A",
+              ["https://b-l-u-e.net/zh/works-cn/jm-cafe-white-pagoda-temple-in-beijing_cn"]
+            ],
+            "l": [
+              "",
+              "货车: White six-wheel box lorry, cab and enclosed cargo body.",
+              "B",
+              ["https://xxgk.mot.gov.cn/2020/jigou/zhghs/202606/t20260618_4207752.html"]
+            ],
+            "b": [
+              "Cargo ship",
+              "Steel river/coastal freighter.",
+              "B",
+              ["https://xxgk.mot.gov.cn/2020/jigou/zhghs/202606/t20260618_4207752.html"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,774 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "r": "bun",
+        "x": [["apron", "#dbb79c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "b": 2,
+        "f": "clog",
+        "x": [["jacket", "#6f6558"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#857465", "l": "basket"},
+      "b": {"k": "galleon"},
+      "t": ["pot", "c", "#b8794a"],
+      "say": {
+        "w": [
+          "Chemise",
+          "White coarse linen; dark serge corps and cotte, a plain work jupe and apron, wool stockings, white linen coiffe over pinned hair, sturdy leather shoes; little or no jewellery.",
+          "B",
+          [81, 82]
+        ],
+        "m": [
+          "",
+          "Chemise of coarse linen, dark wool pourpoint or short jacket, loose hauts-de-chausses, wool stockings and sturdy leather shoes or clogs; plain felt hat or bonnet, short hair, moustache, no full beard.",
+          "B",
+          [81, 82]
+        ],
+        "h": [
+          "Maison marseillaise",
+          "Narrow two-storey urban house, pale stone walls, tiled pitched roof, small rectangular street windows with wooden shutters, and a plain ground-floor doorway; tightly joined to its neighbors.",
+          "B",
+          [79, 80]
+        ],
+        "s": [
+          "Café",
+          "Modest open-air échoppe by the Loge, on the communal house’s ground floor; a small timber counter beneath a canvas awning, with an open serving front and a hanging oil lamp.",
+          "C",
+          [78, 77]
+        ],
+        "l": ["Mulet", "Sturdy grey-brown pack mule with a simple blanket and panniers.", "C", [83, 38]],
+        "b": ["Barque de commerce", "Low wooden Mediterranean cargo boat under sail.", "C", [83, 38]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "f": "clog",
+        "x": [["shawl", "#b7c6b0"], ["apron", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "long",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["cezve", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Jupe over a linen chemise, plain wool casaquin and linen apron, fichu at the neck; white linen coiffe over tied hair, leather shoes with wooden sabots; little or no jewellery.",
+          "B",
+          [88, 89]
+        ],
+        "m": [
+          "",
+          "Rough linen shirt, dark wool veste, knee-length culotte, wool stockings and leather shoes with buckles; plain felt hat, hair tied back, clean-shaven.",
+          "B",
+          [82, 90]
+        ],
+        "h": [
+          "Maison parisienne",
+          "Narrow three- or four-storey house, rubble-stone walls under pale plaster, pitched tile roof, small rectangular street windows and plain wooden door; cream-white walls, dark timber.",
+          "B",
+          [86, 87]
+        ],
+        "l": [
+          "Charrette de roulage",
+          "Four-wheeled wooden freight wagon drawn by horses, carrying sacks; brown timber.",
+          "B",
+          [91, 92]
+        ],
+        "b": ["Seine barge", "Long, low wooden cargo boat.", "B", [91, 92]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "s": "s", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "tee",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#8d8d8a"]]
+      },
+      "h": {
+        "n": 6,
+        "p": "block",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "mansard",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "wide",
+        "x": ["bal"],
+        "z": "l"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#4a4548", "r": "flat", "o": "sash", "x": ["sign"], "z": "m", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "",
+          "Bareheaded, hair tucked behind the ears; an oat-gray fine knit over a cotton top, straight dark jeans, black leather loafers and small gold hoop earrings.",
+          "B",
+          [98, 99]
+        ],
+        "m": [
+          "",
+          "Bareheaded, short hair and clean-shaven; a gray wool or canvas overshirt over a plain tee, straight dark trousers and low white leather sneakers.",
+          "B",
+          [100, 101]
+        ],
+        "h": [
+          "Appartement haussmannien",
+          "Flats in a six-storey block, pale limestone walls, tall aligned windows, wrought-iron balconies and a gray zinc mansard roof.",
+          "B",
+          [96, 97]
+        ],
+        "s": [
+          "Café",
+          "A street-level shopfront in black, with tall clear windows onto plants, a round sign beside the door, pendant lights inside and three benches on the pavement.",
+          "A",
+          [95]
+        ],
+        "l": ["Poids lourd", "White cab pulling a gray box semitrailer on black wheels.", "B", [102, 103]],
+        "b": ["Cargo ship", "Long steel hull with stacked colored containers.", "B", [102, 103]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "cone",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "tiny",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "box", "w": 0}, {"g": "plant", "w": 0, "r": "porter"}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["vest", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["packets"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["water", "ship", "chairs", "gulls"],
+      "nm": "Vieux-Port, Marseille",
+      "at": [43.294, 5.372],
+      "say": {
+        "p": [
+          "Vieux-Port, Marseille",
+          "A broad basin edged by stone quays and low tiled-roof buildings; the square Tour du Roi René guards the entrance, while the round Tour du Fanal is rising under construction in 1644.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Pierre de La Roque, one returning merchant, comes ashore with a small parcel; a porter receives it and sailors hold the boat at the quay.",
+          "C",
+          [34, 36]
+        ],
+        "t": [
+          "Provençal tartane",
+          "A broad wooden Mediterranean coaster with a low rail, lateen mainmast and small foremast; beside a person, its hull is boat-high. La Roque carries only a small wrapped sample of beans and coffee utensils, not bulk sacks.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "1644: Pierre de La Roque brings coffee to Marseille.", [34, 35]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 4,
+        "p": "court",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "q": 1,
+      "who": [
+        {"g": "lift", "h": "tray", "r": "attendant"},
+        {"g": "lift", "h": "cup", "w": 1},
+        {"g": "point", "h": "pot", "w": 0}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#d0a040",
+        "f": "sandal",
+        "x": [["vest", "#8a7560"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#d0a040",
+        "f": "sandal",
+        "x": [["vest", "#f6f0e1"]]
+      },
+      "th": ["tray"],
+      "sky": "day",
+      "snd": ["cups", "type", "voices", "fire"],
+      "nm": "Hôtel de Venise, Paris",
+      "sg": "Hôtel de Venise",
+      "at": [48.855, 2.366],
+      "say": {
+        "p": [
+          "Hôtel de Venise, Paris",
+          "Near Place Royale behind the Minimes, a Paris hôtel particulier with a high street wall and carriage gate opening onto a courtyard; red-brick façades edged in pale stone, several storeys and slate roof.",
+          "C",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "Aga receives several court ladies with his dragoman and enslaved attendants; the interpreter speaks, a servant kneels to offer coffee.",
+          "B",
+          [39, 40]
+        ],
+        "x": [
+          1,
+          "Coffee receptions at Hôtel de Venise; royal audience 5 Dec at Château-Neuf, Saint-Germain-en-Laye. The formal audience was not in Paris.",
+          [39, 41]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "lift", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "pour", "h": "pot"},
+        {"g": "drink", "h": "cup", "r": "visitor"}
+      ],
+      "th": ["cezve", "tray", "tent"],
+      "sky": "day",
+      "snd": ["voices", "steps", "cups", "market"],
+      "nm": "Foire Saint-Germain, Paris",
+      "at": [48.851, 2.333],
+      "say": {
+        "p": [
+          "Foire Saint-Germain, Paris",
+          "On the open ground near the Latin Quarter, a low, broad canvas tent on timber poles serves as Pascal’s booth, its front open to the fair crowd; pegged ropes anchor it, with the fair’s other stalls around it.",
+          "B",
+          [42, 43]
+        ],
+        "w": [
+          "",
+          "Pascal serves at the tent; Ottoman-dressed waiter boys circulate with cup trays while fairgoers stop. Men wear dark wool justaucorps, waistcoats, knee breeches, stockings, curled hair or wigs, brimmed hats and shoes.",
+          "B",
+          [42, 44]
+        ],
+        "t": [
+          "Coffee service",
+          "Fine coffee powder simmers in a small, long-handled copper cezve; its narrowed neck and pouring lip face the handle. Waiter boys carry tiny cups on trays; sweetmeats are common fair fare. The tent is plain canvas.",
+          "B",
+          [45, 46]
+        ],
+        "x": [0, "1672 better supported; 1671 also appears.", [42, 47]]
+      }
+    },
+    "3": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [
+        {"g": "walk", "h": "tray", "w": 0, "r": "server"},
+        {"g": "pour", "h": "pot"},
+        {"g": "drink", "h": "cup", "r": "guest"}
+      ],
+      "th": ["tray", "pot", "fire"],
+      "sky": "dusk",
+      "snd": ["chairs", "cups", "type", "voices"],
+      "nm": "Le Procope, Paris",
+      "sg": "Le Procope",
+      "wd": "Au Saint Suaire de Turin",
+      "at": [48.853, 2.339],
+      "say": {
+        "p": [
+          "Le Procope, Paris",
+          "On rue des Fossés-Saint-Germain (now rue de l’Ancienne-Comédie), opposite the future theatre site, a narrow plaster-fronted shop has a street door and upper windows beneath a steep slate roof; inside, a dim room has mirrors, crystal chandeliers, marble tables, chairs and a heating stove.",
+          "B",
+          [48, 43]
+        ],
+        "w": [
+          "",
+          "Procopio tends the coffeehouse; a server carries cups to male and female guests. Men wear dark wool justaucorps, waistcoats, knee breeches, stockings, wigs, brimmed hats and buckled shoes.",
+          "B",
+          [43, 44]
+        ],
+        "t": [
+          "Coffee service",
+          "A hand-sized pear-shaped copper pot has a raised neck, lid, short spout and wooden handle; brew fine grounds in it and serve hot in small porcelain cups on a tray.",
+          "B",
+          [49, 45]
+        ],
+        "x": [1, "1686 opening; the Procope name is reported from 1689.", [50, 48]]
+      }
+    },
+    "4": {
+      "in": "office",
+      "b": {
+        "n": 3,
+        "p": "court",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "scroll", "w": 0}, {"g": "read", "h": "ledger", "w": 0}, {"g": "lift", "w": 0, "r": "king"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "r": "long",
+        "x": [["frock", "#6f6558"], ["vest", "#5f6672"], ["tie", "#2f3d5c"]]
+      },
+      "sex": "m",
+      "th": ["scroll", "crate"],
+      "sky": "day",
+      "snd": ["paper", "steps", "voices"],
+      "nm": "Château de Versailles, Versailles",
+      "wd": "tous les caffez tant en fèves qu’en poudres",
+      "at": [48.805, 2.121],
+      "say": {
+        "p": [
+          "Château de Versailles, Versailles",
+          "Broad three-storey town-side front, red brick and pale-stone panels, slate roofs, regular tall windows and projecting wings; successive courts lead from a grilled gate over paved ground.",
+          "B",
+          [40, 51]
+        ],
+        "w": [
+          "",
+          "Three men: Damame receives the privilege; Louis XIV presides; Phélypeaux de Pontchartrain reports to the Council.",
+          "B",
+          [40, 52]
+        ],
+        "t": [
+          "Arrêt du Conseil d’État",
+          "Folded rectangular printed paper sheet, black French type on pale stock, formal heading and dense legal paragraphs, small enough for Damame to hold in both hands.",
+          "C",
+          [40]
+        ],
+        "x": [1, "1692, 22 January, Versailles, not Paris.", [40, 53]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "plant", "w": 0, "r": "physician"},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "tricorn",
+        "e": "#2f2b30",
+        "r": "long",
+        "x": [["frock", "#433f49"], ["vest", "#7c5a44"], ["tie", "#4a5a3a"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "kettle", "chairs"],
+      "sky": "day",
+      "snd": ["steps", "leaves", "paper", "cups"],
+      "nm": "Jardin du Roi, Paris",
+      "at": [48.844, 2.36],
+      "say": {
+        "p": [
+          "Jardin du Roi, Paris",
+          "Rectangular medicinal beds and straight earth paths inside the walled grounds.",
+          "B",
+          [54, 55]
+        ],
+        "w": [
+          "",
+          "Two men at the transfer: the king’s first physician brings the five-foot tree; Antoine de Jussieu receives it, while the gathered botanists watch.",
+          "B",
+          [40, 56]
+        ],
+        "t": [
+          "Dutch fluyt",
+          "Broad rounded wooden hull, three masts, square canvas sails; the five-foot Coffea arabica travels in a clay pot of soil protected in wood-framed glazing, then by road from Marly to the garden.",
+          "C",
+          [40, 55]
+        ],
+        "x": [1, "Actual transfer in Paris occurred 29 July 1714, not 1713.", [40, 55]]
+      }
+    },
+    "6": {
+      "in": "palace",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "d": "#96693f",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "pour", "h": "plant", "w": 0}, {"g": "serve", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "x": [["frock", "#433f49"], ["vest", "#f6f0e1"], ["tie", "#4a5a3a"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "pot", "fire"],
+      "sky": "grey",
+      "snd": ["water", "river", "steps", "hoe"],
+      "nm": "Jardin royal des plantes médicinales, Paris",
+      "at": [48.844, 2.36],
+      "say": {
+        "p": [
+          "Jardin royal des plantes médicinales, Paris",
+          "A narrow, one-storey hot-house, brown timber frame with clear glazed sash walls and sloping roof, one plain door; planting beds and garden paths flank it on dark soil.",
+          "B",
+          [55]
+        ],
+        "w": [
+          "",
+          "One man: Antoine de Jussieu, botanist; waters the coffee tree and tends the heating fire. He wears a dark wool justaucorps and waistcoat, white linen shirt and cravat, knee breeches, stockings, buckled shoes.",
+          "B",
+          [55, 56]
+        ],
+        "t": [
+          "Arabian coffee tree",
+          "Upright green, roughly five-foot potted sapling, paired laurel-like leaves, about man-height; nearby, brown wooden frame, small clear glass panes, fire or stove, and watering pot.",
+          "B",
+          [55, 57]
+        ],
+        "x": [0, "1714, Jardin royal des plantes médicinales, Paris.", [55, 58]]
+      }
+    },
+    "7": {
+      "fr": 1,
+      "q": 1,
+      "who": [{"g": "serve", "h": "cup"}, {"g": "point"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "x": [["frock", "#433f49"], ["vest", "#f6f0e1"], ["neck", "#ccd2b3"]]
+      },
+      "th": ["seedling", "crate", "crane"],
+      "l_b": {"k": "galleon"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "chairs", "ship", "gulls"],
+      "at": [14.743, -61.175],
+      "say": {
+        "w": [
+          "",
+          "Gabriel de Clieu, French naval officer, carries the covered plant ashore; dark wool justaucorps and waistcoat, white linen shirt and neckcloth, knee breeches, stockings, buckled shoes, tied-back hair, tricorne. Saint-Pierre also landed and sold enslaved Africans.",
+          "B",
+          [59, 60]
+        ],
+        "t": [
+          "Coffee plant",
+          "One small green, leafed Arabica sapling in a hand-carried wooden box with a clear glass cover; offshore, a wooden three-masted square-rigged sailing ship, dark hull, bowsprit, rigging, pale canvas, towering over a person.",
+          "B",
+          [57, 61]
+        ],
+        "x": [1, "1723 Nantes voyage; accounts also give 1720 or 1721.", [59, 57]]
+      }
+    },
+    "8": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a85c40",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["tab"],
+        "z": "m"
+      },
+      "q": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "pick", "h": "branch", "r": "picker"}],
+      "pw": {"g": "kameez", "c": "#e3cf9f", "l": "skirt", "d": "#6f6558", "n": "L"},
+      "no": ["espresso", "rows"],
+      "th": ["seedling", "hoe", "basket", "mule", "branch"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "leaves", "paper"],
+      "nm": "Côte-sous-le-Vent, Vieux-Habitants",
+      "at": [16.059, -61.767],
+      "say": {
+        "p": [
+          "Côte-sous-le-Vent, Vieux-Habitants",
+          "A modest one-storey, roughly eight-metre timber habitation, reddish plank walls, grey shingle roof, central door and shuttered windows; a detached kitchen stands left, cabins right.",
+          "C",
+          [62, 63]
+        ],
+        "w": [
+          "Enslaved Guadeloupean fieldworkers, forced to labor",
+          "A work gang hoes, plants seedlings and hand-picks ripe cherries. Men wear coarse off-white canvas drawers and bonnets; women coarse-canvas skirts and tunics, heads uncovered; both barefoot, carrying hoes or hand baskets.",
+          "B",
+          [62, 64]
+        ],
+        "t": [
+          "Arabica Typica",
+          "Young evergreen shrubs about waist-high, roughly six feet apart beneath taller shade trees. Wooden-handled, dark iron hoe and scraper; woven-fiber hand baskets empty into a larger hamper. A pack mule carries it up the slope.",
+          "C",
+          [62, 65]
+        ],
+        "x": [
+          0,
+          "1726 is the conventional introduction estimate; by 1730 Guadeloupe counted 20,000 coffee plants.",
+          [66, 67]
+        ]
+      }
+    },
+    "9": {
+      "in": "palace",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "arch",
+        "x": ["arc"],
+        "z": "l"
+      },
+      "who": [{"g": "pour", "w": 0}, {"g": "pour", "h": "cup", "w": 0, "r": "server"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "x": [["frock", "#433f49"], ["vest", "#f6f0e1"], ["tie", "#4a5a3a"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pot", "cups", "filter"],
+      "sky": "grey",
+      "snd": ["voices", "cups", "water", "chairs"],
+      "nm": "Palais-Royal, Paris",
+      "at": [48.857, 2.352],
+      "say": {
+        "p": [
+          "Palais-Royal, Paris",
+          "One café bay, about five metres wide, beneath a three-storey stone arcade block; pale masonry piers, dark central door, tall glazed windows, slate roofline, neighboring shopfronts on both sides, level flagstones.",
+          "C",
+          [68]
+        ],
+        "w": [
+          "",
+          "A male maker-demonstrator presents the pot as café customers watch and taste. He wears a dark wool tailcoat, waistcoat, white linen shirt and cravat, narrow trousers, stockings and leather shoes; short hair, bareheaded.",
+          "C",
+          [69, 70]
+        ],
+        "t": [
+          "La Débelloire",
+          "A tabletop gravity-drip pot, about forearm-high, with two stacked, dull-gray tin vessels and a perforated metal coffee holder between them; a perforated spreader sits above the grounds.",
+          "B",
+          [69, 71]
+        ],
+        "x": [0, "1802 Paris: de Belloy popularized it; Descroizilles is also credited with its design.", [69, 70]]
+      }
+    },
+    "10": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "arch",
+        "x": ["ver", "arc", "tab"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "grower"}, {"g": "plant", "h": "plant", "r": "officer"}],
+      "no": ["roaster", "tins"],
+      "th": ["seedling", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "steps", "birds", "leaves"],
+      "nm": "Domaine de Maison Rouge, Saint-Louis",
+      "at": [-21.272, 55.41],
+      "say": {
+        "p": [
+          "Domaine de Maison Rouge, Saint-Louis",
+          "Broad two-storey timber manor, light-painted walls and dark shingle roof; central doorway behind an arcaded veranda, fanlight windows; open argamasse drying court and coffee rows below, grass and shade trees across terraced ground.",
+          "B",
+          [72, 73]
+        ],
+        "t": ["Bourbon Pointu trial seedlings", "Young green plants in nursery bags set into soil rows.", "B", [72, 74]],
+        "x": [0, "2002, Domaine de Maison Rouge, Saint-Louis.", [72, 75]]
+      }
+    },
+    "11": {
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "president"},
+        {"g": "read", "h": "ledger", "r": "secretary"},
+        {"g": "pour", "h": "plant", "r": "grower"}
+      ],
+      "th": ["scroll", "seedling", "tray"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["paper", "steps", "voices", "birds"],
+      "say": {"x": [0, "May 2024, Syndicat polynésien du café (SPC).", [76]]}
+    }
+  },
+  "f": [
+    [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+    [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+    [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+    [2020, 9999, "flag-of-france", "French tricolour", 0]
+  ]
+}

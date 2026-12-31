@@ -1,0 +1,487 @@
+{
+  "iso": "PS",
+  "name": "Palestine",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "no",
+  "culture": "Palestinian qahwa is cardamom-scented Arabic coffee central to hospitality. It arrived from Yemen through the Levant and is drunk all day. Ceremonial qahwa sada is bitter, coarse, long-boiled, served at weddings and funerals. Guests sip small finjan cups and shake the cup when finished.",
+  "cultureSrc": "https://falastin.me/blogs/discover-palestinian-traditions/palestinian-coffee-qahwa-cardamom",
+  "growing": "FAO data via Our World in Data reports no green-coffee production for Palestine in 2024; OEC records $4.97M of coffee imports that year.",
+  "growingSrc": "https://ourworldindata.org/grapher/coffee-bean-production",
+  "capital": "Ramallah",
+  "lang": "ar-SA",
+  "top": 962,
+  "recipes": [
+    {
+      "id": "recipe:ps-a80ea046",
+      "n": "Ahweh cardamom Arabic coffee",
+      "ing": "1 tsp finely ground coffee, 1 demitasse cup water, optional 1 tsp sugar, pinch ground cardamom per cup.",
+      "how": "Simmer water, add coffee, sugar and cardamom; lift off heat as foam rises, repeat, let settle, pour into demitasse cups.",
+      "src": "https://eatpalestine.com/recipes/ahweh/"
+    },
+    {
+      "id": "recipe:ps-d016a9c1",
+      "n": "Qahwa sada bitter ceremonial coffee",
+      "ing": "Finely ground dark-roasted beans, water, cardamom; ceremonial qahwa sada uses coarser crush and no sugar.",
+      "how": "Roast beans in mahmas, pound in mihbash, boil with cardamom for about two hours, then pour small finjan servings.",
+      "src": "https://falastin.me/blogs/discover-palestinian-traditions/palestinian-coffee-qahwa-cardamom"
+    },
+    {
+      "id": "recipe:ps-b427b5cf",
+      "n": "White coffee",
+      "ing": "Green coffee beans roasted with a steaming technique and a high proportion of cardamom.",
+      "how": "Roast green beans using the traditional steaming method, then grind and brew as fine coffee for home diwans.",
+      "src": "https://www.middleeasteye.net/features/coffee-gaza-shared-times-joy-and-sorrow"
+    }
+  ],
+  "tools": [
+    {
+      "n": "mahmas",
+      "use": "Long metal pan for roasting green beans over a wood stove.",
+      "src": "https://falastin.me/blogs/discover-palestinian-traditions/palestinian-coffee-qahwa-cardamom",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "mihmas"
+    },
+    {
+      "n": "mihbash",
+      "use": "Wooden mortar and pestle for pounding roasted beans.",
+      "src": "https://falastin.me/blogs/discover-palestinian-traditions/palestinian-coffee-qahwa-cardamom",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "mihbaj"
+    },
+    {
+      "n": "dallah",
+      "use": "Traditional long-spouted pot for boiling and pouring coffee.",
+      "src": "https://falastin.me/blogs/discover-palestinian-traditions/palestinian-coffee-qahwa-cardamom",
+      "m": "dallah"
+    },
+    {
+      "n": "finjan",
+      "use": "Small handleless cup for serving qahwa to guests.",
+      "src": "https://falastin.me/blogs/discover-palestinian-traditions/palestinian-coffee-qahwa-cardamom",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "rakweh",
+      "use": "Small stovetop pot used to simmer finely ground coffee.",
+      "src": "https://eatpalestine.com/recipes/ahweh/",
+      "std": "Cezve / ibrik",
+      "m": "cezve",
+      "l": "rakwe"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ps-badran_coffee-hebron",
+      "n": "Badran Coffee",
+      "city": "Hebron",
+      "kind": "Historic cafe",
+      "t": "heritage",
+      "why": "Mamluk-era Hebron Old City cafe used for politics, community matters and leisure.",
+      "order": "Traditional coffee or tea",
+      "addr": "G4G4+4H8, Al Baldah al Qadima",
+      "x": 1.112,
+      "y": -2.057,
+      "lat": 31.52469,
+      "lon": 35.10684,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 9am-5pm; closed Friday",
+      "bus": "Gross Square (150 m)",
+      "said": "A visitor noted the historic venue has a beautiful atmosphere and attractive details.",
+      "saidSrc": "https://exa.ai/library/place/1qhj14qwf6y",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.524688%2C35.106843",
+      "src": "https://www.aljazeera.net/misc/2021/11/24/%d9%85%d9%82%d9%87%d9%89-%d8%a8%d8%af%d8%b1%d8%a7%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%ae%d9%84%d9%8a%d9%84-%d8%a8%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d9%85%d9%84%d8%aa%d9%82%d9%89"
+    },
+    {
+      "id": "venue:ps-gloria_jean_s_coffees-ramallah",
+      "n": "Gloria Jean's Coffees",
+      "city": "Ramallah",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Family-friendly Ramallah cafe with separate smoking and non-smoking sections.",
+      "order": "Voltage chiller and lotus cheesecake",
+      "addr": "Al Tereeh St",
+      "x": 1.521,
+      "y": 0.175,
+      "lat": 31.90766,
+      "lon": 35.19062,
+      "prec": "venue",
+      "hours": "Sat-Thu 7am-11:30pm; Fri 8am-11:30pm",
+      "web": "https://www.instagram.com/gjcpalestine/",
+      "said": "A May 2026 reviewer called it a consistent Ramallah spot for work, study and friends.",
+      "saidSrc": "https://www.restaurants.ps/restaurant/236-gloria-jean-s-coffees?lang=en",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.907658%2C35.19062",
+      "src": "https://www.restaurants.ps/restaurant/236-gloria-jean-s-coffees?lang=en"
+    },
+    {
+      "id": "venue:ps-sandouka_coffee-ramallah",
+      "n": "Sandouka Coffee",
+      "city": "Ramallah",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Local coffee brand known for rich traditional brews and delivery.",
+      "order": "Traditional coffee",
+      "addr": "Almasjed Street, Albireh",
+      "x": 1.602,
+      "y": 0.154,
+      "lat": 31.90414,
+      "lon": 35.20689,
+      "prec": "venue",
+      "hours": "Sat-Thu 9am-9pm; closed Friday",
+      "web": "http://facebook.com/sandoukacoffee",
+      "bus": "Ramallah Terminal (160 m)",
+      "said": "A May 2026 reviewer gave the coffee shop five stars.",
+      "saidSrc": "https://restaurants.ps/restaurant/275-sandouka-coffee",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.904145%2C35.206886",
+      "src": "https://restaurants.ps/restaurant/275-sandouka-coffee"
+    },
+    {
+      "id": "venue:ps-singer_cafe-beit_jala",
+      "n": "Singer Cafe",
+      "city": "Beit Jala",
+      "kind": "Cafe and restaurant",
+      "t": "cafe",
+      "why": "Traveler-friendly Bethlehem-area cafe with roof terrace, smoke-free zone and laptop seating.",
+      "order": "Coffee, pizza or manakeesh",
+      "addr": "Beit Jala Road",
+      "x": 1.656,
+      "y": -1.012,
+      "lat": 31.70382,
+      "lon": 35.21709,
+      "prec": "venue",
+      "hours": "Daily 7:30am-9:30pm; Sunday from 11am",
+      "web": "https://www.facebook.com/SingerCafePalestine/",
+      "reach": "On Beit Jala Road across from Angel Hotel.",
+      "said": "An Oct 2025 reviewer liked its location, excellent atmosphere and tasty food.",
+      "saidSrc": "https://www.tripadvisor.in/Restaurant_Review-g2059914-d5587789-Reviews-Singer_Cafe-Beit_Jala_West_Bank.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.703823%2C35.217094",
+      "src": "https://www.tripadvisor.in/Restaurant_Review-g2059914-d5587789-Reviews-Singer_Cafe-Beit_Jala_West_Bank.html"
+    },
+    {
+      "id": "venue:ps-star_bucks_bethlehem-bethlehem",
+      "n": "Star & Bucks Bethlehem",
+      "city": "Bethlehem",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Playful Palestinian cafe near Manger Square selling collectible local mugs.",
+      "order": "Hot or cold coffee",
+      "addr": "Manger Square",
+      "x": 1.6,
+      "y": -1.014,
+      "lat": 31.70356,
+      "lon": 35.20583,
+      "prec": "venue",
+      "web": "https://www.facebook.com/StarbucksInBethlehem/",
+      "reach": "Near Manger Square, on the way to Church of the Nativity.",
+      "said": "A Jan 2025 reviewer called it a traditional, well-known Bethlehem name with very good drinks.",
+      "saidSrc": "https://www.tripadvisor.com.sg/Restaurant_Review-g293978-d6132632-Reviews-Star_Bucks_Bethlehem-Bethlehem_West_Bank.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.703556%2C35.205833",
+      "src": "https://www.tripadvisor.com.sg/Restaurant_Review-g293978-d6132632-Reviews-Star_Bucks_Bethlehem-Bethlehem_West_Bank.html"
+    },
+    {
+      "id": "venue:ps-yaffa_cafe-hebron",
+      "n": "Yaffa Cafe",
+      "city": "Hebron",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Hebron cafe known for helpful staff, atmosphere and strong dessert menu.",
+      "order": "Coffee and Nutella waffle",
+      "addr": "Ras Aljora",
+      "x": 1.077,
+      "y": -1.873,
+      "lat": 31.55629,
+      "lon": 35.1,
+      "prec": "venue",
+      "hours": "Mon-Thu, Sat-Sun 8am-midnight; Fri 2pm-1am",
+      "web": "http://Yaffa.cafe/",
+      "said": "A visitor praised the kind staff, nice interior and high-quality Nutella waffle.",
+      "saidSrc": "https://exa.ai/library/place/4qyby8gszgm",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.556293%2C35.100003",
+      "src": "https://www.findglocal.com/IL/Hebron/108790745384330/Yaffa-Cafe-%26-Restaurant"
+    },
+    {
+      "id": "venue:ps-zamn_cafe-ramallah",
+      "n": "Zamn Cafe",
+      "city": "Ramallah",
+      "kind": "Cafe",
+      "t": "cafe",
+      "why": "Trendy high-review Ramallah cafe with outdoor seating and late hours.",
+      "order": "Coffee and brunch",
+      "addr": "Altera Street",
+      "x": 1.531,
+      "y": 0.167,
+      "lat": 31.90632,
+      "lon": 35.19266,
+      "prec": "venue",
+      "hours": "Daily 8am-11pm",
+      "said": "A June 2026 reviewer described the cafe as amazing, while another called it vibrant and classy.",
+      "saidSrc": "https://www.restaurants.ps/restaurant/168-zamn-cafe?lang=en",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.90632%2C35.192656",
+      "src": "https://www.restaurants.ps/restaurant/168-zamn-cafe?lang=en"
+    },
+    {
+      "id": "venue:ps-coffee_corner-hebron",
+      "n": "Coffee Corner",
+      "city": "Hebron",
+      "kind": "Specialty roaster-cafe",
+      "t": "roastery",
+      "why": "Roasts coffee beans in a machine inside the shop and sells beans.",
+      "order": "Coffee latte",
+      "addr": "252 King Faisal St.",
+      "x": 1.071,
+      "y": -1.987,
+      "lat": 31.53668,
+      "lon": 35.09867,
+      "prec": "venue",
+      "hours": "Sun-Mon and Sat 9am-midnight; Fri 1am-4am and 4:30pm-midnight",
+      "web": "https://coffeecorner.ps/contact-us/",
+      "said": "A visitor praised its great coffee, wifi and comfy sofas for relaxing or work.",
+      "saidSrc": "https://www.tripadvisor.com.sg/Restaurant_Review-g667394-d18194109-Reviews-Coffee_Corner-Hebron_West_Bank.html",
+      "caution": "Latest evidence is from January 2024; check before relying on it",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.536677%2C35.098674",
+      "src": "https://www.tripadvisor.com.sg/Restaurant_Review-g667394-d18194109-Reviews-Coffee_Corner-Hebron_West_Bank.html"
+    },
+    {
+      "id": "venue:ps-coffee_lab-ramallah",
+      "n": "Coffee Lab",
+      "city": "Ramallah",
+      "kind": "Coffee shop",
+      "t": "roastery",
+      "why": "Highly rated Ramallah coffee shop with balcony seating and notable honey cake.",
+      "order": "Coffee or juice with honey cake",
+      "addr": "W684+3HM",
+      "x": 1.593,
+      "y": 0.161,
+      "lat": 31.90522,
+      "lon": 35.20504,
+      "prec": "venue",
+      "hours": "Daily 7:30am-midnight",
+      "web": "https://www.facebook.com/Coffee-Lab-448399369263377/",
+      "bus": "موقف سيارات المن (160 m)",
+      "said": "A visitor found the coffee and juices excellent and the honey cake especially addictive.",
+      "saidSrc": "https://exa.ai/library/place/55hf69g2fj3",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.905219%2C35.205045",
+      "src": "https://www.restaurants.ps/restaurant/209-coffee-lab?lang=en"
+    },
+    {
+      "id": "venue:ps-bunduq_restaurant_cafe-bethlehem",
+      "n": "Bunduq Restaurant & Cafe",
+      "city": "Bethlehem",
+      "kind": "Restaurant-cafe",
+      "t": "cafe",
+      "why": "Bethlehem cafe praised for calm atmosphere, creative dishes and service.",
+      "order": "Coffee and restaurant dishes",
+      "addr": "P642+5X4",
+      "x": 1.583,
+      "y": -1.003,
+      "lat": 31.70539,
+      "lon": 35.20245,
+      "prec": "venue",
+      "hours": "Sun-Tue 7:30am-11pm; Wed-Thu 7:30am-11:30pm; Fri 3pm-11:30pm; Sat 7:30am-11pm",
+      "web": "https://instagram.com/bunduq_cafe",
+      "said": "A Feb 2026 reviewer called it a calm, cozy Bethlehem spot with good coffee and friendly staff.",
+      "saidSrc": "https://wanderlog.com/place/details/7647919/bunduq-resturant--cafe",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.705388%2C35.202453",
+      "src": "https://wanderlog.com/place/details/7647919/bunduq-resturant--cafe"
+    }
+  ],
+  "towns": [
+    ["Hebron", 1.047, -2.03, 160470],
+    ["Nablus", 1.831, 2.001, 130326],
+    ["Ramallah", 1.589, 0.128, 43880],
+    ["Bethlehem", 1.59, -1.006, 29019],
+    ["Bayt Jālā", 1.511, -0.945, 16183]
+  ],
+  "customs": [
+    {
+      "n": "Bitter for sorrow",
+      "d": "Bitter coffee is associated with funerals and sorrow, while sweeter coffee suits celebration.",
+      "src": "https://www.arabamerica.com/palestines-rich-coffee-culture/"
+    },
+    {
+      "n": "Choose sugar at brewing",
+      "d": "Sugar level is chosen before brewing, not stirred in afterwards.",
+      "src": "https://ni7ki.com/phrases"
+    },
+    {
+      "n": "Guests wait to be served",
+      "d": "Guests usually do not pour for themselves; accepting and finishing a small cup signals respect and agreement.",
+      "src": "https://www.arabamerica.com/palestines-rich-coffee-culture/"
+    },
+    {
+      "n": "Host pours first",
+      "d": "Host pours slowly for guests, starting with the eldest or most respected person and moving rightward.",
+      "src": "https://www.arabamerica.com/palestines-rich-coffee-culture/"
+    },
+    {
+      "n": "Sada preference",
+      "d": "Palestinians often prefer strong coffee with no sugar, especially in men’s cafés with cards and argileh.",
+      "src": "https://360menu.me/en/learn/cafes/palestine"
+    },
+    {
+      "n": "Social occasions",
+      "d": "Coffee is shared at weddings, Eid, olive harvest, disputes and reconciliations, often with dates, nuts or knafeh.",
+      "src": "https://www.arabamerica.com/palestines-rich-coffee-culture/"
+    }
+  ],
+  "words": [
+    {
+      "n": "biddi ’ahwe, law samaht",
+      "d": "I would like a coffee, please",
+      "use": "Basic polite café order.",
+      "src": "https://ni7ki.com/phrases"
+    },
+    {"n": "il-hisab, law samaht", "d": "The bill, please", "use": "Ask to pay.", "src": "https://ni7ki.com/phrases"},
+    {"n": "sada", "d": "Unsweetened", "use": "Order coffee without sugar.", "src": "https://ni7ki.com/phrases"},
+    {
+      "n": "shu btinsahna?",
+      "d": "What do you recommend?",
+      "use": "Ask for a local recommendation.",
+      "src": "https://ni7ki.com/phrases"
+    },
+    {
+      "n": "shu fi 3indkum?",
+      "d": "What do you have?",
+      "use": "Ask what the café serves.",
+      "src": "https://ni7ki.com/phrases"
+    },
+    {
+      "n": "tfaḍḍal",
+      "d": "Here you are / please",
+      "use": "Receive the cup or hand back money.",
+      "src": "https://ni7ki.com/phrases"
+    },
+    {"n": "wasat", "d": "Medium sweet", "use": "Order medium-sugar coffee.", "src": "https://ni7ki.com/phrases"},
+    {"n": "ziyade", "d": "Extra sweet", "use": "Ask for more sugar than medium.", "src": "https://ni7ki.com/phrases"}
+  ],
+  "fests": [
+    {
+      "n": "Coffee and Chocolate Exhibition",
+      "d": "Three-day exhibition for Palestinian coffee and chocolate producers and importers, with tasting and marketing.",
+      "when": "December 2026",
+      "m": 12,
+      "city": "Ramallah",
+      "x": 1.589,
+      "y": 0.128,
+      "src": "https://www.sadanews.ps/en/business/364251.html"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Arabica coffee per uqiyya",
+      "p": "18 shekels",
+      "y": 2025,
+      "city": "Nablus",
+      "src": "https://360menu.me/en/learn/cafes/palestine"
+    },
+    {
+      "n": "Cup of qahwa",
+      "p": "3 shekels",
+      "y": 2025,
+      "city": "Ramallah",
+      "src": "https://360menu.me/en/learn/cafes/palestine"
+    },
+    {
+      "n": "Espresso Italian-style blend",
+      "p": "45 shekels",
+      "y": 2026,
+      "city": "Hebron",
+      "src": "https://coffeecorner.ps/"
+    },
+    {
+      "n": "Izhiman blend",
+      "p": "18 shekels",
+      "y": 2025,
+      "city": "Ramallah",
+      "src": "https://360menu.me/en/learn/cafes/palestine"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Coffee Corner",
+      "city": "Hebron",
+      "d": "Local roaster since 2018; buy espresso blends, drip bags, capsules and Arabic/Turkish coffee.",
+      "web": "https://coffeecorner.ps/",
+      "src": "https://coffeecorner.ps/"
+    },
+    {
+      "n": "Izhiman Coffee",
+      "city": "Jerusalem",
+      "d": "Heritage roaster; buy medium or light Turkish coffee, Arabic blends, espresso and capsules.",
+      "web": "https://www.izhiman.com/",
+      "src": "https://www.izhiman.com/"
+    },
+    {
+      "n": "RE Coffee",
+      "city": "Ramallah",
+      "d": "Specialty roaster on Al Tira Main Street; buy black coffee, white coffee and iced drinks.",
+      "web": "https://recoffee.ps/",
+      "src": "https://recoffee.ps/"
+    },
+    {
+      "n": "Senses Coffee",
+      "city": "Ramallah",
+      "d": "Specialty roastery; buy filter coffee, classic blend and espresso equipment.",
+      "web": "https://senses.progmix.io/en",
+      "src": "https://senses.progmix.io/en"
+    }
+  ],
+  "history": [
+    {
+      "n": "Oldest documented Jerusalem café",
+      "y": "1578",
+      "s": 1578,
+      "d": "A café is recorded in Jerusalem’s Qaramy quarter, among the oldest documented Palestinian coffeehouses.",
+      "src": "https://pal48.ps/en/article/1313/pdf"
+    },
+    {
+      "n": "Jerusalem café founding",
+      "y": "1918",
+      "s": 1918,
+      "d": "Vagabonds’ Café and Jawhariyya Café were founded in Jerusalem, becoming hubs for writers, journalists and debate.",
+      "src": "https://pal48.ps/en/article/1313/pdf"
+    },
+    {
+      "n": "Party of the Vagabonds manifesto",
+      "y": "1925",
+      "s": 1925,
+      "d": "Khalil Sakakini’s satirical Party of the Vagabonds manifesto, born in the café circle, was published.",
+      "src": "https://pal48.ps/en/article/1313/pdf"
+    },
+    {
+      "n": "Umm Kulthum visit",
+      "y": "1931",
+      "s": 1931,
+      "d": "Umm Kulthum first visited Palestine, singing in Jaffa, Jerusalem and Haifa.",
+      "src": "https://pal48.ps/en/article/1313/pdf"
+    },
+    {
+      "n": "Huna al-Quds radio starts",
+      "y": "1936",
+      "s": 1936,
+      "d": "Palestine Broadcasting Service began from Jerusalem’s Palace Hotel, bringing radio into café life.",
+      "src": "https://pal48.ps/en/article/1313/pdf"
+    },
+    {
+      "n": "Nakba café disruption",
+      "y": "1948",
+      "s": 1948,
+      "d": "Many Arab cafés in Jerusalem, Jaffa and other cities were destroyed, closed or emptied as communities were displaced.",
+      "src": "https://pal48.ps/en/article/1313/pdf"
+    }
+  ],
+  "ritual": {"k": "dallah", "recipe": "recipe:ps-d016a9c1"}
+}

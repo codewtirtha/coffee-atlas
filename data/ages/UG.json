@@ -1,0 +1,555 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "mud",
+        "c": "#f0e2c2",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Mugisu hut",
+          "Small and circular, poles and saplings woven into walls plastered with mud and cow dung; grass or plantain-fibre thatch, two doorways and an interior partition.",
+          "B",
+          [53]
+        ],
+        "s": [
+          "Akatale",
+          "Open market stall, wares displayed on the ground beneath a low thatch awning; one level, with earth and straw tones.",
+          "B",
+          [52]
+        ],
+        "l": ["Porter", "Human carrier used where carts could not travel, bearing goods in bundles.", "B", [54, 55]],
+        "b": ["Uganda canoe", "Wooden craft for lake transport.", "B", [54, 55]]
+      }
+    },
+    "1920": {
+      "w": {"g": "hubbard", "c": "#7d5636", "n": "L", "f": "bare", "x": [["sash", "#8a7560"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "shorts",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {"n": 1, "p": "rect", "w": "mud", "c": "#a9774c", "r": "gable", "m": "tin", "t": "#a7adab", "o": "tiny", "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Busuuti (gomesi)",
+          "A floor-length brown barkcloth wrap dress, square neck, short puffed sleeves, two neckline buttons and a waist sash; a kikooyi or khanga is tied beneath it.",
+          "A",
+          [59]
+        ],
+        "m": [
+          "Everyday shirt and shorts",
+          "A worn, plain shirt with shorts and a simple hat; bare feet or simple footwear.",
+          "B",
+          [60]
+        ],
+        "h": [
+          "Enyumba",
+          "A modest single-storey mud-and-wattle home, with earth-brown walls, a corrugated-iron roof and small openings; thatch remained in use in rural Uganda.",
+          "B",
+          [57, 58]
+        ],
+        "s": [
+          "Duka",
+          "A low, single-storey shop with earth-brick walls, a corrugated-iron roof, a street-facing verandah and broad open doorway; small rear openings, unpainted brown earth and dull metal roof.",
+          "B",
+          [56, 39]
+        ],
+        "l": ["Private lorry", "A motor lorry on four wheels, carrying internal goods.", "A", [39, 61]],
+        "b": ["Lake steamer", "A steam vessel carrying cargo on Lake Victoria.", "A", [39, 61]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#2f7d74",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "M",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["jacket", "#5f6672"], ["tie", "#2f3d5c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Kitenge",
+          "Printed cotton blouse and a skirt below the knee, often second-hand; head uncovered, hair tied back, flat sandals, small earrings.",
+          "B",
+          [63, 64]
+        ],
+        "m": [
+          "Everyday shirt and trousers",
+          "Collared shirt, often with a tie, and suit trousers, frequently second-hand; older men might wear a round hat; short hair, usually clean-shaven, plain shoes.",
+          "B",
+          [63, 65]
+        ],
+        "h": [
+          "Enyumba",
+          "Small, single-storey round or oblong mud-and-wattle house, grass-thatched roof, earth-brown walls, one low doorway and small ventilation openings.",
+          "B",
+          [57, 62]
+        ],
+        "l": ["Lorry", "A heavy, roughly ten-ton road truck with six wheels, used for agricultural loads.", "B", [66, 67]],
+        "b": ["MV Pamba", "Lake wagon ferry serving Port Bell and Mwanza.", "B", [66, 67]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "wrapskirt",
+        "d": "#b83a5a",
+        "q": "print",
+        "n": "M",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#ece1c8", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#d3ae66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "ferry"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Suuka",
+          "Bright printed kitenge wrap skirt below the knee, light blouse, uncovered head, dark hair tied back, flat sandals, small earrings.",
+          "C",
+          [70, 71]
+        ],
+        "m": [
+          "",
+          "Collared shirt and straight trousers, pale shirt and dark trousers, bareheaded, closely cropped dark hair, clean-shaven, simple closed shoes.",
+          "C",
+          [63, 72]
+        ],
+        "h": [
+          "Enyumba",
+          "Modest family dwelling with brick walls and an iron-sheet roof, windows with glass or wooden covers, red-brown brick tones.",
+          "B",
+          [57, 69]
+        ],
+        "s": [
+          "La Patisserie",
+          "Low, open-air café in a grass-thatched pavilion, fronted by a timber-framed extension and raised seating terrace; natural straw and timber tones.",
+          "B",
+          [68]
+        ],
+        "l": [
+          "Box-body truck",
+          "Multi-axle road lorry with an enclosed rectangular freight body and dark tires.",
+          "B",
+          [73, 74]
+        ],
+        "b": ["", "M.V. MPUNGU: roll-on/roll-off cargo vessel carrying trucks on Lake Victoria.", "B", [73, 74]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "home",
+      "b": {"n": 4, "p": "row", "w": "brick", "c": "#ad6246", "r": "flat", "o": "sash", "x": ["col", "orn"], "z": "l"},
+      "who": [
+        {
+          "g": "serve",
+          "h": "box",
+          "r": "official",
+          "s": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#f6f0e1",
+            "x": [["frock", "#433f49"], ["vest", "#6f6558"], ["tie", "#2f3d5c"]]
+          }
+        },
+        {"g": "point"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "x": [["frock", "#433f49"], ["vest", "#6f6558"], ["tie", "#2f3d5c"]]
+      },
+      "th": ["newspaper", "presswork", "sign", "crate"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "fire", "wheels"],
+      "nm": "Home and Colonial Offices, Whitehall, London",
+      "o": "GB",
+      "at": [51.502, -0.126],
+      "say": {
+        "p": [
+          "Home and Colonial Offices, Whitehall, London",
+          "A long, multi-bay, four-level classical frontage in pale Portland stone over brick; columned central entrance, tall sash windows, parapet hiding the roof, adjoining government wings left and right, paving at the curb.",
+          "B",
+          [26, 27]
+        ],
+        "w": [
+          "One British cabinet official issues the notice at a desk",
+          "Dark wool frock coat, matching waistcoat and trousers, white shirt, high collar, dark tie, black leather shoes; bareheaded with short hair, holding a folded sheet.",
+          "C",
+          [28, 29]
+        ],
+        "t": [
+          "London Gazette notification",
+          "A folded rectangular sheet of white paper, black letterpress, about forearm-length beside a person; one heading over compact lines, carried by hand rather than a bound volume.",
+          "B",
+          [30, 26]
+        ],
+        "x": [0, "18 June 1894 notice; Gazette published 19 June; Kampala protection treaty 27 August.", [30, 26]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#d3ae66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "point", "h": "box", "w": 0}, {"g": "walk", "h": "box", "w": 0, "r": "father"}],
+      "sex": "m",
+      "th": ["packets", "seedling"],
+      "sky": "day",
+      "snd": ["steps", "leaves", "birds", "paper"],
+      "nm": "Kampala Government Station (Fort Lugard), Kampala",
+      "at": [0.313, 32.572],
+      "say": {
+        "p": [
+          "Kampala Government Station (Fort Lugard), Kampala",
+          "A small hilltop fortified post, with one-storey mud-and-straw buildings, palm-pole roof frames and thatch, plain doorway and timber shutters; cleared red-earth ground and the slope rising behind.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "Two male carriers in separate introductions",
+          "The government scientific officer brings Nyasa seed from Nyasaland to Kampala; a French Catholic priest carries Bourbon seed from Morogoro via Tanzania to Nandere.",
+          "B",
+          [1, 31]
+        ],
+        "x": [
+          1,
+          "C.1900: Nyasa from Nyasaland to Kampala; Bourbon reached Uganda via Tanzania; 1912 marks Bugisu distribution. 1912 Bugisu distribution is later than Uganda’s first Arabica arrivals.",
+          [1, 31]
+        ]
+      }
+    },
+    "2": {
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "weigh", "r": "trader"}],
+      "th": ["sack", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["steps", "sack", "ship", "chairs"],
+      "at": [-0.393, 32.266],
+      "say": {"x": [1, "That line opened in 1915.", [32, 33]]}
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "grower"}, {"g": "plant"}, {"g": "serve", "h": "basket"}],
+      "th": ["seedling", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "water"],
+      "nm": "Bumudu Parish, Buwalasi (Budadiri)",
+      "at": [1.259, 34.354],
+      "say": {
+        "p": [
+          "Bumudu Parish, Buwalasi (Budadiri)",
+          "A small garden on Mount Elgon’s sloping foothills, young coffee among plantains; one round pole hut with mud-and-cow-dung walls, grass thatch, two low doorways, bare earth and a cleared planting patch.",
+          "C",
+          [34, 1]
+        ],
+        "w": [
+          "",
+          "A small group of free Bugisu growers receive Nyasa seedlings; men set them, a woman passes a basket. Bareheaded, uncovered hair and barefoot; men wear a brown goat-skin over one shoulder, women short green banana-leaf skirts.",
+          "B",
+          [34, 32]
+        ],
+        "x": [0, "Bumudu Parish, Buwalasi specifies the Bugisu site.", [1, 34]]
+      }
+    },
+    "4": {
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "officer"},
+        {"g": "serve", "r": "grower"},
+        {"g": "write", "h": "pen", "r": "officer"}
+      ],
+      "th": ["tray", "ledger"],
+      "sky": "day",
+      "snd": ["beans", "paper", "pen", "birds"],
+      "at": [0.057, 32.477],
+      "say": {"x": [1, "1929 Coffee Board; Entebbe was the administrative seat, not Kampala.", [35, 36]]}
+    },
+    "5": {
+      "out": "rail",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "arch",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "walk", "r": "clerk"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "shorts", "d": "#8a6a4a", "r": "crop"},
+      "th": ["sack"],
+      "l_l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "sky": "day",
+      "snd": ["sack", "pen", "wheels", "train"],
+      "nm": "Uganda Railway Station, Kampala",
+      "at": [0.313, 32.588],
+      "say": {
+        "p": [
+          "Uganda Railway Station, Kampala",
+          "A long, low brown-brick frontage, central broad arch with ticket windows, side doors and small windows beneath a shallow roof; a U-shaped driveway meets the tarmac road, with rails and goods sidings behind.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Porters hoist sacks while a clerk records the load. Porters wear khaki work uniforms, bare heads, close-cropped black hair, shorts and work shoes.",
+          "B",
+          [38]
+        ],
+        "x": [0, "1958; Kampala loading point, Mombasa onward port.", [35, 39]]
+      }
+    },
+    "6": {
+      "who": [{"g": "read", "h": "ledger", "r": "clerk"}, {"g": "lift", "h": "sack", "r": "grower"}],
+      "th": ["ledger", "sack"],
+      "sky": "day",
+      "snd": ["paper", "sack", "beans", "pen"],
+      "at": [0.316, 32.582]
+    },
+    "7": {
+      "who": [{"g": "serve", "h": "box", "w": 1}, {"g": "serve", "h": "plant", "w": 1, "r": "farmer"}],
+      "pw": {"g": "dress", "c": "#dccaa4", "n": "M", "s": "s", "h": "headwrap", "e": "#cbbfd0"},
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "long"},
+      "sex": "w",
+      "th": ["tins", "branch"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "hoe", "birds"],
+      "at": [0.258, 32.791],
+      "say": {
+        "w": [
+          "",
+          "One coffee pathologist examines wilted Robusta; Dr Georgina Hakiza recovered the fungus from infected stems and roots. The field worker in a cotton blouse, practical skirt, flat shoes and plain headscarf, hair tied back.",
+          "C",
+          [42]
+        ],
+        "t": [
+          "Coffee wilt (Fusarium xylarioides)",
+          "A person-height Robusta tree, yellow inward-folding limp leaves then brown and fallen, blackened dry branches, early-red cherries. Soil, wind, rain and dirty tools spread it; infected trees are uprooted and burned.",
+          "B",
+          [42, 43]
+        ],
+        "x": [0, "1993 at Kituza, Mukono; Bundibugyo was the first report outside Mukono.", [42, 44]]
+      }
+    },
+    "8": {
+      "fr": 1,
+      "who": [{"g": "lift", "h": "ledger", "r": "minister"}, {"g": "wave", "h": "pot", "r": "delegate"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44", "r": "crop"},
+      "th": ["book", "crate", "tins"],
+      "sky": "day",
+      "snd": ["paper", "voices", "birds"],
+      "wd": "THE NATIONAL COFFEE POLICY",
+      "at": [0.257, 32.792],
+      "say": {
+        "w": [
+          "Three principals",
+          "The State Minister speaks, the NaCORI director welcomes guests, and the UCDA managing director presents the policy; farmer and agency delegates listen.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "National Coffee Policy",
+          "A thin, portrait-format paper booklet, about A4 and forearm-length, white sheets with a dark-printed title and date, folded and stapled at the spine; one person can hold it open in both hands.",
+          "C",
+          [47]
+        ],
+        "x": [
+          1,
+          "Launched 6 December 2013, not merely approved in August. The 2021 National Coffee Act did not yet exist.",
+          [47, 45]
+        ]
+      }
+    },
+    "9": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "president"}, {"g": "serve", "h": "scroll", "w": 0, "r": "clerk"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#2f4568",
+        "r": "crop",
+        "x": [["jacket", "#2f4568"], ["tie", "#7a2f2a"]]
+      },
+      "sex": "m",
+      "th": ["scroll", "ink"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["pen", "paper", "steps", "birds"],
+      "wd": "Act 17 National Coffee Act 2021",
+      "at": [0.315, 32.591],
+      "say": {
+        "w": [
+          "",
+          "One man, the President, sits to sign the Act; He wears a dark-blue business suit, white shirt, tie and black shoes, short hair and bare head, with a pen in his right hand.",
+          "B",
+          [48, 49]
+        ],
+        "t": [
+          "National Coffee Act",
+          "A thin, portrait-format printed bill of white paper sheets, black type, folded or clipped at the edge, about A4 and forearm-length; the President’s pen touches the final assent page.",
+          "B",
+          [50, 51]
+        ],
+        "x": [0, "Assented 31 August 2021, gazetted 13 September.", [50, 48]]
+      }
+    }
+  },
+  "f": [
+    [1894, 1912, "flag-of-the-united-kingdom", "Union Jack", 0],
+    [1929, 1959, "flag-of-the-united-kingdom-1-2", "Flag of the United Kingdom", 0],
+    [1929, 1959, "flag-of-the-uganda-protectorate", "Flag of the Uganda Protectorate", 0],
+    [1962, 9999, "flag-of-uganda", "National flag of Uganda", 0],
+    [2000, 9999, "flag-of-uganda", "National Flag of Uganda", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

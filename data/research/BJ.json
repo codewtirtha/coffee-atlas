@@ -1,0 +1,689 @@
+{
+  "iso": "BJ",
+  "story": {
+    "headline": ["Benin’s coffee is scarce, but the morning cup still finds a place", [0, 1]],
+    "story": [
+      "An account of Cotonou breakfast habits describes coffee with milk, Milo, sugar and bread at home, rather than a single fixed coffee ritual. In Porto-Novo, the “Chez Diallo” cafeteria network—largely run by West African migrants—serves the quick urban food rhythm: mobile vendors cluster near markets, bus stations and schools, and cafeterias are busiest from 5:30 to 8:30; coffee may also be taken in a late-morning pause. Coffee’s local crop story began under French rule, when stations at Porto-Novo, Niaouli and Abomey tested export crops. Robusta was cultivated at a research station by 1930, although an earlier introduction around 1923 is also reported. Production later shrank from roughly 2,000 tonnes in the early 1970s to about 50 tonnes in FAO-derived data cited for recent years.",
+      [1, 2]
+    ],
+    "cafe": [
+      "Porto-Novo’s “Chez Diallo” cafeterias include mobile sellers and small, informal food stops, many run by West African nationals; mobile vendors work near markets, bus stations and schools. The busiest period is 5:30–8:30 a.m. for a fast breakfast, with coffee also appearing as a late-morning pause. In Cotonou, Djabi Café represents a newer sit-down specialty model: it is open daily from 7 a.m. to 9 p.m. and presents itself as a place to work, talk or have coffee.",
+      [2, 3]
+    ],
+    "beans": [
+      "Benin grows Robusta, locally known as Niaouli, mainly in the south; its reported harvest window is November through February.",
+      [0]
+    ],
+    "moment": [
+      "One noticeable everyday moment is the quick breakfast stop: Porto-Novo cafeteria crowds peak between 5:30 and 8:30 a.m. as people head to work, school or the markets. A Cotonou interview also recalls a home breakfast of coffee, milk, Milo, sugar and bread.",
+      [2, 1]
+    ],
+    "fact_1": [
+      "Robusta cultivation is dated to 1930 at a Benin research station, though another account places its introduction around 1923.",
+      [0]
+    ],
+    "fact_2": ["In 2024, Benin imported about $1.83 million worth of coffee but exported only $422 worth.", [4]],
+    "fact_3": [
+      "A Beninese producer programme reports distributing more than 3,000 coffee seedlings in 2026, with over 325 farmers registered across 22 communes.",
+      [5]
+    ]
+  },
+  "nation": {
+    "creature": ["Leopard (Panthera pardus)", [6, 7]],
+    "creature_look": [
+      "A muscular, long-bodied cat, about 57–70 cm at the shoulder; tawny to golden coat with black rosettes, solid spots on face and feet, and a ringed tail.",
+      [7, 8]
+    ],
+    "tree": [
+      "African oil palm (Elaeis guineensis): tall, straight ringed trunk; rounded crown of long, arching, dark-green fronds.",
+      [9, 10]
+    ],
+    "landmark": ["Amazon Monument, Esplanade des Amazones, Cotonou.", [11, 12]],
+    "landmark_look": [
+      "A nearly 30-metre bronze woman warrior stands with her weapon raised on a broad, landscaped esplanade beside Boulevard de la Marina, facing the Atlantic Ocean.",
+      [12, 13]
+    ],
+    "pattern": ["Fon appliqué: simple birds and plants in bright cut-cloth motifs on black cotton.", [14, 15]],
+    "emblem": [
+      "The flag has a green hoist with yellow above red: green signifies democratic renewal, yellow the country’s treasures and red ancestors’ courage; adopted in 1959 and restored in 1990. The arms, readopted in 1990, show a Somba castle, eight-point Star of Benin, fruiting palm, ship, spotted panthers, maize-filled cornucopias and the motto “Fraternity, Justice, Work,” evoking heritage, honor, agriculture and prosperity.",
+      [16, 17]
+    ],
+    "care": [
+      "Avoid identifiable Abomey royal emblems and rank- or family-coded Kanvô designs as decoration; they carry royal, family, social and ceremonial meanings.",
+      [18, 19]
+    ],
+    "un": ["creature"]
+  },
+  "look": {
+    "landscape_look": [
+      "At reported coffee farms in the south, picture small family plots among cocoa and other crops on mostly flat ground, with gently rolling plains and hills farther south.",
+      [20, 0]
+    ],
+    "cafe_look": [
+      "A Cotonou street cafeteria may be an open roadside setup: stools around a small raised table at a street corner, with cars, motorcycles and pedestrians passing on the adjoining main road.",
+      [21, 22]
+    ],
+    "craft_look": [
+      "A northern Dendi–Borgou cloth can show narrow woven strips in black-and-white checks, made by alternating black and white threads.",
+      [23]
+    ]
+  },
+  "pages": {
+    "p_1905_niaouli_experimental_stat_eed7": {
+      "moves": {
+        "how": [
+          "Attendant lowers hoe from shoulder to soil, slowly",
+          "agronomist bends over notebook then straightens",
+          "leaves stir lightly"
+        ],
+        "light": "First rains, morning, humid air and broken sun through trees",
+        "sound": "hoe scrapes earth, paper rustles, birds and insects call. [C]"
+      },
+      "exact": [
+        {
+          "never": "Coffee was a later station focus, not the 1905 founding scene",
+          "fix": "1905; Dahomey, now Benin; Niaouli near Allada",
+          "at": [6.753, 2.137]
+        },
+        [24, 25]
+      ],
+      "i": 0
+    },
+    "p_1926_three_coffee_types_triale_71ee": {
+      "moves": {
+        "how": [
+          "Attendant bends to set a stake then rises",
+          "agronomist parts a leaf pair and writes",
+          "branch tips sway slowly"
+        ],
+        "light": "Early rains, morning, humid shade with thin sun after showers",
+        "sound": "hoe taps soil, pencil scratches, birds and insects sound. [C]"
+      },
+      "exact": [
+        {
+          "never": "Distinguish the coffee cultivar ‘Niaouli’ from the niaouli tree, Melaleuca",
+          "fix": "1926; Dahomey, now Benin; Niaouli near Allada",
+          "at": [6.753, 2.137]
+        },
+        [24, 26]
+      ],
+      "i": 1
+    },
+    "p_1930_robusta_introduced_to_ben_7bef": {
+      "moves": {
+        "how": [
+          "Gardener raises parcel from waist to seedbed, slowly",
+          "agronomist points from parcel to first row",
+          "second gardener tips can from upright to seedlings"
+        ],
+        "light": "wet-season morning, bright overcast after rain",
+        "sound": "surf hiss, tug engine, sack rustle, hoe taps, water patter"
+      },
+      "exact": [
+        {
+          "never": "No deep-water port yet: use the wharf",
+          "fix": "1930 (OECD; other reports say c.1923)",
+          "at": [6.753, 2.137]
+        },
+        [27, 24]
+      ],
+      "i": 2
+    },
+    "p_1960_peak_priority_cash_crop_e_420c": {
+      "place": [
+        "Port of Cotonou, Cotonou: four long, single-storey cargo sheds line the quay, with pale concrete walls, corrugated roofs, wide sliding doors and high louvres; open storage and a rail siding lie landward across the flat concrete apron.",
+        "C",
+        [28]
+      ],
+      "moves": {
+        "how": [
+          "Dockworker lifts sack from quay to shoulder, then steps forward",
+          "clerk turns from ledger to cargo mark",
+          "rope sling rises steadily from quay into ship’s hold"
+        ],
+        "light": "dry-season morning, clear warm light",
+        "sound": "surf, footsteps, burlap scrape, shouted tallies, winch creak"
+      },
+      "exact": [
+        {
+          "never": "Do not draw 10,000 tonnes or 5,000 hectares as coffee totals",
+          "fix": "1969: 2,100-t quota; Dahomey share estimated at about 700 t",
+          "at": [6.344, 2.458]
+        },
+        [29, 30]
+      ],
+      "i": 4
+    },
+    "p_1994_price_recovery_01f1": {
+      "place": [
+        "Port Autonome de Cotonou, Cotonou: Frame the long 1,300-m commercial quay; behind its paved apron, a low single-storey cargo shed with pale block walls, a shallow corrugated-metal roof, broad sliding doors and high vents; sea beyond, shed fronts along either side.",
+        "C",
+        [31]
+      ],
+      "things": [
+        "Coffee export container: twenty-foot corrugated-steel box, ribbed rectangular side, corner posts, double doors; sewn jute coffee sack, waist-high beside a person; crane boom, cable and hook lift the box onto a ship; lorry waits on quay. Regional coffee was normally containerized.",
+        "B",
+        [31, 32]
+      ],
+      "moves": {
+        "how": [
+          "Porter bends to lift sack onto trolley",
+          "clerk turns from ledger to signal crane",
+          "container rises slowly from quay to ship"
+        ],
+        "light": "dry-season early morning, warm hazy light, coastal breeze",
+        "sound": "footfalls, sack scrape, cable rattle, engine, ship horn"
+      },
+      "exact": [
+        {
+          "never": "No COMAN/SMTC container-handling operators yet; port handling opened to competition in 1998",
+          "fix": "IMF crop-year table: 1994/95, 115; 1995/96, 300 CFA francs/kg",
+          "at": [6.35, 2.43]
+        },
+        [33, 34]
+      ],
+      "i": 6
+    },
+    "p_1994_revival_after_cfa_devalua_2170": {
+      "place": [
+        "Port Autonome de Cotonou, Cotonou: Frame the long 1,300-m commercial quay; behind its paved apron, a low single-storey cargo shed with pale block walls, a shallow corrugated-metal roof, broad sliding doors and high vents; sea beyond, shed fronts along either side.",
+        "C",
+        [31]
+      ],
+      "things": [
+        "Coffee export container: twenty-foot corrugated-steel box, ribbed rectangular side, corner posts, double doors; sewn jute coffee sack, waist-high beside a person; crane boom, cable and hook lift the box onto a ship; lorry waits on quay. Regional coffee was normally containerized.",
+        "B",
+        [31, 32]
+      ],
+      "moves": {
+        "how": [
+          "Porter swings a sack from shoulder to trolley",
+          "clerk lifts ledger and signals",
+          "crane draws the container steadily toward the ship"
+        ],
+        "light": "dry-season morning, bright hazy light, light sea breeze",
+        "sound": "sack thump, footsteps, metal clank, diesel motor, gulls, horn"
+      },
+      "exact": [
+        {
+          "never": "The 78.5 ha of new plantings belong to 1997–99, not this quay scene",
+          "fix": "IMF crop-year table: 1994/95, 115; 1995/96, 300 CFA francs/kg",
+          "at": [6.35, 2.43]
+        },
+        [33, 34]
+      ],
+      "i": 7
+    },
+    "p_1997_replanting_a9a2": {
+      "place": [
+        "Bassila coffee plot, Bassila: Representative southern coffee ground on gently rolling soil, young trees aligned in open rows with scattered shade; red earth between rows, no processing shed in the frame.",
+        "B",
+        [33]
+      ],
+      "people": [
+        "Two illustrative smallholders: a man opens a planting hole; a woman lowers a seedling and firms soil. Plain cotton shirt and trousers, sandals; cotton blouse, printed pagne, headscarf, sandals; hoe and seedlings in hand.",
+        "C",
+        [33, 35]
+      ],
+      "moves": {
+        "how": [
+          "Grower lowers seedling from basket into hole",
+          "second worker draws soil around the stem",
+          "hoe cuts weeds along the row"
+        ],
+        "light": "early main rains, overcast morning after showers, diffuse light",
+        "sound": "hoe thuds, soil crumbles, leaves rustle, birds call. [B]"
+      },
+      "exact": [
+        {
+          "never": "No ripe cherries among newly planted seedlings",
+          "fix": "78.50 ha installed across 1997–1999, not in 1997 alone",
+          "at": [9.017, 1.667]
+        },
+        [33, 36]
+      ],
+      "i": 8
+    },
+    "p_2001_ico_membership_step_d27c": {
+      "place": [
+        "Palais de la Marina, Cotonou: Broad pale neoclassical façade, east-facing main entrance and evenly set windows; enclosed presidential grounds with a paved forecourt, French diplomatic representation and the Palace of Justice nearby; low roofline.",
+        "B",
+        [33, 37]
+      ],
+      "people": [
+        "Three officials are involved: the president signs the decree; the agriculture and foreign-affairs ministers are tasked with presenting it to the Assembly. Formal dark jackets, light shirts, ties, trousers and polished shoes; one holds the decree, another a pen.",
+        "C",
+        [33]
+      ],
+      "things": [
+        "Ratification decree: a thin, upright paper sheet with black French type, a short heading and handwritten signatures below; held in one hand beside a pen, about forearm-length.",
+        "A",
+        [33]
+      ],
+      "moves": {
+        "how": [
+          "President’s hand lowers pen onto the decree in one slow stroke",
+          "agriculture minister slides the file toward the foreign-affairs minister",
+          "page turns once"
+        ],
+        "light": "September daytime, humid light rain outside, bright window light",
+        "sound": "pen scratches, paper rustles, rain taps, distant traffic hums. [B]"
+      },
+      "exact": [
+        {
+          "words": "Accord International de 2001 sur le Café",
+          "never": "ICA 2001 accession was not completed in 2001",
+          "fix": "Benin’s ICA 1994 membership dates to 19 August 1999; ICA 2001 accession took effect 21 March 2003",
+          "at": [6.352, 2.409]
+        },
+        [33, 38]
+      ],
+      "i": 9
+    }
+  },
+  "ages": {
+    "1850": {
+      "street": [
+        "Apatam: low, single-storey market stall, open to the street, with plant-built sides and a broad straw-thatched roof over the selling front; tan bamboo and brown thatch.",
+        "B",
+        [39]
+      ],
+      "house": [
+        "Case: small, single-storey rectangular family dwelling, built mainly from bamboo and other plant material, with a straw-thatched roof, one plain doorway and small unglazed openings; natural tan and brown.",
+        "B",
+        [39, 40]
+      ],
+      "woman": [
+        "Pagne: cotton wrapper wound from waist to ankles, with a second cloth over the upper body; printed or indigo-dyed cotton, headcloth knotted over the hair; simple working dress, little ornament.",
+        "B",
+        [41, 42]
+      ],
+      "man": [
+        "Draped cloth: plain cotton wrapper at the waist, sometimes a second cloth over the shoulder; simple unsewn everyday clothing in white, bleached or indigo-dyed cloth.",
+        "B",
+        [41, 43]
+      ],
+      "land": ["Porteur: a person carries goods balanced on the head", "B", [43, 44]],
+      "boat": ["Pirogue: narrow wooden canoe carrying lagoon cargo", "B", [43, 44]]
+    },
+    "1920": {
+      "street": [
+        "Échoppe de marché: single low, ground-level stall, open front, bamboo-and-wood frame, straw-thatched projecting awning, no door or glazed windows; natural brown wood and pale straw.",
+        "B",
+        [39]
+      ],
+      "house": [
+        "Case traditionnelle: low, single-storey rectangle of bamboo and other plant materials, thatched roof, a simple doorway and small unglazed openings; natural brown walls and pale straw roof.",
+        "B",
+        [39]
+      ],
+      "woman": [
+        "Pagne: a cloth wrapper tied to the ankles, a loose blouse and second wrap across the shoulders; head-tie over gathered hair, bare feet, little jewellery.",
+        "B",
+        [41, 45]
+      ],
+      "man": [
+        "Pagne: a single cloth wrapped at the waist, with a light plain shirt; short hair, clean-shaven face, bare feet, no jewellery.",
+        "C",
+        [41]
+      ],
+      "land": [
+        "Cotonou freight train: metre-gauge steam locomotive with iron wheels and freight wagons, black boiler and wood-brown cars",
+        "B",
+        [39, 46]
+      ],
+      "boat": ["Chaland: low cargo lighter", "B", [39, 46]]
+    },
+    "1960": {
+      "street": [
+        "Cafétéria: an open-air roadside setup, a small table with two benches; makeshift stalls were wooden.",
+        "B",
+        [22, 21]
+      ],
+      "woman": [
+        "Bomba: loose short-sleeved blouse and rectangular pagne tied at the waist, in wax-print cloth, with a headscarf.",
+        "B",
+        [47, 48]
+      ],
+      "man": ["Bomba: relatively long tunic over trousers, generally in wax-print cloth, with a Gôbi hat.", "B", [48]],
+      "land": ["Freight truck: a road truck carrying merchandise", "B", [49, 50]]
+    },
+    "2000": {
+      "house": [
+        "Maison populaire: modest one-storey cement-block house, plastered and pale-painted walls, timber or metal door and windows, corrugated-metal roof, compact horizontal plan",
+        "A",
+        [51, 52]
+      ],
+      "woman": [
+        "Bomba: colorful wax-cotton pagne wrapped to the ankles, loose short-sleeved blouse, matching Gélé headscarf over tucked hair, flat washable sandals; simple workday jewelry",
+        "B",
+        [47, 48]
+      ],
+      "man": [
+        "Tenue de ville: plain short-sleeved cotton shirt over straight dark trousers, bare head, close-cropped hair, clean-shaven face, and simple washable sandals",
+        "B",
+        [53, 54]
+      ],
+      "land": [
+        "Véhicule utilitaire bâché: four-wheeled light truck with a covered load bed, carrying farm sacks",
+        "B",
+        [55, 51]
+      ],
+      "boat": ["Pirogue: narrow wooden dugout for local waters", "B", [55, 51]]
+    }
+  },
+  "drinks": {
+    "recipe:bj-4a968d05": {"o": {"v": "bol", "L": [["#b58252", 56, "Coffee with milk"]]}},
+    "new-1": {"o": {"v": "cup", "L": [["#2a1209", 56, "Coffee"]], "s": 0.8}}
+  },
+  "tools": {
+    "Mortar and pestle / grinder": [
+      "A sturdy wooden set: a bowl-shaped mortar and separate rounded pestle, made in Benin from hard woods selected to withstand pounding.",
+      [56, 57]
+    ]
+  },
+  "customs": {
+    "Bon appétit": [
+      "A newcomer entering a small eatery calls a lilting greeting to diners already eating from plates; the custom is the spoken greeting, not a serving gesture.",
+      [58]
+    ],
+    "E vívi tawùn": [
+      "After eating, a diner thanks the cook; the cook beams, and in a small maquis may pass over a complimentary cake.",
+      [59, 60]
+    ],
+    "Speak Fon at a maquis": [
+      "A customer speaks Fon to the server while ordering in a maquis; they engage warmly, and the customer may get a discount.",
+      [60]
+    ]
+  },
+  "fests": {
+    "Festival International du Thé et du Café": [
+      "On the open Place de l’Amazone, stands cluster near the giant statue. Visitors taste tea and coffee, watch baristas brew and roast, and join practical workshops; it is open from 9 a.m. to 8 p.m.",
+      [61, 62]
+    ]
+  },
+  "home": [
+    "A small counter or low shelf holds a kettle or coffee maker, thermos, cups, spoons, a sugar jar and closed containers; coffee is part of breakfast taken at the table with milk, Milo and bread.",
+    [63, 20]
+  ],
+  "land": {
+    "place": ["Southern Benin coffee belt", [0, 33]],
+    "land_look": [
+      "Low, gently rolling southern plateau. Coffee is grown in a wider crop mix that includes maize, cassava, cowpea, groundnut, mango, citrus, banana and oil palm; small farms may intercrop coffee with cocoa.",
+      [0, 64]
+    ],
+    "soil_look": ["Red, thick-layered, locally hardpan", [65, 64]],
+    "harvest_look": ["Harvest runs from November to February; Benin is described as using dry processing.", [0, 66]],
+    "climate": [
+      "At Abomey, an inland southern-belt reference, the mean annual temperature is about 26.6 °C and annual rainfall about 1,068 mm. The south has long rains from mid-March to mid-July and shorter rains from mid-September to mid-November, separated by dry spells.",
+      [67, 68]
+    ]
+  },
+  "regions": {
+    "region:abomey-zagnanado-zone-benin": {
+      "look": [
+        "Low 20–200 m plateau cut by the Zou valley; oil palms, grasses, maize, cassava and forest remnants mark cultivated land. Unlike Atakora, the skyline is not mountainous.",
+        [64, 69]
+      ],
+      "pl": ["oilpalm", "maize", "cassava", "forest"],
+      "t": [26.3, 28.0, 27.9, 27.5, 26.8, 25.6, 24.9, 24.7, 25.2, 25.6, 26.3, 26.2],
+      "mm": [15, 28, 73, 102, 141, 174, 175, 124, 194, 142, 32, 14],
+      "ground": 98
+    },
+    "region:atakora-natitingou-benin": {
+      "look": [
+        "Steep quartzite ridges, dissected valleys and plateaus rise above wooded savanna; shea, néré, baobab, maize, sorghum and yam occupy fields and settlements.",
+        [70, 71]
+      ],
+      "pl": ["maize", "taro"],
+      "t": [21.7, 25.1, 27.9, 27.7, 26.2, 24.6, 23.4, 23.0, 23.4, 23.9, 23.3, 21.5],
+      "mm": [1, 4, 15, 78, 133, 193, 263, 304, 235, 100, 8, 0],
+      "ground": 344
+    },
+    "region:bassila-southern-donga-benin": {
+      "look": [
+        "Rolling ridges and stream valleys cut a woodland–savanna mosaic of gallery forest, dry-forest patches, wooded and grassy savanna, farms and fallows; shea and néré punctuate it.",
+        [72, 73]
+      ],
+      "pl": ["forest"],
+      "t": [24.8, 27.5, 28.8, 28.0, 26.9, 25.7, 24.8, 24.5, 24.7, 25.2, 25.5, 24.5],
+      "mm": [8, 11, 41, 99, 131, 162, 219, 222, 232, 132, 12, 3],
+      "ground": 335
+    },
+    "region:couffo-and-atlantique-southern-smallholdings-benin": {
+      "look": [
+        "Terre-de-barre plateau farms carry oil palms, grasses, maize, cassava and cowpea; Couffo adds Tchi's low depression and Aplahoué's northern savanna, unlike Zou's valley-divided plateau.",
+        [74, 75]
+      ],
+      "pl": ["oilpalm", "maize", "cassava"],
+      "t": [26.3, 28.0, 27.9, 27.5, 26.8, 25.6, 24.9, 24.7, 25.2, 25.6, 26.3, 26.2],
+      "mm": [15, 28, 73, 102, 141, 174, 175, 124, 194, 142, 32, 14],
+      "ground": 98
+    },
+    "region:niaouli-research-area-benin": {
+      "look": [
+        "Flat research-station terrain contrasts dense, degraded semi-deciduous plateau forest with Ava-stream lowland forest; experimental plots and surrounding savanna frame the remnant.",
+        [76, 77]
+      ],
+      "pl": ["forest"],
+      "t": [26.9, 28.1, 28.1, 27.8, 27.2, 26.0, 25.0, 24.7, 25.4, 26.1, 26.9, 27.0],
+      "mm": [16, 32, 83, 112, 159, 185, 143, 84, 161, 143, 39, 16],
+      "ground": 35
+    },
+    "region:plateau-mono-zou-coffee-belt-zone-vi-benin": {
+      "look": [
+        "200–400 m terminal plateaus meet rocky Dassa-Zoumè hills and river valleys; maize, cassava, groundnut, cowpea, fruit trees and oil palm grow in degraded but workable soils.",
+        [78, 64]
+      ],
+      "pl": ["maize", "cassava", "beans", "mango", "oilpalm"],
+      "t": [25.2, 26.4, 26.4, 26.1, 25.5, 24.3, 23.3, 23.0, 23.7, 24.3, 25.2, 25.3],
+      "mm": [16, 32, 83, 112, 159, 185, 143, 84, 161, 143, 39, 16],
+      "ground": 35
+    }
+  },
+  "farm": {"rid": "region:plateau-mono-zou-coffee-belt-zone-vi-benin", "earth": "#8f3a24"},
+  "beans": {
+    "Liberica": {
+      "notes": ["Jackfruit", "Mango", "Passion fruit", "Tropical fruit"],
+      "acid": "Medium",
+      "body": "Medium",
+      "sweet": "Sweet",
+      "general": 1,
+      "g": "A",
+      "lv": [0, 0, 1, null],
+      "s": [79, 80]
+    },
+    "Excelsa": {
+      "notes": ["Currant", "Prune", "Plum", "Chocolate", "Spice"],
+      "acid": "Medium",
+      "body": "Medium",
+      "sweet": "Sweet",
+      "general": 1,
+      "g": "A",
+      "lv": [0, 0, 1, null],
+      "s": [79, 81]
+    },
+    "Bourbon": {
+      "notes": ["Citrus", "Berry", "Floral"],
+      "acid": "Bright",
+      "body": "Round",
+      "sweet": "Sweet",
+      "after": "Winey, sweet",
+      "general": 1,
+      "g": "A",
+      "lv": [1, 1, 1, 1],
+      "s": [82, 83]
+    },
+    "Catimor": {
+      "notes": ["Sour", "Salty", "Astringent"],
+      "acid": "Sour",
+      "body": "Slightly astringent mouthfeel",
+      "after": "Salty",
+      "score": "82.33 (2020, Santa Cruz et al.; high-altitude Peru study, not a Benin lot)",
+      "general": 1,
+      "g": "A",
+      "lv": [1, null, null, null],
+      "pts": ["82.33", "2020, Santa Cruz et al.; high-altitude Peru study, not a Benin lot"],
+      "s": [83, 84]
+    },
+    "Typica": {
+      "notes": ["Lemon", "Floral", "Sweet"],
+      "acid": "Clean, citric; stronger at higher elevations",
+      "sweet": "Sweet",
+      "after": "Sweet, lingering",
+      "score": "95.24 (2020, Santa Cruz et al.; high-altitude Peru study, not a Benin lot)",
+      "general": 1,
+      "g": "A",
+      "lv": [1, null, 1, 1],
+      "pts": ["95.24", "2020, Santa Cruz et al.; high-altitude Peru study, not a Benin lot"],
+      "s": [83, 84]
+    },
+    "Coffea stenophylla (Rio Nuñez)": {"notes": ["Fruity", "Floral", "Herb-like", "Vegetal"], "general": 1, "g": "A", "s": [85]}
+  },
+  "new": {
+    "recipes": [
+      {
+        "n": "Café Touba",
+        "ing": "100 g green Robusta coffee beans, 10 g djar (grains of Selim), 10 g cloves, 800 ml water, sugar to taste",
+        "how": "Pan-roast the beans with djar and cloves until evenly dark; cool and grind. Boil the water, pour it through 4 tbsp of the ground mixture in a filter, repeat 2–3 times, and sweeten generously.",
+        "s": [86, 87],
+        "id": "new-1"
+      }
+    ],
+    "customs": [
+      {
+        "n": "Coffee as a welcome",
+        "d": "A host may offer coffee among drinks for a visitor; offering food or drink is a way to make the guest feel included and welcome.",
+        "s": [88]
+      },
+      {
+        "n": "Accept a little",
+        "d": "When coffee or another drink is offered, accepting a little can honor the welcome and strengthen the relationship; a tactful refusal is also possible.",
+        "s": [88]
+      }
+    ],
+    "words": [
+      {
+        "n": "Un ba kafɛ́",
+        "d": "I want coffee",
+        "use": "Use in Fon at a maquis or café to ask for coffee.",
+        "s": [60, 89]
+      },
+      {
+        "n": "Café au lait",
+        "d": "Coffee with milk",
+        "use": "Ask for the milky coffee served at roadside stalls for breakfast.",
+        "s": [90]
+      },
+      {
+        "n": "Kɛnklɛ́n",
+        "d": "Please",
+        "use": "Say it before a request when ordering from a café or street vendor.",
+        "s": [91]
+      }
+    ]
+  },
+  "acts": {
+    "Bon appétit": ["greet", {"w": "Bon appétit"}],
+    "E vívi tawùn": ["praise", {"w": "E vívi tawùn"}],
+    "Speak Fon at a maquis": ["order"],
+    "Coffee as a welcome": ["accept"],
+    "Accept a little": ["sip"]
+  },
+  "fk": {"Festival International du Thé et du Café": ["fair"]},
+  "say": {"order": "Un ba kafɛ́", "hi": "Bonjour", "thanks": "Merci", "bill": "L’addition, s’il vous plaît"},
+  "src": [
+    "https://www.omwani.com/post/benin-coffee-a-crop-in-decline",
+    "https://www.sfer.asso.fr/source/jrss2022/articles/A32_69-GBODJA-Alimentation%20et%20logiques%20de%20s%C3%A9curisation%20alimentaires.pdf",
+    "https://edition-efua.acaref.net/wp-content/uploads/sites/6/2025/09/8-Richard-Codjo-AKODANDE-HONMA.pdf",
+    "https://www.djabicafe.com/",
+    "https://oec.world/en/profile/bilateral-product/coffee/reporter/ben",
+    "https://pcpcc-cnb.com/",
+    "https://gk4.com/benin",
+    "https://theanimalmap.com/en/countries/benin",
+    "https://animaldiversity.org/accounts/Panthera_pardus",
+    "https://www.gouv.bj/pages/la-geographie",
+    "https://www.britannica.com/place/Benin/Plant-and-animal-life",
+    "https://benin.bj/en/news/tourism-in-cotonou-what-to-see-and-do-in-benins-economic-capital",
+    "https://benintourisme.bj/en/destinations/the-amazon-esplanade",
+    "https://amazone.bj/en/discover/discover-the-monument-to-the-amazon",
+    "https://www.slideshare.net/slideshow/presentation-on-the-indigenous-and-contemporary-textile-design-of-benin/275334569",
+    "https://eprints.soton.ac.uk/429749/1/Final_PhD_Thesis_25751093.pdf",
+    "http://www.gouv.bj/pages/le-drapeau",
+    "http://www.gouv.bj/pages/les-armoiries",
+    "https://oukoikan.com/2025/08/04/kanvo-letoffe-traditionnelle-beninoise-entre-heritage-et-modernite",
+    "https://vodunbenin.org/en/abomey-applique-hangings",
+    "https://www.javawithoutborders.com/benin-coffee",
+    "https://dialoguemigration.com/en/discovery/the-trademark-of-the-guinean-community-in-cotonou",
+    "https://lanouvelletribune.info/2017/09/initiatives-entrepreneuriales-beninois-reussit",
+    "https://www.emkp.org/seeds-to-rags-textile-production-dendi-borgou-benin",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/14ee35a3-db69-4b14-bb8b-7f5c98053023/content",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3349165",
+    "https://www.pxlroasters.com/en/pays-togo.html",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/d2e51088-ae67-4fcb-9c19-18bc032c5a96/content",
+    "https://documents1.worldbank.org/curated/en/149981468914755015/pdf/multi-page.pdf",
+    "https://documents1.worldbank.org/curated/en/356401468207844334/pdf/multi0page.pdf",
+    "https://documents1.worldbank.org/curated/en/679641468199448631/pdf/multi0page.pdf",
+    "https://documents1.worldbank.org/curated/en/101361680676614496/txt/Benin-Transport-Sector-Strategy.txt",
+    "http://www.ssatp.org/sites/default/files/publications/SSATP-WorkingPapers/SSATPWP09.pdf",
+    "https://sgg.gouv.bj/doc/decret-2001-351/download",
+    "https://www.imf.org/external/pubs/ft/scr/1998/cr9888.pdf",
+    "https://revues.imist.ma/index.php/EGSM/article/download/21678/11661/56356",
+    "https://www.geonames.org/10344470/bassila.html",
+    "https://www.gouv.bj/article/1066",
+    "https://assemblee-nationale.bj/wp-content/uploads/2017/09/REPERTOIRE-DES-LOIS-PROMULGUEES.pdf",
+    "https://6399b753-b327-4413-b119-3101c317592c.filesusr.com/ugd/c712ca_f849d9420a324589b8854dd3b01d4a9b.pdf?dn=Cahier%2BFZ%2BCotonou%2B(s).pdf",
+    "https://journals.openedition.org/ethnoecologie/2296",
+    "https://knowledge.uchicago.edu/record/1390",
+    "https://collections.library.yale.edu/catalog/11444466",
+    "https://ndl.ethernet.edu.et/server/api/core/bitstreams/60ca94de-755c-4977-8088-dc07dfa8570e/content",
+    "https://imagesdefense.gouv.fr/fr/nos-collections/chronologie/avant-la-premiere-guerre-mondiale/empire-colonial-francais/afrique-occidentale-francaise/dahomey-benin.html",
+    "http://182.160.97.198:8080/xmlui/bitstream/handle/123456789/1155/P.pdf?isAllowed=y&sequence=3",
+    "https://en.wikipedia.org/wiki/Rail_transport_in_Benin",
+    "https://www.rfi.fr/fr/podcasts/un-habit-une-histoire/20220813-b%C3%A9nin-l-ind%C3%A9modable-bomba",
+    "https://oukoikan.com/2024/08/14/les-coutumes-vestimentaires-dans-la-culture-beninoise",
+    "https://www.elibrary.imf.org/view/journals/002/1996/102/article-A001-en.xml",
+    "https://documents1.worldbank.org/curated/en/848841468768575039/pdf/multi-page.pdf",
+    "https://www.ceh-uemoa.org/wp-content/uploads/2025/01/1-1_Rapport-pays-Benin_vf_06-05-2024.pdf",
+    "https://www.memoireonline.com/10/07/631/m_croissance-demographique-demande-logements-milieu-urbain-cotonou11.html",
+    "https://omirenstyles.com/benin-fashion-guide",
+    "https://danddclothing.com/blogs/african-fashion-blog/trendy-traditional-fashion-style-in-benin-republic",
+    "https://apidsa.agriculture.gouv.bj/public/storage/uploads/m2jmfjDAyBYAXQl3U0jqIqozQPIujaRbRAPdSmXz.pdf",
+    "https://www.scirp.org/JOURNAL/paperinformation?paperid=121776",
+    "https://www.britannica.com/technology/mortar-and-pestle",
+    "https://threesisters.org/blog/2018/5/29/top-10-phrases-i-didnt-understand-in-on-my-first-trip-to-benin",
+    "https://parlons-fongbe.com/dialogue-restaurant-fon-repas-beninois",
+    "https://parlons-fongbe.com/commander-restaurant-fon",
+    "https://hirondelleinfo.bj/festival-international-du-the-cafe-et-cacao-2025",
+    "https://www.afrique-sur7.fr/487474-benin-esplanade-statue-amazone",
+    "https://beninwebtv.bj/home-cafe-2026-le-coin-cafe-devient-le-petit-luxe-de-la-maison",
+    "https://ees.kuleuven.be/eng/klimos/toolkit/documents/649_Benin.pdf",
+    "http://jaicaf.or.jp/publications/Production.pdf",
+    "https://www.fao.org/4/x6939e/x6939e03.htm",
+    "https://climatememory.com/en/climate/benin/abomey",
+    "https://bj.chm-cbd.net/sites/bj/files/2022-08/Benin%20%20Strat%C3%A9gie%20Plan%20Actions%20zone%20humides%20final.pdf",
+    "https://doi.org/10.3390/environments5010015",
+    "https://ireda.ceped.org/inventaire/ressources/MONOGRAPHIE_NATITINGOU.pdf",
+    "https://culture-benin.com/departements-benin/atacora",
+    "https://ecastats.uneca.org/ecastats.api/api/documents/408/download",
+    "https://documents1.worldbank.org/curated/en/099100523151535467/pdf/P1681320aca1240a0907a03b527706dff7.pdf",
+    "https://rgph5.instad.bj/wp-content/uploads/2023/03/Cahier-des-villages-et-quartiers-de-ville-du-Couffo.pdf",
+    "https://rgph5.instad.bj/wp-content/uploads/2023/03/COUFFO.pdf",
+    "https://medwinpublishers.com/JENR/structural-characteristics-of-niaouli-forests%2C-biodiversity%2C-and-ethnobotanical-importance-of-the-valuable-species.pdf",
+    "https://www.moriatlas.com/en/park/foret-relique-de-niaouli",
+    "https://www.fao.org/4/i1500e/Benin.pdf",
+    "https://sca.coffee/sca-news/25/issue-25-insight-liberica-excelsa-y8bx2",
+    "https://kokucoffee.com/liberica-and-excelsa-coffee",
+    "https://www.sicc.coffee/species/excelsa",
+    "https://coffeefanatics.jp/en/typica-and-bourbon",
+    "https://coffeecourses.com/wp-content/uploads/2015/03/Variety_reprint_May06-2.pdf",
+    "https://im-co.com/benin",
+    "https://scijournals.onlinelibrary.wiley.com/doi/10.1002/jsfa.12347",
+    "https://www.createaction.org/blog/cafe-touba",
+    "https://visitbeninrepublic.com/restaurant-guide",
+    "https://www.recettesafricaines.com/en/blog/81",
+    "https://fongbebenin.com/traduction/fongbe-francais/traductions-fongbe-francais-vocabulaires-k.html",
+    "https://thingstodoinbenin.com/food-culture",
+    "https://www.targumi.com/kit-de-survie/fon"
+  ]
+}

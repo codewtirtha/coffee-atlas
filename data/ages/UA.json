@@ -1,0 +1,465 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "kameez",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ebe0c5",
+        "r": "braid",
+        "f": "sandal",
+        "x": [["apron", "#b7c6b0"]]
+      },
+      "m": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#d9c8a2", "h": "fur", "e": "#dccbaa", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "n": 4},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Sorochka",
+          "Long white homespun linen shirt; two narrow wool zapaskas, one black and one blue, tied at the waist; plain linen headcloth over braided hair; leather postoly.",
+          "B",
+          [57, 58]
+        ],
+        "m": [
+          "Sorochka",
+          "White linen shirt with a straight chest slit, tucked into broad homespun trousers; dark wool svyta gathered at the waist, belted; sheepskin cap, hair beneath it, leather postoly.",
+          "B",
+          [59, 60]
+        ],
+        "h": [
+          "Khata",
+          "A small timber hut joined to an entry hall and pantry, with a shingle-covered roof, simple door and small openings; brown wood with pale clay finish.",
+          "C",
+          [56]
+        ],
+        "s": [
+          "Korčma",
+          "A low, one-storey timber-fronted tavern with a steep shingled gable roof, plank door and small shuttered windows; a simple iron wall lamp, brown wood and pale plaster.",
+          "C",
+          [54, 55]
+        ],
+        "l": [
+          "Mazha",
+          "Heavy wooden four-wheeled wagon, drawn by a pair of long-horned tan Bessarabian oxen, cargo lashed aboard.",
+          "B",
+          [61, 54]
+        ],
+        "b": ["Dnipro", "Wooden river craft for cargo.", "B", [61, 54]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "kameez",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#2f2b30",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#bccbca",
+        "r": "bun",
+        "x": [["sash", "#8a6a4a"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "fur",
+        "e": "#dccbaa",
+        "r": "long",
+        "b": 1,
+        "x": [["sash", "#7c5a44"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "row",
+        "w": "tin",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8", "n": 4},
+      "b": {"k": "raft"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Sorochka",
+          "Long white homespun linen shirt, plain dark-blue and black wool zapasky, woven waist sash, simple kerchief over coiled hair, leather shoes; little or no jewellery.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "Sorochka",
+          "White linen tunic shirt tucked into broad homespun porty, tied with a woven belt; woollen svyta, felt or sheepskin cap, long hair and moustache, shaved chin, leather shoes.",
+          "B",
+          [66, 59]
+        ],
+        "h": [
+          "Khata",
+          "A small, one-room rectangular timber-and-clay home, whitewashed walls, a low thatched gable roof, one door and tiny windows.",
+          "B",
+          [62, 63]
+        ],
+        "s": [
+          "Kamienytsia",
+          "A red-toned stone townhouse on Rynok Square, its ground-floor parter used as a café by 1802; a street door, upper rectangular windows, a pitched roof and an iron wall lamp.",
+          "C",
+          [44, 46]
+        ],
+        "l": [
+          "Maza",
+          "Unpainted wooden freight wagon on four wheels, drawn by a pair of oxen and loaded with salt or grain.",
+          "B",
+          [67, 68]
+        ],
+        "b": ["", "Dniester raft or cargo galley.", "B", [67, 68]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#dbb79c", "l": "trouser", "d": "#50719a"},
+      "m": {
+        "g": "tee",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#5f6672"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Zhinochyi povsiakdennyi odiah",
+          "A cotton or corduroy jacket over a plain top, dark indigo jeans widening below the knee, thick-soled loafers with socks; bare head, simply tied hair, small jewellery.",
+          "B",
+          [74]
+        ],
+        "m": [
+          "Cholovicha povsiakdenna odiaha",
+          "A dark T-shirt beneath a hooded sweatshirt, straight dark-denim jeans, sneakers and a practical jacket; bare head, short hair, clean-shaven or light stubble.",
+          "B",
+          [74, 75]
+        ],
+        "h": [
+          "Khrushchovka",
+          "Modest five-storey block, red-brick walls, flat roof, rows of small rectangular windows and balconies; compact one- to three-room apartments, a plain urban family home.",
+          "B",
+          [72, 73]
+        ],
+        "s": [
+          "Kav’iarnia",
+          "A street-level shop in an old brick building, with a broad transparent glass frontage and sliding panels that open fully to the pavement instead of a conventional door; brick beside clear glass.",
+          "A",
+          [71]
+        ],
+        "l": [
+          "Curtainsider lorry",
+          "Tractor cab hauling a long, high curtain-sided semitrailer on multiple dark wheels, in white and grey.",
+          "B",
+          [76, 77]
+        ],
+        "b": ["Danube barge convoy", "A tug pushing several long, low freight barges.", "B", [76, 77]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s",
+        "sh": 1,
+        "x": ["dom"]
+      },
+      "who": [{"g": "pour", "h": "cezve", "w": 0, "r": "keeper"}, {"g": "serve", "h": "cup", "w": 0, "r": "guest"}],
+      "pm": {
+        "g": "gown",
+        "c": "#2f4568",
+        "n": "L",
+        "l": "baggy",
+        "d": "#8a5a38",
+        "s": "n",
+        "h": "turban",
+        "e": "#8a5a38",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "th": ["cezve", "fire", "tray", "pipe"],
+      "sky": "dusk",
+      "snd": ["fire", "steam", "cups", "type"],
+      "nm": "Polish Market coffeehouse, Kamianets-Podilskyi",
+      "at": [48.675, 26.572],
+      "say": {
+        "p": [
+          "Polish Market coffeehouse, Kamianets-Podilskyi",
+          "Long, low single-storey building, about 15×5 m, earthen-brown walls on a shallow stone footing, timber frame, plain pitched roof, small windows, timber door.",
+          "C",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Male patrons, including Janissaries, sit cross-legged and smoke clay pipes; the keeper brews and pours.",
+          "C",
+          [37, 39]
+        ],
+        "t": [
+          "Cezve",
+          "Small copper pot, bulging base, narrow rim, side spout and long handle, blackened at the hearth; ring-foot, handleless glazed cups, half Chinese porcelain, palm-sized; plain round tray; small clay pipes with long stems, hand-held.",
+          "B",
+          [37, 40]
+        ],
+        "x": [1, "Ten cafés are in the ca. 1681 register; 1672 marks Ottoman rule, not a securely dated opening.", [37, 41]]
+      }
+    },
+    "1": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s",
+        "x": ["dom"]
+      },
+      "fr": 1,
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"},
+        {"g": "serve", "h": "cup", "w": 0, "r": "keeper"},
+        {"g": "lift", "w": 0, "r": "patron"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#7c5a44",
+        "n": "L",
+        "l": "baggy",
+        "d": "#8a5a38",
+        "h": "felt",
+        "e": "#f6f0e1",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "th": ["ledger", "fire", "cezve", "cups", "pipe"],
+      "sky": "day",
+      "snd": ["pen", "cups", "fire", "voices"],
+      "nm": "Polish Market coffeehouse, Kamianets-Podilskyi",
+      "at": [48.675, 26.572],
+      "say": {
+        "p": [
+          "Polish Market coffeehouse, Kamianets-Podilskyi",
+          "Long, low single-storey building, about 15×5 m, earthen-brown walls on a shallow stone footing, timber frame, plain pitched roof, small windows, timber door.",
+          "C",
+          [37]
+        ],
+        "w": [
+          "",
+          "An Ottoman clerk writes the citywide café entries while a keeper tends the hearth; male patrons sit and smoke. They wear layered shirts and robes or kaftans, sashes, loose trousers, wrapped headwear and leather shoes.",
+          "C",
+          [37, 42]
+        ],
+        "t": [
+          "Defter-i Mufassal-i Eyalet-i Kamaniçe",
+          "Open paper register with inked Ottoman-script entries across facing leaves, held on a low writing board; nearby copper cezve, ring-foot glazed cups, some Chinese porcelain, and hand-held clay pipes.",
+          "B",
+          [42, 37]
+        ],
+        "x": [
+          0,
+          "The ca. 1681 register lists ten cafés; the excavated coffeehouse belongs broadly to the late 17th century.",
+          [37, 42]
+        ]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 4,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#a85c40",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["col", "orn"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "pot", "w": 0}, {"g": "write", "h": "pen", "w": 0, "r": "guest"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a5a38", "x": [["vest", "#433f49"]]},
+      "sex": "m",
+      "th": ["tray", "pot", "ink", "cake", "letter"],
+      "sky": "dusk",
+      "wx": ["snow"],
+      "snd": ["cups", "pen", "voices", "chairs"],
+      "nm": "Szolc-Wolfowicz Townhouse, Lviv",
+      "at": [49.842, 24.032],
+      "say": {
+        "p": [
+          "Szolc-Wolfowicz Townhouse, Lviv",
+          "Corner house, three-window Rynok front, four storeys, reddish plaster over stone and brick, Renaissance pilasters, tiled pitched roof, ground-floor door; long side faces Cathedral Square, townhouses flank it, cobbled square.",
+          "C",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "One documented guest sits writing a letter; Lewakowski keeps the counter, male kellners serve and speak German. Men wear linen shirts, waistcoats and dark wool coats, breeches, stockings and leather shoes; hair tied back, felt hats.",
+          "C",
+          [44, 45]
+        ],
+        "t": [
+          "Coffee service",
+          "A hand-high, tall-bellied glazed pot with lid and high spout; small one-hand porcelain cups and saucers; metal tray, water glass, and a slice of Lewakowski’s Spanish cake on the table.",
+          "C",
+          [44, 46]
+        ],
+        "x": [1, "1802 mention, not a proven 1801 opening; Jakub Lewakowski, probably Rynok 23.", [44, 43]]
+      }
+    },
+    "3": {
+      "in": "office",
+      "who": [{"g": "serve", "h": "cup", "w": 0}, {"g": "pour", "h": "scoop", "w": 0}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#8a5a38"]]},
+      "sex": "m",
+      "th": ["cups", "grinder2"],
+      "sky": "grey",
+      "snd": ["grinder", "cups", "steam", "voices"],
+      "sg": "SCA Ukraine",
+      "at": [49.852, 24.052],
+      "say": {
+        "w": [
+          "",
+          "One male founder-organizer, credited by SCA as Serhii Reminnyi, sets out a cupping. In ordinary 2010s coffee-work clothes: cotton shirt, dark trousers, plain apron, short hair and low leather shoes.",
+          "C",
+          [47, 48]
+        ],
+        "x": [
+          1,
+          "SCA’s chapter history credits Serhii Reminnyi and 2003; first national championship in 2004; a 2020 account says 2013.",
+          [47, 49]
+        ]
+      }
+    },
+    "4": {
+      "in": "hall",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["col", "ver"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "h": "phone", "w": 0, "r": "official"}, {"g": "pour", "h": "cezve", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"], ["tie", "#4a5a3a"]]},
+      "sex": "m",
+      "no": ["trophy"],
+      "th": ["computer", "scroll", "cezve", "cups", "sugar"],
+      "sky": "grey",
+      "snd": ["type", "cups", "steam"],
+      "nm": "Ministry of Culture, Kyiv",
+      "wd": "Кавова традиція кримських татар",
+      "at": [50.448, 30.51],
+      "say": {
+        "p": [
+          "Ministry of Culture, Kyiv",
+          "Ivana Franka 19, seven bays, three storeys over a half-basement; cream-yellow plastered masonry, rusticated ground floor, arched and rectangular windows, central door under a tin canopy, rounded roof pediment; taller façades flank it, tree right, cars and bollards on paved street.",
+          "B",
+          [50, 51]
+        ],
+        "w": [
+          "",
+          "One official issues Order No. 135. An ordinary male civil servant in a dark business suit and trousers, white shirt, tie, black shoes, short hair, bareheaded; nothing held, electronic authorization on screen.",
+          "C",
+          [52]
+        ],
+        "t": [
+          "",
+          "Order No. 135: a digitally signed ministry decree, shown as a narrow white PDF page with black text on a desk-sized screen. Heritage coffee: copper cezve, tiny porcelain cup and saucer, foam, kurabiye and cracked sugar.",
+          "A",
+          [52, 53]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1743, 1804, "flag-of-the-habsburg-monarchy", "Habsburg Monarchy", 0],
+    [2000, 2026, "flag-of-ukraine", "National Flag of Ukraine", 0]
+  ]
+}

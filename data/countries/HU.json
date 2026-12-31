@@ -1,0 +1,641 @@
+{
+  "iso": "HU",
+  "name": "Hungary",
+  "region": "Europe",
+  "sub": "Eastern Europe",
+  "grows": "no",
+  "culture": "Coffee arrived with the Ottoman occupation (first beans to Buda in 1579) and was long called \"fekete leves\" (black soup). The first Hungarian coffee house opened in 1714, and Pest's grand literary cafés (Pilvax, New York, Centrál) made coffee a social institution by the 19th century. The era of the moka-style \"kotyogós\" pot at home followed, and since the 2010s a specialty third-wave scene of local roasters has revived the culture.",
+  "cultureSrc": "https://www.smuzcafe.hu/en/the-history-of-hungarian-coffee-and-the-birth-of-coffee-culture/",
+  "growing": "Hungary does not grow coffee commercially; FAOSTAT (2024, latest available) records no green coffee production for Hungary because its temperate climate is unsuitable. All beans are imported and roasted domestically.",
+  "growingSrc": "https://hu.atlasbig.com/mezogazdasag/orszagok-kavetermeles-szerint",
+  "capital": "Budapest",
+  "lang": "hu-HU",
+  "top": 599,
+  "recipes": [
+    {
+      "id": "recipe:hu-eb1f5288",
+      "n": "Hosszú kávé",
+      "ing": "Espresso and hot water.",
+      "how": "Pull espresso, then add hot water or run a longer extraction for a larger, milder cup.",
+      "src": "https://tastehungary.com/journal/en-hu-dictionary/"
+    },
+    {
+      "id": "recipe:hu-ad2f8174",
+      "n": "Kotyogós (moka-pot) black coffee",
+      "ing": "17 g ground coffee, 150 ml pre-boiled water (gold rule: ~200 g coffee per litre water)",
+      "how": "Fill filter loose with ground coffee, fill base with hot water, screw on, simmer on medium heat, remove as soon as the gushing starts so it doesn't scorch",
+      "src": "https://smuczerhanna.com/2018/05/20/a-tokeletes-kotyogos-kave-nyomaban/"
+    },
+    {
+      "id": "recipe:hu-3a9e4ba0",
+      "n": "Melange",
+      "ing": "1/2 cup whole milk, 1-2 tablespoons honey, 1/4 cup hot strong espresso",
+      "how": "Froth the heated milk; layer honey in the glass bottom, fill with milk and foam, pour coffee over the back of a spoon to layer; stir before drinking",
+      "src": "https://surleplat.com/recipe-items/hungarian-coffee-melange/"
+    },
+    {
+      "id": "recipe:hu-20c38a60",
+      "n": "Máglyarakás latte",
+      "ing": "Golden caramel espresso, milk or oat milk, apple purée, cinnamon.",
+      "how": "Spoon apple purée into glass, add frothed milk, pour 80 ml coffee, dust cinnamon.",
+      "src": "http://mirelle.hu/?p=19402"
+    },
+    {
+      "id": "recipe:hu-2b3a3094",
+      "n": "Somlói galuska dessert coffee",
+      "ing": "Rich chocolate espresso, chocolate sauce, ice cube, cream, walnut, rum raisins.",
+      "how": "Layer sauce and ice, pour hot chocolate coffee over it, top with cream, walnut and raisins.",
+      "src": "http://mirelle.hu/?p=19402"
+    },
+    {
+      "id": "recipe:hu-bb24c68c",
+      "n": "Tejeskávé",
+      "ing": "Espresso and steamed milk.",
+      "how": "Combine roughly half espresso and half steamed milk for an everyday milky coffee.",
+      "src": "https://tastehungary.com/journal/en-hu-dictionary/"
+    },
+    {
+      "id": "recipe:hu-d7507b93",
+      "n": "Török kávé (Turkish-style coffee)",
+      "ing": "1 tsp very fine-ground coffee, 1 tsp sugar (optional), pinch of ground cardamom, 1 dl water (per cup)",
+      "how": "Mix in the ibrik/dzsezva, heat over low flame, remove before boiling, repeat about 3 times; pour with grounds into a cup, let settle, drink hot without stirring",
+      "src": "https://www.nosalty.hu/recept/torok-kave"
+    },
+    {
+      "id": "recipe:hu-234a210a",
+      "n": "Ír kávé",
+      "ing": "160 ml long coffee, 30 ml whiskey, 40 ml cream, 2 sugar cubes.",
+      "how": "Dissolve sugar in hot long coffee, add whiskey, then float lightly frothed cream on top.",
+      "src": "https://streetkitchen.hu/receptek/tokeletes-ir-kave"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Kotyogós (moka-style percolator)",
+      "use": "Aluminium stovetop percolator, the iconic Hungarian home coffee pot, still widely used",
+      "src": "https://blog.skanzen.hu/2020/04/17/labra-kelt-targyak-skanzenmutargyak-kavefozok/",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "Dzsezva/ibrik (cezve)",
+      "use": "Long-handled copper pot for boiling Turkish-style coffee",
+      "src": "https://www.nosalty.hu/recept/torok-kave",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Findzsa",
+      "use": "Handle-less cup for serving Turkish coffee",
+      "src": "https://blog.skanzen.hu/2020/04/17/labra-kelt-targyak-skanzenmutargyak-kavefozok/",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Lombikos (vacuum) coffee maker",
+      "use": "Glass vacuum siphon, popular in early 20th-century Hungarian homes",
+      "src": "https://blog.skanzen.hu/2020/04/17/labra-kelt-targyak-skanzenmutargyak-kavefozok/",
+      "std": "Syphon",
+      "m": "siphon"
+    },
+    {
+      "n": "Szűrőkanna (filter jug)",
+      "use": "Pour-over filter carafe, the most common Hungarian brewer in the first half of the 20th century",
+      "src": "https://blog.skanzen.hu/2020/04/17/labra-kelt-targyak-skanzenmutargyak-kavefozok/",
+      "m": "server"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:hu-central_grand_cafe-budapest",
+      "n": "Centrál Grand Café",
+      "city": "Budapest",
+      "kind": "Historic literary café",
+      "t": "heritage",
+      "why": "Opened 1887; literary journal Nyugat was founded here in 1908; daily live piano duo",
+      "order": "Cappuccino and all-day eggs Benedict to piano music",
+      "addr": "Károlyi utca 9, 1053 Budapest",
+      "x": -0.541,
+      "y": 0.672,
+      "lat": 47.49201,
+      "lon": 19.05675,
+      "prec": "venue",
+      "hours": "Sun-Tue 9:00-22:00, Wed-Sat 9:00-midnight",
+      "web": "https://centralgrandcafe.hu",
+      "reach": "A short walk south of Ferenciek tere",
+      "rail": "Ferenciek tere (60 m)",
+      "bus": "Ferenciek tere M (110 m)",
+      "said": "Lovely violin and piano duo entertained guests over delicious brunch dishes",
+      "saidSrc": "https://maps.apple.com/place?place-id=ID8C5AE2B60621A98",
+      "g": "A",
+      "since": 1887,
+      "map": "https://www.google.com/maps/search/?api=1&query=47.492011%2C19.056747",
+      "src": "https://centralgrandcafe.hu/en/contact/"
+    },
+    {
+      "id": "venue:hu-kavebajusz-gyor",
+      "n": "Kávébajusz",
+      "city": "Győr",
+      "kind": "Specialty café in medieval walls",
+      "t": "cafe",
+      "why": "Győr's first specialty café, inside 500-year-old half-metre-thick medieval town walls",
+      "order": "Espresso-tonic or a light-roast specialty coffee",
+      "addr": "Bécsi kapu tér 4, 9021 Győr",
+      "x": -2.491,
+      "y": 1.098,
+      "lat": 47.68768,
+      "lon": 17.63097,
+      "prec": "venue",
+      "rail": "Győr (690 m)",
+      "bus": "Zeichmeister utca, Bécsi kapu tér (100 m)",
+      "said": "Visitors call it a little treasure in Győr's heart: quality specialty coffee in a medieval interior",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g274893-d14905702-Reviews-Kavebajusz-Gyor_Gyor_Moson_Sopron_County_Central_Transdanubia.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.687682%2C17.630973",
+      "src": "https://www.ittjartam.hu/blog/igyatok-jo-kavet-barmerre-jartok-ujhullamos-specialty-kavezok-videken/"
+    },
+    {
+      "id": "venue:hu-kavelabor-zalaegerszeg",
+      "n": "Kávélabor",
+      "city": "Zalaegerszeg",
+      "kind": "Specialty café and brunch spot",
+      "t": "cafe",
+      "why": "The county's benchmark new-wave spot; the owner personally brews and cooks every day, with rotating single origins",
+      "order": "Light-roast single origin (Ethiopian or Guatemalan) or cortado",
+      "addr": "Mérleg tér 4, 8900 Zalaegerszeg",
+      "x": -3.624,
+      "y": -0.58,
+      "lat": 46.84722,
+      "lon": 16.84398,
+      "prec": "venue",
+      "rail": "Zalaegerszeg-Ola (800 m)",
+      "bus": "Mindszentyneum (200 m)",
+      "said": "A local calls it possibly the best café in Zalaegerszeg: top coffee, friendly staff, a fresh-spot for breakfast",
+      "saidSrc": "https://magyarvelemeny.com/kavezo/zalaegerszeg/kavelabor/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.847216%2C16.843978",
+      "src": "https://www.ittjartam.hu/blog/igyatok-jo-kavet-barmerre-jartok-ujhullamos-specialty-kavezok-videken/"
+    },
+    {
+      "id": "venue:hu-muzeum_kavehaz-budapest",
+      "n": "Múzeum Kávéház",
+      "city": "Budapest",
+      "kind": "Historic grand café",
+      "t": "museum",
+      "why": "1876 writer's café next to the National Museum; restored Fischer majolica tiles found under six paint layers",
+      "order": "Esterházy cake slice with a latte",
+      "addr": "Múzeum körút 12, 1088 Budapest",
+      "x": -0.535,
+      "y": 0.672,
+      "lat": 47.49203,
+      "lon": 19.06149,
+      "prec": "venue",
+      "hours": "Until 22:00, midnight Fri-Sat; live music Fri-Sun",
+      "reach": "Kálvin tér on metro M3/M4 and trams 47/49 is close by",
+      "rail": "Kálvin tér (240 m)",
+      "bus": "Utaskiszállító pont (180 m)",
+      "said": "A beautiful old/new coffee house in its 150th year, finally reopening as a worthy part of the Palotanegyed",
+      "saidSrc": "https://www.ittjartam.hu/budapest/ettermek/cafe-muzeum-kavehaz-1876/57687-befogadas/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.492033%2C19.061487",
+      "src": "https://yourcitybudapest.com/things-to-do/best-coffee-shops/"
+    },
+    {
+      "id": "venue:hu-new_york_cafe-budapest",
+      "n": "New York Café",
+      "city": "Budapest",
+      "kind": "Historic grand café",
+      "t": "heritage",
+      "why": "1894 fin-de-siècle palace café billed as the world's most beautiful, with gold-leaf cappuccinos and live music",
+      "order": "NYC Cappuccino with 24-carat gold",
+      "addr": "Erzsébet körút 9-11, 1073 Budapest",
+      "x": -0.523,
+      "y": 0.686,
+      "lat": 47.49868,
+      "lon": 19.07046,
+      "prec": "venue",
+      "hours": "Mon-Wed 7:00-midnight, Thu-Sun 7:00-1:00",
+      "web": "https://newyorkcafe.hu",
+      "reach": "M2 metro to Blaha Lujza tér, then a 3-minute walk along the ring road; trams 4 and 6",
+      "rail": "Wesselényi utca / Erzsébet körút (160 m)",
+      "bus": "Blaha Lujza tér M (40 m)",
+      "said": "A five-star setting, a living museum of Belle Époque Budapest, though pricey and queue-prone",
+      "saidSrc": "https://www.thecommonwanderer.com/blog/new-york-cafe-budapest-review",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.498678%2C19.070464",
+      "src": "https://newyorkcafe.hu/en/contact/"
+    },
+    {
+      "id": "venue:hu-tizen1-veszprem",
+      "n": "Tizen1",
+      "city": "Veszprém",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Founded by barista champion Márk Koncz; Veszprém's most-loved specialty spot near Lake Balaton",
+      "order": "Specialty-style coffee and house cheese cake",
+      "addr": "Kossuth Lajos utca 6, 8200 Veszprém",
+      "x": -2.133,
+      "y": -0.12,
+      "lat": 47.09288,
+      "lon": 17.90949,
+      "prec": "venue",
+      "hours": "Mon-Fri 8:00-18:00, Sat-Sun 9:00-18:00",
+      "reach": "On the pedestrian street in the old town",
+      "bus": "Virág Benedek utca (180 m)",
+      "said": "The town's place for real specialty coffee: right machine, right beans, right people - as good as Budapest's Fekete",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g274919-d10070793-Reviews-Tizen1-Veszprem_Veszprem_County_Central_Transdanubia.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.092882%2C17.909491",
+      "src": "https://www.ittjartam.hu/blog/igyatok-jo-kavet-barmerre-jartok-ujhullamos-specialty-kavezok-videken/"
+    },
+    {
+      "id": "venue:hu-espresso_embassy-budapest",
+      "n": "espresso embassy",
+      "city": "Budapest",
+      "kind": "Specialty coffee bar",
+      "t": "cafe",
+      "why": "Pioneer of Budapest's third-wave scene (2013), 17th in Europe's 100 Best Coffee Shops 2026; the most-recommended café in r/budapest threads",
+      "order": "Cortado or single-origin filter from Casino Mocca beans",
+      "addr": "Arany János utca 15, 1051 Budapest",
+      "x": -0.551,
+      "y": 0.692,
+      "lat": 47.50199,
+      "lon": 19.04975,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30-17:00, Sat-Sun 8:30-17:00",
+      "web": "https://espressoembassy.hu",
+      "reach": "A few streets from St Stephen's Basilica",
+      "rail": "Széchenyi István tér (310 m)",
+      "bus": "Széchenyi utca (160 m)",
+      "said": "A Reddit local: \"Honestly, just stick with Embassy. Casmo is top tier.\"",
+      "saidSrc": "https://beanbook.app/discover/best-specialty-coffee-in-budapest-the-cafes-locals-name-and-their-roasters",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.501992%2C19.049751",
+      "src": "https://yourcitybudapest.com/things-to-do/best-coffee-shops/"
+    },
+    {
+      "id": "venue:hu-the_rusty_coffee_box-balatonakarattya",
+      "n": "The Rusty Coffee Box",
+      "city": "Balatonakarattya",
+      "kind": "Container café on Lake Balaton",
+      "t": "cafe",
+      "why": "Hungary's first shipping-container café, perched on the high bank with a full Lake Balaton panorama",
+      "order": "Specialty coffee or cortado on the lake-view terrace",
+      "addr": "Kisfaludy Sétány, 8162 Balatonakarattya",
+      "x": -1.798,
+      "y": -0.28,
+      "lat": 47.01709,
+      "lon": 18.1535,
+      "prec": "venue",
+      "hours": "Mon, Thu-Fri 9:00-16:00; weekends 9:00-18:00; closed Tue-Wed (autumn)",
+      "web": "https://www.therustycoffee.com",
+      "reach": "On the Kisfaludy Promenade at the edge of the high bank",
+      "rail": "Balatonakarattya (1080 m)",
+      "bus": "Balatonakarattya, Rákóczi-fa (350 m)",
+      "said": "Called the best coffee spot in all of Hungary: stunning Balaton panorama from a converted shipping container",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/292610/best-coffee-shops-and-best-cafes-in-veszprem-county",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.017091%2C18.153497",
+      "src": "https://hellohungary.hu/en/toplists/countrywide/hospitality/cafe/coffee/top-list-of-speciality-coffee-shops-101-unmissable-spots-across-the-country"
+    },
+    {
+      "id": "venue:hu-black_sheep_kavehaz_konyha-debrecen",
+      "n": "Black Sheep Kávéház & Konyha",
+      "city": "Debrecen",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "East Hungary's flagship specialty café and working roastery, with barista training courses",
+      "order": "Freshly roasted house espresso or brunch",
+      "addr": "Csapó utca 23, 4024 Debrecen",
+      "x": 2.989,
+      "y": 0.794,
+      "lat": 47.53204,
+      "lon": 21.62869,
+      "prec": "street",
+      "web": "https://black-sheep.hu",
+      "rail": "Kálvin tér (300 m)",
+      "bus": "Burgundia utca (120 m)",
+      "said": "A 2015 visitor called it Debrecen's \"the\" café: a wonderfully bodyful, fruity ristretto and a memorable hands-on roasting",
+      "saidSrc": "https://olaszpresszo.hu/cutcoffee-es-a-black-sheep/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Black%20Sheep%20K%C3%A1v%C3%A9h%C3%A1z%20%26%20Konyha%2C%20Csap%C3%B3%20utca%2023%2C%204024%20Debrecen%2C%20Hungary",
+      "src": "https://www.ittjartam.hu/blog/igyatok-jo-kavet-barmerre-jartok-ujhullamos-specialty-kavezok-videken/"
+    },
+    {
+      "id": "venue:hu-tokaji_kaveporkolo_manufaktura_es_kaveha-tokaj",
+      "n": "Tokaji Kávépörkölő Manufaktúra és Kávéház",
+      "city": "Tokaj",
+      "kind": "Roasting manufactory and café",
+      "t": "roastery",
+      "why": "On-premises roastery in the heart of the Tokaj wine region since 2013, run by the Erzsébet Pince family",
+      "order": "Spiced latte or single origin, plus Tokaji wine",
+      "addr": "Bethlen Gábor út 10, 3910 Tokaj",
+      "x": 2.66,
+      "y": 1.988,
+      "lat": 48.12355,
+      "lon": 21.41139,
+      "prec": "city",
+      "hours": "Open daily (book by phone)",
+      "web": "https://tokajcoffee.com",
+      "reach": "Next to the Tokaji Museum on the main square",
+      "said": "Visitors found it cozy with patient staff who explain the beans, and called it the best coffee of their trip",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g657261-d8552515-Reviews-Tokaji_Kaveporkolo_Manufaktura-Tokaj_Borsod_Abauj_Zemplen_County_Northern_Hungary.html",
+      "g": "B",
+      "since": 2013,
+      "map": "https://www.google.com/maps/search/?api=1&query=Tokaji%20K%C3%A1v%C3%A9p%C3%B6rk%C3%B6l%C5%91%20Manufakt%C3%BAra%20%C3%A9s%20K%C3%A1v%C3%A9h%C3%A1z%2C%20Bethlen%20G%C3%A1bor%20%C3%BAt%2010%2C%203910%20Tokaj%2C%20Hungary",
+      "src": "https://tokajcoffee.com/"
+    }
+  ],
+  "towns": [
+    ["Budapest", -0.564, 0.685, 1741041],
+    ["Buda", -0.574, 0.689, 510108],
+    ["Debrecen", 2.983, 0.793, 202402],
+    ["Pécs", -1.725, -2.194, 145347],
+    ["Győr", -2.485, 1.089, 129301],
+    ["Sopron", -3.914, 1.135, 62246],
+    ["Zalaegerszeg", -3.625, -0.601, 61898],
+    ["Veszprém", -2.131, -0.119, 56927],
+    ["Szekszárd", -1.037, -1.652, 34174],
+    ["Tokaj", 2.658, 1.975, 4155],
+    ["Balatonakarattya", -1.798, -0.28, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 50007.0],
+      ["2015", 42853.0],
+      ["2016", 43526.0],
+      ["2017", 43294.0],
+      ["2018", 46753.0],
+      ["2019", 46378.0],
+      ["2020", 42259.0],
+      ["2021", 44847.0],
+      ["2022", 48231.0],
+      ["2023", 41907.0]
+    ],
+    "per_capita_consumption": [["2019", 2.56], ["2020", 2.31], ["2021", 2.9], ["2022", 2.27]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Daily coffee rhythm",
+      "d": "In Dobradó, morning and evening coffee mark the day’s structure and repeated shared coffees signal closeness.",
+      "src": "https://epa.oszk.hu/00900/00997/00009/pdf/EPA00997_Letunk_2007_03_065-075.pdf"
+    },
+    {
+      "n": "Grand café seating",
+      "d": "In historic Budapest coffeehouses, guests wait to be seated and are expected to linger slowly over one order.",
+      "src": "https://expatblueprint.com/countries/hungary/daily-life-culture"
+    },
+    {
+      "n": "Laptop etiquette",
+      "d": "Laptop work fits modern specialty cafés but is frowned on in ornate traditional houses.",
+      "src": "https://expatblueprint.com/countries/hungary/daily-life-culture"
+    },
+    {
+      "n": "Tip and bill",
+      "d": "Leave about 10% at table-service cafés; say the change to keep rather than leaving cash. Check whether a service charge is already on the bill.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "Village coffee ritual",
+      "d": "In the Srem village of Dobradó, visitors are offered coffee without asking and an ideal sitting lasts about half an hour.",
+      "src": "https://epa.oszk.hu/00900/00997/00009/pdf/EPA00997_Letunk_2007_03_065-075.pdf"
+    },
+    {
+      "n": "Water with espresso",
+      "d": "Traditional espresso often arrives in porcelain with a glass of water beside it, signalling the old coffeehouse ritual.",
+      "src": "https://expatblueprint.com/countries/hungary/daily-life-culture"
+    }
+  ],
+  "words": [
+    {
+      "n": "A számlát kérem",
+      "d": "“The bill, please.”",
+      "use": "Ask to pay.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "Egy dupla kávét kérek",
+      "d": "Double espresso order.",
+      "use": "Order a double shot.",
+      "src": "https://hungaryunlocked.com/best-cafes-in-budapest/"
+    },
+    {
+      "n": "Egy kávét kérek",
+      "d": "“A coffee, please.”",
+      "use": "The simplest counter order.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "cukor nélkül",
+      "d": "Without sugar.",
+      "use": "Specify an unsweetened drink.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "elvitelre",
+      "d": "To take away.",
+      "use": "Order a takeaway coffee.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "helyben",
+      "d": "For here.",
+      "use": "Answer whether you are staying.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "hosszú kávé",
+      "d": "Long coffee: espresso with extra hot water.",
+      "use": "Ask for a larger, milder black coffee.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "kávé",
+      "d": "Coffee; on its own it usually means a small, strong espresso.",
+      "use": "Order a basic espresso.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "tejeskávé",
+      "d": "Milky coffee, similar to a latte.",
+      "use": "Order an everyday milder coffee.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    },
+    {
+      "n": "tejjel",
+      "d": "With milk.",
+      "use": "Modify any coffee order.",
+      "src": "https://www.lay-budapest.com/lessons/lesson4_main.html"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Budapest Coffee Week",
+      "d": "Citywide festival across more than 80 cafés and roasters, with tastings, workshops and a Coffee Passport.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Budapest",
+      "x": -0.564,
+      "y": 0.685,
+      "src": "https://welovebudapest.com/en/article/2026/09/11/budapest-coffee-week-2026-what-to-expect-from-the-citywide-coffee-festival/"
+    },
+    {
+      "n": "Coffee Day",
+      "d": "Single-day national coffee festival at Millenáris Hall D with unlimited tastings, 30+ exhibitors and CO/PRO forum.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Budapest",
+      "x": -0.564,
+      "y": 0.685,
+      "src": "https://kavenapja.hu/en/"
+    },
+    {
+      "n": "KávéBár Bazár",
+      "d": "Two-day coffee fair at Groupama Aréna near Népliget, with tastings, roasting and brew competitions.",
+      "when": "March 2026",
+      "m": 3,
+      "city": "Budapest",
+      "x": -0.564,
+      "y": 0.685,
+      "src": "http://www.kavebar.hu/index.html"
+    },
+    {
+      "n": "World of Coffee Budapest",
+      "d": "European industry show and World Coffee Championships that marked the city’s specialty-coffee breakthrough.",
+      "when": "June 2017",
+      "m": 6,
+      "city": "Budapest",
+      "x": -0.564,
+      "y": 0.685,
+      "src": "https://www.dailyroast.eu/countries/hu"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Coffee Day early-bird ticket",
+      "p": "4,900 Ft",
+      "y": 2026,
+      "city": "Budapest",
+      "src": "https://kavenapja.hu/en/"
+    },
+    {
+      "n": "Gerbeaud cappuccino",
+      "p": "2,890 Ft",
+      "y": 2026,
+      "city": "Budapest",
+      "src": "https://hungaryunlocked.com/specialty-coffee-budapest-guide/"
+    },
+    {
+      "n": "Gerbeaud somlói galuska",
+      "p": "5,550 Ft",
+      "y": 2026,
+      "city": "Budapest",
+      "src": "https://hungaryunlocked.com/specialty-coffee-budapest-guide/"
+    },
+    {
+      "n": "Goosebumps Rwanda Mugina, 250 g",
+      "p": "5,190 Ft",
+      "y": 2026,
+      "city": "Budapest",
+      "src": "https://goosebumps.hu/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Black Sheep",
+      "city": "Debrecen",
+      "d": "Buy light-roast specialty coffee that brought the style to Debrecen.",
+      "src": "https://www.dailyroast.eu/countries/hu"
+    },
+    {
+      "n": "Blue Bird Hand Made Roastery",
+      "city": "Budapest",
+      "d": "Buy dedicated kotyogó moka-pot roast profiles.",
+      "src": "https://hungaryunlocked.com/specialty-coffee-budapest-guide/"
+    },
+    {
+      "n": "Casino Mocca",
+      "city": "Budapest",
+      "d": "Buy light-roast specialty beans that supply many Budapest cafés.",
+      "web": "https://casinomocca.com/",
+      "src": "https://hungaryunlocked.com/specialty-coffee-budapest-guide/"
+    },
+    {
+      "n": "CrackerJack Coffee Roasters",
+      "city": "Pécs",
+      "d": "Buy regional specialty roasts from a university-city roastery.",
+      "src": "https://www.dailyroast.eu/countries/hu"
+    },
+    {
+      "n": "Goosebumps Coffee Lab",
+      "city": "Budapest",
+      "d": "Buy own-roast Rwanda Mugina or Colombia El Rancho, 250 g.",
+      "web": "https://goosebumps.hu/",
+      "src": "https://goosebumps.hu/"
+    },
+    {
+      "n": "Lucky Cap",
+      "city": "Szekszárd",
+      "d": "Buy coffee from Bányai’s Hungarian-owned Costa Rica farm; cascara liqueur is a signature.",
+      "src": "https://www.dailyroast.eu/countries/hu"
+    },
+    {
+      "n": "One Eleven Specialty Kávé",
+      "city": "Sopron",
+      "d": "Buy border-town specialty beans; Gerbeaud’s menu uses its roast.",
+      "src": "https://www.dailyroast.eu/countries/hu"
+    },
+    {
+      "n": "Vivina’s Café & Roastery",
+      "city": "Budapest",
+      "d": "Buy directly imported Colombian coffees and single origins.",
+      "src": "https://hungaryunlocked.com/specialty-coffee-budapest-guide/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee reaches Buda",
+      "y": "1579",
+      "s": 1579,
+      "d": "A merchant named Behrám is said to have brought coffee beans to Buda under Turkish rule.",
+      "src": "https://www.smuzcafe.hu/en/the-history-of-hungarian-coffee-and-the-birth-of-coffee-culture/"
+    },
+    {
+      "n": "First Hungarian coffee house",
+      "y": "1714",
+      "s": 1714,
+      "d": "Kávéfőző Balázs opened the first permanent Pest coffee house in Víziváros.",
+      "src": "https://www.smuzcafe.hu/en/the-history-of-hungarian-coffee-and-the-birth-of-coffee-culture/"
+    },
+    {
+      "n": "Coffee War",
+      "y": "1729",
+      "s": 1729,
+      "d": "Price competition among itinerant coffee sellers triggered the famous coffee war.",
+      "src": "https://www.smuzcafe.hu/en/the-history-of-hungarian-coffee-and-the-birth-of-coffee-culture/"
+    },
+    {
+      "n": "Pest price regulation",
+      "y": "1737",
+      "s": 1737,
+      "d": "Pest set a minimum coffee price after the price dispute.",
+      "src": "https://www.smuzcafe.hu/en/the-history-of-hungarian-coffee-and-the-birth-of-coffee-culture/"
+    },
+    {
+      "n": "Coffee Makers’ Society",
+      "y": "1796",
+      "s": 1796,
+      "d": "The Pest Civic Coffee Makers’ Society was founded, foreshadowing classic coffeehouse culture.",
+      "src": "https://www.smuzcafe.hu/en/the-history-of-hungarian-coffee-and-the-birth-of-coffee-culture/"
+    },
+    {
+      "n": "World Coffee Championships",
+      "y": "2017",
+      "s": 2017,
+      "d": "Budapest hosted World of Coffee and the World Coffee Championships in June.",
+      "src": "https://www.dailyroast.eu/countries/hu"
+    }
+  ],
+  "ritual": {"k": "moka", "recipe": "recipe:hu-ad2f8174"}
+}

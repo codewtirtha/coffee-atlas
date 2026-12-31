@@ -1,0 +1,548 @@
+{
+  "iso": "KN",
+  "name": "Saint Kitts and Nevis",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "small",
+  "culture": "Coffee in Saint Kitts and Nevis is mostly a hospitality and daily breakfast custom rather than a plantation tradition. Sugar dominated the islands' agricultural history, while coffee became part of cafés, hotels, home cups and tourism. Modern menus mix drip, instant, espresso, iced and rum-flavoured drinks, often paired with local pastries.",
+  "cultureSrc": "https://stkittsnevis.net/coffee-culture-in-saint-kitts-beans-brews-and-traditions/",
+  "growing": "Saint Kitts and Nevis grows coffee only at small scale on Phillips Mountain, Christ Church; FAO has no national green-coffee production figure, while 2024 trade data show 9,618 kg of coffee imported from the United States.",
+  "growingSrc": "https://www.javawithoutborders.com/saint-kitts-and-nevis-coffee/",
+  "capital": "Basseterre",
+  "lang": "en-GB",
+  "top": 886,
+  "beans": [
+    {
+      "n": "Arabica Typica",
+      "sp": "Arabica",
+      "where": "Phillips Mountain, Christ Church",
+      "note": "Grown primarily at Liamuiga Natural Farm and sometimes positioned as Blue Mountain-style coffee.",
+      "src": "https://theslapmedia.substack.com/p/fertile-land-coffee-co",
+      "shape": "typica"
+    },
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Phillips Mountain, Christ Church Nichola Town, St. Kitts",
+      "note": "Grown in the shade of fruit trees on permaculture-managed soil and hand-picked at ripeness.",
+      "src": "https://belly.ful.kn/blogs/lime/coffee-fifteen-hundred-feet-up",
+      "shape": "arabica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:phillips-level-liamuiga-natural-farm-saint-kitts-and-nevis",
+      "n": "Phillips' Level / Liamuiga Natural Farm",
+      "x": -1.158,
+      "y": 2.572,
+      "area": "Phillips' Level near Molineux, parish of Christ Church Nichola Town, on Phillips Mountain / Mount Liamuiga slopes.",
+      "alt": "1,542 ft; another project page gives about 450 m.",
+      "lo": 450,
+      "hi": 450,
+      "proc": "Coffee is hand-picked at ripeness",
+      "vars": "Arabica",
+      "cup": "Described as clean, smooth and earthy, tasting of the rainforest slope.",
+      "near": "Christ Church Nichola Town (Nicola Town)",
+      "lat": 17.36667,
+      "lon": -62.75,
+      "visit": "Book a guided farm tour; meet in Molineux or use optional Frigate Bay pickup, then ride an open-air farm truck up the mountain.",
+      "src": "https://visitlnf.com/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:kn-6aa918bd",
+      "n": "Café au lait",
+      "ing": "Fresh house brew and steamed milk",
+      "how": "Combine freshly brewed coffee with steamed milk for a simple milky café drink.",
+      "src": "https://sknfoods.com/restaurant/rituals-frigate-bay"
+    },
+    {
+      "id": "recipe:kn-f112317d",
+      "n": "Coffee 869",
+      "ing": "4 parts strong black coffee, 1 1/2 parts Clifton Estate Rum, lightly whipped cream, sugar to taste",
+      "how": "Pour sweetened coffee into a glass or mug, mix in the spiced rum and top with lightly whipped cream.",
+      "src": "https://www.cliftonestaterums.com/cocktail/nevis-coffee/"
+    },
+    {
+      "id": "recipe:kn-269b0219",
+      "n": "Espresso con panna",
+      "ing": "Espresso and whipped cream",
+      "how": "Serve fresh espresso crowned with whipped cream.",
+      "src": "https://sknfoods.com/restaurant/rituals-frigate-bay"
+    },
+    {
+      "id": "recipe:kn-b097a83a",
+      "n": "Island Irish coffee",
+      "ing": "Local rainforest coffee, rum or liquor, sugar and cream",
+      "how": "Serve as an island-style Irish coffee: hot coffee sweetened, stirred with alcohol and topped with cream.",
+      "src": "https://novovibe.com/en/saint-kitts-and-nevis/basseterre/bars/island-roasters"
+    },
+    {
+      "id": "recipe:kn-e5a8b4c8",
+      "n": "Mochaccino",
+      "ing": "Espresso, steamed milk, chocolate and whipped cream",
+      "how": "Prepare espresso, add steamed milk and chocolate, then crown with whipped cream.",
+      "src": "https://sknfoods.com/restaurant/rituals-frigate-bay"
+    },
+    {
+      "id": "recipe:kn-20f7ddab",
+      "n": "Nevis café-inspired cappuccino",
+      "ing": "32 g ground coffee, 480 g whole milk, four 8 g single espresso doses",
+      "how": "Extract four 30 g espresso shots, gently heat and froth the milk, divide espresso and milk evenly among four cups, and serve plain.",
+      "src": "https://elfahras.com/en/recipes/cuisine/saint-kitts-and-nevis/nevis-cafe-inspired-cappuccino/"
+    },
+    {
+      "id": "recipe:kn-d6417b05",
+      "n": "Red eye",
+      "ing": "Single espresso shot and a cup of fresh brewed coffee",
+      "how": "Add the espresso shot to brewed coffee to strengthen it without making a full espresso drink.",
+      "src": "https://sknfoods.com/restaurant/rituals-frigate-bay"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Drip brewer",
+      "use": "Common for hotel, guesthouse and home breakfast coffee.",
+      "src": "https://stkittsnevis.net/coffee-culture-in-saint-kitts-beans-brews-and-traditions/",
+      "std": "Drip coffee machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Used in cafés and resorts for lattes, cappuccinos and iced espresso drinks.",
+      "src": "https://stkittsnevis.net/coffee-culture-in-saint-kitts-beans-brews-and-traditions/",
+      "m": "espresso"
+    },
+    {
+      "n": "French press",
+      "use": "Seen in boutique cafés as a slower, fuller-bodied brewing option.",
+      "src": "https://stkittsnevis.net/coffee-culture-in-saint-kitts-beans-brews-and-traditions/",
+      "m": "press"
+    },
+    {
+      "n": "Pour-over",
+      "use": "Used in specialty-oriented cafés to highlight freshness and craft.",
+      "src": "https://stkittsnevis.net/coffee-culture-in-saint-kitts-beans-brews-and-traditions/",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Mug or glass",
+      "use": "Serving vessel for hot coffee and rum-coffee drinks.",
+      "src": "https://www.cliftonestaterums.com/cocktail/nevis-coffee/",
+      "std": "Cup, mug or glass",
+      "m": "glass",
+      "l": "tinmug"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:kn-cafe_des_arts-charlestown",
+      "n": "Café des Arts",
+      "city": "Charlestown",
+      "kind": "Historic garden café",
+      "t": "heritage",
+      "why": "Artistic garden café in the Hamilton House Museum grounds, a historic Charlestown setting.",
+      "order": "Strong coffee, iced coffee, all-day breakfast or Tuesday burger",
+      "addr": "49RC+84H, Bay Front, Hamilton House Museum grounds",
+      "x": 1.568,
+      "y": -2.785,
+      "lat": 17.14079,
+      "lon": -62.62962,
+      "prec": "venue",
+      "hours": "Roughly 8am-2pm, with Tuesday burger night from 6pm",
+      "web": "https://www.facebook.com/thecafedesarts",
+      "reach": "On the museum garden grounds near the ferry pier and Alexander Hamilton birthplace.",
+      "bus": "Dr Walwyn Square (250 m)",
+      "said": "A Google visitor called it a quiet, tranquil waterfront stop with tasty iced coffee beside the Hamilton museum grounds.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-des-arts-saint-kitts-and-nevis/opengraph-image-1fh25e?9ab69ed57670e7b2=",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.140786%2C-62.629615",
+      "src": "https://www.postcard.inc/places/cafe-des-arts-saint-kitts-and-nevis/opengraph-image-1fh25e?9ab69ed57670e7b2="
+    },
+    {
+      "id": "venue:kn-liamuiga_natural_farm-christ_church",
+      "n": "Liamuiga Natural Farm",
+      "city": "Christ Church",
+      "kind": "Working coffee farm",
+      "t": "farm",
+      "why": "The federation's only working coffee farm, set in a rainforest at about 1,542 ft.",
+      "order": "Coffee Farm & Tasting or Full Farm Experience with coffee tastings",
+      "addr": "Phillips' Level, Christ Church",
+      "x": -1.174,
+      "y": 2.615,
+      "lat": 17.36849,
+      "lon": -62.7507,
+      "prec": "venue",
+      "hours": "Tours 9:30am-1:30pm; office Mon-Fri 8am-4pm, Sat-Sun 10am-2pm",
+      "web": "https://visitlnf.com/",
+      "reach": "Meet at Fraites Bakery, Molineux; board the farm truck. Free pickup from Island Roasters, Frigate Bay, by arrangement.",
+      "said": "A July 2026 visitor called the coffee outstanding and the farm-to-table food delicious, feeling like a day with friends.",
+      "saidSrc": "https://www.tripadvisor.ie/AttractionProductReview-g147374-d25177031-Liamuiga_Natural_Farm_Tour_St_Kitts_and_Nevis_Coffee_Farm-St_Kitts_St_Kitts_and_Ne.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.368487%2C-62.750703",
+      "src": "https://visitlnf.com/"
+    },
+    {
+      "id": "venue:kn-ritual_coffee_house-frigate_bay",
+      "n": "Ritual Coffee House",
+      "city": "Frigate Bay",
+      "kind": "Coffee house",
+      "t": "cafe",
+      "why": "Popular resort-area coffee house with outdoor seating and strong chai menu.",
+      "order": "Chai latte or iced latte",
+      "addr": "Zenway Blvd, Frigate Bay Road",
+      "x": 0.285,
+      "y": 0.829,
+      "lat": 17.29319,
+      "lon": -62.68625,
+      "prec": "address",
+      "hours": "Daily 7am-9pm",
+      "reach": "Within walking distance of Royal St Kitt's in Frigate Bay.",
+      "said": "A February 2026 visitor called it the best chai latte they had had, though busy waits occurred.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g674073-d2031170-Reviews-Ritual_Coffee_House-Frigate_Bay_St_Kitts_St_Kitts_and_Nevis.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.293193%2C-62.686253",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g674073-d2031170-Reviews-Ritual_Coffee_House-Frigate_Bay_St_Kitts_St_Kitts_and_Nevis.html"
+    },
+    {
+      "id": "venue:kn-coffee_shop-basseterre",
+      "n": "Coffee SHOP",
+      "city": "Basseterre",
+      "kind": "Café and souvenir shop",
+      "t": "cafe",
+      "why": "Multi-branch café serving cruise-day coffee, smoothies, pastries and Italian-style brewed drinks.",
+      "order": "Mocha-mint latte or coconut ice latte",
+      "addr": "Zenway Blvd, Frigate Bay",
+      "x": 0.291,
+      "y": 0.701,
+      "lat": 17.28777,
+      "lon": -62.68595,
+      "prec": "street",
+      "hours": "Opens 7am; daily listed",
+      "web": "http://www.coffeeshopskn.com/",
+      "reach": "Frigate Bay branch; Port Zante branch serves cruise passengers near the port.",
+      "said": "An August 2026 visitor said the coffee was exceptional and the coconut ice latte was the best.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g147375-d11686803-Reviews-Coffee_SHOP-Basseterre_St_Kitts_St_Kitts_and_Nevis.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20SHOP%2C%20Zenway%20Blvd%2C%20Frigate%20Bay%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g147375-d11686803-Reviews-Coffee_SHOP-Basseterre_St_Kitts_St_Kitts_and_Nevis.html"
+    },
+    {
+      "id": "venue:kn-sip_on_the_square-charlestown",
+      "n": "Sip On The Square",
+      "city": "Charlestown",
+      "kind": "Square-view café",
+      "t": "cafe",
+      "why": "Second-floor Nevis café overlooking the historic town square.",
+      "order": "European-style coffee, banana bread or smoothie",
+      "addr": "236 Main St., upstairs Buju B & D's Place",
+      "x": 1.579,
+      "y": -2.769,
+      "lat": 17.14144,
+      "lon": -62.62916,
+      "prec": "street",
+      "hours": "Mon-Tue 8am-6pm; closed Wed; Thu-Sun 8am-6pm",
+      "web": "https://www.siponthesquarenevis.com/",
+      "reach": "Upstairs on Main Street, on Charlestown's town square.",
+      "bus": "Dr Walwyn Square (310 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sip%20On%20The%20Square%2C%20236%20Main%20St.%2C%20upstairs%20Buju%20B%20%26%20D%27s%20Place%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://www.siponthesquarenevis.com/"
+    },
+    {
+      "id": "venue:kn-harvest_hideaway_at_st_kitts_coconut_far-basseterre",
+      "n": "Harvest Hideaway at St. Kitts Coconut Farm",
+      "city": "Basseterre",
+      "kind": "Farm market café",
+      "t": "farm",
+      "why": "Community farm-market café where coffee and smoothies are served beside locally grown produce.",
+      "order": "Caffeine or smoothie from the farm café",
+      "addr": "Southeast Peninsula farm market",
+      "x": -0.532,
+      "y": 0.898,
+      "lat": 17.29609,
+      "lon": -62.7223,
+      "prec": "city",
+      "hours": "Saturday 8:30am-3pm",
+      "web": "https://www.facebook.com/Coconutfarmstkitts/",
+      "reach": "On-site café at St. Kitts Coconut Farm, Southeast Peninsula.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Harvest%20Hideaway%20at%20St.%20Kitts%20Coconut%20Farm%2C%20Southeast%20Peninsula%20farm%20market%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://www.yourstkittsandnevis.com/yourdiningstkitts"
+    },
+    {
+      "id": "venue:kn-vanilla_cafe-nevis",
+      "n": "Vanilla Café",
+      "city": "Nevis",
+      "kind": "Historic estate café",
+      "t": "farm",
+      "why": "Café inside restored Hamilton Estate ruins, paired with organic vanilla-farm tours.",
+      "order": "Good coffee, vanilla pastry or Vanilla Chiller over a coffee ice cube",
+      "addr": "Hamilton Estate",
+      "x": 2.572,
+      "y": -2.545,
+      "lat": 17.15088,
+      "lon": -62.58529,
+      "prec": "city",
+      "hours": "Tue-Sat 9am-1pm",
+      "web": "https://www.vanilla-paradise-nevis.com/",
+      "reach": "Restored manager's house at Hamilton Estate, 10 minutes from Charlestown; free on-site parking.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Vanilla%20Caf%C3%A9%2C%20Hamilton%20Estate%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://www.vanilla-paradise-nevis.com/vanillacafe"
+    },
+    {
+      "id": "venue:kn-coconut_grove-frigate_bay",
+      "n": "Coconut Grove",
+      "city": "Frigate Bay",
+      "kind": "Café, bar and pizzeria",
+      "t": "cafe",
+      "why": "Colourful Frigate Bay café known for a broad coffee menu and Antiguan-roasted espresso drinks.",
+      "order": "Iced mocha, double espresso or banana pancakes",
+      "addr": "Island Paradise, Zenway Blvd, Frigate Bay",
+      "x": 0.233,
+      "y": 0.489,
+      "lat": 17.27884,
+      "lon": -62.68853,
+      "prec": "city",
+      "hours": "Daily 7am-7pm",
+      "web": "https://orders.caribtogo.com/menu/coconutgrove",
+      "reach": "Island Paradise, Zenway Boulevard, Frigate Bay.",
+      "said": "Visitors describe a cozy local café with friendly service, good coffee and recommended smoothies.",
+      "saidSrc": "https://wanderlog.com/place/details/3020244/coconut-grove--cafe--bar--pizzeria",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coconut%20Grove%2C%20Island%20Paradise%2C%20Zenway%20Blvd%2C%20Frigate%20Bay%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://wanderlog.com/place/details/3020244/coconut-grove--cafe--bar--pizzeria"
+    },
+    {
+      "id": "venue:kn-island_roasters-frigate_bay",
+      "n": "Island Roasters",
+      "city": "Frigate Bay",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Pours and roasts local rainforest-grown Saint Kitts coffee on the tourist strip.",
+      "order": "Rainforest blend espresso or iced latte",
+      "addr": "Frigate Bay Strip",
+      "x": 0.233,
+      "y": 0.489,
+      "lat": 17.27884,
+      "lon": -62.68853,
+      "prec": "city",
+      "hours": "Wed-Sun 7am-2pm",
+      "web": "http://visitlnf.com/",
+      "reach": "On the Frigate Bay Strip; used as a pickup point for Liamuiga tours.",
+      "said": "An April 2026 visitor praised the calming ocean-view setting, good espresso and tasty breakfast burritos.",
+      "saidSrc": "https://novovibe.com/en/saint-kitts-and-nevis/basseterre/bars/island-roasters",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Island%20Roasters%2C%20Frigate%20Bay%20Strip%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://novovibe.com/en/saint-kitts-and-nevis/basseterre/bars/island-roasters"
+    },
+    {
+      "id": "venue:kn-nevis_coffee_company-charlestown",
+      "n": "Nevis Coffee Company",
+      "city": "Charlestown",
+      "kind": "Beach espresso bar",
+      "t": "cafe",
+      "why": "Early-morning espresso spot where visitors can watch fishing boats leave Pinney's Beach.",
+      "order": "Espresso drink or pastry before the beach crowd",
+      "addr": "Pinney's Beach",
+      "x": 1.749,
+      "y": -2.817,
+      "lat": 17.1394,
+      "lon": -62.62161,
+      "prec": "city",
+      "hours": "Opens 6am",
+      "web": "https://neviscoffeecompany.com/",
+      "reach": "Beachfront counter service at Pinney's Beach.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Nevis%20Coffee%20Company%2C%20Pinney%27s%20Beach%2C%20Saint%20Kitts%20and%20Nevis",
+      "src": "https://novovibe.com/en/saint-kitts-and-nevis/charlestown/breakfast-and-brunch/nevis-coffee-company"
+    }
+  ],
+  "towns": [
+    ["Basseterre", -0.592, 0.884, 12920],
+    ["Charlestown", 1.862, -2.961, 1538],
+    ["Christ Church", -1.174, 2.615, 0],
+    ["Frigate Bay", 0.233, 0.489, 0],
+    ["Nevis", 2.572, -2.545, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.21], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Pair with local food",
+      "d": "Coffee is commonly served with saltfish, johnny cakes, coconut bread or pastries.",
+      "src": "https://stkittsnevis.net/coffee-culture-in-saint-kitts-beans-brews-and-traditions/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Dis sweet!",
+      "d": "This is delicious.",
+      "use": "Praise the coffee or food.",
+      "src": "https://www.mustseespots.com/saint-kitts-and-nevis/articles/essential-kriol-phrases-for-your-st-kitts-and-nevis-trip-speak-like-a-local/"
+    },
+    {
+      "n": "How much?",
+      "d": "How much does it cost?",
+      "use": "Ask the price before paying.",
+      "src": "https://www.mustseespots.com/saint-kitts-and-nevis/articles/essential-kriol-phrases-for-your-st-kitts-and-nevis-trip-speak-like-a-local/"
+    },
+    {
+      "n": "Lickle more",
+      "d": "See you later.",
+      "use": "Friendly farewell after your visit.",
+      "src": "https://www.mustseespots.com/saint-kitts-and-nevis/articles/essential-kriol-phrases-for-your-st-kitts-and-nevis-trip-speak-like-a-local/"
+    },
+    {
+      "n": "Me would like...",
+      "d": "I would like...",
+      "use": "Order politely, e.g. coffee or a pastry.",
+      "src": "https://www.mustseespots.com/saint-kitts-and-nevis/articles/essential-kriol-phrases-for-your-st-kitts-and-nevis-trip-speak-like-a-local/"
+    },
+    {
+      "n": "Wah gwaan?",
+      "d": "How are you? or what's going on?",
+      "use": "Casual greeting before a request.",
+      "src": "https://www.mustseespots.com/saint-kitts-and-nevis/articles/essential-kriol-phrases-for-your-st-kitts-and-nevis-trip-speak-like-a-local/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café coffee or juice",
+      "p": "EC$8-16",
+      "y": 2026,
+      "city": "Basseterre",
+      "src": "https://www.voykit.com/basseterre"
+    },
+    {
+      "n": "Ground coffee, 250 g",
+      "p": "EC$13.13",
+      "y": 2026,
+      "city": "Saint Kitts and Nevis",
+      "src": "https://www.numbeo.com/grocery-prices/country_result.jsp?country=Saint+Kitts+And+Nevis"
+    },
+    {
+      "n": "Instant coffee, 100 g",
+      "p": "EC$13.66",
+      "y": 2026,
+      "city": "Saint Kitts and Nevis",
+      "src": "https://www.numbeo.com/grocery-prices/country_result.jsp?country=Saint+Kitts+And+Nevis"
+    },
+    {
+      "n": "Island Roasters single-origin 12 oz",
+      "p": "US$24",
+      "y": 2026,
+      "city": "Frigate Bay",
+      "src": "https://belly.ful.kn/products/island-roasters-single-origin-coffee"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Coffee Shop",
+      "city": "Frigate Bay",
+      "d": "Good for brewed coffee, frappuccino-style drinks, smoothies and pastries near Port Zante.",
+      "web": "http://www.coffeeshopskn.com/",
+      "src": "https://www.javawithoutborders.com/coffee-in-saint-kitts-and-nevis/"
+    },
+    {
+      "n": "Island Roasters",
+      "city": "Frigate Bay",
+      "d": "Buy single-origin St. Kitts coffee in medium or dark roast; drink the Rainforest blend.",
+      "web": "http://visitlnf.com/",
+      "src": "https://novovibe.com/en/saint-kitts-and-nevis/basseterre/bars/island-roasters"
+    },
+    {
+      "n": "Liamuiga Natural Farm",
+      "city": "Phillips' Level",
+      "d": "Buy signature St. Kitts & Nevis blend, souvenir burlap bags or wholesale 12 oz bags.",
+      "web": "https://visitlnf.com/",
+      "src": "https://visitlnf.com/wholesale/"
+    },
+    {
+      "n": "Nevis Coffee Company",
+      "city": "Charlestown",
+      "d": "Taste espresso, cortado, cold brew and alcoholic coffee preparations on Nevis.",
+      "src": "https://www.javawithoutborders.com/coffee-in-saint-kitts-and-nevis/"
+    },
+    {
+      "n": "Pepe's Kiosk",
+      "city": "Christophe Harbour",
+      "d": "Casual waterfront spot for hot and cold coffee drinks plus light snacks.",
+      "src": "https://mystkittstouristinformation.com/st-kitts-bars-and-restaurants/"
+    },
+    {
+      "n": "Rituals Coffee",
+      "city": "Frigate Bay",
+      "d": "Order espresso, café au lait, red eye, iced red eye or chiller-style blended coffees.",
+      "src": "https://sknfoods.com/restaurant/rituals-frigate-bay"
+    },
+    {
+      "n": "SIP on The Square",
+      "city": "Charlestown",
+      "d": "Nevis café for morning coffee, breakfast and longer afternoon visits.",
+      "src": "https://www.javawithoutborders.com/coffee-in-saint-kitts-and-nevis/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Wingfield pre-sugar coffee works",
+      "y": "before 1682",
+      "s": 1682,
+      "d": "Archaeological survey recorded a small water-powered coffee complex with pulping, washing and drying areas at Wingfield Estate, predating the later sugar works.",
+      "src": "https://www.academia.edu/210584/The_Garden_of_the_World_an_historical_archaeology_of_Eastern_Caribbean_sugar_landscapes"
+    },
+    {
+      "n": "Sugar industry closes",
+      "y": "2005",
+      "s": 2005,
+      "d": "Commercial sugar production ended, leaving most local coffee imported rather than plantation-grown.",
+      "src": "https://www.javawithoutborders.com/coffee-in-saint-kitts-and-nevis/"
+    },
+    {
+      "n": "Liamuiga Natural Farm founded",
+      "y": "2022",
+      "s": 2022,
+      "d": "Only working coffee farm in the federation is founded on Phillips Mountain.",
+      "src": "https://www.nationalgeographic.com/culture/article/best-of-the-world-2024-cultural-spots"
+    },
+    {
+      "n": "Liamuiga Natural Farms founded",
+      "y": "2022",
+      "s": 2022,
+      "d": "Liamuiga Natural Farms, the federation's only working coffee farm, was founded as a farming business.",
+      "src": "https://linkedin.com/company/visitlnf"
+    },
+    {
+      "n": "Import-dependent market data",
+      "y": "2024",
+      "s": 2024,
+      "d": "US exported about 9,618 kg of coffee-category products to the federation.",
+      "src": "https://www.javawithoutborders.com/coffee-in-saint-kitts-and-nevis/"
+    },
+    {
+      "n": "National Geographic recognition",
+      "y": "2024",
+      "s": 2024,
+      "d": "Farm ranked sixth among National Geographic's best cultural destinations of 2024.",
+      "src": "https://www.nationalgeographic.com/culture/article/best-of-the-world-2024-cultural-spots"
+    },
+    {
+      "n": "Island Roasters opens",
+      "y": "2025",
+      "s": 2025,
+      "d": "Frigate Bay café opens, roasting and serving locally grown rainforest coffee.",
+      "src": "https://novovibe.com/en/saint-kitts-and-nevis/basseterre/bars/island-roasters"
+    },
+    {
+      "n": "World Expo Osaka feature",
+      "y": "2025",
+      "s": 2025,
+      "d": "Liamuiga Natural Farm's rainforest coffee was featured in official St. Kitts and Nevis exhibitions at World Expo 2025 in Osaka.",
+      "src": "https://thekellygroupinc.com/2025/07/liamuiga-natural-farm-shines-at-world-expo-2025-in-osaka/"
+    }
+  ],
+  "ritual": {"k": "pour", "recipe": "recipe:kn-f112317d"}
+}

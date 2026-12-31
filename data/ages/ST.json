@@ -1,0 +1,442 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "m"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Casa tradicional",
+          "Quadrangular, raised on timber posts above damp ground; wooden-board walls, palm-frond elements and thick thatch roof, in natural brown wood and straw tones.",
+          "B",
+          [57, 58]
+        ],
+        "l": ["Human porter", "A worker carrying a load on foot.", "B", [59, 60]],
+        "b": ["Dugout canoe", "A hollowed timber hull used for coastal transport.", "B", [59, 60]]
+      }
+    },
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#d3ae66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Cubata",
+          "A small square house of timber boards and palm materials, raised on wooden posts, with a thatched roof, simple openings and a front veranda; natural wood and straw tones.",
+          "B",
+          [57, 38]
+        ],
+        "s": [
+          "Loja",
+          "A two-storey town shop with a covered veranda running along the façade and a regular row of openings.",
+          "B",
+          [61]
+        ],
+        "l": ["Ox-drawn cart", "A simple wooden bullock cart for plantation goods.", "B", [62, 59]],
+        "b": ["Canoa", "A dugout wooden canoe for carrying people and produce along the coast.", "B", [62, 59]]
+      }
+    },
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "b": {"k": "freighter"},
+      "say": {
+        "h": [
+          "Sanzala",
+          "A long, single-storey linear block of small family rooms, plain masonry walls, low pitched zinc roof, separate timber doors and small windows; pale limewashed walls, dark wood.",
+          "B",
+          [28, 63]
+        ],
+        "l": ["Vagoneta", "A small open-sided estate wagon on narrow iron rails, carrying coffee sacks.", "B", [29, 64]],
+        "b": ["Barco de carga", "A small coastal cargo boat.", "B", [29, 64]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#ece1c8",
+        "l": "skirt",
+        "d": "#345f9c",
+        "q": "print",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#ece1c8", "l": "shorts", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "shutter",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "shutter",
+        "x": ["ver", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck"},
+      "say": {
+        "w": [
+          "Blusa leve",
+          "Short-sleeved cotton blouse, pale and plain; knee-length printed cotton skirt, flat sandals, uncovered head, naturally worn hair and small earrings.",
+          "C",
+          [68, 69]
+        ],
+        "m": [
+          "Camisola",
+          "Short-sleeved lightweight cotton T-shirt, pale and plain; dark knee-length shorts, rubber sandals, bare head, short hair and clean-shaven face.",
+          "C",
+          [68, 69]
+        ],
+        "h": [
+          "Casa de madeira",
+          "Small, square house raised on timber posts, with board walls, shuttered openings and a corrugated zinc roof; weathered brown timber and dull grey roofing.",
+          "B",
+          [66, 67]
+        ],
+        "s": [
+          "Café Camões",
+          "Central street café in a two-storey town building, with a covered veranda along the façade, broad door and windows, pale plastered walls, dark wooden shutters and a simple wall lamp.",
+          "B",
+          [65, 61]
+        ],
+        "l": [
+          "Hiace",
+          "Privately owned four-wheel minibus carrying market sacks; Jack Charles: small cargo-capable inter-island vessel.",
+          "A",
+          [70, 71]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "walk", "h": "box", "r": "captain"}, {"g": "plant", "h": "plant", "r": "bearer"}],
+      "th": ["packets", "seedling", "basket"],
+      "sky": "day",
+      "snd": ["surf", "ship", "chairs", "steps"],
+      "say": {"x": [1, "1789, not 1787; Brazil to São Tomé.", [36, 37]]}
+    },
+    "1": {
+      "who": [{"g": "lift", "h": "blade", "r": "worker"}, {"g": "hoe", "h": "blade", "w": 0}, {"g": "point", "h": "pot"}],
+      "th": ["seedling", "branch"],
+      "sky": "day",
+      "snd": ["leaves", "fire"],
+      "say": {
+        "t": [
+          "Coffea arabica",
+          "Young coffee shrubs on the cool upland; iron-headed axes with wooden handles fell forest trees, and dried trunks are burned before planting.",
+          "B",
+          [38, 39]
+        ],
+        "x": [0, "1858; Monte Café, Mé-Zóchi, São Tomé.", [0, 28]]
+      }
+    },
+    "3": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "plaster",
+        "c": "#dfa79a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "arch",
+        "x": ["arc"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "box"}, {"g": "serve", "r": "crowd"}],
+      "th": ["scroll", "flag", "crate", "crane"],
+      "sky": "day",
+      "snd": ["voices", "clap", "surf", "steps"],
+      "nm": "Praça Yon Gato, São Tomé",
+      "wd": "Decreto-Lei n.º 24/75",
+      "at": [0.339, 6.728],
+      "say": {
+        "p": [
+          "Praça Yon Gato, São Tomé",
+          "Broad open civic forecourt facing the government palace; its two-storey, rose-pink L-shaped front has repeated round-arched openings and a principal stair; the cathedral and former courthouse stand nearby; open square ground.",
+          "B",
+          [40, 41]
+        ],
+        "t": [
+          "",
+          "Decree-Law n.º 24/75: printed paper decree; the São Tomé and Príncipe flag is a 1:2 cloth rectangle, green–wide yellow–green with a red hoist triangle and two black stars, raised on a pole.",
+          "B",
+          [40, 42]
+        ],
+        "x": [1, "30 September 1975; announcement at Praça Yon Gato, São Tomé, not Monte Café.", [40, 42]]
+      }
+    },
+    "4": {
+      "who": [{"g": "serve", "h": "sack", "r": "grower"}, {"g": "point", "r": "porter"}],
+      "th": ["sack", "crane"],
+      "l_b": {"k": "barge"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["sack", "machine", "ship", "water"],
+      "at": [0.347, 6.737],
+      "say": {
+        "t": [
+          "60-kg green-coffee sack",
+          "Bulky tied-neck jute rectangle, tan and about waist-high beside a person; a hand trolley or forklift moves it across the quay; a mobile crane and barge transfer cargo toward an offshore vessel.",
+          "B",
+          [43, 44]
+        ],
+        "x": [0, "Malongo partnership launch 2009; cooperative established 2010.", [45, 46]]
+      }
+    },
+    "5": {
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "ledger", "r": "delegate"},
+        {"g": "pour", "h": "branch", "r": "grower"},
+        {"g": "point", "h": "pot"}
+      ],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#433f49", "q": "print", "s": "s", "r": "crop", "f": "boot"},
+      "th": ["branch", "ledger", "crate", "sieve"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["paper", "steps", "hoe", "birds"],
+      "sg": "CECAFEB",
+      "wd": "CECAFEB",
+      "at": [0.3, 6.64],
+      "say": {
+        "w": [
+          "",
+          "Six smallholder-association delegates, one representing each group, organize the cooperative; growers sort ripe cherries nearby.",
+          "B",
+          [47, 48]
+        ],
+        "t": [
+          "Red coffee cherries",
+          "Glossy, oval, ripe scarlet berries, fingertip-sized, held in a grower’s open palm.",
+          "B",
+          [47]
+        ],
+        "x": [1, "Coffee Museum opened in 2013.", [47, 28]]
+      }
+    },
+    "6": {
+      "who": [{"g": "pour", "h": "branch", "r": "grower"}, {"g": "point", "h": "pot", "r": "operator"}],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#433f49", "q": "print", "s": "s", "r": "crop", "f": "boot"},
+      "th": ["bottle", "branch", "tank", "sack", "pulper"],
+      "sky": "dawn",
+      "snd": ["water", "machine", "sack", "birds"],
+      "at": [0.189, 6.695],
+      "say": {
+        "w": [
+          "",
+          "Local Robusta growers from the eight southern producer communities bring cherries; a worker feeds the washer. Cotton work shirts, dark trousers or printed skirts, caps or headscarves, rubber boots or sandals.",
+          "B",
+          [49, 50]
+        ],
+        "t": [
+          "Wet-coffee pulper and wash troughs",
+          "A waist-high hand-fed machine with hopper, drum and chute, beside rectangular concrete fermentation basins; red cherries at the intake, parchment beans in water, each basin knee-high beside a person.",
+          "B",
+          [49, 50]
+        ]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "mic", "r": "delegate"}, {"g": "clap", "r": "delegate"}],
+      "pw": {"g": "blouse", "c": "#dccaa4", "l": "trouser", "d": "#8a7560", "x": [["jacket", "#8a6a4a"]]},
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#8a7560"},
+      "no": ["trophy"],
+      "th": ["microphone", "cups"],
+      "sky": "day",
+      "snd": ["voices", "paper", "chairs", "clap"],
+      "nm": "BEXCO Exhibition Center 1, Busan",
+      "o": "KR",
+      "at": [35.169, 129.136],
+      "say": {
+        "p": [
+          "BEXCO Exhibition Center 1, Busan",
+          "A vast, low hall, 243 by 108 metres, with a sloping roof, glass-curtain-wall frontage, exposed angular steel trusses and varied cubic glazing; connected BEXCO wings flank it, and a broad outdoor plaza fronts it.",
+          "A",
+          [52, 53]
+        ],
+        "w": [
+          "",
+          "Twenty-one Committee state representatives sit in the plenary; a chair presides, one São Tomé and Príncipe delegate speaks at the microphone, and the room applauds.",
+          "C",
+          [54, 52]
+        ],
+        "t": ["", "Decision 48 COM 8B.14: a white A4 sheet with black print, hand-sized beside a delegate.", "C", [55, 52]],
+        "x": [1, "2026; Busan, South Korea; 48th session, not 49th.", [55, 56]]
+      }
+    }
+  },
+  "f": [
+    [1750, 1816, "variant-of-the-flag-of-portugal-1750-1816", "Portuguese flag", 0],
+    [1834, 1910, "flag-of-portugal-1834-1910", "Flag of Portugal", 0],
+    [1911, 1975, "flag-of-portugal", "Flag of Portugal", 0],
+    [1975, 9999, "flag-of-sao-tome-and-principe", "Flag of São Tomé and Príncipe", 0],
+    [2000, 9999, "flag-of-sao-tome-and-principe", "National flag of São Tomé and Príncipe", 0]
+  ],
+  "far": {
+    "KR": {
+      "n": "South Korea",
+      "r": "Asia",
+      "s": "Eastern Asia",
+      "l": "ko",
+      "la": 36.385,
+      "g": "small",
+      "f": [
+        [1883, 1896, "flag-of-korea-18821910", "Taegeukgi (Joseon national flag)", 0],
+        [1910, 1945, "flag-of-japan", "Japanese national flag (Hinomaru)", 0],
+        [1962, 1984, "flag-of-south-korea-19491984", "National flag of South Korea (Taegeukgi)", 0],
+        [1984, 1997, "flag-of-south-korea-19841997", "National flag of South Korea (Taegeukgi)", 0],
+        [1997, 1999, "flag-of-south-korea-19972011", "National flag of South Korea (Taegeukgi)", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#50719a",
+            "l": "trouser",
+            "d": "#50719a",
+            "x": [["jacket", "#8a6a4a"], ["cardigan", "#50719a"], ["ear", "#d9a93c"]]
+          },
+          "m": {"g": "shirt", "c": "#48464a", "l": "trouser", "d": "#48464a", "r": "crop"},
+          "h": {"n": 5, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "brick",
+            "c": "#b0493a",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "d": "#6d93b0",
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "truck", "c": "#efe9da"},
+          "b": {"k": "freighter"},
+          "say": {
+            "w": [
+              "평상복",
+              "Soft 니트 or cardigan, wide-leg trousers or straight denim, long coat in cool weather; uncovered head, dark straight or tied hair, white 운동화 or loafers, small earrings.",
+              "B",
+              ["https://snaza.app/journal/korean-fashion", "https://www.kstarfashion.com/ko-kr/articles/228223"]
+            ],
+            "m": [
+              "평상복",
+              "Plain white 면 티셔츠 under an open loose shirt, charcoal straight trousers or dark jeans, white leather 운동화; short dark hair, clean-shaven, bareheaded.",
+              "B",
+              ["https://snaza.app/journal/korean-fashion"]
+            ],
+            "h": [
+              "아파트",
+              "Tall, rectangular concrete apartment block, flat roof, repeated rows of dark-framed windows and shallow balconies, pale gray or cream exterior.",
+              "B",
+              ["https://www.korea.kr/common/download.do?fileId=198515760&tblKey=GMN"]
+            ],
+            "s": [
+              "",
+              "카페: three-storey café front, aged red brick, broad glazed grid windows, glass entry, pale sky-blue trim, warm light behind the glass; a compact urban storefront.",
+              "A",
+              ["https://www.interndeco.com/projects/project-144096635"]
+            ],
+            "l": [
+              "현대 포터 II",
+              "Compact cab-over one-ton truck, two axles, four wheels, open cargo bed, usually white.",
+              "B",
+              [
+                "https://www.cvinfo.com/news/articleView.html?idxno=32271",
+                "https://www.cvinfo.com/news/articleView.html?idxno=5157"
+              ]
+            ],
+            "b": [
+              "",
+              "Coastal freight ship.",
+              "B",
+              [
+                "https://www.cvinfo.com/news/articleView.html?idxno=32271",
+                "https://www.cvinfo.com/news/articleView.html?idxno=5157"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

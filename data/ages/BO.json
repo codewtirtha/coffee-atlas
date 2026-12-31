@@ -1,0 +1,480 @@
+{
+  "ages": {
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "L",
+        "h": "bowler",
+        "e": "#2f2b30",
+        "r": "braids",
+        "f": "sandal",
+        "x": [["cloak", "#2f2b30"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#d9c49a",
+        "p": "stripe",
+        "l": "trouser",
+        "d": "#2d3d5c",
+        "q": "stripe",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["poncho", "#d9c49a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Chola",
+          "Cotton blouse and underskirt, heavy wool pollera, long manta, black bombín, long dark braids, leather ojotas and a metal pfichi pin.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "Aymara farmer",
+          "Beige shirt, navy wool chuta trousers, striped animal-wool poncho, beige-and-brown earflapped chuyu, short dark hair, clean-shaven, leather ojotas.",
+          "B",
+          [64, 66]
+        ],
+        "h": [
+          "Casa",
+          "Compact, one-storey adobe dwelling with earth-brown walls, a green roof of local vegetation, a timber door and small windows.",
+          "B",
+          [62, 63]
+        ]
+      }
+    },
+    "1960": {
+      "m": {
+        "g": "shirt",
+        "c": "#d9c49a",
+        "p": "stripe",
+        "l": "trouser",
+        "d": "#2d3d5c",
+        "h": "cap",
+        "e": "#d9c49a",
+        "f": "sandal",
+        "x": [["poncho", "#2d3d5c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#bf9160",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "steamer"},
+      "say": {
+        "m": [
+          "",
+          "Aymara man: knitted chuyu earflap cap; beige shirt; multicolored animal-hair striped poncho; navy wool carzon de chuta trousers; beige leather ojotas with red and green details.",
+          "B",
+          [64]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Small, one or two rooms; mud-brick walls, tiny windows, a medium door, straw or red-clay-tile roof; earth-brown walls and red roof.",
+          "B",
+          [63]
+        ],
+        "l": ["Camión de carga", "Road freight truck, cab, rear cargo body and pneumatic wheels.", "A", [67]],
+        "b": ["", "Steamer on Lake Titicaca.", "A", [67]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "bowler",
+        "e": "#3b3a40",
+        "r": "braids",
+        "x": [["cloak", "#7c5a44"], ["shawl", "#8a5a38"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#433f49", "r": "crop", "x": [["jacket", "#8d8d8a"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "artic", "c": "#41658a"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Mujer de pollera",
+          "Small felt bombín set high; long hair in two braids tied with tullmas; fitted long-sleeved blouse, warm chompa and fringed manta fixed by a topo; pleated pollera over enaguas, striped aguayo, flat leather shoes and earrings.",
+          "A",
+          [70, 71]
+        ],
+        "m": [
+          "Varón paceño",
+          "Short dark hair, clean-shaven; long-sleeved collared shirt over a camiseta, chompa and jacket, usually in gray, black or ochre; dark trousers and sturdy walking shoes.",
+          "B",
+          [72, 73]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Modest one-storey rural home; earth-and-straw walls, often plastered, a corrugated metal roof, small square openings and a plain wooden door; brown earth or pale plaster.",
+          "B",
+          [68, 69]
+        ],
+        "l": [
+          "Camión de carga",
+          "Articulated road truck with a tall cab, box trailer, several axles and black tires, typically white or gray.",
+          "C",
+          [74, 75]
+        ],
+        "b": ["Barcaza fluvial", "Long, flat-bottomed cargo barge pushed in a river convoy.", "C", [74, 75]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "write", "h": "pen"}, {"g": "write", "h": "pen"}, {"g": "write", "h": "pen", "r": "minister"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#eae0c8",
+        "n": "M",
+        "h": "felt",
+        "e": "#f6f0e1",
+        "r": "braids",
+        "f": "sandal",
+        "x": [["shawl", "#f6f0e1"]]
+      },
+      "th": ["book", "scroll", "ink", "sign", "flag", "branch"],
+      "sky": "day",
+      "snd": ["voices", "paper", "market", "pen"],
+      "nm": "Ucureña rally grounds, Cochabamba",
+      "wd": "LA TIERRA PERTENECE A AQUEL QUE LA TRABAJA",
+      "at": [-17.58, -65.908],
+      "say": {
+        "p": [
+          "Ucureña rally grounds, Cochabamba",
+          "Open tan field with a modest, unpainted four-board platform; the green-yellow-red flag, flowers and fruit stand above it, and the plain ground continues into the valley around the crowd.",
+          "B",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "Roughly 200,000 campesinos gather; the president reads and signs, ministers sign, one peasant offers a ch’uspa and another pins a medal.",
+          "B",
+          [33, 35]
+        ],
+        "t": [
+          "Decreto-Ley de Reforma Agraria",
+          "A thin printed-paper folio with black text and ink signatures, held near the reader; a flat four-board platform stands beneath it, with the national flag, flowers and fruit.",
+          "B",
+          [33]
+        ],
+        "x": [
+          0,
+          "2 Aug. 1953, Ucureña; Yungas implementation began 1956, Caranavi settlement followed in the 1960s.",
+          [33, 36]
+        ]
+      }
+    },
+    "1": {
+      "in": "office",
+      "b": {"n": 8, "p": "block", "w": "glass", "c": "#9fb6b8", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {
+          "g": "write",
+          "h": "pen",
+          "r": "delegate",
+          "s": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#433f49",
+            "x": [["jacket", "#433f49"], ["tie", "#4a5a3a"]]
+          }
+        },
+        {"g": "point", "r": "clerk"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"], ["tie", "#4a5a3a"]]},
+      "th": ["scroll", "book", "ink", "sack"],
+      "sky": "day",
+      "snd": ["pen", "paper", "voices", "type"],
+      "nm": "United Nations Headquarters, New York",
+      "wd": "International Coffee Agreement, 1962",
+      "o": "US",
+      "at": [40.75, -73.968],
+      "say": {
+        "p": [
+          "United Nations Headquarters, New York",
+          "The 39-storey, 87-m-wide Secretariat slab has green-blue glass curtain walls, white Vermont-marble end walls, aluminum frames and a flat roof; a curved flag approach and circular fountain pool lie in front, with Assembly and Conference wings beside it.",
+          "A",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "One Bolivian delegate signs at the treaty table, bareheaded with neatly combed hair: dark wool suit and trousers, white cotton shirt, restrained tie, black leather shoes; right hand moves a fountain pen while the left steadies the treaty.",
+          "C",
+          [39, 40]
+        ],
+        "t": [
+          "International Coffee Agreement, 1962",
+          "A thin pale-paper treaty folio with black print, signature lines and dark-ink signatures; a black fountain pen lies beside it, the open pages spread about as wide as the signer’s hands.",
+          "C",
+          [39, 40]
+        ],
+        "x": [0, "Signed 28 Sep. 1962; accession 24 Oct. 1967; 1962/63 figure 20,000 bags.", [40, 39]]
+      }
+    },
+    "2": {
+      "in": "works",
+      "who": [{"g": "lift", "h": "ledger", "r": "clerk"}, {"g": "serve", "h": "scroll", "r": "delegate"}],
+      "no": ["roaster", "packets", "tins"],
+      "th": ["ledger", "crate", "ink", "certificate"],
+      "sky": "day",
+      "snd": ["paper", "pen", "chairs", "street"],
+      "sg": "COBOLCA",
+      "wd": "Comité Boliviano del Café",
+      "at": [-16.49, -68.119],
+      "say": {
+        "t": [
+          "COBOLCA",
+          "The committee allocated export quotas. A hand-sized paper quota ledger and origin sheets, cream stock, dark ink, plain covers.",
+          "B",
+          [41, 42]
+        ],
+        "x": [0, "1972; created 29 September.", [43]]
+      }
+    },
+    "3": {
+      "who": [{"g": "pour", "h": "branch", "r": "grower"}, {"g": "crank", "r": "worker"}, {"g": "lift", "h": "sack"}],
+      "th": ["branch", "sack"],
+      "sky": "grey",
+      "snd": ["beans", "chairs", "birds", "insects"],
+      "sg": "ANPROCA",
+      "at": [-16.301, -67.608],
+      "say": {
+        "t": [
+          "ANPROCA",
+          "The local hand-cranked wooden coffee pulper, waist-high, boxlike hopper and side crank turning, beside a plain coarse-burlap bean sack knee-high.",
+          "B",
+          [44]
+        ],
+        "x": [0, "1976; Resolution 181364 dated 5 March.", [45, 44]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {"n": 2, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "lift", "h": "medal"},
+        {"g": "drink", "h": "cup", "r": "cupper"},
+        {"g": "write", "h": "pen", "r": "judge", "a": 1}
+      ],
+      "th": ["trophy", "crate", "cups"],
+      "sky": "late",
+      "snd": ["cups", "clap", "market", "voices"],
+      "nm": "Hotel ballroom, Santa Cruz",
+      "at": [-17.8, -63.183],
+      "say": {
+        "p": [
+          "Hotel ballroom, Santa Cruz",
+          "The broad, low modern hotel frontage has two storeys, pale stucco walls, a flat roof, central glazed doors and regular windows; paved forecourt, palms left, clipped lawn right.",
+          "C",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "Sixty growers gather for the finals; twenty cuppers taste and score; Mery Maldonado mounts the stage for the prize. She wears a layered pollera and braids; farmers wear work clothes, one man a battered cap and harvest sack.",
+          "B",
+          [46]
+        ],
+        "x": [0, "2004, Bolivia’s first Cup of Excellence.", [48, 46]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "who": [{"g": "drink", "h": "cup"}, {"g": "write", "h": "pen"}, {"g": "point", "h": "sack"}],
+      "pw": {"g": "blouse", "c": "#2f2b30", "l": "trouser", "d": "#6f6558", "x": [["apron", "#2f2b30"]]},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#8a6a4a", "x": [["apron", "#2f2b30"]]},
+      "no": ["cups"],
+      "th": ["letter", "sack"],
+      "sky": "day",
+      "snd": ["cups", "type", "pen", "voices"],
+      "nm": "Calama Marka, Calama, Caranavi, Bolivia",
+      "at": [-15.834, -67.566],
+      "say": {
+        "p": [
+          "Calama Marka, Calama, Caranavi, Bolivia",
+          "A 4.5-hectare coffee farm on steep, shaded Yungas slopes; Typica shrubs under taller shade trees, humid green forest around, uneven earth underfoot.",
+          "B",
+          [49, 50]
+        ],
+        "w": [
+          "",
+          "Twenty international jurors cup, compare and score the coffees, led by Paul Songer. Women and men in red or black cupping aprons over plain shirts and trousers, with closed shoes; spoons, clipboards and Styrofoam spit cups in hand.",
+          "B",
+          [51, 46]
+        ],
+        "x": [0, "2005 Bolivia Cup of Excellence; Calama Marka won.", [52, 53]]
+      }
+    },
+    "7": {
+      "who": [{"g": "lift", "r": "minister"}, {"g": "walk", "r": "winner"}, {"g": "point", "h": "pot", "r": "judge"}],
+      "th": ["letter", "trophy", "cups"],
+      "sky": "day",
+      "snd": ["fire", "chairs", "clap", "cups"],
+      "at": [-15.834, -67.566],
+      "say": {"x": [1, "Caranavi, not La Paz; 2015 competition.", [54, 55]]}
+    },
+    "8": {
+      "in": "office",
+      "b": {"n": 7, "p": "block", "w": "plaster", "c": "#dfd0b0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "serve"}, {"g": "point", "h": "pot", "r": "clerk"}, {"g": "serve", "h": "box"}],
+      "no": ["crane"],
+      "th": ["computer", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["type", "voices", "chairs", "cups"],
+      "nm": "Ministry of Foreign Affairs (Cancillería), La Paz",
+      "wd": "Taza de Calidad Café Presidencial 2021",
+      "at": [-16.495, -68.134],
+      "say": {
+        "p": [
+          "Ministry of Foreign Affairs (Cancillería), La Paz",
+          "The 1925 corner block at Ingavi–Junín has an eclectic French facade and chamfered entrance, tall windows and a parapet; an eight-storey annex rises beside it, with a mural on the entry-side wall; paved central streets and government blocks surround it.",
+          "B",
+          [56, 57]
+        ],
+        "t": [
+          "VII Taza Presidencial microlots",
+          "21 green-coffee lots above 86 points appear as flat lot records on a laptop screen; the highest-scoring coffee was washed red Catuai. Buyers arrange export and transport, so no dockside crane or truck belongs in the auction room.",
+          "B",
+          [58, 59]
+        ],
+        "x": [1, "2021 VII auction in La Paz; top-scoring lot was washed red Catuai, not Geisha or Pacamara.", [58, 60]]
+      }
+    }
+  },
+  "f": [
+    [1851, 9999, "flag-of-bolivia", "Bolivian national flag", 0],
+    [1962, 1990, "flag-of-bolivia", "Bolivian civil national flag", 0],
+    [1962, 1990, "flag-of-bolivia-state", "Bolivian state flag", 1],
+    [2000, 9999, "flag-of-bolivia-state", "State tricolour with coat of arms", 1],
+    [2004, 9999, "flag-of-bolivia", "Civil tricolour", 0],
+    [2009, 9999, "banner-of-the-qulla-suyu-1979", "Wiphala", 0],
+    [2017, 9999, "bandera-reivindicacion-maritima-bolivia", "Maritime Claim Flag", 0]
+  ],
+  "far": {
+    "US": {
+      "n": "United States",
+      "r": "Americas",
+      "s": "Northern America",
+      "l": "en",
+      "la": 39.538,
+      "g": "yes",
+      "f": [
+        [1825, 1836, "flag-of-the-united-states-1822-1836", "24-star flag of the United States", 0],
+        [1836, 1836, "flag-of-the-united-states-1836-1837", "25-star flag of the United States", 0],
+        [1850, 1851, "flag-of-the-united-states-18481851", "30-star United States flag", 0],
+        [1851, 1858, "flag-of-the-united-states-18511858", "31-star United States flag", 0],
+        [1858, 1859, "flag-of-the-united-states-18581859", "32-star United States flag", 0],
+        [1859, 1861, "flag-of-the-united-states-18591861", "33-star United States flag", 0],
+        [1861, 1863, "flag-of-the-united-states-18611863", "34-star United States flag", 0],
+        [1863, 1865, "flag-of-the-united-states-18631865", "35-star United States flag", 0],
+        [1865, 1867, "flag-of-the-united-states-18651867", "36-star United States flag", 0],
+        [1867, 1877, "flag-of-the-united-states-18671877", "37-star United States flag", 0],
+        [1877, 1890, "flag-of-the-united-states-18771890", "38-star United States flag", 0],
+        [1890, 1891, "flag-of-the-united-states-18901891", "43-star United States flag", 0],
+        [1891, 1896, "flag-of-the-united-states-18911896", "44-star United States flag", 0],
+        [1896, 1908, "flag-of-the-united-states-18961908", "45-star United States flag", 0],
+        [1898, 1959, "flag-of-hawaii", "Hawaiian territorial flag", 0],
+        [1908, 1911, "flag-of-the-united-states-19081912", "46-star United States flag", 0],
+        [1912, 1959, "flag-of-the-united-states-1912-1959", "United States 48-star flag", 0],
+        [1960, 9999, "flag-of-the-united-states-ddd-f-416e-specifications", "50-star United States flag", 0],
+        [2000, 2026, "flag-of-the-united-states", "Flag of the United States", 0]
+      ],
+      "ages": {
+        "1960": {
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#96693f",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 2,
+            "p": "court",
+            "w": "brick",
+            "c": "#ad6246",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "a": "#b0493a",
+            "x": ["awn", "sign", "yard"],
+            "z": "m",
+            "sh": 1
+          },
+          "say": {
+            "h": [
+              "",
+              "Ranch house.",
+              "B",
+              [
+                "https://www.apartmenttherapy.com/american-style-150743?img_idx=12",
+                "https://www.in.gov/dnr/historic-preservation/files/hp-Postwar_Ref_Guide_Housing.PDF"
+              ]
+            ],
+            "s": [
+              "Caffé Espresso",
+              "Brick-walled, two-storey café with Spanish-tile roof trim; recessed floor-to-ceiling glass entrance, purple-and-red striped awning, gold circular saw-toothed hanging sign.",
+              "A",
+              ["https://berkeleyplaques.org/e-plaque/caffe-expresso"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

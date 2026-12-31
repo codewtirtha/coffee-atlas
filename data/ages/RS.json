@@ -1,0 +1,401 @@
+{
+  "ages": {
+    "0": {
+      "l": {"k": "horse", "c": "#80593c", "l": "bale"},
+      "b": {"k": "sloop"},
+      "say": {
+        "l": ["Packhorse", "Sturdy brown horse with a simple saddle and bundled loads.", "C", [47, 48]],
+        "b": ["Gemi", "Small wooden river boat, propelled by oars or sail.", "C", [47, 48]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ccd2b3",
+        "r": "braid",
+        "x": [["sash", "#8a5a38"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#dccca4",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "fez",
+        "e": "#a5382b",
+        "r": "crop",
+        "x": [["vest", "#433f49"], ["sash", "#433f49"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["ver", "bay"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "row",
+        "w": "plank",
+        "c": "#6b5138",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["chi"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Marama",
+          "Plain headscarf over braided hair; linen košulja, loose gathered dimije and front-opening anterija, simple sash, flat leather shoes, little jewellery.",
+          "B",
+          [51, 36]
+        ],
+        "m": [
+          "Košulja",
+          "Long hemp shirt, loose woollen čaksire, dark jelek and broad woven sash; red fez over tucked hair, moustache and clean-shaven chin, leather shoes.",
+          "B",
+          [52, 53]
+        ],
+        "h": [
+          "Gradska kuća",
+          "Small two-storey timber frame filled with adobe, pale rendered walls, tiled roof with overhanging eaves, wooden doksat and porch, wooden door and small windows; brown wood, reddish tiles.",
+          "B",
+          [50]
+        ],
+        "s": [
+          "Ećim-Tomina kafana",
+          "Cellar and ground floor beneath one upper storey; timber-framed walls, two projecting street-front bays, ground-floor door and windows, red tiled roof with tall chimneys; dark wood and earth-colored infill.",
+          "B",
+          [49, 34]
+        ]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "r": "bun",
+        "x": [["sash", "#433f49"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#6b5a45",
+        "b": 1,
+        "x": [["jacket", "#2f2b30"], ["vest", "#8a7560"], ["tie", "#2f3d5c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["lamp", "noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "t": ["cezve", "t", "#fffaf0"],
+      "say": {
+        "w": [
+          "Ženska građanska nošnja",
+          "White linen košulja beneath a long, gathered fistan, fitted at the waist, with a short long-sleeved libade and broad bajader sash; dark fez or tepeluk with bareš, hair pinned beneath it, low leather shoes, small earrings.",
+          "B",
+          [51, 57]
+        ],
+        "m": [
+          "Gradska odeća",
+          "White high-collared shirt, medium tie, short black high-buttoned jacket with small lapels, plain vest and broad trousers, soft felt hat, leather shoes; short hair and a trimmed moustache.",
+          "B",
+          [58, 59]
+        ],
+        "h": [
+          "Gradska kuća",
+          "Modest single-storey L-shaped house behind a street gate; courtyard entry, pale plaster walls, tiled pitched roof, small shuttered windows.",
+          "B",
+          [55, 56]
+        ],
+        "s": [
+          "Kafana Proleće",
+          "Low, one-storey street front, pale plastered walls, pitched tiled roof, plain door and tall windows, no awning; a street lamp stood outside in 1880.",
+          "B",
+          [54, 28]
+        ],
+        "l": ["Volovska kola", "Two yoked oxen pulling an unpainted wooden four-wheeled cart laden with sacks.", "B", [60]],
+        "b": ["Danube and Sava", "Iron river barge for bulk goods.", "B", [60]]
+      }
+    },
+    "2000": {
+      "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "barge"},
+      "t": ["cezve", "c", "#fffaf0"],
+      "say": {
+        "h": ["Stan u stambenoj zgradi", "Compact flat in a multi-storey block.", "B", [62]],
+        "s": [
+          "Kafić",
+          "Street-level café in a historic building, with a restored wooden entrance door, a stained-glass façade window, and tiled terrace frontage.",
+          "A",
+          [61]
+        ],
+        "l": ["Kamion tegljač", "White tractor cab with a box semitrailer and black rubber wheels.", "B", [63, 64]],
+        "b": ["Rečna barža", "Long, low steel cargo vessel on the Danube.", "B", [63, 64]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "kettle", "w": 0}, {"g": "serve", "h": "cup", "w": 1}],
+      "th": ["pot", "crate", "lamp", "cups"],
+      "sky": "dusk",
+      "snd": ["water", "hoe", "wind"],
+      "nm": "Belgrade Fortress, Lower Town riverfront",
+      "at": [44.823, 20.449],
+      "say": {
+        "p": [
+          "Belgrade Fortress, Lower Town riverfront",
+          "A pale-gray stone curtain, about 1.5 m thick, runs beside the water, broken by a breach and squat towers; Upper Town rises behind, bare riverbank before it. Late summer 1521.",
+          "B",
+          [33]
+        ],
+        "x": [1, "29 August 1521, Ottoman conquest of Belgrade. “Nebojša” is a later tower name.", [33]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "who": [{"g": "lift", "h": "tray", "r": "server"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "point"}],
+      "th": ["tray", "fire"],
+      "sky": "dusk",
+      "snd": ["cups", "type", "fire", "voices"]
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["chi", "bay", "yard"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "lift", "h": "tray", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "pour", "h": "cup", "w": 0, "r": "keeper"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "fez",
+        "e": "#a5382b",
+        "f": "sandal",
+        "x": [["vest", "#8a6a4a"], ["sash", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["cezve", "tray", "sugar"],
+      "sky": "dusk",
+      "snd": ["voices", "cups", "type", "fire"],
+      "nm": "Ećim-Tomina kafana, Belgrade (Kralja Petra, not Terazije)",
+      "sg": "Ećim-Tomina kafana",
+      "at": [44.818, 20.453],
+      "say": {
+        "p": [
+          "Ećim-Tomina kafana, Belgrade (Kralja Petra, not Terazije)",
+          "Timber-framed street-front house, cellar, ground-floor café and upper storey, two façade oriels, tiled roof and tall chimneys; the cathedral stood opposite, garden and well behind.",
+          "B",
+          [34, 28]
+        ],
+        "w": ["", "Male patrons sit and talk; the kafedžija tends coffee and a server carries cups.", "B", [35, 36]],
+        "t": [
+          "Džezva",
+          "Small copper, long-handled pot, broad at base and narrowed at the neck; hot, unsugared coffee pours into tiny handleless porcelain fildžani in metal zarfs, set on a round copper tray; a long-stemmed chibuk rests by the cup.",
+          "B",
+          [37, 38]
+        ],
+        "x": [
+          0,
+          "Terazije settlement began 1837; Makedonska’s 21-kafana count is late 19th century; this kafana was at Kralja Petra.",
+          [34, 39]
+        ]
+      }
+    },
+    "3": {
+      "in": "store",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["chi", "bay", "yard"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "server"},
+        {"g": "pour", "w": 0, "r": "keeper"},
+        {"g": "serve", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "fez",
+        "e": "#a5382b",
+        "f": "sandal",
+        "x": [["vest", "#8a6a4a"], ["sash", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["roaster"],
+      "th": ["cezve", "fire", "sugar", "tray"],
+      "sky": "grey",
+      "snd": ["cups", "voices", "fire"],
+      "nm": "Ećim-Tomina kafana, Belgrade",
+      "sg": "Ećim-Tomina kafana",
+      "at": [44.818, 20.453],
+      "say": {
+        "p": [
+          "Ećim-Tomina kafana, Belgrade",
+          "Timber-framed street-front house, cellar, ground-floor café and upper storey, two façade oriels, tiled roof and tall chimneys; the cathedral stood opposite, with garden, courtyard and well behind.",
+          "B",
+          [34, 28]
+        ],
+        "w": ["", "Male patrons sit and talk; the kafedžija tends coffee and a server carries cups.", "B", [35, 36]],
+        "t": [
+          "Džezva",
+          "Small copper, long-handled pot, broad at base and narrowed at the neck; hot, unsugared coffee pours into tiny handleless porcelain fildžani in metal zarfs, set on a round copper tray; a long-stemmed chibuk rests by the cup.",
+          "B",
+          [37, 38]
+        ],
+        "x": [1, "House built 1823; tavern opened 1826 as Ećim-Tomina, not 1833.", [34, 40]]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "m"},
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "serve", "h": "tray", "w": 0, "r": "server"},
+        {"g": "wave", "h": "lamp", "w": 0, "r": "patron"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "bowler",
+        "e": "#6b5a45",
+        "r": "crop",
+        "x": [["frock", "#433f49"], ["vest", "#8a7560"]]
+      },
+      "sex": "m",
+      "th": ["pot", "crate", "tray", "lamp"],
+      "sky": "dusk",
+      "snd": ["voices", "cups", "street"],
+      "nm": "Kafana “Kod Skupštine” (later accounts",
+      "sg": "Kafana Kod Skupštine",
+      "at": [44.808, 20.463],
+      "say": {
+        "p": [
+          "Kafana “Kod Skupštine” (later accounts",
+          "Proleće/Hamburg), Belgrade: a modest one-storey street-front, brick and pale limewashed, under a timber roof of flat clay tiles, with a front door and paired sash windows; low neighbors flank a dusty road.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "A cluster of male guests gathers at the doorway; most peer through soot-darkened glass, then cheer. The keeper points toward the lamp; one server brings coffee.",
+          "B",
+          [41, 4]
+        ],
+        "t": [
+          "Džezva",
+          "Hand-high copper coffee pot, round belly narrowing to a lip, projecting spout and long handle; small glazed ceramic fildžani, palm-sized, cluster on a shallow metal tray; a few cups rest on a wooden table.",
+          "B",
+          [30, 43]
+        ],
+        "x": [1, "1880 traditionally reported; 1881 also claimed; date disputed.", [44, 45]]
+      }
+    }
+  },
+  "f": [
+    [1835, 1882, "civil-flag-of-serbia", "Civil flag of the Principality of Serbia", 1],
+    [1878, 1882, "flag-of-serbia-18351882", "State flag of the Principality of Serbia", 1],
+    [2000, 2004, "flag-of-serbia-19922004", "Serbian tricolour", 0],
+    [2004, 2010, "flag-of-serbia-20042010", "State Flag of Serbia", 1],
+    [2004, 2010, "civil-flag-of-serbia-20042010", "National Flag of Serbia", 0],
+    [2010, 9999, "flag-of-serbia", "State Flag of Serbia", 1],
+    [2010, 9999, "civil-flag-of-serbia", "National Flag of Serbia", 0]
+  ]
+}

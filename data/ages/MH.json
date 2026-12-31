@@ -1,0 +1,275 @@
+{
+  "ages": {
+    "1920": {
+      "w": {"g": "dress", "c": "#dccaa4", "n": "M", "f": "bare"},
+      "m": {"g": "shirt", "c": "#4f7f55", "l": "trouser", "d": "#4b6fa0"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "coral",
+        "c": "#ead9b4",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "handcart"},
+      "b": {"k": "outrigger", "s": 1},
+      "say": {
+        "w": [
+          "Wahu",
+          "Imported-cloth dress with shortened skirt, defined waist, short puff sleeves and open neckline; crocheted slip hem showing below; usually barefoot.",
+          "B",
+          [20]
+        ],
+        "m": [
+          "",
+          "Blue dungarees or green cotton shirt and trousers, often Navy clothing; at work the shirt was often off; bare feet or G.I. shoes.",
+          "B",
+          [20]
+        ],
+        "h": [
+          "Iem",
+          "Small rectangular house, about 12 by 15 feet; pandanus-thatch roof, thatched or woven-leaf walls with shuttered openings, on low posts over coral and mats.",
+          "B",
+          [25, 20]
+        ],
+        "l": [
+          "Two-wheeled handcart",
+          "Light Japanese-era pipe frame, rubber-tired spoked wheels, pushed by one or two men with goods or copra.",
+          "B",
+          [25]
+        ],
+        "b": ["", "Sail-equipped outrigger canoe.", "B", [25]]
+      }
+    },
+    "2000": {
+      "w": {"g": "hubbard", "c": "#cbbfd0", "n": "M", "s": "s", "f": "sandal"},
+      "m": {"g": "tee", "c": "#cbbfd0", "l": "trouser", "d": "#8a6a4a", "s": "s", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Wahu (muumuu)",
+          "A loose, short-sleeved, below-knee dress of light cotton or quick-drying polyester, often brightly patterned; simple sandals.",
+          "B",
+          [39, 40]
+        ],
+        "m": [
+          "T-shirt",
+          "A lightweight tee or open-neck aloha shirt, worn untucked with long trousers; sandals or athletic shoes.",
+          "B",
+          [41, 42]
+        ],
+        "h": [
+          "",
+          "Eṃ: a modest, compact concrete-walled house with timber-framed windows and doors and a corrugated galvanized-metal roof; cement-grey walls, unpainted silver roofing.",
+          "B",
+          [37, 38]
+        ],
+        "l": [
+          "One-ton truck",
+          "A small road-freight truck for local loads; prime movers haul wheeled container chassis from Delap Dock.",
+          "B",
+          [43, 44]
+        ],
+        "b": ["", "MISCO inter-island cargo vessel carries freight between Majuro and outer islands.", "B", [43, 44]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "lattice",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "basket"}, {"g": "serve", "h": "box"}],
+      "pm": {"g": "shirt", "c": "#4f7f55", "l": "trouser", "d": "#4b6fa0", "f": "bare"},
+      "th": ["basket", "tins", "pot"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["steps", "voices", "surf", "leaves"],
+      "nm": "U.S. Navy village store, Majuro (Laura)",
+      "at": [7.138, 171.049],
+      "say": {
+        "p": [
+          "",
+          "U.S. Navy village store, Majuro (Laura): a narrow, low single-storey timber shop with plank walls, low corrugated roof, front door and screened window; thatch houses and coconut palms flank its coral path.",
+          "B",
+          [20, 24]
+        ],
+        "w": [
+          "",
+          "A shopper brings goods to the storekeeper, who passes out supplies. Marshallese women wear cotton Mother Hubbard dresses over petticoats and drawers, long hair tied back, barefoot.",
+          "B",
+          [24, 25]
+        ],
+        "x": [
+          0,
+          "U.S. civilian coffee rationing: November 1942–July 1943; Majuro Navy store after 1944 occupation.",
+          [26, 20]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "drink", "h": "cup", "r": "customer"}, {"g": "serve", "w": 1, "r": "waitress"}],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "shorts", "d": "#8a6a4a", "s": "s", "f": "sandal"},
+      "th": ["cups", "chairs", "pot"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["cups", "voices", "machine", "surf"],
+      "sg": "DAR Coffee Corner",
+      "wd": "DAR Coffee Corner",
+      "at": [7.11, 171.373],
+      "say": {
+        "w": [
+          "",
+          "Guests sit at tables; the keeper handles orders, and a waitress sits with guests to discuss the menu. Women wear loose cotton dresses covering shoulders and knees, long hair tied back, sandals.",
+          "B",
+          [27, 28]
+        ],
+        "x": [0, "2019, Uliga, Majuro.", [29, 30]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#dfcaa0",
+        "r": "flat",
+        "i": -1,
+        "o": "sash",
+        "x": ["bay"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "point", "h": "pot", "r": "barista"},
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "pour", "h": "kettle"}
+      ],
+      "no": ["roaster", "packets"],
+      "th": ["espresso", "bottle"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "Lazy Jays Café, Majuro",
+      "sg": "Lazy Jays Café",
+      "at": [7.084, 171.363],
+      "say": {
+        "p": [
+          "Lazy Jays Café, Majuro",
+          "A small beige shop in an open space beside the blue Attorney General’s Office; a low roof overhang and service window face a level roadside apron. Inside: bright white walls, timber furniture and breadfruit-leaf murals.",
+          "B",
+          [22, 31]
+        ],
+        "x": [0, "2021, Majuro, Marshall Islands.", [22, 32]]
+      }
+    },
+    "3": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["bay"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "serve", "h": "tray", "r": "baker"},
+        {"g": "lift", "h": "cup", "r": "guest"}
+      ],
+      "no": ["roaster"],
+      "th": ["tray"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["machine", "grinder", "cups", "market"],
+      "nm": "Annie’s Bakery, Majuro",
+      "sg": "Annie’s Bakery",
+      "at": [7.086, 171.372],
+      "say": {
+        "p": [
+          "Annie’s Bakery, Majuro",
+          "A small one-storey unit at the western end of Marshall Islands Resort’s Local Market, Delap; painted frontage, entry and service window beneath a roof overhang, level paved apron. Inside: counter and three small tables with chairs.",
+          "B",
+          [33, 31]
+        ],
+        "x": [0, "2024, Majuro, Marshall Islands.", [33, 34]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "coral",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "stevedore"}, {"g": "pick"}],
+      "no": ["crane"],
+      "l_b": {"k": "freighter"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["machine", "surf"],
+      "nm": "MSTCO warehouse, Delap Dock, Majuro",
+      "at": [7.086, 171.364],
+      "say": {
+        "p": [
+          "MSTCO warehouse, Delap Dock, Majuro",
+          "400-m² steel-frame, steel-clad shed; broad low front, gray ribbed walls, shallow corrugated roof, loading doors and high windows; flat coral-and-paved apron, quay ahead, fenced yard beside, power station and Tobolar east.",
+          "C",
+          [35, 36]
+        ],
+        "t": [
+          "Intermodal freight container carrying coffee",
+          "Corrugated steel long ribbed box, double end doors and corner castings; 20- or 40-foot type, about a person high and several people long, painted blue; ship unloads it, then a 40-ton reach-stacker shifts it over the apron.",
+          "C",
+          [35]
+        ],
+        "x": [0, "2024; Delap Dock, Majuro.", [35]]
+      }
+    }
+  },
+  "f": [
+    [1944, 1959, "flag-of-the-united-states-1912-1959", "United States flag (48 stars)", 0],
+    [2000, 9999, "flag-of-the-marshall-islands", "National flag of the Marshall Islands", 0]
+  ]
+}

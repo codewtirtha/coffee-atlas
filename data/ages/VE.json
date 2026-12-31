@@ -1,0 +1,468 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "veil",
+        "e": "#433f49",
+        "f": "bare",
+        "x": [["beads", "#8a3f78"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Saya and blouse",
+          "A loose cotton blouse and long skirt, with a dark manto or mantilla over tied hair; barefoot, wearing a bead strand and cross, sometimes earrings.",
+          "B",
+          [59, 60]
+        ],
+        "m": [
+          "Camisa and calzones",
+          "A loose cotton shirt and knee-length trousers, straw hat, short hair, clean-shaven face, and bare feet or alpargatas.",
+          "C",
+          [59, 61]
+        ],
+        "h": [
+          "Rancho",
+          "A small, low house of tapia or cane-and-mud, with a tile or straw roof, few small openings and plain earth-colored walls; often owner-built.",
+          "B",
+          [57, 58]
+        ],
+        "s": [
+          "Pulpería",
+          "A small, one-storey room in a house, earth-plastered walls beneath tile or thatch, a street door and barred serving window; one or two glass or wooden lamps light the entrance.",
+          "B",
+          [56, 57]
+        ],
+        "l": [
+          "Mula",
+          "A sturdy pack mule, brown or gray, with a simple pack saddle carrying cocuiza coffee sacks.",
+          "B",
+          [34, 62]
+        ],
+        "b": ["Balandra", "A small wooden coastal sailing vessel.", "B", [34, 62]]
+      }
+    },
+    "1850": {
+      "m": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "h": "straw", "e": "#dcbd7c", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "m": [
+          "Camisa and trousers",
+          "Plain shirt, straight trousers, dark saco, straw hat, leather shoes; short hair, with a close moustache or clean-shaven face.",
+          "B",
+          [67, 68]
+        ],
+        "h": [
+          "Casa de bahareque",
+          "Small rectangular rural house, stone-and-mud footing, cane-and-earth walls, steep thatch roof, one doorway and few or no small windows, earth-toned.",
+          "B",
+          [65, 66]
+        ],
+        "l": ["Mula", "Brown pack mule with a leather aparejo and rope-tied coffee sacks.", "B", [69, 70]],
+        "b": ["", "Coastal steamship for bulk cargo.", "B", [69, 70]]
+      }
+    },
+    "2000": {
+      "m": {"g": "shirt", "c": "#efe4c9", "p": "embr", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "b": 2},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "u": "stone",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "m"
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "t": ["sock", "c", "#fffaf0"],
+      "say": {
+        "m": [
+          "Guayabera",
+          "A lightweight shirt with two or four pockets and small embroidery, worn with jeans or slacks; bareheaded, short hair, clean-shaven or short beard, plain closed shoes.",
+          "B",
+          [73, 74]
+        ],
+        "h": [
+          "Casa andina",
+          "Square or rectangular, with a stone base, thick tapia walls, timber roof frame, cane and earth beneath local tile; wooden doors and windows, few openings, white walls and a blue or ochre plinth.",
+          "B",
+          [71, 72]
+        ],
+        "l": ["Gandola", "A road-freight truck with cab, trailer and several axles.", "B", [75, 76]],
+        "b": ["", "Ferries and freight ships move cargo along the coast and to the islands.", "B", [75, 76]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0}],
+      "pm": {"g": "gown", "c": "#2f2b30", "n": "L", "x": [["cloak", "#2f2b30"]]},
+      "sex": "m",
+      "th": ["crate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "birds", "insects"],
+      "nm": "Caroní mission garden, Santo Tomé de Guayana",
+      "wd": "El café, fruto tan apreciable",
+      "at": [8.31, -62.72],
+      "say": {
+        "p": [
+          "Caroní mission garden, Santo Tomé de Guayana",
+          "A low one-storey timber-and-bahareque mission house, palm-thatch roof, central plank door, small unglazed openings, ochre earth walls; level riverside clearing, dense green forest to either side.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One Jesuit planter receives and sets the young coffee plant. He wears an ankle-length black wool cassock, black cloak and biretta, close tonsure, dark stockings and leather shoes; he carries the plant in both hands.",
+          "B",
+          [29, 30]
+        ],
+        "x": [1, "1730 best supported; 1732 also given; Caracas planting 1783–84. Those came later.", [30, 28]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0}, {"g": "hoe", "h": "hoe", "w": 0}],
+      "pm": {"g": "gown", "c": "#2f2b30", "n": "L", "x": [["cloak", "#8a7560"]]},
+      "sex": "m",
+      "no": ["rows"],
+      "th": ["seedling", "hoe", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "water", "hoe"],
+      "nm": "Orinoco mission garden, Guayana",
+      "wd": "El café, fruto tan apreciable",
+      "say": {
+        "p": [
+          "Orinoco mission garden, Guayana",
+          "A cleared, level riverbank plot among fertile vegas; small one-storey chapel with bahareque walls, palm-leaf gable roof, plank door and few open windows, earth-toned; forest borders the clearing.",
+          "B",
+          [29, 31]
+        ],
+        "w": [
+          "",
+          "One Jesuit priest, Gumilla, sows the coffee. He wears a black wool cassock, cloak, biretta, close tonsure, dark stockings and leather shoes, holding seed and a wooden dibble.",
+          "B",
+          [29, 30]
+        ],
+        "x": [0, "1730 best supported; 1732 often repeated; Caracas 1783–84.", [30]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["steps", "hoe", "birds", "river"],
+      "at": [10.496, -66.854],
+      "say": {"x": [0, "1783 ornamental trials; formal planting followed in 1784.", [32, 33]]}
+    },
+    "3": {
+      "who": [{"g": "serve", "h": "plant", "r": "worker"}, {"g": "plant", "h": "plant"}],
+      "th": ["seedling", "basket", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["steps", "hoe", "leaves", "birds"],
+      "at": [10.496, -66.854],
+      "say": {
+        "t": [
+          "Coffee seedlings",
+          "Likely Coffea arabica, transplanted at about two feet tall in staggered beds roughly six feet apart; green leaves on flexible stems. A wood-shafted iron hoe loosens soil; a shallow woven basket carries seedlings, not cherries.",
+          "B",
+          [34, 32]
+        ],
+        "x": [0, "1784 planting venture; first Chacao crop in 1786.", [32, 34]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["bal"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "read", "h": "ledger", "r": "clerk"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a", "f": "sandal", "x": [["sash", "#8a7560"]]},
+      "th": ["scale", "sack", "ledger"],
+      "l_b": {"k": "schooner"},
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["sack", "ship", "chairs", "water"],
+      "nm": "Casa Factoría de La Guaira, La Guaira",
+      "at": [10.6, -66.933],
+      "say": {
+        "p": [
+          "Casa Factoría de La Guaira, La Guaira",
+          "A vast three-storey colonial block, about 1,300 m² at ground level, with broad balconies at the centre and corners; warehouses stand nearby below the steep hills.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Porters carry sacks to a launch; a clerk enters weights while a trader supervises. They wear rough undyed cotton or linen shirts, knee-breeches and waist sashes, broad hats, dark hair and simple leather sandals.",
+          "C",
+          [30, 37]
+        ],
+        "t": [
+          "La Guaira coffee",
+          "Dry beans in waist-high woven-fibre sacks, tied at the neck; a beam scale and wooden handcart serve the store. A broad wooden merchant sailing ship rides offshore, masts and square sails raised.",
+          "C",
+          [30, 38]
+        ],
+        "x": [1, "1785 begins regular exports, not the first recorded shipment (1755).", [30, 39]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "w": 1}, {"g": "lift", "h": "basket", "w": 1, "r": "worker"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "trouser", "d": "#6f6558", "h": "straw", "e": "#dcbd7c", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#8a6a4a", "h": "turban", "e": "#dccaa4", "f": "sandal"},
+      "sex": "w",
+      "th": ["seedling", "hoe", "basket", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Hacienda La Yegüera, Rubio",
+      "at": [7.702, -72.356],
+      "say": {
+        "p": [
+          "Hacienda La Yegüera, Rubio",
+          "Coffee rows begin on the sloping Carapo basin beneath taller shade trees.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "Local family cultivators prepare the first planting",
+          "One opens holes, another carries seedlings, a woman sets them in rows. Plain coarse cotton shirts and trousers or ankle-length skirts, straw hats or headcloths, dark hair and rope sandals; hands hold seedlings and a wooden dibble.",
+          "C",
+          [42, 43]
+        ],
+        "t": [
+          "La Yegüera coffee starts",
+          "Coffea arabica seedlings, hand-high, spaced in loose rows beneath taller shade trees; an iron hoe and wooden planting stick, seedlings in a woven basket. A mule with simple pack saddle carries tools.",
+          "C",
+          [40, 41]
+        ],
+        "x": [0, "La Yegüera, bought and planted in 1794; the town name Rubio came later.", [40, 44]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "crank"}, {"g": "lift", "h": "scoop"}, {"g": "point", "h": "pot"}],
+      "pm": {"g": "shirt", "c": "#e6d8b8", "l": "trouser", "d": "#7c5a44", "h": "felt", "e": "#6b5a45", "f": "sandal"},
+      "no": ["roaster", "packets"],
+      "th": ["kettle", "handmill"],
+      "sky": "day",
+      "snd": ["fire", "grinder", "street", "hooves"],
+      "nm": "Bernardo González's home, Caracas",
+      "at": [10.481, -66.904],
+      "say": {
+        "p": [
+          "Bernardo González's home, Caracas",
+          "A narrow, one-storey street-front house, whitewashed masonry, low tiled roof, timber door and shuttered windows; neighboring façades on both sides, paved street below, patio and kitchen behind.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "Two family workers",
+          "Bernardo roasts and grinds; Josefa works beside him in the home trade. He wears a coarse undyed shirt, drill trousers, cogollo hat and alpargatas; she wears a long loose cotton dress, headcloth and flat sandals, hair tucked back.",
+          "B",
+          [47, 48]
+        ],
+        "t": [
+          "Iron cauldron",
+          "Squat, round-bellied, smoke-dark, about knee-high and 20-kg capacity; hand-stirred over heat, no turning part. Coffee was ground and sold house-to-house.",
+          "B",
+          [49, 48]
+        ],
+        "x": [
+          0,
+          "The Fama de América name attached to a shop in 1926; the family home-roasting business began earlier.",
+          [48, 49]
+        ]
+      }
+    },
+    "8": {
+      "in": "hall",
+      "who": [{"g": "point", "r": "competitor"}, {"g": "serve", "h": "cup"}, {"g": "drink", "h": "cup", "r": "judge"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "long",
+        "f": "sneak",
+        "x": [["apron", "#bccbca"]]
+      },
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["grinder", "water", "press", "steam"],
+      "at": [10.481, -66.904],
+      "say": {
+        "w": [
+          "",
+          "Thirty-three competitors brew and present; Daniel is the 2016 winner; three blind judges taste, while Pietro Carbone organizes and announces.",
+          "B",
+          [50, 51]
+        ],
+        "x": [1, "2016 organizer calls it first; a later account dates Venezuela's first to 2015.", [50, 52]]
+      }
+    },
+    "9": {
+      "out": "farm",
+      "who": [{"g": "serve", "h": "box", "r": "clerk"}],
+      "no": ["cups", "trophy"],
+      "th": ["ledger", "scroll", "certificate"],
+      "sky": "day",
+      "snd": ["paper", "pen", "birds", "river"],
+      "nm": "Café de Boconó growing zone, Boconó",
+      "wd": "Café de Boconó",
+      "at": [9.253, -70.25],
+      "say": {
+        "p": [
+          "Café de Boconó growing zone, Boconó",
+          "Broad mountain slopes, green coffee plots under shade trees, ridges layered behind; coffee grows across 1,000–2,500 metres amid local water, climate and varied terrain.",
+          "B",
+          [53, 54]
+        ],
+        "t": [
+          "",
+          "Boletín de la Propiedad Industrial N.º 619: a rectangular paper leaf in a bound official register, dark printed type on pale paper, about hand-held size; Resolution 1533 names the coffee GI.",
+          "C",
+          [53]
+        ],
+        "x": [0, "Resolution 1533, 2022; announcement in 2023.", [53, 55]]
+      }
+    }
+  },
+  "f": [
+    [1717, 1785, "bandera-de-costas", "Spanish colonial military banner of New Granada (Bandera de Costas)", 2.2],
+    [1900, 1905, "flag-of-venezuela-1863-1905", "National flag of the United States of Venezuela", 0],
+    [1900, 1905, "state-flag-of-venezuela-1863-1905", "State flag of the United States of Venezuela", 1],
+    [1905, 1919, "flag-of-venezuela-1905-1930", "National flag of the United States of Venezuela", 0],
+    [1905, 1919, "state-flag-of-venezuela-1905-1930", "State flag of the United States of Venezuela", 1],
+    [2000, 2006, "flag-of-venezuela-1954-2006", "Seven-star national tricolour", 0],
+    [2006, 9999, "flag-of-venezuela", "Eight-star national tricolour", 0]
+  ]
+}

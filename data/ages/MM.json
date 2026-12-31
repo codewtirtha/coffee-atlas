@@ -1,0 +1,589 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "wrapskirt",
+        "d": "#2f7d74",
+        "q": "print",
+        "n": "L",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "sarong",
+        "d": "#dccaa4",
+        "n": "L",
+        "r": "topknot",
+        "b": 1,
+        "f": "sandal",
+        "x": [["jacket", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["stilt", "awn", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Htamein",
+          "Bright patterned cotton wrap skirt, nearly square and tied at the waist; short white cotton engyi jacket; light wooden sandals; simple gold jewelry.",
+          "B",
+          [52, 53]
+        ],
+        "m": [
+          "Paso",
+          "Bright cotton or silk waistcloth, wrapped and knotted, with short white cotton engyi jacket; gaung-baung of bright silk over a topknot; clean-shaven or faint moustache; wooden sandals.",
+          "B",
+          [52, 54]
+        ],
+        "h": [
+          "Ein",
+          "Small raised one-storey house on timber posts; split-bamboo floor, plaited bamboo-mat walls, steep elephant-grass thatch, open verandah and steps, open street-side, tan bamboo and straw.",
+          "B",
+          [50, 51]
+        ],
+        "s": [
+          "Zay stall",
+          "Open one-storey stall on a raised wooden platform, seller among wares; projecting thatch roof, grass-mat or sacking sides, bright cloth shade, no glazed windows or door, colored lantern light.",
+          "B",
+          [48, 49]
+        ],
+        "l": [
+          "Bullock ghari",
+          "Open brown wooden two-wheel cart behind a pair of brown bullocks, loaded with paddy sacks.",
+          "C",
+          [55, 56]
+        ],
+        "b": ["", "Coastal sailing boat.", "C", [55, 56]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#cbbfd0", "l": "wrapskirt", "d": "#345f9c", "q": "print", "n": "L", "r": "bun"},
+      "m": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#b98f66"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Htamein",
+          "Printed cotton wrap tucked at the side; long-sleeved, thin printed eingyi with a front opening; hair in a topknot, thanaka on the cheeks, gold ornaments.",
+          "B",
+          [60, 61]
+        ],
+        "m": [
+          "Paso",
+          "Dark checked cotton wrap folded and knotted at the waist, with a white stiff-collared shirt; cropped hair, bareheaded for work.",
+          "B",
+          [62, 63]
+        ],
+        "h": [
+          "Ein",
+          "Simple one-storey timber house raised on posts, with bamboo-mat walls, a grass or leaf-thatch roof, and small rectangular openings; natural wood and thatch colours.",
+          "B",
+          [58, 59]
+        ],
+        "s": [
+          "Laphet yay saing",
+          "Two storeys, ground-floor shop and upper residence; hipped and pitched roof, arched or rectangular openings, five-foot verandah.",
+          "B",
+          [27, 57]
+        ],
+        "l": ["Ox-cart", "Plain wooden two-wheeled cart drawn by bullocks.", "B", [64, 65]],
+        "b": ["", "Country river boat.", "B", [64, 65]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#2f7d74",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#ccd2b3",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8a6a4a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "shed",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": -1,
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#b98f66", "l": "sack"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Htamein and eingyi",
+          "A wrapped ankle-length skirt and waist-length blouse, often matching printed cotton; vivid floral cloth, side-tucked skirt, bare head, black hair tied back, thanaka on cheeks, flat sandals, little jewellery.",
+          "B",
+          [69, 70]
+        ],
+        "m": [
+          "Paso and eingyi",
+          "A dark checked or striped cotton wrap skirt tied in front, with a light short-sleeved button-front shirt; bareheaded, short black hair, usually clean-shaven, and simple sandals.",
+          "B",
+          [46, 62]
+        ],
+        "h": [
+          "Ein",
+          "A modest 20-by-30-foot raised rural house on timber posts, bamboo walls and floor, steep thatched roof, small open windows and stair; natural brown wood and pale thatch.",
+          "B",
+          [68]
+        ],
+        "s": [
+          "Lahpet-ye hsain",
+          "A single-storey roadside stall, open-fronted beneath a low timber roof, with simple wood or bamboo sides, no glazed shopfront, a blue canvas shade, and one bare hanging lamp.",
+          "B",
+          [66, 67]
+        ],
+        "l": [
+          "Ox cart",
+          "Yoked brown cattle pull a wooden bed on two large wooden wheels, carrying sacks or farm produce.",
+          "B",
+          [71, 72]
+        ],
+        "b": ["Irrawaddy cargo launch", "A long, low working boat carries goods on the river.", "B", [71, 72]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#d9912f",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#2f2b30",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#433f49",
+        "p": "check",
+        "l": "sarong",
+        "d": "#433f49",
+        "q": "check",
+        "n": "L",
+        "s": "s",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "panel",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "l": {"k": "tarp", "c": "#c8a04a", "t": "#a5382b"},
+      "b": {"k": "barge"},
+      "t": ["sock", "c", "#5f7f5c"],
+      "say": {
+        "w": [
+          "Htamein",
+          "Bareheaded, black hair tied back; a fitted cotton eingyi blouse above a bright printed, ankle-length cotton wrap tucked at the side, dark hem band; flat sandals, little jewellery.",
+          "B",
+          [77, 62]
+        ],
+        "m": [
+          "Paso",
+          "Bareheaded, short dark hair, clean-shaven; a short-sleeved shirt over a dark checked cotton longyi, folded and knotted at the front, with flat sandals.",
+          "B",
+          [77, 62]
+        ],
+        "h": [
+          "Ein",
+          "A modest raised, one-storey timber-and-bamboo house, woven brown wall panels, small open windows, and a broad gabled roof of thatch or corrugated metal.",
+          "B",
+          [75, 76]
+        ],
+        "s": [
+          "ကော်ဖီဆိုင်",
+          "A street-facing specialty shop at plaza level, its tall curved, floor-to-ceiling glass frontage opening views toward a central coffee counter; teak accents frame the modern frontage.",
+          "A",
+          [73, 74]
+        ],
+        "l": [
+          "Freight lorry",
+          "A six-wheel road truck with a covered cargo bed, carrying sacks and market goods.",
+          "B",
+          [78, 79]
+        ],
+        "b": ["", "Irrawaddy cargo barge.", "B", [78, 79]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["ver", "stilt"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "plant", "r": "worker"}, {"g": "point"}],
+      "th": ["seedling", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "leaves", "water"],
+      "nm": "Mergui coffee experimental garden, Myeik",
+      "at": [12.44, 98.6],
+      "say": {
+        "p": [
+          "Mergui coffee experimental garden, Myeik",
+          "A broad level clearing at the forest edge; low, one-storey raised timber-and-bamboo hut, open veranda, palm-thatch roof, plank door and shuttered openings, brown walls; coffee plots left, palms and dense trees right, damp bare earth.",
+          "B",
+          [23, 24]
+        ],
+        "x": [0, "C.1885–86, Mergui now Myeik.", [25, 26]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "plant", "r": "gardener"}, {"g": "serve", "h": "box", "r": "missionary"}],
+      "th": ["seedling", "basket", "packets", "horse"],
+      "l_l": {"k": "horsecart", "c": "#7a4a2e"},
+      "sky": "day",
+      "wx": ["mist", "wet"],
+      "snd": ["birds", "hoe", "chairs", "wheels"],
+      "nm": "Maymyo coffee garden, Pyin Oo Lwin",
+      "at": [22.035, 96.457],
+      "say": {
+        "p": [
+          "Maymyo coffee garden, Pyin Oo Lwin",
+          "Broad, one-storey colonial bungalow in red brick and timber, steep shingled gable, front veranda, central door and casement windows; pine and silver-oak trees flank the compound, garden beds slope over cool earth.",
+          "B",
+          [23, 27]
+        ],
+        "x": [0, "1930, Maymyo (now Pyin Oo Lwin).", [28, 29]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "point", "h": "branch", "r": "picker"},
+        {"g": "walk", "h": "basket", "r": "carrier"},
+        {"g": "point", "h": "branch"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#36487a",
+        "p": "stripe",
+        "l": "wrapskirt",
+        "d": "#dbb79c",
+        "q": "stripe",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#f6f0e1"
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "x": [["jacket", "#f6f0e1"]]
+      },
+      "th": ["basket", "branch", "drying"],
+      "sky": "dawn",
+      "snd": ["leaves", "paper", "steps", "hoe"],
+      "nm": "Chaungwe plantation, Naung Cho",
+      "at": [22.317, 96.8],
+      "say": {
+        "p": [
+          "Chaungwe plantation, Naung Cho",
+          "120-acre Arabica rows climb a sloping field under Grevillea shade; a low raised timber-and-bamboo store faces packed earth, with a steep thatch roof, plain brown walls, ladder-door, open window gaps; drying mats left, baskets right.",
+          "C",
+          [30, 31]
+        ],
+        "w": [
+          "Shan plantation hands work the rows",
+          "Women pick and sort cherries; carriers take them in back-baskets. Women wear native-cotton wrap skirts with narrow indigo stripes, short blouses and white folded turbans; men, loose trousers, jackets and white turbans.",
+          "B",
+          [32, 33]
+        ],
+        "t": [
+          "Arabica coffee",
+          "Head-high evergreen shrubs, opposite leaves, lateral boughs and red 10–15 mm cherries; the Myanmar guide’s 2.4 m row and 1.2 m plant spacing. Picked by hand into double-layer bamboo back-baskets; a pack bullock carries them.",
+          "C",
+          [30, 33]
+        ],
+        "x": [0, "1930–34; 1940 survey says Hsipaw State, FAO manual says Naung Cho.", [31, 34]]
+      }
+    },
+    "3": {
+      "in": "office",
+      "b": {
+        "n": 3,
+        "p": "court",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["col", "yard"],
+        "z": "m"
+      },
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "serve", "h": "tool"}],
+      "th": ["ink", "crate", "presswork"],
+      "sky": "day",
+      "snd": ["press", "paper", "steps"],
+      "nm": "Government Press Building, Rangoon",
+      "wd": "Report on the Administration of Burma",
+      "at": [16.866, 96.195],
+      "say": {
+        "p": [
+          "Government Press Building, Rangoon",
+          "Three-storey red-and-yellow rectangle opposite the Secretariat; tall windows, main Theinbyu entrance framed by Doric columns, open central courtyard and street frontage, with the courtyard behind the print façade.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "A Burmese compositor bends over a type case, setting metal sorts; plain cotton pinni jacket, dark longyi, leather sandals, short combed black hair, bare head, ink-stained fingers.",
+          "C",
+          [35, 37]
+        ],
+        "x": [0, "1935/36.", [38, 36]]
+      }
+    },
+    "4": {
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "pour", "h": "box", "r": "partner"}],
+      "th": ["seedling", "tins"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["water", "hoe", "leaves", "birds"],
+      "at": [22.332, 96.802],
+      "say": {"x": [0, "1968–1994: Ministry of Industry 1; Chaungwe, Naung Cho.", [30, 39]]}
+    },
+    "5": {
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "pour", "h": "box", "r": "partner"}, {"g": "point"}],
+      "th": ["seedling", "sack", "tins"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["water", "hoe", "leaves", "birds"],
+      "say": {
+        "t": [
+          "S 795 Arabica seedlings",
+          "Upright, paired dark-green leaves, 20–30 cm high, each in a black polyethylene nursery bag about 10 × 25 cm, soil visible at the top; bag reaches a worker’s lower shin.",
+          "B",
+          [30]
+        ],
+        "x": [0, "1987: UNFDAC Phase III.", [30, 40]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 4,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "yard"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "official"},
+        {"g": "point", "h": "pot", "r": "colleague"},
+        {"g": "point", "h": "pen"}
+      ],
+      "th": ["book", "map"],
+      "sky": "day",
+      "snd": ["paper", "pen", "voices", "birds"],
+      "nm": "Ministers’ Office (the Secretariat), Yangon",
+      "at": [16.774, 96.166],
+      "say": {
+        "p": [
+          "Ministers’ Office (the Secretariat), Yangon",
+          "Broad red-brick, multi-storey Victorian government block, repeated tall sash windows, pitched tiled roof and arched entries; iron fence and garden trees to the left, street gate to the right, paved approach.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "Government officials review the acreage plan, one pointing from Pyin Oo Lwin toward Naung Cho. They wear pale cotton shirts, checked longyis, sandals, bare heads and short dark hair; one holds a paper file and pencil.",
+          "C",
+          [30, 43]
+        ],
+        "t": [
+          "Myanmar Government Strategic Coffee Development Plan",
+          "A folded cream-paper booklet with acreage tables and a regional map, forearm-wide and held at waist height; plain file cover, printed grid and map outline.",
+          "B",
+          [30]
+        ],
+        "x": [1, "100,000-acre plan began in 2002; strategy set in 2004, not 1998.", [41, 44]]
+      }
+    },
+    "7": {
+      "in": "office",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#e3bd62",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "d": "#7d9b72",
+        "x": ["ver", "arc"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "r": "founder"}, {"g": "pour", "h": "tray"}],
+      "th": ["letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["rain", "water", "paper", "voices"],
+      "nm": "Myanmar Coffee Association office, Pyin Oo Lwin",
+      "at": [22.035, 96.459],
+      "say": {
+        "p": [
+          "Myanmar Coffee Association office, Pyin Oo Lwin",
+          "Typical two-storey shop-house, yellow brick-and-timber walls, green trim, hipped roof, arched ground-floor opening, rectangular upper windows and five-foot verandah; adjoining storefronts flank it, set back from aligned street paving.",
+          "B",
+          [45, 27]
+        ],
+        "w": [
+          "",
+          "Several Mandalay Coffee Group members establish the association; one opens a paper folder, another presents a coffee sample. They wear light cotton shirts, checked longyis, sandals, bare heads and short dark hair.",
+          "C",
+          [7, 46]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1752, 1885, "national-flag-of-third-burmese-empire-konbaung-dynasty", "Konbaung Dynasty peacock flag", 0],
+    [1824, 1942, "flag-of-the-united-kingdom-1-2", "United Kingdom Union Flag over Lower Burma", 0],
+    [1930, 1935, "flag-of-the-united-kingdom-1-2", "Union Flag of the United Kingdom (British Burma)", 0],
+    [1968, 1974, "flag-of-burma-19481974", "Union of Burma flag", 0],
+    [
+      1974,
+      1998,
+      "flag-of-myanmar-19742010",
+      "State flag of the Socialist Republic of the Union of Burma, retained b",
+      1
+    ],
+    [2000, 2010, "flag-of-myanmar-19742010", "State flag of Myanmar (1974–2010)", 1],
+    [2010, 9999, "flag-of-myanmar", "Union Flag", 0]
+  ]
+}

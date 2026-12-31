@@ -1,0 +1,500 @@
+{
+  "iso": "AF",
+  "name": "Afghanistan",
+  "region": "Asia",
+  "sub": "Southern Asia",
+  "grows": "no",
+  "culture": "Afghanistan is a tea-drinking country, and coffee occupies a smaller, newer role centered on urban cafés, restaurant menus and street carts. Coffee spread from Mazar-i-Sharif, where entrepreneurs used machines from Uzbekistan to sell takeaway instant coffee, before expanding to Kabul. Today Kabul offers espresso drinks, spiced lattes and literary cafés that mix reading with coffee. Tea remains the default hospitality drink, often made in a samovar, while coffee is a modern social habit.",
+  "cultureSrc": "https://www.javawithoutborders.com/coffee-in-afghanistan/",
+  "growing": "Afghanistan does not commercially grow coffee. FAO/UNdata records no green-coffee production and 0,000 t of coffee food use (2021), so coffee is imported; specialty cafés use imported beans.",
+  "growingSrc": "https://data.un.org/Data.aspx?d=FAO&f=itemCode%3A2630",
+  "capital": "Kabul",
+  "lang": "fa-IR",
+  "top": 5018,
+  "recipes": [
+    {
+      "id": "recipe:af-93386545",
+      "n": "Americano or milk coffee",
+      "ing": "Espresso-style coffee and milk.",
+      "how": "Order at a Kabul café as a standard milk coffee.",
+      "src": "https://www.pulled.coffee/shop/dawn-coffee-kabul"
+    },
+    {
+      "id": "recipe:af-aa0f928f",
+      "n": "Caffè Crema",
+      "ing": "100% highland Arabica coffee; milk for café crème style.",
+      "how": "Brew the medium-roast Arabica and serve it as a smoother milk coffee.",
+      "src": "https://kingskaffee.com/product/caffe-crema/"
+    },
+    {
+      "id": "recipe:af-d29fbcaf",
+      "n": "Espresso / Latte / Cappuccino",
+      "ing": "Espresso, steamed milk, foam",
+      "how": "Extract espresso under pressure; for latte add more steamed milk, for cappuccino balance with steamed milk and a thick foam layer.",
+      "src": "https://www.javawithoutborders.com/coffee-in-afghanistan/"
+    },
+    {
+      "id": "recipe:af-0ebdad55",
+      "n": "Instant coffee (street cart)",
+      "ing": "Instant coffee (e.g., Nescafé), hot water, optional milk and sugar",
+      "how": "Dissolve instant coffee in hot water in a takeaway cup; add milk/sugar to taste, served from a street cart.",
+      "src": "https://www.javawithoutborders.com/coffee-in-afghanistan/"
+    },
+    {
+      "id": "recipe:af-166982fd",
+      "n": "King's Café Latte mix",
+      "ing": "Instant coffee and creamer in a sachet.",
+      "how": "Tear open, add hot water and stir.",
+      "src": "https://kingskaffee.com/products/"
+    },
+    {
+      "id": "recipe:af-13d0aeed",
+      "n": "Qahwa (boiled coffee)",
+      "ing": "Finely ground roasted coffee, water, sugar to taste",
+      "how": "Boil coffee in water; add sugar and boil again. For a foamy top, add warm water just before the foam scorches; otherwise boil until the foam burns off; strain if desired.",
+      "src": "https://afghanpress.org/book/adl0278/535"
+    },
+    {
+      "id": "recipe:af-3ca9ecde",
+      "n": "Qahwa-e-Afghani",
+      "ing": "Finely ground coffee, water, crushed green cardamom, sugar, optional rosewater or saffron.",
+      "how": "Simmer cardamom, whisk in coffee, sweeten, let settle, then pour into small cups.",
+      "src": "https://dishwhiz.info/recipe/afghan/qahwa-e-afghani-the-aromatic-heart-of-afghan-hospitality-6399"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Extracts espresso for lattes and cappuccinos in Kabul cafés",
+      "src": "https://www.javawithoutborders.com/coffee-in-afghanistan/",
+      "m": "espresso"
+    },
+    {
+      "n": "Mobile coffee cart machine",
+      "use": "Street takeaway brewing of instant coffee, machines sourced from Uzbekistan",
+      "src": "https://www.javawithoutborders.com/coffee-in-afghanistan/",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Small coffee cup (fincan-style)",
+      "use": "Serving Turkish-style (Qahwa) coffee in small cups",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan",
+      "l": "piala"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:af-dawn_coffee-kabul",
+      "n": "Dawn Coffee",
+      "city": "Kabul",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Modern, clean space near a flower-shop alley, praised for rich coffee",
+      "order": "Freshly brewed coffee, Turkish coffee, matcha",
+      "addr": "Haji Yaqoub Square, Sulh Road",
+      "x": 0.964,
+      "y": 0.404,
+      "lat": 34.53294,
+      "lon": 69.17315,
+      "prec": "venue",
+      "hours": "Daily 7 AM–11 PM",
+      "web": "https://www.instagram.com/dawncoffees/",
+      "bus": "Sherpur (230 m)",
+      "said": "The best coffee you can find in Kabul, in a modern, quiet space.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=34.532937%2C69.173151",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "id": "venue:af-slice_bakery_cafe-kabul",
+      "n": "Slice Bakery & Cafe",
+      "city": "Kabul",
+      "kind": "Bakery-café",
+      "t": "cafe",
+      "why": "Kabul's well-known student hub for coffee, cakes and pastries",
+      "order": "Latte, milk cake, coconut cookies",
+      "addr": "Shikh Ahmed Jau Street",
+      "x": 0.964,
+      "y": 0.404,
+      "lat": 34.53386,
+      "lon": 69.17287,
+      "prec": "venue",
+      "hours": "Daily 7 AM–10:30 PM",
+      "web": "https://www.instagram.com/slice_bakery_kabul/",
+      "bus": "Sherpur (300 m)",
+      "said": "A beautiful, cozy space, ideal for studying and working with friendly staff.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=34.533855%2C69.172868",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "id": "venue:af-the_wood_cafe-kabul",
+      "n": "The Wood Cafe",
+      "city": "Kabul",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Distinctive, chic design in a creative, different setting",
+      "order": "Coffee and creamy chicken",
+      "addr": "4th Street, Taimani",
+      "x": 0.96,
+      "y": 0.413,
+      "lat": 34.54568,
+      "lon": 69.16599,
+      "prec": "address",
+      "hours": "Daily 10 AM–10 PM",
+      "web": "http://thewood.af/",
+      "bus": "قعله فتح الله (420 m)",
+      "said": "A distinctive, stylish café with very delicious food and drinks.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=34.54568%2C69.165989",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "id": "venue:af-aroma_coffee_shop-mazar_i_sharif",
+      "n": "Aroma Coffee Shop",
+      "city": "Mazar-i-Sharif",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "One of the few modern espresso cafés in Mazar-i-Sharif, walk-in only",
+      "order": "Americano ($2.50), iced latte ($3)",
+      "addr": "Central Mazar-i-Sharif",
+      "x": -0.241,
+      "y": 1.949,
+      "lat": 36.70904,
+      "lon": 67.11141,
+      "prec": "city",
+      "hours": "Daily 7 AM–10 PM",
+      "said": "A modern café offering quality espresso-based coffee beyond northern Afghanistan's tea-house culture.",
+      "saidSrc": "https://www.opentravelguide.com/afghanistan/restaurants/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Aroma%20Coffee%20Shop%2C%20Central%20Mazar-i-Sharif%2C%20Afghanistan",
+      "src": "https://www.opentravelguide.com/afghanistan/restaurants/"
+    },
+    {
+      "id": "venue:af-cloud_cafe-kabul",
+      "n": "Cloud Cafe",
+      "city": "Kabul",
+      "kind": "Family café",
+      "t": "cafe",
+      "why": "Open-air family café, open 24h, with sports screenings and board games",
+      "order": "Coffee and sushi",
+      "addr": "Karte 4, Main Street",
+      "x": 0.971,
+      "y": 0.4,
+      "lat": 34.52695,
+      "lon": 69.18506,
+      "prec": "city",
+      "hours": "24 hours",
+      "web": "https://www.instagram.com/cloud_family_restaurant_afg",
+      "said": "A great open space to drink coffee and rest in fresh air, with friendly staff.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cloud%20Cafe%2C%20Karte%204%2C%20Main%20Street%2C%20Afghanistan",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "id": "venue:af-cup_cake_coffee-kabul",
+      "n": "Cup Cake & Coffee",
+      "city": "Kabul",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Cozy, tidy café known for tasty coffee and fresh cupcakes",
+      "order": "Coffee, fresh cupcakes",
+      "addr": "Shikh Ahmed Jau Road",
+      "x": 0.971,
+      "y": 0.4,
+      "lat": 34.52695,
+      "lon": 69.18506,
+      "prec": "city",
+      "hours": "Daily 7 AM–11 PM",
+      "web": "https://www.instagram.com/the.cupcake.cafe.restaurant",
+      "said": "I usually come here for a cup of coffee and love its taste; a clean, pleasant café.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cup%20Cake%20%26%20Coffee%2C%20Shikh%20Ahmed%20Jau%20Road%2C%20Afghanistan",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "id": "venue:af-herat_tea_house-herat",
+      "n": "Herat Tea House",
+      "city": "Herat",
+      "kind": "Traditional tea house",
+      "t": "heritage",
+      "why": "Traditional chaikhana venue in Herat, a saffron-region tea culture",
+      "order": "Tea with nuts and sweets; saffron tea",
+      "addr": "Old City",
+      "x": -3.13,
+      "y": 0.346,
+      "lat": 34.34914,
+      "lon": 62.21632,
+      "prec": "city",
+      "said": "An authentic cultural experience with floor seating and traditional décor.",
+      "saidSrc": "https://www.opentravelguide.com/afghanistan/restaurants/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Herat%20Tea%20House%2C%20Old%20City%2C%20Afghanistan",
+      "src": "https://www.opentravelguide.com/afghanistan/restaurants/"
+    },
+    {
+      "id": "venue:af-le_bistro-kabul",
+      "n": "Le Bistro",
+      "city": "Kabul",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "French-Afghan menu with a green garden and an Afghan art shop",
+      "order": "Croissant, apple pie, coffee",
+      "addr": "Shah Bobo Jan Street, Lane 1",
+      "x": 0.971,
+      "y": 0.4,
+      "lat": 34.52695,
+      "lon": 69.18506,
+      "prec": "city",
+      "hours": "Daily 8 AM–10 PM",
+      "web": "https://www.instagram.com/lebistro.kabul/",
+      "said": "One of Kabul's coziest, safest spots with a beautiful courtyard and great French food.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Bistro%2C%20Shah%20Bobo%20Jan%20Street%2C%20Lane%201%2C%20Afghanistan",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "id": "venue:af-mountain_view_cafe_bamiyan-bamiyan",
+      "n": "Mountain View Café Bamiyan",
+      "city": "Bamiyan",
+      "kind": "Scenic café",
+      "t": "cafe",
+      "why": "Café overlooking the Bamiyan Buddha niches, an unusual setting",
+      "order": "Coffee, tea, simple meals",
+      "addr": "Near Buddha Niches",
+      "x": -0.166,
+      "y": 0.551,
+      "lat": 34.75,
+      "lon": 67.25,
+      "prec": "city",
+      "said": "A scenic rest stop with views of the Buddha niches and surrounding mountains.",
+      "saidSrc": "https://www.opentravelguide.com/afghanistan/restaurants/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mountain%20View%20Caf%C3%A9%20Bamiyan%2C%20Near%20Buddha%20Niches%2C%20Afghanistan",
+      "src": "https://www.opentravelguide.com/afghanistan/restaurants/"
+    },
+    {
+      "id": "venue:af-revival_lounge_cafe-kabul",
+      "n": "Revival Lounge & Café",
+      "city": "Kabul",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Calm, modern décor popular for work and study, with WiFi and charging",
+      "order": "Espresso-based coffee, light food",
+      "addr": "Karte 4, Main Street",
+      "x": 0.971,
+      "y": 0.4,
+      "lat": 34.52695,
+      "lon": 69.18506,
+      "prec": "city",
+      "hours": "Daily 7 AM–9 PM",
+      "said": "A beautiful place with delicious food and excellent service.",
+      "saidSrc": "https://4sough.com/mag/the-best-cafes-in-kabul/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Revival%20Lounge%20%26%20Caf%C3%A9%2C%20Karte%204%2C%20Main%20Street%2C%20Afghanistan",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    }
+  ],
+  "towns": [
+    ["Kabul", 0.964, 0.4, 4434550],
+    ["Herāt", -3.14, 0.346, 574300],
+    ["Mazār-e Sharīf", -0.241, 1.949, 523300],
+    ["Bāmyān", 0.173, 0.602, 61863]
+  ],
+  "customs": [
+    {
+      "n": "Accept the offer",
+      "d": "Accepting offered coffee or tea signals respect; refusal can be read as slight.",
+      "src": "https://fieldsupport.dliflc.edu/products/dari/pg_co/website/dari.pdf"
+    },
+    {
+      "n": "Café as social room",
+      "d": "Kabul cafés became social spaces where young people meet, read books and attend cultural events.",
+      "src": "https://www.voanews.com/a/kabul-coffee-shop-tea-dominated-afghanistan/3811275.html"
+    },
+    {
+      "n": "Right-hand rule",
+      "d": "Use the right hand when passing items or paying, as the left hand is considered unclean.",
+      "src": "https://fieldsupport.dliflc.edu/products/dari/pg_co/website/dari.pdf"
+    },
+    {
+      "n": "Shared bill",
+      "d": "At restaurants the host or inviter often pays one shared bill rather than splitting checks.",
+      "src": "https://fieldsupport.dliflc.edu/products/dari/pg_co/website/dari.pdf"
+    },
+    {
+      "n": "Takeaway habit",
+      "d": "Mobile carts let customers buy coffee without leaving a car or entering a secured café.",
+      "src": "https://tribune.com.pk/story/1652365/smell-coffee-permeates-streets-tea-obsessed-kabul"
+    },
+    {
+      "n": "Women's gathering spaces",
+      "d": "Some cafés are valued as rare places where women can gather socially.",
+      "src": "https://www.voanews.com/a/kabul-coffee-shop-tea-dominated-afghanistan/3811275.html"
+    }
+  ],
+  "words": [
+    {
+      "n": "bay",
+      "d": "Without.",
+      "use": "Modify an order by excluding something.",
+      "src": "https://worldly.academy/words/pashto/ordering"
+    },
+    {
+      "n": "daa",
+      "d": "This one.",
+      "use": "Point at a menu item or cup.",
+      "src": "https://worldly.academy/words/pashto/ordering"
+    },
+    {
+      "n": "hi saab ra'wrai",
+      "d": "The bill, please.",
+      "use": "Use when ready to pay.",
+      "src": "https://worldly.academy/words/pashto/ordering"
+    },
+    {
+      "n": "man qahwa meekhaam",
+      "d": "Dari phrase meaning I would like coffee.",
+      "use": "Polite café or restaurant request.",
+      "src": "https://fieldsupport.dliflc.edu/products/dari/pg_co/website/dari.pdf"
+    },
+    {
+      "n": "qahwa / kawa",
+      "d": "Coffee in Pashto.",
+      "use": "Use when asking for the drink.",
+      "src": "https://worldly.academy/words/pashto/ordering"
+    },
+    {
+      "n": "qahwa yaa chaay",
+      "d": "Coffee or tea.",
+      "use": "Use when choosing between hot drinks.",
+      "src": "https://fieldsupport.dliflc.edu/products/dari/pg_co/website/dari.pdf"
+    },
+    {
+      "n": "tsomara day",
+      "d": "How much is it?",
+      "use": "Ask the price before ordering.",
+      "src": "https://worldly.academy/words/pashto/ordering"
+    },
+    {
+      "n": "zə ... ghwa rum",
+      "d": "Pashto phrase meaning I would like.",
+      "use": "Add coffee or another drink after it.",
+      "src": "https://worldly.academy/words/pashto/ordering"
+    }
+  ],
+  "fests": [
+    {
+      "n": "National Food and Handicraft Exhibition",
+      "d": "Five-day festival of provincial foods, handicrafts and music at Kabul Serena Hotel.",
+      "when": "August 2019",
+      "m": 8,
+      "city": "Kabul",
+      "x": 0.964,
+      "y": 0.4,
+      "src": "https://www.thekabultimes.com/afghanistan-local-food-and-handicrafts-festival-kicked-off-in-kabul/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cafe latte at Istanbul Family Restaurant",
+      "p": "110 AFN",
+      "y": 2024,
+      "city": "Kabul",
+      "src": "https://www.theglobetrottingdetective.com/afghanistan-travel-guide/"
+    },
+    {
+      "n": "Cappuccino at Bukhara Restaurant",
+      "p": "150 AFN",
+      "y": 2024,
+      "city": "Kabul",
+      "src": "https://www.theglobetrottingdetective.com/afghanistan-travel-guide/"
+    },
+    {
+      "n": "Cappuccino, regular",
+      "p": "71.43 AFN",
+      "y": 2026,
+      "city": "Kabul",
+      "src": "https://www.numbeo.com/cost-of-living/in/Kabul"
+    },
+    {
+      "n": "Instant coffee from street cart",
+      "p": "28 US cents",
+      "y": 2018,
+      "city": "Kabul",
+      "src": "https://tribune.com.pk/story/1652365/smell-coffee-permeates-streets-tea-obsessed-kabul"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Coffee Corner",
+      "city": "Kabul",
+      "d": "Try specialty espresso, filter coffee and seasonal specials.",
+      "src": "https://www.pulled.coffee/shop/coffee-corner-kabul"
+    },
+    {
+      "n": "Dawn Coffee",
+      "city": "Kabul",
+      "d": "Visit Sulh Rd specialty shop for coffee-focused drinks.",
+      "src": "https://www.pulled.coffee/shop/dawn-coffee-kabul"
+    },
+    {
+      "n": "King's Kaffee",
+      "city": "Kabul",
+      "d": "Buy roasted beans, instant espresso, café latte and cappuccino products.",
+      "web": "https://kingskaffee.com/",
+      "src": "https://kingskaffee.com/about-us/"
+    },
+    {
+      "n": "Revival Cafe",
+      "city": "Kabul",
+      "d": "Order varied coffee drinks in a quiet Kabul café.",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    },
+    {
+      "n": "Slice Bakery",
+      "city": "Kabul",
+      "d": "Pair coffee with fresh bakery cakes and sweets.",
+      "src": "https://4sough.com/mag/the-best-cafes-in-kabul/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Mazar-i-Sharif cart start",
+      "y": "2014",
+      "s": 2014,
+      "d": "Najibullah Sharyari began a coffee-cart business in Mazar-i-Sharif, later expanding to Kabul.",
+      "src": "https://tribune.com.pk/story/1652365/smell-coffee-permeates-streets-tea-obsessed-kabul"
+    },
+    {
+      "n": "iCafe opens",
+      "y": "2017",
+      "s": 2017,
+      "d": "iCafe opened in Kabul as one of the city's newer coffee shops.",
+      "src": "https://www.voanews.com/a/kabul-coffee-shop-tea-dominated-afghanistan/3811275.html"
+    },
+    {
+      "n": "Kabul cart expansion",
+      "y": "2018",
+      "s": 2018,
+      "d": "Najibullah Sharyari's mobile coffee carts were reported serving Kabul customers.",
+      "src": "https://tribune.com.pk/story/1652365/smell-coffee-permeates-streets-tea-obsessed-kabul"
+    },
+    {
+      "n": "Café Book Timeout",
+      "y": "2024",
+      "s": 2024,
+      "d": "Café Book Timeout combined coffee service with books and cultural activity in Kabul.",
+      "src": "https://www.javawithoutborders.com/coffee-in-afghanistan/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:af-13d0aeed"}
+}

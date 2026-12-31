@@ -1,0 +1,808 @@
+{
+  "iso": "OM",
+  "name": "Oman",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "yes",
+  "culture": "Omani kahwa is lightly roasted, cardamom-scented coffee served as hospitality rather than a stimulant. Omani merchants carried Yemeni and later Ethiopian beans through Indian Ocean trade, while cardamom and pale roasting gave it a local character. It is poured from a dallah into tiny handleless fenjan, refilled until the guest gently shakes the cup, and paired with dates or halwa. The Arabic coffee tradition was inscribed on UNESCO’s Representative List in 2015 as a shared element with other Gulf states.",
+  "cultureSrc": "https://www.oman-spirit.com/guides/omani-coffee-culture/",
+  "growing": "Coffee is grown experimentally and at early commercial scale in Dhofar’s mountains—Salalah, Taqah and Mirbat—and on Jabal Shams. Al Roofoof’s Hairiti project had planted more than 5,000 seedlings and supplied about 25,000 seedlings from June 2024, but had not announced commercial production volumes as of August 2026.",
+  "growingSrc": "https://www.omanobserver.om/article/1194883/business/economy/al-roofoof-expands-arabica-coffee-cultivation-in-dhofar",
+  "capital": "Muscat",
+  "lang": "ar-SA",
+  "top": 1573,
+  "beans": [
+    {
+      "n": "Dawa’iri",
+      "sp": "Arabica",
+      "where": "Dhofar, Qairon Hairiti",
+      "note": "Yemeni Arabica variety planted in Oman’s 1980 Dhofar trials and used at Hairiti.",
+      "src": "https://www.omanobserver.om/article/1194883/business/economy/al-roofoof-expands-arabica-coffee-cultivation-in-dhofar",
+      "shape": "arabica"
+    },
+    {
+      "n": "Adaini / Adeni",
+      "sp": "Arabica",
+      "where": "Dhofar, Qairon Hairiti",
+      "note": "Yemeni Arabica variety from the 1980 trials, considered well adapted to Dhofar mountain conditions.",
+      "src": "https://www.omanobserver.om/article/1194883/business/economy/al-roofoof-expands-arabica-coffee-cultivation-in-dhofar",
+      "shape": "arabica"
+    },
+    {
+      "n": "Khwalani",
+      "sp": "Arabica",
+      "where": "Dhofar, Qairon Hairiti",
+      "note": "Arabica variety being worked with at Hairiti.",
+      "src": "https://www.omanobserver.om/article/1194883/business/economy/al-roofoof-expands-arabica-coffee-cultivation-in-dhofar",
+      "shape": "arabica"
+    },
+    {
+      "n": "Hammadi",
+      "sp": "Arabica",
+      "where": "Dhofar, Qairon Hairiti",
+      "note": "Arabica variety being worked with at Hairiti.",
+      "src": "https://www.omanobserver.om/article/1194883/business/economy/al-roofoof-expands-arabica-coffee-cultivation-in-dhofar",
+      "shape": "arabica"
+    },
+    {
+      "n": "Matari",
+      "sp": "Arabica",
+      "where": "Dhofar, Qairon Hairiti",
+      "note": "Arabica variety being worked with at Hairiti.",
+      "src": "https://www.omanobserver.om/article/1194883/business/economy/al-roofoof-expands-arabica-coffee-cultivation-in-dhofar",
+      "shape": "arabica"
+    },
+    {
+      "n": "Mexican coffee",
+      "where": "Dhofar mountains",
+      "note": "Grown on a private Dhofar mountain farm and compared less favourably than the Yemeni type",
+      "src": "https://www.omanobserver.om/article/1133274/features/arts/celebrating-his-coffee-farm-growing-abundantly-in-dhofar-mountains",
+      "shape": "arabica"
+    },
+    {
+      "n": "Malaysian coffee",
+      "where": "Salalah plain, Dhofar",
+      "note": "Introduced in late 1989 and found more suitable than Arabica for the Salalah plain in trials",
+      "src": "https://www.omandaily.om/%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/na/%D9%86%D8%AC%D8%A7%D8%AD-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%87%D9%88%D9%84",
+      "shape": "arabica"
+    },
+    {
+      "n": "Haraaz",
+      "sp": "Arabica",
+      "where": "Jabal Shams",
+      "note": "Chosen for Jabal Shams because of adaptability to Oman's mountain altitude, temperature and humidity",
+      "src": "https://www.omanobserver.om/article/1175551/features/lifestyle/on-the-slopes-of-jabal-shams-oman-is-brewing-the-coffee-industry",
+      "shape": "arabica"
+    },
+    {"n": "Harazi", "shape": "arabica"},
+    {"n": "Kholani", "shape": "arabica"},
+    {"n": "Mattari", "shape": "arabica"},
+    {"n": "Udaini", "shape": "arabica"}
+  ],
+  "regions": [
+    {
+      "id": "region:dar-al-aqur-oman",
+      "n": "Dar Al Aqur",
+      "area": "Dar Al Aqur, Jabal Shams, Oman",
+      "alt": "Jabal Shams highland; no exact elevation stated",
+      "vars": "Coffee trees planted in 1998 were still found producing",
+      "near": "Muscat",
+      "lat": 23.58413,
+      "lon": 58.40778,
+      "src": "https://www.omandaily.om/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/na/%D8%AC%D8%A8%D9%84-%D8%B4%D9%85%D8%B3-%D9%8A%D8%AB%D9%85%D8%B1-%D8%A8%D9%86%D8%A7-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D9%85%D9%84%D8%A7%D9%85%D8%AD-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D9%85%D8%A7%D9%86",
+      "rough": 1
+    },
+    {
+      "id": "region:dhofar-mountain-private-farm-oman",
+      "n": "Dhofar mountain private farm",
+      "area": "Dhofar mountains, Oman",
+      "alt": "Dhofar mountains; no exact elevation stated",
+      "harvest": "July; one farmer reported a 10 kg first harvest",
+      "months": [7],
+      "vars": "Mexican coffee and Yemeni Arabica",
+      "near": "Muscat",
+      "lat": 23.58413,
+      "lon": 58.40778,
+      "visit": "No public tour is stated",
+      "src": "https://www.omanobserver.om/article/1133274/features/arts/celebrating-his-coffee-farm-growing-abundantly-in-dhofar-mountains",
+      "rough": 1
+    },
+    {
+      "id": "region:jabal-shams-coffee-farm-oman",
+      "n": "Jabal Shams coffee farm",
+      "area": "Jabal Shams, Al Hajar range, Oman",
+      "alt": "More than 2,000 m above sea level",
+      "lo": 2000,
+      "proc": "Drip irrigation is used",
+      "vars": "Yemeni Udaini and Haraaz",
+      "cup": "Bright acidity and complex aromas are expected from the chosen high-altitude Arabica types",
+      "near": "Muscat",
+      "lat": 23.58413,
+      "lon": 58.40778,
+      "visit": "Planned plantation tours, harvest activities and a coffee museum near Shurfat Al Nakhr",
+      "src": "https://www.omanobserver.om/article/1175551/features/lifestyle/on-the-slopes-of-jabal-shams-oman-is-brewing-the-coffee-industry",
+      "rough": 1
+    },
+    {
+      "id": "region:mirbat-farmer-project-oman",
+      "n": "Mirbat farmer project",
+      "area": "Mirbat, Dhofar",
+      "alt": "Mountainous; no exact elevation stated",
+      "vars": "Arabica",
+      "near": "Muscat",
+      "lat": 23.58413,
+      "lon": 58.40778,
+      "visit": "Project farms are not described as publicly accessible",
+      "src": "https://www.zawya.com/en/economy/gcc/arabica-coffee-cultivation-project-opens-new-prospects-for-farmers-in-dhofar-331850",
+      "rough": 1
+    },
+    {
+      "id": "region:qayrun-hayriti-oman",
+      "n": "Qayrun Hayriti",
+      "x": -1.532,
+      "y": -4.061,
+      "area": "Qayrun Hayriti / Qirun Hairiti, Salalah, Dhofar",
+      "alt": "Mountain site near Salalah; no exact elevation stated",
+      "harvest": "November–December at the trial farm",
+      "months": [11, 12],
+      "vars": "Yemeni Arabica trial varieties",
+      "cup": "Complex flavours and aromas are expected from the farm's developing beans",
+      "near": "Şalālah",
+      "lat": 17.01505,
+      "lon": 54.09237,
+      "visit": "Visitors can join a seedling-planting initiative at the Qayrun Hayriti farm",
+      "src": "https://www.omandaily.om/%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/na/%D9%86%D8%AC%D8%A7%D8%AD-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%87%D9%88%D9%84"
+    },
+    {
+      "id": "region:salalah-plain-trials-oman",
+      "n": "Salalah plain trials",
+      "x": -1.532,
+      "y": -4.061,
+      "area": "Salalah plain, Dhofar",
+      "alt": "Plain; no exact elevation stated",
+      "vars": "Malaysian coffee",
+      "near": "Şalālah",
+      "lat": 17.01505,
+      "lon": 54.09237,
+      "src": "https://www.omandaily.om/%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/na/%D9%86%D8%AC%D8%A7%D8%AD-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%87%D9%88%D9%84"
+    },
+    {
+      "id": "region:southern-dhofar-plantation-oman",
+      "n": "Southern Dhofar plantation",
+      "area": "Southern Dhofar, Oman",
+      "alt": "888 m above sea level",
+      "lo": 888,
+      "vars": "Arabica",
+      "cup": "Premium Arabica is the stated aim",
+      "near": "Muscat",
+      "lat": 23.58413,
+      "lon": 58.40778,
+      "src": "https://www.omanobserver.om/article/1177314/features/lifestyle/omans-coffee-pioneer-is-stirring-up-more-than-just-cups",
+      "rough": 1
+    },
+    {
+      "id": "region:taqah-farmer-project-oman",
+      "n": "Taqah farmer project",
+      "area": "Taqah, Dhofar",
+      "alt": "Mountainous; no exact elevation stated",
+      "vars": "Arabica",
+      "near": "Muscat",
+      "lat": 23.58413,
+      "lon": 58.40778,
+      "visit": "Project farms are not described as publicly accessible",
+      "src": "https://www.zawya.com/en/economy/gcc/arabica-coffee-cultivation-project-opens-new-prospects-for-farmers-in-dhofar-331850",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:om-dc4e6135",
+      "n": "Haleeb wa zaatar (thyme milk)",
+      "ing": "Milk and unground thyme leaves",
+      "how": "Boil the milk, reduce heat, add thyme and let stand briefly; serve with leaves floating.",
+      "src": "http://uk-karen-millen-outlet.blogspot.com/2012/04/recipe-guide-for-hot-drinks-served-in.html"
+    },
+    {
+      "id": "recipe:om-8fbd538c",
+      "n": "Karak chai",
+      "ing": "Strong black tea, cardamom, cloves, cinnamon, ginger, sugar, condensed milk",
+      "how": "Toast whole spices, simmer with water, add condensed milk and tea bags, strain and serve hot from a flask.",
+      "src": "https://www.muscatdaily.com/2024/08/06/karak-chai-trend-picks-up-in-oman/"
+    },
+    {
+      "id": "recipe:om-071d3199",
+      "n": "Loomi tea",
+      "ing": "Dried Omani limes (loomi), sugar, water, optional saffron",
+      "how": "Crack the limes, boil with sugar and water, simmer about 10 minutes, strain and serve hot or cold.",
+      "src": "https://amiraspantry.com/loomi-tea-dried-black-lime-tea/"
+    },
+    {
+      "id": "recipe:om-9ea8d970",
+      "n": "Nescafe instant",
+      "ing": "Instant coffee (Nescafe/Alicafe) and hot boiling water",
+      "how": "Mix one packet into a cup of freshly boiled water; the everyday instant-coffee staple.",
+      "src": "http://uk-karen-millen-outlet.blogspot.com/2012/04/recipe-guide-for-hot-drinks-served-in.html"
+    },
+    {
+      "id": "recipe:om-3798465b",
+      "n": "Omani Qahwa / Kahwa",
+      "ing": "3 tbsp lightly roasted ground coffee, 5 cups water, 1 tbsp ground cardamom, pinch of saffron threads, 1 tsp rosewater, dates to serve",
+      "how": "Combine coffee, cardamom and saffron in cold water in a dallah or small pot; heat slowly, hold just below boiling for 20–30 minutes, let settle, stir in rosewater, strain into small cups and serve with dates.",
+      "src": "https://spintheglobeofficial.com/recipe/omani-qahwa"
+    },
+    {
+      "id": "recipe:om-f314590a",
+      "n": "Turkish coffee (Qahwat Turkiyya)",
+      "ing": "Finely ground dark-roast beans, cold water, sugar to taste, optional cardamom",
+      "how": "Brew one cup at a time in an ibriq/cezve over low heat; lift off heat as foam rises, repeat three times for a thick crema, serve with grounds settled.",
+      "src": "http://uk-karen-millen-outlet.blogspot.com/2012/04/recipe-guide-for-hot-drinks-served-in.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Dallah",
+      "use": "Traditional long-spouted pot for brewing, straining and serving kahwa; brass or silver, often engraved.",
+      "src": "https://mcsy.om/arabic-coffee/",
+      "m": "dallah"
+    },
+    {
+      "n": "Fenjan / finjan",
+      "use": "Tiny handleless cup filled one-third, held in the right hand and gently shaken to end serving.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Taawa",
+      "use": "Wide round pan used to roast coffee beans and bring out flavour.",
+      "src": "https://mcsy.om/arabic-coffee/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "mihmas"
+    },
+    {
+      "n": "Mahmash",
+      "use": "Spoon for stirring beans evenly during roasting.",
+      "src": "https://mcsy.om/arabic-coffee/",
+      "std": "Roasting pan",
+      "m": "spoon",
+      "l": "mihmas"
+    },
+    {
+      "n": "Mihbash",
+      "use": "Iron tongs for placing and distributing coals under the roasting pan.",
+      "src": "https://mcsy.om/arabic-coffee/",
+      "std": "Mortar and pestle",
+      "m": "tongs"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:om-kawa_kava-nizwa",
+      "n": "Kawa Kava",
+      "city": "Nizwa",
+      "kind": "Traditional cultural café",
+      "t": "heritage",
+      "why": "Heritage-rooted café presenting Omani hospitality in the old Birkat Al Mouz setting.",
+      "order": "Artisanal hot or black coffee, cookies and desserts",
+      "addr": "Birkat Al Mouz, Nizwa",
+      "x": 1.496,
+      "y": 1.27,
+      "lat": 22.92308,
+      "lon": 57.6666,
+      "prec": "venue",
+      "hours": "8:00-22:00; Al Husn 8:30-21:30",
+      "web": "https://www.kawakava.com/",
+      "reach": "At the foot of Al Jabal Al Akhdhar, across from the old mosque in Birkat Al Mouz.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.923075%2C57.666604",
+      "src": "https://www.kawakava.com/"
+    },
+    {
+      "id": "venue:om-athar_cafe-nizwa",
+      "n": "Athar Cafe",
+      "city": "Nizwa",
+      "kind": "Rooftop heritage-view café",
+      "t": "heritage",
+      "why": "Contemporary café perched above shops with an open-air terrace overlooking Nizwa Fort.",
+      "order": "Rose latte, pomegranate cake or cappuccino on the rooftop terrace",
+      "addr": "Nizwa Fort Road, beside Nizwa Fort, Nizwa 611",
+      "x": 1.383,
+      "y": 1.277,
+      "lat": 22.93315,
+      "lon": 57.53005,
+      "prec": "address",
+      "hours": "08:30–22:30 daily",
+      "reach": "Entrance is a simple doorway to stairs above street-level shops beside the fort.",
+      "bus": "Nizwa Souq_2 (490 m)",
+      "said": "A visiting couple enjoyed table service on a roof terrace with unparalleled views of Nizwa’s fort and mosque.",
+      "saidSrc": "https://www.tripadvisor.co.uk/Restaurant_Review-g298417-d25076183-Reviews-Athar_Cafe-Nizwa_Ad_Dakhiliyah_Governorate.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.93315%2C57.530045",
+      "src": "https://www.tripadvisor.co.uk/Restaurant_Review-g298417-d25076183-Reviews-Athar_Cafe-Nizwa_Ad_Dakhiliyah_Governorate.html"
+    },
+    {
+      "id": "venue:om-halwa_coffee-al_hamra",
+      "n": "Halwa Coffee",
+      "city": "Al Hamra",
+      "kind": "Castle-view heritage café",
+      "t": "heritage",
+      "why": "Roof-deck café on a 400-year-old castle offering sweeping sunset views over the old village.",
+      "order": "Halwa-infused coffee or traditional Omani coffee",
+      "addr": "Top of Hissen Al Misfah, Misfat Al Abriyeen, Al Hamra",
+      "x": 1.2,
+      "y": 1.463,
+      "lat": 23.14095,
+      "lon": 57.31214,
+      "prec": "venue",
+      "reach": "Park in Misfat Al Abriyeen and climb about 50 steps to the castle’s highest point.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=23.140946%2C57.312137",
+      "src": "https://www.omanobserver.om/article/1107278/features/travel/misfat-al-abriyeen-embraces-coffee-trend"
+    },
+    {
+      "id": "venue:om-kadm_cafe-bahla",
+      "n": "Kadm Cafe",
+      "city": "Bahla",
+      "kind": "Themed majlis café",
+      "t": "cafe",
+      "why": "Six themed majlis rooms, including a traditional Omani majlis, inside Bahla’s historic souq.",
+      "order": "One of around 15 artisanal coffees and sweets",
+      "addr": "Bahla souq, opposite Bahla Fort",
+      "x": 1.191,
+      "y": 1.304,
+      "lat": 22.96417,
+      "lon": 57.29972,
+      "prec": "address",
+      "reach": "Located in the renovated old souq opposite the historic Bahla Fort.",
+      "bus": "Bus stop Mwasalat Bahla souq 2 (0 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.96417%2C57.299723",
+      "src": "https://www.omanobserver.om/article/1117521/features/travel/coffee-hunting-in-omans-old-villages"
+    },
+    {
+      "id": "venue:om-azura_the_coffee_company-muscat",
+      "n": "Azura, The Coffee Company",
+      "city": "Muscat",
+      "kind": "Specialty roastery/café",
+      "t": "roastery",
+      "why": "Omani roaster and the first Omani café ranked in The World’s 100 Best Coffee Shops in 2026.",
+      "order": "V60 single origin, passion fruit cold brew, long black or coffee ice cream",
+      "addr": "2234 Way, Telal Al Qurum",
+      "x": 2.065,
+      "y": 1.886,
+      "lat": 23.59767,
+      "lon": 58.36352,
+      "prec": "street",
+      "hours": "7am–10pm; Thursday–Friday to midnight",
+      "web": "https://azura.coffee",
+      "said": "Muscat coffee drinkers name it first in Reddit threads, though some find the seating uncomfortable for long stays.",
+      "saidSrc": "https://bestofmuscat.com/best-cafes-in-muscat/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Azura%2C%20The%20Coffee%20Company%2C%202234%20Way%2C%20Telal%20Al%20Qurum%2C%20Oman",
+      "src": "https://bestofmuscat.com/best-cafes-in-muscat/"
+    },
+    {
+      "id": "venue:om-hairiti_coffee_al_roofoof-salalah",
+      "n": "Hairiti Coffee / Al Roofoof",
+      "city": "Salalah",
+      "kind": "Arabica coffee farm",
+      "t": "farm",
+      "why": "Oman’s largest stated coffee farm, cultivating Yemeni Arabica varieties in the Dhofar mountains.",
+      "order": "Farm experience; no café menu stated",
+      "addr": "Qairon Hairiti, Dhofar",
+      "x": -1.524,
+      "y": -4.059,
+      "lat": 17.0175,
+      "lon": 54.10109,
+      "prec": "city",
+      "web": "https://roofoof.com/hairiti-coffee/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Hairiti%20Coffee%20/%20Al%20Roofoof%2C%20Qairon%20Hairiti%2C%20Dhofar%2C%20Oman",
+      "src": "https://roofoof.com/hairiti-coffee/"
+    },
+    {
+      "id": "venue:om-windrose_coffee-muscat",
+      "n": "Windrose Coffee",
+      "city": "Muscat",
+      "kind": "Specialty roastery/café",
+      "t": "roastery",
+      "why": "Small Bawshar showroom roastery known for hard-to-find Yemeni coffee and in-house roasting.",
+      "order": "Yemeni single origin, Spanish latte with house condensed milk, nitro cold brew or V60",
+      "addr": "Building 136, Shop 2, Hay Al Baydhaa Street, Bawshar",
+      "x": 2.255,
+      "y": 1.903,
+      "lat": 23.61236,
+      "lon": 58.59381,
+      "prec": "city",
+      "hours": "Saturday–Thursday 7am–10pm; Friday 2pm–10pm",
+      "web": "https://windrosecoffee.com",
+      "said": "Reddit locals most often recommend it for freshly roasted beans and baristas who explain the lots.",
+      "saidSrc": "https://bestofmuscat.com/best-cafes-in-muscat/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Windrose%20Coffee%2C%20Building%20136%2C%20Shop%202%2C%20Hay%20Al%20Baydhaa%20Street%2C%20Bawshar%2C%20Oman",
+      "src": "https://bestofmuscat.com/best-cafes-in-muscat/"
+    },
+    {
+      "id": "venue:om-anat_cafe-nizwa",
+      "n": "Anat Cafe",
+      "city": "Nizwa",
+      "kind": "Old-wall specialty café",
+      "t": "heritage",
+      "why": "Production room is carved into the old village wall, with seating along a panoramic heritage walkway.",
+      "order": "Specialty coffee from about a 20-drink selection and limited sweets",
+      "addr": "Nizwa old village, Al Aqar area",
+      "x": 1.384,
+      "y": 1.277,
+      "lat": 22.93239,
+      "lon": 57.5311,
+      "prec": "city",
+      "reach": "Enter Nizwa’s old village and follow the walkway along the wall.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Anat%20Cafe%2C%20Nizwa%20old%20village%2C%20Al%20Aqar%20area%2C%20Oman",
+      "src": "https://www.omanobserver.om/article/1117521/features/travel/coffee-hunting-in-omans-old-villages"
+    },
+    {
+      "id": "venue:om-bon_roastery_specialty_coffee-salalah",
+      "n": "BON Roastery & Specialty Coffee",
+      "city": "Salalah",
+      "kind": "Beachfront specialty roastery",
+      "t": "roastery",
+      "why": "Salalah roastery on the Dahariz coast, roasting daily in the Khareef-fog city.",
+      "order": "Freshly roasted specialty-grade coffee",
+      "addr": "Shaat Ad Dahariz, Salalah",
+      "x": -1.524,
+      "y": -4.059,
+      "lat": 17.0175,
+      "lon": 54.10109,
+      "prec": "city",
+      "hours": "8am–11pm daily",
+      "web": "https://bonroastery.store/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=BON%20Roastery%20%26%20Specialty%20Coffee%2C%20Shaat%20Ad%20Dahariz%2C%20Salalah%2C%20Oman",
+      "src": "https://bonroastery.store/"
+    },
+    {
+      "id": "venue:om-bait_al_sabah_coffee_house-nizwa",
+      "n": "Bait Al Sabah Coffee House",
+      "city": "Nizwa",
+      "kind": "Heritage-house coffee shop",
+      "t": "heritage",
+      "why": "Café inside a restored 200-year-old mud house overlooking Birkat Al Mouz’s old lane and tower ruins.",
+      "order": "Hot, frappe or artisanal coffee with a view from the upper floor",
+      "addr": "Birkat Al Mouz, Nizwa",
+      "x": 1.384,
+      "y": 1.277,
+      "lat": 22.93239,
+      "lon": 57.5311,
+      "prec": "city",
+      "reach": "Drive through the old village and climb the renovated steps to the first floor.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bait%20Al%20Sabah%20Coffee%20House%2C%20Birkat%20Al%20Mouz%2C%20Nizwa%2C%20Oman",
+      "src": "https://www.omanobserver.om/article/1107006/features/travel/the-ambitious-transformation-of-bait-al-sabah"
+    }
+  ],
+  "towns": [
+    ["Muscat", 2.102, 1.875, 797000],
+    ["Şalālah", -1.532, -4.061, 163140],
+    ["Rustaq", 1.291, 1.69, 120000],
+    ["Al Buraymī", -0.06, 2.459, 73670],
+    ["Nizwá", 1.385, 1.278, 72076],
+    ["Bahlā’", 1.195, 1.317, 54338],
+    ["Al Hamra", 1.2, 1.463, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 6871.0],
+      ["2015", 6144.0],
+      ["2016", 5964.0],
+      ["2017", 4143.0],
+      ["2018", 9956.0],
+      ["2019", 5065.0],
+      ["2020", 7447.0],
+      ["2021", 8878.0],
+      ["2022", 6778.0],
+      ["2023", 7001.0]
+    ],
+    "per_capita_consumption": [["2019", 0.89], ["2020", 1.33], ["2021", 1.72], ["2022", 1.4]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Cup filled one-third",
+      "d": "The fenjan is filled to roughly one-third, never to the top, so it can be held and sipped at once.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/"
+    },
+    {
+      "n": "Eat a date before drinking",
+      "d": "The conventional sequence is a date first, then coffee, then halwa if offered; dates stay on the tray throughout the visit.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/"
+    },
+    {
+      "n": "Regional greeting order",
+      "d": "In Batinah and Dakhiliyah hosts exchange pleasantries before offering coffee, while in Sharqiyah and Wusta coffee is served first before talking.",
+      "src": "https://www.omanday.com/post/about-oman/wiki/omani-coffee/2134"
+    },
+    {
+      "n": "Shake the finjan to stop the pour",
+      "d": "Give the cup a small side-to-side rocking motion to tell the host you've had enough; without it they keep refilling.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/"
+    },
+    {
+      "n": "Three-cup sequence",
+      "d": "The first three cups carry meanings: thirst-quencher, for the guest, and for enjoying company.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    },
+    {
+      "n": "Youngest pours, senior served first",
+      "d": "Usually the youngest adult in the household pours, beginning with the most senior or honoured guest.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/"
+    }
+  ],
+  "words": [
+    {
+      "n": "3isht",
+      "d": "'May you live a long life' — a warm localized thank-you to the host.",
+      "use": "Thanking the host after drinking.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    },
+    {
+      "n": "Dallah",
+      "d": "The long-necked traditional coffee pot the brew is poured from.",
+      "use": "Identifying the serving vessel.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/"
+    },
+    {
+      "n": "Finjan / Fenjan",
+      "d": "The small handleless porcelain cup coffee is served in.",
+      "use": "Referring to the cup; shake it to stop refills.",
+      "src": "https://www.oman-spirit.com/guides/omani-coffee-culture/"
+    },
+    {
+      "n": "Kafaak",
+      "d": "'Thank you, this is enough' — a generous way to decline more coffee.",
+      "use": "Politely ending the coffee rounds.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    },
+    {
+      "n": "Min fadlak",
+      "d": "'Please' — softens any request, e.g. a coffee order.",
+      "use": "Appending to an order.",
+      "src": "https://arabicline.com/arabic-phrases-for-expats-in-oman/"
+    },
+    {
+      "n": "Qahwa / Kahwa",
+      "d": "Coffee; the word used to order the traditional Omani brew.",
+      "use": "Ordering at a cafe or home.",
+      "src": "https://openarabic.org/omani-arabic-resources/"
+    },
+    {
+      "n": "Tafaddal",
+      "d": "'Be at ease / go ahead' — the host's cue offering coffee and dates.",
+      "use": "Beginning the hospitality offer.",
+      "src": "https://www.icwa.org/coffee-tea-and-the-cultural-sieve/"
+    },
+    {
+      "n": "Tigahwah",
+      "d": "'Would you like coffee?' — coffee turned into a question.",
+      "use": "Asking a guest if they want coffee.",
+      "src": "https://salaam.illinois.edu/resources/coffee-and-tea/Khaleeji-Hospitality"
+    }
+  ],
+  "fests": [
+    {
+      "n": "HORECA Oman Barista Competition",
+      "d": "SCA-endorsed barista and latte-art competitions held at the Oman Convention and Exhibition Centre.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Muscat",
+      "x": 2.102,
+      "y": 1.875,
+      "src": "https://www.horecaoman.com/horeca-oman/activities/horeca-oman-barista-competition"
+    },
+    {
+      "n": "Latte Art Throwdown & Roasters Workshop",
+      "d": "Two-day barista and roaster workshop hosted with partner Alat at the Alat Showroom.",
+      "when": "November 2024",
+      "m": 11,
+      "city": "Muscat",
+      "x": 2.102,
+      "y": 1.875,
+      "src": "https://www.linkedin.com/posts/dallacorte_latteartthrowdown-coffeecompetitions-coffeelovers-activity-7254408713329922048-yql5"
+    },
+    {
+      "n": "Oman AeroPress Championship",
+      "d": "135 competitors brewed for the national title; qualifier for the World AeroPress Championship.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Muscat",
+      "x": 2.102,
+      "y": 1.875,
+      "src": "https://www.muscatdaily.com/2026/11/02/azura-brings-omans-coffee-community-together/"
+    },
+    {
+      "n": "Omani Qahwa Competition",
+      "d": "First edition, judged on history, traditional utensils, serving etiquette and taste; Arabic and Signature Qahwa rounds.",
+      "when": "September 2022",
+      "m": 9,
+      "city": "Muscat",
+      "x": 2.102,
+      "y": 1.875,
+      "src": "https://www.muscatdaily.com/2022/09/27/engineer-and-realtor-place-first-and-second-in-first-omani-qahwa-competition/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at a cafe",
+      "p": "1.90 OMR",
+      "y": 2026,
+      "city": "Muscat",
+      "src": "https://hikersbay.com/prices/oman/muscat?lang=en"
+    },
+    {
+      "n": "Espresso at MLS Steakhouse",
+      "p": "1.1 OMR",
+      "y": 2026,
+      "city": "Muscat",
+      "src": "https://mlssteakhouse.om/pages/kadm-coffee"
+    },
+    {
+      "n": "Omani coffee pot at Athar Cafe",
+      "p": "1.2 OMR",
+      "y": 2024,
+      "city": "Nizwa",
+      "src": "https://www.theglobetrottingdetective.com/nizwa-in-oman/"
+    },
+    {
+      "n": "Turkish coffee at a coffee shop",
+      "p": "0.6 OMR",
+      "y": 2026,
+      "city": "Buraimi",
+      "src": "https://yalladine.com/restaurants/om-coffee-shop-saraa-jaded"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Copper Roastery",
+      "city": "Muscat",
+      "d": "Specialty roaster in Wadi Kabir; try single origins like Kenya Thunguri and limited-edition Yemen Mokha Harazi capsules.",
+      "web": "https://copperroastery.com/",
+      "src": "https://copperroastery.com/"
+    },
+    {
+      "n": "Kávoholik",
+      "city": "Muscat & Salalah",
+      "d": "Cafés in Muscat City Centre and Salalah; try its Brazil and Colombia explorer espresso blends.",
+      "web": "https://www.kavoholikoman.com/",
+      "src": "https://www.kavoholikoman.com/"
+    },
+    {
+      "n": "NOTA Specialty Coffee",
+      "city": "Muscat",
+      "d": "Small-batch roaster; try Ethiopia Hambela and Colombia Inmaculada Fellows.",
+      "web": "https://notaom.com/product-category/coffee-beans/",
+      "src": "https://notaom.com/product-category/coffee-beans/"
+    },
+    {
+      "n": "Ostool Albon",
+      "city": "Muscat",
+      "d": "'Coffee fleet' roastery in Al Ghubrah; try its 500g Omani Coffee and Ethiopia Guji Hambela anaerobic.",
+      "src": "https://beanbook.app/roasters/ostool-albon__02ca1fec-cf03-4ef6-9f36-ced52973bb55"
+    },
+    {
+      "n": "Phoenix Roastery",
+      "city": "Muscat",
+      "d": "Try its Omani coffee (4.5 OMR) and chocolate-with-luban (frankincense) bar.",
+      "web": "https://phoenixroastery.com/en/products",
+      "src": "https://phoenixroastery.com/en/products"
+    },
+    {
+      "n": "Spirit Hub Roastery",
+      "city": "Muscat",
+      "d": "Al Mouj roastery; try its Traditional Qahwa blend and Yemen Odaini anaerobic filter coffee.",
+      "web": "https://www.spirithubcafe.com/om/products",
+      "src": "https://www.spirithubcafe.com/om/products"
+    },
+    {
+      "n": "Sura Roastery",
+      "city": "Muscat",
+      "d": "Seeb roaster; try its Caturra (3.9 OMR) and Jana lots.",
+      "web": "https://www.omcafe.om/shop/category/coffee-crops-sura-roastery-30",
+      "src": "https://www.omcafe.om/shop/category/coffee-crops-sura-roastery-30"
+    },
+    {
+      "n": "White Leaf Roasters (CoffeeOman)",
+      "city": "Rustaq",
+      "d": "Founded 2019; try its Monte Caremelo specialty coffee for wholesale and retail.",
+      "web": "https://www.coffeeoman.com/",
+      "src": "https://www.coffeeoman.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced by Yemeni traders",
+      "y": "15th century",
+      "s": 1400,
+      "d": "Yemeni traders are credited with introducing coffee to Oman, after which it spread through society.",
+      "src": "https://www.omanobserver.om/article/1133274/features/arts/celebrating-his-coffee-farm-growing-abundantly-in-dhofar-mountains"
+    },
+    {
+      "n": "Dutch trade records cite Mocha coffee",
+      "y": "1756",
+      "s": 1756,
+      "d": "Dutch East India Company records list Mocha coffee among Oman's trade as monsoon winds began in October.",
+      "src": "https://alwatan.om/details/38616"
+    },
+    {
+      "n": "Niebur documents Omani coffee fleet",
+      "y": "1763",
+      "s": 1763,
+      "d": "Danish traveller Carsten Niebur described the Omani 'coffee boats' fleet at Muscat.",
+      "src": "https://alwatan.om/details/38616"
+    },
+    {
+      "n": "Qairoon Hairiti coffee trials",
+      "y": "1980",
+      "s": 1980,
+      "d": "Government trials planted 148 Adaini and Dawa’iri seedlings at Qairoon Hairiti.",
+      "src": "https://www.omanobserver.om/article/1194993/business/economy/dhofar-brews-a-coffee-future"
+    },
+    {
+      "n": "Malaysian coffee introduction",
+      "y": "1989",
+      "s": 1989,
+      "d": "A Malaysian coffee type was introduced for trials in Dhofar mountain and Salalah plain conditions.",
+      "src": "https://www.omandaily.om/%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/na/%D9%86%D8%AC%D8%A7%D8%AD-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%87%D9%88%D9%84"
+    },
+    {
+      "n": "Dhofar mountain expansion project",
+      "y": "2003",
+      "s": 2003,
+      "d": "A project to widen coffee planting across suitable Dhofar mountain areas was launched on Tree Day.",
+      "src": "https://www.omandaily.om/%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/na/%D9%86%D8%AC%D8%A7%D8%AD-%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%A8%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%B2%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%87%D9%88%D9%84"
+    },
+    {
+      "n": "National Inventories of Oman published",
+      "y": "2010",
+      "s": 2010,
+      "d": "National Inventories of Oman compiled by the Ministry of Heritage, listing Omani coffee as intangible heritage.",
+      "src": "https://ich.unesco.org/doc/src/30287.pdf"
+    },
+    {
+      "n": "UNESCO intangible heritage listing",
+      "y": "2015",
+      "s": 2015,
+      "d": "Arabic coffee listed on UNESCO's Representative List of Intangible Cultural Heritage, shared with UAE, Saudi and Qatar.",
+      "src": "https://mcsy.om/arabic-coffee/"
+    },
+    {
+      "n": "First Dhofar mountain coffee farm",
+      "y": "2018",
+      "s": 2018,
+      "d": "Ahmed al Kathiri first grew Arabica on a farm in the Dhofar mountains; first harvest reached 10 kg in July.",
+      "src": "https://www.omanobserver.om/article/1133274/features/arts/celebrating-his-coffee-farm-growing-abundantly-in-dhofar-mountains"
+    },
+    {
+      "n": "Al Roofoof investment phase",
+      "y": "2024",
+      "s": 2024,
+      "d": "Al Roofoof began its current investment phase and nursery expansion for coffee in Dhofar.",
+      "src": "https://www.omanobserver.om/article/1194993/business/economy/dhofar-brews-a-coffee-future"
+    },
+    {
+      "n": "Arabica Coffee Cultivation Project launch",
+      "y": "2025",
+      "s": 2025,
+      "d": "The ministry launched an Arabica cultivation project for 30 farmers in Salalah, Taqah and Mirbat.",
+      "src": "https://www.omanobserver.om/article/1179071/oman/revival-of-arabica-coffee-cultivation"
+    },
+    {
+      "n": "Jabal Shams first planting",
+      "y": "2025",
+      "s": 2025,
+      "d": "Coffee Farm Company planted an initial 300 Yemeni Udaini Arabica seedlings on Jabal Shams.",
+      "src": "https://www.omanobserver.om/article/1175551/features/lifestyle/on-the-slopes-of-jabal-shams-oman-is-brewing-the-coffee-industry"
+    }
+  ],
+  "ritual": {"k": "dallah", "recipe": "recipe:om-3798465b"}
+}

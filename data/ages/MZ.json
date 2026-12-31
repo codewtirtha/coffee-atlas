@@ -1,0 +1,889 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "blouse", "c": "#b7c6b0", "l": "wrapskirt", "d": "#dccaa4", "n": "M", "f": "bare"},
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "skull",
+        "e": "#f6f0e1",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "coral",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Machira",
+          "Coarse handwoven cotton, one length wrapped from waist to below the knees and another across the shoulders; natural cotton-white; bare head, hair tied back, barefoot, no jewellery.",
+          "B",
+          [62]
+        ],
+        "m": [
+          "Maleia",
+          "Loose white cotton ankle-length tunic over light tamwa-tamwa trousers, plain white cofió cap; short hair, clean-shaven, barefoot for work, wooden clogs for visits.",
+          "B",
+          [63]
+        ],
+        "h": [
+          "Casa de macuti",
+          "A small one-storey square house, wattle-and-daub earth walls, a broad four-sided hipped roof of coconut leaves, small doorway and ventilation gaps, brown walls, straw-gold roof.",
+          "B",
+          [61, 60]
+        ],
+        "s": [
+          "Loja",
+          "One low storey, coral-stone walls under pale limewash, tiled roof, timber door and shuttered windows opening onto a shaded veranda; a small oil lamp hangs beside the entrance.",
+          "B",
+          [60, 27]
+        ],
+        "l": ["Porter", "A barefoot human carrier bearing a sack on a shoulder strap.", "B", [64, 65]],
+        "b": ["Dhow", "A wooden, lateen-sailed coastal cargo boat.", "B", [64, 65]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#8a3f78",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#2f7d74",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#dbb79c",
+        "r": "bun",
+        "f": "bare",
+        "x": [["beads", "#3f8450"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "skull",
+        "e": "#3b3a40",
+        "r": "crop",
+        "f": "clog"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Quimáu",
+          "A simple blouse over a cotton capulana wrapped around the body; a headscarf covers gathered hair, with bead necklaces and earrings; plain working-day dress.",
+          "A",
+          [67, 35]
+        ],
+        "m": [
+          "Maleia",
+          "A loose, long-sleeved light tunic over wide, light tamwa-tamwa trousers, a close cofió cap and wooden clogs; pale cloth, with no elaborate ornament.",
+          "B",
+          [63]
+        ],
+        "h": [
+          "Casa de macuti",
+          "One storey, mangrove-pole and bamboo walls filled with earth, a broad coconut-palm thatch roof, front veranda and small openings; earth-toned walls.",
+          "B",
+          [66]
+        ],
+        "l": ["Comboio de mercadorias", "Steam locomotive hauling freight wagons on iron wheels.", "B", [68, 69]],
+        "b": ["Lighter", "Low cargo boat transferring goods between ships and the quay.", "B", [68, 69]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#8a3f78",
+        "k": 1,
+        "f": "sandal",
+        "x": [["beads", "#345f9c"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "skull",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#6b5138", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "l": {"k": "artic", "c": "#a5382b"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Capulana",
+          "Brightly printed cotton wrapped to the ankles as a skirt, with a short-sleeved blouse and a matching headcloth; hair tucked beneath it, simple rubber sandals, small bead earrings.",
+          "B",
+          [18, 72]
+        ],
+        "m": [
+          "Maleia",
+          "Loose white, long-sleeved cotton tunic to the ankles over lightweight white tamwa-tamwa trousers, tied at the waist; a cofió cap, short hair, wooden clogs or bare feet.",
+          "B",
+          [63]
+        ],
+        "h": [
+          "Palhota",
+          "Small, round, one-room house with brown mud-coated stick or bamboo walls and a steep conical grass-thatch roof; a low doorway, tiny unglazed openings, earth and straw colours.",
+          "B",
+          [70, 71]
+        ],
+        "s": [
+          "Café Continental",
+          "Ground-floor corner café, broad glass display windows and two street doors, the doors blue; its pavement esplanade faces the street, and the café frontage is lit after dark.",
+          "B",
+          [32]
+        ],
+        "l": ["Freight train", "Locomotive hauling steel freight wagons on steel wheels.", "B", [73, 74]],
+        "b": ["", "Coastal steamer with a steel hull.", "B", [73, 74]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#dccaa4", "l": "trouser", "d": "#b83a5a", "q": "print", "s": "s"},
+      "m": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["sign", "tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Capulana",
+          "A T-shirt with shorts or leggings, topped by a bright printed cotton wrapper tied at the waist.",
+          "A",
+          [77, 78]
+        ],
+        "m": [
+          "Camisa e calças",
+          "The everyday outfit is a Western-cut shirt and trousers; a short-sleeved button shirt is suited to the warm climate.",
+          "B",
+          [79, 77]
+        ],
+        "h": [
+          "Casa de pau-a-pique",
+          "Rural walls of timber, bamboo or reed framing filled or coated with earth; steep thatched roof of straw or other plant fibre.",
+          "A",
+          [75, 76]
+        ],
+        "s": [
+          "Café",
+          "BICA Maputo, entrance door below a round logo and the café name; white-tiled interior walls, illuminated sign at night, and tables on an outdoor terrace.",
+          "A",
+          [23]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "coral",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "read", "h": "scroll", "r": "clerk"}],
+      "th": ["seedling", "letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "hoe", "birds", "surf"],
+      "nm": "Largo da República, Ibo",
+      "at": [-12.343, 40.584],
+      "say": {
+        "p": [
+          "Largo da República, Ibo",
+          "A broad sea-front square on pale coral ground; one- and two-storey coral-stone, limewashed facades, red tiled roofs, timber doors, shuttered windows and verandas; church to the left, customs house and hospital to the right, small fort beyond.",
+          "B",
+          [27]
+        ],
+        "x": [0, "1800; Ibo, Mozambique; modern identification: Coffea zanguebariae.", [28, 18]]
+      }
+    },
+    "1": {
+      "in": "hall",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "box"}, {"g": "point", "h": "tray", "r": "visitor"}],
+      "th": ["certificate", "crate", "tray"],
+      "sky": "day",
+      "snd": ["steps", "voices", "paper", "fire"],
+      "nm": "Sala Algarve, Lisbon",
+      "o": "PT",
+      "at": [38.717, -9.14],
+      "say": {
+        "p": [
+          "Sala Algarve, Lisbon",
+          "A 19-by-11-metre rectangular exhibition room in the Society of Geography's multi-storey annex adjoining Coliseu; from the street, a three-storey urban facade with a central entrance and tall windows; stone-paved threshold, high room walls.",
+          "B",
+          [29, 30]
+        ],
+        "x": [0, "1906; Ibo coffee is Coffea zanguebariae.", [29, 31]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "drink", "h": "cup", "r": "customer"}, {"g": "walk", "w": 1}, {"g": "point", "h": "lamp"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#433f49",
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#8a5a38", "s": "s", "h": "felt", "e": "#8a5a38", "r": "crop"},
+      "th": ["cups", "lamp"],
+      "sky": "late",
+      "snd": ["cups", "street"],
+      "nm": "Café Continental, Maputo",
+      "say": {
+        "p": [
+          "Café Continental, Maputo",
+          "Ground-floor corner frontage cut diagonally across the intersection, with broad glazed windows, two entrance doors and narrow top-hinged panes above full panes; a pavement terrace faces the paved avenues, with Cinema Scala across the junction.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "Two Maputo residents wait by the café",
+          "A woman in a bright printed cotton capulana wrapped as a skirt, light blouse, headscarf over dark hair and flat sandals; a man in a plain cotton shirt, trousers, brimmed hat and leather shoes.",
+          "C",
+          [34, 35]
+        ],
+        "x": [0, "1975: Lourenço Marques; renamed Maputo in 1976.", [36, 37]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [
+        {
+          "g": "serve",
+          "h": "cup",
+          "r": "customer",
+          "s": {
+            "g": "shirt",
+            "c": "#d9912f",
+            "p": "print",
+            "l": "sarong",
+            "d": "#b83a5a",
+            "q": "print",
+            "n": "L",
+            "s": "s",
+            "r": "crop",
+            "f": "sandal"
+          }
+        },
+        {"g": "point", "h": "pot", "w": 0, "r": "waiter"},
+        {"g": "walk", "w": 1}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#2f7d74",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#5f6672", "r": "crop", "x": [["jacket", "#8a6a4a"]]},
+      "th": ["book", "typewriter", "lamp"],
+      "sky": "late",
+      "snd": ["cups", "street", "voices"],
+      "nm": "Café Continental, Maputo",
+      "wd": "Ha sumo",
+      "say": {
+        "p": [
+          "Café Continental, Maputo",
+          "Ground-floor corner on the paved Baixa avenues, diagonal shopfront with broad glass windows and two doors; narrow upper panes hinge outward, pavement terrace at the threshold, Cinema Scala across the junction.",
+          "B",
+          [32, 38]
+        ],
+        "w": [
+          "Two customers wait at the café entrance",
+          "A woman in a cotton blouse, printed capulana skirt, headscarf and flat sandals; a man in a plain civilian shirt, trousers and worn shoes. A waiter stands inside in a whitish jacket; customers wait for juice or service.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Novo Sistema de Abastecimento ration booklet",
+          "Small paper booklet with typed and handwritten entries, photograph spaces and stamps; sweet pink juice sold as “Ha sumo”; a kerosene wick lantern with glass chimney and metal reservoir, about hand-height.",
+          "B",
+          [40, 38]
+        ]
+      }
+    },
+    "4": {
+      "out": "camp",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "scroll", "r": "minister"}, {"g": "point", "h": "pot"}, {"g": "wave", "r": "president"}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#7c5a44", "r": "crop"},
+      "no": ["sack"],
+      "th": ["scroll"],
+      "sky": "day",
+      "snd": ["voices", "paper", "music", "clap"],
+      "nm": "Chitengo Camp, Gorongosa",
+      "wd": "ACORDO DE GESTÃO CONJUNTA",
+      "at": [-18.979, 34.352],
+      "say": {
+        "p": [
+          "Chitengo Camp, Gorongosa",
+          "Its broad, single-storey open-air restaurant as the backdrop, in soaring rondavel style, with a high round roof and open sides; the gathering on the camp clearing among trees.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "Thirteen identified",
+          "President, Sofala governor, tourism minister, Greg Carr and the ministry’s woman permanent secretary (MC), plus eight regulos; cultural performers also appear.",
+          "B",
+          [41, 43]
+        ],
+        "t": [
+          "Joint-management agreement",
+          "A hand-held stack of rectangular printed paper pages, black type on pale sheets, thick like a substantial contract; the minister and Carr exchange it between them.",
+          "B",
+          [41, 44]
+        ],
+        "x": [
+          0,
+          "June 24, 2008: the dated ceremony programme places the exchange at Chitengo, despite a summary giving January.",
+          [41, 45]
+        ]
+      }
+    },
+    "5": {
+      "out": "nursery",
+      "b": {"n": 1, "p": "rect", "w": "mud", "c": "#b0835a", "r": "gable", "m": "tin", "t": "#a7adab", "o": "tiny", "z": "m"},
+      "who": [
+        {"g": "serve", "h": "plant", "r": "farmer"},
+        {"g": "plant", "r": "farmer"},
+        {"g": "serve", "h": "stick", "r": "staff"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#dccaa4",
+        "l": "wrapskirt",
+        "d": "#b7c6b0",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#e3cf9f",
+        "f": "bare"
+      },
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#7c5a44", "r": "crop", "f": "sandal"},
+      "no": ["sack"],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["birds", "insects", "rain", "hoe"],
+      "nm": "Canda, Mount Gorongosa",
+      "at": [-18.49, 34.075],
+      "say": {
+        "p": [
+          "Canda, Mount Gorongosa",
+          "A sloping nursery plot beneath native shade trees, with orderly young coffee rows, open earth and forest edging the cleared ground.",
+          "B",
+          [46, 4]
+        ],
+        "w": [
+          "Twelve local producers work with project staff",
+          "Farmers set out seedlings while staff guide the planting. Women wear headwraps, cotton blouses and bright wrap skirts, often barefoot; men wear ordinary shirts and trousers, with practical sandals.",
+          "B",
+          [47, 22]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Short upright green saplings with paired oval leaves, each in a small dark nursery sleeve with its root ball; they stand in low rows beside larger native shade-tree seedlings, reaching around a farmer’s knee.",
+          "B",
+          [4, 22]
+        ]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "fr": 1,
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "walk", "r": "carrier"}],
+      "pw": {"g": "blouse", "c": "#d9912f", "p": "print", "l": "wrapskirt", "d": "#b83a5a", "q": "print", "n": "L"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["basket", "branch", "sack"],
+      "sky": "day",
+      "snd": ["birds", "leaves", "voices"],
+      "nm": "Mount Gorongosa coffee plots, Gorongosa",
+      "at": [-18.398, 34.086],
+      "say": {
+        "p": [
+          "Mount Gorongosa coffee plots, Gorongosa",
+          "Uneven, sloping ground; short Arabica rows lie in broken indigenous-tree shade, with mixed crops between them and forest rising behind. A narrow dirt track climbs past the plot.",
+          "B",
+          [49, 50]
+        ],
+        "w": [
+          "",
+          "A small group of local family growers: women hand-pick cherries while others carry them. Women wear wrapped headscarves, blouses and bright printed capulana skirts; men, light cotton shirts, loose trousers and sandals.",
+          "B",
+          [49, 51]
+        ],
+        "t": [
+          "Arabica coffee",
+          "Young, waist-high bushes in spaced rows beneath hardwood shade, bearing red cherries; fingers pick fruit into shallow woven palm baskets. A worker carries a sack on foot along the track.",
+          "B",
+          [49, 52]
+        ],
+        "x": [0, "2018, Mount Gorongosa, Gorongosa National Park.", [49, 3]]
+      }
+    },
+    "7": {
+      "out": "square",
+      "b": {"n": 1, "p": "row", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "wide", "z": "l"},
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "r": "minister"}, {"g": "point", "h": "pot", "r": "director"}, {"g": "point"}],
+      "pw": {"g": "blouse", "c": "#efe4c9", "l": "skirt", "d": "#ece1c8", "n": "K", "x": [["jacket", "#5f6672"]]},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558"},
+      "th": ["scroll", "ink"],
+      "sky": "day",
+      "snd": ["pen", "paper", "voices", "type"],
+      "nm": "New Printing House Square, London",
+      "wd": "International Coffee Agreement 2022",
+      "o": "GB",
+      "at": [51.524, -0.115],
+      "say": {
+        "p": [
+          "New Printing House Square, London",
+          "Broad, angular modern office block, nine floors, repeated window bays and a glazed street-level entrance; glass-and-concrete frontage, pavement and planted greenery, with adjoining central-city buildings close by.",
+          "B",
+          [6, 53]
+        ],
+        "w": [
+          "Two principals",
+          "Minister Celso Correia signs the agreement; ICO Executive Director Vanúsia Nogueira stands beside him, with coffee-sector representatives behind.",
+          "B",
+          [6, 54]
+        ],
+        "t": [
+          "International Coffee Agreement 2022",
+          "A few cream paper leaves with a dark printed heading and signature lines, laid flat on a desk; the minister's hand holds a dark pen. A compact treaty document, about A4 size beside a standing person.",
+          "B",
+          [6, 54]
+        ],
+        "x": [1, "13 June 2023, London, United Kingdom. Mozambique was not an ICO member before accession.", [6, 55]]
+      }
+    },
+    "8": {
+      "out": "square",
+      "b": {"n": 1, "p": "court", "w": "panel", "c": "#a9a8a2", "r": "flat", "o": "arch", "z": "l"},
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "r": "minister"}, {"g": "read", "h": "ledger"}],
+      "pw": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#7c5a44"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"], ["tie", "#7a2f2a"]]},
+      "th": ["scroll", "ink"],
+      "sky": "grey",
+      "snd": ["pen", "voices", "chairs", "street"],
+      "nm": "New Printing House Square, London",
+      "wd": "INTERNATIONAL COFFEE AGREEMENT 2022",
+      "o": "GB",
+      "at": [51.524, -0.115],
+      "say": {
+        "p": [
+          "New Printing House Square, London",
+          "A broad office block of nine floors over a basement, U-shaped with a taller central link; arched gray concrete panels, rows of dark windows, a flat roof and glazed street entrance.",
+          "B",
+          [6, 56]
+        ],
+        "w": [
+          "Two principal officials sign",
+          "Mozambique’s agriculture minister and the ICO executive director; coffee-sector representatives attend. The pair shake hands. Formal London business wear: man in a dark woven suit, white shirt, tie, trousers and polished shoes.",
+          "B",
+          [6, 57]
+        ],
+        "t": [
+          "International Coffee Agreement 2022",
+          "A thin treaty copy, flat rectangular white A4 paper with printed clauses and a signature line, set on a waist-high table; a black pen, hand-length, beside it; the sheet is forearm-long against a person.",
+          "B",
+          [6, 58]
+        ],
+        "x": [0, "13 June 2023; London, United Kingdom.", [6, 58]]
+      }
+    }
+  },
+  "f": [
+    [1707, 1816, "flag-of-portugal-1707-1816", "Flag of the Kingdom of Portugal", 0],
+    [1975, 1975, "flag-of-portugal", "Flag of Portugal", 0],
+    [1975, 1980, "flag-of-mozambique-19751983", "Flag of Mozambique", 0],
+    [2000, 9999, "flag-of-mozambique", "National flag of Mozambique", 0]
+  ],
+  "far": {
+    "PT": {
+      "n": "Portugal",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "pt",
+      "la": 39.607,
+      "g": "small",
+      "f": [
+        [1727, 1816, "flag-of-portugal-1707-1816", "Royal flag of Portugal", 1],
+        [
+          1816,
+          1826,
+          "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+          "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+          0
+        ],
+        [1826, 1834, "flag-of-portugal-1826-1834", "Portuguese royal flag (Miguelist use)", 1],
+        [1830, 1910, "flag-of-portugal-18301910", "National flag of the Kingdom of Portugal", 0],
+        [1911, 9999, "flag-of-portugal-official", "National flag of Portugal", 0],
+        [2000, 9999, "flag-of-portugal", "National Flag of Portugal", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {
+            "g": "blouse",
+            "c": "#433f49",
+            "l": "skirt",
+            "d": "#433f49",
+            "n": "L",
+            "h": "kerchief",
+            "e": "#ccd2b3",
+            "x": [["shawl", "#cbbfd0"], ["apron", "#dbb79c"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ece1c8",
+            "l": "baggy",
+            "d": "#433f49",
+            "h": "felt",
+            "e": "#433f49",
+            "b": 1,
+            "f": "boot",
+            "x": [["jacket", "#2f2b30"], ["vest", "#433f49"], ["sash", "#2f2b30"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "row",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 2,
+            "p": "row",
+            "w": "concrete",
+            "c": "#e6cfae",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "arch",
+            "x": ["orn"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "train", "c": "#3a3634"},
+          "b": {"k": "schooner"},
+          "t": ["pot", "c", "#fffaf0"],
+          "say": {
+            "w": [
+              "Mulher saloia",
+              "Cotton lenço over hair tucked up beneath it; plain long-sleeved blouse, dark full saia over underskirts, work apron and wool shawl; stockings, sturdy leather shoes, small earrings.",
+              "B",
+              [
+                "https://folclore.pt/trajes-do-algarve-mulher-homem",
+                "http://trajesdeportugal.blogspot.com/2007/08/coisas-de-mulher-alentejo.html"
+              ]
+            ],
+            "m": [
+              "Saloio",
+              "Broad-brimmed dark hat; coarse pale shirt, dark wool waistcoat and short jacket, black waist sash, loose dark trousers; short hair, moustache, sturdy leather boots or wooden clogs.",
+              "B",
+              [
+                "https://folclore.pt/os-trajes-dos-saloios",
+                "http://ww3.aeje.pt/avcultur/Secjeste/AidaViegas/Pg007040.htm"
+              ]
+            ],
+            "h": [
+              "Vila operária",
+              "Small attached one- or two-storey home, plastered masonry walls, tiled roof, plain street door and windows, about 60 m², pale limewashed façade.",
+              "B",
+              [
+                "https://www.scielo.pt/scielo.php?pid=S2183-31762020000100003&script=sci_arttext",
+                "http://www.scielo.pt/scielo.php?lng=pt&nrm=iso&pid=S2183-31762020000100003&script=sci_arttext&tlng=pt"
+              ]
+            ],
+            "s": [
+              "A Brasileira",
+              "Narrow two-storey shopfront, arched cement façade with inset windows and polychrome decoration, three double doors, Parisian detailing.",
+              "B",
+              [
+                "https://ovalordotempo.pt/en/brands/a-brasileira-do-chiado",
+                "https://en.wikipedia.org/wiki/Caf%C3%A9_A_Brasileira"
+              ]
+            ],
+            "l": [
+              "Comboio de mercadorias",
+              "Coal-black steam locomotive on iron wheels hauling dark freight wagons.",
+              "B",
+              [
+                "http://www.rdpc.uevora.pt/bitstream/10174/6399/1/Transport%2c%20tourism%20and%20technology%20in%20Portugal%20between%20the%20late%2019th%20and%20early%2020th%20centuries.htm",
+                "https://www.cambridge.org/core/journals/social-science-history/article/appropriation-integration-and-nation-building-portuguese-railways-in-the-second-half-of-the-nineteenth-and-early-years-of-the-twentieth-century/03435AC9B7A7FEA818468D47E59364B4/share/6f98dda92025720872a20869c0d8d78b76bee231"
+              ]
+            ],
+            "b": [
+              "",
+              "Barco de carga do Tejo.",
+              "B",
+              [
+                "http://www.rdpc.uevora.pt/bitstream/10174/6399/1/Transport%2c%20tourism%20and%20technology%20in%20Portugal%20between%20the%20late%2019th%20and%20early%2020th%20centuries.htm",
+                "https://www.cambridge.org/core/journals/social-science-history/article/appropriation-integration-and-nation-building-portuguese-railways-in-the-second-half-of-the-nineteenth-and-early-years-of-the-twentieth-century/03435AC9B7A7FEA818468D47E59364B4/share/6f98dda92025720872a20869c0d8d78b76bee231"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#48464a",
+            "s": "s",
+            "b": 2,
+            "f": "sneak",
+            "x": [["jacket", "#2d3d5c"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+          "s": {
+            "n": 5,
+            "p": "block",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "wide",
+            "x": ["awn", "sign"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "t": ["kettle", "m", "#8d959a"],
+          "say": {
+            "w": [
+              "Everyday clothes",
+              "Cotton T-shirt under a light waterproof jacket, relaxed blue jeans, socks and low trainers; bareheaded, hair tied back, small stud earrings.",
+              "C",
+              [
+                "https://womanarounduk.co.uk/capsule-wardrobe-women-uk",
+                "https://fmmagazine.co.uk/casual-clothes-for-women"
+              ]
+            ],
+            "m": [
+              "Everyday clothes",
+              "Plain T-shirt under a navy lightweight jacket, straight dark jeans, socks and trainers; bareheaded, short hair, close stubble.",
+              "C",
+              ["https://fashion.dhgate.com/uk-men-s-fashion-key-styles-and-how-to-start-exploring-them"]
+            ],
+            "h": [
+              "London flat",
+              "One home in a low-rise block of two to five storeys, with pale brick or rendered walls, a flat roof, rectangular windows and a shared entrance.",
+              "B",
+              [
+                "https://www.london.gov.uk/sites/default/files/2024-11/London%27s%20Housing%20Stock%20-%20Research%20Unit%20-%20November%202024.pdf"
+              ]
+            ],
+            "s": [
+              "Coffee shop",
+              "Ground-floor shopfront beneath flats, with a pale-green painted frontage, broad glazed windows and door, three awnings, and an illuminated sign.",
+              "A",
+              ["https://mglprojects.com/portfolio/blank-street-coffee-long-acre"]
+            ],
+            "l": [
+              "Articulated HGV",
+              "Tractor cab with a long white box trailer on black multi-axle wheels, carrying palletised freight.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Long steel hull with stacked containers.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

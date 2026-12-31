@@ -1,0 +1,347 @@
+{
+  "iso": "TM",
+  "story": {
+    "headline": ["Ashgabat’s coffee bars bring espresso into a green-tea city", [0]],
+    "story": [
+      "Coffee is recent beside Turkmenistan’s deep green-tea tradition, and its newer café life is concentrated in Ashgabat. A Coffee told Business Turkmenistan it had served the capital since 2015; a returning owner opened Sha Coffee on Inspiration Alley in 2016 after missing London-style barista coffee and brunch. At A Coffee, Turkish-pot brewing took five to six minutes, versus 30 seconds by machine, and the shop said cappuccino, latte and Americano sold most often. By 2026, Ashgabat reporting described students, laptop-working freelancers and friends using cafés to meet or work, with espresso, flat white and honey- or spice-accented specials. Green tea still anchors family gatherings; coffee has grown into an urban, social counterpoint rather than a replacement.",
+      [0, 1]
+    ],
+    "cafe": [
+      "Ashgabat’s newer cafés draw students, freelancers with laptops and friends meeting over coffee; local reporting describes them as work-and-meeting spaces. A Coffee reported around 100 takeaway cups daily in 2020.",
+      [0, 1]
+    ],
+    "beans": [
+      "Commercial coffee relies on imported beans: a sector note says locally processed coffee products use imported raw material. Its whole-bean range includes Espresso, Intenso, Classic, La Crema and Special.",
+      [2, 3]
+    ],
+    "tool": [
+      "A cezve is a small, long-handled pot traditionally made from metals such as copper, silver or alloys; finely ground coffee and water are heated gently in it to form foam. An Ashgabat café reported using the Turkish pot for coffee in 2020, alongside machine and hand preparation.",
+      [4, 5]
+    ],
+    "moment": [
+      "At a Turkish-coffee gathering in Ashgabat, the cup is served with water and a piece of rahat-lukum; after drinking, guests may turn it over and read the grounds. The reading can keep the conversation going after the last sip.",
+      [6]
+    ],
+    "fact_1": ["In 2024, Turkmenistan imported $2.83 million of coffee.", [7]],
+    "fact_2": ["In 2020, Ashgabat’s A Coffee reported more than 150 visitors and about 100 takeaway coffee cups a day.", [1]],
+    "fact_3": [
+      "At a 2026 Ashgabat exhibition, Ahal-based NesilCoffee reported a 17-item coffee-and-tea range: five whole-bean coffees, five instant coffees, six freeze-dried coffees and karak tea.",
+      [8]
+    ]
+  },
+  "nation": {
+    "flower": ["Wild tulip (Tulipa)", [9, 10]],
+    "flower_look": [
+      "In the local Turkmen-tulip form, short stalks carry one or sometimes several white, star-shaped blooms with bright-yellow bases; flowers briefly in February.",
+      [10]
+    ],
+    "creature": ["Akhal-Teke horse (Equus ferus caballus)", [11, 12]],
+    "creature_look": [
+      "Large, slender and long-legged, with a narrow elegant head, long straight neck, high withers and sturdy hooves; its fine coat has a distinctive metallic gold or silver sheen.",
+      [13, 14]
+    ],
+    "tree": [
+      "Black saxaul (Haloxylon aphyllum): small irregular tree; gnarled dark-gray trunk; open, tangled crown of green jointed twigs, nearly leafless with tiny scale-like leaves.",
+      [15, 16]
+    ],
+    "landmark": ["Neutrality Arch, Ashgabat", [17, 18]],
+    "landmark_look": [
+      "A tall white-marble tower on three curved legs, joined by circular decks and bronze carpet-patterned rings, topped by a gilded statue; the city and Kopetdag foothills lie around it.",
+      [19, 20]
+    ],
+    "pattern": [
+      "Turkmen carpet gül: repeating octagonal or stepped medallions with small hooked geometry; deep red wool ground, ivory, blue and near-black accents.",
+      [21, 22]
+    ],
+    "emblem": [
+      "Adopted in 1992 and revised in 2001, the green flag bears five carpet guls, crossed olive branches, a white crescent and five stars; law defines it as unity, independence and neutrality, with the guls signifying friendship and cohesion. The 2003 coat of arms is a green-and-gold octagon around red and blue circles, cotton, wheat, crescent and stars, five guls, and an Akhal-Teke horse; the guls signify unity and the horse national pride.",
+      [23, 11]
+    ],
+    "care": [
+      "Avoid treating the exact flag or coat of arms as casual trim: they are legally defined state symbols, and the coat's reproduction must follow its prescribed design.",
+      [23, 11]
+    ],
+    "un": ["creature", "flower"]
+  },
+  "look": {
+    "landscape_look": [
+      "Coffee beans are imported, so show no coffee fields: coffee drinking centers on Ashgabat. Broad straight boulevards pass white-marble buildings; dry ground and the Kopet Dag mountains lie beyond, with sparse planted trees.",
+      [24]
+    ],
+    "cafe_look": [
+      "A documented Ashgabat café has a square white exterior; inside are mismatched seats, wooden tables, exposed-wire lights and artwork.",
+      [25]
+    ],
+    "tool_look": [
+      "A small pot with a broad copper base narrowing to a pinched neck, a pouring lip and a long side handle; traditionally tin-lined inside.",
+      [26]
+    ],
+    "craft_look": [
+      "Dense wool rugs have rows of octagonal medallions and geometric borders on deep red, with ivory, blue and dark-brown accents.",
+      [22]
+    ]
+  },
+  "pages": {
+    "p_1994_markow_coffee_start_53c9": {
+      "moves": {
+        "how": ["Attendant lifts a packet from shelf to counter", "customer carries it away", "packet tips into a paper bag"],
+        "light": "dry autumn morning, warm clear light",
+        "sound": "footsteps, paper rustle, door chime"
+      },
+      "exact": [
+        {
+          "never": "Do not backdate the Büzmeýin production plant to 1994",
+          "fix": "Markow market operations: 1994; Toýly production: 2021"
+        },
+        [27, 28]
+      ],
+      "i": 0
+    },
+    "p_2015_a_coffee_opens_166b": {
+      "moves": {
+        "how": ["Barista lowers cezve to the hob", "locks portafilter and draws a shot", "grinder burrs turn steadily"],
+        "light": "mild spring morning, soft window light",
+        "sound": "pump hum, grinder buzz, cup clink"
+      },
+      "exact": [
+        {
+          "never": "Café serves prepared drinks; do not draw a roasting or filling line",
+          "fix": "A Coffee served in Ashgabat from 2015; later listing: Telekechi, A. Niyazov Avenue 157",
+          "at": [37.936, 58.367]
+        },
+        [1, 29]
+      ],
+      "i": 1
+    },
+    "p_2016_sha_coffee_opens_1819": {
+      "place": [
+        "Joşgun Building, Ashgabat: compact square one-storey white-marble block, flat pale roof, glazed central door and broad windows; trees and planted park paths flank a paved forecourt.",
+        "C",
+        [30, 25]
+      ],
+      "moves": {
+        "how": ["Barista tamps grounds into the portafilter", "server lifts cup from counter to table", "pump pulses steadily"],
+        "light": "clear spring morning, late morning, dry air, bright window light",
+        "sound": "grinder whirr, steam hiss, cup and spoon clink, low voices"
+      },
+      "exact": [
+        {
+          "words": "Şa Kofe; Joşgun",
+          "never": "No local coffee crop; this is a café, not a roastery",
+          "at": [37.944, 58.377]
+        },
+        [30, 31]
+      ],
+      "i": 2
+    },
+    "p_2024_nesilcoffee_founded_2ca8": {
+      "things": [
+        "IMA Petroncini coffee roaster: person-high steel housing, hopper, horizontal roasting drum turning over a cooling tray; beside it a sealed 1-kg flat-bottom pouch, foil-lined, dark brown and cream. The drum turns.",
+        "C",
+        [32, 33]
+      ],
+      "moves": {
+        "how": [
+          "Worker tips green beans from sack into hopper",
+          "operator checks a roast sample",
+          "pouch advances through sealing jaws"
+        ],
+        "light": "clear October morning, dry air, bright slanting light",
+        "sound": "beans rattle, drum hums, conveyor buzzes, sealer clicks"
+      },
+      "exact": [
+        {
+          "words": "NesilCoffee",
+          "never": "Imported green beans; a roasting-and-packing plant, not a coffee farm",
+          "fix": "Brand founded 2017; factory launched October 2024",
+          "at": [37.849, 58.566]
+        },
+        [34, 35]
+      ],
+      "i": 3
+    }
+  },
+  "ages": {
+    "1960": {
+      "house": [
+        "Köp gatly jaý: a modest Soviet-era apartment block, several storeys, plain grey concrete or plaster walls, flat roof, repeated rectangular windows and balcony openings; larger than a single-family house.",
+        "B",
+        [36]
+      ],
+      "woman": [
+        "Köýnek: long, loose dress with embroidered yaka collar over balak trousers; printed cotton or silk in red or dark colours, with embroidered ankle cuffs. A married woman wears a silky scarf, hairline showing; simple low shoes and restrained jewellery.",
+        "B",
+        [37, 38]
+      ],
+      "land": ["Freight lorry: a heavy Soviet-style box truck, six wheels, blue cab and dull grey body", "B", [39, 40]],
+      "boat": ["Caspian cargo ship", "B", [39, 40]]
+    },
+    "2000": {
+      "street": [
+        "HIROO: street-level café entrance beneath an orange awning, green plants beside it, warm light at the doorway and illuminated steps; the frontage opens onto the sidewalk.",
+        "A",
+        [41]
+      ],
+      "house": [
+        "Kwartira: a family apartment in a large, pale white-marble, nine-storey block, with rows of windows across the façade.",
+        "A",
+        [42, 43]
+      ],
+      "woman": [
+        "Köýnek: an ankle-length, straight-cut dress with embroidered yaka at the collar and cuffs, balak trousers beneath; a married woman wears a silk scarf over her hair.",
+        "A",
+        [37, 44]
+      ],
+      "man": ["Köýnek: a plain Western-style shirt with jeans, the ordinary urban workday combination.", "B", [45, 46]],
+      "land": ["Freight lorry: road-going cab-over truck with a cargo body and rubber tyres", "B", [47, 48]],
+      "boat": ["Caspian Sea roll-on/roll-off ferry", "B", [47, 48]]
+    }
+  },
+  "drinks": {"recipe:tm-f84628b3": {"o": {"v": "small", "L": [["#2a1209", 56, "Coffee"]]}}},
+  "tools": {
+    "cezve": [
+      "A small pot with a broad copper base narrowing to a pinched neck, a pouring lip and a long side handle; traditionally tin-lined inside.",
+      [26]
+    ]
+  },
+  "customs": {
+    "Finishing your plate": [
+      "At a family meal, a guest takes food from the shared platter and thanks the host; accounts disagree about leaving food, so an emptied plate is not a reliable fixed sign.",
+      [49, 50]
+    ],
+    "Gaytarmak ritual": [
+      "At the tea table, someone pours freshly brewed tea from the teapot into a small bowl, returns it to the pot, and repeats three times; the pot is set aside briefly to rest.",
+      [51]
+    ],
+    "Western tea habit": [
+      "At a tea table in western Turkmenistan, black tea is served with camel milk; show it in a small handleless bowl, the common Turkmen tea vessel.",
+      [51, 52]
+    ]
+  },
+  "fests": {
+    "International Trade and Services exhibition-fair": [
+      "Inside the CCI exhibition hall, NesilCoffee’s booth is identified at the April 2025 fair; it announced hazelnut, pistachio and pumpkin instant coffees.",
+      [53, 54]
+    ],
+    "Union of Industrialists exhibition": [
+      "At the Chamber of Commerce and Industry’s non-state-sector exhibition, NesilCoffee presents premium beans, freeze-dried coffee, 3-in-1 drinks and karak tea among company stands, March 17–19, 2026.",
+      [55, 56]
+    ],
+    "White City Ashgabat exhibition": [
+      "At White City Ashgabat 2026, NesilCoffee’s stand shows bean blends, freeze-dried coffee, premium 3-in-1 drinks and karak tea among business exhibits; the program uses Olympia Hotel and the CCI.",
+      [57, 58]
+    ],
+    "World Turkish Coffee Day celebration": [
+      "At the Turkish ambassador’s residence, diplomats and invited guests gather for a formal reception; the ambassador speaks, then Turkish coffee and traditional sweets are served.",
+      [59, 60]
+    ]
+  },
+  "new": {
+    "history": [
+      {
+        "y": "2019",
+        "n": "HANCOFFEE enters the domestic market",
+        "d": "Emeldar began selling HANCOFFEE in Turkmenistan in August; its manager reported supplying about four tonnes of coffee products monthly.",
+        "s": [61],
+        "yr": 2019,
+        "k": "works"
+      },
+      {
+        "y": "2021",
+        "n": "Markow makes its first export",
+        "d": "Toýly shipped Markow coffee products to Russia, marking the brand’s first export abroad.",
+        "s": [62],
+        "yr": 2021,
+        "k": "trade"
+      },
+      {
+        "y": "2024",
+        "n": "NesilCoffee factory begins operations",
+        "d": "NesilCoffee launched its coffee and coffee-products factory in October.",
+        "s": [34],
+        "yr": 2024,
+        "k": "works"
+      }
+    ]
+  },
+  "acts": {
+    "Finishing your plate": ["meal"],
+    "Gaytarmak ritual": ["pull", {"c": "#b5622a"}],
+    "Hand washing": ["wash"],
+    "Polite greeting": ["greet", {"w": "Salam"}],
+    "Price check": ["bill"],
+    "Western tea habit": ["tea", {"milk": 1}]
+  },
+  "fk": {
+    "International Trade and Services exhibition-fair": ["expo"],
+    "Union of Industrialists exhibition": ["expo", {"v": 1}],
+    "White City Ashgabat exhibition": ["expo"],
+    "World Turkish Coffee Day celebration": ["cday", {"d": "5", "m": "DEC", "d0": "4", "m0": "DEC"}]
+  },
+  "say": {"order": "Bir käse kofe isleýärin", "hi": "Salam", "thanks": "Sag boluň", "bill": "Schyot, pozhaluysta"},
+  "src": [
+    "https://turkmenistaninfo.gov.tm/ru/news/kofe-protiv-chaia-kak",
+    "http://business.com.tm/ru/multimedia/5100/pyat-let-kak-a-coffee-obsluzhivaet-klientov-v-turkmenskoi-stolice",
+    "https://ambashgabat.esteri.it/wp-content/uploads/2024/03/MARKET-NOTE-ON-THE-FOOD-PROCESSING-CHAIN-IN-TURKMENISTAN.pdf",
+    "https://timesca.com/turkmenistan-bets-on-dairy-industry-and-coffee-business",
+    "https://teda.ktb.gov.tr/Eklenti/6594%2Cturkishcoffeeculturepdf.pdf",
+    "https://www.iletisim.gov.tr/English/dis_basinda_turkiye/detay/turkish-coffee-day-rediscover-turkiye-with-each-new-cup-turkmenistan-news-portal",
+    "https://www.turkmenistan.gov.tm/index.php/ru/post/112900/tradiciya-soedinyayushchaya-epohi-v-ashhabade-otmetili-vsemirnyj-den-tureckogo-kofe",
+    "https://oec.world/en/profile/bilateral-product/coffee/reporter/tkm",
+    "http://business.com.tm/ru/post/16300/nesilcoffee-rasshirila-assortiment-do-17-vidov-produkcii",
+    "https://www.cbd.int/doc/world/tm/tm-nr-01-p2-en.pdf",
+    "https://www.turkmenistan.gov.tm/en/post/82499/wild-tulips-are-blooming",
+    "https://mejlis.gov.tm/single-law/283?lang=ru",
+    "https://theanimalmap.com/en/countries/turkmenistan",
+    "https://ich.unesco.org/en/Decisions/18.COM/8.b.11",
+    "https://www.france24.com/en/asia-pacific/20260605-turkmenistan-heavenly-akhal-teke-horses-compete-annual-beauty-pageants",
+    "https://turkmenistan.gov.tm/en/post/60963/saxaul-decoration-karakum-steppe",
+    "https://www.cbd.int/doc/world/tm/tm-nbsap-01-en.pdf",
+    "https://www.advantour.com/turkmenistan/ashgabat/neutrality-monument.htm",
+    "https://www.britannica.com/topic/Neutrality-Arch-monument-Ashgabat-Turkmenistan",
+    "https://ayan-turkmenistan.travel/tours/ayan-travel/the-arch-of-neutrality",
+    "https://travelercenter.com/turkmenistan/ashgabat",
+    "https://ich.unesco.org/en/RL/traditional-turkmen-carpet-making-art-in-turkmenistan-01486?RL=01486",
+    "https://rugbloom.com/en/rug-atlas/turkmen",
+    "https://mejlis.gov.tm/single-law/288?lang=ru",
+    "https://www.stephenmbland.com/ashgabat-turkmenistan-marble-city",
+    "https://www.saigatours.com/article/ashgabats-emerging-coffee-scene",
+    "https://cuisinopedia.org/entry/ibrik-cezve-turkishottoman-coffee-pot",
+    "https://turkmenexporter.com/brand/markow-coffee",
+    "https://business.com.tm/post/6587/turkmen-company-launches-production-of-markow-coffee-products",
+    "https://yakyn.biz/ru/b/a-coffee-cehow-1",
+    "https://www.saigatours.com/article/how-ashgabat-got-hip",
+    "https://yakyn.biz/b/sa-kofe-ylham-109",
+    "https://www.turkmenexporters.com.tm/en/Nesil-Kofe?p=7086&show=contacts",
+    "https://business.com.tm/post/12798/advanced-coffee-factory-opens-in-turkmenistan",
+    "https://www.turkmenistan.gov.tm/en/post/90742/nesilcoffee-offers-variety-invigorating-drinks",
+    "https://nesilcoffee.com/en/about",
+    "https://factsanddetails.com/central-asia/Turkmenistan/sub8_7b/entry-4817.html",
+    "https://www.cambridge.org/core/journals/international-labor-and-working-class-history/article/controlling-bazaar-fighting-precarity-and-producing-the-nation/F12BD7B6E9FBC47924D217FD56A982A6",
+    "https://uritextilecollection.omeka.net/items/show/377",
+    "https://www.census.gov/content/dam/Census/library/publications/1993/demo/turkmenistan-93.pdf",
+    "https://traceca-org.org/fileadmin/fm-dam/TAREP/05xh/05xhe.pdf",
+    "https://hirootm.com/en",
+    "https://www.stat.gov.tm/population-census-pdfs/results/en/10.pdf",
+    "https://tdh.gov.tm/en/post/50647/capital-city-hosted-opening-modern-multi-storeyed-apartment-houses",
+    "https://www.advantour.com/turkmenistan/culture/clothing.htm",
+    "https://www.newscentralasia.net/2026/09/09/turkmenistan-at-35-part-7-from-what-was-available-to-what-you-like-the-changing-wardrobe",
+    "https://fashiongtonpost.com/turkmenistan-traditional-clothing",
+    "https://repository.unescap.org/server/api/core/bitstreams/48ad75a6-2842-4e7f-b828-2c0c1fc14ebb/content",
+    "https://bilermen-partners.com/resources/turkmenistan-transport-logistics-guide-2026-en.pdf?v=20261221",
+    "https://www.jarniascyril.com/expatriation/expatriation-turkmenistan-complete-guide-cost-of-living-visa-housing/culinary-guide-for-expats-turkmenistan-gastronomy",
+    "https://indyguide.com/article/turkmenistan-customs-and-traditions",
+    "https://www.turkmenistan.gov.tm/ru/post/54547/chaepitie-istoriya-i-tradicii",
+    "https://www.teawithoutborders.com/tea-in-turkmenistan",
+    "https://business.com.tm/post/13512/nesilcoffee-to-launch-new-instant-coffee-flavors-and-karak-tea",
+    "https://itse.turkmenexpo.com/",
+    "https://beyan.tm/en/news/nesilcoffee-participates-in-international-exhibiti",
+    "https://vestiabad.ru/en/news/an-exhibition-marking-the-18th-anniversary-of-the-uiet-has-opened-in-ashgabat",
+    "https://turkmenportal.com/en/news/101625-nesilcoffee-predstavila-kofeynuyu-produktsiyu-na-vystavke-belyy-gorod-ashhabad-----",
+    "https://ashgabat-white-city.com/en/about",
+    "https://www.turkmenistan.gov.tm/en/post/112910/tradition-spans-epochs-world-turkish-coffee-day-was-celebrated-ashgabat",
+    "http://business.com.tm/multimedia/16758/ashgabat-marks-world-turkish-coffee-day",
+    "https://www.business.com.tm/post/4435/four-tons-of-hancoffee-sold-in-local-market-per-month",
+    "https://business.com.tm/post/7375/turkmenistans-markow-coffee-brand-enters-international-market"
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "iso": "BT",
+  "name": "Bhutan",
+  "region": "Asia",
+  "sub": "Southern Asia",
+  "grows": "yes",
+  "culture": "Bhutan is a tea-drinking nation (suja butter tea, ngaja milk tea); there is no Dzongkha word for coffee and most homes still drink instant. Coffee arrived via 1987 Colombian Arabica seeds and a 2003–2011 Samtse farmer base, then boomed from 2016 when Karma Chime opened Mountain Cafe, Bhutan's first roastery, and Bhutan Mountain Coffee began farm-to-cup.",
+  "cultureSrc": "https://go.bt/coffee-in-thimphu",
+  "growing": "Bhutan is a new origin: first commercial plantation in Zhemgang (2024); over 228 acres under coffee with 563 households, targeting 1,881 acres by 2028 with projected yields of ~17,977 MT; a 2009 Samtse plan projected ~120.5 MT per season.",
+  "growingSrc": "https://undpjobs.net/vacancy/international-coffee-expert-852701",
+  "capital": "Thimphu",
+  "lang": "en-GB",
+  "top": 6353,
+  "intro": {"year": "1987", "sort": 1987, "frm": "colombia"},
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Zhemgang, Samtse, Dagana, Mongar, Pemagatshel",
+      "note": "Primary variety; introduced via 1987 Colombian seeds; grown 600–1000 m; basis of Bhutan Mountain Coffee's 100% Arabica.",
+      "src": "https://www.academieducafe.ch/2026/07/14/bhutan-a-new-coffee-origin-in-the-himalayas/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea robusta",
+      "where": "Zhemgang",
+      "note": "Second variety distributed in Zhemgang; can be grown from ~600 m; ~20% of the 5-year planting plan.",
+      "src": "https://www.bbs.bt/207771/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Typica-line Arabica",
+      "sp": "Arabica",
+      "where": "Samtse and Sarpang",
+      "note": "Described as the main current coffee type in southern Bhutan, especially Samtse and Sarpang.",
+      "src": "https://ownerowner-coffee.com/blog/bhutan-samtse/",
+      "shape": "typica"
+    },
+    {
+      "n": "Ateng",
+      "sp": "Robusta/Catimor group",
+      "where": "Zhemgang and other nursery-supplied districts",
+      "note": "Named as the Robusta type supplied through Bhutan’s coffee nurseries; Ateng is a Catimor-group name.",
+      "src": "https://library.sweetmarias.com/coffee-from-bhutan/",
+      "shape": "robusta"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:chhoekhorling-pemagatshel-bhutan",
+      "n": "Chhoekhorling, Pemagatshel",
+      "x": 2.747,
+      "y": -1.508,
+      "area": "Chhoekhorling Gewog, Pemagatshel; Gazawung, Yarjaywung, Dizama and Arden-Khalatsho chiwogs.",
+      "alt": "Gazawung chiwog is described as highly suitable; no number given.",
+      "harvest": "First successful harvests occurred about two years after planting.",
+      "proc": "A collection yard is planned at Nganglam if production grows.",
+      "near": "Pemagatshel",
+      "lat": 27.03795,
+      "lon": 91.40305,
+      "visit": "Mountain Coffee officials visit villages and promise to buy harvests; no tour stated.",
+      "src": "https://www.bbs.bt/231293/"
+    },
+    {
+      "id": "region:khempagang-tading-samtse-bhutan",
+      "n": "Khempagang, Tading, Samtse",
+      "x": -3.62,
+      "y": -1.931,
+      "area": "Tading Gewog; Khempagang/Suntaley and neighbouring Jinpathang.",
+      "proc": "Farmers reported lacking cherry-processing knowledge, so many cherries went unused.",
+      "near": "Samtse",
+      "lat": 26.89903,
+      "lon": 89.09951,
+      "visit": "No visitor access stated.",
+      "src": "https://www.bbs.bt/195423/"
+    },
+    {
+      "id": "region:nangkor-dakpel-zhemgang-bhutan",
+      "n": "Nangkor–Dakpel, Zhemgang",
+      "area": "Nangkor Gewog, beginning at Dakpel village; seven gewogs involved.",
+      "alt": "About 600–1,000 m is given for Arabica in the district.",
+      "lo": 600,
+      "hi": 1000,
+      "harvest": "Trees were expected to fruit about three years after planting.",
+      "vars": "Arabica and Robusta saplings were distributed; Robusta from about 600 m.",
+      "near": "Thimphu",
+      "lat": 27.46609,
+      "lon": 89.64191,
+      "visit": "No public tour stated; district agronomy project area.",
+      "src": "https://www.bbs.bt/207771/",
+      "rough": 1
+    },
+    {
+      "id": "region:nyimaling-damdum-samtse-bhutan",
+      "n": "Nyimaling–Damdum, Samtse",
+      "x": -3.62,
+      "y": -1.931,
+      "area": "Nyimaling pilot farm and Damdum Industrial Estate, Samtse; roasting in Paro.",
+      "alt": "About 700–1,000 m for the cooperative-sourced shade-grown coffee.",
+      "lo": 700,
+      "hi": 1000,
+      "proc": "Central wet processing: pulping, fermentation, drying and grading; Probat roasting in Paro.",
+      "vars": "Arabica; Typica-line is named for the Samtse area.",
+      "cup": "Fruity, nutty and chocolatey notes in medium to medium-dark roasts.",
+      "near": "Samtse",
+      "lat": 26.89903,
+      "lon": 89.09951,
+      "visit": "Guided plantation tour, processing demonstration and tasting by appointment through Bhutan Mountain Coffee.",
+      "src": "https://investbhutan.gov.bt/projects"
+    },
+    {
+      "id": "region:panbang-zhemgang-bhutan",
+      "n": "Panbang, Zhemgang",
+      "x": 1.59,
+      "y": -2.047,
+      "area": "Panbang, Zhemgang Dzongkhag; nursery supplies seedlings across the district.",
+      "harvest": "New plantings were expected to begin fruiting within a few years.",
+      "proc": "Seedling production is the main activity; a production facility is being prepared.",
+      "vars": "Arabica and Robusta saplings are raised.",
+      "near": "Panbang",
+      "lat": 26.86667,
+      "lon": 90.98333,
+      "visit": "The cooperative nursery is featured in a UNDP story; no booking details are given.",
+      "src": "https://undp-bhutan.exposure.co/brewing-change-in-bhutans-poorest-district-one-coffee-sapling-at-a-time"
+    },
+    {
+      "id": "region:pemaling-samtse-bhutan",
+      "n": "Pemaling, Samtse",
+      "x": -3.62,
+      "y": -1.931,
+      "area": "Pemaling Gewog, Samtse Dzongkhag.",
+      "harvest": "October to February, with up to three harvests a year.",
+      "months": [1, 2, 10, 11, 12],
+      "near": "Samtse",
+      "lat": 26.89903,
+      "lon": 89.09951,
+      "visit": "Mountain Café in Paro has bought cherries from these farmers; no tour is stated.",
+      "src": "https://www.bbs.bt/164408/"
+    },
+    {
+      "id": "region:samtenling-gelephu-bhutan",
+      "n": "Samtenling, Gelephu",
+      "x": -0.39,
+      "y": -2.059,
+      "area": "Samtenling and Pelrithang, Gelephu, Sarpang Dzongkhag.",
+      "proc": "Coffee is bought from nearby Chuzagang farmers and value-added at the farm.",
+      "cup": "Sold as foothills coffee; no cupping notes stated.",
+      "near": "Sarpang",
+      "lat": 26.86395,
+      "lon": 90.26745,
+      "visit": "Working organic farm producing about 100 kg of coffee a year; no tour stated.",
+      "src": "https://www.cnr.edu.bt/wp-content/uploads/2022/07/Case-Studies_CNR.pdf"
+    },
+    {
+      "id": "region:sektena-gakiling-haa-bhutan",
+      "n": "Sektena, Gakiling, Haa",
+      "area": "Sektena, Gakiling Gewog, Haa Dzongkhag.",
+      "alt": "About 1,100 m; official guidance says coffee can grow from sea level to 2,800 m.",
+      "lo": 1100,
+      "hi": 2800,
+      "harvest": "Trial planted in 2025; no harvest month stated.",
+      "near": "Thimphu",
+      "lat": 27.46609,
+      "lon": 89.64191,
+      "visit": "Remote trial plantation supported by Haa’s agriculture office; no public tour stated.",
+      "src": "https://www.bhutantoday.bt/gakiling-gewog-starts-coffee-plantation-to-expand-agricultural-opportunities/",
+      "rough": 1
+    },
+    {
+      "id": "region:seven-gewog-zhemgang-initiative-bhutan",
+      "n": "Seven-gewog Zhemgang initiative",
+      "area": "Seven gewogs: Nangkor, Trong, Bardo, Phangkhar, Goshing, Nangla and Bjoka.",
+      "harvest": "Plantings were expected to bear fruit in about three years.",
+      "proc": "Farmer training includes post-harvest processes; a processing plant is planned at Tingtibi.",
+      "vars": "114,200 Arabica and 64,000 Robusta seedlings were allocated.",
+      "near": "Thimphu",
+      "lat": 27.46609,
+      "lon": 89.64191,
+      "visit": "No visitor programme stated.",
+      "src": "https://www.bhutantoday.bt/%f0%9d%90%99%f0%9d%90%a1%f0%9d%90%9e%f0%9d%90%a6%f0%9d%90%a0%f0%9d%90%9a%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%ac-%f0%9d%90%82%f0%9d%90%a8%f0%9d%90%9f%f0%9d%90%9f%f0%9d%90%9e%f0%9d%90%9e/",
+      "rough": 1
+    },
+    {
+      "id": "region:sipsoo-hangay-samtse-bhutan",
+      "n": "Sipsoo–Hangay, Samtse",
+      "x": -3.62,
+      "y": -1.931,
+      "area": "Sipsoo Gewog; Hangay village, including Kalimati and Sasboti.",
+      "alt": "About 600–800 m across Samtse district",
+      "lo": 600,
+      "hi": 800,
+      "harvest": "First commercial harvest was expected around 2013.",
+      "proc": "Washed processing is the regional norm; pulp removal, fermentation, washing and raised-bed drying.",
+      "vars": "Typica-line Arabica is described as the main local type.",
+      "cup": "Fruity, floral and herbal with honeyed sweetness and bright, soft acidity.",
+      "near": "Samtse",
+      "lat": 26.89903,
+      "lon": 89.09951,
+      "visit": "No public farm tour stated; visit through local agritourism or coffee-company arrangements.",
+      "src": "https://ownerowner-coffee.com/blog/bhutan-samtse/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bt-454dd308",
+      "n": "Cappuccino",
+      "ing": "Espresso, steamed milk, foamed milk",
+      "how": "Combine espresso with steamed milk and a thick layer of foam.",
+      "src": "https://liveandletsfly.com/best-coffee-thimphu-bhutan/"
+    },
+    {
+      "id": "recipe:bt-6d8e25b7",
+      "n": "Instant (milk) coffee",
+      "ing": "Instant coffee powder, hot water, sugar to taste, milk (powdered, evaporated or fresh)",
+      "how": "Stir instant coffee and milk powder into hot water, adding sugar to taste.",
+      "src": "https://asianews.network/?p=246834"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Brews espresso-based drinks (Americano, cappuccino) at cafés.",
+      "src": "https://www.getbeand.com/asia/mountain-cafe-paro-bhutan",
+      "m": "espresso"
+    },
+    {
+      "n": "Coffee roaster (drum roaster)",
+      "use": "On-site roasting of Bhutan-grown green beans at Mountain Cafe & Roastery.",
+      "src": "https://www.getbeand.com/asia/mountain-cafe-paro-bhutan",
+      "std": "Drum roaster",
+      "m": "drum"
+    },
+    {
+      "n": "Pour-over / drip brewer",
+      "use": "Specialty single-origin Bhutanese Arabica pour-over.",
+      "src": "https://bhutanmountaincoffee.com/",
+      "std": "Drip coffee machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "French press",
+      "use": "Home/office brewing method referenced in the Bhutan Coffee brewing guide.",
+      "src": "https://bhutan-coffee.com/about-us/",
+      "m": "press"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bt-ambient_cafe-thimphu",
+      "n": "Ambient Cafe",
+      "city": "Thimphu",
+      "kind": "Long-standing café",
+      "t": "cafe",
+      "why": "One of Thimphu's earliest specialty cafés (opened 2009), a long-time expat hangout.",
+      "order": "Cappuccino or decaf cappuccino with homemade cake",
+      "addr": "Norzin Lam, Opp. Druk PNB Bank, Thimphu 11001",
+      "x": -2.118,
+      "y": -0.17,
+      "lat": 27.47096,
+      "lon": 89.63889,
+      "prec": "venue",
+      "hours": "9 am – 9 pm, closed Thursdays",
+      "reach": "Upstairs on Norzin Lam opposite Druk PNB Bank, signposted from main road",
+      "bus": "Norzin (100 m)",
+      "said": "A traveler called it Thimphu's best cafe, praising excellent coffee, friendly owners and great pastries.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g293845-d1862113-Reviews-or450-Ambient_Cafe-Thimphu_Thimphu_District.html",
+      "g": "A",
+      "since": 2009,
+      "map": "https://www.google.com/maps/search/?api=1&query=27.470961%2C89.638886",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g293845-d1862113-Reviews-or450-Ambient_Cafe-Thimphu_Thimphu_District.html"
+    },
+    {
+      "id": "venue:bt-coffee_culture-thimphu",
+      "n": "Coffee Culture",
+      "city": "Thimphu",
+      "kind": "Two-floor café",
+      "t": "cafe",
+      "why": "A decade-long Thimphu institution known for local-fusion food and coffee.",
+      "order": "Ema datsi momos and cheesecake with coffee",
+      "addr": "Changlam Square, Thimphu",
+      "x": -2.112,
+      "y": -0.165,
+      "lat": 27.47279,
+      "lon": 89.64076,
+      "prec": "venue",
+      "hours": "11 am – 8 pm",
+      "reach": "Between Thimphu stadium and the vegetable market",
+      "bus": "Chang Limithang (180 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=27.472789%2C89.640757",
+      "src": "https://www.dailybhutan.com/article/most-popular-cafes-and-bakeries-in-thimphu"
+    },
+    {
+      "id": "venue:bt-mountain_cafe_thimphu-thimphu",
+      "n": "Mountain Cafe Thimphu",
+      "city": "Thimphu",
+      "kind": "Café (Bhutan Mountain Coffee)",
+      "t": "cafe",
+      "why": "Bhutan Mountain Coffee's capital café serving farm-to-cup Bhutanese coffee.",
+      "order": "Cappuccino (Nu 180) with momos",
+      "addr": "Norzin Lam 1, near Main Traffic junction, Thimphu 11001",
+      "x": -2.117,
+      "y": -0.168,
+      "lat": 27.47156,
+      "lon": 89.63896,
+      "prec": "venue",
+      "web": "https://mountaincafe.bt",
+      "reach": "Right near the main traffic junction of Thimphu",
+      "bus": "Chang Limithang (110 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=27.47156%2C89.638961",
+      "src": "https://mountaincafe.bt/"
+    },
+    {
+      "id": "venue:bt-druk_wangyel_cafe-thimphu",
+      "n": "Druk Wangyel Cafe",
+      "city": "Thimphu",
+      "kind": "High-pass café (unusual setting)",
+      "t": "cafe",
+      "why": "Coffee stop at Dochula Pass with panoramic Himalayan views.",
+      "order": "Coffee with Himalayan views",
+      "addr": "Dochula Pass, Thimphu",
+      "x": -1.814,
+      "y": -0.109,
+      "lat": 27.49117,
+      "lon": 89.74921,
+      "prec": "venue",
+      "hours": "Daily 7 am – 7 pm",
+      "web": "https://trashey-373.github.io/DrukWangyelCafe/",
+      "reach": "At Dochula Pass on the Thimphu–Bumthang road",
+      "said": "Scenic café at Dochula Pass with great Himalayan views; a perfect stop for coffee, cake and pastries.",
+      "saidSrc": "https://vymaps.com/BT/Druk-Wangyel-Cafe-870409/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=27.491171%2C89.749205",
+      "src": "https://vymaps.com/BT/Druk-Wangyel-Cafe-870409/"
+    },
+    {
+      "id": "venue:bt-birbi-thimphu",
+      "n": "Birbi",
+      "city": "Thimphu",
+      "kind": "Garden café",
+      "t": "cafe",
+      "why": "Family-run garden café opened May 2025 with a rotating monthly menu.",
+      "order": "Brunch and coffee (menu changes monthly)",
+      "addr": "Doebum Lam, next to Norkhil Hotel, Thimphu",
+      "x": -2.128,
+      "y": -0.146,
+      "lat": 27.47883,
+      "lon": 89.63501,
+      "prec": "street",
+      "hours": "Daily 8:00–22:00",
+      "reach": "Doebum Lam, beside Norkhil Hotel",
+      "bus": "Chhuba Chhu (80 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Birbi%2C%20Doebum%20Lam%2C%20next%20to%20Norkhil%20Hotel%2C%20Thimphu%2C%20Bhutan",
+      "src": "https://en.wikivoyage.org/wiki/Thimphu"
+    },
+    {
+      "id": "venue:bt-giku_na_village-thimphu",
+      "n": "Giku Na Village",
+      "city": "Thimphu",
+      "kind": "New minimalist café",
+      "t": "cafe",
+      "why": "New (2025) calm hilltop café near the chorten, known for standout bakes.",
+      "order": "Homemade cinnamon rolls and coffee",
+      "addr": "Near the National Memorial Chorten, Thimphu",
+      "x": -2.132,
+      "y": -0.169,
+      "lat": 27.47135,
+      "lon": 89.63367,
+      "prec": "city",
+      "hours": "8 am – 6 pm",
+      "reach": "Short walk from the Memorial Chorten",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Giku%20Na%20Village%2C%20Near%20the%20National%20Memorial%20Chorten%2C%20Thimphu%2C%20Bhutan",
+      "src": "https://www.dailybhutan.com/article/most-popular-cafes-and-bakeries-in-thimphu"
+    },
+    {
+      "id": "venue:bt-mountain_cafe_roastery_non_veg-paro",
+      "n": "Mountain Cafe & Roastery (Non-Veg)",
+      "city": "Paro",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Bhutan's first and on-site coffee roaster; roasts Bhutan-grown beans on view.",
+      "order": "Americano or pour-over of Bhutan-grown Arabica",
+      "addr": "Town Square, Paro 12001",
+      "x": -3.0,
+      "y": -0.183,
+      "lat": 27.46464,
+      "lon": 89.31834,
+      "prec": "city",
+      "hours": "8 am – 10 pm",
+      "web": "https://mountaincafe.bt",
+      "reach": "Central street in Paro town, five minutes from the main shopping street",
+      "said": "Visitors praise the strong, earthy dark-roast espresso and watching local beans roasted on-site in a glass room.",
+      "saidSrc": "https://www.getbeand.com/asia/mountain-cafe-paro-bhutan",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mountain%20Cafe%20%26%20Roastery%20%28Non-Veg%29%2C%20Town%20Square%2C%20Paro%2012001%2C%20Bhutan",
+      "src": "https://www.getbeand.com/asia/mountain-cafe-paro-bhutan"
+    },
+    {
+      "id": "venue:bt-royal_botanical_garden_cafe_by_wildcloud-thimphu",
+      "n": "Royal Botanical Garden Café by Wildcloud",
+      "city": "Thimphu",
+      "kind": "Garden café (unusual setting)",
+      "t": "cafe",
+      "why": "Open-air wooden café on a balcony above the Royal Botanical Garden canopy.",
+      "order": "Coffee on the balcony overlooking the treetops",
+      "addr": "Serbithang, Babesa–Thimphu Expressway, Wangchhu Taba",
+      "x": -2.132,
+      "y": -0.169,
+      "lat": 27.47135,
+      "lon": 89.63367,
+      "prec": "city",
+      "hours": "Garden 9 am – 5 pm daily",
+      "web": "https://nbc.gov.bt/",
+      "reach": "About 25 minutes' drive from central Thimphu",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Royal%20Botanical%20Garden%20Caf%C3%A9%20by%20Wildcloud%2C%20Serbithang%2C%20Babesa%E2%80%93Thimphu%20Expressway%2C%20Wangchhu%20Taba%2C%20Bhutan",
+      "src": "https://go.bt/coffee-in-thimphu"
+    },
+    {
+      "id": "venue:bt-bhutan_coffee_roastery-paro",
+      "n": "Bhutan Coffee & Roastery",
+      "city": "Paro",
+      "kind": "Café & roastery",
+      "t": "roastery",
+      "why": "Book-lined, reasonably priced Paro café alternative to the pricier Mountain Cafe.",
+      "order": "Cappuccino and banana chocolate cake",
+      "addr": "Near Bhutan Made Handicraft, Old main street, Paro 12001",
+      "x": -3.0,
+      "y": -0.183,
+      "lat": 27.46464,
+      "lon": 89.31834,
+      "prec": "city",
+      "reach": "Old main street in Paro town, near Bhutan Made Handicraft",
+      "said": "A visitor noted the cozy two-level space, good coffee, books and friendly staff at fair prices.",
+      "saidSrc": "https://wanderlog.com/place/details/890310/bhutan-coffee--roastry",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bhutan%20Coffee%20%26%20Roastery%2C%20Near%20Bhutan%20Made%20Handicraft%2C%20Old%20main%20street%2C%20Paro%2012001%2C%20Bhutan",
+      "src": "https://wanderlog.com/place/details/890310/bhutan-coffee--roastry"
+    },
+    {
+      "id": "venue:bt-bhutan_coffee_cooperative_bhutan_coffee_-thimphu",
+      "n": "Bhutan Coffee Cooperative (Bhutan Coffee & Roastery)",
+      "city": "Thimphu",
+      "kind": "Coffee cooperative / roaster",
+      "t": "farm",
+      "why": "Farmer cooperative producing and roasting Bhutan's specialty Arabica above 800 m.",
+      "order": "Roasted Arabica beans or ground coffee",
+      "addr": "Changzamtog, Thimphu",
+      "x": -2.132,
+      "y": -0.169,
+      "lat": 27.47135,
+      "lon": 89.63367,
+      "prec": "city",
+      "hours": "Mon–Fri 9:00–17:00",
+      "web": "https://bhutan-coffee.com",
+      "reach": "Changzamtog, Thimphu",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bhutan%20Coffee%20Cooperative%20%28Bhutan%20Coffee%20%26%20Roastery%29%2C%20Changzamtog%2C%20Thimphu%2C%20Bhutan",
+      "src": "https://bhutan-coffee.com/about-us/"
+    }
+  ],
+  "towns": [
+    ["Thimphu", -2.109, -0.185, 98676],
+    ["Pemagatshel", 2.747, -1.508, 13864],
+    ["Paro", -2.739, -0.291, 11448],
+    ["Samtse", -3.62, -1.931, 5396]
+  ],
+  "customs": [
+    {
+      "n": "Accept the first offer",
+      "d": "Visitors should accept the offered drink; refusing flatly is considered rude.",
+      "src": "https://go.bt/bhutan-etiquette-for-guests"
+    },
+    {
+      "n": "Ask about origin",
+      "d": "Ask whether beans are Bhutanese; local farms are a point of pride in cafés.",
+      "src": "https://go.bt/coffee-in-thimphu"
+    },
+    {
+      "n": "Refuse a refill gently",
+      "d": "Leave the cup full or cover it with your hand to signal no more.",
+      "src": "https://go.bt/bhutan-etiquette-for-guests"
+    },
+    {
+      "n": "Sip before setting down",
+      "d": "Take at least three sips before putting the cup down in a home.",
+      "src": "https://www.bhutanwiki.org/articles/bhutanese-hospitality-customs"
+    },
+    {
+      "n": "Tea comes first",
+      "d": "Tea remains the default guest drink; coffee is newer, mostly in town cafés.",
+      "src": "https://go.bt/coffee-in-thimphu"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bill nang",
+      "d": "The bill, please.",
+      "use": "Ask to pay at a café.",
+      "src": "https://www.drukasia.com/bhutan/essential-dzongkha-phrases-every-visitor-to-bhutan-should-know/"
+    },
+    {
+      "n": "Coffe / ཀཱ་ཕི",
+      "d": "Coffee.",
+      "use": "Name the drink when ordering.",
+      "src": "https://utalk.com/store/dzongkha"
+    },
+    {
+      "n": "Di ga demchi?",
+      "d": "How much is this?",
+      "use": "Ask the price before ordering.",
+      "src": "https://www.drukasia.com/bhutan/essential-dzongkha-phrases-every-visitor-to-bhutan-should-know/"
+    },
+    {
+      "n": "Kadrinchey la",
+      "d": "Thank you / yes please.",
+      "use": "Accept the coffee or thank the barista.",
+      "src": "https://utalk.com/store/dzongkha"
+    },
+    {
+      "n": "Me zhu la",
+      "d": "No thanks.",
+      "use": "Politely decline a refill or extra drink.",
+      "src": "https://utalk.com/store/dzongkha"
+    },
+    {
+      "n": "Nga lu Coffe Chi Zhu Gay la",
+      "d": "I'd like a coffee, please.",
+      "use": "Polite full order phrase.",
+      "src": "https://utalk.com/store/dzongkha"
+    },
+    {
+      "n": "Zhimpo",
+      "d": "Delicious.",
+      "use": "Compliment the coffee or food.",
+      "src": "https://www.drukasia.com/bhutan/essential-dzongkha-phrases-every-visitor-to-bhutan-should-know/"
+    },
+    {
+      "n": "la",
+      "d": "Respect particle adding politeness.",
+      "use": "Attach to greetings and thanks to sound respectful.",
+      "src": "https://go.bt/bhutan-etiquette-for-guests"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Coffee Multi-Stakeholder Platform",
+      "d": "Growers and buyers met to organise the coffee value chain.",
+      "when": "December 2024",
+      "m": 12,
+      "city": "Zhemgang",
+      "src": "https://www.bhutantoday.bt/%f0%9d%90%84%f0%9d%90%9f%f0%9d%90%9f%f0%9d%90%a8%f0%9d%90%ab%f0%9d%90%ad%f0%9d%90%ac-%f0%9d%90%ad%f0%9d%90%a8-%f0%9d%90%92%f0%9d%90%ad%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%ad/"
+    },
+    {
+      "n": "Coffee and Nut Festival",
+      "d": "Coffee tastings, roasted-bean displays, local nuts and cultural performances.",
+      "city": "Samtse",
+      "x": -3.62,
+      "y": -1.931,
+      "src": "https://drukheritage.com/bhutan-cultural-festivals-adventure-travel/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Ambient Cafe coffee",
+      "p": "Nu 80-100",
+      "y": 2024,
+      "city": "Thimphu",
+      "src": "https://ehalal.io/muslim-friendly-travel-2024/Thimphu"
+    },
+    {
+      "n": "Café latte at Mountain Cafe",
+      "p": "Nu 190",
+      "y": 2026,
+      "city": "Thimphu",
+      "src": "https://mountaincafe.bt/branches/thimphu/"
+    },
+    {
+      "n": "Iced latte at Mountain Cafe",
+      "p": "Nu 250",
+      "y": 2026,
+      "city": "Thimphu",
+      "src": "https://mountaincafe.bt/branches/thimphu/"
+    },
+    {
+      "n": "Karma's Coffee",
+      "p": "Nu 80-120",
+      "y": 2024,
+      "city": "Thimphu",
+      "src": "https://ehalal.io/muslim-friendly-travel-2024/Thimphu"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Ambient Cafe",
+      "city": "Thimphu",
+      "d": "Buy freshly roasted beans, ground or whole, from its in-house roaster.",
+      "src": "https://ehalal.io/muslim-friendly-travel-2024/Thimphu"
+    },
+    {
+      "n": "Bhutan Coffee",
+      "city": "Thimphu",
+      "d": "Buy specialty-grade Arabica processed around Zhemgang; notes include honey, citrus, stone fruit and chocolate.",
+      "web": "https://bhutan-coffee.com/",
+      "src": "https://bhutan-coffee.com/products/"
+    },
+    {
+      "n": "Bhutan Mountain Coffee",
+      "city": "Paro",
+      "d": "Buy whole bean, ground coffee or drip bags; fruity, nutty, chocolatey 100% Arabica.",
+      "web": "https://bhutanmountaincoffee.com/",
+      "src": "https://bhutanmountaincoffee.com/our-coffee/"
+    },
+    {
+      "n": "Mountain Cafe",
+      "city": "Thimphu",
+      "d": "Visit Norzin Lam for Bhutan-grown espresso and café coffee.",
+      "web": "https://mountaincafe.bt/",
+      "src": "https://mountaincafe.bt/"
+    },
+    {
+      "n": "Royal Botanical Garden Café by Wildcloud",
+      "city": "Thimphu",
+      "d": "A known Thimphu café at Serbithang for coffee away from the centre.",
+      "src": "https://go.bt/coffee-in-thimphu"
+    }
+  ],
+  "history": [
+    {
+      "n": "Arabica introduction at Panbang",
+      "y": "1987",
+      "s": 1987,
+      "d": "An agricultural officer called Dasho brought Arabica seeds from Colombia and posted them in Panbang, later linked to the Panbang Youth Cooperative.",
+      "src": "https://library.sweetmarias.com/coffee-from-bhutan/"
+    },
+    {
+      "n": "Pemaling sapling distribution",
+      "y": "2003",
+      "s": 2003,
+      "d": "Farmers in Pemaling Gewog, Samtse received ten coffee saplings each, beginning smallholder plantings that later found a domestic buyer.",
+      "src": "https://www.bbs.bt/164408/"
+    },
+    {
+      "n": "Samtse saplings distributed",
+      "y": "2003",
+      "s": 2003,
+      "d": "Farmers in Pemaling Gewog, Samtse, each received ten coffee saplings.",
+      "src": "https://www.bbs.bt/164408/"
+    },
+    {
+      "n": "First coffee farm nursery",
+      "y": "2009",
+      "s": 2009,
+      "d": "Sipsu in Samtse started Bhutan's first batch of coffee farming in a nursery.",
+      "src": "https://apfanews.com/stories/sipsu-gets-first-coffee-farm-of-the-country.html"
+    },
+    {
+      "n": "Sipsu first coffee farm",
+      "y": "2009",
+      "s": 2009,
+      "d": "Samden Group started Bhutan’s first coffee farm with 40,000 nursery saplings on 241 acres allotted at Sipsu, expecting first harvest by 2013.",
+      "src": "https://apfanews.com/stories/sipsu-gets-first-coffee-farm-of-the-country.html"
+    },
+    {
+      "n": "Commercial plantation begins at Sipsoo",
+      "y": "2011",
+      "s": 2011,
+      "d": "Inaugural commercial Arabica seedlings were planted at Sipsoo in Samtse under a Samden Group public-private project on 300 leased acres.",
+      "src": "https://nbc.gov.bt/wp-content/uploads/2022/12/SAP-Cereals-co-.pdf"
+    },
+    {
+      "n": "Mountain Cafe founded",
+      "y": "2016",
+      "s": 2016,
+      "d": "Karma Chime opened Mountain Cafe in Paro, then added roasting.",
+      "src": "https://frontline.thehindu.com/other/travel/karma-chime-is-bhutans-first-cofee-roaster/article67837803.ece"
+    },
+    {
+      "n": "Mountain Café opens in Paro",
+      "y": "2016",
+      "s": 2016,
+      "d": "Karma Chime opened Mountain Café in Paro town, then built Bhutan’s first local roasting and coffee-business model.",
+      "src": "https://www.bbs.bt/164408/"
+    },
+    {
+      "n": "Bhutan Mountain Coffee established",
+      "y": "2018",
+      "s": 2018,
+      "d": "Bhutan Mountain Coffee was established as an integrated Arabica cultivation, processing, roasting and branding enterprise.",
+      "src": "https://investbhutan.gov.bt/projects"
+    },
+    {
+      "n": "Local cherry purchases begin",
+      "y": "2021",
+      "s": 2021,
+      "d": "Mountain Cafe began buying cherries from Samtse farmers, giving them a domestic market.",
+      "src": "https://www.bbs.bt/164408/"
+    },
+    {
+      "n": "Zhemgang coffee platform",
+      "y": "2024",
+      "s": 2024,
+      "d": "Zhemgang held a coffee industry meeting with growers and buyers.",
+      "src": "https://www.bhutantoday.bt/%f0%9d%90%84%f0%9d%90%9f%f0%9d%90%9f%f0%9d%90%a8%f0%9d%90%ab%f0%9d%90%ad%f0%9d%90%ac-%f0%9d%90%ad%f0%9d%90%a8-%f0%9d%90%92%f0%9d%90%ad%f0%9d%90%ab%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%a0%f0%9d%90%ad/"
+    },
+    {
+      "n": "Pemagatshel saplings",
+      "y": "2025",
+      "s": 2025,
+      "d": "25,000 coffee saplings were handed out in Chhoekhorling gewog, Pemagatshel.",
+      "src": "https://go.bt/coffee-in-thimphu"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:bt-6d8e25b7"}
+}

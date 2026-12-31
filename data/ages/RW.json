@@ -1,0 +1,724 @@
+{
+  "ages": {
+    "1850": {
+      "m": {"g": "shirt", "c": "#9a6a42", "l": "sarong", "d": "#c79f6e", "n": "L", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "hive",
+        "w": "bamboo",
+        "c": "#c49a5a",
+        "r": "dome",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "m": [
+          "Impuzu",
+          "Pounded ficus-bark shirt with a goat-skin wrap at the hips; light, simple cloth, bark tan and hide brown.",
+          "B",
+          [51, 53]
+        ],
+        "h": [
+          "Inzu",
+          "Small circular beehive hut, bent wooden poles woven with reeds and bamboo, grass thatch covering the dome; one low entrance, straw-brown and earth-toned.",
+          "B",
+          [51, 52]
+        ],
+        "l": ["Human porter", "Goods carried in a bundle along footpaths.", "B", [54, 55]],
+        "b": ["Lake Kivu", "Dugout canoe of dark wood.", "B", [54, 55]]
+      }
+    },
+    "1920": {
+      "m": {"g": "shirt", "c": "#a8744a", "l": "sarong", "d": "#b7c6b0", "n": "L", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "reed",
+        "c": "#d9b566",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "m": [
+          "Ikinyita",
+          "Goat-hide hip-wrap with a short barkcloth shirt, natural tan-brown; bare head, amasunzu raised double-curved crest, clean-shaven face, bare feet.",
+          "B",
+          [51, 57]
+        ],
+        "h": [
+          "Inzu nyarwanda",
+          "Small circular, single-storey hut; bent bamboo and wood frame woven with reeds, walls merging into a rounded dome roof thickly thatched in dry grass, one low entrance, straw-gold and earth-brown.",
+          "B",
+          [52, 56]
+        ],
+        "l": [
+          "Porter",
+          "On foot, carrying coffee seedlings and earth in a woven frame (claie) along a narrow trail.",
+          "B",
+          [36, 58]
+        ],
+        "b": ["", "Small wooden dugout canoe on Lake Kivu.", "B", [36, 58]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#c4452f",
+        "q": "print",
+        "s": "s",
+        "r": "braids",
+        "f": "sneak"
+      },
+      "m": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#8d7c68", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver", "sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "pickup", "c": "#efe9da"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Imyenda",
+          "Neat cotton blouse with a knee-length skirt or long trousers, modest cut in plain or patterned cloth; uncovered natural hair or braids, no required headwear, clean flats or sneakers, little jewellery.",
+          "B",
+          [63, 64]
+        ],
+        "m": [
+          "Imyenda",
+          "Collared cotton shirt tucked into neat long trousers, plain or muted colours; bare head, short tidy fade, usually clean-shaven, clean closed shoes or sneakers.",
+          "A",
+          [63, 65]
+        ],
+        "h": [
+          "Inzu",
+          "Compact, single-storey rectangular family house, sun-dried brick walls often cement-coated, modest door and window openings, corrugated iron-sheet gable roof; earth-brown or pale rendered walls.",
+          "A",
+          [61, 62]
+        ],
+        "s": [
+          "Café",
+          "Street-level coffee room with a door opening onto a small veranda, simple masonry frontage, broad shaded entry, open windows, a painted sign and dark metal frames; pale walls and a plain sheet-metal roof.",
+          "B",
+          [59, 60]
+        ],
+        "l": [
+          "Small pickup truck",
+          "Two axles, four road wheels, open cargo bed carrying sacks or produce, commonly plain white.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["", "Small cargo boat on Lake Kivu.", "B", [66, 67]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a85c40",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "w": 0, "r": "planter"},
+        {"g": "plant", "h": "plant", "w": 0},
+        {"g": "point", "w": 0, "r": "father"}
+      ],
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["steps", "hoe", "leaves", "paper"],
+      "nm": "Notre-Dame du Bon Conseil Mission, Mibirizi",
+      "at": [-2.573, 28.956],
+      "say": {
+        "p": [
+          "Notre-Dame du Bon Conseil Mission, Mibirizi",
+          "A low brick-and-thatch residence, reddish walls beneath a pale straw roof; large bare rooms, door and window openings without doors or glazing. On the hillside, an uneven earth yard meets a small planted plot.",
+          "B",
+          [29]
+        ],
+        "w": [
+          "",
+          "Two White Fathers plant and explain one coffee seedling to one local male catechumen. The Fathers wear white gandouras, hooded white burnouses and sandals; the adult wears a bark-cloth impuzu wrap, bareheaded and barefoot.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Mibirizi coffee seedling",
+          "A knee-high leafy coffee shrub, thin green-brown stem, paired oval leaves, held in both hands at a person’s waist; carried up the mountain path on foot, no boat, crate or export sack.",
+          "B",
+          [31, 29]
+        ],
+        "x": [
+          1,
+          "1904 first tree at Mibirizi; 1893 is an earlier introduction account; 1903/1905 are variant dates.",
+          [32, 33]
+        ]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a85c40",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "w": 0, "r": "planter"},
+        {"g": "plant", "h": "plant", "w": 0},
+        {"g": "point", "w": 0, "r": "father"}
+      ],
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["steps", "hoe", "leaves", "paper"],
+      "nm": "Notre-Dame du Bon Conseil Mission, Mibirizi",
+      "at": [-2.573, 28.956],
+      "say": {
+        "p": [
+          "Notre-Dame du Bon Conseil Mission, Mibirizi",
+          "A low brick-and-thatch residence, reddish walls beneath a pale straw roof; large bare rooms, door and window openings without doors or glazing. On the hillside, an uneven earth yard meets a small planted plot.",
+          "B",
+          [29]
+        ],
+        "w": [
+          "",
+          "Two White Fathers plant and explain one coffee seedling to one local male catechumen. The Fathers wear white gandouras, hooded white burnouses and sandals; the adult wears a bark-cloth impuzu wrap, bareheaded and barefoot.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Mibirizi coffee seedling",
+          "A knee-high leafy coffee shrub, thin green-brown stem, paired oval leaves, held in both hands at a person’s waist; carried up the mountain path on foot, no boat, crate or export sack.",
+          "B",
+          [31, 29]
+        ],
+        "x": [
+          1,
+          "1904 first tree at Mibirizi; 1893 is an earlier introduction account; 1903/1905 are variant dates.",
+          [32, 33]
+        ]
+      }
+    },
+    "2": {
+      "who": [{"g": "serve", "h": "sack", "r": "porter"}, {"g": "point", "r": "trader"}, {"g": "plant"}],
+      "th": ["sack", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["steps", "sack", "chairs", "water"],
+      "o": "TZ",
+      "at": [-1.331, 31.812],
+      "say": {"x": [0, "Rwanda, then German East Africa.", [34, 35]]}
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "q": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "serve", "h": "plant", "w": 1}],
+      "pw": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#ccd2b3",
+        "n": "L",
+        "f": "bare",
+        "x": [["shawl", "#dccaa4"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "sarong",
+        "d": "#eae0c8",
+        "n": "L",
+        "r": "crop",
+        "f": "bare",
+        "x": [["shawl", "#ccd2b3"]]
+      },
+      "th": ["seedling", "hoe", "basket", "branch"],
+      "sky": "day",
+      "snd": ["hoe", "sack", "leaves", "birds"],
+      "nm": "Kabgayi homestead",
+      "at": [-2.207, 29.744],
+      "say": {
+        "p": [
+          "Kabgayi homestead",
+          "Sloping ground, coffee plants set 2.5m apart within a banana grove near a small, one-storey round wattle-and-daub house; thatched roof, low doorway, dark openings, packed-earth yard, banana stems to both sides.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "A man plants each seedling; a woman carries seedlings and weeds: Hutu cultivators were compelled to grow coffee, with chiefs forcing labor on their private plots.",
+          "C",
+          [36, 34]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Short, leafy plants, at least 12 leaves, spaced 2.5m; hand hoe makes planting hole, pruning knife trims; woven basket carries cherries.",
+          "B",
+          [36, 38]
+        ],
+        "x": [0, "Rwanda, Belgian Ruanda-Urundi.", [36, 38]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["stilt", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "branch"}, {"g": "point", "h": "pot", "r": "operator"}, {"g": "lift", "h": "scoop"}],
+      "no": ["packets"],
+      "th": ["basket", "tank", "branch", "computer"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["water", "machine", "beans", "birds"],
+      "nm": "Cyarumbo Washing Station, Maraba, Rwanda",
+      "at": [-2.542, 29.669],
+      "say": {
+        "p": [
+          "Cyarumbo Washing Station, Maraba, Rwanda",
+          "A compact one-storey concrete-block shed under a corrugated-metal roof, with a wide open doorway and small high windows; sloping bare-earth yard, raised timber drying screens beside it, water tanks downhill.",
+          "C",
+          [39]
+        ],
+        "t": [
+          "Mechanical coffee pulper, Cyarumbo",
+          "Compact hopper-fed disc machine with a turning plate and belt, beside a steel flotation tank; beans pass to a fermenting basin, then raised screens. Waist-high beside a worker; it processes cherry for green coffee export.",
+          "C",
+          [39, 40]
+        ],
+        "x": [0, "2002; Cyarumbo, Huye Sector, Rwanda.", [39, 41]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "box", "w": 1, "r": "worker"}, {"g": "serve", "h": "box", "w": 1, "r": "clerk"}],
+      "pw": {"g": "blouse", "c": "#4b6fa0", "p": "print", "l": "skirt", "d": "#433f49", "n": "K"},
+      "pm": {"g": "shirt", "c": "#4b6fa0", "p": "print", "l": "trouser", "d": "#6f6558"},
+      "sex": "w",
+      "no": ["packets"],
+      "l_l": {"k": "van", "c": "#efe2c0"},
+      "sky": "grey",
+      "snd": ["beans", "wheels"],
+      "nm": "Union Coffee Roasters, London E16",
+      "wd": "Cafe Maraba Bourbon",
+      "o": "GB",
+      "at": [51.51, 0.02],
+      "say": {
+        "p": [
+          "Union Coffee Roasters, London E16",
+          "A typical low industrial unit, one storey, brick walls, broad loading door, high windows and shallow corrugated roof; paved loading yard. Coffee then entered Sainsbury's central depot and supermarket shelves.",
+          "C",
+          [41]
+        ],
+        "w": [
+          "",
+          "One woman stock clerk receives and shelves the packets; Sainsbury's archive shows a loose, long-sleeved electric-blue blouse with fruit motifs and front buttons; dark skirt, stockings, black shoes, tied-back hair, packet and stock sheet.",
+          "B",
+          [42, 41]
+        ],
+        "t": [
+          "Cafe Maraba Bourbon pack",
+          "227 g ground coffee in a small rectangular foil-lined pouch; stacked in cartons on a pallet, shifted by hand trolley toward a period box lorry.",
+          "C",
+          [41]
+        ],
+        "x": [0, "13 February 2003; Sainsbury's UK sale, Union Roasters London E16.", [41]]
+      }
+    },
+    "6": {
+      "who": [{"g": "plant", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["sack", "scale", "ledger"],
+      "l_l": {"k": "truck", "c": "#a5382b"},
+      "sky": "day",
+      "snd": ["sack", "paper"],
+      "o": "CD",
+      "at": [1.944, 30.062],
+      "say": {"x": [0, "June 2004: first Starbucks sales via Schluter & Sons.", [40, 43]]}
+    },
+    "7": {
+      "out": "street",
+      "b": {"n": 5, "p": "block", "w": "stone", "c": "#f1e2bd", "r": "flat", "o": "wide", "x": ["yard"], "z": "l"},
+      "who": [
+        {"g": "walk", "h": "medal", "r": "winner"},
+        {"g": "point", "h": "pot", "r": "judge"},
+        {"g": "wave", "r": "audience"}
+      ],
+      "th": ["trophy", "cups"],
+      "sky": "late",
+      "wx": ["wind"],
+      "snd": ["clap", "voices"],
+      "nm": "Kigali Serena Hotel, Kigali",
+      "wd": "Cup of Excellence",
+      "o": "CD",
+      "at": [1.956, 30.063],
+      "say": {
+        "p": [
+          "Kigali Serena Hotel, Kigali",
+          "Broad five-storey hotel, cream masonry and glass, flat roof, glazed entrance and rows of windows; palms flank the paved forecourt, landscaped garden left and pool wing right.",
+          "B",
+          [44, 45]
+        ],
+        "x": [0, "Top lot: Buremera Mig, Huye; Maraba Kabuye ranked sixth.", [46, 44]]
+      }
+    },
+    "8": {
+      "who": [{"g": "plant"}, {"g": "point", "h": "pen"}],
+      "th": ["shrub", "letter"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "pen", "birds"],
+      "at": [-2.482, 29.766],
+      "say": {
+        "t": [
+          "RAB C15",
+          "Coffea arabica, a tall upright woody shrub, paired green leaves, green-or-bronze tips; rust- and coffee-berry-disease resistant, with large beans; taller than a person. A hand lens, paper fieldbook and pencil.",
+          "B",
+          [47, 48]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1904, 1916, "flag-of-germany-18671918", "German Empire", 0],
+    [1916, 1917, "flag-of-belgium-civil", "Kingdom of Belgium", 0],
+    [1916, 1962, "flag-of-belgium", "Belgian tricolour", 0],
+    [2000, 2001, "flag-of-rwanda-19612001", "Former Rwandan national flag", 0],
+    [2001, 9999, "flag-of-rwanda", "National flag of Rwanda", 0]
+  ],
+  "far": {
+    "TZ": {
+      "n": "Tanzania",
+      "r": "Africa",
+      "s": "Eastern Africa",
+      "l": "sw",
+      "la": -6.052,
+      "g": "yes",
+      "f": [
+        [1885, 1891, "flagge-doag1885", "German East Africa Company flag", 3],
+        [1923, 1961, "flag-of-tanganyika-19231961", "Tanganyika Territory Red Ensign", 4],
+        [1964, 9999, "flag-of-tanzania", "National flag of Tanzania", 0],
+        [2000, 9999, "flag-of-tanzania", "Flag of Tanzania", 0],
+        [2005, 9999, "flag-of-zanzibar", "Zanzibar regional flag", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {"g": "wrap", "c": "#ccd2b3", "s": "n", "f": "bare", "x": [["beads", "#3f8450"]]},
+          "m": {"g": "shirt", "c": "#b7c6b0", "l": "sarong", "d": "#dccaa4", "n": "L", "r": "crop", "f": "bare"},
+          "h": {
+            "n": 1,
+            "p": "round",
+            "w": "mud",
+            "c": "#b98a5a",
+            "r": "cone",
+            "m": "thatch",
+            "t": "#cda45c",
+            "o": "tiny",
+            "z": "l"
+          },
+          "l": {"k": "porter", "l": "head"},
+          "say": {
+            "w": [
+              "",
+              "Chagga woman: a cowhide garment, with imported cloth wraps and bead ornaments increasingly available through contact and trade.",
+              "B",
+              ["http://101lasttribes.com/tribes/chagga.html"]
+            ],
+            "m": [
+              "",
+              "Chagga man: a simple hide or cloth wrap, with imported cloth becoming available through trade; locally made clothing was modest and lightly covering.",
+              "B",
+              [
+                "https://www.doria.fi/bitstream/handle/10024/162500/SH028_opt.pdf?isAllowed=y&sequence=1",
+                "http://101lasttribes.com/tribes/chagga.html"
+              ]
+            ],
+            "h": [
+              "Msonge",
+              "A large circular, conical wattle frame under thick grass thatch; one door, no windows; about 25 feet across and over 20 feet high.",
+              "B",
+              [
+                "https://www.perlego.com/book/1486154/the-chagga-and-meru-of-tanzania-east-central-africa-part-xviii-pdf"
+              ]
+            ],
+            "l": [
+              "Human porter",
+              "A head-loaded bundle or shoulder pole carried along the caravan path.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/journal-of-african-history/article/colonial-schemes-and-african-realities-vernacular-infrastructure-and-the-limits-of-road-building-in-german-east-africa/C1DD4CC684DBAFB79D7E18DB5C7575A4",
+                "https://academic.oup.com/edited-volume/61663/chapter-abstract/553373847?redirectedFrom=fulltext"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#48464a",
+            "s": "s",
+            "b": 2,
+            "f": "sneak",
+            "x": [["jacket", "#2d3d5c"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+          "s": {
+            "n": 5,
+            "p": "block",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "wide",
+            "x": ["awn", "sign"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "t": ["kettle", "m", "#8d959a"],
+          "say": {
+            "w": [
+              "Everyday clothes",
+              "Cotton T-shirt under a light waterproof jacket, relaxed blue jeans, socks and low trainers; bareheaded, hair tied back, small stud earrings.",
+              "C",
+              [
+                "https://womanarounduk.co.uk/capsule-wardrobe-women-uk",
+                "https://fmmagazine.co.uk/casual-clothes-for-women"
+              ]
+            ],
+            "m": [
+              "Everyday clothes",
+              "Plain T-shirt under a navy lightweight jacket, straight dark jeans, socks and trainers; bareheaded, short hair, close stubble.",
+              "C",
+              ["https://fashion.dhgate.com/uk-men-s-fashion-key-styles-and-how-to-start-exploring-them"]
+            ],
+            "h": [
+              "London flat",
+              "One home in a low-rise block of two to five storeys, with pale brick or rendered walls, a flat roof, rectangular windows and a shared entrance.",
+              "B",
+              [
+                "https://www.london.gov.uk/sites/default/files/2024-11/London%27s%20Housing%20Stock%20-%20Research%20Unit%20-%20November%202024.pdf"
+              ]
+            ],
+            "s": [
+              "Coffee shop",
+              "Ground-floor shopfront beneath flats, with a pale-green painted frontage, broad glazed windows and door, three awnings, and an illuminated sign.",
+              "A",
+              ["https://mglprojects.com/portfolio/blank-street-coffee-long-acre"]
+            ],
+            "l": [
+              "Articulated HGV",
+              "Tractor cab with a long white box trailer on black multi-axle wheels, carrying palletised freight.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Long steel hull with stacked containers.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "CD": {
+      "n": "Democratic Republic of the Congo",
+      "r": "Africa",
+      "s": "Middle Africa",
+      "l": "fr",
+      "la": -1.858,
+      "g": "yes",
+      "f": [
+        [1883, 1885, "flag-of-the-congo-free-state", "International African Association", 0],
+        [1885, 1908, "flag-of-the-congo-free-state", "Congo Free State", 1],
+        [1908, 1911, "flag-of-the-congo-free-state", "Belgian Congo", 0],
+        [1908, 1911, "flag-of-belgium", "Belgium", 0],
+        [1923, 1959, "flag-of-the-congo-free-state", "Belgian Congo flag", 0],
+        [1923, 1959, "flag-of-belgium-civil", "Belgian flag", 0],
+        [
+          1960,
+          1963,
+          "flag-of-the-republic-of-the-congo-leopoldville-19601963",
+          "Republic of the Congo (Léopoldville)",
+          0
+        ],
+        [1963, 1966, "flag-of-the-republic-of-the-congo-leopoldville-19631966", "Republic of the Congo-Kinshasa", 0],
+        [1966, 1971, "flag-of-the-democratic-republic-of-the-congo-19661971", "Democratic Republic of the Congo", 0],
+        [1971, 1985, "flag-of-zaire-19711997", "Republic of Zaire", 0],
+        [
+          2006,
+          9999,
+          "flag-of-the-democratic-republic-of-the-congo",
+          "National flag of the Democratic Republic of the Congo",
+          0
+        ]
+      ],
+      "ages": {
+        "2000": {
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#96693f",
+            "r": "gable",
+            "m": "thatch",
+            "t": "#b98f50",
+            "i": 1,
+            "o": "sash",
+            "z": "m"
+          },
+          "l": {"k": "truck", "c": "#a5382b"},
+          "b": {"k": "launch"},
+          "say": {
+            "h": [
+              "Ndako",
+              "A modest, single-storey rural house, usually rectangular, with adobe or earth walls and a steep thatch roof; wooden door and windows, brown walls, with corrugated metal roofing increasingly near towns.",
+              "A",
+              ["https://craterre.hypotheses.org/files/2019/01/17514_Fiche_reponse_RDC.pdf"]
+            ],
+            "l": [
+              "Truck",
+              "A road-freight lorry with a cab, cargo bed and six wheels, often used on the land routes.",
+              "A",
+              [
+                "https://pure.diis.dk/ws/files/33213518/Roadblock-heterarchy-DIIS-Report-2026-07.pdf",
+                "https://www.wto.org/english/news_e/news_docs/S489.pdf"
+              ]
+            ],
+            "b": [
+              "Baleinière",
+              "A long wooden motorized river cargo boat.",
+              "A",
+              [
+                "https://pure.diis.dk/ws/files/33213518/Roadblock-heterarchy-DIIS-Report-2026-07.pdf",
+                "https://www.wto.org/english/news_e/news_docs/S489.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "L",
+        "h": "cone",
+        "e": "#dcbd7c",
+        "r": "long",
+        "f": "bare",
+        "x": [["apron", "#dbb79c"], ["beads", "#d9912f"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Grass apron",
+          "A short, unsewn wrap of grass and straw; banana-leaf hat, dark hair loose, bare feet; a few shell bracelets and necklaces, sometimes tortoiseshell ear pendants.",
+          "B",
+          [44]
+        ],
+        "h": [
+          "Kwipehe",
+          "Small, one-room hut of reed grass and cane, low roof thatched with coconut fronds, one entrance and no glass; straw-brown walls and roof.",
+          "B",
+          [44, 45]
+        ],
+        "s": [
+          "Gamal",
+          "A low, square, one-storey reed-grass meeting house, dark thatched roof, single entrance, no glazed windows; a central fire glows above the mat floor.",
+          "B",
+          [44]
+        ],
+        "l": ["People on foot", "A porter balances produce in a woven basket along a narrow path.", "B", [46, 44]],
+        "b": ["Dugout canoe", "Narrow wooden hull, paddled.", "B", [46, 44]]
+      }
+    },
+    "1960": {
+      "w": {"g": "dress", "c": "#8a3f78", "p": "print", "n": "M", "r": "braid", "f": "sandal"},
+      "m": {"g": "tee", "c": "#cbbfd0", "l": "shorts", "d": "#345f9c", "q": "print", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "pickup", "c": "#46403c"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Aelan dres",
+          "Loose bright printed dress with a broad yoke, puffed elbow sleeves and red braid or frills; bareheaded, dark hair tied back, flat sandals, little jewellery.",
+          "B",
+          [47]
+        ],
+        "m": [
+          "",
+          "A short-sleeved T-shirt and knee-length shorts, in plain or printed cotton; bareheaded, short dark hair, usually clean-shaven, rubber sandals, no jewellery.",
+          "B",
+          [48, 43]
+        ],
+        "h": [
+          "Kwipehe",
+          "A low, one-room house on the ground, woven bamboo and wild-cane walls, thatched palm-frond roof reaching low at the sides, one doorway and no glass windows; natural tan and brown.",
+          "B",
+          [45]
+        ],
+        "l": [
+          "Four-wheel-drive utility truck",
+          "High clearance, rubber tyres and an open bed for sacks, plain dark cab.",
+          "B",
+          [49, 50]
+        ],
+        "b": ["", "Inter-island cargo ship, unloading by small beach lighter.", "B", [49, 50]]
+      }
+    },
+    "2000": {
+      "w": {"g": "hubbard", "c": "#ccd2b3", "n": "L", "s": "s", "f": "sandal"},
+      "m": {"g": "tee", "c": "#e3cf9f", "l": "shorts", "d": "#6f6558", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#c49a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "pickup", "c": "#efe9da"},
+      "b": {"k": "canoe"},
+      "t": ["filter", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Island dress",
+          "A loose, light cotton Mother Hubbard with short sleeves, covered shoulders, hem below the knees and vivid floral print; bareheaded, hair simply tied back, flat sandals, little jewellery.",
+          "B",
+          [48]
+        ],
+        "m": [
+          "T-shirt and shorts",
+          "Short-sleeved cotton shirt with knee-length shorts, in plain or faded colors; bareheaded, short hair, usually clean-shaven, wearing simple rubber sandals.",
+          "B",
+          [53, 54]
+        ],
+        "h": [
+          "Nima le Ten",
+          "Low, rounded, single-storey family hut on a timber frame, with woven cane walls and a steep thatched grass-and-coconut-palm roof; small doorway, no glass windows, natural wood and straw-brown tones.",
+          "B",
+          [41, 52]
+        ],
+        "s": [
+          "Nambawan Café",
+          "One-storey, open-sided timber waterfront café, with an airy wooden frame and woven pandanus-thatch roof; broad open front, no glazed shop windows, natural wood and straw-brown thatch.",
+          "A",
+          [51, 6]
+        ],
+        "l": [
+          "Pickup truck",
+          "Light-duty open-bed truck on four road wheels, cab ahead of a bed carrying farm sacks or crates, commonly a plain white or dark utility body.",
+          "B",
+          [55, 56]
+        ],
+        "b": [
+          "Banana boat",
+          "Narrow open outboard-powered motor canoe, ferrying cargo between shore and larger vessels.",
+          "B",
+          [55, 56]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "h": "plant", "r": "trader"}, {"g": "serve", "h": "plant"}, {"g": "point"}],
+      "no": ["sack"],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["ship", "chairs", "water", "steps"],
+      "at": [-19.52, 169.48],
+      "say": {"x": [1, "1852 is the common account; academic history dates experiments to 1860.", [27, 28]]}
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d9b72",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "point", "h": "pot", "r": "grower"}, {"g": "point"}, {"g": "walk", "h": "branch"}],
+      "th": ["branch"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "steps", "hoe"],
+      "nm": "Tanna coffee uplands, Tanna",
+      "at": [-19.52, 169.48],
+      "say": {
+        "p": [
+          "Tanna coffee uplands, Tanna",
+          "Volcanic slopes carry green rows fading into leafless gaps and bare branches; below, open cattle pasture replaces some plantations. A steep, dark-soiled hillside, with Mount Yasur inland and no modern estate buildings.",
+          "B",
+          [29, 28]
+        ],
+        "t": [
+          "Hemileia vastatrix",
+          "Yellow-orange powdery patches, 2–3 mm widening to 15 mm, form beneath leaves; yellow marks appear above, then leaves fall and branch tips die. Spores travel on wind, water and insects.",
+          "B",
+          [30, 31]
+        ],
+        "x": [
+          0,
+          "1909 is the Vanuatu summary date; academic history puts the industry-ending outbreak in 1914–15.",
+          [29, 28]
+        ]
+      }
+    },
+    "2": {
+      "fr": 1,
+      "who": [
+        {
+          "g": "plant",
+          "h": "plant",
+          "r": "officer",
+          "s": {"g": "shirt", "c": "#ece1c8", "l": "shorts", "d": "#b9a472", "s": "s", "h": "felt", "e": "#8a5a38"}
+        },
+        {"g": "point", "w": 0}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#ece1c8",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "M",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "curl"
+      },
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "shorts", "d": "#b9a472", "s": "s", "h": "felt", "e": "#8a5a38"},
+      "th": ["seedling", "crate", "seeds"],
+      "sky": "dawn",
+      "wx": ["rain", "wet"],
+      "snd": ["birds", "hoe", "leaves", "rain"],
+      "say": {
+        "w": [
+          "Extension officer plants Arabica seedlings",
+          "Pale cotton field shirt, khaki knee-length shorts, belt, broad-brim sun hat, long socks and leather work shoes; short hair, bare hands, holding a seedling.",
+          "C",
+          [28, 32]
+        ],
+        "t": [
+          "Arabica seedling",
+          "Slim woody stem, paired oval green leaves and roots in dark earth, knee-high beside an adult; one is set upright into a hand-dug planting hole.",
+          "C",
+          [28]
+        ],
+        "x": [0, "1960: one-hectare Middle Bush plot.", [28, 33]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "serve", "w": 0}, {"g": "write", "h": "pen", "w": 0}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "sex": "m",
+      "th": ["typewriter", "ink", "sign"],
+      "sky": "day",
+      "snd": ["paper", "pen", "birds", "voices"],
+      "nm": "Lakahap (Lakehap), Middle Bush Tanna",
+      "say": {
+        "p": [
+          "Lakahap (Lakehap), Middle Bush Tanna",
+          "An open village nakamaal, bare ground beneath a broad banyan canopy; gardens and forest at the edges, with no enclosing walls, doors, windows or roof above the meeting space.",
+          "B",
+          [33, 28]
+        ],
+        "w": ["", "Short hair, light cotton collared shirts, dark trousers, belts and leather shoes.", "C", [33, 28]],
+        "t": [
+          "TCDC lease",
+          "Several thin cream typed paper sheets with handwritten ink signatures, held in a folder; a dark pen rests beside it, the document about forearm-length beside an adult.",
+          "C",
+          [33]
+        ]
+      }
+    },
+    "4": {
+      "who": [{"g": "plant", "h": "plant", "r": "technician"}, {"g": "write", "h": "pen"}],
+      "th": ["branch", "book"],
+      "sky": "day",
+      "snd": ["pen", "leaves", "paper", "insects"],
+      "say": {
+        "t": [
+          "Catimor arabica",
+          "Semi-dwarf compact shrub, upright stem and tiered lateral branches, broad oval dark-green mature leaves, bronze-green tips; wooden plot markers, field book and hand lens beside it.",
+          "C",
+          [35, 2]
+        ]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "walk", "h": "branch", "r": "farmer"}, {"g": "point"}],
+      "th": ["branch", "seedling"],
+      "sky": "grey",
+      "wx": ["rain", "wind"],
+      "snd": ["beans", "leaves", "steam", "water"],
+      "nm": "Middle Bush coffee plots, Tanna",
+      "at": [-19.529, 169.386],
+      "say": {
+        "p": [
+          "Middle Bush coffee plots, Tanna",
+          "Low one-storey houses of roundwood, woven-bamboo walls and wild-cane/coconut thatch stand among coffee and fruit trees; narrow doorways, small openings, dark volcanic soil and the ridge on either side.",
+          "C",
+          [8, 36]
+        ],
+        "t": [
+          "Uma-damaged coffee",
+          "The plantation was described as destroyed; Arabica shrubs snapped or flattened, torn green leaves and branches across rows, shade-tree limbs down, nearby thatch edges torn by wind.",
+          "B",
+          [8, 37]
+        ],
+        "x": [1, "Uma hit Vanuatu 7–8 February 1987, not 1986.", [38, 39]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "branch", "w": 1}, {"g": "point", "w": 0}, {"g": "lift"}],
+      "pw": {"g": "blouse", "c": "#8d7c68", "p": "print", "l": "skirt", "d": "#433f49", "n": "K", "s": "s", "f": "sandal"},
+      "pm": {"g": "tee", "c": "#4b6fa0", "l": "shorts", "d": "#433f49", "s": "s", "f": "sandal"},
+      "th": ["branch", "seedling"],
+      "sky": "day",
+      "wx": ["rain"],
+      "snd": ["wind", "leaves", "type", "birds"],
+      "nm": "Saeklon haos, Tanna",
+      "at": [-19.529, 169.386],
+      "say": {
+        "p": [
+          "Saeklon haos, Tanna",
+          "One-storey A-frame, about 3 m across and 2.5 m high; tied timber frame, braided wild-cane end walls, wild-cane and coconut-frond thatch to ground, one doorway, no glass windows.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "Two smallholders",
+          "A woman bends to rake storm debris into a pile; a man clips broken coffee stems with secateurs. She wears a muted-print cotton blouse and knee-length skirt, tied-back dark hair, no hat, sandals.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "Tanna Arabica coffee shrubs",
+          "Waist-high branching bushes, dark-green oval leaves, woody stems, fruit stripped and branches broken by Pam; nearby wild-cane/coconut-frond thatch roofs torn, a bright-blue tarpaulin patch; dark volcanic soil.",
+          "B",
+          [42, 41]
+        ],
+        "x": [0, "Cyclone Pam, 2015; Tanna, Vanuatu.", [42, 39]]
+      }
+    }
+  },
+  "f": [
+    [1852, 1862, "flag-of-tongatapu-1858-1862", "Flag of Tongatapu", 0],
+    [1862, 1866, "flag-of-tonga-1862-1866", "Flag of Tonga", 0],
+    [1886, 1909, "flag-of-france", "French flag", 0],
+    [1887, 1906, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1906, 1909, "flag-of-the-british-new-hebrides-19061952", "British New Hebrides Blue Ensign", 3],
+    [
+      1906,
+      1909,
+      "flag-of-the-resident-commissioner-of-the-british-new-hebrides-19061952",
+      "Flag of the British Resident Commissioner in the New Hebrides",
+      0
+    ],
+    [1960, 1980, "flag-of-the-british-new-hebrides-19521980", "British New Hebrides Blue Ensign", 3],
+    [1960, 1980, "flag-of-france-17941815-18301974-2020present", "French New Hebrides tricolour", 0],
+    [1980, 1986, "flag-of-vanuatu", "Vanuatu", 0],
+    [2000, 2026, "flag-of-vanuatu", "National flag of Vanuatu", 0]
+  ]
+}

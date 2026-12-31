@@ -1,0 +1,907 @@
+{
+  "iso": "GH",
+  "name": "Ghana",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "yes",
+  "culture": "Coffee reached Ghana with mid-18th-century missionaries, before cocoa became dominant. Robusta suited the low elevations, while colonial-era tea and Milo shaped the breakfast drink habit. Coffee faded through the 1980s, then local roasters revived it by sourcing mainly from Volta smallholders and creating specialty cafés.",
+  "cultureSrc": "https://standartmag.com/blogs/library/ghana",
+  "growing": "Ghana produced an estimated 736 tonnes of green coffee in 2024, grown mainly in Ashanti, Eastern, Central, Western, Bono, Ahafo, Volta and Oti regions.",
+  "growingSrc": "https://cocobod.gh/news/coffee-production-consumption-potential-health-benefits",
+  "capital": "Accra",
+  "lang": "en-GB",
+  "top": 571,
+  "beans": [
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Eastern, Central, Ashanti, Western, Bono, Ahafo, Volta and Oti regions",
+      "note": "Main commercial species, suited to Ghana's low-altitude forest and cocoa-growing zones",
+      "src": "https://cocobod.gh/news/coffee-production-consumption-potential-health-benefits",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabusta hybrid",
+      "sp": "Coffea canephora",
+      "where": "Leklebi, Afadjato South District, Volta Region",
+      "note": "Kawa Moka describes Leklebi farms as growing an arabica-robusta hybrid Coffea canephora above 2,000 feet",
+      "src": "https://gh.kawamoka.com/about-us/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "where": "Ghana",
+      "note": "Limited experimentation reported alongside robusta and state-promoted hybrids",
+      "src": "https://standartmag.com/blogs/library/ghana",
+      "shape": "liberica"
+    },
+    {
+      "n": "SL28",
+      "sp": "C. arabica",
+      "where": "Leklebi, Volta",
+      "note": "Arabica from Kenya, grown in Volta highlands.",
+      "src": "https://www.baristaacademysa.com/post/the-rise-of-ghanaian-coffee-cultivating-excellence-in-volta-and-leklebi",
+      "shape": "sl"
+    },
+    {
+      "n": "SL34",
+      "sp": "C. arabica",
+      "where": "Leklebi, Volta",
+      "note": "Arabica from Kenya, grown in Volta highlands.",
+      "src": "https://www.baristaacademysa.com/post/the-rise-of-ghanaian-coffee-cultivating-excellence-in-volta-and-leklebi",
+      "shape": "sl"
+    },
+    {
+      "n": "Typica",
+      "sp": "C. arabica",
+      "where": "Volta highlands",
+      "note": "Named among common Ghanaian varietals and Leklebi derivatives.",
+      "src": "https://greencoffeecollective.com/pages/origin/ghana",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "C. arabica",
+      "where": "Volta highlands",
+      "note": "Named among common Ghanaian varietals and Leklebi derivatives.",
+      "src": "https://greencoffeecollective.com/pages/origin/ghana",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {"n": "SL-34", "shape": "sl", "par": [["selected from", "Bourbon"], ["selected from", "French Mission"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:ashanti-nkawie-ghana",
+      "n": "Ashanti – Nkawie",
+      "x": -0.828,
+      "y": -1.788,
+      "area": "Nkawie, Ashanti region",
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Natural sun-drying; hulling centre nearby",
+      "vars": "Coffea canephora",
+      "cup": "Malty, earthy",
+      "near": "Ashanti (Kumasi)",
+      "lat": 6.68848,
+      "lon": -1.62443,
+      "visit": "Non-operational government hulling centre at Nkawie.",
+      "src": "https://www.agricinafrica.com/2024/01/ghana-coffee.html"
+    },
+    {
+      "id": "region:ashanti-bono-centre-ghana",
+      "n": "Ashanti/Bono centre",
+      "x": -0.828,
+      "y": -1.788,
+      "area": "Kumasi and Sunyani cocoa country",
+      "alt": "200–400 m",
+      "lo": 200,
+      "hi": 400,
+      "harvest": "October–February",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Coffea canephora",
+      "cup": "Malty, earthy",
+      "near": "Kumasi",
+      "lat": 6.68848,
+      "lon": -1.62443,
+      "visit": "Visit coffee fields around Kumasi or Sunyani.",
+      "src": "https://kaffeefindr.de/en/know/producing-countries/ghana.html"
+    },
+    {
+      "id": "region:bono-dormaa-ahenkro-ghana",
+      "n": "Bono – Dormaa Ahenkro",
+      "x": -2.582,
+      "y": -0.954,
+      "area": "Dormaa Ahenkro, Bono region",
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Natural sun-drying; hulling centre nearby",
+      "vars": "Coffea canephora",
+      "cup": "Malty, earthy",
+      "near": "Domaa-Ahenkro",
+      "lat": 7.27386,
+      "lon": -2.87348,
+      "visit": "Non-operational government hulling centre at Dormaa Ahenkro.",
+      "src": "https://www.agricinafrica.com/2024/01/ghana-coffee.html"
+    },
+    {
+      "id": "region:bono-western-north-atwima-ghana",
+      "n": "Bono/Western North – Atwima",
+      "area": "Atwima, Bono/Western North monocrop estates",
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Natural sun-drying; commercial hulling at Atwima Mm",
+      "vars": "Coffea canephora",
+      "near": "Accra",
+      "lat": 5.55602,
+      "lon": -0.1969,
+      "visit": "Visit Plantation Resources’ modernised hulling centre at Atwima Mm.",
+      "src": "https://www.agricinafrica.com/2024/01/ghana-coffee.html",
+      "rough": 1
+    },
+    {
+      "id": "region:eastern-akuapem-ghana",
+      "n": "Eastern – Akuapem",
+      "x": 1.184,
+      "y": -3.391,
+      "area": "Akuapem ridge north of Accra; Asili roastery at Akropong",
+      "alt": "300–500 m",
+      "lo": 300,
+      "hi": 500,
+      "harvest": "October–February",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Coffea canephora",
+      "cup": "Strong",
+      "near": "Accra",
+      "lat": 5.55602,
+      "lon": -0.1969,
+      "visit": "See Asili Coffee Purveyors in Akropong, Akuapem.",
+      "src": "https://kaffeefindr.de/en/know/producing-countries/ghana.html"
+    },
+    {
+      "id": "region:eastern-bunso-bepong-ghana",
+      "n": "Eastern – Bunso/Bepong",
+      "x": 1.095,
+      "y": -2.629,
+      "area": "Bunso and Bepong, Eastern region",
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Natural sun-drying; hulling nearby",
+      "vars": "Coffea canephora",
+      "cup": "Superior upland quality",
+      "near": "Eastern (Koforidua)",
+      "lat": 6.09408,
+      "lon": -0.25913,
+      "visit": "Historic government hulling centres at Bunso and Bepong are non-operational.",
+      "src": "https://www.agricinafrica.com/2024/01/ghana-coffee.html"
+    },
+    {
+      "id": "region:eastern-kwahu-ghana",
+      "n": "Eastern – Kwahu",
+      "x": 1.095,
+      "y": -2.629,
+      "area": "Kwahu Traditional Area, Eastern region",
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Natural sun-drying under shade",
+      "vars": "Coffea canephora",
+      "cup": "Superior upland quality",
+      "near": "Eastern (Koforidua)",
+      "lat": 6.09408,
+      "lon": -0.25913,
+      "visit": "Smallholder plots; Ghalia plantation is in Eastern region.",
+      "src": "https://www.agricinafrica.com/2024/01/ghana-coffee.html"
+    },
+    {
+      "id": "region:volta-foothills-accra-access-ghana",
+      "n": "Volta foothills – Accra access",
+      "x": 1.184,
+      "y": -3.391,
+      "area": "Volta and Eastern highland farms supplying Accra roasters",
+      "alt": "400–800 m",
+      "lo": 400,
+      "hi": 800,
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Natural; small-batch artisan roasting",
+      "vars": "Coffea canephora",
+      "cup": "Chocolatey, fruity, nutty",
+      "near": "Accra",
+      "lat": 5.55602,
+      "lon": -0.1969,
+      "visit": "Kawa Moka offers roastery visits, workshops and bean-to-cup tastings in Adenta or East Legon.",
+      "src": "https://www.kempinski.com/en/travelling-in-style/accra-travel-guide-the-best-things-to-see-do"
+    },
+    {
+      "id": "region:volta-hohoe-jasikan-ghana",
+      "n": "Volta – Hohoe/Jasikan",
+      "x": 2.122,
+      "y": -1.128,
+      "area": "Hohoe and Jasikan hills on the Togo border",
+      "alt": "200–800 m",
+      "lo": 200,
+      "hi": 800,
+      "harvest": "October–February",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Coffea canephora",
+      "cup": "Cocoa, nutty",
+      "near": "Hohoe",
+      "lat": 7.15181,
+      "lon": 0.47362,
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/ghana.html"
+    },
+    {
+      "id": "region:volta-leklebi-fiape-ghana",
+      "n": "Volta – Leklebi Fiape",
+      "x": 2.121,
+      "y": -1.909,
+      "area": "Leklebi Fiape, green hills between Lake Volta and Togo border",
+      "vars": "Coffea canephora",
+      "cup": "Rich black traditional brew",
+      "near": "Volta (Ho)",
+      "lat": 6.60084,
+      "lon": 0.4713,
+      "visit": "Smallholder farms near Leklebi Fiape, about 200 km northeast of Accra.",
+      "src": "https://www.france24.com/en/20171001-ghana-wakes-smells-coffee"
+    },
+    {
+      "id": "region:volta-leklebi-highlands-ghana",
+      "n": "Volta – Leklebi highlands",
+      "x": 2.122,
+      "y": -1.128,
+      "area": "Leklebi, mountainous Hohoe Municipality; nearby Liati and Wli",
+      "alt": "500–800 m",
+      "lo": 500,
+      "hi": 800,
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Shade agroforestry; washed and honey processing emerging",
+      "vars": "SL28, SL34, Typica, Bourbon derivatives",
+      "cup": "Citrus acidity, hibiscus/jasmine florals, red berries, honey, mild spice",
+      "near": "Hohoe",
+      "lat": 7.15181,
+      "lon": 0.47362,
+      "visit": "Visit Kawa Moka roastery tours in Adenta or East Legon café.",
+      "src": "https://www.baristaacademysa.com/post/the-rise-of-ghanaian-coffee-cultivating-excellence-in-volta-and-leklebi"
+    },
+    {
+      "id": "region:volta-ziavi-dzogbe-ghana",
+      "n": "Volta – Ziavi-Dzogbe",
+      "x": 2.121,
+      "y": -1.909,
+      "area": "Ziavi-Dzogbe, northern slope of Togo Atakora; tour departs Ho",
+      "harvest": "November–January, after October–November rains",
+      "months": [1, 10, 11, 12],
+      "proc": "Organic cultivation; traditional roasting demonstrated",
+      "vars": "Coffea canephora",
+      "cup": "Lower acidity, bitter, woody, less fruity",
+      "near": "Volta (Ho)",
+      "lat": 6.60084,
+      "lon": 0.4713,
+      "visit": "Taste Volta agritourism trail, 7:00 am from Ho, 3.5–4 hours.",
+      "src": "https://www.tastevolta.org/coffee-tour"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:gh-b3176a65",
+      "n": "Asili Steep Coffee Bags",
+      "ing": "Single-origin Ghanaian coffee in a brew bag",
+      "how": "Steep the bag in hot water like a tea bag; no machine needed",
+      "src": "https://asili.coffee/home/"
+    },
+    {
+      "id": "recipe:gh-aec98f1c",
+      "n": "Gold Coast cold brew",
+      "ing": "1 cup coffee grounds, 4 cups water",
+      "how": "Stir to saturate, cover and steep in refrigerator 12-18 hours, strain, serve over ice",
+      "src": "https://afrikartt.com/product/cold-brew"
+    },
+    {
+      "id": "recipe:gh-7f60cd16",
+      "n": "Hibiscus Latte",
+      "ing": "Espresso, house-made hibiscus (sobolo) syrup, milk",
+      "how": "Espresso with hibiscus syrup and steamed milk",
+      "src": "https://take.app/ritualgh"
+    },
+    {
+      "id": "recipe:gh-77b8723c",
+      "n": "Kaneshie Coffee",
+      "ing": "Espresso, sweetened condensed milk; hot water or ice",
+      "how": "Combine espresso with sweetened condensed milk and serve hot or over ice",
+      "src": "https://standartmag.com/blogs/library/ghana"
+    },
+    {
+      "id": "recipe:gh-c56cc412",
+      "n": "Kawa Moka Ginger Coffee",
+      "ing": "Leklebi single-origin Robusta (Volta Region) blended with natural ginger, coarse grind",
+      "how": "Brew by drip, French press or traditional methods for a full-bodied, spicy cup",
+      "src": "https://shopghananow.com/product/kawa-moka-ginger-ground-coffee-250g"
+    },
+    {
+      "id": "recipe:gh-0aa9f60c",
+      "n": "Labadi Iced Latte",
+      "ing": "Espresso, sweetened condensed milk, crushed ice; chocolate syrup per Sprudge",
+      "how": "Blend espresso and sweetened condensed milk with crushed ice; serve iced",
+      "src": "https://specialprojects.sprudge.com/?p=829"
+    },
+    {
+      "id": "recipe:gh-3d6d6e23",
+      "n": "Spanish Latte",
+      "ing": "Espresso, sweetened condensed milk, steamed milk",
+      "how": "Espresso mixed with condensed and steamed milk; an everyday Accra cafe drink (GH₵76 at Vida e Caffè)",
+      "src": "https://food.bolt.eu/en/137-accra/p/185155-vida-e-caffe-abelempke/"
+    },
+    {
+      "id": "recipe:gh-e8d36f6e",
+      "n": "Tigernut Latte",
+      "ing": "Espresso, house-made tigernut syrup, milk",
+      "how": "Combine shot, syrup and steamed milk; served at RITUAL café, GH₵50",
+      "src": "https://take.app/ritualgh"
+    },
+    {
+      "id": "recipe:gh-d453f49c",
+      "n": "Traditional Ghanaian boiled coffee",
+      "ing": "Roasted coffee, water",
+      "how": "Hand-mill and roast over an open fire, then boil and strain",
+      "src": "https://standartmag.com/blogs/library/ghana"
+    },
+    {
+      "id": "recipe:gh-88098bce",
+      "n": "Wild Ghana spiced coffee",
+      "ing": "Wild Ghana coffee, prekese, ginger, nutmeg, tiger nut, grains of paradise, Ashanti pepper; water",
+      "how": "Use 2-3 tablespoons per cup in a French press, add boiled water, stir, brew 5 minutes, then plunge",
+      "src": "https://skingourmet.com/product/wild-ghana-coffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Hand mill",
+      "use": "Traditionally used to mill coffee before roasting and boiling",
+      "src": "https://standartmag.com/blogs/library/ghana",
+      "std": "Hand coffee grinder",
+      "m": "handmill",
+      "l": "boxmill"
+    },
+    {
+      "n": "Open fire",
+      "use": "Traditional roasting heat for Ghanaian home coffee",
+      "src": "https://standartmag.com/blogs/library/ghana",
+      "std": "Open fire or stove",
+      "m": "brazier",
+      "l": "fire"
+    },
+    {
+      "n": "Strainer",
+      "use": "Used to strain boiled traditional coffee",
+      "src": "https://standartmag.com/blogs/library/ghana",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "French press",
+      "use": "Brews spiced Wild Ghana coffee with boiled water",
+      "src": "https://skingourmet.com/product/wild-ghana-coffee/",
+      "m": "press"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:gh-cafe_kwae-accra",
+      "n": "Café Kwae",
+      "city": "Accra",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Minimal, garden-like airport-city café popular for brunch, work sessions and consistent service.",
+      "order": "Breakfast or brunch coffee",
+      "addr": "One Airport Square, Ground Floor, Airport City",
+      "x": 1.211,
+      "y": -3.328,
+      "lat": 5.60089,
+      "lon": -0.17706,
+      "prec": "venue",
+      "bus": "Opeibea Second (180 m)",
+      "said": "A stylish garden-setting café that one visitor called their favourite in Accra, eating there almost daily.",
+      "saidSrc": "https://accrastreetjournal.com/2026/11/23/accras-best-cafes-and-dessert-spots/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.60089%2C-0.177062",
+      "src": "https://accrastreetjournal.com/2026/11/23/accras-best-cafes-and-dessert-spots/"
+    },
+    {
+      "id": "venue:gh-jamestown_coffee_company-accra",
+      "n": "Jamestown Coffee Company",
+      "city": "Accra",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Original Osu roastery serving single-origin Volta Region robusta and drinks named after Accra neighbourhoods.",
+      "order": "Labadi iced latte or Kaneshie coffee",
+      "addr": "Plot 7B West Light Industrial Area, Nyaniba Estate",
+      "x": 1.219,
+      "y": -3.384,
+      "lat": 5.56088,
+      "lon": -0.17164,
+      "prec": "venue",
+      "web": "https://www.jamestowncoffeeco.com/",
+      "bus": "Labone (170 m)",
+      "said": "A welcoming warehouse café that executes the all-day coffee-shop model exceptionally well, with flat whites and breakfast.",
+      "saidSrc": "https://www.theinfatuation.com/accra/reviews/jamestown-coffee",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.560881%2C-0.171645",
+      "src": "https://www.jamestowncoffeeco.com/"
+    },
+    {
+      "id": "venue:gh-theia_coffee_house-accra",
+      "n": "Theia Coffee House",
+      "city": "Accra",
+      "kind": "Historic-style café",
+      "t": "heritage",
+      "why": "Uses Ghanaian spices and indigenous ingredients in a garden setting with a story reaching early-1900s Ghana.",
+      "order": "Pancake stack with seasonal fruit",
+      "addr": "John Churcher Loop, 2nd Patrice Lumumba Ln, Airport Residential",
+      "x": 1.205,
+      "y": -3.315,
+      "lat": 5.61013,
+      "lon": -0.18171,
+      "prec": "venue",
+      "bus": "National Service (170 m)",
+      "said": "A calm, tree-shaded hidden gem whose Ghanaian-spiced menu and brunch stand out among city cafés.",
+      "saidSrc": "https://accrastreetjournal.com/2026/11/23/accras-best-cafes-and-dessert-spots/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.610126%2C-0.181706",
+      "src": "https://accrastreetjournal.com/2026/11/23/accras-best-cafes-and-dessert-spots/"
+    },
+    {
+      "id": "venue:gh-taste_volta_coffee_tour-ho",
+      "n": "Taste Volta Coffee Tour",
+      "city": "Ho",
+      "kind": "Agritourism coffee ceremony venue",
+      "t": "heritage",
+      "why": "Visitors walk robusta cultivation, harvest, traditional roasting and tasting in Ziavi-Dzogbe.",
+      "order": "Freshly produced Ziavi coffee tasting",
+      "addr": "STC at Civic Center, Ho; tour to Ziavi-Dzogbe",
+      "x": 2.119,
+      "y": -1.89,
+      "lat": 6.61439,
+      "lon": 0.46948,
+      "prec": "venue",
+      "hours": "Tour departs 7:00 AM; 3.5-4 hours",
+      "web": "https://www.tastevolta.org/",
+      "reach": "Tour departs from STC at Civic Center, Ho",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.614387%2C0.469484",
+      "src": "https://www.tastevolta.org/coffee-tour"
+    },
+    {
+      "id": "venue:gh-kents_cup-kumasi",
+      "n": "Kents Cup",
+      "city": "Kumasi",
+      "kind": "Mall coffee shop",
+      "t": "cafe",
+      "why": "One of Kumasi's best-rated mall coffee shops, offering coffee with breakfast and evening snacks.",
+      "order": "Espresso, coffee latte or hot chocolate",
+      "addr": "Kumasi City Mall, Store No 83, Lake Road",
+      "x": -0.803,
+      "y": -1.81,
+      "lat": 6.6729,
+      "lon": -1.60704,
+      "prec": "address",
+      "hours": "Daily 7am-10:30pm",
+      "reach": "Inside Kumasi City Mall on Lake Road",
+      "said": "A visitor called it a top Kumasi espresso spot, praising service, chicken wings and potato fries.",
+      "saidSrc": "https://restaurantguru.com/Kents-Cup-Kumasi-Kumasi",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.672902%2C-1.60704",
+      "src": "https://restaurantguru.com/Kents-Cup-Kumasi-Kumasi"
+    },
+    {
+      "id": "venue:gh-kawa_moka-accra",
+      "n": "Kawa Moka",
+      "city": "Accra",
+      "kind": "Women-owned roaster and farm network",
+      "t": "farm",
+      "why": "Sources wild-grown robusta from women farmers in Leklebi, where coffee has been grown since the 1930s.",
+      "order": "Leklebi single-origin or Volta blend coffee",
+      "addr": "15 Nmai St, Adenta",
+      "x": 1.426,
+      "y": -3.191,
+      "lat": 5.69707,
+      "lon": -0.02506,
+      "prec": "street",
+      "web": "https://kawamoka.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kawa%20Moka%2C%2015%20Nmai%20St%2C%20Adenta%2C%20Ghana",
+      "src": "https://gh.kawamoka.com/about-us/"
+    },
+    {
+      "id": "venue:gh-gold_coast_roasters-accra",
+      "n": "Gold Coast Roasters",
+      "city": "Accra",
+      "kind": "Roaster and farm-to-cup brand",
+      "t": "roastery",
+      "why": "One of Ghana's largest robusta producers, farming in Volta and Oti regions and controlling the value chain.",
+      "order": "Ghanaian robusta coffee or cold brew",
+      "addr": "6 Mahogany Hwy, Spintex Road",
+      "x": 1.312,
+      "y": -3.266,
+      "lat": 5.64463,
+      "lon": -0.10568,
+      "prec": "street",
+      "hours": "Monday-Friday 9am-5pm",
+      "web": "https://www.goldcoastroasters.com/",
+      "bus": "Kasapreko (520 m)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Gold%20Coast%20Roasters%2C%206%20Mahogany%20Hwy%2C%20Spintex%20Road%2C%20Ghana",
+      "src": "https://www.goldcoastroasters.com/about-2/"
+    },
+    {
+      "id": "venue:gh-cafe_magnifico-accra",
+      "n": "Café Magnifico",
+      "city": "Accra",
+      "kind": "Specialty roaster",
+      "t": "roastery",
+      "why": "Roasts naturally sun-dried Volta Region robusta after sourcing from Ho West since 2015.",
+      "order": "Roasted robusta beans or freshly brewed coffee",
+      "addr": "Abease Junction, Amasaman",
+      "x": 1.177,
+      "y": -3.39,
+      "lat": 5.55711,
+      "lon": -0.20124,
+      "prec": "city",
+      "hours": "Monday-Saturday 8am-7pm",
+      "web": "https://cafemagnifico.com/",
+      "g": "C",
+      "since": 2015,
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Magnifico%2C%20Abease%20Junction%2C%20Amasaman%2C%20Ghana",
+      "src": "https://cafemagnifico.com/about-2/"
+    },
+    {
+      "id": "venue:gh-kyemfere_coffee_shop_lounge_british_cafe-kumasi",
+      "n": "Kyemfere Coffee Shop Lounge & British Café",
+      "city": "Kumasi",
+      "kind": "British-Ghanaian café",
+      "t": "cafe",
+      "why": "Blends Ashanti warmth with British café fare in central Kumasi.",
+      "order": "Ghanaian coffee, English breakfast or fish and chips",
+      "addr": "7-8, 53B Major Kobbina Drive",
+      "x": -0.826,
+      "y": -1.774,
+      "lat": 6.69856,
+      "lon": -1.62331,
+      "prec": "city",
+      "hours": "Mon-Sat 10am-7pm; Sun 12pm-7pm",
+      "web": "https://www.kyemfere.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kyemfere%20Coffee%20Shop%20Lounge%20%26%20British%20Caf%C3%A9%2C%207-8%2C%2053B%20Major%20Kobbina%20Drive%2C%20Ghana",
+      "src": "https://www.kyemfere.com/"
+    },
+    {
+      "id": "venue:gh-ziavitutui_coffee_company-tema",
+      "n": "Ziavitutui Coffee Company",
+      "city": "Tema",
+      "kind": "Traditional-processing roastery",
+      "t": "heritage",
+      "why": "Revives Ziavi's historic grinding formula and roasts small batches using briquettes pressed from coffee husks.",
+      "order": "Ziavitutui ground or whole-bean robusta",
+      "addr": "Gbetsile, Tema",
+      "x": 1.447,
+      "y": -3.244,
+      "lat": 5.65964,
+      "lon": -0.00968,
+      "prec": "city",
+      "hours": "Mon-Fri 8:00-18:00; Sat 9:00-14:00",
+      "web": "https://ziavitutuicoffeecompany.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ziavitutui%20Coffee%20Company%2C%20Gbetsile%2C%20Tema%2C%20Ghana",
+      "src": "https://ziavitutuicoffeecompany.com/contact/"
+    }
+  ],
+  "towns": [
+    ["Kumasi", -0.828, -1.788, 2544530],
+    ["Accra", 1.184, -3.391, 1963264],
+    ["Tema", 1.438, -3.23, 155782],
+    ["Ho", 2.121, -1.909, 130701],
+    ["Akropong-Akuapem", 1.095, -2.629, 0],
+    ["Ho West", 2.121, -1.909, 0],
+    ["Volta Mountains", 2.121, -1.909, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1930.0],
+      ["2015", 1699.0],
+      ["2016", 1263.0],
+      ["2017", 1790.0],
+      ["2018", 2346.0],
+      ["2019", 1435.0],
+      ["2020", 589.0],
+      ["2021", 212.0],
+      ["2022", 197.0],
+      ["2023", 1942.0]
+    ],
+    "imports_from_india": [["2023-24", 2621.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "'Tea' for hot drinks",
+      "d": "Hot breakfast drinks, including coffee and Milo, are commonly just called 'tea', a colonial-era habit",
+      "src": "https://standartmag.com/blogs/library/ghana"
+    },
+    {
+      "n": "Ga greetings in old Accra",
+      "d": "A Ga greeting in Jamestown, Osu, La, Teshie or Nungua is noticed and remembered",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    },
+    {
+      "n": "Greet first",
+      "d": "Greet before asking for anything; going straight to the order is the mistake visitors make most",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    },
+    {
+      "n": "Stall ordering",
+      "d": "At stalls, point at the item and ask the price; polite bargaining (reduce a little) is normal",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    }
+  ],
+  "words": [
+    {
+      "n": "Kɔfe (Kofi)",
+      "d": "Twi word for coffee",
+      "use": "Say it to order coffee at stalls and cafés",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    },
+    {
+      "n": "Medaase",
+      "d": "Thank you",
+      "use": "The word Ghanaians notice most from a visitor; say it after your drink",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    },
+    {
+      "n": "Mepa wo kyɛw",
+      "d": "Please (also excuse me, to get attention)",
+      "use": "Polite prefix when ordering, e.g. with the bill or a drink",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    },
+    {
+      "n": "Mepɛ ...",
+      "d": "I want...; Mepɛ kɔfe = I want coffee",
+      "use": "Base request phrase for ordering anything, including coffee",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    },
+    {
+      "n": "Sugar nni mu",
+      "d": "No sugar",
+      "use": "Decline the liberal sugar offered with Ghanaian coffee",
+      "src": "https://translatewatu.com/phrases/twi"
+    },
+    {
+      "n": "Tii",
+      "d": "Twi for tea, but colloquially any hot breakfast drink, coffee and Milo included",
+      "use": "Expect hot coffee to be called 'tea'; clarify if you want actual coffee",
+      "src": "https://standartmag.com/blogs/library/ghana"
+    },
+    {
+      "n": "Ɛyɛ sɛn?",
+      "d": "How much is it?",
+      "use": "Ask the price of a coffee at a stall before paying",
+      "src": "https://www.allaboutaccra.com/tools/phrasebook"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Ghana Coffee Fair & Exhibition",
+      "d": "Inaugural edition by ITC Ghana with Coffee Federation and COCOBOD; tasting, games, music",
+      "when": "October 26, 2024",
+      "m": 10,
+      "city": "Accra (Osu)",
+      "x": 1.184,
+      "y": -3.391,
+      "src": "https://www.modernghana.com/news/1350691/ghanas-coffee-industry-receives-boost-with-inaugu.html"
+    },
+    {
+      "n": "Ghana Coffee Festival",
+      "d": "Coffee Federation beverage exhibition at Nyaniba Market; live music and free tastings",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Accra (Osu)",
+      "x": 1.184,
+      "y": -3.391,
+      "src": "https://www.myjoyonline.com/ghana-coffee-festival-showcases-significant-value-added-innovations/"
+    },
+    {
+      "n": "Ghana Coffee Festival (24-hour)",
+      "d": "Flagship public day of Coffee Week: exhibitions, tastings, music, 9am–6pm, free",
+      "when": "December 5, 2026",
+      "m": 12,
+      "city": "Accra",
+      "x": 1.184,
+      "y": -3.391,
+      "src": "https://www.halmblog.com/ghana-events/ghana-coffee-festival-labadi-beach-hotel-accra-december-5-2026/"
+    },
+    {
+      "n": "Ghana Coffee Week",
+      "d": "Six-day week: summit, campus day, 24-hour festival at Labadi Beach Hotel, free entry",
+      "when": "December 1–6, 2026",
+      "m": 12,
+      "city": "Accra",
+      "x": 1.184,
+      "y": -3.391,
+      "src": "https://newsalertgh.com/2026/11/07/ghana-coffee-week-returns-for-third-edition-with-six-day-celebration-in-december/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Creation Art Café, Eden Gardens Hotel",
+      "p": "¢50",
+      "y": 2025,
+      "city": "Accra (Tesano)",
+      "src": "https://edengardenshotel.com/wp-content/uploads/2025/06/Creation-Art-Cafe-Menu.pdf"
+    },
+    {
+      "n": "Cappuccino at Jamestown Coffee Company",
+      "p": "GH₵56",
+      "y": 2026,
+      "city": "Accra (East Legon)",
+      "src": "https://food.bolt.eu/en/137-accra/p/80710-jamestown-coffee-company-east-legon/"
+    },
+    {
+      "n": "Cappuccino, regular size (average)",
+      "p": "₵58.39 (range 25.12–84.21)",
+      "y": 2026,
+      "city": "Accra",
+      "src": "https://www.numbeo.com/cost-of-living/in/Accra"
+    },
+    {
+      "n": "Cup of coffee at Breakfast to Breakfast",
+      "p": "₵45 (about $4)",
+      "y": 2025,
+      "city": "Accra (Osu)",
+      "src": "https://www.reuters.com/city-memo/accra-like-local-2025-12-13/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Asili Coffee",
+      "city": "Akropong-Akuapem, Eastern Region",
+      "d": "Steep coffee bags brewed like tea and premium heritage blends; COCOBOD partner",
+      "web": "https://asili.coffee/",
+      "src": "https://asili.coffee/home/"
+    },
+    {
+      "n": "Bean Masters",
+      "city": "Ho West, Volta Region; roasts in Accra",
+      "d": "Nyorgbo blend ('awaken the giant') from its 200-farmer Sustainable Coffee Farmers Association",
+      "src": "https://standartmag.com/blogs/library/ghana"
+    },
+    {
+      "n": "Cafe Magnifico",
+      "city": "Ho West, Volta Region",
+      "d": "Roasted Robusta beans or granules, light to dark roast, ₵100–140",
+      "web": "https://cafemagnifico.com/",
+      "src": "https://cafemagnifico.com/"
+    },
+    {
+      "n": "Gold Coast Roasters",
+      "city": "Volta Mountains (with Benedictine monks)",
+      "d": "Shade-grown Robusta and Arabica from the Volta ridges; export-grade beans",
+      "web": "https://goldcoastroasters.com/",
+      "src": "https://goldcoastroasters.com/"
+    },
+    {
+      "n": "Jamestown Coffee Co.",
+      "city": "Accra (Osu, East Legon, Dzorwulu); sources Kpedze, Volta Region",
+      "d": "Small-batch Ghanaian Robusta roaster and brunch cafés; roasted coffee GH₵126 a cup",
+      "web": "https://www.jamestowncoffeeco.com/",
+      "src": "https://www.jamestowncoffeeco.com/"
+    },
+    {
+      "n": "Kawa Moka",
+      "city": "Accra (Adenta); Leklebi, Volta Region origin",
+      "d": "Buy Leklebi single origin dark roast (₵110/250g) and ginger-infused indigenous coffee",
+      "web": "https://gh.kawamoka.com/",
+      "src": "https://gh.kawamoka.com/"
+    },
+    {
+      "n": "Wild Ghana Coffee (Skin Gourmet)",
+      "city": "Accra",
+      "d": "Akropong Arabica blended with prekese, ginger, nutmeg, tiger nut and grains of paradise",
+      "web": "https://skingourmet.com/",
+      "src": "https://skingourmet.com/product/wild-ghana-coffee/"
+    },
+    {
+      "n": "Ziavitutui Coffee Company",
+      "city": "Accra; Ziavi highlands, Volta Region origin",
+      "d": "100% Volta Robusta whole bean (GH₵240/kg) or ground, roasted to order",
+      "web": "https://ziavitutuicoffeecompany.com/",
+      "src": "https://ziavitutuicoffeecompany.com/shop/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced by missionaries",
+      "y": "mid-18th century",
+      "s": 1750,
+      "d": "Early missionaries settled and began active Robusta cultivation; the crop arrived before cocoa (1879)",
+      "src": "https://cocobod.gh/pages/coffee"
+    },
+    {
+      "n": "Mid-18th century introduction",
+      "y": "mid-18th century",
+      "s": 1750,
+      "d": "Missionaries established active cultivation.",
+      "src": "https://cocobod.gh/pages/coffee"
+    },
+    {
+      "n": "Peak output",
+      "y": "1967/68",
+      "s": 1967,
+      "d": "Production reached about 6,700 tonnes before later decline.",
+      "src": "https://ico.org/documents/cy2017-18/icc-122-8e-country-profile-ghana.pdf"
+    },
+    {
+      "n": "Production peak",
+      "y": "1967/68",
+      "s": 1967,
+      "d": "Highest recorded output, a decade after independence; never beaten since",
+      "src": "https://africabrewbrief.com/article/ghost-bean-who-lost-ghanas-coffee"
+    },
+    {
+      "n": "Government plantations",
+      "y": "1980s",
+      "s": 1980,
+      "d": "State-established 19 coffee plantations were later privatised.",
+      "src": "https://cocobod.gh/pages/coffee"
+    },
+    {
+      "n": "Bush-fire low point",
+      "y": "1983/84",
+      "s": 1983,
+      "d": "Drought and bush fires cut coffee land to ~3,170ha; output collapsed to 123 tonnes",
+      "src": "https://ico.org/documents/cy2017-18/icc-122-8e-country-profile-ghana.pdf"
+    },
+    {
+      "n": "Agricultural Diversification Project",
+      "y": "1991",
+      "s": 1991,
+      "d": "ADP liberalised markets, pricing, research and extension.",
+      "src": "https://cocobod.gh/pages/coffee"
+    },
+    {
+      "n": "Sector liberalisation",
+      "y": "1991",
+      "s": 1991,
+      "d": "Agricultural Diversification Project liberalised the market; COCOBOD left the sector and 19 state plantations were sold",
+      "src": "https://africabrewbrief.com/article/ghost-bean-who-lost-ghanas-coffee"
+    },
+    {
+      "n": "Second peak",
+      "y": "1999",
+      "s": 1999,
+      "d": "Second production peak of 5,700 tonnes after the diversification reforms",
+      "src": "https://www.agricinafrica.com/2024/01/ghana-coffee.html"
+    },
+    {
+      "n": "Coffee Development Project",
+      "y": "2010",
+      "s": 2010,
+      "d": "US$2.8M four-year CDP expanded over 2,500 ha.",
+      "src": "https://perfectdailygrind.com/2019/09/fine-robusta-new-markets-exploring-ghanas-coffee-industry/"
+    },
+    {
+      "n": "Coffee Rehabilitation Project",
+      "y": "2011",
+      "s": 2011,
+      "d": "Four-year CRP by COCOBOD reached 2,714 hectares and ~4,567 farmers; output estimated at 12,650 tonnes by 2015",
+      "src": "https://cocobod.gh/news/coffee-production-consumption-potential-health-benefits"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:gh-d453f49c"}
+}

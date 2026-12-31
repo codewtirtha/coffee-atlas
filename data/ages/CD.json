@@ -1,0 +1,517 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "bamboo",
+        "c": "#a9774c",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["bay"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "paddle"},
+      "say": {
+        "h": [
+          "Hutte",
+          "One-room rectangular dwelling, about eight by four metres, bamboo walls between timber posts, no raised foundation, arched thatch roof in natural brown; low unglazed doorway.",
+          "B",
+          [51]
+        ],
+        "s": [
+          "Boutique",
+          "One-storey open-front shop, timber-and-bamboo walls, steep overhanging thatch, dark doorway and earth-brown surfaces.",
+          "B",
+          [50, 51]
+        ],
+        "l": [
+          "Porter",
+          "A person walking with a roughly 60-pound load; animal traction was impracticable across much of the colony.",
+          "A",
+          [52, 53]
+        ],
+        "b": ["", "Congo River steamer.", "A", [52, 53]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#2f7d74",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#dbb79c",
+        "r": "bun",
+        "f": "sandal",
+        "x": [["beads", "#3f8450"]]
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "paddle"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Printed cotton wrapper tied at the waist, a short-sleeved camisole, headscarf over gathered hair, simple leather sandals and a small pearl necklace.",
+          "B",
+          [54]
+        ],
+        "l": [
+          "Rail cart",
+          "Low flat timber wagon on narrow iron wheels, pushed on rails for heavy loads; Congo River steamer.",
+          "B",
+          [55, 56]
+        ],
+        "b": ["", "River steamer.", "B", [55, 56]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#345f9c",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#3f8450",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#ccd2b3"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "s": "s",
+        "r": "crop",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "stall",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "shed",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "wide",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "",
+          "A blouse with two vivid wax-print pagnes, one wrapped from waist to ankle; a coordinated headscarf completes the working-day outfit.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "Abacost",
+          "Short-sleeved, light-fabric Mao-collar jacket in gray, khaki or blue, worn open-neck without a tie, with trousers.",
+          "B",
+          [63, 64]
+        ],
+        "h": [
+          "Maison rurale",
+          "Small, single-storey rectangular house, adobe earth walls, thatched roof, wooden door and small openings; earth-brown walls.",
+          "B",
+          [59, 60]
+        ],
+        "s": [
+          "Zando",
+          "A large concrete market pavilion, broad open entrances and rows of sellers’ stalls; bare gray walls, shop bays at street level.",
+          "B",
+          [57, 58]
+        ],
+        "l": ["Lorry", "Road-freight truck carrying agricultural goods.", "B", [65, 66]],
+        "b": [
+          "Cargo barge",
+          "Low, flat-deck vessel carrying coffee and other freight on the Congo and Kasai rivers.",
+          "B",
+          [65, 66]
+        ]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "launch"},
+      "say": {
+        "h": [
+          "Ndako",
+          "A modest, single-storey rural house, usually rectangular, with adobe or earth walls and a steep thatch roof; wooden door and windows, brown walls, with corrugated metal roofing increasingly near towns.",
+          "A",
+          [67]
+        ],
+        "l": [
+          "Truck",
+          "A road-freight lorry with a cab, cargo bed and six wheels, often used on the land routes.",
+          "A",
+          [68, 69]
+        ],
+        "b": ["Baleinière", "A long wooden motorized river cargo boat.", "A", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "point", "w": 0, "r": "officer"}, {"g": "hoe", "h": "hoe", "w": 0, "r": "labourer"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "sarong", "d": "#efe4c9", "n": "L", "r": "crop", "f": "bare"},
+      "sex": "m",
+      "th": ["hoe", "seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "leaves", "paper"],
+      "at": [0.505, 25.178],
+      "say": {
+        "w": [
+          "",
+          "One station officer directs 31 armed soldier-labourers; their work is under military command. The men wear white cotton shirts, bright caps, cartridge belts and rifles, or wrapped waistcloths; bare legs and feet.",
+          "B",
+          [29, 30]
+        ],
+        "x": [
+          1,
+          "1883; Stanley Falls on Wana Rusari, now Kisangani, DRC. Robusta was not yet introduced or named.",
+          [31, 32]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "plant"}, {"g": "write", "h": "pen", "r": "worker"}, {"g": "write", "h": "pen"}],
+      "th": ["shrub", "ledger", "hoe", "scale"],
+      "sky": "day",
+      "snd": ["insects", "birds", "steps", "hoe"],
+      "say": {
+        "t": [
+          "Coffea trials",
+          "Native and introduced varieties, including C. canephora; young upright evergreen shrubs, glossy oval leaves, test rows about three metres apart with light Albizia shade.",
+          "C",
+          [31, 33]
+        ],
+        "x": [0, "1911; Lula near Stanleyville (now Kisangani), Belgian Congo.", [31]]
+      }
+    },
+    "2": {
+      "who": [{"g": "point", "h": "plant"}, {"g": "point", "h": "box", "w": 0}],
+      "th": ["branch", "tent", "crate", "ledger", "hoe"],
+      "sky": "day",
+      "snd": ["birds", "insects", "hoe"],
+      "at": [0.814, 24.502],
+      "say": {
+        "t": [
+          "Robusta coffee (Coffea canephora)",
+          "Woody upright stems, dense side branches and oval dark-green leaves, a waist-high shrub beneath oil-palm fronds and rubber canopy. Beside it: a wooden measuring staff, paper field ledger and iron hand hoe.",
+          "C",
+          [31, 34]
+        ],
+        "x": [1, "1923; Yangambi, Belgian Congo. INEAC and later elite lines did not yet exist.", [31, 34]]
+      }
+    },
+    "3": {
+      "who": [{"g": "walk"}, {"g": "write", "h": "pen"}],
+      "th": ["branch", "ledger"],
+      "sky": "day",
+      "snd": ["birds", "insects", "pen", "steps"],
+      "at": [0.814, 24.502],
+      "say": {
+        "t": [
+          "Robusta coffee (Coffea canephora)",
+          "Upright woody stems, dense lateral branches and oval dark-green leaves; planted rows with young shrubs and simple numbered tags. A wooden measuring staff, pencil, bound paper ledger and hand lens serve the selection work.",
+          "C",
+          [31, 35]
+        ],
+        "x": [1, "22 December 1933; Yangambi. INERA and the later elite lines did not yet exist.", [31, 34]]
+      }
+    },
+    "4": {
+      "who": [{"g": "serve", "r": "grower"}, {"g": "pour", "h": "sieve"}],
+      "th": ["sieve", "tray"],
+      "sky": "grey",
+      "snd": ["beans", "paper", "type"],
+      "wd": "Office du Café Robusta",
+      "at": [-4.32, 15.32],
+      "say": {"x": [1, "1948, Léopoldville (not Kinshasa).", [36, 37]]}
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "sack", "w": 1}, {"g": "point", "h": "basket", "r": "buyer"}, {"g": "walk"}],
+      "th": ["basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["voices"],
+      "nm": "Marché Public, Léopoldville",
+      "say": {
+        "p": [
+          "Marché Public, Léopoldville",
+          "A broad one-storey Art Deco concrete enclosure around rows of stalls, open bays and no boarded frontage; pale gray walls, dusty hard ground, stall rows on either side.",
+          "B",
+          [38, 39]
+        ]
+      }
+    },
+    "6": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["arc", "dom", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "wave", "r": "delegate"}, {"g": "wave", "h": "flag"}, {"g": "point", "h": "scroll"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "shorts", "d": "#f6f0e1", "r": "crop"},
+      "th": ["flag", "crane", "sign", "scroll"],
+      "sky": "day",
+      "snd": ["voices", "clap"],
+      "nm": "Palais de la Nation, Léopoldville (now Kinshasa)",
+      "o": "CG",
+      "at": [-4.302, 15.28],
+      "say": {
+        "p": [
+          "Palais de la Nation, Léopoldville (now Kinshasa)",
+          "A broad, symmetrical, monumental façade, two lateral wings around a circular entrance pavilion and central cupola, with arcades and projecting eaves; formal open ground and gardens, the Congo River beyond.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "A large mixed crowd gathers around the palace and loudspeakers; soldiers, schoolchildren and youth groups parade. Men wear white shirts, white shorts, white socks and black shoes, hair parted; women wear short dresses and low shoes.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "1960 Congolese flag",
+          "Blue rectangular cloth with one large yellow five-pointed star and six smaller yellow stars in a line by the hoist; raised beside Belgium’s tricolour.",
+          "B",
+          [44, 43]
+        ],
+        "x": [
+          1,
+          "30 June 1960; Léopoldville (now Kinshasa), Republic of the Congo. The Zaire name and flag belong to later years.",
+          [45, 44]
+        ]
+      }
+    },
+    "7": {
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "clerk"},
+        {"g": "pour", "h": "scoop", "r": "agronomist"},
+        {"g": "point", "h": "sack", "r": "grower"}
+      ],
+      "th": ["scroll", "typewriter", "tray", "sack"],
+      "sky": "day",
+      "snd": ["paper", "beans", "voices"],
+      "say": {
+        "t": [
+          "Office National du Café founding ordinance",
+          "A folded printed-paper decree with typed lines, official heading and signatures; beside it, a coarse burlap coffee sack, rectangular with a tied neck, about waist-high, and a shallow metal sample tray of green beans.",
+          "B",
+          [46]
+        ],
+        "x": [
+          1,
+          "27 July 1972; Office National du Café (ONC), Kinshasa. OZACAF began in 1979, and the 1972 law created ONC rather than documenting sector nationalization.",
+          [46, 47]
+        ]
+      }
+    },
+    "8": {
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "clerk"},
+        {"g": "lift", "h": "sack", "r": "trader"},
+        {"g": "read", "h": "ledger", "r": "clerk"}
+      ],
+      "th": ["scroll", "sack", "ledger"],
+      "sky": "day",
+      "snd": ["paper", "pen", "steps", "street"],
+      "wd": "Ordonnance n° 79-059 du 7 mars 1979",
+      "at": [-4.328, 15.314],
+      "say": {
+        "x": [
+          1,
+          "Purchases freed 1974; exports 1976; coffee prices freed 1983; Zaire (now DRC). 1984 was not the start of coffee-market liberalization.",
+          [48, 49]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1883, 1885, "flag-of-the-congo-free-state", "International African Association", 0],
+    [1885, 1908, "flag-of-the-congo-free-state", "Congo Free State", 1],
+    [1908, 1911, "flag-of-the-congo-free-state", "Belgian Congo", 0],
+    [1908, 1911, "flag-of-belgium", "Belgium", 0],
+    [1923, 1959, "flag-of-the-congo-free-state", "Belgian Congo flag", 0],
+    [1923, 1959, "flag-of-belgium-civil", "Belgian flag", 0],
+    [1960, 1963, "flag-of-the-republic-of-the-congo-leopoldville-19601963", "Republic of the Congo (Léopoldville)", 0],
+    [1963, 1966, "flag-of-the-republic-of-the-congo-leopoldville-19631966", "Republic of the Congo-Kinshasa", 0],
+    [1966, 1971, "flag-of-the-democratic-republic-of-the-congo-19661971", "Democratic Republic of the Congo", 0],
+    [1971, 1985, "flag-of-zaire-19711997", "Republic of Zaire", 0],
+    [
+      2006,
+      9999,
+      "flag-of-the-democratic-republic-of-the-congo",
+      "National flag of the Democratic Republic of the Congo",
+      0
+    ]
+  ],
+  "far": {
+    "CG": {
+      "n": "Congo (Republic)",
+      "r": "Africa",
+      "s": "Middle Africa",
+      "l": "fr",
+      "la": 0.142,
+      "g": "yes",
+      "f": [
+        [1830, 1958, "flag-of-france-17941815-18301958", "French Tricolour", 0],
+        [1960, 1969, "flag-of-the-republic-of-the-congo", "Republic of the Congo diagonal tricolour", 0],
+        [2000, 2026, "flag-of-the-republic-of-the-congo", "Flag of the Republic of the Congo", 0]
+      ],
+      "ages": {
+        "1960": {
+          "w": {
+            "g": "blouse",
+            "c": "#e3cf9f",
+            "l": "wrapskirt",
+            "d": "#c4452f",
+            "q": "print",
+            "n": "L",
+            "s": "s",
+            "h": "headwrap",
+            "e": "#dccaa4",
+            "f": "sandal"
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "thatch",
+            "t": "#cda45c",
+            "o": "tiny",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "stall",
+            "w": "plank",
+            "c": "#a87a4c",
+            "r": "shed",
+            "m": "tin",
+            "t": "#a7adab",
+            "o": "tiny",
+            "x": ["awn", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "truck", "c": "#41658a"},
+          "b": {"k": "barge"},
+          "say": {
+            "w": [
+              "Pagne",
+              "Brightly printed cotton cloth wrapped as a long skirt, with a simple blouse; a tied cloth headwrap, hair held beneath it, flat sandals and little jewellery.",
+              "B",
+              [
+                "https://repository.gatech.edu/server/api/core/bitstreams/f446580f-855d-43ff-987f-6835d82d9df0/content",
+                "https://lepetitjournal.com/republique-congo/comprendre-congo/le-wax-quelles-preferent-382104"
+              ]
+            ],
+            "h": [
+              "Maison",
+              "Compact family dwelling, usually rectangular, with raw or fired-brick walls in earth red or ochre; thatch or corrugated zinc roof, a wood door and small windows; one storey, modest in size.",
+              "B",
+              ["https://mrforum.com/wp-content/uploads/open_access/9781644903391/13.pdf"]
+            ],
+            "s": [
+              "Kiosque",
+              "One low, single-storey stall on the street, made of rough boards and corrugated metal sheets; open serving front, no glazed windows, a shallow sheet-metal awning and a small lamp; dull brown wood and grey metal.",
+              "B",
+              [
+                "https://www.persee.fr/doc/polaf_0244-7827_1988_num_31_1_5204",
+                "http://cesbc.org/publications/banzouzi_jp/discours_kiosque_note_de_lecture.htm"
+              ]
+            ],
+            "l": [
+              "Camion",
+              "A heavy, open-bed cargo lorry on rubber tyres, carrying sacks and freight.",
+              "B",
+              [
+                "https://documents1.worldbank.org/curated/en/765291707772663603/pdf/The-Executive-Summary-and-Main-Report.pdf",
+                "https://documents1.worldbank.org/curated/en/455971468018850975/txt/multi-page.txt"
+              ]
+            ],
+            "b": [
+              "Barge",
+              "A long, low river freight vessel towed or pushed on the Congo and its tributaries.",
+              "B",
+              [
+                "https://documents1.worldbank.org/curated/en/765291707772663603/pdf/The-Executive-Summary-and-Main-Report.pdf",
+                "https://documents1.worldbank.org/curated/en/455971468018850975/txt/multi-page.txt"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

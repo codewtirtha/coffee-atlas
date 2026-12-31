@@ -1,0 +1,301 @@
+{
+  "ages": {
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "kerchief",
+        "e": "#bccbca",
+        "m": 1,
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#50719a", "l": "shorts", "d": "#6f6558", "s": "s", "r": "crop", "b": 2, "f": "sandal"},
+      "h": {"n": 4, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "launch", "c": "#efe9da"},
+      "say": {
+        "w": [
+          "Everyday modern dress",
+          "A loose cotton tunic or long-sleeved top with trousers or a long skirt; headscarf optional, hair tied back when uncovered; flat sandals and small earrings.",
+          "B",
+          [45, 46]
+        ],
+        "m": [
+          "Everyday modern dress",
+          "Short-sleeved cotton T-shirt with jeans or lightweight trousers, sometimes knee-length shorts; usually bareheaded, short hair, clean-shaven or a close-trimmed beard, and sandals.",
+          "C",
+          [47, 46]
+        ],
+        "h": [
+          "",
+          "Ge: Typical compact family dwelling of concrete block, often multi-storey, with a flat or corrugated-metal/tiled roof, simple rectangular windows and pale-painted walls.",
+          "B",
+          [44]
+        ],
+        "s": [
+          "Kafē",
+          "Ground-floor Malé café front with warm-neutral painted façade, clean sign above a glazed doorway, broad street windows, flat-roofed block, no projecting awning, electric interior light.",
+          "B",
+          [42, 43]
+        ],
+        "l": ["Goods lorry", "Compact four-wheel truck carrying cartons or sacks, typically white.", "C", [48, 49]],
+        "b": [
+          "Cargo dhoni",
+          "Low, broad motorized island boat carrying freight between atolls, often white with blue trim.",
+          "C",
+          [48, 49]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "coral",
+        "c": "#ead9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["orn"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "box", "r": "porter"}, {"g": "serve", "h": "cup", "r": "keeper"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "f": "sandal"},
+      "th": ["packets", "cups"],
+      "l_b": {"k": "box"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["wheels", "machine", "steam", "cups"],
+      "nm": "Esjehi Art Gallery, Malé",
+      "say": {
+        "p": [
+          "Esjehi Art Gallery, Malé",
+          "Small 1870s former noble house east of Sultan’s Park; compact front with carved timber panels, doors and windowpanes, pale coral-lime walls and a low roof; several rooms behind, park greenery at one side and a paved lane before it.",
+          "B",
+          [24, 25]
+        ],
+        "w": [
+          "",
+          "A delivery porter brings a carton to the café keeper; the server prepares coffee and guests sit nearby. Men wear white shirts, dark trousers and sandals, short uncovered hair.",
+          "B",
+          [26, 27]
+        ],
+        "t": [
+          "Malé Commercial Harbour",
+          "Conventional cargo freighter, steel hull, bridge aft, containers on deck; port cargo could also be lightered by barge. Lavazza retail coffee packets sit in a brown corrugated carton, hand-carry size beside a porter.",
+          "B",
+          [28, 29]
+        ]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {"n": 2, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s", "sh": 1},
+      "who": [{"g": "serve", "h": "cup", "r": "server"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "point", "h": "pot"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "trouser", "d": "#8a7560", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#6f6558"},
+      "th": ["espresso", "tray", "chairs"],
+      "sky": "dusk",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Jazz Café, Malé",
+      "sg": "JAZZ CAFÉ",
+      "wd": "JAZZ CAFÉ",
+      "at": [4.178, 73.506],
+      "say": {
+        "p": [
+          "Jazz Café, Malé",
+          "Compact two-storey street café on Haveeree Hingun, pale painted masonry, flat roof, glazed door and windows, paved road and neighboring shopfronts; inside, dark wood from floor to ceiling, matching tables and chairs, and a timber stair to open upper seating.",
+          "B",
+          [30]
+        ],
+        "w": [
+          "",
+          "Keeper at the counter, server carrying coffee, and young and older guests at tables; local patrons listen or talk. Men wear shirts and trousers; women modest long-sleeved tops with long skirts or trousers, some in headscarves.",
+          "B",
+          [30, 6]
+        ],
+        "t": [
+          "Commercial espresso machine",
+          "Boxy two-group metal body, portafilters and steam wand; white porcelain espresso cups and saucers, teaspoons, water glasses and a metal tray; menus rest on dark-wood tables beside chairs.",
+          "B",
+          [31, 30]
+        ],
+        "x": [1, "Jazz Café opened 22 September 2011, not 2010.", [30, 32]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {"n": 3, "p": "row", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s", "sh": 1},
+      "who": [
+        {
+          "g": "serve",
+          "h": "tray",
+          "w": 1,
+          "r": "server",
+          "s": {
+            "g": "blouse",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#433f49",
+            "s": "s",
+            "r": "curl",
+            "x": [["apron", "#b7c6b0"]]
+          }
+        },
+        {
+          "g": "point",
+          "h": "cup",
+          "w": 1,
+          "r": "guest",
+          "s": {"g": "blouse", "c": "#cbbfd0", "l": "trouser", "d": "#8a7560"}
+        },
+        {"g": "point", "h": "scoop", "w": 1}
+      ],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a7560", "n": "L", "h": "kerchief", "e": "#bccbca"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "shorts", "d": "#6f6558", "s": "s", "x": [["apron", "#bccbca"]]},
+      "sex": "w",
+      "th": ["espresso", "tray", "games"],
+      "sky": "late",
+      "snd": ["cups", "steam", "voices", "chairs"],
+      "nm": "Jazz Café, Malé",
+      "sg": "Jazz Café",
+      "at": [4.178, 73.506],
+      "say": {
+        "p": [
+          "Jazz Café, Malé",
+          "A narrow street-level bay in a dense concrete block, flat roof, pale walls, glazed door and windows; neighboring shopfronts press close on both sides, with pavement at the road.",
+          "B",
+          [33, 0]
+        ],
+        "w": [
+          "Guests sit, talk and drink",
+          "A local office worker in long-sleeved shirt, trousers and shoes; a woman in a loose long-sleeved blouse, ankle-length skirt and headscarf; a tourist in short-sleeved shirt and knee-length shorts.",
+          "B",
+          [6, 34]
+        ],
+        "t": [
+          "Espresso machine",
+          "Waist-high stainless-steel box with rounded top, group heads, black handles and cup-warming rail behind the counter; white ceramic cups and saucers, teaspoons, a metal tray and water glasses. Tables hold menu cards.",
+          "B",
+          [6, 0]
+        ],
+        "x": [0, "Jazz Café opened 22 September 2011.", [0, 33]]
+      }
+    },
+    "3": {
+      "in": "lab",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "pour", "h": "kettle", "r": "host"}, {"g": "serve", "h": "cup", "r": "guest"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "trouser", "d": "#8a7560", "r": "curl", "x": [["apron", "#b7c6b0"]]},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#6f6558"},
+      "th": ["grinder2", "filter", "kettle", "scale", "tray", "book"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "water", "cups"],
+      "nm": "Family Room by Coffee Lab, Hulhumalé",
+      "at": [4.223, 73.547],
+      "say": {
+        "p": [
+          "Family Room by Coffee Lab, Hulhumalé",
+          "A beach-edge ground-floor café bay in a low-rise block, flat roof, pale front, glazed entrance, neighboring units close by and sand toward the beach.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "The owner-host sits with guests, discussing beans, roasting and brewing over tasting cups; a small mixed group wears everyday modest dress: men in collared shirts and trousers, women in long-sleeved tops, long skirts or trousers, some headscarves.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Pour-over set",
+          "Waist-high grinder and counter, steel kettle with curved spout, glass server under a cone dripper, scales and small ceramic cups; a tray carries cups. Books and board games sit within reach on family-room tables.",
+          "B",
+          [35, 36]
+        ],
+        "x": [0, "Family Room opened mid-2014.", [35]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "w": "brick", "c": "#b0493a", "r": "flat", "m": "concrete", "o": "sash", "z": "s"},
+      "who": [{"g": "pour", "h": "scoop"}, {"g": "read", "h": "ledger"}, {"g": "point", "h": "sack"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "long", "x": [["apron", "#bccbca"]]},
+      "no": ["roaster"],
+      "th": ["bottle", "sack"],
+      "sky": "grey",
+      "snd": ["beans", "fire", "machine", "grinder"],
+      "nm": "Meraki Coffee Roasters, Malé",
+      "sg": "Meraki Coffee Roasters",
+      "at": [4.177, 73.513],
+      "say": {
+        "p": [
+          "Meraki Coffee Roasters, Malé",
+          "A narrow ground-floor shop in a busy Husnuheena Magu alley; plain concrete frontage and flat roofline, red brick within, long bar and handmade furniture; neighboring shopfronts flank the paved lane.",
+          "B",
+          [37, 36]
+        ],
+        "w": [
+          "Seven staff",
+          "Mabrouq and Leevan roast; five teammates handle barista service. They wear light cotton shirts, signature cloth aprons, dark trousers and closed shoes, hair tied back; roasters tend the machine, baristas weigh, grind and pour.",
+          "B",
+          [37, 36]
+        ]
+      }
+    },
+    "5": {
+      "who": [
+        {"g": "crank", "r": "competitor"},
+        {"g": "serve", "h": "cup", "r": "vendor"},
+        {"g": "drink", "h": "cup", "r": "visitor"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#6f6558",
+        "s": "s",
+        "f": "sandal",
+        "x": [["apron", "#bccbca"]]
+      },
+      "no": ["espresso", "presswork", "tent", "cups"],
+      "th": ["barrel", "grinder2", "scale", "kettle", "filter", "sign"],
+      "sky": "dusk",
+      "snd": ["steam", "cups", "press", "water"],
+      "at": [4.217, 73.54],
+      "say": {
+        "w": [
+          "",
+          "A competitor brews AeroPress; vendors pour sample cups; local musicians play and artists perform; visitors watch and taste. Hosts wear cotton shirts and cloth aprons with trousers and closed shoes.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "AeroPress",
+          "Clear plastic hand press, cylindrical barrel, plunger and screw-on cap holding a paper filter, cup-high; grinder, scale and kettle beside it.",
+          "C",
+          [39, 40]
+        ]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-maldives", "National flag of Maldives", 0]]
+}

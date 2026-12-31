@@ -1,0 +1,528 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#b0392f",
+        "l": "skirt",
+        "d": "#b0392f",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#dccaa4",
+        "x": [["vest", "#b0392f"], ["cloak", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "round",
+        "e": "#4a3b2f",
+        "b": 2,
+        "x": [["frock", "#8a7560"], ["cloak", "#5f6672"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#9a8770",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Bean",
+          "White linen léine, short bodice and red wool petticoat, with a coarse fringed wool mantle; linen head-roll under a plain coif and kerchief, hair covered, simple leather shoes, no conspicuous jewellery.",
+          "B",
+          [63, 64]
+        ],
+        "m": [
+          "Fear",
+          "Linen shirt, coarse frieze coat, knee breeches and wool stockings, with a plain wool mantle; simple felt cap, short hair, close-trimmed beard, sturdy leather shoes.",
+          "B",
+          [65, 63]
+        ],
+        "h": [
+          "Teachín",
+          "Small, low, single-storey dwelling; rough fieldstone or clay walls, steep gabled thatch roof, one doorway and a few small openings; grey-brown walls and tawny straw.",
+          "B",
+          [61, 62]
+        ],
+        "s": [
+          "Teach caife",
+          "Two-storey red-brick shop-house, steep roof with dormer and street-facing gable; square-headed casement windows above a ground-floor door, plain timber shutters, a small oil lantern, no awning.",
+          "C",
+          [59, 60]
+        ],
+        "l": ["Packhorse", "Small sturdy local horse, brown coat, simple pack saddle and paired sacks.", "C", [66, 59]],
+        "b": ["", "Wooden coastal sailing vessel serving Waterford port.", "C", [66, 59]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#b0392f",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#cbbfd0",
+        "f": "bare",
+        "x": [["jacket", "#b0392f"], ["cloak", "#433f49"], ["shawl", "#433f49"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#ebe0c5",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "crop",
+        "x": [["frock", "#433f49"], ["vest", "#433f49"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#e3bd62",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "x": ["tab"],
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "",
+          "Working woman: linen shift and short red wool-flannel jacket over a red petticoat, with a dark wool cloak or shawl; kerchief over covered hair, coarse stockings and leather shoes when affordable, otherwise bare feet; little jewellery.",
+          "B",
+          [71, 72]
+        ],
+        "m": [
+          "",
+          "Working man: coarse linen shirt, wool waistcoat and dark frieze coat, sturdy wool or linen trousers, knitted wool stockings and heavy leather shoes; broad-brimmed felt hat, short hair, usually clean-shaven.",
+          "B",
+          [71, 73]
+        ],
+        "h": [
+          "Dublin terrace house",
+          "Modest two storeys over a basement, yellow-brick walls with granite dressings, pitched slate roof behind a parapet, sash windows and a fanlight over the paneled door.",
+          "B",
+          [69, 70]
+        ],
+        "s": [
+          "Coffee-house",
+          "A first-floor room above a street shop; three storeys over a basement, plain rendered walls, slate roof behind a parapet, sash windows, ground-floor door and shop windows, with a small oil lantern.",
+          "B",
+          [67, 68]
+        ],
+        "l": [
+          "Horse-drawn goods wagon",
+          "Sturdy wooden body and large spoked wheels, brown timber, carrying merchandise.",
+          "B",
+          [74, 75]
+        ],
+        "b": ["Coastal cargo vessel", "Wooden sailing ship, dark hull, carrying goods.", "B", [74, 75]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#ccd2b3", "n": "M", "h": "kerchief", "e": "#b7c6b0", "r": "bun", "x": [["apron", "#b7c6b0"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "cap",
+        "e": "#3b3a40",
+        "r": "crop",
+        "x": [["jacket", "#433f49"], ["vest", "#7c5a44"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "concrete",
+        "o": "sash",
+        "x": ["chi", "tab"],
+        "z": "s"
+      },
+      "s": {
+        "n": 4,
+        "p": "row",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "front",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "",
+          "Working woman: hard-wearing cotton day dress, plain below-knee skirt and apron; rayon headscarf knotted under chin over pinned-up curls; stockings and sturdy low shoes, little jewellery.",
+          "B",
+          [78, 79]
+        ],
+        "m": [
+          "",
+          "Working man: single-breasted dark flannel lounge suit, narrow-lapelled jacket and straight trousers, shirt with separate collar and tie, waistcoat, cap, short hair, clean-shaven, leather shoes.",
+          "B",
+          [80, 79]
+        ],
+        "h": [
+          "Parlour house",
+          "Narrow two-storey mid-terrace, wet-dash rendered concrete walls, simple A-frame concrete-tile roof and paired chimney.",
+          "A",
+          [77]
+        ],
+        "s": [
+          "Café",
+          "Four-storey attached front, two-storey-high Egyptian Revival mosaic pylon shopfront, shop entrance and display openings, single-pitch slate roof with set-back attic and gabled pediments.",
+          "B",
+          [47, 76]
+        ],
+        "l": [
+          "Goods train",
+          "Steam locomotive hauling freight wagons on steel wheels, turf- or coal-fired, dark iron.",
+          "B",
+          [81, 82]
+        ],
+        "b": ["G-boat", "Long, unpowered timber canal barge, horse-towed, laden with turf.", "B", [81, 82]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "f": "sneak",
+        "x": [["jacket", "#6f6558"], ["cardigan", "#bccbca"]]
+      },
+      "m": {"g": "tee", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["jacket", "#eae0c8"]]},
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "",
+          "Casual top and jeans under a knit cardigan or jumper and waterproof jacket; practical shoes or trainers.",
+          "B",
+          [83]
+        ],
+        "m": [
+          "",
+          "Plain T-shirt or polo, often layered with an overshirt or light jacket; straight jeans or chinos and clean trainers or casual shoes.",
+          "B",
+          [84]
+        ],
+        "l": ["HGV lorry", "Heavy goods vehicle carrying freight by road.", "B", [85, 86]],
+        "b": ["", "Roll-on/roll-off freight ferry.", "B", [85, 86]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "serve", "w": 0}, {"g": "point", "h": "pot", "w": 0}, {"g": "point", "h": "coin", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a5a38",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["money"],
+      "sky": "day",
+      "snd": ["steps", "street", "voices"],
+      "nm": "The Coffee House in Dublin, Dublin (probably Essex Street by the old Custom House)",
+      "wd": "THE . COFFEE . HOVSE . IN . DVBLIN",
+      "at": [53.345, -6.263],
+      "say": {
+        "p": [
+          "The Coffee House in Dublin, Dublin (probably Essex Street by the old Custom House)",
+          "A narrow two-storey timber-cage shop-house, pale infill, steep tiled triangular gable, small leaded casements and street door; adjoining frontages and a paved lane.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "One man, Lionell Newman, the token's issuer and coffee-house owner, stands at a counter holding his penny. Short natural hair under a felt hat.",
+          "B",
+          [35, 37]
+        ],
+        "t": [
+          "Lionell Newman's penny token",
+          "A small, round copper-alloy disc, coin-sized beside a hand; beaded border, name and date with a sun on one face, Turk's bust and divided “Mo rat” on the other; raised letters.",
+          "B",
+          [35, 38]
+        ],
+        "x": [0, "1664 token; Cock Coffee House, Cook Street, is also cited under Charles II.", [35, 39]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "w2": "half",
+        "r": "front",
+        "m": "slate",
+        "t": "#6d7480",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [{"g": "pour", "h": "pot", "w": 0}, {"g": "drink", "h": "cup", "w": 0, "r": "patron"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["frock", "#433f49"], ["vest", "#f6f0e1"]]
+      },
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["pot", "fire", "crate", "tray", "pipe"],
+      "sky": "dusk",
+      "wx": ["wet"],
+      "snd": ["fire", "cups", "voices"],
+      "nm": "Aikenhead's Coffee House, Coffee House Lane, Waterford",
+      "sg": "Aikenhead's Coffee House",
+      "at": [52.261, -7.108],
+      "say": {
+        "p": [
+          "Aikenhead's Coffee House, Coffee House Lane, Waterford",
+          "A narrow two-storey house, stone street-level wall and timber-framed upper floor, steep slate gable, small leaded windows and plain door; adjoining houses flank the paved lane.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "One named man, John Aikenhead, keeps the house and serves male patrons at the counter. He wears a dark wool long coat and waistcoat, white linen shirt, knee breeches, stockings, leather shoes, felt hat and natural hair.",
+          "B",
+          [40, 37]
+        ],
+        "t": [
+          "Coffee pot",
+          "Tall tin or copper pot, round-bellied, with long spout, handle and high domed lid; forearm-high beside a person. Small handleless glazed bowls, a low wooden tray, water glass and clay pipe lie on plank tables.",
+          "C",
+          [42, 43]
+        ],
+        "x": [
+          1,
+          "1690 is the local Aikenhead claim; another scholarly chronology places Waterford coffee houses later.",
+          [40, 39]
+        ]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "lift", "h": "box", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}, {"g": "point"}],
+      "th": ["crate"],
+      "l_b": {"k": "schooner"},
+      "l_l": {"k": "handcart"},
+      "sky": "grey",
+      "wx": ["wind"],
+      "snd": ["ship", "chairs", "sack", "gulls"],
+      "nm": "Royal Harbour of Kingstown, Kingstown",
+      "at": [53.296, -6.133],
+      "say": {
+        "p": [
+          "Royal Harbour of Kingstown, Kingstown",
+          "Two granite piers enclose the harbour; rubble-stone inner walls, sloping granite outer faces, a 40-foot quay with nine-foot parapet, and a 500-foot cargo wharf at the harbour breast. Grey stone, water and open sky; an open landing.",
+          "B",
+          [44, 45]
+        ],
+        "t": [
+          "The Hellas",
+          "Waterford-built schooner, low timber hull, two masts and canvas sails; tea chest: box-shaped wood, lead-lined inside, about 23 × 17 × 21 inches, hip-high beside a carrier; rope sling and handbarrow bring it ashore.",
+          "B",
+          [45, 46]
+        ],
+        "x": [1, "Kingstown, not Dublin Harbour; February 1835.", [45, 44]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 4, "p": "rect", "w": "plaster", "c": "#efe6d2", "r": "flat", "o": "sash", "x": ["sign"], "z": "m", "sh": 1},
+      "who": [{"g": "serve", "h": "tray", "w": 1, "r": "waitress"}, {"g": "serve", "h": "cup", "r": "guest"}],
+      "th": ["pot", "tray", "sugar", "newspaper"],
+      "sky": "day",
+      "snd": ["cups", "voices", "steps", "chairs"],
+      "nm": "Bewley’s Oriental Cafés, Dublin",
+      "sg": "Bewley’s Oriental Cafés",
+      "wd": "Bewley’s Oriental Cafes Ltd",
+      "at": [53.342, -6.26],
+      "say": {
+        "p": [
+          "Bewley’s Oriental Cafés, Dublin",
+          "Four-bay, four-storey front, slate roof with set-back flat-roofed attic, rendered upper walls and sash/casement windows; double-height Egyptian Revival mosaic shopfront with winged sun and brass lettering.",
+          "A",
+          [47, 48]
+        ],
+        "t": [
+          "Chinese teapot",
+          "Large reddish-brown matte ceramic, rounded body, lid, spout and handle; small glazed cups and saucers, sugar bowl and metal tray; folded newspaper on the mahogany table.",
+          "B",
+          [48]
+        ],
+        "x": [0, "78–79 Grafton Street; opened 27 November 1927.", [47, 48]]
+      }
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "cup"}, {"g": "lift", "r": "passenger"}, {"g": "drink", "h": "cup"}],
+      "pw": {"g": "dress", "c": "#ccd2b3", "n": "M", "h": "felt", "e": "#4a3b2f"},
+      "pm": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "felt",
+        "e": "#3b3a40",
+        "x": [["frock", "#6f6558"]]
+      },
+      "th": ["sugar"],
+      "sky": "night",
+      "wx": ["rain", "wind"],
+      "snd": ["wind", "rain", "steps", "cups"],
+      "at": [52.612, -9.11],
+      "say": {
+        "w": [
+          "",
+          "Joe Sheridan, one cook, serves the returning passengers; several travelers receive coffee and one asks its origin. A mixed civilian group in winter wool: men in overcoats, felt hats, suits and leather shoes.",
+          "C",
+          [49, 50]
+        ],
+        "t": [
+          "Foynes Irish-coffee glass",
+          "Clear, heatproof stemmed goblet, palm-high beside a hand; coffee and whiskey below a pale cream cap. Warm with boiling water, empty, add sugar and whiskey, stir in hot coffee, then float cream over a spoon.",
+          "C",
+          [51, 52]
+        ],
+        "x": [
+          1,
+          "Foynes museum tradition: 1943; Oxford Companion instead dates creation to late 1944 or early 1945, still at Foynes.",
+          [49, 53]
+        ]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "who": [
+        {"g": "crank", "w": 0, "r": "barista"},
+        {"g": "serve", "h": "cup", "w": 0, "r": "barista"},
+        {
+          "g": "drink",
+          "h": "cup",
+          "w": 0,
+          "r": "guest",
+          "s": {"g": "jumper", "c": "#b7c6b0", "l": "trouser", "d": "#50719a", "f": "sneak"}
+        }
+      ],
+      "pw": {"g": "jumper", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "f": "sneak"},
+      "pm": {"g": "tee", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#2f2b30"]]},
+      "sex": "m",
+      "th": ["scroll", "espresso", "grinder2", "tray"],
+      "sky": "grey",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "sg": "3FE",
+      "at": [53.348, -6.262],
+      "say": {
+        "w": [
+          "",
+          "Colin Harmon, the sole barista, pulls coffee and hands it across; customers order and take drinks (16 cups sold opening day). He wears cotton tee, dark trousers, apron and black shoes.",
+          "C",
+          [54, 7]
+        ],
+        "t": [
+          "3FE Aurelia espresso station",
+          "Competition-spec Aurelia, boxy steel countertop body, two group heads, black-handled portafilters, steam wand and controls; grinder beside it, small white ceramic cups and saucers, water glass on a simple tray.",
+          "C",
+          [55, 56]
+        ],
+        "x": [0, "2009: 3FE opened in the Twisted Pepper lobby, 54 Middle Abbey Street.", [54, 57]]
+      }
+    }
+  },
+  "f": [
+    [1801, 9999, "flag-of-the-united-kingdom", "Union Flag of the United Kingdom", 0],
+    [1922, 9999, "flag-of-ireland", "National Flag of Ireland", 0],
+    [2000, 9999, "flag-of-ireland", "National Flag of Ireland (the tricolour)", 0]
+  ]
+}

@@ -1,0 +1,712 @@
+{
+  "iso": "GN",
+  "story": {
+    "headline": ["Along Conakry’s T9, coffee steams before the work shift", [0]],
+    "story": [
+      "At Föfömèrè, by Conakry’s T9, a roadside kiosk draws workers to coffee warming over a fire; some sit on benches while the owner serves café ordinaire or café express. The cup marks the workday’s opening and pauses. In Lélouma, one seller said he starts around 6 a.m., sees customers stream in by 7, and keeps serving until 11 p.m. Guinea nonetheless remains largely a tea-drinking country: instant coffee is sold at roadside kiosks, while café customers tend to order it black and use coffee bars to talk. Its coffee history has distinct stages: the Camayenne trial garden in Conakry received trees in 1898, while robusta arrived in Forest Guinea from Côte d’Ivoire around 1930.",
+      [0, 1]
+    ],
+    "drink": [
+      "Café Ziama-Macenta is a robusta coffee from the Ziama-Macenta area; its cup is described as tangy, lightly bitter, and strongly aromatic with a persistent aroma. Producer materials say it is sold locally roasted or ground, with local tasting points.",
+      [2, 3]
+    ],
+    "cafe": [
+      "A documented roadside kiosk in Föfömèrè, near Conakry, has benches and pots of coffee heating over a fire; its mostly worker clientele can order café ordinaire for 1,500 Guinean francs or café express. The stall is a morning stop, and workers also return for breaks.",
+      [0]
+    ],
+    "beans": [
+      "Guinea grows mainly robusta in humid Forest Guinea, especially around Macenta, N’Zérékoré, Lola, Yomou, Guéckédou, and Kissidougou; a little arabica is grown in the Fouta Djallon. Ziama-Macenta robusta is noted for bright acidity, little bitterness, and a strong, persistent aroma.",
+      [4, 5]
+    ],
+    "moment": [
+      "At a workers’ kiosk, coffee is part of the morning start and the pause between tasks: the clientele gathers early, and some say they rely on the cup to feel ready for work. In Lélouma, a seller described a rush from about 7 a.m. and customers through the day until 11 p.m.",
+      [0, 1]
+    ],
+    "fact_1": [
+      "Conakry’s Camayenne trial garden was cleared in 1897; by 1905 it held more than 1,000 coffee trees, but only four remained in 1987.",
+      [5]
+    ],
+    "fact_2": [
+      "The OAPI’s protected-origin specification ties Ziama-Macenta coffee to nine named communes in Macenta prefecture, rather than to all coffee grown in Guinea.",
+      [2]
+    ],
+    "fact_3": [
+      "Between 2013 and 2017, Ziama-Macenta producers exported 128.36 tonnes of green coffee to the French roaster Maison P. Jobin.",
+      [6]
+    ]
+  },
+  "nation": {
+    "flower": ["Djalon thistle (Vernonia djalonensis)", [7]],
+    "flower_look": ["Purple flower heads cluster above closely set leaves on a conspicuous perennial herb, 30–80 cm tall.", [8]],
+    "creature": ["African forest elephant (Loxodonta cyclotis)", [9, 10]],
+    "creature_look": [
+      "About 8–10 feet at the shoulder; smaller and darker gray than savanna elephants, with rounded ears and slender, straight tusks pointing downward.",
+      [11]
+    ],
+    "tree": [
+      "African oil palm (Elaeis guineensis): tall, straight, ring-scarred trunk; broad crown of long, arching dark-green feathered fronds.",
+      [12, 13]
+    ],
+    "landmark": ["Grand Mosque of Conakry (Mosquée Fayçal), Camayenne, Conakry", [14]],
+    "landmark_look": [
+      "A symmetrical mosque with domed halls and four tall minarets, decorated in green and white; it rises in built-up Camayenne beside the botanical garden and Donka Hospital.",
+      [15, 14]
+    ],
+    "pattern": [
+      "Leppi: handwoven cotton strips joined into off-white or indigo cloth, with simple geometric, often striped motifs.",
+      [16]
+    ],
+    "emblem": [
+      "The flag’s vertical red, yellow and green bands stand for martyrs’ blood, mineral wealth, and vegetation and agricultural potential; it was adopted in 1958. The coat of arms, adopted in its present form in 1997, shows a silver dove with an olive branch above a silver shield with a red-yellow-green base band and the motto “Work, Justice, Solidarity.”",
+      [17]
+    ],
+    "care": [
+      "Treat Forêt Sacrée ritual motifs as culturally specific, not generic ornament: they evoke sacred forests and spiritual rites of Kpelle, Kissi, Toma and Guerzé communities.",
+      [18]
+    ],
+    "un": ["creature"]
+  },
+  "look": {
+    "landscape_look": [
+      "In southeastern Forest Guinea, the Ziama ridge rises under dense evergreen and semi-deciduous forest, with steep slopes, streamside gallery woods and patches of shaded coffee beneath taller trees; clouds and heavy rain are common.",
+      [19, 20]
+    ],
+    "cafe_look": [
+      "A small roadside kiosk beside the T9: several coffee vessels heat over a fire while customers sit on simple benches inside; the vendor works from the stall.",
+      [0]
+    ],
+    "drink_look": [
+      "A small clear glass of dark brown-black coffee, sweetened. Optional condensed milk would pale it; optional grated ginger adds fine flecks.",
+      [21]
+    ],
+    "tool_look": [
+      "A reusable dark cloth stretched across a pot’s mouth, forming a shallow basin; ground coffee rests in it while hot water drains by gravity into the vessel below.",
+      [22]
+    ],
+    "craft_look": [
+      "Forest-region cloth can have dark motifs on brown or yellow grounds; render them as simple abstract marks, without sacred or ritual imagery.",
+      [23]
+    ]
+  },
+  "pages": {
+    "p_1850_rio_nunez_coffee_cultivat_13fd": {
+      "moves": {
+        "how": [
+          "Planter lowers a seedling from hand to hole",
+          "helper draws damp earth inward with a hoe",
+          "carrier lifts basket from hip to shoulder"
+        ],
+        "light": "rainy-season morning after a shower, broken sun under trees",
+        "sound": "hoe taps, wet leaves, birds and river wash"
+      },
+      "exact": [
+        {
+          "never": "Native stenophylla, not imported canephora/Robusta",
+          "fix": "C.1850 cultivation is oral history; a 1851 account disputes coffee on Rio Nunez",
+          "at": [10.933, -14.3]
+        },
+        [5, 24]
+      ],
+      "i": 0
+    },
+    "p_1898_camayenne_planting_624d": {
+      "place": [
+        "Jardin d’essais de Camayenne, Conakry: an eight-hectare, rich-soil clearing on the Conakry–Niger road, with straight avenues and planted beds; the road borders one side, village plots and trees the other. A nearby Susu case is round, mud-plastered, thatch-roofed, with a deep circular veranda and dark doorway.",
+        "B",
+        [25, 26]
+      ],
+      "people": [
+        "One European gardener directs twenty Guinean gardeners and laborers: they dig, set Liberica seedlings and water beds; no picking yet. Men wear loose cotton tunics or boubous and trousers, head-wrap or cap, sandals or bare feet; the gardener wears a pale shirt, trousers, brimmed hat and boots.",
+        "B",
+        [26, 27]
+      ],
+      "things": [
+        "Camayenne Liberica: 600 young, upright Coffea liberica trees in the 1898 planting, set in beds; wood-handled hoes, cutlasses and woven baskets for later cherries. Trained oxen draw a wooden plough and cart along the avenues; the new plants are not yet at harvest.",
+        "B",
+        [25, 26]
+      ],
+      "moves": {
+        "how": [
+          "Gardener bends from tray to set a seedling",
+          "oxen pull the plough one furrow, then stop",
+          "worker swings a hoe toward the bed edge"
+        ],
+        "light": "rainy-season morning, cloud break after rain, diffuse light",
+        "sound": "plough scrape, ox snorts, hoes, voices and birds"
+      },
+      "exact": [
+        {
+          "never": "Canephora/Robusta was not yet at Camayenne; stenophylla followed in 1900",
+          "fix": "Teissonnier directed the 1898 Liberica planting; Chevalier founded the garden",
+          "at": [9.531, -13.686]
+        },
+        [25, 28]
+      ],
+      "i": 1
+    },
+    "p_1930_kolodou_nursery_b0cd": {
+      "moves": {
+        "how": [
+          "Monitor bends from upright to mark a seedling, slowly",
+          "worker raises a can, tips water over a bed, then straightens",
+          "leaves sway gently"
+        ],
+        "light": "wet-season morning, cloud-filtered light after rain",
+        "sound": "hoe scrape, water patter, leaf rustle, birds and insects. [C]"
+      },
+      "exact": [
+        {
+          "never": "Draw a nursery, not a coffee mill, roaster or retail package",
+          "fix": "1930; Kölödou, Kissidougou prefecture",
+          "at": [9.185, -10.1]
+        },
+        [5, 29]
+      ],
+      "i": 2
+    },
+    "p_2003_woko_founded_ef66": {
+      "moves": {
+        "how": [
+          "Producer lifts a sack from the earth to shoulder, steadily",
+          "another tips coffee into a wooden mortar and raises then drops the pestle",
+          "beans slide into a sack"
+        ],
+        "light": "November harvest, cool bright morning after rains, sun through cloud",
+        "sound": "sack rustle, pestle thud, birds, nearby market voices. [C]"
+      },
+      "exact": [
+        {
+          "never": "This was a producer cooperative, not a factory or roastery; do not add branded tins",
+          "fix": "18 October 2003; 21 Macenta-prefecture producers",
+          "at": [8.544, -9.471]
+        },
+        [30, 31]
+      ],
+      "i": 5
+    },
+    "p_2014_ziama_macenta_gi_768c": {
+      "people": [
+        "One OAPI director, Paulin Edou Edou, presents the certificate to Guinean officials. For business dress, men wear jackets, shirts and matching trousers without ties; women wear tailored skirt suits or dresses below the knee, plain low shoes, neat hair and uncovered heads.",
+        "B",
+        [32, 33]
+      ],
+      "things": [
+        "Ziama-Macenta GI certificate: a plain white portrait A4 sheet with dark print, held in one hand; no cup or medal. Green Robusta was packed for export in rough 60-kg jute sacks, ink-marked with GI/OAPI wording and a sewn label; roughly waist-high beside a person.",
+        "C",
+        [32, 3]
+      ],
+      "moves": {
+        "how": [
+          "The director lifts the certificate from chest toward recipients, then a recipient takes and lowers it",
+          "a jute sack tips upright to rest"
+        ],
+        "light": "wet-season cloudy morning, diffuse light",
+        "sound": "paper rustle, sack scrape, low voices, forest birds and insects"
+      },
+      "exact": [
+        {
+          "words": "Café Ziama-Macenta –Indication Géographique",
+          "never": "GI recognition, not a contest; no winner’s cup",
+          "fix": "OAPI: recognition 14 March 2014; UNCTAD: June 2014; June report describes certificate handover",
+          "at": [8.266, -9.345]
+        },
+        [3, 2]
+      ],
+      "i": 6
+    }
+  },
+  "arrival": [
+    "Guinea’s native coffee was Coffea stenophylla, so coffee did not first arrive as a foreign crop; the claim that Portuguese settlers planted forest seedlings on the Rio Nunez around 1850 rests on later oral recollections and conflicts with a 1851 account. The firm trial-garden record is 600 Liberica at Camayenne in 1898; Arabica (1899) and stenophylla (1900) are sometimes folded into that date.",
+    [34, 5]
+  ],
+  "ages": {
+    "1850": {
+      "street": [
+        "Boutique: one-storey coastal trading house, pale walls, pitched metal roof and deep shaded veranda; open doorway exposes the counter, wooden shutters flank it, and a small oil lamp hangs by the entrance.",
+        "C",
+        [35, 36]
+      ],
+      "house": [
+        "Case: large round earthen house, thick steep thatch roof, circular veranda on timber posts, low doorway and small dark openings; reddish-brown walls, yellow grass roof, family-sized.",
+        "A",
+        [35, 37]
+      ],
+      "woman": [
+        "Soso woman: cotton pagne wrapped to the calves; a patterned headcloth over fine rows of braids and a short nape braid; bare feet, modest metal ornaments, muted indigo, white and red cloth.",
+        "B",
+        [35]
+      ],
+      "man": [
+        "Soso man: cotton pagne drawn between the legs beneath a loose white boubou; small embroidered cloth cap, usually shaved head, short beard, leather sandals, dark indigo or white cloth.",
+        "B",
+        [35]
+      ],
+      "land": ["Porter: person carrying a cloth-wrapped bundle or basket on the head along footpaths", "A", [35, 38]],
+      "boat": [
+        "Pirogue: long dark-wood dugout canoe, paddled with long oars, sometimes with bamboo masts and square sails",
+        "A",
+        [35, 38]
+      ]
+    },
+    "1920": {
+      "street": [
+        "Tungo: circular, open-sided meeting shelter; a conical thatch roof on posts above a raised, tamped-earth platform with a low rim; no front wall, door or windows; straw and earth-brown.",
+        "A",
+        [39, 40]
+      ],
+      "house": [
+        "Case: small circular earthen wall on a reed frame, about 1.5 m high; conical thatch roof with deep eaves over a circular veranda; wooden door, few or no glazed openings; earth-brown and straw-gold.",
+        "A",
+        [40, 41]
+      ],
+      "woman": [
+        "Mouchoir, camisole and pagne: a blouse over a printed cloth wrapper tied at the waist; headscarf, tight braids, sandals, gold earrings, bracelets and several necklaces.",
+        "B",
+        [41, 42]
+      ],
+      "man": [
+        "Kissi man: a simple cotton band or short pagne, loose boubou, embroidered or wool cap, sandals; plain cloth for work, with no elaborate ornament.",
+        "B",
+        [43, 41]
+      ]
+    },
+    "1960": {
+      "house": [
+        "Maison en dur: a modest one-storey rectangular house, built of mud brick or a simple frame, with plain openings and a practical low roof; unadorned earth or cement walls.",
+        "B",
+        [44, 45]
+      ],
+      "woman": [
+        "Pagne: a long, brightly printed cotton wrapper or tailored skirt with a simple blouse; a matching head-tie covers the hair, with flat sandals and little jewellery for work.",
+        "B",
+        [46, 47]
+      ],
+      "man": [
+        "Gandoura: a loose, plain cotton tunic for ordinary days, worn over relaxed trousers; simple sandals, short natural hair, usually bareheaded and clean-shaven.",
+        "B",
+        [48, 49]
+      ],
+      "land": ["Camion de fret: a private road-freight lorry, a common example being a twelve-ton truck;", "B", [50, 51]],
+      "boat": ["Cargo ship serving Conakry’s seaport", "B", [50, 51]]
+    },
+    "2000": {
+      "woman": ["Pagne: a long colorful dress, or loose top with a long patterned skirt; a headwrap is common.", "B", [52]],
+      "man": ["Pantalon: long trousers with a T-shirt or light long-sleeved shirt; men commonly wear a hat.", "B", [52]],
+      "land": ["Camion: 25-tonne road lorry carrying farm produce toward Conakry", "B", [53, 54]],
+      "boat": ["Container ship at Conakry port", "B", [53, 54]]
+    }
+  },
+  "drinks": {
+    "recipe:gn-3f9b60f0": {"o": {"v": "demi", "L": [["#2a1209", 56, "Coffee"]]}},
+    "recipe:gn-b59e7669": {
+      "look": "Small glass of dark coffee, sweetened; baguette is served for dipping.",
+      "taste": "Pungent, spicy, peppery, and invigorating.",
+      "s": [55],
+      "o": {"v": "short", "L": [["#2a1209", 56, "Coffee"]], "w": [["baguette", "Baguette"]]}
+    },
+    "recipe:gn-cfa91854": {
+      "taste": "Strong-bodied, persistent, spicy, slightly bitter, and highly aromatic.",
+      "s": [19],
+      "o": {"v": "short", "L": [["#2a1209", 56, "Coffee"]]}
+    },
+    "recipe:gn-49f487a6": {"o": {"v": "glass", "L": [["#b58252", 56, "Coffee with milk"]]}},
+    "recipe:gn-66726f06": {
+      "look": "A cup of very dark coffee, often over-roasted.",
+      "taste": "Very strong, with beans often burned rather than merely roasted.",
+      "s": [56, 57],
+      "o": {"v": "cup", "L": [["#2a1209", 56, "Coffee"]]}
+    },
+    "recipe:gn-d3eddc1f": {
+      "look": "A cup of very dark coffee, often over-roasted.",
+      "taste": "Very strong, with beans often burned rather than merely roasted.",
+      "s": [56, 57],
+      "o": {"v": "cup", "L": [["#2a1209", 56, "Coffee"]]}
+    },
+    "recipe:gn-6860c787": {"o": {"v": "demi", "L": [["#b58252", 56, "Coffee with milk"]], "t": ["milk", "#fbf1de", 1]}},
+    "recipe:gn-cf70d401": {"o": {"v": "tall", "L": [["#2a1209", 56, "Coffee"]], "i": "cubes"}}
+  },
+  "tools": {
+    "Wooden mortar (mortier)": ["Carved mahogany mortar and pestle.", [58]],
+    "Cloth coffee filter": [
+      "A reusable dark cloth stretched across a pot’s mouth, forming a shallow basin; ground coffee rests in it while hot water drains by gravity into the vessel below.",
+      [22]
+    ]
+  },
+  "customs": {
+    "Mobile street service": [
+      "At Ratoma town hall’s entrance, a woman runs a mobile coffee cart as a street café through a 12-hour daily shift.",
+      [59]
+    ],
+    "Morning worker ritual": [
+      "Along the T9 at Föfömèrè, workers sit on benches in a small kiosk; several coffee vessels heat over a fire as the operator serves them at daybreak and during breaks.",
+      [0]
+    ],
+    "Sweet, milky default": ["At a roadside kiosk, a vendor serves instant coffee to a customer in a cup.", [21]],
+    "Tea-first rhythm": [
+      "Friends share strong, sweet green tea poured from a small pot into little glasses, often from a height; instant coffee is also bought at roadside kiosks.",
+      [60, 21]
+    ]
+  },
+  "fests": {
+    "Festival du Konkoe": [
+      "At the Bluezone de Kaloum hangar, calabashes of local rice, fonio and kola nuts stand at the entrance; about 20 food stalls offer konkoé dishes, with women vendors, music and tastings over three days.",
+      [61]
+    ],
+    "Les Saveurs de Guinée": [
+      "At AGUIPEX’s Conakry launch, tents shelter 15 food businesses exhibiting fonio, ginger, maize, coffee-cacao, fruit, sesame and honey; officials and hotel and airline buyers tour, taste and talk with exhibitors.",
+      [62]
+    ]
+  },
+  "land": {
+    "place": ["Ziama-Macenta, Guinea", [63, 5]],
+    "land_look": [
+      "Coffee grows on Ziama's forested slopes beneath a light canopy of tall shade trees. Smallholder plots may mix upper trees or oil palms with coffee, cacao, kola and fruit trees; dense forest covers the surrounding hills.",
+      [64, 6]
+    ],
+    "soil_look": ["Brown, organic-rich, clay-sandy-loamy earth", [65, 66]],
+    "harvest_look": [
+      "Ripe cherries are selectively hand-picked in three passes. They are sun-dried on raised racks for 21 days, turned two or three times daily.",
+      [65]
+    ],
+    "light_look": ["Persistent cloud and humidity linger as harvest starts near the end of the rains.", [3, 5]],
+    "climate": [
+      "The mean annual temperature is about 25°C, and yearly rainfall is 2,500–3,000 mm. Rains last about nine months, March–November, leaving a three-month dry season, December–February.",
+      [65, 5]
+    ],
+    "terroir": [
+      "At around 570 m, abundant rain, cloudy conditions and ferralitic or alluvial forest soils accompany slow cherry maturation and dense green beans. The GI characterization is a mild, highly aromatic Robusta, with a tangy edge, little bitterness and a fine, persistent aroma.",
+      [3, 67]
+    ]
+  },
+  "regions": {
+    "region:bilima-and-rio-pongo-areas-guinea": {
+      "t": [24.4, 27.1, 28.7, 28.9, 27.0, 24.5, 23.0, 22.4, 22.8, 23.4, 23.1, 22.9],
+      "mm": [2, 4, 4, 34, 149, 289, 490, 586, 371, 133, 26, 1],
+      "ground": 660
+    },
+    "region:forest-guinea-smallholder-agroforests-guinea": {
+      "look": [
+        "Across humid forest foothills, coffee, kola and cacao form village-edge agroforests under mixed tree canopy; oil palms and bananas punctuate them, while rice and food-crop clearings make a patchwork beyond.",
+        [68]
+      ],
+      "pl": ["forest", "cacao", "oilpalm", "banana", "rice"],
+      "sh": 2,
+      "t": [22.3, 24.1, 25.0, 24.9, 24.1, 23.1, 21.9, 21.5, 22.2, 23.1, 23.1, 22.1],
+      "mm": [4, 22, 57, 110, 160, 275, 361, 465, 361, 183, 53, 9],
+      "ground": 501
+    },
+    "region:fouta-djalon-guinea": {
+      "look": [
+        "The plateau breaks into narrow valleys and wooded ridges; arabica sits in streamside gallery woods and hedged tapades around homes, where fruit trees, vegetables and root crops share the garden against open savanna.",
+        [68, 5]
+      ],
+      "pl": ["mango"],
+      "t": [20.4, 22.6, 23.9, 23.8, 21.8, 19.2, 17.7, 17.2, 17.7, 18.4, 18.2, 18.6],
+      "mm": [2, 4, 4, 29, 143, 307, 559, 659, 407, 150, 28, 1],
+      "ground": 503
+    },
+    "region:gueckedou-and-kissidougou-guinea": {
+      "look": [
+        "The lower border belt is more cut over than Ziama’s dense forest: small forest strips ring villages, grass-and-reed fallows alternate with fields, and shaded coffee shares farms with kola, cocoa, rice, cassava and oil palms.",
+        [69, 70]
+      ],
+      "pl": ["forest", "cacao", "rice", "cassava", "oilpalm"],
+      "sh": 2,
+      "t": [23.3, 25.1, 25.9, 25.8, 25.1, 24.1, 22.9, 22.5, 23.2, 24.0, 24.1, 23.1],
+      "mm": [4, 22, 57, 110, 160, 275, 361, 465, 361, 183, 53, 9],
+      "ground": 501
+    },
+    "region:kissi-game-and-gouecke-robusta-areas-guinea": {
+      "look": [
+        "Coffee stands under shade on wooded farm slopes; at Gouécké, annual polycultures occupy hillsides while wetter valley bottoms carry intensive crops, amid forest agroforests of kola, cacao, oil palm and banana.",
+        [71, 70]
+      ],
+      "pl": ["forest", "cacao", "oilpalm", "banana"],
+      "sh": 2,
+      "t": [23.5, 25.1, 25.7, 25.4, 24.8, 23.9, 22.8, 22.4, 23.0, 23.9, 24.1, 23.3],
+      "mm": [6, 31, 84, 143, 179, 266, 301, 423, 325, 175, 52, 10],
+      "ground": 636
+    },
+    "region:macenta-fine-robusta-guinea": {
+      "look": [
+        "Under the humid Ziama forest, smallholder Robusta grows beneath light shade in mixed tree or oil-palm canopy; coffee parcels mix with cola, cacao and fruit trees around forested hills and streams.",
+        [3, 6]
+      ],
+      "pl": ["forest", "oilpalm", "cacao", "mango"],
+      "sh": 2,
+      "taste": {
+        "notes": ["Cherry", "Brown sugar", "Cocoa", "Dark chocolate", "Almond", "Nutty"],
+        "how": "Honey-process Koumalassi lot",
+        "score": "81 SCA",
+        "g": "C",
+        "pts": ["81"],
+        "s": [72]
+      },
+      "t": [22.1, 23.7, 24.3, 24.0, 23.4, 22.5, 21.4, 21.0, 21.6, 22.5, 22.7, 21.9],
+      "mm": [6, 31, 84, 143, 179, 266, 301, 423, 325, 175, 52, 10],
+      "ground": 636
+    },
+    "region:mount-nimba-guinea": {
+      "look": [
+        "The massif rises abruptly from surrounding plain into forested valleys, cliffs, rocky peaks and grassland; coffee grows on lower foothills in village mosaics of forest, wooded savanna, cola and oil palms.",
+        [73, 74]
+      ],
+      "pl": ["forest", "oilpalm"],
+      "t": [27.4, 27.4, 27.3, 27.4, 27.5, 26.9, 26.3, 25.9, 26.3, 26.9, 27.6, 27.7],
+      "mm": [0, 2, 1, 13, 90, 352, 826, 943, 441, 173, 52, 2],
+      "ground": 17
+    },
+    "region:nzerekore-and-lola-guinea": {
+      "look": [
+        "At Nimba’s rolling foothills, steep slopes descend to wet valley bottoms; village fields interrupt forest and savanna, with coffee shrubs mixed among cola, semi-wild oil palms, bananas and old cacao.",
+        [73]
+      ],
+      "pl": ["forest", "oilpalm", "banana", "cacao"],
+      "t": [23.4, 25.5, 25.9, 25.5, 24.8, 23.8, 22.8, 22.4, 23.0, 23.6, 23.7, 22.9],
+      "mm": [8, 41, 108, 162, 190, 264, 252, 350, 316, 180, 65, 17],
+      "ground": 526
+    },
+    "region:sengbedou-djafa-guinea": {
+      "taste": {"notes": ["Almond", "Sweet", "Nutty"], "how": "Macenta Beans washing-station processing", "g": "C", "s": [75]},
+      "t": [23.0, 24.7, 25.2, 25.0, 24.4, 23.5, 22.4, 22.0, 22.6, 23.5, 23.7, 22.8],
+      "mm": [6, 31, 84, 143, 179, 266, 301, 423, 325, 175, 52, 10],
+      "ground": 636
+    },
+    "region:seredou-research-plots-guinea": {
+      "look": [
+        "At Ziama’s foothills, low rounded hills are cut by narrow, water-fed valley bottoms; mixed coffee, cacao and banana plantings occupy lower ground, with streams and the forested massif rising behind.",
+        [76, 5]
+      ],
+      "pl": ["cacao", "banana", "forest"],
+      "t": [21.7, 23.4, 23.9, 23.7, 23.1, 22.2, 21.1, 20.7, 21.3, 22.2, 22.4, 21.5],
+      "mm": [6, 31, 84, 143, 179, 266, 301, 423, 325, 175, 52, 10],
+      "ground": 636
+    },
+    "region:ziama-gi-villages-guinea": {
+      "look": [
+        "Across the Ziama villages, smallholder coffee plots sit under mixed forest-tree or oil-palm canopies; cola and cacao join coffee in humid agroforests, with forest reserve and cultivated village belts interwoven across the wet landscape.",
+        [6, 68]
+      ],
+      "pl": ["forest", "oilpalm", "cacao"],
+      "sh": 2,
+      "t": [23.9, 25.5, 26.1, 25.8, 25.2, 24.3, 23.2, 22.8, 23.5, 24.4, 24.5, 23.7],
+      "mm": [6, 31, 84, 143, 179, 266, 301, 423, 325, 175, 52, 10],
+      "ground": 636
+    },
+    "region:ziama-macenta-guinea": {
+      "look": [
+        "Across Macenta’s wet, forested uplands, smallholder Robusta grows under an upper canopy of trees or oil palms, sometimes both; forest ridge, streams and mixed coffee-cola-cacao agroforests distinguish it from Fouta’s hedged gardens.",
+        [3, 6]
+      ],
+      "pl": ["forest", "oilpalm", "cacao"],
+      "sh": 2,
+      "t": [22.1, 23.7, 24.3, 24.0, 23.4, 22.5, 21.4, 21.0, 21.6, 22.5, 22.7, 21.9],
+      "mm": [6, 31, 84, 143, 179, 266, 301, 423, 325, 175, 52, 10],
+      "ground": 636
+    }
+  },
+  "farm": {"dry": "bed", "rid": "region:macenta-fine-robusta-guinea", "earth": "#6b4a32"},
+  "beans": {
+    "Coffea stenophylla": {
+      "notes": ["Blackcurrant", "Peach", "Mandarin", "Honey", "Black tea", "Jasmine"],
+      "acid": "Medium-high acidity",
+      "body": "Good body",
+      "sweet": "Natural sweetness",
+      "how": "Wild-collected Sierra Leone sample; processing unreported; later sensory-panel profile used a light roast on Côte d’Ivoire material",
+      "score": "80.25 (2020, Union Hand-Roasted Coffee panel, Sierra Leone sample)",
+      "general": 1,
+      "g": "A",
+      "lv": [0.4, 0, 1, null],
+      "pts": ["80.25", "2020, Union Hand-Roasted Coffee panel, Sierra Leone sample"],
+      "s": [77, 78]
+    },
+    "Liberica": {
+      "notes": ["Jackfruit", "Mango", "Passion fruit", "Caramel", "Chocolate", "Honey"],
+      "acid": "Moderate acidity",
+      "body": "Relatively full body",
+      "sweet": "Honeyed sweetness",
+      "how": "General: natural and wine-dried samples were tested; light-to-medium roast was reported as optimal, and the highest-scoring sample was natural/light",
+      "score": "77.69 (2024, nine trained panelists, Poncokusumo, Indonesia)",
+      "general": 1,
+      "g": "A",
+      "lv": [0, 1, 1, null],
+      "pts": ["77.69", "2024, nine trained panelists, Poncokusumo, Indonesia"],
+      "s": [79, 80]
+    },
+    "Ziama-Macenta robusta": {
+      "notes": ["Floral", "Spices", "Chocolate"],
+      "acid": "Mildly tangy acidity",
+      "body": "Velvety body",
+      "how": "Mostly dry/natural, sun-dried on raised beds",
+      "g": "A",
+      "lv": [-0.4, 1, null, null],
+      "s": [81, 67]
+    },
+    "Robusta clone 119": {
+      "notes": ["Floral", "Spices", "Chocolate"],
+      "acid": "Mildly tangy acidity",
+      "body": "Velvety body",
+      "how": "Mostly dry/natural, sun-dried on raised beds",
+      "general": 1,
+      "g": "A",
+      "lv": [-0.4, 1, null, null],
+      "s": [3, 81]
+    },
+    "Robusta clone 477": {
+      "notes": ["Floral", "Spices", "Chocolate"],
+      "acid": "Mildly tangy acidity",
+      "body": "Velvety body",
+      "how": "Mostly dry/natural, sun-dried on raised beds",
+      "general": 1,
+      "g": "A",
+      "lv": [-0.4, 1, null, null],
+      "s": [3, 81]
+    },
+    "Robusta clone 529": {
+      "notes": ["Floral", "Spices", "Chocolate"],
+      "acid": "Mildly tangy acidity",
+      "body": "Velvety body",
+      "how": "Mostly dry/natural, sun-dried on raised beds",
+      "general": 1,
+      "g": "A",
+      "lv": [-0.4, 1, null, null],
+      "s": [3, 81]
+    },
+    "Robusta clone 588": {
+      "notes": ["Floral", "Spices", "Chocolate"],
+      "acid": "Mildly tangy acidity",
+      "body": "Velvety body",
+      "how": "Mostly dry/natural, sun-dried on raised beds",
+      "general": 1,
+      "g": "A",
+      "lv": [-0.4, 1, null, null],
+      "s": [3, 81]
+    },
+    "Robusta clone 594": {
+      "notes": ["Floral", "Spices", "Chocolate"],
+      "acid": "Mildly tangy acidity",
+      "body": "Velvety body",
+      "how": "Mostly dry/natural, sun-dried on raised beds",
+      "general": 1,
+      "g": "A",
+      "lv": [-0.4, 1, null, null],
+      "s": [3, 81]
+    },
+    "C. canephora var. maclaudii": {"notes": ["Slightly bitter", "Excelsa-like", "Pleasant"], "g": "A", "s": [82]},
+    "Lula": {
+      "notes": ["Fruity", "Spices", "Floral"],
+      "sweet": "Sweet",
+      "score": "84.00 (2024, Bollen et al., Lula genotype G0262 from the Democratic Republic of the Congo)",
+      "general": 1,
+      "g": "A",
+      "lv": [null, null, 1, null],
+      "pts": ["84.00", "2024, Bollen et al., Lula genotype G0262 from the Democratic Republic of the Congo"],
+      "s": [83, 84]
+    },
+    "Catimor": {
+      "how": "Depulped, fermented and dried",
+      "score": "81.49–82.60 (2020, Santacruz et al., Catimor study in Peru)",
+      "general": 1,
+      "g": "A",
+      "pts": ["81.49 to 82.60", "2020, Santacruz et al., Catimor study in Peru"],
+      "s": [85]
+    }
+  },
+  "acts": {
+    "Mobile street service": ["street"],
+    "Morning worker ritual": ["day"],
+    "Overflowing café noir": ["full"],
+    "Sweet, milky default": ["milk"],
+    "Tea-first rhythm": ["tea"]
+  },
+  "fk": {"Festival du Konkoe": ["fair"], "Les Saveurs de Guinée": ["fair", {"v": 1}]},
+  "say": {"hi": "Bonjour", "thanks": "Merci", "order": "Un café, s’il vous plaît", "bill": "L’addition, s’il vous plaît"},
+  "src": [
+    "https://www.guinee7.com/2026/10/01/journee-internationale-cafe-fofomere-kagbelen-vendeur-cafe",
+    "https://guineenews.org/2019/05/30/consommation-du-cafe-noir-entre-avantages-et-risques",
+    "https://ig-oapi.org/indication-geographique-protegee-a-loapi",
+    "https://www.origin-gi.com/wp-content/uploads/2018/02/ADECAM_cafeZiama.pdf",
+    "https://international-partnerships.ec.europa.eu/document/download/cb023830-60ff-4dea-ad9a-549e497ef4a9_en?filename=aap-2026-c2026-8334-guinea_fr.zip",
+    "https://www.pxlroasters.com/en/pays-guinee.html",
+    "https://gi2021.sciencesconf.org/341941/IG_Biosphere_et_Collectivites_locales_cas_du_cafe_Ziama_Mory_HABA_GUINEE.pdf",
+    "https://www.herbierguinee.org/le-choix-dune-fleur-nationale.html",
+    "https://herbierguinee.org/vernonia-djalonensis.html",
+    "https://www.fauna-flora.org/countries/guinea",
+    "https://theanimalmap.com/en/countries/guinea",
+    "https://www.britannica.com/animal/African-forest-elephant",
+    "https://www.frontiersin.org/journals/conservation-science/articles/10.3389/fcosc.2025.1599399/full",
+    "https://apps.worldagroforestry.org/treedb2/speciesprofile.php/AFTPDFS?Spid=724",
+    "https://govisit.africa/destinations/guinea/conakry",
+    "http://beglobality.com/locations/grande-mosquee-faycal-conakry",
+    "https://onpa.gov.gn/2026/04/08/le-leppi-de-guinee-un-pagne-didentite-de-prestige-et-delegance-contemporaine",
+    "https://gouvernement.gov.gn/symboles",
+    "https://onpa.gov.gn/2024/10/05/la-teinture-foret-sacree-un-patrimoine-vivant-de-la-guinee",
+    "https://www.comunicaffe.it/originicaffe-gianfranco-ferrero-viaggio-guinea-conakry",
+    "http://www.herbierguinee.org/uploads/2/6/3/0/26303479/pac_ziama_final_2024.pdf",
+    "https://perfectdailygrind.com/2022/11/coffee-production-in-guinea",
+    "https://lifeandthyme.com/drink/the-slow-burn-of-cafe-touba-in-cape-town",
+    "https://www.petitfute.com/p120-guinee/decouvrir/d3329-que-rapporter-artisanat/",
+    "https://shs.cairn.info/revue-cahiers-d-etudes-africaines-2012-4-page-937?lang=fr",
+    "https://bibnum.univ-lyon1.fr/nuxeo/nxfile/default/bc7af44e-804c-44cc-9a07-469cb8d91dd9/file:content/bulyon1_2020_33055.pdf",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/14ee35a3-db69-4b14-bb8b-7f5c98053023/content",
+    "https://scispace.com/pdf/la-guinee-francaise-kj1p8j8k6n.pdf",
+    "https://collaboratif.cirad.fr/alfresco/s/d/workspace/SpacesStore/f5efb13a-b1f6-4c07-974e-4d96dfd6d469/217506.pdf",
+    "https://www.geolocatify.com/place/guinea.html",
+    "https://www.inter-reseaux.org/wp-content/uploads/Guinee_Cafe_qualite_Woko_doc.pdf",
+    "https://www.origin-gi.com/wp-content/uploads/2010/10/guinee-caf-ziama_camara.pdf",
+    "https://www.visionguinee.info/le-cafe-ziama-de-macenta-certifie-par-lorganisation-africaine-de-la-propriete-intellectuelle",
+    "https://centrogilbertobosques.senado.gob.mx/docs/GUINEA.pdf",
+    "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2020.00616/full",
+    "https://archive.org/stream/laguinefrana00arci/laguinefrana00arci_djvu.txt",
+    "https://edmondfortier.org.br/a-guinee",
+    "https://webguine.site/bibliotheque/general/goerg_ckry_modele_ville_coloniale.pdf",
+    "https://upload.wikimedia.org/wikipedia/commons/7/79/Notice_sur_la_Guin%C3%A9e_fran%C3%A7aise_(IA_noticesurlaguine00fame_0).pdf",
+    "http://www.webguine.site/bibliotheque/ethnographie/kisi/dpaulme/intro.html",
+    "https://www.webguinee.net/bibliotheque/ethnographie/kisi/dpaulme/intro.html",
+    "https://www.marines.mil/portals/1/Publications/Guinea%20Area%20Handbook.pdf",
+    "https://www.africa-ata.org/gu_fashions.htm",
+    "http://www.webguine.site/bibliotheque/general/mfomGnF50/lgf.html",
+    "https://www.nationsencyclopedia.com/Africa/Guinea-HOUSING.html",
+    "https://guineenews.org/2019/11/18/insolite-une-case-ronde-a-conakry",
+    "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1996&context=tsaconf",
+    "http://182.160.97.198:8080/xmlui/bitstream/handle/123456789/1155/P.pdf?isAllowed=y&sequence=3",
+    "https://www.vetementmusulman.com/guide-vetements-musulmans-pour-hommes-guinee.html",
+    "https://myflaxs.com/blog/guinean-traditional-clothing-for-men-and-women",
+    "https://documents1.worldbank.org/curated/en/131631468251136610/pdf/multi-page.pdf",
+    "https://documents1.worldbank.org/curated/en/416431468257931556/pdf/multi0page.pdf",
+    "https://www.vagabondjourney.com/clothing-in-guinea",
+    "https://eucord.org/wp-content/uploads/2021/11/Etude-de-marche-nationale-et-des-conditions-dacheminement-et-de-transport-de-la-pomme-de-terre-de-Guinee-Janvier-2021.pdf",
+    "https://portconakry.gov.gn/wp-content/uploads/2024/12/port-autonome-de-conakry.pdf",
+    "https://thingstodoinconakry.com/food-culture",
+    "https://www.petitfute.com/p120-guinee/gastronomie",
+    "https://guineenews.org/consommation-du-cafe-noir-entre-avantages-et-risques",
+    "https://lcdl.library.cofc.edu/lcdl/catalog/lcdl:52607",
+    "https://www.africaguinee.com/reportage-4",
+    "http://www.teawithoutborders.com/tea-in-guinea",
+    "https://sitanews.net/gastronomie-le-festival-de-konkoe-le-machoiron-met-la-guinee-a-table-a-la-bluezone-de-kaloum",
+    "https://guineenews.org/2025/04/25/premiere-edition-des-saveurs-de-guinee-une-vitrine-du-savoir-faire-culinaire-et-artisanal-local",
+    "https://kaffeefindr.ch/en/know/producing-countries/guinea.html",
+    "https://www.agenceecofin.com/terroirs-africains/0205-37760-le-cafe-ziama-fait-partie-du-patrimoine-de-la-guinee",
+    "https://www.origin-gi.com/wp-content/uploads/2010/10/guinee-cafe-ziama_haba.pdf",
+    "http://www.herbierguinee.org/uploads/2/6/3/0/26303479/rapport_de_terrain_cepf_ziama_finale_red.pdf",
+    "https://www.cbi.eu/sites/default/files/market_information/researches/EU%20Market%20Research%20-%20Coffee%20Guinea%20for%20Publication%20def%201_0.pdf",
+    "https://agritrop.cirad.fr/551015/1/document_551015.pdf",
+    "https://gn.chm-cbd.net/sites/gn/files/2021-08/Politique-forestiere-guinee.pdf",
+    "https://agritrop.cirad.fr/485415/1/document_485415.pdf",
+    "http://laboress-afrique.org/IMG/pdf/memoire_master_vf_ok.pdf",
+    "https://bristol-twenty.co.uk/product/guinea-koumalassi",
+    "http://whc.unesco.org/document/219278",
+    "https://www.keybiodiversityareas.org/en/site/factsheet/6376",
+    "https://www.coffeecircle.com/en/e/guinea",
+    "https://fr.doczz.net/doc/2373946/caract%C3%A9risation-d%C3%A9taill%C3%A9e-du-bassin-versant-de",
+    "https://www.kew.org/about-us/press-media/forgotten-coffee-species-futureproofing-industry-against-climate-change",
+    "https://www.nature.com/articles/s41477-021-00891-4?proof=t%2Btarget%3D",
+    "https://www.mdpi.com/1420-3049/31/9/1518",
+    "https://www.sicc.coffee/species/liberica",
+    "https://agrinnovators.org/wp-content/uploads/2025/12/ADECAM-Business-Profile-IS-PAFO-COLEAD-1.pdf",
+    "https://www.mnhn.fr/fr/cafeier-sauvage-de-guinee",
+    "https://books.openedition.org/irdeditions/41757?lang=fr",
+    "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1382976/full",
+    "https://revistas.unj.edu.pe/index.php/pakamuros/article/download/108/107"
+  ]
+}

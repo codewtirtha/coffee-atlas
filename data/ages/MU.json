@@ -1,0 +1,334 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "say": {
+        "h": [
+          "Case",
+          "Small, single-storey timber dwelling with palm-leaf thatch, a simple door and unglazed openings; brown wood walls and pale green-brown roof, a compact hut.",
+          "B",
+          [24]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#f1e8d2",
+        "n": "L",
+        "s": "s",
+        "h": "veil",
+        "e": "#ccd2b3",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "Light cotton penoir blouse over a long, plain off-white skirt; horni veil over tied-back hair; flat savat sandals, small earrings, no other visible jewellery.",
+          "B",
+          [43, 44]
+        ],
+        "h": [
+          "Lakaz",
+          "Small one-storey rural home; stone or block walls, pitched corrugated-iron roof, timber door and windows, plain unpainted gray walls.",
+          "B",
+          [41, 42]
+        ],
+        "l": [
+          "Camion",
+          "Cane lorry with open metal bed, self-loading frame, four large road wheels and faded blue cab.",
+          "C",
+          [45, 46]
+        ],
+        "b": ["Cargo ship", "Steel freighter in Port Louis harbour.", "C", [45, 46]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "concrete",
+        "o": "wide",
+        "z": "m"
+      },
+      "l": {"k": "van", "c": "#567f4d", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Blouz ek jip",
+          "Light cotton short-sleeved blouse with a knee-length skirt; hair tied back and uncovered, rubber savat sandals, small earrings, no hat.",
+          "B",
+          [49, 44]
+        ],
+        "m": [
+          "T-shirt ek pantalon",
+          "Short-sleeved cotton shirt, dark trousers, uncovered head, short hair, clean-shaven face, rubber savat sandals, no visible jewellery.",
+          "B",
+          [49, 44]
+        ],
+        "h": [
+          "Lakaz",
+          "Modest detached family house, concrete walls and slab roof, rectangular glass windows with metal frames, pale painted exterior.",
+          "B",
+          [47, 48]
+        ],
+        "l": ["Camion", "Medium rigid box lorry, six black rubber tyres, white cab and blue-grey cargo body.", "B", [50, 51]],
+        "b": ["Container ship", "Steel hull with stacked coloured containers.", "B", [50, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {
+          "g": "point",
+          "w": 0,
+          "r": "sailor",
+          "s": {"g": "shirt", "c": "#cbbfd0", "l": "breeches", "d": "#7c5a44", "h": "round", "e": "#bccbca", "r": "crop"}
+        },
+        {"g": "walk", "w": 0},
+        {"g": "plant", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "round",
+        "e": "#bccbca",
+        "r": "crop",
+        "x": [["frock", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "barrel"],
+      "l_b": {"k": "galleon"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["water", "surf", "ship", "chairs"],
+      "nm": "Rade des Moluques, Port Nord-Ouest (future Port Louis)",
+      "at": [-20.15, 57.496],
+      "say": {
+        "p": [
+          "Rade des Moluques, Port Nord-Ouest (future Port Louis)",
+          "A broad natural bay; in 1715 forest reached the shore. Palm, vacoas and ebony on the slopes, open water and bare landing ground.",
+          "B",
+          [24, 25]
+        ],
+        "w": [
+          "",
+          "Guillaume Dufresne d’Arsel and his landing party come ashore to claim the island. The captain wears a dark wool justaucorps, linen shirt, knee breeches, stockings, buckled shoes and felt hat.",
+          "C",
+          [26, 24]
+        ],
+        "t": [
+          "Le Chasseur",
+          "Long wooden ocean-going sailing ship, three square-rigged masts, bowsprit, high stern and dark hull, tall beside a person. Yemen seedlings travelled separately to Bourbon in soil-filled half-barrels aboard the Auguste.",
+          "C",
+          [26, 27]
+        ],
+        "x": [1, "1715 is French possession, not Mauritius’s coffee introduction.", [26, 28]]
+      }
+    },
+    "1": {
+      "q": 1,
+      "who": [{"g": "point"}, {"g": "serve", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["birds", "hoe", "leaves"],
+      "at": [-20.219, 57.511],
+      "say": {
+        "x": [
+          1,
+          "1723 Moka concessions reported; scholarly account dates first formal island grant to 5 June 1726.",
+          [2, 29]
+        ]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "q": 1,
+      "who": [
+        {"g": "walk", "h": "sack", "r": "porter"},
+        {"g": "write", "h": "pen", "r": "clerk"},
+        {"g": "point", "h": "pot", "r": "merchant"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["vest", "#8a7560"]]
+      },
+      "no": ["crane"],
+      "th": ["sack", "ledger"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["gulls", "water", "ship", "chairs"],
+      "nm": "Compagnie des Indes Store, Port Louis",
+      "at": [-20.164, 57.504],
+      "say": {
+        "p": [
+          "Compagnie des Indes Store, Port Louis",
+          "A 90-metre frontage, two storeys over a cellar, cut-stone walls, tiled roof, timber loading doors and small shutters; timber quay in front, boat basin and workshops beside it, rough rocky ground.",
+          "B",
+          [30, 24]
+        ],
+        "w": [
+          "",
+          "158 port workers overall; enslaved Malagasy porters lift cargo, Tamil artisans stow it, Bengali lascars tend boats; a clerk writes and a merchant checks the load.",
+          "B",
+          [24, 31]
+        ],
+        "x": [1, "1740s, Isle de France (Mauritius), not Bourbon.", [2, 32]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "read", "h": "scroll", "r": "manager"},
+        {"g": "write", "h": "pen", "r": "clerk"},
+        {"g": "point", "h": "box"}
+      ],
+      "th": ["map", "packets", "crate", "sugar"],
+      "sky": "day",
+      "snd": ["paper", "pen", "birds", "wind"],
+      "nm": "Chamarel Estate, Chamarel",
+      "at": [-20.425, 57.391],
+      "say": {
+        "p": [
+          "Chamarel Estate, Chamarel",
+          "One-storey rectangular brick-and-cement office, corrugated-metal roof, timber double door and shuttered windows; packed-earth yard, grassy fields, low slopes toward the mountain, tree clumps at either side.",
+          "B",
+          [33, 34]
+        ],
+        "x": [0, "1961 land acquisition; planting followed in 1967.", [35, 36]]
+      }
+    },
+    "4": {
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "wind", "leaves"],
+      "at": [-20.44, 57.389],
+      "say": {"x": [0, "March 1967, Les Rouleaux, Chamarel.", [37, 38]]}
+    },
+    "5": {
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "wind", "leaves"],
+      "at": [-20.44, 57.389],
+      "say": {"x": [0, "March 1967, Les Rouleaux, Chamarel.", [37, 38]]}
+    },
+    "6": {
+      "who": [
+        {"g": "pick", "h": "branch", "r": "picker"},
+        {"g": "lift", "h": "basket", "r": "carrier"},
+        {"g": "point", "h": "pot", "r": "picker"}
+      ],
+      "th": ["branch", "basket", "crate"],
+      "sky": "day",
+      "snd": ["leaves", "birds", "steps", "beans"]
+    },
+    "7": {
+      "who": [{"g": "serve", "h": "plant", "r": "worker"}, {"g": "plant", "h": "plant"}, {"g": "plant"}],
+      "no": ["pulper"],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "water", "birds", "hoe"],
+      "at": [-20.42, 57.39],
+      "say": {"x": [0, "Plantation area doubled, with new trees planted in 2012.", [35, 39]]}
+    }
+  },
+  "f": [
+    [1961, 1968, "flag-of-mauritius-19231968", "Flag of British Mauritius", 0],
+    [1968, 1970, "flag-of-mauritius", "Flag of Mauritius", 0],
+    [2000, 2026, "flag-of-mauritius", "National Flag of Mauritius (Four Bands)", 0]
+  ]
+}

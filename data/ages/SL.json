@@ -1,0 +1,689 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "dress", "c": "#4b6fa0", "n": "L", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "p": "check",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "q": "check",
+        "r": "crop",
+        "f": "bare",
+        "x": [["jacket", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "porter", "l": "head"},
+      "say": {
+        "w": ["Baft gown", "Coarse, thin blue cotton, or blue-and-white print patterned with stars and stripes.", "A", [51]],
+        "m": ["Working clothes", "White jacket over a checked shirt, with duck trousers.", "A", [51]],
+        "h": [
+          "Bod ose",
+          "Timber house, roughly 30 by 15 feet, raised 2–3 feet above ground, with boarded floor, overlapping wooden shingles and partitioned rooms.",
+          "B",
+          [27, 50]
+        ],
+        "l": ["Head porter", "A person carrying goods on the head in a palm-leaf basket.", "B", [39, 52]]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#f6f0e1", "p": "print", "n": "L", "h": "headwrap", "e": "#e3cf9f", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#bccbca", "l": "shorts", "d": "#8a6a4a", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#aab0ae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "say": {
+        "w": [
+          "",
+          "Krio woman: blue baft or blue-and-white printed cotton gown; hair arranged in European fashion beneath a tied kerchief; embroidered carpet slippers.",
+          "B",
+          [51, 55]
+        ],
+        "m": [
+          "",
+          "Krio man: European daytime shirt and short trousers, in a loose working cut; bare feet on the grassy streets.",
+          "B",
+          [56, 37]
+        ],
+        "h": [
+          "Country hut",
+          "Low, one-storey round or square mud-and-wattle dwelling; grass-thatched pyramidal roof with deep eaves, two opposite doors, undivided interior, earth-brown walls.",
+          "B",
+          [39]
+        ],
+        "s": [
+          "Shop",
+          "A large galvanized-iron trading barn, with a room-like open front and counter within; plain metal walls, broad single-storey frontage, no separate display windows.",
+          "B",
+          [53, 54]
+        ],
+        "l": [
+          "Head-load bearer",
+          "Human porter, heavy goods balanced on the head; broad, limpet-shaped palm-leaf hat; horses and wheeled traffic uncommon.",
+          "A",
+          [57, 37]
+        ]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#4b6fa0",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#b7c6b0",
+        "r": "braids",
+        "f": "bare"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "shorts",
+        "d": "#5f6672",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#7d9b72",
+        "u": "stone",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "sloop"},
+      "say": {
+        "w": [
+          "Lappa",
+          "A printed or blue cotton wrapper tied at the waist, bare upper body; hair in close braids beneath a simple head-tie, bare feet and little or no jewellery.",
+          "B",
+          [61]
+        ],
+        "m": [
+          "Gown",
+          "A blue gara-dyed cotton gown or short jacket over country-cloth shorts; bareheaded, close-cropped hair, clean-shaven, and simple sandals.",
+          "B",
+          [61, 20]
+        ],
+        "h": [
+          "Kiki",
+          "A one-storey round Mende house of wattle and mud, palm-thatch roof, small veranda and two or three rooms; ochre-brown walls, with a narrow doorway and few openings.",
+          "B",
+          [56, 60]
+        ],
+        "s": [
+          "Shop",
+          "A two-storey Krio bod os, timber boards over a stone base, shingled roof, shuttered upper windows and a ground-floor shop door and open window; faded green or yellow paint, with a covered porch.",
+          "B",
+          [58, 59]
+        ],
+        "l": [
+          "Sierra Leone Railway goods train",
+          "A narrow 2 ft 6 in gauge locomotive with freight wagons on iron wheels.",
+          "B",
+          [58, 60]
+        ],
+        "b": ["Bullom boat", "A small native sailing craft carrying foodstuffs across Freetown harbour.", "B", [58, 60]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#d9912f",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#d9912f",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#d9912f",
+        "k": 1,
+        "r": "bun",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "shorts",
+        "d": "#8a7560",
+        "s": "s",
+        "h": "cap",
+        "e": "#4b6fa0",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "u": "stone",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Lappa",
+          "Bright wax-print or gara cotton wrapped at the waist with a matching blouse; folded headtie over gathered hair, flat sandals and small earrings.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "Ronko",
+          "Loose cotton shirt, usually plain, with short trousers and a small cloth cap; blue, brown or black country-cloth tones, close-cropped hair, clean-shaven face and simple sandals.",
+          "B",
+          [66, 67]
+        ],
+        "h": [
+          "Bod ose",
+          "Compact timber-board house on a stone base, one or two storeys, steep corrugated-zinc roof, shuttered windows and covered porch; faded green, red or yellow paint.",
+          "B",
+          [50, 59]
+        ],
+        "s": [
+          "Shop",
+          "One-storey timber-and-plywood frontage beneath a corrugated-zinc roof; broad open serving window, hinged shutters and shallow awning; small kerosene lamp; faded green, red or yellow paint.",
+          "B",
+          [62, 63]
+        ],
+        "l": [
+          "Private freight lorry",
+          "Small road truck with a cargo bed, dark rubber tires and dusty paint.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["Outboard-powered launch", "Low working boat carrying goods on estuaries and rivers.", "B", [68, 69]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#2f7d74",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#2f7d74",
+        "k": 1,
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#d9c49a", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {"n": 1, "p": "rect", "w": "mud", "c": "#c08f55", "r": "gable", "m": "tin", "t": "#6b5138", "o": "tiny", "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "x": ["sign"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "moto", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Lappa",
+          "Bright wax-print cotton wrapper to the ankles, loose short-sleeved buba, matching headtie over braided hair, flat rubber sandals, small earrings.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "Fote",
+          "Loose white or beige cotton work shirt, dark long trousers, bare head with close-cropped hair, clean-shaven face, rubber sandals.",
+          "B",
+          [75]
+        ],
+        "h": [
+          "House",
+          "Single-storey rural mud-brick rectangle, earth-ochre walls, small unglazed openings, dark corrugated-zinc pitched roof.",
+          "B",
+          [71, 72]
+        ],
+        "s": [
+          "Kiosk",
+          "One low, one-storey roadside coffee stall, open to the street beneath a corrugated roof; rough board counter, hand-painted sign, open doorway, no glass front.",
+          "B",
+          [1, 70]
+        ],
+        "l": [
+          "Okada",
+          "Small two-wheeled motorcycle taxi with rear carrier, loaded with a tied sack or produce basket.",
+          "B",
+          [76, 77]
+        ],
+        "b": ["Cargo ship", "Freighter at Freetown’s port.", "B", [76, 77]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "box"}, {"g": "walk", "h": "pen"}],
+      "th": ["packets", "ink", "seeds", "bottle", "lamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "leaves", "birds"],
+      "nm": "Afzelius’s Experimental Garden, Freetown",
+      "wd": "new species of Coffee",
+      "at": [8.487, -13.236],
+      "say": {
+        "p": [
+          "Afzelius’s Experimental Garden, Freetown",
+          "Fenced allotment; beside it, a one-storey timber-board house, about 30 by 15 feet, raised two to three feet above bare earth, with weathered brown walls, one door, shuttered windows and a shingle roof; small gardens and separate houses flank it.",
+          "B",
+          [26, 27]
+        ],
+        "t": [
+          "Afzelius’s 19 November report",
+          "Folded, loose cream-paper sheets, handwritten English in dark ink; beside them a numbered coffee-seed packet. A quill, small ink bottle, candle and plain wooden desk.",
+          "C",
+          [26]
+        ],
+        "x": [0, "1794 note; explicit wild-find journal entry is 5 February 1796.", [26, 28]]
+      }
+    },
+    "1": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "branch"}, {"g": "point", "h": "pot"}],
+      "th": ["presswork", "branch", "specimen", "ink"],
+      "sky": "grey",
+      "snd": ["paper", "pen", "press"],
+      "nm": "Gilbert & Rivington’s printing works, St John’s Square, London",
+      "wd": "Coffea stenophylla",
+      "o": "GB",
+      "at": [51.523, -0.103],
+      "say": {
+        "p": [
+          "Gilbert & Rivington’s printing works, St John’s Square, London",
+          "Narrow brick frontage on the west side, two storeys, street door below sash windows and a pitched roof; workrooms lie behind, adjoining houses stand to either side, paved ground before it.",
+          "C",
+          [29, 30]
+        ],
+        "t": [
+          "",
+          "A General System of Gardening and Botany, vol. 3: large quarto, bound paper volume with black letterpress, Latin species heading and engraved botanical plates.",
+          "B",
+          [29, 31]
+        ],
+        "x": [0, "Published by George Don, 1834; type from South Sierra Leone, Afzelius.", [32, 33]]
+      }
+    },
+    "2": {
+      "in": "office",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "scroll", "r": "curator"}, {"g": "point", "h": "pot"}],
+      "no": ["packets"],
+      "th": ["seeds", "branch", "certificate"],
+      "sky": "day",
+      "snd": ["steps", "paper", "birds"],
+      "nm": "First Museum of Economic Botany, Kew (Richmond)",
+      "o": "GB",
+      "at": [51.485, -0.291],
+      "say": {
+        "p": [
+          "First Museum of Economic Botany, Kew (Richmond)",
+          "The former Georgian fruit store, a modest low, broad block with plain brick walls, pitched roof, small multi-pane windows and simple door; garden path and beds flank it, grass underfoot.",
+          "C",
+          [34, 35]
+        ],
+        "t": [
+          "Highland coffee (Coffea stenophylla)",
+          "Narrow, pointed glossy leaves and black ripe berries on a twig, with a hand lens and paper label; seeds fingertip-sized.",
+          "B",
+          [29, 36]
+        ],
+        "x": [1, "Sierra Leone Highland coffee, Coffea stenophylla, cultivated sample. 1 opened in 1857.", [29, 35]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "r": "porter"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "r": "crop",
+        "x": [["jacket", "#8a6a4a"], ["vest", "#433f49"]]
+      },
+      "th": ["crane", "sack", "trophy"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze", "wet"],
+      "snd": ["ship", "chairs", "voices", "steps"],
+      "nm": "Government Wharf, Freetown",
+      "at": [8.487, -13.236],
+      "say": {
+        "p": [
+          "Government Wharf, Freetown",
+          "A broad open quay beside a low cargo shed of painted timber and corrugated iron, wide loading doors and small high windows; cranes, lighters and harbour seaward, customs buildings and Water Street behind, rough ground below.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Kru stevedores shoulder sacks; a clerk tallies and a trader watches. Stevedores: plain waistcloth, often bare torso, bareheaded and barefoot; some wear old sailor jackets and hats.",
+          "B",
+          [37, 39]
+        ],
+        "x": [0, "Freetown, Sierra Leone; native Highland coffee, Coffea stenophylla.", [40, 29]]
+      }
+    },
+    "4": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "d": "#7d9b72",
+        "z": "l"
+      },
+      "who": [
+        {
+          "g": "serve",
+          "h": "box",
+          "w": 0,
+          "r": "carrier",
+          "s": {
+            "g": "shirt",
+            "c": "#e3cf9f",
+            "l": "trouser",
+            "d": "#433f49",
+            "h": "cap",
+            "e": "#3b3a40",
+            "f": "boot",
+            "x": [["jacket", "#433f49"], ["vest", "#7d5636"]]
+          }
+        },
+        {
+          "g": "pour",
+          "h": "tray",
+          "w": 0,
+          "r": "gardener",
+          "s": {
+            "g": "shirt",
+            "c": "#e3cf9f",
+            "l": "trouser",
+            "d": "#433f49",
+            "h": "cap",
+            "e": "#3b3a40",
+            "f": "boot",
+            "x": [["jacket", "#433f49"], ["vest", "#7d5636"]]
+          }
+        }
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "cap",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["jacket", "#433f49"], ["vest", "#7d5636"]]
+      },
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["packets", "seeds", "tray"],
+      "sky": "day",
+      "snd": ["steps", "paper", "machine", "gulls"],
+      "nm": "Royal Botanic Gardens, Kew, Richmond",
+      "wd": "Highland Coffee of Sierra Leone",
+      "o": "GB",
+      "at": [51.479, -0.296],
+      "say": {
+        "p": [
+          "Royal Botanic Gardens, Kew, Richmond",
+          "Palm House, 108 m long, 30 m wide, 20 m high, one storey; bowed iron ribs carry a curved glass roof and glazed front. Green-painted frame, central doors; level gravel path before it, lawns and trees to either side.",
+          "B",
+          [29, 36]
+        ],
+        "w": ["", "Crowther gathered the seed in Sierra Leone; Quayle Jones arranged its dispatch to Kew.", "C", [36, 41]],
+        "t": [
+          "",
+          "S.S. Sherbro: 1882-built compound-steam screwship, long iron hull, one funnel and masts, black hull, buff funnel, about 300 feet long beside a person. Nine pounds of seed traveled as a small tied mail parcel, not seedlings.",
+          "B",
+          [36, 42]
+        ]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "r": "farmer"},
+        {"g": "pick", "h": "branch", "r": "picker"},
+        {"g": "pour", "h": "branch", "r": "carrier"}
+      ],
+      "pm": {"g": "tunic", "c": "#9a7450", "l": "shorts", "d": "#5f6672", "r": "crop", "f": "bare"},
+      "no": ["sack"],
+      "th": ["seedling", "basket", "branch", "drying"],
+      "sky": "day",
+      "snd": ["hoe", "sack", "leaves", "beans"],
+      "nm": "Smallholder coffee plot, Kenema",
+      "at": [7.877, -11.185],
+      "say": {
+        "p": [
+          "Smallholder coffee plot, Kenema",
+          "Gently sloping upland in the southeastern high-forest belt, robusta rows beneath natural shade; a small one-storey farm shelter with earth walls, a grass-thatched double-slope roof and open ends, no glazed windows; gravelly ground and a bare drying floor.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "A small Mende household group: a man sets plants; women and men hand-pick cherries into baskets. The man wears a short, earth-stained country-cloth smock and shorts, bareheaded, close-cropped, barefoot.",
+          "B",
+          [45, 46]
+        ]
+      }
+    },
+    "7": {
+      "out": "forest",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "rake", "h": "blade"}, {"g": "plant"}, {"g": "point", "h": "plant"}],
+      "th": ["hoe", "branch"],
+      "sky": "day",
+      "snd": ["leaves", "birds", "insects", "steps"],
+      "nm": "Kambui Hills Forest Reserve, Kenema",
+      "at": [7.92, -11.21],
+      "say": {
+        "p": [
+          "Kambui Hills Forest Reserve, Kenema",
+          "Humid evergreen lowland forest, canopy threaded with lianas and ferns; the coffee grows on a drier exposed ridge or slope, steep ground around 400 m. This is a forest field site.",
+          "B",
+          [29, 23]
+        ],
+        "t": [
+          "Coffea stenophylla",
+          "Woody shrub/tree, straight upright stem and side branches, narrow long-pointed green leaves; mature trees reach 7 m, taller than a person. Ripe fruit is black, but no fruit was seen in the 2018 population.",
+          "B",
+          [47, 29]
+        ],
+        "x": [0, "2018: Kambui population, plus Kasewe single plant.", [48, 47]]
+      }
+    }
+  },
+  "f": [
+    [1794, 1801, "flag-of-great-britain-17071800", "Kingdom of Great Britain", 0],
+    [1801, 1834, "flag-of-the-united-kingdom-1-2", "United Kingdom", 0],
+    [1856, 1894, "flag-of-the-united-kingdom-1-2", "United Kingdom Union Flag", 0],
+    [1889, 1894, "flag-of-sierra-leone-18891916", "Sierra Leone colonial Blue Ensign", 3],
+    [1916, 1961, "flag-of-sierra-leone-19161961", "Sierra Leone Colony and Protectorate ensign", 3],
+    [1961, 9999, "flag-of-sierra-leone", "National flag of Sierra Leone", 0],
+    [2000, 9999, "flag-of-sierra-leone", "National flag of Sierra Leone", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

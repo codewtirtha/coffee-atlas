@@ -1,0 +1,712 @@
+{
+  "ages": {
+    "1920": {
+      "m": {
+        "g": "tunic",
+        "c": "#dbb79c",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "skull",
+        "e": "#433f49",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "say": {
+        "m": [
+          "Daura",
+          "Wide cotton shirt with tails out, tied across the chest, white cotton suruwal narrowing at the ankles; skewed peaked cloth topi, short dark hair, clean-shaven face, worn leather sandals.",
+          "B",
+          [74, 75]
+        ],
+        "h": [
+          "Ghar",
+          "Compact two-storey hill house, thick stone-and-mud walls with pale ochre-and-white finish, small timber windows, slate pitched roof and dark wood door.",
+          "C",
+          [72, 73]
+        ],
+        "s": [
+          "Pasal",
+          "Two storeys; red brick walls, sloping clay-tile roof, timber shop opening and upper wooden windows, plain door and dark shutters, no awning, small oil lamp at the entrance.",
+          "B",
+          [70, 71]
+        ],
+        "l": [
+          "Doko porter",
+          "Brown woven-bamboo dhoko basket, loaded on the back and steadied by a head strap; a human carrier on foot, in straw sandals.",
+          "B",
+          [76, 77]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "wrapskirt",
+        "d": "#dccaa4",
+        "n": "L",
+        "s": "s",
+        "f": "sandal",
+        "x": [["shawl", "#eae0c8"], ["sash", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#8d7c68",
+        "l": "baggy",
+        "d": "#8d7c68",
+        "h": "skull",
+        "e": "#433f49",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["vest", "#433f49"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "row",
+        "w": "mud",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "lattice",
+        "x": ["orn"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "say": {
+        "w": [
+          "Gunyu cholo",
+          "Cotton fariya wrap skirt, four-tie chaubandi cholo, patuka sash and light majetro shawl; subdued woven cloth with red accents, black hair tied back, bare head, simple sandals and small earrings.",
+          "B",
+          [82, 83]
+        ],
+        "m": [
+          "Daura suruwal",
+          "Muted cotton, long closed-neck daura tied across the chest over loose-hip, ankle-tapered suruwal; dark waistcoat, patterned Dhaka topi, short dark hair, usually clean-shaven, plain leather sandals.",
+          "B",
+          [84, 85]
+        ],
+        "h": [
+          "Newari ghar",
+          "Narrow, small-plot rectangular house, usually three storeys; exposed red-brown brick in mud mortar, dark carved timber lattice windows and a low door, beneath a pitched tiled roof.",
+          "B",
+          [80, 81]
+        ],
+        "s": [
+          "Chiya pasal",
+          "Small single-storey ground-floor bazaar room; plain brick-and-plaster front, timber door and snack-display window; counter along one side, a few benches opposite; simple tiled roof, no projecting awning.",
+          "B",
+          [78, 79]
+        ],
+        "l": [
+          "Bhariya",
+          "Hill porter with a woven bamboo doko basket secured by a forehead namlo, carrying sacks along footpaths.",
+          "B",
+          [76, 86]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "kameez",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "veil",
+        "e": "#eae0c8",
+        "f": "sandal",
+        "x": [["shawl", "#eae0c8"], ["beads", "#3f8450"]]
+      },
+      "m": {"g": "shirt", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["sign", "tab"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Kurta suruwal",
+          "Long, loose cotton kurta over loose trousers, a light dupatta over the shoulders or head, dark hair tied back, flat sandals, small nose stud and pote bead necklace.",
+          "B",
+          [89, 90]
+        ],
+        "m": [
+          "Kamij-pant",
+          "A plain short-sleeved shirt with straight trousers or jeans, short dark hair, clean-shaven face, bare head, and ordinary walking shoes.",
+          "B",
+          [82, 89]
+        ],
+        "h": [
+          "Pahadi ghar",
+          "Compact, low, two-storey hill house with grey stone walls, a plain timber door, small timber-framed windows, and a sloping corrugated-metal roof.",
+          "B",
+          [41, 88]
+        ],
+        "s": [
+          "Biker’s Café",
+          "Narrow-fronted street café with exposed red-brick and concrete façade, broad glass front, diagonal steel slats, entrance beside an open patio; café sign above the entrance.",
+          "A",
+          [87]
+        ],
+        "l": [
+          "Four-wheel-drive hill truck",
+          "White, four-wheeled, boxy cab with a high-sided cargo bed, carrying sacks.",
+          "B",
+          [91, 92]
+        ],
+        "b": ["Wooden river ferry", "Narrow brown plank-built boat, rowed across the river.", "B", [91, 92]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pick", "h": "box", "w": 0}, {"g": "rake", "w": 0}],
+      "pm": {
+        "g": "tunic",
+        "c": "#f1e8d2",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "skull",
+        "e": "#2f2b30",
+        "x": [["shawl", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["packets", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "hoe", "birds", "voices"],
+      "nm": "Hira Giri’s garden, Aapchaur",
+      "at": [28.148, 83.329],
+      "say": {
+        "p": [
+          "Hira Giri’s garden, Aapchaur",
+          "Behind his house on a hillside terrace; a narrow, roughly five-metre-wide, two-storey rectangular stone-and-clay home, timber-framed, with a thatch roof, plain wooden door and small dark windows; terraced plots flank the packed-earth yard.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "One man, the hermit, carries the seeds and plants them himself. He wears an off-white cotton daura and suruwal, a dark wool shawl and black topi; short dark hair, bare feet, pouch in one hand and the other digging.",
+          "C",
+          [1, 38]
+        ],
+        "x": [1, "1938 official; 1939 or 1937 also reported.", [1, 36]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "box", "w": 0}, {"g": "serve", "w": 0, "r": "farmer"}, {"g": "pour", "h": "box", "w": 0}],
+      "sex": "m",
+      "th": ["packets"],
+      "sky": "grey",
+      "snd": ["paper", "beans", "steps", "birds"],
+      "nm": "Palpa farmer’s terrace, Palpa",
+      "say": {
+        "p": [
+          "Palpa farmer’s terrace, Palpa",
+          "An earthen plot between cultivated terraces; nearby, a narrow two-storey rectangular stone-and-clay farmhouse with timber framing, thatch roof, wooden door and small windows; red-clay walls, packed earth underfoot, fields on both sides.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "One Palpa farmer receives it. Both wear plain cotton daura-suruwal in cream and gray, dark waistcoats and black Dhaka topis; short dark hair, bare feet; one holds the pouch, the other an open palm.",
+          "C",
+          [39, 38]
+        ],
+        "x": [
+          1,
+          "Board: 2020 BS, about 1963/64; 1968 also reported. Coffee Development Centre established only in 1984.",
+          [39, 41]
+        ]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "plant", "h": "plant", "w": 1, "r": "grower"},
+        {"g": "pick", "h": "branch", "w": 1, "r": "picker"},
+        {"g": "walk", "w": 1}
+      ],
+      "pw": {"g": "sari", "c": "#e3cf9f", "u": "#4b6fa0", "f": "bare", "x": [["shawl", "#2f2b30"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#4b6fa0",
+        "l": "sarong",
+        "d": "#bccbca",
+        "n": "L",
+        "s": "s",
+        "f": "bare",
+        "x": [["shawl", "#2f2b30"]]
+      },
+      "sex": "w",
+      "th": ["seedling", "branch"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "hooves", "hoe"],
+      "nm": "Aapchaur, Gulmi",
+      "at": [28.148, 83.329],
+      "say": {
+        "p": [
+          "Aapchaur, Gulmi",
+          "Terraced hillside rows hold Arabica shrubs under fruit shade trees; a low, narrow, one-storey dark stone-and-mud farmhouse has a thatch roof, timber door and small windows.",
+          "B",
+          [37, 42]
+        ],
+        "w": [
+          "Two hill smallholders",
+          "One woman hand-picks cherries, the other empties a small basket. Cotton sari or lungi, closed chaubandi blouse, blue-green patuka, head shawl and black forehead tika; dark tied hair, bare feet, hands holding cherries and basket.",
+          "B",
+          [37, 43]
+        ],
+        "x": [0, "1978, Gulmi coffee region; Aapchaur plot.", [44, 39]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "wide",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "w": 0, "r": "worker"}, {"g": "point", "h": "box", "w": 0}],
+      "pm": {"g": "tunic", "c": "#eae0c8", "l": "trouser", "d": "#7c5a44", "f": "sandal"},
+      "sex": "m",
+      "th": ["pulper", "tray", "packets", "handmill"],
+      "sky": "day",
+      "snd": ["machine", "beans", "paper", "fire"],
+      "nm": "Nepal Coffee Company mill, Manigram",
+      "at": [27.629, 83.473],
+      "say": {
+        "p": [
+          "Nepal Coffee Company mill, Manigram",
+          "A modest, broad one-storey brick shed, pale plastered walls, corrugated-metal gable roof, wide sliding door and high narrow windows.",
+          "C",
+          [39, 45]
+        ],
+        "w": [
+          "",
+          "Four men: the founder checks beans in a shallow tray beside the first huller; three stand behind him. He wears a light cotton kurta, trousers and sandals.",
+          "A",
+          [46, 47]
+        ],
+        "t": [
+          "NeCCo first huller",
+          "A person-high blue-painted metal machine with circular housing, motor, belt and pulley; the pulley turns, housing stays fixed. Beside it, a hand-high folded brown-paper pouch holds roasted coffee, plain and unmarked.",
+          "C",
+          [46, 47]
+        ],
+        "x": [1, "1983, Manigram, Rupandehi (not Butwal).", [39, 45]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "r": "officer"}, {"g": "lift", "h": "plant", "r": "grower"}],
+      "th": ["seedling", "chairs", "sack"],
+      "sky": "dawn",
+      "snd": ["birds", "river", "steps", "hoe"],
+      "nm": "Aanpchaur Coffee Development Centre, Aanpchaur, Gulmi",
+      "wd": "कफी विकास केन्द्र",
+      "at": [28.104, 83.333],
+      "say": {
+        "p": [
+          "Aanpchaur Coffee Development Centre, Aanpchaur, Gulmi",
+          "A compact, short-fronted one-storey whitewashed masonry block, dark pitched slate roof, central timber door and small windows; hard earth on a terrace, community forest east, irrigation channel west, road and market north, school south.",
+          "B",
+          [48, 49]
+        ],
+        "t": [
+          "Coffee seedling",
+          "A knee-high young plant, thin green stem and paired leaves above a small soil-filled black polyethylene nursery bag; held beside a standing grower.",
+          "B",
+          [48, 50]
+        ],
+        "x": [0, "Government timeline: BS 2042 (1985–86), correcting the common 1984 date.", [50, 48]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "who": [
+        {"g": "point", "h": "scroll", "r": "secretary"},
+        {"g": "serve", "h": "ledger", "r": "chair"},
+        {"g": "stamp", "h": "stamp", "r": "clerk"}
+      ],
+      "no": ["roaster", "packets", "tins"],
+      "th": ["scroll", "chairs"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "street"],
+      "sg": "NTCDB",
+      "wd": "राष्ट्रिय चिया तथा कफी विकास बोर्ड ऐन, २०४९",
+      "at": [27.675, 85.29],
+      "say": {
+        "t": [
+          "National Tea and Coffee Development Board Act, 2049",
+          "A thin rectangular printed paper statute, black Nepali text on pale pages, hand-sized beside a clerk.",
+          "C",
+          [51, 52]
+        ],
+        "x": [0, "Board established 1993/06/02; Act places its head office in Kathmandu Valley.", [53, 52]]
+      }
+    },
+    "6": {
+      "in": "works",
+      "b": {
+        "n": 4,
+        "p": "rect",
+        "b": 1,
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": 1,
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "serve", "h": "cup"}],
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "cups", "voices"],
+      "nm": "Heritage Plaza, Kamaladi, Kathmandu",
+      "sg": "Himalayan Java",
+      "at": [27.71, 85.321],
+      "say": {
+        "p": [
+          "Heritage Plaza, Kamaladi, Kathmandu",
+          "Broad multi-storey commercial frontage, brick walls stepping out in layered bays; steep sheet-metal roof over an attic; street-level shop entrance and rectangular windows; ordinary urban blocks flank the paved street.",
+          "B",
+          [54, 55]
+        ],
+        "t": [
+          "Commercial espresso machine",
+          "Boxy metal counter unit, knee-high on a waist-high counter; heated boiler, group head, handled portafilter, steam wand and electric pump. It fills a small white porcelain espresso cup, rounded with a loop handle, about palm-sized.",
+          "C",
+          [54, 56]
+        ],
+        "x": [1, "28 November 1999, not 2000.", [57, 54]]
+      }
+    },
+    "7": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "d": "#7d9b72",
+        "x": ["col", "ver"],
+        "z": "l"
+      },
+      "who": [{"g": "read", "h": "ledger", "w": 0, "r": "official"}, {"g": "write", "h": "pen", "w": 0}],
+      "sex": "m",
+      "th": ["book", "ink"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "pen", "rain", "steps"],
+      "nm": "Singha Durbar, Kathmandu",
+      "wd": "राष्ट्रिय कफि नीति, २०६०",
+      "at": [27.698, 85.323],
+      "say": {
+        "p": [
+          "Singha Durbar, Kathmandu",
+          "Very wide white palace front, two floors above a deep porch, plastered columns and central triple arches; green shutters, tall entry, roof set behind the facade; iron gate, drive, lawns and reflecting pool, trees to either side.",
+          "B",
+          [58, 59]
+        ],
+        "w": [
+          "",
+          "Government ministry officials review the policy file. A male official wears a white cotton daura-suruwal, grey coat and black Dhaka topi, short dark hair and black leather shoes; he holds the paper file.",
+          "B",
+          [60, 61]
+        ],
+        "x": [1, "2060 B.S. (2003/04), officially dated 9 Asar—not simply 2004.", [62, 63]]
+      }
+    },
+    "8": {
+      "who": [{"g": "lift", "h": "sack"}, {"g": "point", "h": "pot", "r": "official"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#b0392f",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "s": "s",
+        "f": "sandal",
+        "x": [["shawl", "#bccbca"]]
+      },
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#5f6672", "s": "s", "f": "sandal"},
+      "no": ["sack"],
+      "th": ["certificate"],
+      "sky": "day",
+      "snd": ["paper", "beans", "grinder", "machine"],
+      "wd": "The Himalayan Specialty Nepal Coffee",
+      "at": [27.694, 85.312],
+      "say": {
+        "w": [
+          "",
+          "One board official presents the mark as coffee producers celebrate. Men wear long cotton tapālan shirts, fitted suruwā trousers and sandals.",
+          "B",
+          [64, 65]
+        ]
+      }
+    },
+    "9": {
+      "in": "office",
+      "who": [{"g": "lift", "h": "phone", "w": 0}, {"g": "point", "h": "pot", "w": 0}, {"g": "serve", "w": 0, "r": "delegate"}],
+      "pw": {"g": "dress", "c": "#433f49", "n": "M", "r": "curl", "x": [["jacket", "#8a5a38"]]},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558", "x": [["frock", "#8a5a38"]]},
+      "sex": "m",
+      "th": ["computer", "crate", "chairs"],
+      "sky": "grey",
+      "snd": ["voices", "chairs"],
+      "wd": "NEPAL: ACCESSION",
+      "o": "GB",
+      "at": [51.518, -0.137],
+      "say": {
+        "w": [
+          "Two male Nepal delegates",
+          "They wear dark wool suits, white shirts, ties, overcoats and polished leather shoes; short dark hair, bareheaded; one carries a tablet.",
+          "C",
+          [66, 67]
+        ],
+        "t": [
+          "Nepal’s ICA 2007 accession instrument",
+          "Official printed paper in a slim folder, black text and signature, held beside a tablet or notebook on the Council table; the meetings used Wi-Fi and encouraged paperless devices.",
+          "B",
+          [68, 69]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1743, 1962, "flag-of-nepal-17431962", "National flag of Nepal, double pennon with green border and sun-and-mo", 0],
+    [1962, 9999, "flag-of-nepal", "National flag of Nepal", 0],
+    [2000, 9999, "flag-of-nepal", "National flag of Nepal", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#48464a",
+            "s": "s",
+            "b": 2,
+            "f": "sneak",
+            "x": [["jacket", "#2d3d5c"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+          "s": {
+            "n": 5,
+            "p": "block",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "wide",
+            "x": ["awn", "sign"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "t": ["kettle", "m", "#8d959a"],
+          "say": {
+            "w": [
+              "Everyday clothes",
+              "Cotton T-shirt under a light waterproof jacket, relaxed blue jeans, socks and low trainers; bareheaded, hair tied back, small stud earrings.",
+              "C",
+              [
+                "https://womanarounduk.co.uk/capsule-wardrobe-women-uk",
+                "https://fmmagazine.co.uk/casual-clothes-for-women"
+              ]
+            ],
+            "m": [
+              "Everyday clothes",
+              "Plain T-shirt under a navy lightweight jacket, straight dark jeans, socks and trainers; bareheaded, short hair, close stubble.",
+              "C",
+              ["https://fashion.dhgate.com/uk-men-s-fashion-key-styles-and-how-to-start-exploring-them"]
+            ],
+            "h": [
+              "London flat",
+              "One home in a low-rise block of two to five storeys, with pale brick or rendered walls, a flat roof, rectangular windows and a shared entrance.",
+              "B",
+              [
+                "https://www.london.gov.uk/sites/default/files/2024-11/London%27s%20Housing%20Stock%20-%20Research%20Unit%20-%20November%202024.pdf"
+              ]
+            ],
+            "s": [
+              "Coffee shop",
+              "Ground-floor shopfront beneath flats, with a pale-green painted frontage, broad glazed windows and door, three awnings, and an illuminated sign.",
+              "A",
+              ["https://mglprojects.com/portfolio/blank-street-coffee-long-acre"]
+            ],
+            "l": [
+              "Articulated HGV",
+              "Tractor cab with a long white box trailer on black multi-axle wheels, carrying palletised freight.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Long steel hull with stacked containers.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

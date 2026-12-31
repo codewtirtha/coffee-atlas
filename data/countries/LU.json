@@ -1,0 +1,568 @@
+{
+  "iso": "LU",
+  "name": "Luxembourg",
+  "region": "Europe",
+  "sub": "Western Europe",
+  "grows": "no",
+  "culture": "Coffee trade and drinking reached Luxembourg in the 18th century and the first “Café italien” opened in 1816. Once a luxury drink, it became a daily morning habit and was later served as “Bounekaffi” or “Mokka.” Espresso and cappuccino replaced traditional Mokka from the mid-20th century, while chicory and cereal substitutes were used during shortages. Today, Luxembourg blends brasserie coffee, Portuguese counters and a fast-growing specialty roastery scene.",
+  "cultureSrc": "https://land.lu/economie/economie-nationale/le-bon-cafe/",
+  "growing": "FAOSTAT-derived data show “No data” for Luxembourg green coffee production for 2024, consistent with no commercial coffee growing.",
+  "growingSrc": "https://ourworldindata.org/grapher/coffee-bean-production",
+  "capital": "Luxembourg",
+  "lang": "de-DE",
+  "top": 520,
+  "recipes": [
+    {
+      "id": "recipe:lu-c638b7c4",
+      "n": "Café Liégeois",
+      "ing": "20 cl strong coffee; 800 g vanilla or mocha ice cream; 5 cl pèket or cognac; 20 cl cream; 25 g sugar; 4 chocolate coffee beans",
+      "how": "Chill glasses, whip and sugar the cream, blend ice cream with coffee and liqueur, fill furred glasses, top with cream and a chocolate bean.",
+      "src": "https://www.delhaize.lu/fr/recettes/single/cafe-liegeois"
+    },
+    {
+      "id": "recipe:lu-809cb507",
+      "n": "Café crème",
+      "ing": "100 ml coffee; cream and sugar served alongside.",
+      "how": "Prepare a 100 ml coffee into a prewarmed cup.",
+      "src": "https://lu.jura.com/en/about-coffee/coffee-recipes/cafe-creme"
+    },
+    {
+      "id": "recipe:lu-bb122193",
+      "n": "Cioccolatte al caffè",
+      "ing": "Espresso or strong coffee, milk, dessert chocolate, cream, sugar, vanilla sugar.",
+      "how": "Warm milk and chocolate, add coffee and sugars, serve under whipped cream.",
+      "src": "https://www.delhaize.lu/fr/recettes/single/cioccolatte-al-caffe"
+    },
+    {
+      "id": "recipe:lu-33ac980a",
+      "n": "Kaffi with mirabelle",
+      "ing": "1 cup brewed coffee; 1.5 fl oz mirabelle eau de vie or quetsch (plum brandy)",
+      "how": "Brew the coffee, pour the eau de vie into the coffee or a separate glass, and serve immediately as a digestif.",
+      "src": "https://slaychef.com/recipe/kaffi"
+    },
+    {
+      "id": "recipe:lu-654a48f5",
+      "n": "Moka",
+      "ing": "Espresso, melted dark chocolate, steamed whole milk, grated chocolate.",
+      "how": "Coat glass with chocolate, add espresso, pour frothed milk, top with grated chocolate.",
+      "src": "https://glazen.lu/pages/mokka"
+    }
+  ],
+  "tools": [
+    {
+      "n": "AeroPress",
+      "use": "Manual pressure brewer sold with 100 filters for clean single-cup coffee.",
+      "src": "https://www.jolt-coffee.com/shop/aeropress-62",
+      "m": "aeropress"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Used at specialty counters to extract espresso for cappuccinos, lattes and flat whites.",
+      "src": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "m": "espresso"
+    },
+    {
+      "n": "Pour-over dripper",
+      "use": "Manual filter brewing used to serve single-origin filter coffee.",
+      "src": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "m": "v60"
+    },
+    {
+      "n": "French press",
+      "use": "Immersion brewer used for a fuller-bodied cup.",
+      "src": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "m": "press"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:lu-jolt_coffee_roasters-esch_sur_alzette",
+      "n": "Jolt Coffee Roasters",
+      "city": "Esch-sur-Alzette",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Working roastery visible through a large window beside the café bar.",
+      "order": "Flat white or emulsified cold brew",
+      "addr": "3-5 Avenue du Swing, L-4367 Belvaux",
+      "x": -1.408,
+      "y": -3.983,
+      "lat": 49.50171,
+      "lon": 5.94235,
+      "prec": "venue",
+      "hours": "Mon-Fri 07:45-16:00, Sat 10:00-16:00",
+      "web": "https://www.jolt-coffee.com/",
+      "reach": "6 min on foot from Belval-Université station",
+      "rail": "Belval-Université (370 m)",
+      "bus": "Belvaux, Um Bedding (140 m)",
+      "said": "A visitor said the on-site roasting, friendly staff and cookies made it feel authentic and homelike.",
+      "saidSrc": "https://fr.restaurantguru.com/Jolt-Coffee-Sarl-Esch-sur-Alzette",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=49.501705%2C5.94235",
+      "src": "https://ilovebelval.com/places/jolt-coffee/"
+    },
+    {
+      "id": "venue:lu-babbocaffe-esch_sur_alzette",
+      "n": "Babbocaffè",
+      "city": "Esch-sur-Alzette",
+      "kind": "Local roaster café",
+      "t": "roastery",
+      "why": "Compact Esch roaster emphasizing direct-trade, Luxembourg-roasted coffee.",
+      "order": "House filter coffee",
+      "addr": "26 Rue des Remparts, L-4303",
+      "x": -1.082,
+      "y": -4.047,
+      "lat": 49.49685,
+      "lon": 5.98095,
+      "prec": "venue",
+      "hours": "Call for current hours",
+      "web": "https://www.babbocaffe.com/",
+      "rail": "Esch-sur-Alzette (440 m)",
+      "bus": "Esch-sur-Alzette, Place des Remparts (30 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=49.496846%2C5.98095",
+      "src": "https://www.babbocaffe.com/"
+    },
+    {
+      "id": "venue:lu-cafe_librairie_diderich-esch_sur_alzette",
+      "n": "Café-Librairie Diderich",
+      "city": "Esch-sur-Alzette",
+      "kind": "Bookshop café",
+      "t": "cafe",
+      "why": "Café set inside an independent bookshop, with reading clubs and Saturday brunch.",
+      "order": "Homemade carrot cake with coffee",
+      "addr": "2 Rue Victor Hugo, L-4140",
+      "x": -1.086,
+      "y": -4.044,
+      "lat": 49.49711,
+      "lon": 5.98046,
+      "prec": "address",
+      "hours": "Mon-Fri 08:00-17:30, Sat 09:00-17:30",
+      "web": "https://www.cafe-um-eck.lu/",
+      "rail": "Esch-sur-Alzette (490 m)",
+      "bus": "Esch/Alzette, Rue Large (30 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=49.497111%2C5.980464",
+      "src": "https://www.cafe-um-eck.lu/"
+    },
+    {
+      "id": "venue:lu-black_notes_coffee_roasters-esch_sur_alzette",
+      "n": "Black Notes Coffee Roasters",
+      "city": "Esch-sur-Alzette",
+      "kind": "Specialty roaster café",
+      "t": "roastery",
+      "why": "Belval Plaza roaster with rotating single origins and bean-to-bar chocolate.",
+      "order": "Single-origin espresso or latte",
+      "addr": "7-14 Av. du Rock'n'Roll, L-4361 Esch-Belval",
+      "x": -1.359,
+      "y": -4.0,
+      "lat": 49.50043,
+      "lon": 5.9481,
+      "prec": "street",
+      "hours": "Mon-Fri 07:30-19:00, Sat 09:00-19:00",
+      "web": "https://blacknotescoffeeroasters.com/",
+      "reach": "3 min on foot from Belval-Université station",
+      "rail": "Belval-Université (160 m)",
+      "bus": "Esch/Alzette, Avenue du Rock’n’Roll (10 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Black%20Notes%20Coffee%20Roasters%2C%207-14%20Av.%20du%20Rock%27n%27Roll%2C%20L-4361%20Esch-Belval%2C%20Luxembourg",
+      "src": "https://ilovebelval.com/places/black-notes-coffee-roasters/"
+    },
+    {
+      "id": "venue:lu-golden_bean_coffee_experience-luxembourg_city",
+      "n": "Golden Bean Coffee Experience",
+      "city": "Luxembourg City",
+      "kind": "Coffee experience café",
+      "t": "cafe",
+      "why": "Known for sensory coffee experience with exposed beans, live roasting and manual brewing.",
+      "order": "AeroPress or French press coffee",
+      "addr": "23 Rue Chimay, L-1333",
+      "x": -0.38,
+      "y": -2.693,
+      "lat": 49.60105,
+      "lon": 6.064,
+      "prec": "city",
+      "hours": "Mon-Fri 07:00-19:00, Sat-Sun 09:00-19:00",
+      "web": "https://www.goldenbean.lu/",
+      "said": "A visitor described it as comfortable, easy to reach and enjoyable for coffee or work.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Golden%20Bean%20Coffee%20Experience%2C%2023%20Rue%20Chimay%2C%20L-1333%2C%20Luxembourg",
+      "src": "https://www.angloinfo.com/luxembourg/directory/lifestyle/bars-clubs/luxembourg-golden-bean-the-coffee-experience-7804"
+    },
+    {
+      "id": "venue:lu-torrefakt-wemperhardt",
+      "n": "Torrefakt",
+      "city": "Wemperhardt",
+      "kind": "Rural roastery and florist",
+      "t": "roastery",
+      "why": "Unusual hybrid of drum-roasting, coffee bar, florist and decoration shop.",
+      "order": "Specialty coffee with a small regional snack",
+      "addr": "14 Op der Haart, L-9999 Wemperhardt",
+      "x": -0.517,
+      "y": 4.538,
+      "lat": 50.15731,
+      "lon": 6.04698,
+      "prec": "street",
+      "hours": "Tue-Fri 09:00-18:00, Sat 09:00-16:00",
+      "web": "https://www.torrefakt.com/",
+      "bus": "Wemperhardt, 3 Braken (110 m)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Torrefakt%2C%2014%20Op%20der%20Haart%2C%20L-9999%20Wemperhardt%2C%20Luxembourg",
+      "src": "https://www.visitluxembourg.com/gastronomy/torrefakt"
+    },
+    {
+      "id": "venue:lu-coffee_fellows-luxembourg_city",
+      "n": "Coffee Fellows",
+      "city": "Luxembourg City",
+      "kind": "Square café",
+      "t": "cafe",
+      "why": "Bright floor-to-ceiling square café with fast counter service and bagels.",
+      "order": "Iced macchiato or salmon bagel",
+      "addr": "4 Place de Paris, L-2314",
+      "x": -0.38,
+      "y": -2.693,
+      "lat": 49.60105,
+      "lon": 6.064,
+      "prec": "city",
+      "hours": "Mon-Fri 07:00-20:00, Sat-Sun 09:00-20:00",
+      "web": "https://coffee-fellows.com/locations/luxemburg-place-de-paris",
+      "said": "A visitor enjoyed an iced macchiato and mango passion fruit matcha on the sunny terrace.",
+      "saidSrc": "https://wanderlog.com/place/details/1509832/coffee-fellows-caf%C3%A9-bagels-petit-d%C3%A9jeuner",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20Fellows%2C%204%20Place%20de%20Paris%2C%20L-2314%2C%20Luxembourg",
+      "src": "https://wanderlog.com/place/details/1509832/coffee-fellows-caf%C3%A9-bagels-petit-d%C3%A9jeuner"
+    },
+    {
+      "id": "venue:lu-florence_specialty_coffee-luxembourg_city",
+      "n": "Florence Specialty Coffee",
+      "city": "Luxembourg City",
+      "kind": "East African specialty café",
+      "t": "cafe",
+      "why": "Serves only East African origins and builds a community around direct sourcing.",
+      "order": "East African filter coffee or latte",
+      "addr": "74 Rue d'Anvers, L-1130",
+      "x": -0.38,
+      "y": -2.693,
+      "lat": 49.60105,
+      "lon": 6.064,
+      "prec": "city",
+      "hours": "Mon-Fri 08:00-16:00, Sat-Sun 09:00-17:00",
+      "web": "http://www.florence.lu/",
+      "said": "A visitor found the filter coffee excellent, the shakshuka delicious and the staff friendly.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Florence%20Specialty%20Coffee%2C%2074%20Rue%20d%27Anvers%2C%20L-1130%2C%20Luxembourg",
+      "src": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city"
+    },
+    {
+      "id": "venue:lu-knopes_coffee_shop-luxembourg_city",
+      "n": "Knopes Coffee Shop",
+      "city": "Luxembourg City",
+      "kind": "Historic roaster café",
+      "t": "heritage",
+      "why": "Family roaster founded in 1936 and still roasting weekly in Luxembourg.",
+      "order": "Signature filter coffee or cappuccino",
+      "addr": "11 Av. de la Porte-Neuve, L-2227",
+      "x": -0.38,
+      "y": -2.693,
+      "lat": 49.60105,
+      "lon": 6.064,
+      "prec": "city",
+      "hours": "Mon-Fri 07:30-17:30, Sat 08:00-18:00",
+      "web": "https://www.knopes.com/",
+      "said": "A visitor praised excellent, carefully made coffee and friendly staff who explain the process.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "g": "C",
+      "since": 1936,
+      "map": "https://www.google.com/maps/search/?api=1&query=Knopes%20Coffee%20Shop%2C%2011%20Av.%20de%20la%20Porte-Neuve%2C%20L-2227%2C%20Luxembourg",
+      "src": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city"
+    },
+    {
+      "id": "venue:lu-ready_coffee-luxembourg_city",
+      "n": "Ready?! Coffee",
+      "city": "Luxembourg City",
+      "kind": "Neighbourhood brunch café",
+      "t": "cafe",
+      "why": "Long-running Limpertsberg café with eclectic decor, seasonal menu and strong brunch culture.",
+      "order": "Vegan cinnamon roll or peanut butter latte",
+      "addr": "35 Av. du Bois, L-1251",
+      "x": -0.38,
+      "y": -2.693,
+      "lat": 49.60105,
+      "lon": 6.064,
+      "prec": "city",
+      "hours": "Mon-Fri 07:00-16:00, Sat 09:00-16:00",
+      "web": "https://www.ready-coffeeshop.lu/",
+      "said": "A visitor praised the cozy atmosphere, friendly service and talented baristas.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/17372/best-coffee-shops-and-best-cafes-in-luxembourg-city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ready%3F%21%20Coffee%2C%2035%20Av.%20du%20Bois%2C%20L-1251%2C%20Luxembourg",
+      "src": "https://www.ready-coffeeshop.lu/our-shops"
+    }
+  ],
+  "towns": [
+    ["Luxembourg", 0.199, -2.579, 76684],
+    ["Esch-sur-Alzette", -1.085, -4.06, 36625],
+    ["Echternach", 2.595, 0.056, 4787],
+    ["Beaufort", 1.531, 0.361, 1418],
+    ["Dippach", -1.06, -2.875, 808],
+    ["Wemperhardt", -0.517, 4.538, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 24783.0],
+      ["2015", 22574.0],
+      ["2016", 23660.0],
+      ["2017", 22796.0],
+      ["2018", 25999.0],
+      ["2019", 24136.0],
+      ["2020", 20486.0],
+      ["2021", 23533.0],
+      ["2022", 27275.0],
+      ["2023", 23517.0]
+    ],
+    "per_capita_consumption": [["2019", 21.85], ["2020", 17.68], ["2021", 24.08], ["2022", 25.6]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Afternoon coffee pairing",
+      "d": "Autumn prune tart is traditionally served with whipped cream during afternoon coffee.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Ee Kaffi",
+      "d": "A plain “coffee” order usually means a regular cup, not an espresso.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Espresso al banco",
+      "d": "In Italian-style bars, espresso is often drunk standing at the counter in a few sips.",
+      "src": "https://ilovebelval.com/world-coffee-day-belval/"
+    },
+    {
+      "n": "French menu terms",
+      "d": "Café names such as café crème and café au lait are commonly French.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Kaffi drénken",
+      "d": "Literally “drink coffee,” but commonly means having breakfast or a light meal.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Loyalty habit",
+      "d": "At Jolt Coffee, the tenth regular hot drink is on the house.",
+      "src": "https://ilovebelval.com/world-coffee-day-belval/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café au lait",
+      "d": "Coffee and milk.",
+      "use": "French term for a larger milk coffee.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Café crème",
+      "d": "Coffee with hot milk.",
+      "use": "Common French café order for milky coffee.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Ee Kaffi mat Zocker a Mëllech, wannechgelift",
+      "d": "One coffee with sugar and milk, please.",
+      "use": "Order a sweet milky coffee.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Ee Kaffi, schwaarz, wannechgelift",
+      "d": "One coffee, black, please.",
+      "use": "Order coffee without milk.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Ee Kaffi, wannechgelift",
+      "d": "One coffee, please.",
+      "use": "Polite counter order for a regular coffee.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Een Espresso, wannechgelift",
+      "d": "One espresso, please.",
+      "use": "Use when you specifically want espresso.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Kaffi",
+      "d": "Coffee; also a cup of coffee.",
+      "use": "Everyday Luxembourgish word for coffee.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Kaffi drénken",
+      "d": "To drink coffee; often means to have breakfast.",
+      "use": "Describes a coffee break or morning meal.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Mat Mëllech?",
+      "d": "With milk?",
+      "use": "Ask whether the coffee should have milk.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    },
+    {
+      "n": "Mat Zocker?",
+      "d": "With sugar?",
+      "use": "Ask whether the coffee should have sugar.",
+      "src": "https://today.rtl.lu/luxembourg-insider/language/lesson-7-how-to-order-at-cafes-and-bakeries-1912322"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Coffee Weeks",
+      "d": "Coffee tastings, masterclasses and offers at La Grande Épicerie.",
+      "when": "September–October",
+      "m": 9,
+      "city": "Massen",
+      "src": "https://www.lagrandeepicerie.lu/fr/event/coffee-weeks"
+    },
+    {
+      "n": "Luxembourg AeroPress Championship",
+      "d": "National AeroPress brewing competition hosted by Intense Coffee.",
+      "when": "July 2026",
+      "m": 7,
+      "city": "Luxembourg",
+      "x": 0.199,
+      "y": -2.579,
+      "src": "https://worldaeropresschampionship.com/pages/luxembourg-2026"
+    },
+    {
+      "n": "World Coffee Day in Belval",
+      "d": "International Coffee Day covered across thirteen cafés and two roasteries.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Belval",
+      "src": "https://ilovebelval.com/world-coffee-day-belval/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Jolt Coffee",
+      "p": "€4.50",
+      "y": 2026,
+      "city": "Esch-sur-Alzette",
+      "src": "https://www.supermiro.lu/fr/bonnes-adresses/3893-le-coup-de-jus-du-matin-jolt-coffee-roasters-esch-sur-alzette"
+    },
+    {
+      "n": "Espresso at Jolt Coffee",
+      "p": "€3",
+      "y": 2026,
+      "city": "Esch-sur-Alzette",
+      "src": "https://www.supermiro.lu/fr/bonnes-adresses/3893-le-coup-de-jus-du-matin-jolt-coffee-roasters-esch-sur-alzette"
+    },
+    {
+      "n": "Maison Santos Burundi coffee",
+      "p": "€5.74–€11.48",
+      "y": 2026,
+      "city": "Luxembourg",
+      "src": "https://shop.maisonsantos.lu/"
+    },
+    {
+      "n": "Standard cappuccino",
+      "p": "around €3.50",
+      "y": 2026,
+      "city": "Luxembourg City",
+      "src": "https://www.paris2tokyo.com/what-to-eat-in-luxembourg-and-what-it-costs/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Cafés JUCA / Maison Josy Juckem",
+      "city": "Dippach",
+      "d": "Local roaster since 1956; buy JUCA espresso or filter blend.",
+      "web": "https://www.josyjuckem.lu/cafes-juca",
+      "src": "https://www.josyjuckem.lu/cafes-juca"
+    },
+    {
+      "n": "Feierboun",
+      "city": "Luxembourg",
+      "d": "Specialty roaster and café since 2020; buy single origins or Fairtrade blends.",
+      "web": "https://www.feierboun.lu/",
+      "src": "https://www.feierboun.lu/"
+    },
+    {
+      "n": "Knopes",
+      "city": "Luxembourg",
+      "d": "Family roaster founded in 1936; buy 1936 Brazil or single-origin filter coffees.",
+      "web": "https://www.knopes.com/en",
+      "src": "https://www.knopes.com/en"
+    },
+    {
+      "n": "Maison Santos",
+      "city": "Luxembourg",
+      "d": "Traditional Grand-Rue roastery; buy Burundi, Colombia or breakfast blend.",
+      "web": "https://shop.maisonsantos.lu/",
+      "src": "https://shop.maisonsantos.lu/"
+    },
+    {
+      "n": "Moulin J.P. Dieschbourg",
+      "city": "Echternach",
+      "d": "Water-mill roaster; buy 100% BIO Fairtrade filter or espresso coffee.",
+      "web": "https://www.moulin-dieschbourg.lu/",
+      "src": "https://www.moulin-dieschbourg.lu/"
+    },
+    {
+      "n": "Patrice.Coffee",
+      "city": "Beefort",
+      "d": "Small direct-trade roastery; buy Ethiopia espresso or The Strong One blend.",
+      "web": "https://patrice.coffee/en/",
+      "src": "https://patrice.coffee/en/"
+    },
+    {
+      "n": "Roude Léiw Bounekaffi",
+      "city": "Luxembourg",
+      "d": "Luxembourg-made organic brand; buy Duusse Goût beans or biodegradable capsules.",
+      "web": "https://roudeleiwbounekaffi.lu/",
+      "src": "https://roudeleiwbounekaffi.lu/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee arrives",
+      "y": "18th century",
+      "s": 1700,
+      "d": "Coffee trade and consumption began in Luxembourg; luxury drink until 1850.",
+      "src": "https://land.lu/economie/economie-nationale/le-bon-cafe/"
+    },
+    {
+      "n": "First Café italien",
+      "y": "1816",
+      "s": 1816,
+      "d": "Joachim Tedesco opened the first “Café italien” on rue de Chimay.",
+      "src": "https://land.lu/economie/economie-nationale/le-bon-cafe/"
+    },
+    {
+      "n": "Maison Santos founded",
+      "y": "1928",
+      "s": 1928,
+      "d": "Maison Santos roastery was founded in Luxembourg’s Grand-Rue.",
+      "src": "https://www.industrie.lu/MaisonSantos.html"
+    },
+    {
+      "n": "Leesch roastery founded",
+      "y": "1930",
+      "s": 1930,
+      "d": "Torréfaction Leesch opened at rue de Strasbourg, Luxembourg.",
+      "src": "https://www.industrie.lu/Leesch.html"
+    },
+    {
+      "n": "Knopes founded",
+      "y": "1936",
+      "s": 1936,
+      "d": "Albert Knopes founded the family coffee business.",
+      "src": "https://www.knopes.com/en"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:lu-33ac980a"}
+}

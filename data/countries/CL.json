@@ -1,0 +1,555 @@
+{
+  "iso": "CL",
+  "name": "Chile",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "trial",
+  "culture": "Chilean coffee culture is import-driven: instant coffee dominates homes and many cafés, while imported espresso drinks and rural coffee substitutes reflect colonial urban cafés, British tea influence, and southern grain-based traditions. Specialty roasters have since become prominent in Santiago, Valparaíso and the south.",
+  "cultureSrc": "https://es.wikipedia.org/wiki/Caf%C3%A9_de_Chile",
+  "growing": "Green-coffee production is recorded as 0 thousand 60-kg bags for 2024, while Rapa Nui's first controlled 2025 harvest processed about 50 kg of green coffee from more than 700 kg of fresh fruit.",
+  "growingSrc": "https://www.indexmundi.com/AGRICULTURE/?commodity=green-coffee&country=cl&graph=production",
+  "capital": "Santiago",
+  "lang": "es-MX",
+  "top": 4875,
+  "beans": [
+    {
+      "n": "Coffea arabica var. Typica",
+      "sp": "Coffea arabica",
+      "where": "Rapa Nui (Easter Island)",
+      "note": "Genetically isolated wild and community-planted landrace on Rapa Nui, with honey, panela, hazelnut, almond and floral notes.",
+      "src": "https://doi.org/10.21203/rs.3.rs-8157549/v1",
+      "shape": "typica"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:cl-0c84d1f7",
+      "n": "Café de higo",
+      "ing": "black figs, water, optional sugar or honey",
+      "how": "Dry figs in sun or dehydrator, roast and grind to a fine powder, then infuse in hot water.",
+      "src": "https://doblevalle.com/blogs/chilefigs/del-campo-a-la-taza-el-origen-de-los-sucedaneos-del-cafe-en-el-chile-rural-y-su-rescate-actual"
+    },
+    {
+      "id": "recipe:cl-829034e1",
+      "n": "Café de maqui",
+      "ing": "Maqui berries, hot water, mint, sugar or sweetener.",
+      "how": "Sun-dry berries five days, roast in a callana, grind, steep 30 minutes, dilute with hot water or milk.",
+      "src": "https://comidaschilenas.com/receta-de-cafe-de-maqui/"
+    },
+    {
+      "id": "recipe:cl-03cfebe6",
+      "n": "Café de trigo",
+      "ing": "white wheat grains, water, cinnamon or orange peel optional, honey or sugar to taste",
+      "how": "Roast cleaned wheat in a callana for 30-45 minutes while stirring until deeply brown, then boil whole or ground in water for an infusion.",
+      "src": "https://doblevalle.com/blogs/chilefigs/del-campo-a-la-taza-el-origen-de-los-sucedaneos-del-cafe-en-el-chile-rural-y-su-rescate-actual"
+    },
+    {
+      "id": "recipe:cl-a1c21208",
+      "n": "Cola de mono, Incoctel bar recipe",
+      "ing": "30 ml aged pisco, 30 ml spice-infused milk, 15 ml cacao-orange syrup, espresso or wheat infusion, 70 cc cream, 10 cc simple syrup",
+      "how": "Infuse milk with clove, cinnamon and vanilla; whip coffee-cream foam; shake pisco, milk and syrups over ice; serve long and top with foam.",
+      "src": "https://perfectdailygrind.com/es/2021/12/07/cola-de-mono-la-bebida-con-cafe-para-navidad-de-chile/"
+    },
+    {
+      "id": "recipe:cl-39708fec",
+      "n": "Cola de mono, vegan 65 Grados recipe",
+      "ing": "350 ml soy or coconut condensed milk, 200 ml AeroPress coffee, 350 ml aguardiente, 300 ml filtered water, cinnamon, clove, vanilla and orange peel",
+      "how": "Heat water with spices and boil 5 minutes; cool, brew coffee, combine, blend, strain, bottle and refrigerate overnight.",
+      "src": "https://perfectdailygrind.com/es/2021/12/07/cola-de-mono-la-bebida-con-cafe-para-navidad-de-chile/"
+    },
+    {
+      "id": "recipe:cl-5880f7e4",
+      "n": "Frappino / café helado",
+      "ing": "Café con leche, ice, vanilla ice cream, whipped cream, chocolate sauce.",
+      "how": "Blend or serve cold as a frappé-style café helado.",
+      "src": "https://www.cafeamanda.cl/pedir"
+    },
+    {
+      "id": "recipe:cl-b600a42b",
+      "n": "Submarino",
+      "ing": "Chocolate bar and hot milk.",
+      "how": "Melt or combine chocolate with hot milk as a coffee-shop hot drink.",
+      "src": "https://www.cafeamanda.cl/pedir"
+    }
+  ],
+  "tools": [
+    {
+      "n": "callana",
+      "use": "Traditional hanging metal or clay grain roaster used to toast wheat or coffee-like grains for Chilean coffee substitutes.",
+      "src": "https://www.tesauroregional.cl/terminos/2567",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "claypan"
+    },
+    {
+      "n": "tetera",
+      "use": "Teapot-like vessel used to boil roasted wheat grains or other coffee substitutes into an infusion.",
+      "src": "https://doblevalle.com/blogs/chilefigs/del-campo-a-la-taza-el-origen-de-los-sucedaneos-del-cafe-en-el-chile-rural-y-su-rescate-actual",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "kettle"
+    },
+    {
+      "n": "AeroPress",
+      "use": "Preferred by Chilean specialty baristas for brewing the strong coffee used in cola de mono.",
+      "src": "https://perfectdailygrind.com/es/2021/12/07/cola-de-mono-la-bebida-con-cafe-para-navidad-de-chile/",
+      "m": "aeropress"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:cl-singular_coffee_roasters-santiago",
+      "n": "Singular Coffee Roasters",
+      "city": "Santiago",
+      "kind": "Specialty roastery and cupping café",
+      "t": "roastery",
+      "why": "Original 2014 Santiago roastery where public cuppings compare origins side by side.",
+      "order": "Barista-guided filter coffee from the rotating origin list",
+      "addr": "Girardi 1569, 7770182 Ñuñoa",
+      "x": 0.021,
+      "y": 0.854,
+      "lat": -33.44874,
+      "lon": -70.62368,
+      "prec": "venue",
+      "hours": "Daily 09:00-20:00",
+      "web": "https://singularcoffee.cl/",
+      "reach": "In Barrio Italia, Ñuñoa, east of Santiago's historic centre.",
+      "rail": "Santa Isabel (650 m)",
+      "bus": "Avenida Salvador / Esq. Caupolicán (160 m)",
+      "said": "A Reddit r/chile contributor noted the Barrio Italia shop's filter menu has at least ten coffees.",
+      "saidSrc": "https://www.reddit.com/r/chile/comments/14dme96/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-33.448738%2C-70.623676",
+      "src": "https://www.filternotes.com/santiago/singular-coffee-roasters"
+    },
+    {
+      "id": "venue:cl-madd_goat_coffee_roasters-pucon",
+      "n": "Madd Goat Coffee Roasters",
+      "city": "Pucón",
+      "kind": "Lakeside coffee roastery",
+      "t": "roastery",
+      "why": "Pucón roastery grinding and roasting organic Arabica beans to order near the lake.",
+      "order": "Pour-over coffee and brownie",
+      "addr": "Pedro de Valdivia 524, Pucon 4920-536",
+      "x": -0.253,
+      "y": -0.661,
+      "lat": -39.27265,
+      "lon": -71.97504,
+      "prec": "address",
+      "hours": "Sun 09:30-20:00; Mon-Fri 08:00-20:30; Sat 09:30-20:30",
+      "web": "http://www.instagram.com/maddgoatcoffee",
+      "reach": "On a corner a few blocks from downtown Pucón.",
+      "said": "A 2026 visitor described it as a cozy place for high-quality coffee with friendly staff and good cakes.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294297-d9789175-Reviews-Madd_Goat_Coffee_Roasters-Pucon_Araucania_Region.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-39.272652%2C-71.975037",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294297-d9789175-Reviews-Madd_Goat_Coffee_Roasters-Pucon_Araucania_Region.html"
+    },
+    {
+      "id": "venue:cl-puro_cafe-valparaiso",
+      "n": "Puro Café",
+      "city": "Valparaíso",
+      "kind": "Pioneer specialty roastery café",
+      "t": "roastery",
+      "why": "One of Valparaíso's first specialty importers and roasters, still roasting behind the bar.",
+      "order": "Espresso made from Costa Rica or Guatemala beans and a layered cake",
+      "addr": "Edwards 301",
+      "x": -0.196,
+      "y": 0.958,
+      "lat": -33.04529,
+      "lon": -71.61889,
+      "prec": "venue",
+      "hours": "Mon-Fri 09:00-20:30; Sat 10:00-14:30; Sun closed",
+      "web": "http://www.purocafe.cl",
+      "reach": "Corner of Plaza Victoria, near Plaza Simón Bolívar.",
+      "rail": "Ascensor Espíritu Santo (310 m)",
+      "said": "A 2024 visitor praised the well-prepared coffee, large selection, and desserts at a reasonable price.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294306-d4555126-Reviews-Puro_Cafe-Valparaiso_Valparaiso_Region.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-33.045292%2C-71.618892",
+      "src": "https://worldcoffeemap.com/reviews/valparaiso/puro-cafe"
+    },
+    {
+      "id": "venue:cl-we_are_four_coffee_roasters-santiago",
+      "n": "We Are Four Coffee Roasters",
+      "city": "Santiago",
+      "kind": "Compact roastery coffee bar",
+      "t": "roastery",
+      "why": "Compact 2015 Santiago roaster with house profiles and single-origin filters on a pavement terrace.",
+      "order": "Single-origin V60, Chemex, or AeroPress from the filter board",
+      "addr": "Avenida Pedro de Valdivia 51, 7501012 Providencia",
+      "x": 0.026,
+      "y": 0.862,
+      "lat": -33.4179,
+      "lon": -70.59932,
+      "prec": "venue",
+      "hours": "Mon-Fri 07:30-19:30; weekends and holidays 09:00-17:00",
+      "web": "https://www.wearefour.cl/",
+      "reach": "Three-minute walk from Metro Pedro de Valdivia, just north of Avenida Providencia.",
+      "rail": "Tobalaba (220 m)",
+      "bus": "Avenida Apoquindo / Esq. El Bosque Norte (60 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-33.417895%2C-70.599318",
+      "src": "https://morecoffeeplease.com/santiago/we-are-four-coffee-roasters-providencia/"
+    },
+    {
+      "id": "venue:cl-wip_coffee-valparaiso",
+      "n": "Wip Coffee",
+      "city": "Valparaíso",
+      "kind": "Historic specialty café and roastery",
+      "t": "heritage",
+      "why": "Specialty brew bar in a restored 19th-century casona with on-site roasting and cultural events.",
+      "order": "Brew-bar filter or espresso with a sando",
+      "addr": "Paseo Dimalow 167, Cerro Alegre",
+      "x": -0.198,
+      "y": 0.958,
+      "lat": -33.04384,
+      "lon": -71.62713,
+      "prec": "venue",
+      "hours": "Tuesday-Sunday 11:00-19:30",
+      "reach": "Located in restored 19th-century El Internado on Paseo Dimalow, Cerro Alegre.",
+      "rail": "Ascensor Reina Victoria (50 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-33.043843%2C-71.627126",
+      "src": "https://turismovalparaiso.com/2024/11/25/wip-coffee-un-encuentro-entre-lo-patrimonial-y-lo-contemporaneo/"
+    },
+    {
+      "id": "venue:cl-cafe_poiesis-valdivia",
+      "n": "Café Poiesis",
+      "city": "Valdivia",
+      "kind": "Specialty roastery and tea room",
+      "t": "roastery",
+      "why": "Compact Valdivia micro-roastery also serving origin copihue tea and bean-to-bar chocolate.",
+      "order": "V60 filter, cappuccino, or copihue tea",
+      "addr": "Yungay 768, Loc 4, 5110655 Valdivia",
+      "x": -0.505,
+      "y": -0.807,
+      "lat": -39.81696,
+      "lon": -73.24841,
+      "prec": "address",
+      "web": "https://cafepoiesis.ola.click/products",
+      "reach": "Second-floor local near Torreón Los Canelos in central Valdivia.",
+      "bus": "1, 2, 3 (80 m)",
+      "said": "A Google reviewer called it the best specialty coffee option in Valdivia, praising quality, service, and a cozy second-floor space.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/293361/best-coffee-shops-and-best-cafes-in-valdivia",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-39.816955%2C-73.248407",
+      "src": "https://wanderlog.com/list/geoCategory/293361/best-coffee-shops-and-best-cafes-in-valdivia"
+    },
+    {
+      "id": "venue:cl-eco_mapu_villarrica-villarrica",
+      "n": "Eco Mapu Villarrica",
+      "city": "Villarrica",
+      "kind": "Award-winning specialty café",
+      "t": "cafe",
+      "why": "Ranked among the world's best coffee shops and known for local ingredients such as maqui and hazelnut.",
+      "order": "Cold brew with maqui or signature southern-fruit coffee",
+      "addr": "Julio Zegers 530, Villarrica 4930000",
+      "x": -0.302,
+      "y": -0.664,
+      "lat": -39.28327,
+      "lon": -72.22312,
+      "prec": "street",
+      "hours": "Mon-Sat 10:00-15:00 and 16:00-21:00; Sun closed",
+      "web": "https://ecomapu-coffee.negocio.site/",
+      "reach": "In central Villarrica, near the laundromat mentioned by visitors.",
+      "bus": "Parada (240 m)",
+      "said": "An October 2026 visitor called the service and traditional-plus-signature coffees exceptional and said it is a must stop.",
+      "saidSrc": "https://www.tripadvisor.co.nz/Restaurant_Review-g294303-d12824202-Reviews-Eco_Mapu_Villarrica-Villarrica_Araucania_Region.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Eco%20Mapu%20Villarrica%2C%20Julio%20Zegers%20530%2C%20Villarrica%204930000%2C%20Chile",
+      "src": "https://www.tripadvisor.co.nz/Restaurant_Review-g294303-d12824202-Reviews-Eco_Mapu_Villarrica-Villarrica_Araucania_Region.html"
+    },
+    {
+      "id": "venue:cl-selva_brew-valdivia",
+      "n": "Selva Brew",
+      "city": "Valdivia",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Recognized in the 2026 South America's 100 Best Coffee Shops list outside Santiago.",
+      "order": "Specialty filter or espresso coffee",
+      "addr": "Independencia 640",
+      "x": -0.504,
+      "y": -0.806,
+      "lat": -39.8121,
+      "lon": -73.24658,
+      "prec": "street",
+      "web": "https://www.instagram.com/selvabrew",
+      "reach": "On Independencia street in Valdivia, Los Ríos region.",
+      "bus": "Paradero Carampangue / Camilo Henríquez (120 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Selva%20Brew%2C%20Independencia%20640%2C%20Chile",
+      "src": "https://roasterroute.com/chile/selva-brew/"
+    },
+    {
+      "id": "venue:cl-cafe_tero-cochrane",
+      "n": "Café Tero",
+      "city": "Cochrane",
+      "kind": "Patagonian espresso bar",
+      "t": "cafe",
+      "why": "A rare proper espresso stop in remote Aysén Patagonia, useful for travelers on the Carretera Austral.",
+      "order": "Espresso-based drink, carrot cake, or lemon meringue pie",
+      "addr": "Costado izquierdo del banco, Esmeralda 464, 6100000 Cochrane",
+      "x": -0.328,
+      "y": -2.733,
+      "lat": -47.25394,
+      "lon": -72.57188,
+      "prec": "venue",
+      "hours": "Mon-Fri 08:30-20:00; Sat 11:00-20:00; Sun closed",
+      "web": "https://menu.fu.do/cafetero/qr-menu",
+      "reach": "Next to the bank in central Cochrane along the Carretera Austral route.",
+      "bus": "Doctor Steffens / Golondrinas (140 m)",
+      "said": "A visitor called it a Patagonia gem with skilled baristas, friendly service, and hard-to-find coffee beans.",
+      "saidSrc": "https://wanderlog.com/place/details/11900388/caf%C3%A9-tero",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-47.253943%2C-72.571879",
+      "src": "https://wanderlog.com/place/details/11900388/caf%C3%A9-tero"
+    },
+    {
+      "id": "venue:cl-kape_cafe_at_vaitea_farm-rapa_nui",
+      "n": "Kape Café at Vaitea Farm",
+      "city": "Rapa Nui",
+      "kind": "Community coffee farm and experimental project",
+      "t": "farm",
+      "why": "Community site preserving wild Rapa Nui Arabica Typica in ancestral manavai stone gardens.",
+      "order": "Ask about Rapa Nui Typica coffee or coffee-husk infusion",
+      "addr": "Fundo Vaitea",
+      "x": -4.561,
+      "y": -0.45,
+      "lat": -27.12593,
+      "lon": -109.34959,
+      "prec": "city",
+      "web": "https://moevarua.com/en/kape-cafe-coffee/",
+      "reach": "At Vaitea Farm, a rural area administered by Ma'u Henua on Easter Island.",
+      "caution": "Latest evidence is from 2019",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kape%20Caf%C3%A9%20at%20Vaitea%20Farm%2C%20Fundo%20Vaitea%2C%20Chile",
+      "src": "https://moevarua.com/en/kape-cafe-coffee/"
+    }
+  ],
+  "towns": [
+    ["Santiago", 0.015, 0.852, 4837295],
+    ["Maipú", -0.01, 0.837, 503635],
+    ["Valparaíso", -0.198, 0.96, 282448],
+    ["Valdivia", -0.504, -0.807, 133419],
+    ["Villarrica", -0.303, -0.665, 49184],
+    ["Pucón", -0.248, -0.663, 26953],
+    ["Purén", -0.481, -0.343, 11815],
+    ["Florida", -0.404, -0.027, 8916],
+    ["Cochrane", -0.328, -2.733, 2867],
+    ["Rapa Nui", -4.561, -0.45, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 20807.0],
+      ["2015", 20889.0],
+      ["2016", 21115.0],
+      ["2017", 22587.0],
+      ["2018", 23551.0],
+      ["2019", 30123.0],
+      ["2020", 24414.0],
+      ["2021", 28284.0],
+      ["2022", 24147.0],
+      ["2023", 28378.0]
+    ],
+    "per_capita_consumption": [["2019", 1.52], ["2020", 1.16], ["2021", 1.36], ["2022", 1.18]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Instant-coffee default",
+      "d": "Instant powder remains the default in many diners and homes; ask for fresh or specialty coffee.",
+      "src": "https://www.indianembassysantiago.gov.in/uploads/2026/Coffee-Market-Survey-with-logo.pdf"
+    },
+    {
+      "n": "La once",
+      "d": "Late-afternoon pause, usually with coffee or tea, tea and simple snacks.",
+      "src": "https://www.indianembassysantiago.gov.in/uploads/2026/Coffee-Market-Survey-with-logo.pdf"
+    },
+    {
+      "n": "Offer visitors a hot drink",
+      "d": "Households commonly offer visitors a hot drink, often coffee or tea.",
+      "src": "https://www.indianembassysantiago.gov.in/uploads/2026/Coffee-Market-Survey-with-logo.pdf"
+    },
+    {
+      "n": "Winter drinking",
+      "d": "Coffee consumption rises in winter and falls by roughly 15% in summer.",
+      "src": "https://www.indianembassysantiago.gov.in/uploads/2026/Coffee-Market-Survey-with-logo.pdf"
+    }
+  ],
+  "words": [
+    {
+      "n": "Cafecito",
+      "d": "Diminutive for a small coffee, used familiarly.",
+      "use": "Offer or suggest coffee among friends: ¿un cafecito?",
+      "src": "https://www.bergesinstitutespanish.com/blog/how-to-order-food-in-spanish-like-a-pro"
+    },
+    {
+      "n": "Once",
+      "d": "Mid-afternoon coffee or tea break.",
+      "use": "Refers to the time and ritual, not just the drink.",
+      "src": "https://www.indianembassysantiago.gov.in/uploads/2026/Coffee-Market-Survey-with-logo.pdf"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Barista Championship of Chile",
+      "d": "First national barista championship; Carlos Figueroa of Valparaíso won.",
+      "when": "January 2012",
+      "m": 1,
+      "city": "Chile",
+      "x": -0.198,
+      "y": 0.96,
+      "src": "https://www.baristamagazine.com/dispatches-from-chile/"
+    },
+    {
+      "n": "ExpoCafé Chile",
+      "d": "Major coffee fair with national barista, brewing, AeroPress and latte-art competitions.",
+      "when": "July 2026",
+      "m": 7,
+      "city": "Santiago",
+      "x": 0.015,
+      "y": 0.852,
+      "src": "https://www.expocafechile.cl/expocafe-chile-2026-la-septima-edicion-regresa-a-espacio-riesco-consolidando-a-santiago-como-la-capital-del-cafe-en-latinoamerica/"
+    },
+    {
+      "n": "Maipú Cafetero",
+      "d": "Free community “coffee party” at the municipal pool.",
+      "when": "October 2025",
+      "m": 10,
+      "city": "Maipú",
+      "x": -0.01,
+      "y": 0.837,
+      "src": "https://redbakery.cl/2025-07-17/nuevo-impulso-para-la-cultura-del-cafe-de-especialidad-en-chile/"
+    },
+    {
+      "n": "Santiago Coffee Festival",
+      "d": "First edition in Las Condes, with filtered-coffee and latte-art championships.",
+      "when": "November 2022",
+      "m": 11,
+      "city": "Santiago",
+      "x": 0.015,
+      "y": 0.852,
+      "src": "https://comomegusta.cl/llega-la-primera-edicion-de-santiago-coffee-festival/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino, Cité Café",
+      "p": "CLP 3,300",
+      "y": 2026,
+      "city": "Santiago",
+      "src": "https://www.fmdos.cl/noticias/cafeterias-en-santiago-donde-comer-precios-y-especialidades/"
+    },
+    {
+      "n": "Espresso, Lazzy Coffee",
+      "p": "CLP 2,490",
+      "y": 2026,
+      "city": "La Florida",
+      "src": "https://lazzycoffee.cl/blog/cuanto-cuesta-cafe-especialidad-chile/"
+    },
+    {
+      "n": "Flat white, Café Triciclo",
+      "p": "CLP 2,800",
+      "y": 2026,
+      "city": "Santiago",
+      "src": "https://www.fmdos.cl/noticias/cafeterias-en-santiago-donde-comer-precios-y-especialidades/"
+    },
+    {
+      "n": "Latte, Lazzy Coffee",
+      "p": "CLP 3,490",
+      "y": 2026,
+      "city": "La Florida",
+      "src": "https://lazzycoffee.cl/blog/cuanto-cuesta-cafe-especialidad-chile/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Haití",
+      "city": "Santiago",
+      "d": "Buy heritage Súper Moka 3, medium-roast blends or Nespresso-compatible capsules.",
+      "web": "https://cafehaiti.cl/",
+      "src": "https://cafehaiti.cl/"
+    },
+    {
+      "n": "Kilig Coffee",
+      "city": "Santiago",
+      "d": "Buy weekly-roasted specialty bags from Colombia, Brazil, Honduras, Peru or Mexico.",
+      "web": "https://www.kiligcoffee.cl/",
+      "src": "https://www.kiligcoffee.cl/"
+    },
+    {
+      "n": "Marley Coffee",
+      "city": "Santiago",
+      "d": "Buy certified-organic coffee from its Santiago e-shop.",
+      "web": "https://www.marleycoffee.cl/",
+      "src": "https://www.marleycoffee.cl/"
+    },
+    {
+      "n": "Oromo Coffee Roasters",
+      "city": "Santiago",
+      "d": "Buy traceable single-origin beans, Peru Cajamarca or Kenya Nyeri, plus compostable capsules.",
+      "web": "https://oromo.cl/",
+      "src": "https://oromo.cl/"
+    },
+    {
+      "n": "Santeliz Coffee Roasters",
+      "city": "Santiago",
+      "d": "Buy named micro-lots such as Lucas Brazil Natural or Marti Colombia Natural.",
+      "web": "https://santelizcoffee.com/",
+      "src": "https://santelizcoffee.com/"
+    },
+    {
+      "n": "The Bean Club",
+      "city": "Santiago",
+      "d": "Buy fresh Brazil or Colombia arabica beans, 250 g from CLP 14,100.",
+      "web": "https://thebeanclub.cl/",
+      "src": "https://thebeanclub.cl/"
+    },
+    {
+      "n": "We Are Four",
+      "city": "Santiago",
+      "d": "Buy four named roasts: Valentina, Plutonio, 27 or rotating Camaleón.",
+      "web": "https://www.wearefour.cl/",
+      "src": "https://www.wearefour.cl/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First fig-coffee factory",
+      "y": "1897",
+      "s": 1897,
+      "d": "Swiss colonists opened South America’s first fig-coffee factory in Purén.",
+      "src": "https://es.wikipedia.org/wiki/Caf%C3%A9_de_Chile"
+    },
+    {
+      "n": "Coffee Culture opens",
+      "y": "2012",
+      "s": 2012,
+      "d": "Jake Standerfer opened Coffee Culture in Maipú, helping start Chile’s specialty-coffee wave.",
+      "src": "https://redbakery.cl/2025-07-17/nuevo-impulso-para-la-cultura-del-cafe-de-especialidad-en-chile/"
+    },
+    {
+      "n": "Rapa Nui coffee discovery",
+      "y": "2017",
+      "s": 2017,
+      "d": "Scientists and historians confirmed wild coffee plants on Rapa Nui.",
+      "src": "https://es.wikipedia.org/wiki/Caf%C3%A9_de_Chile"
+    },
+    {
+      "n": "ExpoCafé founded",
+      "y": "2018",
+      "s": 2018,
+      "d": "ExpoCafé began as a meeting point for Chile’s coffee professionals and enthusiasts.",
+      "src": "https://www.expocafechile.cl/"
+    },
+    {
+      "n": "Instant dominance",
+      "y": "2018",
+      "s": 2018,
+      "d": "Instant coffee still accounted for 85% of national coffee sales.",
+      "src": "https://es.wikipedia.org/wiki/Caf%C3%A9_de_Chile"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:cl-0c84d1f7"}
+}

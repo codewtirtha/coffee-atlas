@@ -1,0 +1,814 @@
+{
+  "iso": "BW",
+  "name": "Botswana",
+  "region": "Africa",
+  "sub": "Southern Africa",
+  "grows": "small",
+  "culture": "Botswana’s coffee culture blends imported bean coffee with indigenous root drinks, especially Motlopi coffee from Boscia albitrunca roots. It is often caffeine-free, earthy, and tied to rural Kgalagadi, Tswapong, Southern and Kgatleng areas. Urban cafes now serve espresso, filter and specialty drinks, while traditional preparation remains hand-pounded, roasted and sieved.",
+  "cultureSrc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561740/",
+  "growing": "Botswana grows only small-scale coffee, mainly in Pandamatenga in Chobe; a 2026 local farm expects 4,000 kg in the current season. In 2020, national coffee exports were about £261k.",
+  "growingSrc": "https://allafrica.com/stories/202604230571.html",
+  "capital": "Gaborone",
+  "lang": "en-GB",
+  "top": 1330,
+  "intro": {"year": "2020", "sort": 2020, "frm": "malawi", "by": "Benjamin Phole"},
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Pandamatenga, Chobe",
+      "note": "Trees from Ethiopia and Kenya planted at Pandamatenga; full production expected from 2021.",
+      "src": "https://dailynews.gov.bw/news-detail/56720",
+      "shape": "arabica"
+    },
+    {
+      "n": "Bauhinia petersiana Bolle",
+      "sp": "Bauhinia petersiana",
+      "where": "Kgalagadi and dry woodlands",
+      "note": "Native Kalahari White Bauhinia seeds roasted as a wild coffee substitute.",
+      "src": "https://www.omwani.com/post/botswana-coffee-production-sourcing-guide",
+      "shape": "arabica"
+    },
+    {
+      "n": "Arabica (Ethiopian & Kenyan stock)",
+      "sp": "Coffea arabica",
+      "where": "Pandamatenga, Chobe",
+      "note": "300 trees planted 2015 at Hills Agrochemicals; first commercial crop 2016",
+      "src": "https://dailynews.gov.bw/news-detail/56720",
+      "shape": "arabica"
+    },
+    {
+      "n": "Mucuna pruriens (velvet bean)",
+      "sp": "Mucuna pruriens",
+      "where": "Serule/Tshimoyapula, Central District",
+      "note": "caffeine-free coffee alternative; 4,000 kg expected harvest; sold in Serowe and Tshimoyapula",
+      "src": "https://allafrica.com/stories/202604230571.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "Motlopi (Boscia albitrunca)",
+      "sp": "Boscia albitrunca",
+      "where": "Kgalagadi, Hukuntsi, Southern District, Tswapong",
+      "note": "root-based caffeine-free coffee; made in Kgalagadi, Hukuntsi, Kokong and Tswapong",
+      "src": "https://kutlwano.gov.bw/mobile/kut-article-teaser-detail.php?aid=212&mid=81",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta (likely, low-altitude)",
+      "sp": "Coffea canephora",
+      "where": "east and northeast farms",
+      "note": "guide infers Robusta suits Botswana's low altitude; no named farm confirmed",
+      "src": "https://www.omwani.com/post/botswana-coffee-production-sourcing-guide",
+      "shape": "robusta"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:hukuntsi-forest-botswana",
+      "n": "Hukuntsi forest",
+      "x": -2.274,
+      "y": -1.436,
+      "area": "Hukuntsi forest",
+      "harvest": "once every one to two months, in bulk",
+      "proc": "secondary roots dug, bark peeled, dried and roasted",
+      "vars": "Motlopi, Boscia albitrunca",
+      "cup": "traditional root brew, part of maker's livelihood",
+      "near": "Hukuntsi",
+      "lat": -23.9988,
+      "lon": 21.77962,
+      "visit": "maker Ms Kesenyaditse Nkwane digs roots on foot; harvest needs a permit",
+      "src": "https://dailynews.gov.bw/common_up/dailynews/dailynews_pdf/22-09-2026_07-52-03_1790056323_dailynews_pdf.pdf"
+    },
+    {
+      "id": "region:kasane-botswana",
+      "n": "Kasane",
+      "x": 0.411,
+      "y": 3.937,
+      "area": "Kasane, Chobe",
+      "near": "Kasane",
+      "lat": -17.80165,
+      "lon": 25.16024,
+      "visit": "named by agronomist as a high-humidity area where coffee could also be tried",
+      "src": "https://dailynews.gov.bw/news-detail/67055"
+    },
+    {
+      "id": "region:kazungula-botswana",
+      "n": "Kazungula",
+      "area": "Kazungula, Chobe",
+      "near": "Gaborone",
+      "lat": -24.65451,
+      "lon": 25.90859,
+      "visit": "named as a trial site in high-humidity Chobe",
+      "src": "https://dailynews.gov.bw/news-detail/67055",
+      "rough": 1
+    },
+    {
+      "id": "region:kokong-botswana",
+      "n": "Kokong",
+      "x": 0.526,
+      "y": -2.251,
+      "area": "Kokong village, Mabutsane Sub-district, Southern District",
+      "harvest": "roots fetched on foot, delivered by donkey cart",
+      "proc": "roots pounded, dried, roasted brown, ground and sieved",
+      "vars": "Motlopi, Boscia albitrunca",
+      "cup": "Motlopi hot beverage, brewed like coffee",
+      "near": "Southern (Kanye)",
+      "lat": -24.96675,
+      "lon": 25.33273,
+      "visit": "Tshepo Tokong sells at market days and Women's Expo exhibitions",
+      "src": "https://dailynews.gov.bw/news-detail/18892"
+    },
+    {
+      "id": "region:kolonkwaneng-kgalagadi-botswana",
+      "n": "Kolonkwaneng / Kgalagadi",
+      "x": -1.717,
+      "y": -3.198,
+      "area": "Kolonkwaneng village, Kgalagadi District",
+      "harvest": "roots richer in rainy season",
+      "proc": "roots peeled, dried, roasted with a little oil, ground",
+      "vars": "Motlopi, Boscia albitrunca (Shepherd tree)",
+      "cup": "natural, caffeine-free, rich when roots dug in rainy season",
+      "near": "Kgalagadi (Tshabong)",
+      "lat": -26.05,
+      "lon": 22.45,
+      "visit": "maker Dinah Botha works with Forestry Dept; coffee sold as far as Maun and Gaborone",
+      "src": "https://kutlwano.gov.bw/mobile/kut-article-teaser-detail.php?aid=212&mid=81"
+    },
+    {
+      "id": "region:mapoka-botswana",
+      "n": "Mapoka",
+      "x": 2.293,
+      "y": 1.008,
+      "area": "Mapoka, North East District",
+      "harvest": "25 kg seedling harvest in 2019/2020 season",
+      "vars": "coffee seed from a Totuma field day",
+      "near": "North East (Francistown)",
+      "lat": -21.16995,
+      "lon": 27.50787,
+      "visit": "retiree Rex Mukokomani's backyard plot; clients from Francistown and Tonota",
+      "src": "https://dailynews.gov.bw/news-detail/57455"
+    },
+    {
+      "id": "region:pandamatenga-botswana",
+      "n": "Pandamatenga",
+      "x": 0.791,
+      "y": 3.309,
+      "area": "Pandamatenga village, Chobe region",
+      "alt": "approx. 1,069 m a.s.l.",
+      "lo": 1069,
+      "hi": 1069,
+      "harvest": "harvesting commenced May 2022",
+      "months": [5],
+      "proc": "fruit picked fully red, dried, sorted by quality, roasted and ground",
+      "vars": "Arabica (trees from Ethiopia and Kenya)",
+      "cup": "Arabica from Ethiopia/Kenya stock; suited to medium and dark roasts",
+      "near": "Pandamatenga",
+      "lat": -18.52779,
+      "lon": 25.62698,
+      "visit": "Hills Agrochemicals farm toured by officials; Afriq Coffee Cafe at Serondela serves its beans",
+      "src": "https://dailynews.gov.bw/news-detail/56720"
+    },
+    {
+      "id": "region:tjikale-farm-serule-tshimoyapula-botswana",
+      "n": "Tjikale Farm (Serule/Tshimoyapula)",
+      "area": "near Serule, on Serule-Tshimoyapula road, Central District",
+      "harvest": "expected 80 bags of 50 kg (4,000 kg) current season",
+      "proc": "seeds crushed to powder, sold as caffeine-free coffee",
+      "vars": "Mucuna pruriens (velvet bean)",
+      "cup": "sweet aroma, caffeine-free velvet bean brew",
+      "near": "Gaborone",
+      "lat": -24.65451,
+      "lon": 25.90859,
+      "visit": "products sold in Serowe and Tshimoyapula; NARDI experts visit the farm",
+      "src": "https://allafrica.com/stories/202604230571.html",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bw-9440dbd9",
+      "n": "Amarula Choc-Chip Coffee",
+      "ing": "Amarula, choc-chip cookie, coffee and vanilla ice-cream.",
+      "how": "Blend as a hotel milkshake, standard or large.",
+      "src": "https://www.avanihotels.com/uploads/minor/avani/documents/vgab/avani-gaborone-resort-and-casino---the-pantry-menu.pdf"
+    },
+    {
+      "id": "recipe:bw-4b4e6b76",
+      "n": "Amarula Ethiopian Coffee",
+      "ing": "Ethopian Mocha coffee and marula cream liqueur.",
+      "how": "Serve as a coffee-liqueur drinking experience.",
+      "src": "https://www.mmegi.bw/lifestyle/safari-in-the-city-lives-up-to-hype/news"
+    },
+    {
+      "id": "recipe:bw-0433c2df",
+      "n": "Cold Brew",
+      "ing": "House-blend coffee, steeped cold.",
+      "how": "Slow-steep for 18 hours, then serve over ice.",
+      "src": "https://daily-grind-cafe-kitchen.vercel.app/"
+    },
+    {
+      "id": "recipe:bw-c60b496b",
+      "n": "Kofi ya Motlopi",
+      "ing": "2-3 medium motlopi roots, 2 cups water, 3/4 cup milk",
+      "how": "Pound dried roasted motlopi roots, boil with water and milk, serve hot.",
+      "src": "https://www.bitc.co.bw/data/4c0159d0250442fa9d3d21574b265811.pdf"
+    },
+    {
+      "id": "recipe:bw-3235c9fb",
+      "n": "Motlopi coffee, Turkish-style",
+      "ing": "12 g Motlopi coffee powder, 240 mL boiling water",
+      "how": "Pour boiling water into cup, add powder, stir and stand for one minute without filtering.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561740/"
+    },
+    {
+      "id": "recipe:bw-71a7177a",
+      "n": "Savanna Sunrise",
+      "ing": "Tanzanian, Colombian and Brazilian whole beans.",
+      "how": "Roasted locally as Reserve Roast’s Savanna Sunrise blend.",
+      "src": "https://reserveroast.co.bw/"
+    },
+    {
+      "id": "recipe:bw-86b8aa4e",
+      "n": "Vanilla Latte",
+      "ing": "Espresso, house-made vanilla syrup and milk.",
+      "how": "Build as a latte; Daily Grind prices it P38.",
+      "src": "https://daily-grind-cafe-kitchen.vercel.app/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Mortar and pestle",
+      "use": "Pounds dried Motlopi root into pulp for traditional coffee powder.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561740/",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Roasting pot or pan",
+      "use": "Roasts root pulp with a little oil or lard until brown.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561740/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "kazan"
+    },
+    {
+      "n": "Grinding stone",
+      "use": "Grinds roasted dried root mixture into fine coffee powder.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561740/",
+      "std": "Grinding stone (metate)",
+      "m": "metate"
+    },
+    {
+      "n": "Sieve / leselo",
+      "use": "Sifts traditional Motlopi coffee powder before brewing.",
+      "src": "https://www.bitc.co.bw/data/4c0159d0250442fa9d3d21574b265811.pdf",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Cup or 250 mL glass",
+      "use": "Serves the unfiltered Turkish-style Motlopi brew.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561740/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "spoonglass"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bw-dusty_donkey_cafe-maun",
+      "n": "Dusty Donkey Café",
+      "city": "Maun",
+      "kind": "Airport cafe",
+      "t": "cafe",
+      "why": "Relaxed Maun cafe near the airport with fresh cakes and lively outdoor feel.",
+      "order": "Espresso, hot-milk americano or homemade cake",
+      "addr": "Airport Road 1",
+      "x": -1.0,
+      "y": 2.055,
+      "lat": -19.9779,
+      "lon": 23.42945,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30 AM-5:00 PM; Sat 8:00 AM-5:00 PM; Sun 8:00 AM-3:00 PM",
+      "web": "http://www.dustydonkeycafe.com/",
+      "reach": "Short walk from Maun International Airport",
+      "said": "A traveler called it the best coffee in Botswana during 14 days, with gluten-free cakes.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g317055-d15361298-Reviews-Dusty_Donkey_Cafe-Maun_Ngamiland_East_North_West_District.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-19.977898%2C23.429454",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g317055-d15361298-Reviews-Dusty_Donkey_Cafe-Maun_Ngamiland_East_North_West_District.html"
+    },
+    {
+      "id": "venue:bw-hollandia_trading-ghanzi",
+      "n": "Hollandia Trading",
+      "city": "Ghanzi",
+      "kind": "Coffee shop and art gallery",
+      "t": "museum",
+      "why": "Distinct Kalahari coffee and art-gallery setting in Ghanzi.",
+      "order": "Barista-made coffee from selected beans",
+      "addr": "A de Graaff Street, 53",
+      "x": -2.41,
+      "y": 0.556,
+      "lat": -21.69008,
+      "lon": 21.65805,
+      "prec": "venue",
+      "hours": "Mon 9:00 AM-5:00 PM; Tue-Thu 8:00 AM-10:00 PM; Fri 8:00 AM-11:30 PM; Sat 9:00 AM-11:30 PM; Sun 10:00 AM-6:00 PM",
+      "web": "https://hollandia.africa",
+      "said": "The company profile describes thoughtfully selected beans, barista preparation and local ingredients.",
+      "saidSrc": "https://exa.ai/library/places?ids=z7jhr57z7ky%2Cl6cdbcbd47k%2C9tdjhzwbjzc%2Cxf7dhdh6mpz%2Cjd9w71c2gz4%2Ctc5mwj9bvll%2Cywzcw4l9mv5%2C9d8wp2hb4mj%2Cjbnmy1392v3%2Cn545pwmwv86",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-21.690078%2C21.658048",
+      "src": "https://www.petitfute.co.uk/v57133-ghanzi/c1165-restaurants/c1031-cuisines-du-monde/2115147-hollandia-trading.html"
+    },
+    {
+      "id": "venue:bw-motsana_centre_the_arts_cafe-maun",
+      "n": "Motsana Centre & The Arts Cafe",
+      "city": "Maun",
+      "kind": "Cultural arts cafe",
+      "t": "heritage",
+      "why": "Unique Maun cultural centre where coffee sits beside dance studios and crafts.",
+      "order": "Breakfast, coffee and local-international dishes",
+      "addr": "Shorobe Road",
+      "x": -0.934,
+      "y": 2.089,
+      "lat": -19.93879,
+      "lon": 23.51052,
+      "prec": "venue",
+      "hours": "Daily 8:00 AM-4:00 PM",
+      "web": "https://www.facebook.com/MotsanaCentre",
+      "said": "A visitor notes spacious relaxed architecture, craft shops and good-value coffee.",
+      "saidSrc": "https://exa.ai/library/place/ynx7dyy9h3k",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-19.938792%2C23.51052",
+      "src": "https://www.tripadvisor.in/Attraction_Review-g317055-d2310518-Reviews-Motsana-Maun_Ngamiland_East_North_West_District.html"
+    },
+    {
+      "id": "venue:bw-the_coffee_buzz-kasane",
+      "n": "The Coffee Buzz",
+      "city": "Kasane",
+      "kind": "Riverfront cafe",
+      "t": "cafe",
+      "why": "Owner-run Kasane garden cafe near Chobe River cruises and pool.",
+      "order": "Cappuccino, fresh muffin, vegetarian lunch",
+      "addr": "plot 721, President Ave",
+      "x": 0.407,
+      "y": 3.945,
+      "lat": -17.79291,
+      "lon": 25.15567,
+      "prec": "venue",
+      "hours": "Mon-Sat 7:00 AM-4:00 PM; Sun 7:00 AM-3:00 PM",
+      "web": "https://facebook.com/153686388030519",
+      "reach": "5-minute walk from Kasane town centre and 2 minutes from Chobe River jetty",
+      "said": "A couple found excellent coffee, fresh muffins and a relaxed riverfront setting.",
+      "saidSrc": "https://www.tripadvisor.co.nz/Restaurant_Review-g472669-d3923761-Reviews-The_Coffee_Buzz-Chobe_National_Park_North_West_District.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.792909%2C25.155672",
+      "src": "https://www.tripadvisor.co.nz/Restaurant_Review-g472669-d3923761-Reviews-The_Coffee_Buzz-Chobe_National_Park_North_West_District.html"
+    },
+    {
+      "id": "venue:bw-the_daily_grind-gaborone",
+      "n": "The Daily Grind",
+      "city": "Gaborone",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Bright Gaborone artisan-coffee anchor with all-day brunch and latte art.",
+      "order": "House coffee, flat white or latte art",
+      "addr": "Plot 133 Independence Avenue",
+      "x": 0.986,
+      "y": -1.986,
+      "lat": -24.65648,
+      "lon": 25.91647,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:00 AM-4:00 PM; Sat 8:30 AM-1:00 PM; Sun closed",
+      "web": "https://www.houseofbriscoe.com/daily-grind",
+      "rail": "Gaborone (1300 m)",
+      "bus": "Intercape for Johannesburg (210 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-24.656485%2C25.916471",
+      "src": "https://www.houseofbriscoe.com/daily-grind"
+    },
+    {
+      "id": "venue:bw-the_duck_cafe-maun",
+      "n": "The Duck Café",
+      "city": "Maun",
+      "kind": "Cafe, bar and craft store",
+      "t": "cafe",
+      "why": "Pre-flight Maun spot combining coffee, bar, local crafts and dog-friendly seating.",
+      "order": "High-quality cappuccino, burger or plant-based lunch",
+      "addr": "20739, Newton Ward",
+      "x": -1.001,
+      "y": 2.056,
+      "lat": -19.97622,
+      "lon": 23.42855,
+      "prec": "venue",
+      "hours": "Daily 7:00 AM-5:00 PM",
+      "web": "https://facebook.com/107066821590696",
+      "reach": "Just outside Maun airport",
+      "said": "Visitors praise its airport-side convenience, cozy atmosphere and strong coffee.",
+      "saidSrc": "https://exa.ai/library/place/m9n194wbbjs",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-19.976216%2C23.428548",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g317055-d23883689-Reviews-The_Duck_Cafe_Bar-Maun_Ngamiland_East_North_West_District.html"
+    },
+    {
+      "id": "venue:bw-hills_roast_coffee_barista_nfila-chobe",
+      "n": "Hill’s Roast Coffee - Barista Nfila",
+      "city": "Chobe",
+      "kind": "Farm coffee shop and micro-roastery",
+      "t": "farm",
+      "why": "One of Botswana's rare farm-grown, on-site roasted coffee experiences.",
+      "order": "Home-grown coffee and 500g beans",
+      "addr": "7JQ4+7Q",
+      "x": 0.774,
+      "y": 3.15,
+      "lat": -18.71186,
+      "lon": 25.607,
+      "prec": "venue",
+      "hours": "Mon-Sat 7:00 AM-5:00 PM; Sun closed",
+      "web": "http://roast.hillbitswana.com/",
+      "reach": "Roadside stop in Chobe District",
+      "said": "Visitors describe a friendly roadside farm stop with high-quality home-grown coffee.",
+      "saidSrc": "https://exa.ai/library/place/4qq261chpb2",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-18.711864%2C25.606995",
+      "src": "https://exa.ai/library/place/4qq261chpb2"
+    },
+    {
+      "id": "venue:bw-hilary_s_coffee_shop-maun",
+      "n": "Hilary's Coffee Shop",
+      "city": "Maun",
+      "kind": "Family-run garden coffee shop",
+      "t": "cafe",
+      "why": "Long-established Maun garden cafe offering home-style breakfast before safari trips.",
+      "order": "Coffee, fresh-baked sandwich, secret-recipe lemonade",
+      "addr": "Mathiba Road",
+      "x": -0.981,
+      "y": 2.07,
+      "lat": -19.96081,
+      "lon": 23.45355,
+      "prec": "address",
+      "hours": "Mon-Fri 8:00 AM-4:00 PM; Saturday mornings",
+      "web": "https://www.hilaryscoffeeshop.wordpress.com",
+      "reach": "Near Maun Airport",
+      "said": "The profile highlights a shaded garden, wildlife visitors and friendly service.",
+      "saidSrc": "https://www.top25restaurants.com/africa/botswana/restaurant/hilarys-coffee-shop-botswana/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-19.960811%2C23.453549",
+      "src": "https://www.top25restaurants.com/africa/botswana/restaurant/hilarys-coffee-shop-botswana/"
+    },
+    {
+      "id": "venue:bw-afriq_coffee_cafe-kasane",
+      "n": "Afriq Coffee Cafe",
+      "city": "Kasane",
+      "kind": "Mobile wilderness coffee cafe",
+      "t": "street",
+      "why": "Mobile coffee point inside Chobe National Park using locally grown Pandamatenga coffee.",
+      "order": "Espresso-based drink, filtered coffee or packaged Pandamatenga beans",
+      "addr": "Serondela Picnic Site, Chobe National Park",
+      "x": 0.408,
+      "y": 3.939,
+      "lat": -17.79924,
+      "lon": 25.15655,
+      "prec": "city",
+      "web": "https://flameofafrica.com/kasane/",
+      "reach": "Stationed at Serondela Picnic Site inside Chobe National Park",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Afriq%20Coffee%20Cafe%2C%20Serondela%20Picnic%20Site%2C%20Chobe%20National%20Park%2C%20Botswana",
+      "src": "https://flameofafrica.com/kasane/"
+    },
+    {
+      "id": "venue:bw-gaborone_coffee_company-gaborone",
+      "n": "Gaborone Coffee Company",
+      "city": "Gaborone",
+      "kind": "Specialty roaster",
+      "t": "roastery",
+      "why": "Specialty roaster supplying fresh-roasted blends across Botswana.",
+      "order": "El Dorado, Wakanda, espresso blend or decaf",
+      "x": 0.98,
+      "y": -1.988,
+      "lat": -24.65814,
+      "lon": 25.90885,
+      "prec": "city",
+      "said": "It is documented as Botswana's in-country specialty roaster supplying lodges and cafes.",
+      "saidSrc": "https://www.day9.coffee/roasters/gaborone-coffee-company",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Gaborone%20Coffee%20Company%2C%20Gaborone%2C%20Botswana",
+      "src": "https://www.day9.coffee/roasters/gaborone-coffee-company"
+    }
+  ],
+  "towns": [
+    ["Gaborone", 0.979, -1.985, 246325],
+    ["Maun", -1.01, 2.05, 85350],
+    ["Kasane", 0.411, 3.937, 9143],
+    ["Moremi", 2.225, -0.203, 546],
+    ["Chobe", 0.774, 3.15, 0],
+    ["Ghanzi", -2.41, 0.556, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1238.0],
+      ["2015", 1894.0],
+      ["2016", 1398.0],
+      ["2017", 1218.0],
+      ["2018", 1393.0],
+      ["2019", 1012.0],
+      ["2020", 1583.0],
+      ["2021", 1362.0],
+      ["2022", 1302.0],
+      ["2023", 1239.0]
+    ],
+    "per_capita_consumption": [["2019", 0.43], ["2020", 0.67], ["2021", 0.57], ["2022", 0.53]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café-restaurant format",
+      "d": "In Gaborone, coffee often sits inside cafés that also serve brunch, lunch or drinks.",
+      "src": "https://www.javawithoutborders.com/botswana-coffee/"
+    },
+    {
+      "n": "Elders first",
+      "d": "Elders are served and eat first in shared dining settings.",
+      "src": "https://learnsetswanaonline.com/blogs/news/essential-setswana-food-vocabulary-from-market-to-table"
+    },
+    {
+      "n": "Greet before ordering",
+      "d": "Use “Dumela rra” or “Dumela mma” first; proper greetings outweigh quick thanks.",
+      "src": "https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf"
+    },
+    {
+      "n": "Hand-signal ordering",
+      "d": "A downward palm moved toward the body can signal a drink to staff.",
+      "src": "https://polyglotclub.com/wiki/Language/Tswana/Vocabulary/Drinks"
+    },
+    {
+      "n": "Maun lodge habit",
+      "d": "Maun’s coffee is tied to lodge breakfasts and early safari departures.",
+      "src": "https://www.javawithoutborders.com/botswana-coffee/"
+    },
+    {
+      "n": "Thank after serving",
+      "d": "Say “Ke a leboga” after receiving food, drink or service.",
+      "src": "https://learnsetswanaonline.com/blogs/news/essential-setswana-food-vocabulary-from-market-to-table"
+    }
+  ],
+  "words": [
+    {
+      "n": "ke a leboga",
+      "d": "Thank you.",
+      "use": "Say after receiving coffee.",
+      "src": "https://learnsetswanaonline.com/blogs/news/essential-setswana-food-vocabulary-from-market-to-table"
+    },
+    {
+      "n": "ke batla",
+      "d": "I want.",
+      "use": "Direct order phrase.",
+      "src": "https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf"
+    },
+    {
+      "n": "ke bokae?",
+      "d": "How much is it?",
+      "use": "Ask the price before paying.",
+      "src": "https://learnsetswanaonline.com/blogs/news/essential-setswana-food-vocabulary-from-market-to-table"
+    },
+    {
+      "n": "ke kopa",
+      "d": "May I have; polite request.",
+      "use": "Start a polite café order.",
+      "src": "https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf"
+    },
+    {
+      "n": "ke rata",
+      "d": "I like / I would like.",
+      "use": "State a coffee preference.",
+      "src": "https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf"
+    },
+    {
+      "n": "kofi",
+      "d": "Coffee.",
+      "use": "Name the drink when ordering.",
+      "src": "https://polyglotclub.com/wiki/Language/Tswana/Vocabulary/Drinks"
+    },
+    {
+      "n": "kopi",
+      "d": "Cup.",
+      "use": "Ask for a cup of coffee.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/botswana/Bw_Setswana_Language_Lessons.pdf"
+    },
+    {
+      "n": "mashi",
+      "d": "Milk, also sour milk.",
+      "use": "Ask for milk with coffee.",
+      "src": "https://learnsetswanaonline.com/blogs/news/essential-setswana-food-vocabulary-from-market-to-table"
+    },
+    {
+      "n": "sukiri",
+      "d": "Sugar.",
+      "use": "Request sugar or confirm sweetness.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/botswana/Bw_Setswana_Language_Lessons.pdf"
+    },
+    {
+      "n": "tsweetswee",
+      "d": "Please.",
+      "use": "Politeness marker in requests.",
+      "src": "https://en.wikivoyage.org/wiki/Tswana_phrasebook"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Gaborone International Food and Drinks Market",
+      "d": "Food-and-drinks market at Bojanala Waterfront with coffee stall Kofi Botiq.",
+      "when": "November 2015",
+      "m": 11,
+      "city": "Gaborone",
+      "x": 0.979,
+      "y": -1.985,
+      "src": "https://www.thegazette.news/entertainment/power-cuts-and-low-turnout-nearly-ruin-gaborone-international-food-and-drinks-market/"
+    },
+    {
+      "n": "Music and Coffee with Goth Rose",
+      "d": "Annual second-week-of-February music, coffee and open-mic event at DJ Delicacy.",
+      "when": "February 2024",
+      "m": 2,
+      "city": "Gaborone",
+      "x": 0.979,
+      "y": -1.985,
+      "src": "https://www.mmegi.bw/lifestyle/a-celebration-of-artistic-expression/news"
+    },
+    {
+      "n": "Safari in the City",
+      "d": "Second edition at Protea Masa Square, featuring Amarula Ethiopian coffee.",
+      "when": "May 2023",
+      "m": 5,
+      "city": "Gaborone",
+      "x": 0.979,
+      "y": -1.985,
+      "src": "https://www.mmegi.bw/lifestyle/safari-in-the-city-lives-up-to-hype/news"
+    },
+    {
+      "n": "Wimpy Barista Championship",
+      "d": "Top 20 Wimpy baristas made espresso drinks in five minutes.",
+      "when": "November 2022",
+      "m": 11,
+      "city": "Moremi",
+      "x": 2.225,
+      "y": -0.203,
+      "src": "https://dailynews.gov.bw/news-detail/70246"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café latte",
+      "p": "P35",
+      "y": 2026,
+      "city": "Gaborone",
+      "src": "https://www.avanihotels.com/uploads/minor/avani/documents/vgab/avani-gaborone-resort-and-casino---the-pantry-menu.pdf"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "P32",
+      "y": 2026,
+      "city": "Gaborone",
+      "src": "https://daily-grind-cafe-kitchen.vercel.app/"
+    },
+    {"n": "Espresso", "p": "P22", "y": 2026, "city": "Gaborone", "src": "https://hikersbay.com/prices/botswana?lang=en"},
+    {
+      "n": "Reserve Roast Savanna Sunrise 250 g",
+      "p": "P105",
+      "y": 2026,
+      "city": "Botswana",
+      "src": "https://reserveroast.co.bw/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Coffee & Cork",
+      "city": "Gaborone",
+      "d": "Delivery service for locally roasted Reserve Roast coffee.",
+      "web": "https://coffeeandcork.co.bw/",
+      "src": "https://coffeeandcork.co.bw/"
+    },
+    {
+      "n": "Gaborone Coffee Company",
+      "city": "Gaborone",
+      "d": "In-country roaster; buy El Dorado, Wakanda, espresso blend or decaf.",
+      "src": "https://www.day9.coffee/roasters/gaborone-coffee-company"
+    },
+    {
+      "n": "Perfect Pour",
+      "city": "Gaborone",
+      "d": "Motswana-owned specialty café; buy handcrafted espresso drinks or mobile-truck coffee.",
+      "web": "https://www.perfectpour.co.bw/",
+      "src": "https://www.perfectpour.co.bw/"
+    },
+    {
+      "n": "Reserve Roast",
+      "city": "Botswana",
+      "d": "Local roaster; buy Savanna Sunrise 250 g whole bean.",
+      "web": "https://reserveroast.co.bw/",
+      "src": "https://reserveroast.co.bw/"
+    },
+    {
+      "n": "Romatic Coffee",
+      "city": "Gaborone",
+      "d": "Micro-roaster; buy roasted African and South American beans.",
+      "src": "https://www.brandbotswana.co.bw/wp-content/uploads/2020/10/BBPushaBWCatalogue2020.pdf"
+    },
+    {
+      "n": "Shepherd Tree Beverages",
+      "city": "Kololonkwaneng",
+      "d": "Heritage brand; buy caffeine-free motlopi/shepherd-tree coffee.",
+      "src": "https://www.brandbotswana.co.bw/wp-content/uploads/2020/10/BBPushaBWCatalogue2020.pdf"
+    }
+  ],
+  "history": [
+    {
+      "n": "Motlopi root coffee made at home, Kokong",
+      "y": "2011",
+      "s": 2011,
+      "d": "Tshepo Tokong of Kokong village began making Motlopi (Boscia albitrunca) root coffee for her household.",
+      "src": "https://dailynews.gov.bw/news-detail/18892"
+    },
+    {
+      "n": "Hills Agrochemicals begins coffee trial",
+      "y": "2015",
+      "s": 2015,
+      "d": "Hills Agrochemicals farm started with 300 Arabica trees from Ethiopia and Kenya; full production aimed for 2021.",
+      "src": "https://dailynews.gov.bw/news-detail/56720"
+    },
+    {
+      "n": "First commercial coffee planting",
+      "y": "2016",
+      "s": 2016,
+      "d": "Hill Botswana planted the first commercial coffee crop in Pandamatenga, Chobe.",
+      "src": "https://www.omwani.com/post/botswana-coffee-production-sourcing-guide"
+    },
+    {
+      "n": "First commercial coffee planting, Pandamatenga",
+      "y": "2016",
+      "s": 2016,
+      "d": "Hill van Schalkwyk planted the first commercial coffee crop in Pandamatenga village.",
+      "src": "https://www.omwani.com/post/botswana-coffee-production-sourcing-guide"
+    },
+    {
+      "n": "Backyard coffee planted in Mapoka",
+      "y": "2018",
+      "s": 2018,
+      "d": "Rex Mukokomani of Mapoka bought coffee seeds at a Totuma field day and planted them in his backyard.",
+      "src": "https://dailynews.gov.bw/news-detail/57455"
+    },
+    {
+      "n": "Romatic Coffee founded",
+      "y": "2018",
+      "s": 2018,
+      "d": "Gaborone micro-roaster Romatic Coffee launched, roasting African and Latin American beans.",
+      "src": "https://www.guardiansun.co.bw/Style/romantic-coffee-warms-hot-beverage-lovers"
+    },
+    {
+      "n": "Coffee planted at Tjikale Farm, Tshimoyapula",
+      "y": "2020",
+      "s": 2020,
+      "d": "Benjamin Phole planted coffee trees at his farm on the Serule-Tshimoyapula road, seeds sourced from Malawi.",
+      "src": "https://dailynews.gov.bw/news-detail/56458"
+    },
+    {
+      "n": "Motlopi Coffee commercialised",
+      "y": "2020",
+      "s": 2020,
+      "d": "Nomsa Dichabe began commercialising Lobatse-linked Motlopi Coffee in 300 g bottles.",
+      "src": "https://www.mmegi.bw/business/motlopi-coffee-meet-indigenous-java-roasters/news"
+    },
+    {
+      "n": "First Pandamatenga harvest and cupping",
+      "y": "2022",
+      "s": 2022,
+      "d": "Harvesting commenced at Pandamatenga; samples sent to South Africa for tasting and online sales planned.",
+      "src": "https://dailynews.gov.bw/news-detail/67055"
+    },
+    {
+      "n": "Perfect Pour registered",
+      "y": "2022",
+      "s": 2022,
+      "d": "Perfect Pour was registered in Gaborone as a Motswana youth-owned coffee business.",
+      "src": "https://www.perfectpour.co.bw/"
+    },
+    {
+      "n": "Recorded import year",
+      "y": "2022",
+      "s": 2022,
+      "d": "Botswana imported about 1.48 million kg of coffee products, mostly from South Africa.",
+      "src": "https://www.javawithoutborders.com/botswana-coffee/"
+    },
+    {
+      "n": "Roasted-coffee import year",
+      "y": "2023",
+      "s": 2023,
+      "d": "About 409,500 kg of roasted non-decaf coffee was imported, mostly from South Africa.",
+      "src": "https://www.javawithoutborders.com/botswana-coffee/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:bw-c60b496b"}
+}

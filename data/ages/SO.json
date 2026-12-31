@@ -1,0 +1,576 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "wrap", "c": "#f6f0e1", "s": "n", "f": "bare", "x": [["beads", "#d2b03a"]]},
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "sarong", "d": "#f6f0e1", "n": "L", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "camel", "c": "#d0ab74", "l": "bale"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Guntiino",
+          "White or coloured cotton cloth wrapped at the waist and knotted across the breast; glass-and-coral bead necklace and matching bracelets.",
+          "B",
+          [52, 47]
+        ],
+        "m": [
+          "Futa and go",
+          "White cotton cloth wrapped at the waist and a shorter length over the torso; bare legs, cowhide sandals, and a silver or amber charm.",
+          "B",
+          [24, 52]
+        ],
+        "h": [
+          "Aqal",
+          "A low, compact thatched hut with pale earth walls, a dry-grass roof and a small doorway; Mogadishu also had larger stone houses.",
+          "B",
+          [50, 51]
+        ],
+        "l": ["Somali camel", "One-humped, sandy-coated male carrying grain or cloth in a pack frame.", "B", [53, 50]],
+        "b": ["Dhow", "Wooden, lateen-sailed trading boat.", "B", [53, 50]]
+      }
+    },
+    "1850": {
+      "w": {"g": "wrap", "c": "#bccbca", "s": "n", "r": "bun", "f": "bare", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "sarong",
+        "d": "#dccaa4",
+        "n": "L",
+        "h": "turban",
+        "e": "#8a5f3c",
+        "m": 1,
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {"n": 2, "p": "rect", "w": "coral", "c": "#ead9b4", "r": "flat", "o": "sash", "z": "s"},
+      "l": {"k": "camel", "c": "#c79a5e"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Guntiino",
+          "Long cotton wrap wound around the body and knotted at the left shoulder, right shoulder free; married women cover their hair with a shash; white or red cloth, small earrings, rings or bracelets.",
+          "B",
+          [55, 56]
+        ],
+        "m": [
+          "Maro",
+          "White cotton tobe, a long sheet wrapped round the waist and over one shoulder; head bare or under an Arab-style turban; hide sandals with broad, upturned fronts.",
+          "B",
+          [57, 58]
+        ],
+        "h": [
+          "Daar",
+          "A compact square, two-storey coral-stone house, lime-and-sand joints, flat roof, plain doors and openings; pale pink-to-white masonry.",
+          "B",
+          [51, 54]
+        ],
+        "l": ["Camel", "Laden camelback carried goods inland, in small manageable packages.", "A", [59, 60]],
+        "b": [
+          "",
+          "Arab dhow; at Mogadishu, ships anchored offshore and small boats carried goods through the surf.",
+          "A",
+          [59, 60]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "dress",
+        "c": "#eae0c8",
+        "n": "L",
+        "h": "hijab",
+        "e": "#cbbfd0",
+        "f": "sandal",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "p": "stripe",
+        "l": "sarong",
+        "d": "#b7c6b0",
+        "q": "check",
+        "n": "L",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "h": {"n": 1, "p": "row", "f": 1, "w": "coral", "c": "#f6eedc", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Shuka",
+          "An ankle-length, loose button-front overcoat over a long dress of light cloth; a khimar covers hair, neck and upper chest. Simple sandals, hair covered, little visible jewellery.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Macawiis",
+          "Checked or striped woven waist-wrap with a button-down shirt; a snug embroidered koofiyad or bare head, cropped hair, trimmed beard and simple leather sandals.",
+          "B",
+          [62, 63]
+        ],
+        "h": [
+          "Daar",
+          "A one- to three-storey northern coastal stone house, coral-limestone walls usually whitewashed, flat roof and enclosed courtyard, with few small openings; adjoining homes stand close together.",
+          "B",
+          [61]
+        ],
+        "s": [
+          "Tabakaayo",
+          "A one-storey market kiosk, a compact rectangular booth with a flat top and open serving front; pale plaster or timber walls, dark doorway, small street-facing openings, no projecting awning.",
+          "B",
+          [36]
+        ],
+        "l": [
+          "Private freight lorry",
+          "A heavy road truck with cab and cargo bed, rubber wheels, commonly carrying internal freight.",
+          "A",
+          [64]
+        ],
+        "b": ["", "Somali Shipping Agency small general-cargo ship.", "A", [64]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#e3cf9f", "n": "L", "s": "s", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8a7560", "s": "s", "r": "crop", "b": 2, "f": "sandal"},
+      "h": {"n": 1, "p": "rect", "w": "tin", "c": "#a9a8a2", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "tiny", "z": "s"},
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "arch", "x": ["ver"], "z": "l", "sh": 1},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["espresso", "p", "#fffaf0"],
+      "say": {
+        "w": [
+          "Baati",
+          "A loose, ankle-length cotton dress for work, with a garbasaar draped over the head and shoulders; modest, lightly patterned cloth, hair covered, simple flat sandals and little jewellery.",
+          "B",
+          [68, 69]
+        ],
+        "m": [
+          "Shaati iyo surwaal",
+          "A loose light shirt and long trousers in plain cotton; bareheaded, short-haired, with a close-trimmed beard and simple leather sandals.",
+          "B",
+          [70]
+        ],
+        "h": [
+          "Jingad",
+          "A small, single-storey dwelling of corrugated iron sheets, with a plain doorway and small windows; dull grey metal walls and roof.",
+          "B",
+          [66, 67]
+        ],
+        "s": [
+          "Arbe",
+          "A Mogadishu café front with broad arched windows opening the room toward the street; its arches recall the rounded white market porches of old Xamar Weyne.",
+          "A",
+          [65]
+        ],
+        "l": ["Lorry", "A heavy road truck carrying sacks or boxed cargo from the port inland.", "B", [71, 72]],
+        "b": ["Coastal cargo ship", "A working cargo vessel serving Mogadishu port.", "B", [71, 72]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e3bd62",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {
+          "g": "point",
+          "h": "pot",
+          "r": "botanist",
+          "s": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#f6f0e1",
+            "x": [["frock", "#433f49"], ["vest", "#ece1c8"]]
+          }
+        },
+        {"g": "walk", "h": "pen"},
+        {"g": "point"}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#f6f0e1", "x": [["frock", "#433f49"], ["vest", "#ece1c8"]]},
+      "th": ["ink", "branch", "seeds", "specimen"],
+      "sky": "day",
+      "snd": ["pen", "paper", "cups", "chairs"],
+      "nm": "Uppsala University Botanical Garden, Uppsala",
+      "wd": "Coffea arabica",
+      "o": "SE",
+      "at": [59.858, 17.645],
+      "say": {
+        "p": [
+          "Uppsala University Botanical Garden, Uppsala",
+          "The low, yellow-painted orangery has a central glazed house with small side-houses; divided glass roof and front door face a gravel apron, with potted plants and formal beds on either side.",
+          "B",
+          [25, 26]
+        ],
+        "w": [
+          "Botanist examines the shrub and writes",
+          "Dark wool collarless coat, pale waistcoat, white linen shirt, knee breeches, white stockings, low square-toed shoes; tied-back hair, bareheaded indoors, quill in hand.",
+          "B",
+          [27, 28]
+        ],
+        "t": [
+          "Coffea arabica",
+          "An evergreen shrub 8–12 feet tall, single stem and long drooping branches; opposite laurel-like leaves, white jasmine-shaped flowers and red cherry-like berries with two hard seeds.",
+          "B",
+          [29, 30]
+        ],
+        "x": [0, "Species Plantarum, p. 172, 1753; Uppsala.", [25, 30]]
+      }
+    },
+    "1": {
+      "who": [{"g": "read", "h": "ledger"}, {"g": "point", "h": "ledger"}],
+      "no": ["rows"],
+      "th": ["book"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "wind", "birds"],
+      "wd": "BRITISH SOMALILAND AND SOKOTRA",
+      "at": [9.867, 44.917],
+      "say": {"x": [0, "Prepared for the 1919 Peace Conference; issued London, 1920.", [31, 32]]}
+    },
+    "2": {
+      "who": [{"g": "crank", "r": "roaster"}, {"g": "pour", "h": "scoop", "w": 0}],
+      "no": ["packets", "tins"],
+      "th": ["roaster"],
+      "sky": "day",
+      "snd": ["beans", "cups", "fire", "street"],
+      "say": {"x": [0, "Family roasting dates to the 1970s; business re-established in 2012.", [33]]}
+    },
+    "3": {
+      "who": [{"g": "hoe", "h": "hoe", "r": "grower"}, {"g": "plant"}],
+      "th": ["hoe", "seeds"],
+      "sky": "day",
+      "wx": ["mist", "wet"],
+      "snd": ["hoe", "beans", "birds", "voices"],
+      "at": [10.736, 47.245],
+      "say": {"x": [0, "Late-regime planting, circa 1989.", [34, 35]]}
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "w": 0, "r": "porter"}, {"g": "point", "h": "pot", "w": 0, "r": "trader"}, {"g": "point", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "th": ["ledger", "sack"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["surf", "gulls", "voices", "sack"],
+      "nm": "Port of Mogadishu, Mogadishu",
+      "at": [2.029, 45.345],
+      "say": {
+        "p": [
+          "Port of Mogadishu, Mogadishu",
+          "Long, single-storey concrete transit shed, corrugated-metal roof, broad loading doors, small high windows, pale walls; quay and sea left, open cargo yard right, hard concrete ground with rubble.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "Scores of male stevedores lift sacks; a clerk tallies the manifest; a trader hands over papers. Pale cotton shirts, dark trousers or bright macawiis, white Banaadir caps, short dark hair, sandals; clerk holds pencil and ledger.",
+          "B",
+          [37, 24]
+        ],
+        "t": [
+          "Alexander II",
+          "Steel cargo ship, long low hull and deckhouse; its February 1993 manifest lists 3,000 sacks of coffee and tea together. Coarse-jute coffee sacks, about 60 kg; porters shift them on a two-wheel handcart with iron wheels.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "Mogadishu Port, Mogadishu.", [36, 39]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "pour", "h": "scoop", "w": 0, "r": "operator"}, {"g": "stamp", "h": "box", "w": 0, "r": "packer"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "th": ["roaster", "bottle", "packets"],
+      "sky": "day",
+      "snd": ["fire", "steam", "beans", "machine"],
+      "nm": "Banadiria Coffee processing unit, Mogadishu",
+      "at": [2.036, 45.312],
+      "say": {
+        "p": [
+          "Banadiria Coffee processing unit, Mogadishu",
+          "Modest single-storey concrete-block workshop, corrugated-sheet roof, wide metal door, high barred windows; pale walls, bare yard and low neighboring workshops on either side, dusty cement ground.",
+          "C",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Two men: one feeds beans to the roaster, one fills and seals pouches. Light cotton shirts, loose dark trousers or bright macawiis, white Banaadir caps, short dark hair, sandals; one holds a scoop, the other a pouch.",
+          "C",
+          [33, 40]
+        ],
+        "t": [
+          "Drum roaster",
+          "Compact dark-steel frame, horizontal cylinder turning above a burner, feed hopper, cooling tray and exhaust; beside it, a hand-sized rectangular opaque plastic pouch, heat-sealed at top, about palm-wide.",
+          "C",
+          [33, 42]
+        ],
+        "x": [0, "Banadiria Coffee Roasters, Mogadishu.", [40, 41]]
+      }
+    },
+    "6": {
+      "who": [
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "patron"},
+        {"g": "serve", "r": "baker"}
+      ],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#8a7560", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["espresso", "grinder2", "cake", "letter"],
+      "sky": "late",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "at": [2.037, 45.344],
+      "say": {
+        "w": [
+          "Two cofounders",
+          "Najiib prepares coffee; Amal oversees the bakery; patrons sit, sip and share cake. Najiib wears a cotton shirt, trousers and closed shoes; Amal a long colorful dress, headscarf and sandals.",
+          "B",
+          [43, 44]
+        ],
+        "t": [
+          "Espresso machine",
+          "Counter-high metal body, group head and steam wand; grinder with hopper; branded paper cups and small ceramic cups; cake slices on plates beside work tables.",
+          "B",
+          [45, 44]
+        ],
+        "x": [1, "February 2019, not May.", [45, 43]]
+      }
+    },
+    "7": {
+      "who": [
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "point", "h": "pot", "r": "roaster"},
+        {"g": "serve", "h": "cup", "r": "visitor"}
+      ],
+      "pw": {"g": "dress", "c": "#e3cf9f", "n": "M", "f": "sandal"},
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "p": "embr",
+        "l": "trouser",
+        "d": "#8a7560",
+        "s": "s",
+        "h": "knit",
+        "e": "#cbbfd0",
+        "r": "crop"
+      },
+      "th": ["roaster", "cups", "packets"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["grinder", "steam", "voices", "cups"],
+      "say": {
+        "w": [
+          "",
+          "Roasters display products; baristas demonstrate brewing; visitors watch and sample. Men wear cotton shirts with trousers or ma’awiis and embroidered caps; women wear long loose dresses and headscarves, patterned cloth and sandals.",
+          "B",
+          [46, 47]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1559, 1793, "flag-of-ottoman-empire-1517-1793", "Ottoman Empire", 0],
+    [1695, 1911, "geledi-sultanante-flag", "Sultanate of Geledi", 0],
+    [1889, 1941, "flag-of-italy-1861-1946-crowned", "Kingdom of Italy", 0],
+    [1903, 1950, "flag-of-british-somaliland-19031950", "British Somaliland", 0],
+    [1970, 1990, "flag-of-somalia", "Flag of Somalia", 0],
+    [2000, 9999, "flag-of-somalia", "Flag of Somalia", 0]
+  ],
+  "far": {
+    "SE": {
+      "n": "Sweden",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "sv",
+      "la": 65.859,
+      "g": "no",
+      "f": [
+        [1663, 1685, "flag-of-sweden", "Swedish merchant flag", 4],
+        [1761, 1813, "sweden-1761-army-fleet", "Archipelago Fleet ensign", 3],
+        [1815, 1823, "svensk-flagg-1815", "Swedish civil/merchant flag", 4],
+        [1818, 1823, "swedish-and-norwegian-merchant-flag-1818-1844", "Sweden–Norway distant-waters merchant ensign", 4],
+        [1844, 1905, "swedish-civil-ensign-18441905", "Swedish civil ensign with the Union mark", 4],
+        [
+          1844,
+          1905,
+          "jack-of-sweden-and-norway-18441905",
+          "Sweden-Norway Union Jack, naval jack and diplomatic flag",
+          0
+        ],
+        [2000, 9999, "flag-of-sweden", "Swedish civil, national and state flag", 1]
+      ],
+      "ages": {
+        "1700": {
+          "w": {
+            "g": "blouse",
+            "c": "#ebe0c5",
+            "l": "skirt",
+            "d": "#b0392f",
+            "n": "L",
+            "h": "kerchief",
+            "e": "#4b6fa0",
+            "x": [["jacket", "#b0392f"], ["apron", "#ebe0c5"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#8a7560",
+            "h": "felt",
+            "e": "#b0392f",
+            "r": "long",
+            "f": "boot",
+            "x": [["frock", "#d9c8a2"], ["vest", "#4b6fa0"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "w": "plank",
+            "c": "#b0493a",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 2,
+            "p": "rect",
+            "w": "plank",
+            "c": "#a8482f",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "x": ["noawn"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "horsecart", "c": "#7a4a2e", "l": "sack"},
+          "b": {"k": "sloop"},
+          "say": {
+            "w": [
+              "Kvinna",
+              "Linen särk, wool skirt, red knitted jacket and broad white linen apron; blue cotton headcloth over tucked hair, wool stockings, leather shoes, little jewellery.",
+              "B",
+              ["https://www.ikfoundation.org/itextilis/linen-wool-cotton-and-silk-garments.html"]
+            ],
+            "m": [
+              "",
+              "Grey homespun wadmal coat, grey or blue waistcoat, linen shirt and knee breeches; wool stockings, leather boots, red felt hat, hair tied back and clean-shaven.",
+              "B",
+              [
+                "https://www.ikfoundation.org/itextilis/linen-wool-cotton-and-silk-garments.html",
+                "https://ltu.diva-portal.org/smash/get/diva2:1814922/FULLTEXT01.pdf"
+              ]
+            ],
+            "h": [
+              "Trähus",
+              "Modest two-storey timber dwelling, red-painted plank walls, pitched tiled roof, small-paned windows and a plain timber door.",
+              "B",
+              [
+                "https://www.stadsholmen.se/app/uploads/2018/09/Krigsmanskassan17_korr1.pdf",
+                "https://stockholmskallan.stockholm.se/teman/arkitektur/barock"
+              ]
+            ],
+            "s": [
+              "Kaffehus",
+              "Two-storey timber street house, painted red-ochre frontage, pitched tiled roof, small-paned windows and glazed ground-floor door; plain shuttered serving opening, no projecting awning.",
+              "B",
+              [
+                "https://www.stadsholmen.se/app/uploads/2018/09/Krigsmanskassan17_korr1.pdf",
+                "https://library.oapen.org/bitstream/handle/20.500.12657/100440/1800.pdf?isAllowed=y&sequence=1"
+              ]
+            ],
+            "l": [
+              "Tvåhjulig kärra",
+              "Plain unpainted wooden cart with wooden wheels, horse-drawn and carrying sacks.",
+              "B",
+              [
+                "https://www.varfshistoriska.se/wp-content/uploads/2021/12/2021-Nr-3.pdf",
+                "https://www.bahs.org.uk/AGHR/ARTICLES/61_1_4_bergenfeldt.pdf"
+              ]
+            ],
+            "b": [
+              "Vedjakt",
+              "Wooden gaff-rigged sailing boat, tall mast, large mainsail and bowsprit.",
+              "B",
+              [
+                "https://www.varfshistoriska.se/wp-content/uploads/2021/12/2021-Nr-3.pdf",
+                "https://www.bahs.org.uk/AGHR/ARTICLES/61_1_4_bergenfeldt.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

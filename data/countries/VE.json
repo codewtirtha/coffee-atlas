@@ -1,0 +1,1206 @@
+{
+  "iso": "VE",
+  "name": "Venezuela",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "yes",
+  "culture": "Coffee was Venezuela's chief export until the 1920s oil boom, when the sector collapsed; it was revived among small Andean and coastal-range farmers. Daily drinking centers on the guayoyo, a light cloth-filtered black coffee sweetened with papelón, plus milk drinks like marrón and con leche.",
+  "cultureSrc": "https://dailyextraction.com/world/venezuela/",
+  "growing": "Government (CVC, 2026): 216,200 tonnes nationwide, led by Lara (41,000 t) and Portuguesa (38,260 t), plus Táchira, Trujillo, Mérida. FAO estimates 58,268 t (2024); figures are disputed across sources.",
+  "growingSrc": "https://mippci.gob.ve/produccion-de-cafe-en-venezuela-crece-y-apunta-a-la-exportacion-global/",
+  "capital": "Caracas",
+  "lang": "es-MX",
+  "top": 3036,
+  "tonnes": [30000, "2023/24"],
+  "intro": {"year": "c. 1730", "sort": 1730, "by": "José Gumilla"},
+  "beans": [
+    {
+      "n": "Typica (Criollo)",
+      "sp": "Coffea arabica",
+      "where": "Andes & coastal range",
+      "note": "First variety cultivated in Venezuela since the 18th century; tall, shade-loving",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/01/Cafe-de-Lara-Resolucion-790.pdf",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Andes, Lara",
+      "note": "Traditional arábica, incorporated in the 19th century; sweet cup",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Coffea arabica",
+      "where": "Mérida, Andes",
+      "note": "Dwarf Bourbon mutation; compact, productive; common in Mérida",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catuaí",
+      "sp": "Coffea arabica",
+      "where": "Widespread",
+      "note": "Mundo Novo × Caturra; was the dominant variety until ~a decade ago",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/01/Cafe-de-Lara-Resolucion-790.pdf",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Monteclaro",
+      "sp": "Coffea arabica",
+      "where": "Andes",
+      "note": "INIA Táchira selection, patented 2013; rust-tolerant, high yield; important regional variety",
+      "src": "https://varieties.worldcoffeeresearch.org/varieties/monte-claro",
+      "shape": "arabica"
+    },
+    {
+      "n": "Caripe",
+      "sp": "Coffea arabica",
+      "where": "Monagas (Caripe)",
+      "note": "Natural Typica × Bourbon cross identified 1956; first Venezuelan variety in WCR catalogue (2023)",
+      "src": "https://varieties.worldcoffeeresearch.org/varieties/caripe",
+      "shape": "arabica",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "Araguaney",
+      "sp": "Coffea arabica",
+      "where": "Andes",
+      "note": "INIA selection released with Monteclaro; named after national tree",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "arabica"
+    },
+    {
+      "n": "INIA 01",
+      "sp": "Coffea arabica",
+      "where": "Andes",
+      "note": "Earlier INIA rust-tolerant line, registered 2001",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Castillo",
+      "sp": "Coffea arabica",
+      "where": "Portuguesa, Táchira",
+      "note": "Colombian Cenicafé rust-resistant line, introduced 21st century",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor / Sarchimor",
+      "sp": "Coffea arabica",
+      "where": "Various",
+      "note": "Timor Hybrid crosses; productive, rust-resistant",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Villa Nueva",
+      "sp": "Coffea arabica",
+      "where": "Mérida, Táchira",
+      "note": "Modern local selection from Andean research centers; clean, sweet cup",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/01/Cafe-de-Lara-Resolucion-790.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta (C. canephora)",
+      "sp": "Coffea canephora",
+      "where": "Lowlands",
+      "note": "Grown in small lowland lots",
+      "src": "https://emmevigroup.com/en/venezuelan-coffee/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Tabi",
+      "sp": "Coffea arabica",
+      "where": "Trujillo, especially Boconó",
+      "note": "Prize-winning Trujillo variety; washed Tabi scored 90.38 in 2025 EICEV.",
+      "src": "https://dailyextraction.com/world/venezuela/trujillo/",
+      "shape": "arabica",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Hybrido de Timor"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "Mundo Novo",
+      "sp": "Coffea arabica",
+      "where": "Caripe, Monagas",
+      "note": "Eastern Venezuelan field cultivar grown in Caripe valley lots.",
+      "src": "https://emmevigroup.com/en/origins/caripe-monagas/",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "Colombia 27",
+      "sp": "Coffea arabica",
+      "where": "Carabobo, Lara, Portuguesa, Miranda, Trujillo",
+      "note": "Venezuelan hybrid developed in 2000; yellow cherry, good body, peach and cashew fruit notes.",
+      "src": "https://landed.coffee/el-recreo-coffee-estate/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Geisha / Gesha",
+      "sp": "Coffea arabica",
+      "where": "Mérida, Táchira, Carabobo, Miranda",
+      "note": "Rare high-altitude variety; Mérida Geisha won 2025 national gold cup with 91.54 points.",
+      "src": "https://dailyextraction.com/world/venezuela/merida/",
+      "shape": "geisha"
+    },
+    {
+      "n": "Bronceado",
+      "sp": "Coffea arabica",
+      "where": "Western Carabobo, Hacienda El Recreo",
+      "note": "Specialty estate cultivar at El Recreo, processed in separated shade and sun lots.",
+      "src": "https://landed.coffee/el-recreo-coffee-estate/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Cenicafé",
+      "sp": "Coffea arabica",
+      "where": "Miranda and Trujillo",
+      "note": "Traditional foreign cultivar listed in Café de Miranda and Trujillo portfolios.",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/05/BPI_640-CAFE-DE-MIRANDA.pdf?x79822=",
+      "shape": "arabica"
+    },
+    {
+      "n": "Costa Rica",
+      "sp": "Coffea arabica",
+      "where": "Miranda",
+      "note": "Modern foreign cultivar included in Miranda's protected coffee variety list.",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/05/BPI_640-CAFE-DE-MIRANDA.pdf?x79822=",
+      "shape": "arabica"
+    },
+    {
+      "n": "Festival",
+      "sp": "Coffea arabica",
+      "where": "Colonia Tovar, Aragua; Miranda",
+      "note": "Colonia Tovar washed lot scored 84.25 with white flowers, caramel and molasses.",
+      "src": "https://www.coffeelosandes.com/en/products/current/festival-colonia-tovar/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Wush Wush",
+      "sp": "Coffea arabica",
+      "where": "Mérida, Mucucay and DARU farms",
+      "note": "Natural and honey experimental lots; catalogue cites berries, cacao nibs, honey and liqueur-like notes.",
+      "src": "https://www.coffeelosandes.com/en/cafe-y-ciencia/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Java",
+      "sp": "Coffea arabica",
+      "where": "Mérida, Mucucay Coffee Farm",
+      "note": "Natural specialty lot with honey, citric, berries, cacao and spice notes; award-winning competition coffee.",
+      "src": "https://www.coffeelosandes.com/en/cafe-y-ciencia/",
+      "shape": "geisha"
+    },
+    {
+      "n": "Pacamara",
+      "sp": "Coffea arabica",
+      "where": "Mérida and Trujillo",
+      "note": "Listed among Mérida and Trujillo specialty varieties on importer origin page.",
+      "src": "https://origin2u.eu/venezuela-origin/",
+      "shape": "pacamara",
+      "par": [["hybrid of", "Maragogype"], ["hybrid of", "Pacas"]]
+    },
+    {
+      "n": "Pache",
+      "sp": "Coffea arabica",
+      "where": "Trujillo",
+      "note": "Named in Trujillo variety list for mountain specialty lots.",
+      "src": "https://origin2u.eu/venezuela-origin/",
+      "shape": "arabica",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "San Ramon",
+      "sp": "Coffea arabica",
+      "where": "Trujillo",
+      "note": "Named in Trujillo variety list for Andean specialty lots.",
+      "src": "https://origin2u.eu/venezuela-origin/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Arara",
+      "sp": "Coffea arabica",
+      "where": "Trujillo",
+      "note": "Named in Trujillo variety list for Andean specialty lots.",
+      "src": "https://origin2u.eu/venezuela-origin/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Mundo Nuevo",
+      "sp": "Coffea arabica",
+      "where": "Miranda",
+      "note": "Listed among Miranda's 15 genetic materials for coffee production.",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/05/BPI_640-CAFE-DE-MIRANDA.pdf?x79822=",
+      "shape": "arabica"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:biscucuy-portuguesa-venezuela",
+      "n": "Biscucuy, Portuguesa",
+      "x": -2.235,
+      "y": 1.966,
+      "area": "Biscucuy, Chabasquén and Ospino, Portuguesa",
+      "alt": "600–1,600 m; higher plots around Biscucuy and Chabasquén",
+      "lo": 600,
+      "hi": 1600,
+      "harvest": "October to March",
+      "months": [1, 2, 3, 10, 11, 12],
+      "proc": "Washed and natural; washed lots fermented and sun-dried, naturals dried as whole cherry",
+      "vars": "Typica, Bourbon, Caturra, Catuaí, Castillo, Colombia 27, Catimor, Monteclaro",
+      "cup": "Balanced, sweet and soft; medium body, gentle acidity; naturals add chocolate and ripe fruit.",
+      "near": "Biscucuy",
+      "lat": 9.35944,
+      "lon": -69.9839,
+      "visit": "Take Biscucuy's Ruta del Café for farm visits, processing demos, barismo and Danza del Café.",
+      "src": "https://emmevigroup.com/en/origins/portuguesa/"
+    },
+    {
+      "id": "region:bocono-trujillo-venezuela",
+      "n": "Boconó, Trujillo",
+      "x": -2.412,
+      "y": 1.896,
+      "area": "Boconó, El Carmen, Mosquey, Burbusay and other Boconó parishes, Trujillo",
+      "alt": "1,000–2,500 m; reference 1,225 m",
+      "lo": 1000,
+      "hi": 2500,
+      "harvest": "About August in some areas; main season to mid-March",
+      "months": [3, 8],
+      "proc": "Washed, honey and natural; selective hand picking",
+      "vars": "Castillo, Caturra, Bourbon, Tabi, Typica, Monte Claro",
+      "cup": "Peach, lemon, grapefruit, plum, nuts, spice and dark chocolate; balanced acidity and good body.",
+      "near": "Boconó",
+      "lat": 9.25385,
+      "lon": -70.25105,
+      "visit": "Visit small family farms along Boconó's coffee route; see shade farms, picking and washing.",
+      "src": "https://dailyextraction.com/world/venezuela/trujillo/"
+    },
+    {
+      "id": "region:cafe-y-ciencia-farms-merida-venezuela",
+      "n": "Café y Ciencia farms, Mérida",
+      "x": -3.023,
+      "y": 1.45,
+      "area": "Mérida premium farms, including DARU and Mucucay",
+      "alt": "2,020 m at DARU Farm and Mucucay Coffee Farm",
+      "lo": 2020,
+      "hi": 2020,
+      "harvest": "2025/26 harvest",
+      "proc": "Washed, natural and experimental honey processes",
+      "vars": "Gesha, Wush Wush, Java, Bourbon Rosado, Pink Bourbon",
+      "cup": "Gesha: jasmine, lemongrass, bergamot, cardamom; Wush Wush: berries, cacao nibs, honey; Java: honey, citrus, berries, cacao.",
+      "near": "Mérida",
+      "lat": 8.57899,
+      "lon": -71.16922,
+      "visit": "Request samples or farm visits through the Café y Ciencia producer network.",
+      "src": "https://www.coffeelosandes.com/en/cafe-y-ciencia/"
+    },
+    {
+      "id": "region:caripe-monagas-venezuela",
+      "n": "Caripe, Monagas",
+      "x": 1.762,
+      "y": 2.558,
+      "area": "Caripe valley and Cumanacoa, Monagas/Sucre, Turimiquire massif",
+      "alt": "700–1,400 m; much between 800 and 1,300 m",
+      "lo": 700,
+      "hi": 1400,
+      "harvest": "September to January",
+      "months": [1, 9, 10, 11, 12],
+      "proc": "Washed and natural under forest shade",
+      "vars": "Caripe, Typica, Bourbon, Mundo Novo, Caturra",
+      "cup": "Sweet and fragrant; chocolate, brown sugar or cane honey, silky body, gentle citrus acidity.",
+      "near": "Cumanacoa",
+      "lat": 10.25056,
+      "lon": -63.91938,
+      "visit": "Explore the Caripe valley farms and eastern coffee communities around the Turimiquire foothills.",
+      "src": "https://emmevigroup.com/en/origins/caripe-monagas/"
+    },
+    {
+      "id": "region:colonia-tovar-aragua-venezuela",
+      "n": "Colonia Tovar, Aragua",
+      "x": -0.658,
+      "y": 2.551,
+      "area": "Colonia Tovar, municipality Tovar, Aragua",
+      "alt": "1,800 m sample; town around 1,800 m",
+      "lo": 1800,
+      "hi": 1800,
+      "harvest": "2025/26 harvest",
+      "proc": "Washed",
+      "vars": "Festival, Castillo, Bourbon",
+      "cup": "Festival lot: white flowers, caramel, molasses, tea-like mouthfeel; Castillo lot: chocolatey, bright citric acidity.",
+      "near": "Aragua (Maracay)",
+      "lat": 10.24694,
+      "lon": -67.59583,
+      "visit": "Combine German-colony town tourism with local coffee farms and agricultural routes.",
+      "src": "https://www.coffeelosandes.com/en/products/current/festival-colonia-tovar/"
+    },
+    {
+      "id": "region:eastern-region-venezuela",
+      "n": "Eastern Region",
+      "x": 1.859,
+      "y": 1.888,
+      "alt": "1,000–1,200m (3,300–3,900ft)",
+      "lo": 1000,
+      "hi": 1200,
+      "harvest": "September–March",
+      "months": [1, 2, 3, 9, 10, 11, 12],
+      "vars": "Typica, Bourbon, Mundo Novo, Caturra",
+      "lat": 9.24694,
+      "lon": -63.77961
+    },
+    {
+      "id": "region:el-pabellon-tachira-venezuela",
+      "n": "El Pabellón, Táchira",
+      "x": -3.728,
+      "y": 0.914,
+      "area": "El Pabellón, Táchira",
+      "alt": "1,500 m at El Tirol plot",
+      "lo": 1500,
+      "hi": 1500,
+      "harvest": "2025/26 harvest",
+      "proc": "Washed",
+      "vars": "Geisha",
+      "cup": "Washed Geisha cupped at 87.5; specialty highland profile",
+      "near": "Tachira (San Cristobal)",
+      "lat": 7.76694,
+      "lon": -72.225,
+      "visit": "Seek out documented micro-plot farms such as El Tirol through specialty roaster networks.",
+      "src": "https://www.coffeelosandes.com/en/regions/"
+    },
+    {
+      "id": "region:el-recreo-carabobo-venezuela",
+      "n": "El Recreo, Carabobo",
+      "x": -0.93,
+      "y": 2.495,
+      "area": "Western Carabobo, Hacienda El Recreo",
+      "alt": "900–1,600 m; estate ranges 700–1,600 m",
+      "lo": 700,
+      "hi": 1600,
+      "harvest": "Commercial harvest from 2022",
+      "proc": "Natural, honey and experimental washed; post-harvest centres on estate",
+      "vars": "Colombia 27, Bronceado, Geisha",
+      "cup": "Specialty lots separated by variety, maturity and shade; natural lots scored well in farm trials",
+      "near": "Carabobo (Valencia)",
+      "lat": 10.16202,
+      "lon": -68.00765,
+      "visit": "Visit the restored specialty estate for coffee and cacao processing demonstrations.",
+      "src": "https://landed.coffee/el-recreo-coffee-estate/"
+    },
+    {
+      "id": "region:guatire-and-altagracia-de-la-montana-miranda-venezuela",
+      "n": "Guatire and Altagracia de la Montaña, Miranda",
+      "x": 0.035,
+      "y": 2.702,
+      "area": "Guatire, Altagracia de la Montaña, Paracoto, Cecilio Acosta, El Hatillo, Guarenas, Baruta, Carrizal",
+      "alt": "1,115–1,800 m across microregions",
+      "lo": 1115,
+      "hi": 1800,
+      "harvest": "November to February",
+      "months": [1, 2, 11, 12],
+      "proc": "Selective hand harvest; mountain shade systems",
+      "vars": "Colombia 27, Cenicafé, Costa Rica, Festival, Mundo Nuevo, Geisha",
+      "cup": "Microregion profiles include peach, cacao, caramel, red fruit, orange and nuts.",
+      "near": "Guatire",
+      "lat": 10.474,
+      "lon": -66.54241,
+      "visit": "Use Miranda's coffee route to visit highland parishes and producer training sites.",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/05/BPI_640-CAFE-DE-MIRANDA.pdf?x79822="
+    },
+    {
+      "id": "region:guarico-lara-venezuela",
+      "n": "Guárico, Lara",
+      "x": -0.551,
+      "y": 1.667,
+      "area": "Guárico, Lara, including Hacienda Don Jesús",
+      "alt": "1,200–1,800 m for roasted coffee lots",
+      "lo": 1200,
+      "hi": 1800,
+      "harvest": "2025/26 harvest",
+      "proc": "Washed and natural depending on lot",
+      "vars": "Caturra, Catimor, Catuaí, Villanueva, Monte Claro, Colombia 27",
+      "cup": "Family-farm specialty coffee; washed or natural lots with chocolate and sweetness",
+      "near": "Guarico (Calabozo)",
+      "lat": 8.92416,
+      "lon": -67.42929,
+      "visit": "Visit producer association Brisas del Gil and family agroforestry farms around Guárico.",
+      "src": "https://www.coffeelosandes.com/en/regions/"
+    },
+    {
+      "id": "region:miranda-highlands-venezuela",
+      "n": "Miranda highlands",
+      "x": -0.257,
+      "y": 2.619,
+      "area": "Guaicaipuro, Los Salías, Carrizal, Baruta, El Hatillo, Sucre, Plaza, Zamora, Miranda",
+      "alt": "1,115–1,800 m",
+      "lo": 1115,
+      "hi": 1800,
+      "harvest": "November to February",
+      "months": [1, 2, 11, 12],
+      "proc": "Selective harvest; washed specialty processing in current programme",
+      "vars": "Colombia 27, Cenicafé, Costa Rica, Festival, Mundo Nuevo, Geisha",
+      "cup": "Durazno, orange, mandarin, cacao, nuts, honey, red fruit, tea, lemon, caramel, flowers.",
+      "near": "Carrizal",
+      "lat": 10.34985,
+      "lon": -66.98632,
+      "visit": "Follow Ruta del Café Mirandino through municipalities near Caracas for farms and training centres.",
+      "src": "https://sapi.gob.ve/wp-content/uploads/2026/05/BPI_640-CAFE-DE-MIRANDA.pdf?x79822="
+    },
+    {
+      "id": "region:mocoties-merida-venezuela",
+      "n": "Mocotíes, Mérida",
+      "x": -3.411,
+      "y": 1.288,
+      "area": "Mocotíes valley around Tovar and Santa Cruz de Mora; Zea, Campo Elías, La Azulita",
+      "alt": "300–400 m foothills to 2,020 m",
+      "lo": 300,
+      "hi": 2020,
+      "harvest": "1 October to mid-March",
+      "months": [3, 10],
+      "proc": "Washed, natural and honey",
+      "vars": "Villa Nueva, Castillo, Catuaí, Monte Claro, INIA 01, Caturra, Geisha",
+      "cup": "High jasmine aroma, lemongrass citrus acidity, intense cacao, great sweetness, body and balance.",
+      "near": "Tovar",
+      "lat": 8.33015,
+      "lon": -71.75277,
+      "visit": "Visit Mocotíes coffee towns, high farms and the Mérida coffee cluster's demonstration farms.",
+      "src": "https://dailyextraction.com/world/venezuela/merida/"
+    },
+    {
+      "id": "region:north-central-region-venezuela",
+      "n": "North Central Region",
+      "alt": "1,000–1,200m (3,300–3,900ft)",
+      "lo": 1000,
+      "hi": 1200,
+      "harvest": "September–March",
+      "months": [1, 2, 3, 9, 10, 11, 12],
+      "vars": "Typica, Bourbon, Mundo Novo, Caturra"
+    },
+    {
+      "id": "region:rubio-tachira-venezuela",
+      "n": "Rubio, Táchira",
+      "x": -3.815,
+      "y": 0.872,
+      "area": "Rubio and surrounding Táchira Andes near the Colombian border",
+      "alt": "800–1,600 m",
+      "lo": 800,
+      "hi": 1600,
+      "harvest": "October to February",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed",
+      "vars": "Monteclaro, Typica, Bourbon, Caturra, Castillo, Colombia 27",
+      "cup": "Rich acidity, medium body and occasional fruitiness; close to neighbouring Colombian coffees.",
+      "near": "Rubio",
+      "lat": 7.70156,
+      "lon": -72.35551,
+      "visit": "Visit historic Andean coffee town Rubio and border-region farms; trace old Maracaibo trade routes.",
+      "src": "https://emmevigroup.com/en/origins/rubio-tachira/"
+    },
+    {
+      "id": "region:sanare-and-moran-lara-venezuela",
+      "n": "Sanare and Morán, Lara",
+      "x": -2.015,
+      "y": 2.227,
+      "area": "Sanare, Morán, Iribarren, Palavecino and Guarico, Lara",
+      "alt": "800–1,700 m",
+      "lo": 800,
+      "hi": 1700,
+      "harvest": "1 October to mid-March; some areas finish later",
+      "months": [3, 10],
+      "proc": "Washed, natural and honey; much shade-grown",
+      "vars": "Caturra, Catuaí, Bourbon, Monte Claro",
+      "cup": "Cacao, chocolate, papelón, caramel, brown sugar, orange, mandarin, lemon and red fruit.",
+      "near": "Sanare",
+      "lat": 9.75209,
+      "lon": -69.6524,
+      "visit": "Use Lara's coffee tourism route near Sanare for farms, cuppings and mountain walks.",
+      "src": "https://dailyextraction.com/world/venezuela/lara/"
+    },
+    {
+      "id": "region:santa-cruz-de-mora-merida-venezuela",
+      "n": "Santa Cruz de Mora, Mérida",
+      "x": -3.336,
+      "y": 1.333,
+      "area": "Santa Cruz de Mora and Mocotíes valley, municipality Antonio Pinto Salinas, Mérida",
+      "alt": "1,200–1,700 m",
+      "lo": 1200,
+      "hi": 1700,
+      "harvest": "October to February",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Washed and sun-dried",
+      "vars": "Caturra, Typica, Bourbon, Villanueva, Catuaí, Monteclaro",
+      "cup": "Sweet, delicate and mild; fair to good body with gently rich finish.",
+      "near": "Santa Cruz de Mora",
+      "lat": 8.39925,
+      "lon": -71.64082,
+      "visit": "See small farms and the nearby Hacienda La Victoria coffee and immigration museum.",
+      "src": "https://emmevigroup.com/en/origins/santa-cruz-de-mora-merida/"
+    },
+    {
+      "id": "region:west-central-region-venezuela",
+      "n": "West Central Region",
+      "alt": "1,000–1,200m (3,300–3,900ft)",
+      "lo": 1000,
+      "hi": 1200,
+      "harvest": "September–March",
+      "months": [1, 2, 3, 9, 10, 11, 12],
+      "vars": "Typica, Bourbon, Mundo Novo, Caturra"
+    },
+    {
+      "id": "region:western-region-venezuela",
+      "n": "Western Region",
+      "x": -1.963,
+      "y": 2.511,
+      "alt": "1,000–1,200m (3,300–3,900ft)",
+      "lo": 1000,
+      "hi": 1200,
+      "harvest": "September–March",
+      "months": [1, 2, 3, 9, 10, 11, 12],
+      "vars": "Typica, Bourbon, Mundo Novo, Caturra",
+      "lat": 10.1777,
+      "lon": -69.57728
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ve-1b9d87ac",
+      "n": "Café de Jají (Andean spiced)",
+      "ing": "4 tbsp coffee; 2 cups water; cinnamon stick; 2 cloves; 2 tbsp papelón; milk optional",
+      "how": "Simmer water with spices 5 min, add coffee and simmer 3–4 min, strain, sweeten with papelón, serve hot",
+      "src": "https://journeyrecetas.com/receta-de-cafe-de-jaji-venezuela/"
+    },
+    {
+      "id": "recipe:ve-dfbd78e6",
+      "n": "Café de manga",
+      "ing": "500 ml water, 40 g medium-ground coffee, optional sugar or papelón.",
+      "how": "Rinse a cloth filter, pour 80–92 °C water slowly over the coffee, filter for 3–5 minutes.",
+      "src": "https://baristacasero.com/recetas-con-cafe/cafe-de-manga-venezolano/"
+    },
+    {
+      "id": "recipe:ve-d17b8698",
+      "n": "Cortado",
+      "ing": "Strong negrito, about one spoon of milk.",
+      "how": "Pour the small black coffee and add a dash of milk to cut the surface.",
+      "src": "https://comedera.com/los-8-cafes-venezolanos-mas-populares-y-como-prepararlos/"
+    },
+    {
+      "id": "recipe:ve-9ea1f9e6",
+      "n": "Envenenado",
+      "ing": "Strong black coffee, brandy or rum.",
+      "how": "Add a small pour of liquor to a negrito; served for gatherings rather than typical café menus.",
+      "src": "https://comedera.com/los-8-cafes-venezolanos-mas-populares-y-como-prepararlos/"
+    },
+    {
+      "id": "recipe:ve-f7c64326",
+      "n": "Guarapo",
+      "ing": "80 g ground coffee; water; papelón (raw cane sugar)",
+      "how": "Strain brewed black coffee so it runs clear (aguado); sweeten with papelón, not refined sugar",
+      "src": "https://yourcoffeesite.com/guayoyo-coffee/"
+    },
+    {
+      "id": "recipe:ve-d6bdf2c7",
+      "n": "Guayoyo",
+      "ing": "1 L water; 50–80 g medium-coarse ground coffee; papelón or sugar to taste",
+      "how": "Boil water, rest 1 min; add coffee to cloth manga filter, pre-wet, pour slowly ~4 min; sweeten and serve hot",
+      "src": "https://granreceta.com/cafe-guayoyo/"
+    },
+    {
+      "id": "recipe:ve-ec39f556",
+      "n": "Marrón",
+      "ing": "Equal parts espresso (or strong greca coffee) and whole milk; sugar optional",
+      "how": "Brew strong coffee, steam milk flat with no foam, combine about 50/50; no foam",
+      "src": "https://blog.amigofoods.com/venezuelan-coffee/"
+    },
+    {
+      "id": "recipe:ve-117d9019",
+      "n": "Ponche de café",
+      "ing": "1 litre milk, 4 eggs, 6 tablespoons sugar, 3 tablespoons coffee, vanilla, brandy, nutmeg.",
+      "how": "Blend all ingredients and serve in a large glass; add ice if desired.",
+      "src": "http://www.encafe.com.ve/contenido.php?id=32"
+    },
+    {
+      "id": "recipe:ve-f7e7a209",
+      "n": "Tributo Tonic",
+      "ing": "Double espresso, sparkling water, ice, orange, lemon or passion fruit.",
+      "how": "Serve as a bright Tributo Tonic-style coffee drink with citrus and soda.",
+      "src": "https://specialprojects.sprudge.com/?p=793"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Manga (cloth filter)",
+      "use": "Cotton cloth strainer used to filter guayoyo black coffee",
+      "src": "https://perfectdailygrind.com/es/2021/11/17/guayoyo-la-bebida-de-cafe-de-venezuela/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Guayoyera",
+      "use": "Hourglass-shaped stand holding the cloth filter over the serving pot",
+      "src": "https://yourcoffeesite.com/guayoyo-coffee/",
+      "m": "sock",
+      "l": "guayoyera"
+    },
+    {
+      "n": "Greca (moka pot)",
+      "use": "Stovetop espresso-style pot for strong coffee and marrón",
+      "src": "https://perfectdailygrind.com/es/2021/11/17/guayoyo-la-bebida-de-cafe-de-venezuela/",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "Tapara guayoyera",
+      "use": "Spoon from fruit shell used to stir the coffee while brewing",
+      "src": "https://perfectdailygrind.com/es/2021/11/17/guayoyo-la-bebida-de-cafe-de-venezuela/",
+      "m": "spoon",
+      "l": "gourdcup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ve-cafe_nexos-merida",
+      "n": "Café Nexos",
+      "city": "Mérida",
+      "kind": "Specialty café / barista school",
+      "t": "cafe",
+      "why": "Specialty café in a colonial house that also trains baristas and roasts",
+      "order": "Filtered V60 or lungo of micro-lot Mérida coffee",
+      "addr": "Av. 5 Zerpa, entre calles 16 y 17, Mérida 5115",
+      "x": -3.003,
+      "y": 1.464,
+      "lat": 8.5997,
+      "lon": -71.13935,
+      "prec": "venue",
+      "hours": "Mon–Sat 1:00pm–6:30pm",
+      "web": "https://www.meridachevere.com/cafe-nexos/",
+      "reach": "Casco histórico, between calles 16 and 17",
+      "bus": "Buses El Valle (400 m)",
+      "said": "A hidden, welcoming corner in Mérida with top-level café in a colonial house.",
+      "saidSrc": "https://guiapana.com/restaurantes/cafe-nexos/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.599701%2C-71.139348",
+      "src": "https://www.meridachevere.com/item/cafe-nexos/"
+    },
+    {
+      "id": "venue:ve-caracas_coffee_roasters-caracas",
+      "n": "Caracas Coffee Roasters",
+      "city": "Caracas",
+      "kind": "Specialty roaster (in-store roasting)",
+      "t": "roastery",
+      "why": "Roasts Queniquea/Rubio Táchira coffee in the shop, honoring founder's coffee-farming family",
+      "order": "Guayoyo, espresso or con leche (Don Melitón Táchira coffee)",
+      "addr": "C.C. San Luis, Local 27, San Luis, Caracas 1040",
+      "x": -0.163,
+      "y": 2.698,
+      "lat": 10.46828,
+      "lon": -66.84322,
+      "prec": "venue",
+      "reach": "San Luis shopping center, Baruta, Caracas",
+      "bus": "Aries (430 m)",
+      "said": "Among first to roast Táchira single-origin beans in front of customers; warm, intimate workshop feel.",
+      "saidSrc": "https://guiapana.com/restaurantes/caracas-coffee-roasters/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=10.46828%2C-66.843223",
+      "src": "https://guiapana.com/restaurantes/caracas-coffee-roasters/"
+    },
+    {
+      "id": "venue:ve-finca_el_encuentro-merida",
+      "n": "Finca El Encuentro",
+      "city": "Mérida",
+      "kind": "Páramo coffee farm",
+      "t": "farm",
+      "why": "Agro-tourism finca on the La Culata páramo serving highland Andean coffee",
+      "order": "High-altitude páramo coffee and organic farm dishes",
+      "addr": "Vía La Culata, sector Alto Viento / La Vergara, Mérida",
+      "x": -2.975,
+      "y": 1.521,
+      "lat": 8.68473,
+      "lon": -71.09779,
+      "prec": "venue",
+      "hours": "Fri–Sun 10am–8pm",
+      "web": "https://www.instagram.com/elencuentrocafe/",
+      "reach": "Páramo La Culata, ~3km from Hotel Valle Grande",
+      "said": "Warm, magical, relaxing lounge bar with a beautiful view and superb coffee.",
+      "saidSrc": "https://exa.ai/library/place/b7hrmn1zt33",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.684734%2C-71.097786",
+      "src": "https://www.elmenuvirtual.com/MERIDA/FincaelEncuentro.htm"
+    },
+    {
+      "id": "venue:ve-granja_alegria-merida",
+      "n": "Granja Alegría",
+      "city": "Mérida",
+      "kind": "Agro-tourism coffee farm",
+      "t": "farm",
+      "why": "Café inside a working coffee farm with Sierra Nevada terrace views",
+      "order": "Monte Claro specialty coffee and farm breakfast",
+      "addr": "Loma de Los Ángeles, La Mata, Mérida 5115",
+      "x": -3.051,
+      "y": 1.448,
+      "lat": 8.57515,
+      "lon": -71.21094,
+      "prec": "venue",
+      "reach": "Loma de Los Ángeles, near Mérida city",
+      "said": "Hosts treated like family on a working coffee farm; the Monte Claro coffee is exquisite.",
+      "saidSrc": "https://guiapana.com/restaurantes/granja-alegria-cafe-restaurant/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.575152%2C-71.210944",
+      "src": "https://guiapana.com/restaurantes/granja-alegria-cafe-restaurant/"
+    },
+    {
+      "id": "venue:ve-jardin_bocones_cafe-miticun_trujillo",
+      "n": "Jardín Boconés Café",
+      "city": "Miticún (Trujillo)",
+      "kind": "Colonial roastery café",
+      "t": "roastery",
+      "why": "Colonial-setting café in the Café de Boconó GI zone with on-site roasting",
+      "order": "In-house roasted Boconó-area coffee and pastries",
+      "addr": "Calle Girardót con C. Miranda, Miticún, Trujillo 3103",
+      "x": -2.425,
+      "y": 1.892,
+      "lat": 9.24759,
+      "lon": -70.27089,
+      "prec": "venue",
+      "hours": "Tue–Sat 2pm–8pm",
+      "web": "https://jardinbcafe.netlify.app/",
+      "reach": "Miticún, Boconó area, Trujillo",
+      "said": "Cozy, colonial and fresh; coffee roasted on site with excellent pastries.",
+      "saidSrc": "https://exa.ai/library/place/vdr3jrh2k1g",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=9.247594%2C-70.270888",
+      "src": "https://jardinbcafe.netlify.app/"
+    },
+    {
+      "id": "venue:ve-boca_cafe_bosa_cafe-caracas",
+      "n": "Boca Café (Bosa Café)",
+      "city": "Caracas",
+      "kind": "Specialty roaster / farm-to-cup",
+      "t": "roastery",
+      "why": "Specialty farmers and roasters controlling the full value chain, set in an art center",
+      "order": "Micro-lot pour-over (V60, Chemex, Aeropress)",
+      "addr": "Centro de Arte Los Galpones, Av. Ávila con 8va Transversal, Los Palos Grandes, Caracas",
+      "x": -0.155,
+      "y": 2.722,
+      "lat": 10.50313,
+      "lon": -66.83143,
+      "prec": "address",
+      "reach": "Inside Los Galpones Art Center, Los Palos Grandes",
+      "rail": "Los Dos Caminos (1000 m)",
+      "bus": "San Félix (170 m)",
+      "said": "Ranked 46th in South America; outdoor garden seating and knowledgeable baristas on process and flavor notes.",
+      "saidSrc": "https://www.atlasobscura.com/articles/posts/a-walking-tour-of-caracass-ten-best-coffee-houses",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=10.503133%2C-66.831435",
+      "src": "https://theworlds100bestcoffeeshops.com/locales-south/boca-cafe/"
+    },
+    {
+      "id": "venue:ve-tributo_casa_de_cafe-caracas",
+      "n": "Tributo Casa de Café",
+      "city": "Caracas",
+      "kind": "Specialty roaster with own farm",
+      "t": "farm",
+      "why": "Vertical chain from own 80ha Páramo de Mariño farm in Mérida to cup",
+      "order": "Guayoyo via Chemex/V60 or Tributo Tonic (espresso, sparkling water, fruit)",
+      "addr": "Chacao, Caracas",
+      "x": -0.17,
+      "y": 2.715,
+      "lat": 10.49303,
+      "lon": -66.85454,
+      "prec": "address",
+      "web": "https://instagram.com/tributocasadecafe",
+      "reach": "Chacao neighborhood, Caracas",
+      "rail": "Chacao (0 m)",
+      "said": "Ranked 16th in South America; cozy bar serving micro-lots from its own Mérida farm.",
+      "saidSrc": "https://specialprojects.sprudge.com/?p=793",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=10.493031%2C-66.854536",
+      "src": "https://specialprojects.sprudge.com/?p=793"
+    },
+    {
+      "id": "venue:ve-quiero1cafe_coffee_roasters-caracas",
+      "n": "Quiero1Cafe Coffee Roasters",
+      "city": "Caracas",
+      "kind": "Specialty roaster",
+      "t": "roastery",
+      "why": "Pioneer Venezuelan-origin specialty roaster with farm-to-cup single origins",
+      "order": "Single-origin Venezuelan guayoyo or con leche from Miranda, Trujillo, Mérida",
+      "addr": "Av 3, entre 1 y 2 Transversal, Los Palos Grandes, Caracas 1060",
+      "x": -0.163,
+      "y": 2.719,
+      "lat": 10.49895,
+      "lon": -66.84349,
+      "prec": "venue",
+      "hours": "Mon–Tue 8am–7pm; Wed–Sat 8am–9pm; Sun 8am–7pm",
+      "web": "https://instagram.com/quiero1cafebar",
+      "reach": "3rd Avenue, between 1st and 2nd Transversal, Los Palos Grandes",
+      "rail": "Miranda (290 m)",
+      "bus": "Parque Miranda (320 m)",
+      "said": "One of Caracas's first specialty bars; barista René Orellana serves freshly roasted single origins from several states.",
+      "saidSrc": "https://worldcoffeemap.com/reviews/caracas/quiero1cafe-coffee-roasters",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=10.498949%2C-66.843487",
+      "src": "https://worldcoffeemap.com/reviews/caracas/quiero1cafe-coffee-roasters"
+    },
+    {
+      "id": "venue:ve-la_y_del_corozo-tachira",
+      "n": "La Y del Corozo",
+      "city": "Táchira",
+      "kind": "Roadside coffee stop",
+      "t": "street",
+      "why": "Tiny roadside bakery at a three-way road junction serving exceptional handmade coffee",
+      "order": "Black coffee or latte",
+      "addr": "El Corozo, Táchira",
+      "x": -3.592,
+      "y": 0.999,
+      "lat": 7.8955,
+      "lon": -72.02143,
+      "prec": "city",
+      "reach": "Roadside at a Y junction in El Corozo, Táchira",
+      "said": "A roadside oasis with sublime coffee and careful ceramic cups, even a heart latte art.",
+      "saidSrc": "https://peakd.com/hive-152524/@aly.squid/la-y-del-corozo-coffee-in-the-middle-of-the-road",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=La%20Y%20del%20Corozo%2C%20El%20Corozo%2C%20T%C3%A1chira%2C%20Venezuela",
+      "src": "https://peakd.com/hive-152524/@aly.squid/la-y-del-corozo-coffee-in-the-middle-of-the-road"
+    },
+    {
+      "id": "venue:ve-caroai_cafe-san_cristobal_tachir",
+      "n": "Caroai Café",
+      "city": "San Cristóbal (Táchira)",
+      "kind": "On-farm roastery / coffee experience",
+      "t": "farm",
+      "why": "Own Typica farm at 1,200–1,450m; mill, dry and roast all in the café",
+      "order": "Espresso/cappuccino plus their own Typica origin coffee; guided farm tour",
+      "addr": "Vía Panamericana F-24, sector Copa de Oro, Guásimos, Táchira 5015",
+      "x": -3.731,
+      "y": 0.915,
+      "lat": 7.76765,
+      "lon": -72.23032,
+      "prec": "city",
+      "web": "https://caroai.coffee/",
+      "reach": "Copa de Oro, Guásimos, outlying San Cristóbal",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caroai%20Caf%C3%A9%2C%20V%C3%ADa%20Panamericana%20F-24%2C%20sector%20Copa%20de%20Oro%2C%20Gu%C3%A1simos%2C%20T%C3%A1chira%205015%2C%20Venezuela",
+      "src": "https://caroai.coffee/"
+    }
+  ],
+  "towns": [
+    ["Caracas", -0.186, 2.712, 3000000],
+    ["Maracaibo", -3.296, 2.833, 1752602],
+    ["Barquisimeto", -1.818, 2.434, 1240714],
+    ["Mérida", -3.023, 1.45, 300000],
+    ["San Cristóbal", -3.735, 0.914, 289852],
+    ["Rubio", -3.815, 0.872, 93197],
+    ["Boconó", -2.412, 1.896, 68990],
+    ["Chacao", -0.17, 2.717, 64609],
+    ["Montalbán", -1.139, 2.53, 29451],
+    ["La Guaira", -0.222, 2.788, 25259],
+    ["Miticún", -2.425, 1.892, 0],
+    ["Táchira", -3.728, 0.914, 0]
+  ],
+  "num": {
+    "per_capita_consumption": [["2019", 3.19], ["2020", 2.64], ["2021", 1.79], ["2022", 0.0]],
+    "production": [["2020/21", 28800.0], ["2021/22", 30000.0], ["2022/23", 30000.0], ["2023/24", 30000.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Hospitality pause",
+      "d": "Coffee is a hospitality marker: it accompanies quick visits and the afternoon merienda.",
+      "src": "https://baristacasero.com/recetas-con-cafe/cafe-de-manga-venezolano/"
+    },
+    {
+      "n": "Name the style",
+      "d": "Orders are by colour and size; baristas may ask “¿Y cómo lo quiere?” if proportions are not stated.",
+      "src": "https://agendaculturalccs.com/blog/2025/09/05/el-arte-de-pedir-cafe-en-venezuela/"
+    },
+    {
+      "n": "Panadería counter",
+      "d": "Caracas coffee is usually taken standing at a panadería counter, with cachito, pastelito or golfeado.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "Papelón sweetening",
+      "d": "In the Andes and llanos, home-style coffee is often sweetened in the pot with papelón.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "Pay first",
+      "d": "Many bakeries require buying a ticket at the cashier before ordering at the bar.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    }
+  ],
+  "words": [
+    {
+      "n": "Aguarapao",
+      "d": "Black coffee sweetened with papelón.",
+      "use": "Regional cane-sugar version.",
+      "src": "https://agendaculturalccs.com/blog/2025/09/05/el-arte-de-pedir-cafe-en-venezuela/"
+    },
+    {
+      "n": "Carajillo",
+      "d": "Black coffee with a touch of liquor.",
+      "use": "After-dinner or social coffee.",
+      "src": "https://agendaculturalccs.com/blog/2025/09/05/el-arte-de-pedir-cafe-en-venezuela/"
+    },
+    {
+      "n": "Cerrero",
+      "d": "Strong black coffee, often unsweetened.",
+      "use": "For early mornings or a powerful cup.",
+      "src": "https://agendaculturalccs.com/blog/2025/09/05/el-arte-de-pedir-cafe-en-venezuela/"
+    },
+    {
+      "n": "Con leche",
+      "d": "Mostly milk with coffee.",
+      "use": "When you want a milky cup.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "Cortado",
+      "d": "Strong black coffee with a splash of milk.",
+      "use": "A brief milk cut on a negrito.",
+      "src": "https://agendaculturalccs.com/blog/2025/09/05/el-arte-de-pedir-cafe-en-venezuela/"
+    },
+    {
+      "n": "Marrón",
+      "d": "About half coffee and half milk.",
+      "use": "The standard panadería milky coffee.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "Marrón claro",
+      "d": "Marrón with more milk.",
+      "use": "Softer, lighter morning order.",
+      "src": "https://agendaculturalccs.com/blog/2025/09/05/el-arte-de-pedir-cafe-en-venezuela/"
+    },
+    {
+      "n": "Negrito",
+      "d": "Small machine black coffee.",
+      "use": "Order a small, strong coffee.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "Pequeño",
+      "d": "Small-size suffix or request, as in “pequeño” or “-ito”.",
+      "use": "Specify size, e.g. “marrón pequeño”.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "Tetero",
+      "d": "Nearly all milk with a trace of coffee.",
+      "use": "Mild, low-caffeine-feel order.",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    }
+  ],
+  "fests": [
+    {
+      "n": "EICEV 2026",
+      "d": "Fifth edition of Venezuela’s specialty-coffee competition, with 51 lots advancing to the national round.",
+      "when": "July 2026",
+      "m": 7,
+      "city": "Caracas",
+      "x": -0.186,
+      "y": 2.712,
+      "src": "https://mippci.gob.ve/5to-encuentro-internacional-de-cafes-de-especialidad-venezolano-2026/"
+    },
+    {
+      "n": "Fiesta Zuliana del Café",
+      "d": "Zulia coffee festival with exhibitions, competitions, talks and networking for producers and baristas.",
+      "when": "September 2025",
+      "m": 9,
+      "city": "Maracaibo",
+      "x": -3.296,
+      "y": 2.833,
+      "src": "https://ccm.org.ve/%F0%9F%8C%9F-el-cafe-como-motor-de-desarrollo-en-el-zulia-entrevista-a-yajaira-castillo/"
+    },
+    {
+      "n": "Fiesta del Café",
+      "d": "Specialty-coffee festival at Hacienda La Trinidad with tastings, talks and producer showcases.",
+      "when": "November 2024",
+      "m": 11,
+      "city": "Caracas",
+      "x": -0.186,
+      "y": 2.712,
+      "src": "https://miradaeclectica.com/la-fiesta-del-cafe-recien-colao/"
+    },
+    {
+      "n": "Lara es Café 2026",
+      "d": "Expo fair with more than 120 exhibitors, tastings, business roundtables and professional competitions.",
+      "when": "June 2026",
+      "m": 6,
+      "city": "Barquisimeto",
+      "x": -1.818,
+      "y": 2.434,
+      "src": "https://mippci.gob.ve/expo-lara-es-cafe-2026-reunira-a-mas-de-120-marcas-y-expositores-del-pais/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "$3.50",
+      "y": 2026,
+      "city": "Chacao, Caracas",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    },
+    {
+      "n": "EICEV 2025 geisha auction lot",
+      "p": "$3,300 per kg",
+      "y": 2025,
+      "city": "Montalbán, Carabobo",
+      "src": "https://elestimulo.com/bienmesabe/premios/2025-12-01/cafes-merida-carabobo-record-precios/"
+    },
+    {
+      "n": "EICEV 2025 geisha auction lot",
+      "p": "$5,500 per kg",
+      "y": 2025,
+      "city": "Mérida",
+      "src": "https://elestimulo.com/bienmesabe/premios/2025-12-01/cafes-merida-carabobo-record-precios/"
+    },
+    {
+      "n": "Specialty-coffee shop coffee",
+      "p": "from $2.50",
+      "y": 2026,
+      "city": "Chacao, Caracas",
+      "src": "https://thecaracasreport.com/manual-para-venezuela/como-pedir-un-cafe-en-venezuela"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café y Ciencia",
+      "city": "Mérida",
+      "d": "Seek Gesha, Wush Wush, Java or honey-process lots.",
+      "web": "https://www.coffeelosandes.com/en/cafe-y-ciencia/",
+      "src": "https://www.coffeelosandes.com/en/cafe-y-ciencia/"
+    },
+    {
+      "n": "Caracas Coffee Roasters",
+      "city": "Caracas",
+      "d": "Named specialty roaster in the first national roasting tournament.",
+      "src": "https://elestimulo.com/bienmesabe/eventos-bienmesabe/2019-11-09/los-mejores-tostadores-de-cafe-se-mediran-por-primera-vez/"
+    },
+    {
+      "n": "Carbone Espresso",
+      "city": "Caracas",
+      "d": "Buy Settecento, small-lot coffee rested in Ron Santa Teresa casks.",
+      "web": "https://carbonespresso.com/",
+      "src": "https://carbonespresso.com/producto/cafe-carbone-settecento-250g/"
+    },
+    {
+      "n": "Caroai Café",
+      "city": "San Cristóbal, Táchira",
+      "d": "Buy freshly roasted origin coffee in bean or ground form.",
+      "web": "https://caroai.coffee/",
+      "src": "https://caroai.coffee/"
+    },
+    {
+      "n": "El Roble",
+      "city": "Caracas",
+      "d": "Named roaster in the first national roasting tournament.",
+      "src": "https://elestimulo.com/bienmesabe/eventos-bienmesabe/2019-11-09/los-mejores-tostadores-de-cafe-se-mediran-por-primera-vez/"
+    },
+    {
+      "n": "Grano a Grano",
+      "city": "Caracas",
+      "d": "Buy Edición Gourmet, a chocolatey Mérida arabica in whole bean or ground.",
+      "web": "https://cafegranoagrano.com/",
+      "src": "https://cafegranoagrano.com/edicion-gourmet/"
+    },
+    {
+      "n": "Páramo Café",
+      "city": "Mérida",
+      "d": "Named roaster in the first national roasting tournament.",
+      "src": "https://elestimulo.com/bienmesabe/eventos-bienmesabe/2019-11-09/los-mejores-tostadores-de-cafe-se-mediran-por-primera-vez/"
+    },
+    {
+      "n": "Tributo",
+      "city": "Caracas",
+      "d": "Buy Mérida single-origin lots and blends Neblina, Adagio or Cereza Absoluta.",
+      "web": "https://tributocafetero.com/",
+      "src": "https://specialprojects.sprudge.com/?p=793"
+    }
+  ],
+  "history": [
+    {
+      "n": "First coffee plant",
+      "y": "1730",
+      "s": 1730,
+      "d": "Jesuit José Gumilla is credited with bringing the first coffee plant to the Caroní basin.",
+      "src": "https://www.specialtycoffeemag.com/del-declive-a-la-recuperacion-progresiva-el-cultivo-del-cafe-venezolano/"
+    },
+    {
+      "n": "Orinoco mission planting",
+      "y": "1730s",
+      "s": 1730,
+      "d": "Jesuit José Gumilla records sowing coffee at Orinoco missions, the earliest surviving first-hand Venezuelan coffee record.",
+      "src": "https://www.coffeelosandes.com/en/knowledge/venezuela-coffee-history/"
+    },
+    {
+      "n": "Chacao plantation",
+      "y": "1783",
+      "s": 1783,
+      "d": "First organised commercial plantation laid out in Chacao on La Floresta and Blandín estates near Caracas.",
+      "src": "https://www.coffeelosandes.com/en/knowledge/venezuela-coffee-history/"
+    },
+    {
+      "n": "Chacao plantations",
+      "y": "1784",
+      "s": 1784,
+      "d": "Bartolomé Blandín began early coffee plantations near Caracas at Hacienda Blandín.",
+      "src": "https://www.specialtycoffeemag.com/del-declive-a-la-recuperacion-progresiva-el-cultivo-del-cafe-venezolano/"
+    },
+    {
+      "n": "First regular exports",
+      "y": "1785",
+      "s": 1785,
+      "d": "Regular coffee exports from La Guaira began, marking the start of Venezuela's export coffee economy.",
+      "src": "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/c/cafe/"
+    },
+    {
+      "n": "Táchira cultivation",
+      "y": "1794",
+      "s": 1794,
+      "d": "Gervasio Rubio planted coffee at Hacienda La Yegüera, starting Táchira’s coffee culture.",
+      "src": "https://www.specialtycoffeemag.com/del-declive-a-la-recuperacion-progresiva-el-cultivo-del-cafe-venezolano/"
+    },
+    {
+      "n": "Táchira introduction",
+      "y": "1794",
+      "s": 1794,
+      "d": "Gervasio Rubio planted coffee on his Táchira estate, beginning Andean coffee cultivation in the state.",
+      "src": "https://emmevigroup.com/en/origins/rubio-tachira/"
+    },
+    {
+      "n": "First roaster",
+      "y": "1900",
+      "s": 1900,
+      "d": "Café Fama de América began operating as Venezuela’s first roasting company.",
+      "src": "https://www.specialtycoffeemag.com/del-declive-a-la-recuperacion-progresiva-el-cultivo-del-cafe-venezolano/"
+    },
+    {
+      "n": "Export peak",
+      "y": "1919",
+      "s": 1919,
+      "d": "Venezuela exported 82,382 tons, placing it among the top three global producers.",
+      "src": "https://freshcup.com/meet-the-people-helping-fuel-venezuelas-burgeoning-coffee-scene/"
+    },
+    {
+      "n": "Aeropress Championship",
+      "y": "2016",
+      "s": 2016,
+      "d": "First national Aeropress Championship was held.",
+      "src": "https://freshcup.com/meet-the-people-helping-fuel-venezuelas-burgeoning-coffee-scene/"
+    },
+    {
+      "n": "Café de Boconó GI",
+      "y": "2022",
+      "s": 2022,
+      "d": "Café de Boconó became Venezuela's first coffee geographical indication, covering ten Boconó parishes.",
+      "src": "https://dailyextraction.com/world/venezuela/trujillo/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:ve-dfbd78e6"}
+}

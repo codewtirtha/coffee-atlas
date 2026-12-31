@@ -1,0 +1,663 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "wrap", "c": "#dbb79c", "s": "n", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "bale"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Cloth wrap",
+          "A working woman wore a cloth somewhat larger than a man’s strip, around the body; hair divided into two lengths, one to the shoulders, the other drawn over the ears to the crown.",
+          "B",
+          [69]
+        ],
+        "h": [
+          "Tukul",
+          "Small round wattle-and-daub walls, one room, low conical straw roof, narrow doorway and no glazed windows; earth-brown walls and golden thatch.",
+          "B",
+          [68]
+        ],
+        "l": ["Bäqlo", "Sturdy highland mule, cloth-covered pack carrying bundles.", "B", [70, 71]],
+        "b": ["Lake Tana", "Small boat made of bundled bulrush mats.", "B", [70, 71]]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#e3cf9f", "n": "L", "h": "veil", "e": "#eae0c8", "f": "sandal", "x": [["shawl", "#eae0c8"]]},
+      "m": {"g": "wrap", "c": "#f6f0e1", "s": "n", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "say": {
+        "w": [
+          "Qämis",
+          "Straight-cut cotton gown with open sides for working, white cloth and a light netela with a colored woven border over the shoulders; bare feet or plain sandals.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "Shamma",
+          "Locally woven white cotton wrap over a shirt and short cotton knickers, with the cloth over one shoulder; bare feet or simple sandals.",
+          "B",
+          [73, 75]
+        ],
+        "h": [
+          "Tukul",
+          "A small circular, single-room house with rough chika earth walls, few openings and a raised doorway, under a conical straw-thatch roof; brown walls, straw-gold roof.",
+          "B",
+          [72]
+        ],
+        "l": ["Mule", "Pack animal carrying goods, including coffee, on a pack saddle along caravan tracks.", "B", [76, 77]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "arch",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "h": [
+          "Gojo",
+          "Compact, circular southern-highland dwelling, with timber framing, brown mud-plastered walls and a low conical roof of grass, straw or reeds.",
+          "A",
+          [79]
+        ],
+        "s": [
+          "Buna bet",
+          "A narrow three-storey coffee house with brick walls, tall arched windows lit at night, a street-level entrance and hanging lamps inside.",
+          "A",
+          [78]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#e6cfae", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "who": [{"g": "wave", "w": 0, "r": "keeper"}, {"g": "serve", "h": "pot", "w": 0}],
+      "sex": "m",
+      "th": ["goat", "camel", "fire", "kettle", "branch", "cups"],
+      "l_l": {"k": "camel", "c": "#c79a5e"},
+      "sky": "dusk",
+      "snd": ["hooves", "steam", "water", "wind"],
+      "nm": "Ayaman monastery, Yemen",
+      "o": "YE",
+      "say": {
+        "p": [
+          "Ayaman monastery, Yemen",
+          "A low walled compound around a courtyard, plain doorway and small openings; flat timber roof; stony hillside with scrub and coffee bushes beneath scattered shade trees.",
+          "C",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Three figures: an unnamed animal keeper complains; the prior and another monk inspect the pasture, then the prior tests boiled berries. Plain linen or wool tunics, woven mantle, wrapped headcloth and leather sandals.",
+          "C",
+          [30, 32]
+        ],
+        "t": [
+          "Goats",
+          "Some versions tell of camels instead. Small horned animals with short coats; low evergreen Coffea arabica shrubs with glossy leaves and red berries; a plain earthenware cooking pot, waist-high, holds fruit boiled in water.",
+          "C",
+          [32, 33]
+        ],
+        "x": [
+          0,
+          "The tale was first printed in 1671, about an unnamed keeper in Yemen. Nothing supports the year 850.",
+          [30, 34]
+        ]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {"n": 1, "p": "row", "w": "stone", "c": "#cf9a4e", "r": "flat", "o": "tiny", "x": ["tab"], "z": "s"},
+      "who": [{"g": "point", "h": "branch", "w": 1, "r": "picker"}, {"g": "pour", "h": "basket"}],
+      "th": ["basket", "mule"],
+      "l_l": {"k": "donkey", "c": "#8f8a82"},
+      "sky": "day",
+      "snd": ["leaves", "paper", "beans", "chairs"],
+      "nm": "Coffee terrace, Ibb highlands, Yemen",
+      "o": "YE",
+      "say": {
+        "p": [
+          "Coffee terrace, Ibb highlands, Yemen",
+          "Narrow stone-faced terraces climb the western slope; a one-storey mud-and-stone farmstead with flat timber roof, plain timber door and small openings stands upslope left; a level drying patch lies right on ochre earth beneath shade trees.",
+          "C",
+          [35, 36]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "tiny", "x": ["stilt"], "z": "s"},
+      "who": [{"g": "wave", "w": 0}, {"g": "pour", "w": 0, "r": "seller"}],
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["fire", "cups"],
+      "sky": "day",
+      "snd": ["voices", "steps", "fire", "cups"],
+      "nm": "Al-Masʿā, Mecca",
+      "o": "SA",
+      "at": [21.422, 39.826],
+      "say": {
+        "p": [
+          "Al-Masʿā, Mecca",
+          "Beside the open-air route, a narrow one-room coffeehouse with rough stone walls, a flat palm-frond roof on timber posts, open doorway and wall gaps; low mud-brick benches, dusty bare ground, open path to either side.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "Khāʾir Beg, market inspector, calls the order; a cluster of male sellers and listeners turns toward him, sellers gathering coffee husks.",
+          "B",
+          [39, 41]
+        ],
+        "x": [0, "1511 CE: Khāʾir Beg's Meccan ban; the Cairo sultan's decree came later.", [39, 42]]
+      }
+    },
+    "3": {
+      "in": "press",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "printer"},
+        {"g": "point", "w": 0, "r": "printer"},
+        {"g": "serve", "h": "scroll", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#7c5a44", "x": [["vest", "#8a7560"], ["apron", "#efe4c9"]]},
+      "sex": "m",
+      "th": ["letter", "book"],
+      "sky": "day",
+      "snd": ["cups", "press", "chairs", "paper"],
+      "nm": "Michaelis Herculis’s print shop, Rome",
+      "wd": "DE SALUBERRIMA POTIONE CAHUE SEU CAFE",
+      "o": "IT",
+      "at": [41.903, 12.496],
+      "say": {
+        "p": [
+          "Michaelis Herculis’s print shop, Rome",
+          "A narrow two-storey masonry street shop, pale ochre plaster, tiled roof, broad ground-floor doorway, small upper windows with wooden shutters; adjoining house fronts and a stone-paved lane.",
+          "C",
+          [43, 44]
+        ],
+        "w": [
+          "Two male printers",
+          "One inks the type, the other pulls the press bar. Linen shirts, breeches, doublets, work aprons, waist rags, close caps and leather shoes; sleeves rolled, hair short or covered.",
+          "C",
+          [45, 46]
+        ],
+        "x": [
+          1,
+          "1671 Rome: first full coffee treatise; an Oxford Arabic-English coffee tract appeared in 1659. 'Kaldi' is later.",
+          [47, 48]
+        ]
+      }
+    },
+    "4": {
+      "in": "press",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "tool", "w": 0}, {"g": "walk", "h": "scroll", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#7c5a44", "x": [["vest", "#433f49"], ["apron", "#efe4c9"]]},
+      "sex": "m",
+      "th": ["crate", "presswork", "ink", "lamp", "book"],
+      "sky": "day",
+      "snd": ["press", "type", "chairs", "paper"],
+      "nm": "Michaelis Herculis’s printing shop, Rome",
+      "wd": "ROMAE, TVPIS MICHAELIS HERCULIS 1671",
+      "o": "IT",
+      "at": [41.892, 12.511],
+      "say": {
+        "p": [
+          "Michaelis Herculis’s printing shop, Rome",
+          "A narrow, two-storey masonry shop-house with a broad timber doorway, upper shuttered window and tiled roof; adjoining houses flank the frontage above a stone-paved lane.",
+          "C",
+          [49, 50]
+        ],
+        "w": [
+          "",
+          "Two men: a seated compositor arranges type; a standing pressman works the wooden press. Linen shirts, dark wool doublets and aprons, breeches, stockings, leather shoes and soft caps.",
+          "C",
+          [46, 51]
+        ],
+        "t": [
+          "De saluberrima potione cahue, seu cafe",
+          "Hand-sized duodecimo, Latin Roman type, 57 pages plus three, compact text, woodcut initials and typographic ornaments; plain wrapper. Wooden hand press, type, composing stick, ink balls, paper, inkwell, lamp and workbench.",
+          "C",
+          [49, 52]
+        ],
+        "x": [0, "1671; Antonio Fausto Naironi; Rome.", [47, 53]]
+      }
+    },
+    "5": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "reed",
+        "c": "#d3ae66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "drink", "h": "cup", "w": 0, "r": "king"}, {"g": "pour", "h": "jebena", "w": 0}],
+      "pm": {"g": "wrap", "c": "#f6f0e1", "l": "trouser", "d": "#f6f0e1", "s": "n", "r": "crop"},
+      "sex": "m",
+      "th": ["jebena", "kettle", "tray", "pan", "mortar", "fire"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["fire", "mortar", "cups", "type"],
+      "nm": "Menelik’s Entoto palace, Entoto",
+      "at": [9.108, 38.819],
+      "say": {
+        "p": [
+          "Menelik’s Entoto palace, Entoto",
+          "A low, one-storey royal compound of round timber-framed mud-and-straw walls beneath thatch, with a narrow doorway and no glazed windows; churches nearby, bare ridge ground and a packed-earth approach.",
+          "C",
+          [54, 55]
+        ],
+        "w": [
+          "",
+          "One man: Menelik sits upright and raises a coffee cup. White cotton long-sleeved tunic and trousers, locally woven white shamma over the right shoulder with a narrow colored band, uncovered short hair, leather shoes.",
+          "B",
+          [4, 56]
+        ],
+        "t": [
+          "Jebena",
+          "Small dark clay pot, round belly tapering to a long neck, side spout and handle; iron roasting pan, wooden mortar and pestle, coals, palm-sized handleless cups on a low tray beside the seated drinker.",
+          "C",
+          [4, 28]
+        ],
+        "x": [
+          1,
+          "1880–86: Menelik was king of Shewa; emperor from 1889; Addis founded 1886. Christian coffee drinking was not yet universal.",
+          [57, 4]
+        ]
+      }
+    },
+    "6": {
+      "out": "forest",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "pick", "h": "box", "r": "picker"}],
+      "no": ["cups", "trophy"],
+      "th": ["crate", "branch"],
+      "sky": "day",
+      "wx": ["mist", "wet"],
+      "snd": ["water", "birds", "voices", "beans"],
+      "nm": "Kafa Biosphere Reserve, Bonga",
+      "at": [7.37, 36.056],
+      "say": {
+        "p": ["Kafa Biosphere Reserve, Bonga", "Uneven earth, with no facade, doors or roof.", "B", [58, 59]],
+        "t": [
+          "Wild Coffea arabica",
+          "A forest-understory shrub with paired glossy green leaves and ripe red cherries; picked berries fall into a neck-hung bucket.",
+          "B",
+          [60, 61]
+        ],
+        "x": [0, "Kafa Biosphere Reserve designation, June 2010; inauguration at Bonga, 2011.", [59, 62]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "read", "h": "plant"},
+        {"g": "write", "h": "pen", "r": "assistant"},
+        {"g": "lift", "h": "basket", "r": "picker"}
+      ],
+      "th": ["branch", "book", "basket", "certificate", "cups"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Haru Coffee Research Sub-center, Haru",
+      "say": {
+        "p": [
+          "",
+          "A modest one-storey block, pale rendered masonry, low corrugated-metal roof, one door and rectangular windows; trial plots lie beside a bare-earth path. Haru represented the Wellega/Gimbi landrace, rather than a Gimbi-town station.",
+          "C",
+          [63]
+        ],
+        "t": [
+          "Haru-1 (W66/98)",
+          "One of four Wellega/Gimbi lines—Haru-1, Chala, Sinde and Mena Sibu—in trial rows; coffee shrubs with opposite glossy leaves, white flowers or red cherries; compare yield, disease response and cup quality using accession labels, field book and ruler.",
+          "B",
+          [63, 61]
+        ],
+        "x": [0, "2010 included four Gimbi/Wollega lines; representative trials at Haru.", [61, 63]]
+      }
+    },
+    "8": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point", "r": "clerk"}],
+      "th": ["scale", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "grey",
+      "snd": ["sack", "steps"],
+      "nm": "ECX Coffee Warehouse, Gimbi",
+      "at": [9.167, 35.833],
+      "say": {
+        "p": [
+          "ECX Coffee Warehouse, Gimbi",
+          "A broad, single-storey shed with plain pale walls, a shallow corrugated-metal roof, wide loading doors and small high windows; packed-earth yard, truck space to one side, open ground to the other.",
+          "C",
+          [64, 65]
+        ],
+        "x": [0, "2011, Gimbi ECX delivery warehouse, Oromia.", [64, 66]]
+      }
+    }
+  },
+  "f": [
+    [2000, 2009, "flag-of-ethiopia-1996-2009", "Federal flag, 1996 design", 0],
+    [2009, 9999, "flag-of-ethiopia", "Federal flag, modified 2009 design", 0]
+  ],
+  "far": {
+    "YE": {
+      "n": "Yemen",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 15.328,
+      "g": "yes",
+      "f": [
+        [1538, 1635, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+        [1918, 1923, "flag-of-yemen-1918", "Kingdom of Yemen", 0],
+        [2000, 9999, "flag-of-yemen", "Republic of Yemen national flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "sarong",
+            "d": "#2f4568",
+            "n": "L",
+            "h": "turban",
+            "e": "#efe4c9",
+            "r": "long",
+            "b": 2,
+            "f": "sandal",
+            "x": [["frock", "#dccbaa"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#a9a8a2", "r": "flat", "o": "shutter", "z": "m"},
+          "l": {"k": "camel", "c": "#80593c", "l": "sack"},
+          "b": {"k": "schooner"},
+          "say": {
+            "m": [
+              "Fūṭa",
+              "Dark-blue wrapped loincloth, thick sheepskin coat with wool inward, cloth turban, long hair, shaved upper lip and small pointed chin beard; leather sandals.",
+              "B",
+              ["https://www.gutenberg.org/cache/epub/76757/pg76757-images.html"]
+            ],
+            "h": [
+              "Bayt",
+              "Tall, several-storey mountain house of local stone, flat roof, wooden-shuttered windows in deep openings, grey stone with pale lime trim.",
+              "C",
+              ["https://books.openedition.org/iremam/2341"]
+            ],
+            "l": [
+              "Camel",
+              "Brown dromedary with pack saddle and paired coffee sacks.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ],
+            "b": [
+              "Jalba",
+              "Small wooden sailing vessel.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ]
+          }
+        }
+      }
+    },
+    "SA": {
+      "n": "Saudi Arabia",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 23.807,
+      "g": "yes",
+      "f": [
+        [1973, 9999, "flag-of-saudi-arabia", "Flag of Saudi Arabia", 0],
+        [2000, 9999, "flag-of-saudi-arabia", "Saudi Arabian flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#4a4548", "r": "flat", "o": "lattice", "z": "s"},
+          "l": {"k": "camel", "c": "#d0ab74", "l": "bale"},
+          "b": {"k": "schooner", "c": "#a5382b"},
+          "say": {
+            "h": [
+              "Bayt",
+              "A tall, compact stone house, black and white lower walls with lighter brick above, whitewashed, flat-roofed, with projecting teak lattice windows and a plain wooden door.",
+              "B",
+              ["https://archive.aramcoworld.com/issue/199304/homes.of.old.makkah.htm"]
+            ],
+            "l": [
+              "Dromedary camel",
+              "Sandy coat, single hump, pack saddle with balanced bundles.",
+              "C",
+              [
+                "https://archive.org/download/islamichistory_201411/A%20Brief%20History%20Of%20Saudi%20Arabia.pdf",
+                "https://data.nur.nu/Kutub/English/Wolfe_One-thousand-roads-to-Mecca.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Red Sea wooden sailing vessel.",
+              "C",
+              [
+                "https://archive.org/download/islamichistory_201411/A%20Brief%20History%20Of%20Saudi%20Arabia.pdf",
+                "https://data.nur.nu/Kutub/English/Wolfe_One-thousand-roads-to-Mecca.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "IT": {
+      "n": "Italy",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "it",
+      "la": 44.732,
+      "g": "trial",
+      "f": [
+        [697, 1797, "flag-of-the-republic-of-venice", "Republic of Venice", 0],
+        [1160, 1805, "flag-of-lucca", "Republic of Lucca", 0],
+        [1177, 1797, "flag-of-the-republic-of-venice", "Banner of Saint Mark", 1],
+        [1545, 1731, "flag-of-the-duchy-of-parma", "Duchy of Parma and Piacenza", 0],
+        [1569, 1737, "flag-of-the-grand-duchy-of-tuscany-medici-period", "Grand Duchy of Tuscany (Medici)", 0],
+        [1861, 1946, "flag-of-italy-18611946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [1861, 1946, "flag-of-italy-1861-1946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [
+          1861,
+          1946,
+          "flag-of-italy-1861-1946-crowned",
+          "Kingdom of Italy state flag, tricolour with crowned Savoy shield",
+          1
+        ],
+        [1925, 1946, "flag-of-italy-18611946", "Kingdom of Italy state flag with crowned Savoy arms", 1],
+        [2000, 9999, "flag-of-italy", "Italian Tricolour", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "skirt", "d": "#7c5a44", "n": "L", "x": [["vest", "#433f49"]]},
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "breeches",
+            "d": "#7c5a44",
+            "h": "round",
+            "e": "#3b3a40",
+            "r": "long",
+            "b": 2,
+            "x": [["cloak", "#6f6558"]]
+          },
+          "h": {
+            "n": 3,
+            "p": "row",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "z": "s"
+          },
+          "l": {"k": "porter", "l": "head"},
+          "b": {"k": "barge", "w": 1},
+          "say": {
+            "w": [
+              "Popolana",
+              "Fazzuol, a white linen cloth over head and shoulders; dark wool bodice and long skirt, plain low shoes; hair covered, little jewellery.",
+              "B",
+              [
+                "https://historywalksvenice.com/translation/abito-lessico-veneto",
+                "https://mda-arte.blogspot.com/2015/02/nobilta-e-miseria-negli-abiti-veneziani.html"
+              ]
+            ],
+            "m": [
+              "Popolano",
+              "Plain giubba and brache, short mantle, simple cap, long hair and beard, close hose and sturdy leather shoes.",
+              "B",
+              [
+                "https://mlnv.org/news/il-600-la-societa-veneziana-a-quel-tempo",
+                "https://archive.org/details/veniceitsindivi00browgoog"
+              ]
+            ],
+            "h": [
+              "Casa da affitto",
+              "A narrow attached three-storey dwelling, pale plaster over masonry, red-tile pitched roof, small rectangular windows and a plain timber door.",
+              "B",
+              [
+                "https://www.persee.fr/doc/mefr_1123-9891_2008_num_120_1_10510",
+                "https://radar.gsa.ac.uk/7254/7/Ch22%20GG_%20%28002%29.pdf"
+              ]
+            ],
+            "l": [
+              "Bastazo",
+              "Porter with a head-pad and loaded wicker basket, walking goods through the streets.",
+              "B",
+              [
+                "https://eprints.bbk.ac.uk/id/eprint/15225/1/15225.pdf",
+                "https://pure.uva.nl/ws/files/4398950/52783_gelder_maartje.pdf"
+              ]
+            ],
+            "b": [
+              "Burchio",
+              "Broad, low wooden cargo barge on the canals.",
+              "B",
+              [
+                "https://eprints.bbk.ac.uk/id/eprint/15225/1/15225.pdf",
+                "https://pure.uva.nl/ws/files/4398950/52783_gelder_maartje.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

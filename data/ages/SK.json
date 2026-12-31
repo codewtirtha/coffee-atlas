@@ -1,0 +1,561 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ebe0c5",
+        "f": "sandal",
+        "x": [["apron", "#8d7c68"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#ebe0c5",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "b": 2,
+        "f": "sandal",
+        "x": [["frock", "#6f6558"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["sign", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#54403a", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Košeľa",
+          "Plain white linen shirt beneath a short, loose-sleeved oplecko; wool skirt and apron, muted homespun colours; married woman’s linen kerchief over tied hair, leather slippers, little jewellery.",
+          "B",
+          [66, 67]
+        ],
+        "m": [
+          "Košeľa",
+          "Wide-sleeved homespun linen shirt, linen gatya trousers and a plain wool outer coat; felt kalap, hair covered, short beard, leather krpce or western-Slovak slippers.",
+          "B",
+          [66, 68]
+        ],
+        "h": [
+          "Meštiansky dom",
+          "Compact two-storey stone-and-brick walls, pale lime plaster, steep tiled roof, narrow street front with small windows and a timber door.",
+          "B",
+          [64, 65]
+        ],
+        "s": [
+          "Hostinec",
+          "A modest tavern in a two-storey masonry house, pale lime-plastered walls, steep red-tile roof, timber door and small shuttered windows; a hanging sign, no awning.",
+          "C",
+          [40, 63]
+        ],
+        "l": ["Wagon", "Animal-drawn timber cart, dark wood, carrying sacks or barrels.", "B", [69, 70]],
+        "b": ["Danube zille", "Long, low open wooden freight boat, propelled by oars.", "B", [69, 70]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccca4",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ebe0c5",
+        "r": "braid",
+        "x": [["apron", "#dbb79c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#ebe0c5",
+        "h": "felt",
+        "e": "#433f49",
+        "x": [["apron", "#433f49"]]
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4, "l": "sack"},
+      "b": {"k": "raft"},
+      "say": {
+        "w": [
+          "Košeľa and oplecko",
+          "Coarse homespun linen or hemp blouse, plain skirt and apron over a rubáš; white linen kerchief or simple cap covers braided hair; plain leather shoes, little jewellery.",
+          "B",
+          [71, 72]
+        ],
+        "m": [
+          "Košeľa",
+          "Loose, wide-sleeved homespun linen shirt, plain linen trousers tied at the waist, work apron, dark felt hat, short hair, little or no beard, plain leather shoes.",
+          "B",
+          [72, 66]
+        ],
+        "l": [
+          "Furman’s voz",
+          "An open wooden four-wheeled freight cart, natural brown wood, drawn by a sturdy horse and carrying sacks.",
+          "B",
+          [73, 74]
+        ],
+        "b": ["", "A low raft of lashed logs on the Danube.", "B", [73, 74]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#8a5a38",
+        "r": "bun",
+        "f": "boot",
+        "x": [["jacket", "#433f49"], ["vest", "#433f49"], ["apron", "#e3cf9f"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "crop",
+        "f": "boot",
+        "x": [["jacket", "#433f49"], ["vest", "#433f49"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "block",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Mestský odev",
+          "White linen blouse, fitted dark bodice or jacket, long dark wool skirt and plain work apron; hair pinned up beneath a kerchief, leather boots, little jewellery.",
+          "B",
+          [76, 77]
+        ],
+        "m": [
+          "Mestský odev",
+          "White linen shirt, dark industrial-cloth waistcoat and jacket, straight dark trousers, brimmed felt hat; short hair, clean-shaven, leather work boots, no jewellery.",
+          "B",
+          [76, 78]
+        ],
+        "h": [
+          "Mestský dom",
+          "Two or three storeys, plastered masonry, pitched red-tile roof, tall rectangular street windows and narrow entry; pale walls, compact street frontage, shared apartments above shops.",
+          "B",
+          [75]
+        ]
+      }
+    },
+    "2000": {
+      "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "barge"},
+      "say": {
+        "h": [
+          "Bytový dom",
+          "Multi-storey brick or panel-concrete urban block, flat roof, repeated rectangular windows and balconies, pale plaster, shared entrance and stair; medium-to-large city building.",
+          "B",
+          [79, 80]
+        ],
+        "l": [
+          "Articulated lorry",
+          "White cab, long pale box or curtain-sided trailer, black multi-axle wheels, pallet freight.",
+          "B",
+          [81, 82]
+        ],
+        "b": ["", "Danube cargo barge.", "B", [81, 82]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "plant", "w": 0, "r": "soldier"}, {"g": "point", "h": "pot", "w": 0}],
+      "pm": {"g": "gown", "c": "#8a7560", "n": "L", "l": "baggy", "d": "#efe4c9", "h": "turban", "e": "#dccaa4", "f": "boot"},
+      "sex": "m",
+      "th": ["sack", "camel"],
+      "l_l": {"k": "handcart"},
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["steps", "wheels", "chairs"],
+      "o": "AT",
+      "at": [48.208, 16.372],
+      "say": {
+        "w": [
+          "",
+          "Ottoman soldiers withdraw; Polish and Imperial troops search the abandoned camp and lift sacks. Ottoman men wear colored kaftans, loose trousers, wrapped turbans and boots.",
+          "B",
+          [36, 37]
+        ],
+        "x": [1, "Battle 12 September 1683, not 1684; sack-reward story disputed.", [38, 39]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "who": [{"g": "lift", "h": "pot", "w": 0, "r": "server"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#ebe0c5",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "r": "long",
+        "x": [["vest", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "th": ["fire", "tray", "pot", "newspaper", "games"],
+      "sky": "day",
+      "snd": ["cups", "type", "fire", "paper"],
+      "at": [48.149, 17.108],
+      "say": {
+        "w": [
+          "",
+          "Kartsoly tends the coffee; a server carries cups; male guests sit, read or play chess. They wear wool coats, waistcoats, knee breeches, linen shirts, stockings and buckled leather shoes; curled wigs, tricorne hats set aside.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Kartsoly’s coffee service",
+          "A lidded, handled white porcelain pot, about forearm-high, with side spout; small cups and saucers on a tray. Folded newspapers and chessmen or cards lie on wood tables.",
+          "C",
+          [42, 43]
+        ],
+        "x": [0, "Kartsoly’s 1730 opening is a later report; first half of the 18th century is better supported.", [40, 44]]
+      }
+    },
+    "2": {
+      "in": "hall",
+      "b": {
+        "n": 4,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["orn"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "box", "w": 0, "r": "keeper"}, {"g": "point", "h": "pot", "w": 0}, {"g": "serve", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#433f49",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "x": [["frock", "#6f6558"], ["vest", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "th": ["scroll", "crate", "ledger"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "pen", "voices"],
+      "nm": "Old Town Hall, Pressburg",
+      "at": [48.144, 17.109],
+      "say": {
+        "p": [
+          "Old Town Hall, Pressburg",
+          "Broad, irregular frontage of joined burgher houses, pale plastered stone, several storeys, tiled roofs and a Baroque-capped tower; timber doors, narrow windows, adjoining façades left and right, Maximilian’s Fountain across the paved square.",
+          "B",
+          [45, 46]
+        ],
+        "w": [
+          "",
+          "Several male coffeehouse keepers stand before the magistrates; one presents the petition as councillors read and refuse it.",
+          "C",
+          [40, 47]
+        ],
+        "x": [0, "1752, Pressburg (Pozsony), Kingdom of Hungary; now Bratislava, Slovakia.", [40, 48]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "coin", "r": "guest"},
+        {
+          "g": "point",
+          "h": "pot",
+          "r": "keeper",
+          "s": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "breeches",
+            "d": "#6f6558",
+            "h": "round",
+            "e": "#6b5a45",
+            "x": [["frock", "#6f6558"], ["apron", "#e3cf9f"]]
+          }
+        },
+        {"g": "drink", "h": "cup", "r": "guest"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#f6f0e1",
+        "h": "tricorn",
+        "e": "#2f2b30",
+        "x": [["frock", "#2f4568"], ["vest", "#7d5636"], ["apron", "#e3cf9f"]]
+      },
+      "no": ["espresso"],
+      "th": ["money", "pot", "fire", "tray", "chairs", "lamp"],
+      "sky": "dusk",
+      "snd": ["cups", "fire", "voices"],
+      "nm": "Black Bear Inn, Podhradí (Zuckermandel), Pressburg",
+      "sg": "Black Bear Inn",
+      "at": [48.14, 17.097],
+      "say": {
+        "p": [
+          "Black Bear Inn, Podhradí (Zuckermandel), Pressburg",
+          "Narrow two-storey plastered masonry front, steep tile roof, timber door, small windows, adjoining houses close on both sides; uneven lane beneath Castle Hill.",
+          "C",
+          [40, 49]
+        ],
+        "w": [
+          "",
+          "One guest pays six kreuzers; the innkeeper serves coffee. The guest wears a white linen shirt, brown wool waistcoat, dark-blue coat, buff breeches, white stockings, buckled shoes, tied hair, black tricorne.",
+          "C",
+          [40, 50]
+        ],
+        "t": [
+          "Coffee service",
+          "A forearm-high pear-shaped copper pot with lid, side handle and high spout; palm-sized cream-glazed earthenware cups and saucers; an oval wooden tray; a rough timber table and bench, with a candle beside the hearth.",
+          "C",
+          [51, 52]
+        ],
+        "x": [
+          0,
+          "1753, Black Bear Inn, Zuckermandel, Pressburg (Pozsony), Kingdom of Hungary; now Bratislava, Slovakia.",
+          [40, 48]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "pot", "w": 0, "r": "waiter"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "sarong", "d": "#dccaa4", "n": "L"},
+      "sex": "m",
+      "th": ["pot", "tray", "newspaper", "games"],
+      "sky": "day",
+      "snd": ["cups", "chairs", "voices", "type"],
+      "nm": "Pressburg coffeehouses, Bratislava",
+      "at": [48.143, 17.108],
+      "say": {
+        "p": [
+          "Pressburg coffeehouses, Bratislava",
+          "A narrow, pale-plastered two-storey townhouse frontage, pitched tile roof, tall sash windows and glazed ground-floor door; adjoining façades crowd the paved street.",
+          "C",
+          [53, 54]
+        ],
+        "w": [
+          "",
+          "Four figures: two male patrons, a keeper and male waiter. Patrons wear dark wool tailcoats, waistcoats, white shirts, high cravats, long trousers, black top hats and leather shoes; short side-parted hair.",
+          "C",
+          [54, 55]
+        ],
+        "t": [
+          "Coffee service",
+          "Small hand-held silver pot, rounded with hinged lid and tapered spout; glazed porcelain cup and saucer, water glass and shallow metal tray.",
+          "C",
+          [56, 38]
+        ],
+        "x": [0, "1817; Pressburg (now Bratislava).", [57, 53]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "lift", "h": "cup", "w": 1},
+        {"g": "point", "h": "pot", "r": "patron"}
+      ],
+      "pw": {"g": "dress", "c": "#433f49", "n": "L", "h": "felt", "e": "#433f49", "r": "bun", "f": "boot"},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "h": "bowler",
+        "e": "#8a5a38",
+        "x": [["frock", "#433f49"], ["vest", "#433f49"], ["apron", "#dbb79c"]]
+      },
+      "th": ["pot", "tray", "chairs", "newspaper", "games"],
+      "sky": "day",
+      "snd": ["cups", "paper", "chairs", "voices"],
+      "nm": "Kaffee Mayer, Bratislava",
+      "sg": "Kaffee Mayer",
+      "at": [48.143, 17.108],
+      "say": {
+        "p": [
+          "Kaffee Mayer, Bratislava",
+          "Hlavné námestie 4, a street-corner ground-floor café in a three-storey plastered historicist townhouse, tiled roof, upper sash windows, broad glazed shopfront and door facing the square; neighboring façades close by.",
+          "C",
+          [58, 59]
+        ],
+        "w": [
+          "",
+          "Five figures: two men and one woman sit; proprietor keeps the till; waiter carries a tray. Men wear dark wool suits, waistcoats, white shirts, ties, bowler hats and leather shoes.",
+          "C",
+          [60, 54]
+        ],
+        "t": [
+          "Coffee pot",
+          "Hand-held silver body, rounded with hinged lid and tapered spout; porcelain cup and saucer, water glass and shallow tray. Marble-top tables with Thonet chairs hold newspapers, cards and a pipe.",
+          "C",
+          [61, 38]
+        ],
+        "x": [0, "1885; Pressburg (now Bratislava).", [58, 59]]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-slovakia", "National flag of Slovakia", 0]],
+  "far": {
+    "AT": {
+      "n": "Austria",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "de",
+      "la": 47.519,
+      "g": "no",
+      "f": [
+        [1645, 1685, "flag-of-austria-12301934-19452000", "Flag of the Archduchy of Austria (red-white-red)", 0],
+        [
+          1685,
+          1685,
+          "austrian-ensign-1685-1740",
+          "Austrian ensign (black double-headed eagle and Austrian shield on gold",
+          3
+        ],
+        [1720, 1806, "flag-of-the-habsburg-monarchy", "Habsburg Monarchy civil flag, black and yellow", 1],
+        [1749, 1786, "merchant-flag-of-the-archduchy-of-austria", "Archduchy of Austria merchant flag", 4],
+        [1804, 1808, "flag-of-the-habsburg-monarchy", "Austrian Empire flag, black and yellow", 0],
+        [2000, 9999, "flag-of-austria", "Flag of the Republic of Austria", 0],
+        [2000, 9999, "flag-of-austria-state", "Federal service flag of Austria", 0]
+      ],
+      "ages": {
+        "0": {
+          "h": {
+            "n": 4,
+            "p": "row",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "front",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "row",
+            "w": "plaster",
+            "c": "#ecd9b4",
+            "r": "front",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s",
+            "sh": 1
+          },
+          "say": {
+            "h": [
+              "Bürgerhaus",
+              "A narrow, attached stone-and-plaster town house, commonly three or four storeys, small rectangular windows, steep tiled gable roof; pale limewashed walls with restrained stone trim.",
+              "B",
+              ["https://utheses.univie.ac.at/detail/48569", "http://www.geschichtewiki.wien.gv.at/B%C3%BCrgerhaus"]
+            ],
+            "s": [
+              "Hachenbergisches Haus",
+              "Deodat served coffee from his street-front home on the Haarmarkt; a narrow, tall, plastered Bürgerhaus with a steep gabled roof, small-paned windows and a plain ground-floor doorway, no projecting café awning.",
+              "C",
+              ["http://www.geschichtewiki.wien.gv.at/Kaffee", "https://utheses.univie.ac.at/detail/48569"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

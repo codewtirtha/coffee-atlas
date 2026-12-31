@@ -1,0 +1,325 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccca4",
+        "l": "skirt",
+        "d": "#f6f0e1",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#dccaa4",
+        "f": "sandal",
+        "x": [["apron", "#bccbca"], ["sash", "#5f6672"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#d9c8a2",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "round",
+        "e": "#bccbca",
+        "b": 1,
+        "f": "sandal",
+        "x": [["sash", "#6f6558"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "x": ["ver", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Riza and saya",
+          "White cotton or hemp shirt beneath a front-opening wool outer dress, with apron and woven waist sash; married woman’s kerchief covers her hair; knitted stockings, leather opinki and modest ornaments.",
+          "B",
+          [53]
+        ],
+        "m": [
+          "Belodreshnik",
+          "Long white homespun wool shirt worn loose over white wool trousers and gathered by a woven sash; plain wool cap, short hair and moustache, leather opinki.",
+          "B",
+          [54, 55]
+        ],
+        "h": [
+          "Sofian kashta",
+          "Mostly a low, one-storey, one-to-three-room home; wattle or mud-brick walls plastered and limewashed, small plain openings, timber roof with simple tiles.",
+          "B",
+          [52]
+        ],
+        "s": [
+          "Motkovo coffee-house",
+          "Two storeys; ground-floor sweet shop, upper coffee-room, projecting loggia, carved timber columns and doors; plastered façade, broad stone-slab roof and small street openings.",
+          "B",
+          [50, 51]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "shutter",
+        "x": ["lamp", "orn", "stp", "yard"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "walk", "h": "tray", "r": "server"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "point", "h": "pot", "r": "keeper"}
+      ],
+      "th": ["cezve", "fire", "tray", "tins"],
+      "sky": "day",
+      "snd": ["fire", "cups", "voices", "water"],
+      "nm": "Motkovo Coffeehouse, Gabrovo",
+      "sg": "Motkovo Coffeehouse",
+      "at": [42.874, 25.318],
+      "say": {
+        "p": [
+          "Motkovo Coffeehouse, Gabrovo",
+          "Compact two-storey shop-house; carved timber posts and doors support an open upper chardak above the sweetshop; pale plaster, dark wood, stone-slab roof, shuttered windows, stone lane and courtyard well.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Coffee service",
+          "Small copper cezve, rounded body, narrow neck and long handle; shallow copper pan of heated sand; palm-sized blue handleless cups on blue-yellow tin saucers; ring-handled round copper tray; white-candy plate, water glass, clay chibuk pipes.",
+          "B",
+          [35]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "write", "h": "pen", "r": "delegate"}, {"g": "write", "h": "pen", "r": "delegate"}, {"g": "stamp"}],
+      "th": ["ink", "letter"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "chairs", "surf"],
+      "o": "TR",
+      "at": [40.959, 28.825],
+      "say": {"x": [0, "3 March 1878 (19 February O.S.), San Stefano, now Yeşilköy/Istanbul.", [37, 38]]}
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "walk", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "walk", "w": 0, "r": "keeper"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["cezve", "tray", "sugar", "chairs", "newspaper", "cake"],
+      "sky": "day",
+      "snd": ["cups", "voices", "chairs", "street"],
+      "nm": "Balabanov House, Sofia",
+      "sg": "Café Tsar Osvoboditel",
+      "at": [42.695, 23.329],
+      "say": {
+        "p": [
+          "Balabanov House, Sofia",
+          "A narrow two-storey corner home, pale plaster, tile roof, shop entry from Rakovski, large glazed windows along both streets with lace curtains; Military Club opposite, Russian-church garden nearby, paved street.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "Several male guests talk, read or smoke; the keeper oversees service and waiters carry coffee, tea and pastries.",
+          "B",
+          [39, 41]
+        ],
+        "t": [
+          "Coffee service",
+          "A small long-handled copper cezve; rounded handleless coffee cups, clear tea glasses in metal holders, a metal tray and sugar bowl; dark-gray marble tabletops, wooden chairs, newspapers in reed or metal racks, pastries.",
+          "B",
+          [40, 39]
+        ],
+        "x": [1, "DABOV branding did not exist.", [42, 43]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "who": [{"g": "read", "h": "ledger"}, {"g": "lift", "h": "box"}, {"g": "point", "h": "pot"}],
+      "no": ["roaster"],
+      "th": ["ledger", "crate"],
+      "sky": "day",
+      "snd": ["water", "paper", "steps", "street"],
+      "sg": "DABOV",
+      "at": [42.69, 23.308],
+      "say": {"x": [0, "2008: Mira Mar 08 / Gourmet Coffee; DABOV Specialty Coffee from 2014.", [44, 45]]}
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "weigh", "h": "box"}],
+      "th": ["roaster", "bottle", "sieve", "scale", "packets"],
+      "sky": "grey",
+      "snd": ["fire", "machine", "steam", "beans"],
+      "at": [42.775, 23.318],
+      "say": {
+        "t": [
+          "Probat 12-kg drum roaster",
+          "Boxy metal body, top hopper, sight-glass drum, front discharge, lower round cooling sieve and turning agitator; drum turns, about 2 m high.",
+          "B",
+          [46, 47]
+        ],
+        "x": [0, "2014 brand launch; production already in Trebich, distinct from the later factory.", [48, 49]]
+      }
+    }
+  },
+  "f": [
+    [1850, 1878, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire", 0],
+    [1878, 1885, "flag-of-eastern-rumelia", "Eastern Rumelia", 0],
+    [1879, 1908, "flag-of-bulgaria", "Principality of Bulgaria (Kingdom from 1908)", 0],
+    [2000, 2026, "flag-of-bulgaria", "Bulgarian national flag", 0]
+  ],
+  "far": {
+    "TR": {
+      "n": "Türkiye",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "tr",
+      "la": 39.345,
+      "g": "trial",
+      "f": [
+        [1540, 1683, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+        [1844, 1922, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire national flag", 0],
+        [2000, 9999, "flag-of-turkey", "Türk bayrağı (Ay Yıldız)", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {"g": "deel", "c": "#dccaa4", "l": "trouser", "d": "#cbbfd0", "h": "veil", "e": "#eae0c8", "f": "sandal"},
+          "m": {
+            "g": "shirt",
+            "c": "#efe4c9",
+            "l": "baggy",
+            "d": "#7c5a44",
+            "h": "fez",
+            "e": "#a5382b",
+            "f": "sandal",
+            "x": [["frock", "#2f2b30"], ["vest", "#433f49"], ["sash", "#433f49"]]
+          },
+          "h": {
+            "n": 3,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "w2": "half",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "d": "#b0493a",
+            "x": ["bay"],
+            "z": "l"
+          },
+          "s": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["awn"], "z": "l", "sh": 1},
+          "l": {"k": "mule", "c": "#80593c", "l": "basket"},
+          "b": {"k": "paddle"},
+          "say": {
+            "w": [
+              "",
+              "Şalvar trousers, gömlek and long entari beneath a loose, ankle-length ferace; a light yashmak veils hair and face. Red or orange outer cloth, leather slippers; little visible jewellery.",
+              "B",
+              [
+                "https://istanbultarihi.ist/485-clothing-and-fashion-in-istanbul",
+                "https://pure.uva.nl/ws/files/1730130/125464_08.pdf"
+              ]
+            ],
+            "m": [
+              "",
+              "Shirt and mintan over loose şalvar, with a dark vest and waist sash; a long black stambouline coat and yellow leather slippers.",
+              "B",
+              [
+                "https://istanbultarihi.ist/485-clothing-and-fashion-in-istanbul-14531923",
+                "http://www.turkishculture.org/fabrics-and-patterns/clothing-593.htm"
+              ]
+            ],
+            "h": [
+              "Türk evi",
+              "Usually two or three storeys, rubble-stone ground floor and plastered timber-frame upper walls, often projecting upper windows; rectangular openings and a red-tile roof under broad eaves.",
+              "B",
+              [
+                "https://www.ktb.gov.tr/EN-98782/the-timber-houses-of-beypazari.html",
+                "https://www.ktb.gov.tr/EN-98778/traditional-housing-units-of-yoruk-village-and-their-architectural-characterictics.html"
+              ]
+            ],
+            "s": [
+              "Kahvehane",
+              "A large stone coffeehouse with its street-facing wall opened low for stools and benches; a broad entrance opens onto the pavement, with shade from an awning or tree.",
+              "B",
+              [
+                "https://www.istanbulelsewhere.com/istanbul-london-connection/the-coffeehouse-an-iconic-urban-fixture",
+                "https://www.peramuseum.org/Images/pdf/digital-publications/duslerin-kenti_ing.pdf"
+              ]
+            ],
+            "l": [
+              "Pack mule",
+              "A short-distance burden animal with balanced panniers.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/onehumped-history-the-camel-as-historical-actor-in-the-late-ottoman-empire/40D45247ED2A3E39B606AAD137DD6554",
+                "https://istanbultarihi.ist/585-sea-transportation-in-ottoman-istanbul-modern-period"
+              ]
+            ],
+            "b": [
+              "Paddle-wheel ferry",
+              "A small Bosphorus steamer carrying people and goods between shores.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/onehumped-history-the-camel-as-historical-actor-in-the-late-ottoman-empire/40D45247ED2A3E39B606AAD137DD6554",
+                "https://istanbultarihi.ist/585-sea-transportation-in-ottoman-istanbul-modern-period"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

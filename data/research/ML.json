@@ -1,0 +1,392 @@
+{
+  "iso": "ML",
+  "story": {
+    "headline": ["Coffee joins Bamako’s morning queue at the Sotrama stops", [0]],
+    "story": [
+      "At Bamako’s Sotrama stops, kiosks and umbrella tables serve apprentices and drivers; a 2020 report saw some customers crowding for coffee while others sat on benches. This is a quick workday trade, not the only café scene. Fixed cafés such as Café Matin offer espresso from Italian machines, French pastries, Wi-Fi and takeaway, and describe customers coming alone in the morning or with friends and family. Coffee’s urban trade sits beside a deeper tea habit: green tea reached the Sahel through Moorish traders in the nineteenth century and remains the most popular drink in Bamako. The contrast is less a neat national ritual than the city’s mix of commuter stops and social café spaces.",
+      [0, 1]
+    ],
+    "drink": [
+      "Café Touba is brewed coffee infused with grains of Selim (djar) and sometimes cloves, then filtered; sugar is commonly added. In its Senegalese setting, it is drunk at breakfast and bought from street sellers or small eateries, and its heritage is Mouride and tied to Touba.",
+      [2, 3]
+    ],
+    "cafe": [
+      "At transit stops, a coffee outlet can be a kiosk or a table under an umbrella, with Sotrama apprentices and drivers among its core customers; some sit on benches while others crowd forward to be served. At the more polished end, Café Matin offers espresso drinks, pastries and meals, with Wi-Fi and both leisurely seating and takeaway; its own page makes room for a quick order or a longer visit.",
+      [0, 1]
+    ],
+    "beans": [
+      "Mali’s 2024 coffee-trade record shows $407,000 in coffee imports, led by Togo ($238,000) and France ($129,000).",
+      [4]
+    ],
+    "tool": [
+      "A modern vacuum flask commonly has double walls, often stainless steel, with the air removed between them; that insulation slows heat loss and keeps a batch of coffee hot.",
+      [5, 6]
+    ],
+    "moment": [
+      "At a Bamako Sotrama stop, the noticeable moment is the morning rush: apprentices and drivers cluster near the coffee tables as vehicles wait to depart. Some sit on benches with a cup, while others press forward to be served.",
+      [0]
+    ],
+    "fact_1": ["In 2024, Mali imported $407,000 worth of coffee.", [4]],
+    "fact_2": [
+      "Senegalese accounts trace Café Touba to Cheikh Ahmadou Bamba’s return from exile in Gabon in 1902, linking the drink to the Mouride tradition.",
+      [7, 3]
+    ],
+    "fact_3": [
+      "A 2020 report saw Bamako coffee stands display “Walawala” and “sanprin,” names it glossed as apprentice slang for dynamism and everyday vigor.",
+      [0]
+    ]
+  },
+  "nation": {
+    "creature": ["Mali firefinch (Lagonosticta virata)", [8, 9]],
+    "creature_look": [
+      "A small brown-and-reddish finch with a blue-gray bill, black undertail, and a few white shoulder spots; some lack the spots.",
+      [10]
+    ],
+    "tree": [
+      "African baobab (Adansonia digitata): huge rounded crown, enormous swollen trunk, spreading branches, dark-green hand-shaped leaves.",
+      [11, 12]
+    ],
+    "landmark": ["Africa Tower (Tour of Africa), Faladiè roundabout, Bamako.", [13, 14]],
+    "landmark_look": [
+      "A 46-metre baobab-shaped monument with stylized Bambara ideograms around its middle and a perforated jar on top; four stylized gates and flagpoles face the cardinal directions at Faladiè roundabout.",
+      [14, 15]
+    ],
+    "pattern": [
+      "Bògòlanfini (mud cloth): broad, original, non-coded geometric fields; handwoven cotton with fermented-mud brown-black against plant-dyed cream or ochre.",
+      [16, 17]
+    ],
+    "emblem": [
+      "The flag, adopted in 1961, has equal vertical green, gold and red bands for hope and agricultural abundance, mineral wealth and heritage, and sacrifice for the homeland. The circular blue arms, prescribed in 1973 and shown by the Presidency in their current form since 1982, depict Djenné’s mosque, a legendary flying vulture, rising sun, paired bows and arrows, and the motto “One People, One Goal, One Faith,” evoking culture, vigilance and defense.",
+      [18, 19]
+    ],
+    "care": [
+      "Do not add the Dogon Kanaga to the current flag; it was removed. Arms reproduction needs Justice Ministry permission. Avoid named bogolan motifs with coded or ritual meanings.",
+      [19, 20]
+    ],
+    "un": ["creature"]
+  },
+  "look": {
+    "landscape_look": [
+      "Bamako lies on both banks of the Niger, on a plain ringed by hills. Scattered trees rise among mostly low buildings; the riverbank and surrounding vegetation add green patches.",
+      [21, 13]
+    ],
+    "cafe_look": ["A wheeled street cart marked “café touba” serves the drink in Niaréla.", [22]],
+    "drink_look": [
+      "Dark coffee is poured from a large thermos into a small glass, sweetened, with Selim pepper and sometimes cloves in the brew.",
+      [23, 22]
+    ],
+    "craft_look": [
+      "Bogolan cloth uses repeated geometric figures, usually black against white, sometimes dark yellow, brown or dark red.",
+      [17]
+    ]
+  },
+  "pages": {
+    "p_1987_long_standing_consumer_ha_bb1f": {
+      "place": [
+        "Marché Rose within the Grand Marché, Bamako: a broad, low, rose-plastered Sudanese-style hall, one storey, shaded door bays and high rectangular openings beneath a flat parapet; stalls crowd both sides, on hard dusty ground.",
+        "C",
+        [21, 24]
+      ],
+      "moves": {
+        "how": [
+          "Trader lifts cup from counter to mouth",
+          "porter raises carton from ground to counter at walking pace",
+          "handcart rolls slowly toward stall"
+        ],
+        "light": "dry-season morning, warm haze, slant sunlight",
+        "sound": "market calls, footsteps, carton scrape, truck engine"
+      },
+      "exact": [
+        {
+          "never": "Bamako is inland: no seaport there; depict imported coffee arriving overland",
+          "at": [12.639, -8.003]
+        },
+        [25, 26]
+      ],
+      "i": 0
+    },
+    "p_2003_cafe_niger_founded_in_bam_19dc": {
+      "moves": {
+        "how": [
+          "Clerk turns tin from shelf toward buyer",
+          "porter lowers carton from shoulder to counter",
+          "tin rolls once in two seconds"
+        ],
+        "light": "dry-season morning, shaded doorway, bright hard light",
+        "sound": "voices, cardboard rasp, tin click"
+      },
+      "exact": [
+        {
+          "never": "Depict imports and distribution, not coffee growing or a Bamako roasting line",
+          "fix": "2003: NIGER INTERNATIONAL founded in Bamako; Café Niger is its brand",
+          "at": [12.639, -8.003]
+        },
+        [27, 28]
+      ],
+      "i": 1
+    },
+    "p_2005_cafe_niger_brand_begins_f114": {
+      "place": [
+        "SOYADIS/Yara logistics platform, Bamako: show a multi-storey commercial block above a shaded loading entrance, pale rendered walls, metal shutters, small barred windows; cartons stand on a hard-surfaced forecourt.",
+        "C",
+        [29]
+      ],
+      "moves": {
+        "how": ["Clerk slides invoice onto ledger", "porter lowers a case from hip to floor", "tin stays still"],
+        "light": "Dry-season morning, clear sun through the entrance, hard side-light",
+        "sound": "paper rasp, tins clink, truck idles, market calls drift in"
+      },
+      "exact": [
+        {
+          "never": "Don’t depict local coffee growing or a Bamako roasting line; the brand’s coffee is imported",
+          "fix": "2005, SOYADIS in-house brand, Bamako"
+        },
+        [29, 30]
+      ],
+      "i": 2
+    },
+    "p_2024_import_controls_tightened_2ec3": {
+      "place": [
+        "Dabanani Market, Bamako: crowded central lanes, narrow low-rise shop fronts, open metal shutters and small windows, awnings over pavement stalls; cartons sit beside both fronts on hard dusty ground.",
+        "C",
+        [31, 32]
+      ],
+      "moves": {
+        "how": ["Clerk lifts the declaration", "trader taps the invoice", "porter rolls the handcart from stall to lorry"],
+        "light": "Dry-season morning, light dust haze, slanting sun",
+        "sound": "market calls, paper crackle, cartons scrape, cart rattles, diesel engine"
+      },
+      "exact": [
+        {
+          "words": "toutes les marchandises importées ou exportées",
+          "never": "Mali has no seaport; show land customs, not an ocean quay",
+          "fix": "2024, Mali customs declaration order 2024-4420",
+          "at": [12.642, -7.996]
+        },
+        [33, 34]
+      ],
+      "i": 3
+    },
+    "p_2024_pressed_coffee_trend_99e2": {
+      "place": [
+        "Yirimadio grin, Bamako: a compact single-storey house at the street edge, cement-block walls, a flat concrete roof, one plain door and small windows. The frontage faces an earth lane; neighboring low houses continue on both sides, with chairs outside.",
+        "B",
+        [35, 36]
+      ],
+      "people": [
+        "Seven young men: the grin leader sits beside the brewer; six others gather close, talking and listening. Draw them seated in plain T-shirts or football jerseys, loose trousers and sandals or trainers; short natural hair, mostly bareheaded, one holding a small cup.",
+        "B",
+        [35, 37]
+      ],
+      "moves": {
+        "how": [
+          "Leader lifts cup from knee to mouth and lowers it",
+          "a companion turns toward the speaker and settles",
+          "brewer press moves down, releases, and returns"
+        ],
+        "light": "dry-season evening after dusk, warm still air, one amber lamp fading into night",
+        "sound": "low talk, cup taps, a soft press click, distant road traffic"
+      },
+      "exact": [
+        {
+          "never": "Tea remained at the grin, but only moderately; do not draw it as a tea-only gathering",
+          "at": [12.617, -7.902]
+        },
+        [35, 38]
+      ],
+      "i": 5
+    }
+  },
+  "ages": {
+    "1960": {
+      "house": [
+        "Concession: rectangular, single-storey banco house of dried mud brick, with a tin roof; some walls reinforced with cement and painted, rooms around a walled courtyard",
+        "A",
+        [39]
+      ],
+      "woman": [
+        "Pagne: cotton wrapper wound around the waist and tucked in place, worn with a blouse or loose boubou and a head-tie; Bamako women also alternated Malian and Western dress",
+        "B",
+        [40, 41]
+      ],
+      "man": [
+        "Boubou: loose, wide-sleeved cotton robe over trousers; men also wore Western shirts and trousers for work. A Malian white boubou with gold embroidery is documented in the 1980s",
+        "B",
+        [42, 43]
+      ],
+      "land": ["Freight lorry: heavy goods truck or tractor-trailer on rubber wheels", "B", [44, 45]],
+      "boat": ["Niger River boat", "B", [44, 45]]
+    },
+    "2000": {
+      "street": [
+        "Cafétéria roulante: open coffee counter on an adapted pousse-pousse, set beside busy passages or inside markets; no fixed façade, door or windows.",
+        "A",
+        [35]
+      ],
+      "house": [
+        "Maison individuelle: mostly a modest one-storey home, cement-block walls, a flat concrete roof terrace, simple rectangular door and windows, pale cement or ochre plaster, around a family courtyard.",
+        "B",
+        [46, 47]
+      ],
+      "woman": [
+        "Pagne et blouse: a long wrapped skirt and short-sleeved cotton blouse, often brightly printed; matching musoro headscarf over braided hair, with flat sandals and modest everyday jewelry.",
+        "B",
+        [48, 40]
+      ],
+      "man": [
+        "Zerebou: a loose, long tunic over trousers, in light cotton or a local bogolan-patterned cloth; a simple cap and flat sandals complete this practical everyday outfit.",
+        "B",
+        [48, 49]
+      ],
+      "land": ["Camion semi-remorque: high cab and long multi-wheel freight trailer; road haulage dominates", "A", [50, 51]],
+      "boat": ["Pinasse motorisée: long, low river craft carrying goods on the Niger", "A", [50, 51]]
+    }
+  },
+  "drinks": {
+    "recipe:ml-e05d908d": {
+      "look": "Small paper or plastic cup of dark coffee.",
+      "taste": "Sweet, peppery, smoky, with lingering warmth.",
+      "s": [22, 7],
+      "o": {"v": "paper", "L": [["#2a1209", 56, "Coffee"]]}
+    },
+    "recipe:ml-dd40190e": {
+      "look": "250-ml cup, light-brown coffee stirred to a slight froth; beside a baguette omelet sandwich.",
+      "taste": "Very sweet, milky, with mild coffee flavor.",
+      "s": [52, 22],
+      "o": {
+        "v": "cup",
+        "s": 1.12,
+        "L": [["#b17d4d", 56, "Coffee with milk"]],
+        "t": ["milk", "#fbf1de", 0.5],
+        "w": [["baguette", "Baguette"]]
+      }
+    },
+    "recipe:ml-60e0b714": {
+      "look": "Small cup of black coffee.",
+      "taste": "Strong, pronounced coffee flavor.",
+      "s": [35],
+      "o": {"v": "small", "L": [["#2a1209", 56, "Coffee"]]}
+    },
+    "recipe:ml-ff6b0bbd": {
+      "look": "Small paper or plastic cup of dark coffee.",
+      "taste": "Sweet, smoky, slightly peppery, with clove spice.",
+      "s": [22, 7],
+      "o": {"v": "paper", "L": [["#2a1209", 56, "Coffee"]]}
+    },
+    "recipe:ml-77c1f577": {
+      "look": "250-ml cup, light-brown and milky, stirred to a slight froth; with an omelet baguette at breakfast.",
+      "taste": "Very sweet, creamy, with mild coffee flavor.",
+      "s": [52, 22],
+      "o": {
+        "v": "cup",
+        "s": 1.12,
+        "L": [["#b17d4d", 56, "Coffee with milk"]],
+        "t": ["milk", "#fbf1de", 0.5],
+        "w": [["baguette", "Baguette"]]
+      }
+    }
+  },
+  "customs": {
+    "Café-bakery model": [
+      "Inside a Bamako café, a customer or group settles at a table while a barista works a Malongo espresso machine; croissants, French pastries and sandwiches are offered with hot or cold drinks.",
+      [1]
+    ],
+    "Grin coffee gatherings": [
+      "At Yirimadio, seven young regulars meet each evening around pressed black coffee; the grin leader sits beside the coffee apparatus, while tea remains only a modest part of the gathering.",
+      [35]
+    ],
+    "Individual café ordering": [
+      "At a Bamako café, a patron chooses a priced espresso, cappuccino or latte; a barista prepares that separate machine-made drink rather than a shared pot.",
+      [1]
+    ],
+    "Market ginger preference": [
+      "Under the April sun, Dabanani vendors line the roadside with ground black coffee among clothes, shoes, tea and juice; one shopper returns weekly for a ginger-flavoured sachet.",
+      [35]
+    ],
+    "Street coffee": [
+      "At busy passages and markets, instant-coffee sellers work from converted pushcarts; by transport stops, drivers and apprentices buy coffee at tables or beneath umbrellas.",
+      [35, 0]
+    ],
+    "Urban commercial contrast": [
+      "Coffee appears at office espresso machines, pushcarts and market stalls; nearby, seated friends share tea poured from little pots into glasses through three rounds.",
+      [35, 53]
+    ]
+  },
+  "from": [["TG"], ["FR"]],
+  "new": {
+    "tools": [
+      {
+        "n": "Petite tasse",
+        "use": "Small coffee cup. Used for drinking black coffee in Bamako.",
+        "s": [35],
+        "m": "demitasse"
+      }
+    ]
+  },
+  "acts": {
+    "Café-bakery model": ["cake", {"k": "croissant"}],
+    "Grin coffee gatherings": ["talk", {"only": "m"}],
+    "Individual café ordering": ["order"],
+    "Market ginger preference": ["buy"],
+    "Street coffee": ["street"],
+    "Urban commercial contrast": ["region"]
+  },
+  "fk": {"Festival international du thé et du café": ["fair"]},
+  "say": {"hi": "Bonjour", "thanks": "Merci", "order": "Un café, s’il vous plaît", "bill": "L’addition, s’il vous plaît"},
+  "src": [
+    "https://malijet.com/les_faits_divers_au_mali/245224-mali-ces-apprentis-chauffeurs-qui-carburent-aux-stupefiants.html",
+    "https://cafematin.com/",
+    "https://ajfand.net/Volume17/No4/Moussa15710.pdf",
+    "https://aps.sn/kaolack-la-resilience-et-lingeniosite-des-vendeurs-de-cafe-touba-face-a-la-flambee-des-prix-de-la-matiere-premiere",
+    "https://oec.world/en/profile/bilateral-product/coffee/reporter/mli",
+    "https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products",
+    "https://www.xalaattv.net/2025/01/21/cafe-touba-entre-tradition-spiritualite-et-dynamisme-economique",
+    "https://www.bbc.com/afrique/articles/cwy6n2kep5eo",
+    "https://www.worldatlas.com/articles/native-bird-species-of-mali.html",
+    "https://avibase.bsc-eoc.org/species.jsp?avibaseid=8AC4DC43",
+    "https://ebird.org/species/malfir1",
+    "http://faolex.fao.org/docs/pdf/mli147740.pdf",
+    "http://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=143",
+    "https://www.ambamali-jp.org/eng/mali/bamako-capital-city",
+    "https://maliactu.net/mali-bamako-ville-aux-monuments",
+    "https://www.maliweb.net/societe/bamako-la-ville-aux-52-monuments-2832124.html",
+    "https://www.khanacademy.org/humanities/art-africa/west-africa/mali1/a/guancho-diarra-womans-wrapper-bogolanfini",
+    "https://www.iias.asia/the-newsletter/article/lifelong-learning-indigo-mali-seeing-blue-and-more-groupe-bogolan-kasobane",
+    "https://koulouba.ml/wp-content/uploads/2023/12/Constitution-promulguee.pdf",
+    "https://koulouba.ml/la-presidence/histoire-symboles/les-symboles-de-la-republique/le-sceau",
+    "https://snl.no/Malis_flagg_og_v%C3%A5pen",
+    "https://www.ateliers.org/media/workshop/documents/bamako_dossier_analyse.pdf",
+    "https://threedayguides.com/africa/mali/bamako/food",
+    "https://audiala.com/en/mali/bamako",
+    "https://thierrypaulais.com/wp-content/uploads/2018/08/marches-d-afrique-Thierry-Paulais-Laurence-Wilhe.pdf",
+    "https://documents1.worldbank.org/curated/en/862371612563277819/pdf/Mali-Economic-policy-and-international-trade.pdf",
+    "https://ecdpm.org/download_file/1955/3275",
+    "https://nigerinternational.com/about",
+    "https://nigerinternational.com/",
+    "https://soyadis.com/a-propos",
+    "https://nigerinternational.com/process",
+    "https://afrique.le360.ma/societe/bamako-dans-la-joyeuse-agitation-illegale-du-marche-dabanani_TTYVNYNSOJBJNOPZAQLJU3JE7M",
+    "https://www.google.com/maps/place?q=place_id:ChIJm5SBEADNUQ4R5czmc_QIjzs",
+    "https://www.douanes.gouv.ml/system/files/douanes.gouv.ml/sites/default/files/private/ARR%204420%20Declaration%20Douane%2031122024.pdf",
+    "https://www.wto.org/english/tratop_e/tpr_e/s362-05_e.pdf",
+    "https://amap.ml/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux",
+    "https://journals.openedition.org/etudesafricaines/17244",
+    "https://manifold.umn.edu/read/22c4f506-e5d7-4ad6-9e41-663b3cfd1ca8/section/f4266d34-1ca7-40f4-8dcb-de2ee8388e30",
+    "https://www.google.com/maps/place?q=place_id:ChIJs22pAQDTUQ4Rqi9VNzUCBBI",
+    "https://journals.sagepub.com/doi/pdf/10.1177/095624780001200103",
+    "https://www.ml.emb-japan.go.jp/itpr_ja/mali_joho_20150915.html",
+    "http://182.160.97.198:8080/xmlui/bitstream/handle/123456789/1155/P.pdf?isAllowed=y&sequence=3",
+    "https://leiden.wereldmuseum.nl/en/collection-stories/grand-boubou-west-african-fashion-icon",
+    "https://oureverydaylife.com/what-kind-of-clothing-do-people-in-mali-wear-12080954.html",
+    "https://bibliostat.instat.ml/greenstone3/library/sites/localsite/collect/transpor/index/assoc/HASH01c4.dir/PT%20%2528%208.%20LES%20TRANSPORTS%20ROUTIERS%2529.pdf",
+    "https://bibliostat.instat.ml/greenstone3/library/sites/localsite/collect/transpor/index/assoc/HASH014d.dir/les%20corridors%20%20transport%20%20sahel%20%20Mali.pdf",
+    "https://books.openedition.org/irdeditions/42689",
+    "https://www.urbanisme-francophonie.org/partagez/ousmane-sow-architecte-urbaniste-et-directeur-de-lagence-urbaine-du-grand-bamako",
+    "https://countryreports.org/country/Mali",
+    "https://www.apparelsearch.com/traditional_dress/mali_boubou.htm",
+    "https://www.sitrass.org/wp-content/uploads/2025/10/SITRASS10_Session_4_LOMBARD_Corridor_Dakar_Bamako.pdf",
+    "https://bamada.net/a-mopti-la-pinasse-retrouve-son-aura-dantan",
+    "https://jp.ndish.com/recipe/re00009",
+    "https://maliactu.net/the-des-grins-le-long-voyage-du-the-vert-chinois-jusquaux-rues-du-mali"
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "blouse", "c": "#ccd2b3", "l": "trouser", "d": "#2f4568", "r": "bun", "x": [["jacket", "#6f6558"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "queue",
+        "f": "sandal",
+        "x": [["jacket", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "shutter",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8", "l": "bale"},
+      "b": {"k": "sloop"},
+      "say": {
+        "w": [
+          "大襟衫",
+          "A loose, right-fastening cotton jacket with long sleeves, over wide dark-blue trousers; hair coiled and pinned, bareheaded; bound feet in simple cloth shoes, a plain hairpin and little other jewellery.",
+          "B",
+          [50, 51]
+        ],
+        "m": [
+          "對襟仔衫",
+          "Short, loose cotton jacket with standing collar, cloth buttons and two pockets, over roomy long trousers; queue tied beneath a bamboo 斗笠, straw sandals, clean-shaven.",
+          "B",
+          [52, 53]
+        ],
+        "h": [
+          "厝 (一條龍)",
+          "A small, single-storey, three-bay home; central hall door between two side rooms, timber frame, earth-and-brick walls, red-tiled pitched roof and small windows; brick-red with pale plaster.",
+          "B",
+          [48, 49]
+        ],
+        "s": [
+          "Bùpù (shop-house)",
+          "One low storey, narrow street face and deep rooms; earth-and-brick walls, dark tiled pitched roof, timber double door and shuttered opening, red-brown brick and pale earth.",
+          "B",
+          [46, 47]
+        ],
+        "l": [
+          "板輪牛車",
+          "A plain wooden cart on broad wooden wheels, drawn by an ox and piled with bundled goods.",
+          "B",
+          [54, 55]
+        ],
+        "b": [
+          "Small river-going sailing boat",
+          "Shallow wooden hull, sail, carrying cargo along the local river.",
+          "B",
+          [54, 55]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#433f49", "h": "kerchief", "e": "#bccbca"},
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "baggy",
+        "d": "#8a7560",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "m": 1,
+        "r": "crop",
+        "f": "clog",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#77797a",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "truck"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "大襟衫",
+          "Loose plain cotton right-fastening blouse and dark work trousers; hair tied back under a simple cloth kerchief, plain cloth shoes, little or no jewellery.",
+          "B",
+          [57, 58]
+        ],
+        "m": [
+          "對襟短衫",
+          "Plain dark cotton short jacket with loose trousers, short hair, wooden clogs and a broad straw field hat; clean-shaven.",
+          "B",
+          [52, 59]
+        ],
+        "h": [
+          "",
+          "厝: Compact one-storey farm dwelling, bamboo-and-earth walls, simple pitched tile or thatch roof, small timber door and windows; earth-brown walls and muted roof tiles.",
+          "A",
+          [56, 39]
+        ],
+        "l": [
+          "板輪牛車",
+          "A grey-brown ox pulls a dark wooden flatbed on two broad wheels, stacked with tied sacks.",
+          "B",
+          [54, 60]
+        ],
+        "b": ["木帆船", "Low wooden coastal sailing craft.", "B", [54, 60]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "r": "crop", "x": [["jacket", "#433f49"]]},
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "z": "l"},
+      "s": {"n": 2, "p": "row", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "z": "s", "sh": 1},
+      "l": {"k": "artic", "c": "#a5382b", "t": "#a5382b"},
+      "b": {"k": "box"},
+      "t": ["siphon", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Xizhuang",
+          "Fitted jacket over a blouse, straight skirt or slacks in woven cloth, often dark or subdued colors; uncovered, dark hair simply tied back, low leather shoes, small earrings.",
+          "B",
+          [63, 64]
+        ],
+        "m": [
+          "Xizhuang",
+          "Dark wool two-piece suit, pale collared shirt and tie; bareheaded, short dark hair, clean-shaven, black leather shoes. Gray, black and dark blue suits predominated.",
+          "B",
+          [65]
+        ],
+        "h": [
+          "Gongyu",
+          "Multi-storey reinforced-concrete apartment block, flat roof, rectangular units divided into living rooms, bedrooms, kitchens and baths, square windows, plain grey cement exterior.",
+          "B",
+          [49, 62]
+        ],
+        "s": [
+          "Fong Da Coffee",
+          "Two floors, a narrow customer passage, street-facing counter with vintage grinders and brewing gear; a tall glass iced-coffee tower and large glass cookie jars stand outside.",
+          "B",
+          [3, 61]
+        ],
+        "l": [
+          "Tractor-trailer",
+          "Articulated road freight lorry with rubber-tired axles and enclosed cargo trailer.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["Container ship", "Large sea-going vessel carrying stacked freight containers.", "B", [66, 67]]
+      }
+    },
+    "2000": {
+      "h": {"n": 2, "p": "row", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["lamp"], "z": "m", "sh": 1},
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["kettle", "p", "#fffaf0"],
+      "say": {
+        "h": [
+          "透天厝",
+          "Narrow two- or three-storey reinforced-concrete home, pale tiled or painted walls, flat roof, aluminum-framed windows and small projecting balconies.",
+          "B",
+          [71, 72]
+        ],
+        "s": [
+          "咖啡店",
+          "One-storey street-level unit, white walls, grey concrete steps, full-height clear-glass frontage and glazed entry; coffee packages on display, dim electric interior lights, no shutters.",
+          "B",
+          [70]
+        ],
+        "l": [
+          "",
+          "貨車: white cab-over box lorry with enclosed rectangular cargo body, black tyres and two axles.",
+          "B",
+          [73, 74]
+        ],
+        "b": ["Container ship", "Steel-hulled cargo vessel with stacked containers.", "B", [73, 74]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "w": 0, "r": "planter"},
+        {"g": "plant", "w": 0},
+        {"g": "serve", "h": "plant", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#8a7560",
+        "h": "turban",
+        "e": "#efe4c9",
+        "r": "queue",
+        "f": "sandal",
+        "x": [["jacket", "#dccca4"], ["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "voices"],
+      "nm": "Sanxia coffee trial plot, Sanxia",
+      "at": [24.934, 121.369],
+      "say": {
+        "p": [
+          "Sanxia coffee trial plot, Sanxia",
+          "A small cleared, gently sloping patch with loose seedling rows and light tree-edge shade; at the rear, a one-storey, three-bay earthen farmhouse, thatched roof, timber door, shuttered windows, bamboo fence and dirt yard.",
+          "C",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "One local planter, Yang Shaoming, sets the surviving seedlings. He wears a dark indigo cotton-and-hemp short jacket, loose trousers, waist sash, cloth headwrap over a coiled queue, and straw sandals; he carries a seedling and hoe.",
+          "B",
+          [31, 33]
+        ],
+        "t": [
+          "Arabica seedlings",
+          "Ten surviving plants from a shipment of one hundred, knee-high green starts in loose spacing. A short wooden-handled iron hoe opens holes; a woven bamboo basket carries seedlings, not cherries.",
+          "C",
+          [31, 2]
+        ],
+        "x": [1, "1884 planting at Sanxia; Manila account best supported, with 1881/San Francisco an alternate.", [2, 34]]
+      }
+    },
+    "1": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "w": 0, "r": "assistant"},
+        {"g": "read", "h": "ledger", "w": 0},
+        {"g": "point", "w": 0, "r": "worker"}
+      ],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "h": "turban", "e": "#efe4c9", "f": "sandal"},
+      "sex": "m",
+      "th": ["seedling", "basket", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "leaves", "paper"],
+      "nm": "Chulaoshu No. 1 Mother-Tree Garden, Manzhou (now Lide)",
+      "say": {
+        "p": [
+          "",
+          "Chulaoshu No. 1 Mother-Tree Garden, Manzhou (now Lide): a 3.22-hectare cleared foothill plot at 15–60 m, with measured seedling rows against woodland.",
+          "C",
+          [35, 32]
+        ],
+        "w": [
+          "Eighteen in the opening crew",
+          "Tashiro supervises; station staff survey, keep accounts and plant; ten outside assistants clear beds and set seedlings. Men wear plain light cotton shirts, dark trousers, headcloths or straw hats, and simple sandals or work shoes.",
+          "C",
+          [35, 36]
+        ],
+        "t": [
+          "Arabica coffee",
+          "Young trial plants in 3 × 2 m rows, with arrowroot between them to suppress weeds. A wooden-handled iron hoe, measuring pole, field notebook and bamboo seedling basket.",
+          "C",
+          [35, 37]
+        ]
+      }
+    },
+    "2": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "w": 0},
+        {"g": "write", "h": "pen", "w": 0, "r": "botanist"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#8a7560",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal",
+        "x": [["jacket", "#ece1c8"]]
+      },
+      "sex": "m",
+      "th": ["seedling", "letter"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Pig-lao-shu experimental nursery, Manzhou, Hengchun",
+      "say": {
+        "p": [
+          "Pig-lao-shu experimental nursery, Manzhou, Hengchun",
+          "A one-room-wide, single-storey timber supervisor’s hut, rough plank walls and a shallow thatched roof; one door, two small windows, seed beds to either side, coffee seedlings nearest, packed earth and cut grass.",
+          "C",
+          [35]
+        ],
+        "w": [
+          "",
+          "18 men: one botanist supervises; a cultivation chief and two assistants tend seedlings; one clerk keeps accounts; two survey/clearing hands map plots; one operations worker; ten outside aides arrange access and clear ground.",
+          "C",
+          [35]
+        ],
+        "t": [
+          "Coffea arabica seedlings",
+          "Upright young evergreen shrubs with paired oval leaves, shin- to knee-high in nursery beds; a wooden measuring rod, survey chain, paper fieldbook and pencil beside them, each hand-held and small beside a person.",
+          "C",
+          [38, 35]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "who": [
+        {"g": "read", "h": "cup", "w": 0, "r": "grower"},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "point", "w": 0, "r": "officer"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "cone",
+        "e": "#dcbd7c",
+        "f": "sandal",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "sex": "m",
+      "th": ["branch", "ledger", "crate"],
+      "sky": "grey",
+      "snd": ["leaves", "paper", "insects", "steps"],
+      "nm": "Hebaoshan coffee plots, Gukeng, Yunlin",
+      "say": {
+        "p": [
+          "Hebaoshan coffee plots, Gukeng, Yunlin",
+          "Open hillside; low coffee rows run across the slope, interrupted by missing plants and weeds, scrub and shade trees at the edges, exposed reddish earth.",
+          "B",
+          [34]
+        ],
+        "w": [
+          "",
+          "One visiting adviser, Baron Goto, inspects the old coffee plots; farm officers receive his recommendations and growers tend surviving rows.",
+          "C",
+          [34, 39]
+        ],
+        "t": [
+          "Yunlin coffee bushes",
+          "Old evergreen shrubs in uneven, gap-filled rows, paired dark oval leaves, waist-high beside a person; a wooden ledger, graphite pencil and hand-held measuring rod accompany the inspection.",
+          "C",
+          [34, 40]
+        ]
+      }
+    },
+    "5": {
+      "who": [
+        {"g": "plant", "h": "plant", "r": "grower"},
+        {"g": "pick", "h": "branch", "r": "picker"},
+        {"g": "lift", "h": "basket"}
+      ],
+      "th": ["seedling", "basket", "branch"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "at": [23.648, 120.605],
+      "say": {
+        "x": [
+          1,
+          "1999; post-21 September Gukeng recovery, Hobaoshan. The first Taiwan Coffee Festival belongs to 2003, not 1999.",
+          [41, 42]
+        ]
+      }
+    },
+    "6": {
+      "who": [{"g": "rake"}, {"g": "drink", "h": "cup", "r": "visitor"}, {"g": "point", "h": "pot"}],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["beans", "fire", "voices", "machine"],
+      "wd": "臺灣咖啡故鄉在古坑",
+      "at": [23.619, 120.578],
+      "say": {
+        "x": [
+          1,
+          "2003; first festival at Jianhushan World, Gukeng. World Coffee Expo museum opened in 2004, not 2003.",
+          [41, 43]
+        ]
+      }
+    },
+    "8": {
+      "in": "hall",
+      "who": [{"g": "lift", "h": "medal"}, {"g": "walk", "h": "scroll", "r": "winner"}, {"g": "point", "h": "pot"}],
+      "th": ["trophy", "crate", "certificate", "camera", "cups"],
+      "sky": "day",
+      "snd": ["clap"],
+      "wd": "總統獎",
+      "at": [25.053, 121.526]
+    }
+  },
+  "f": [
+    [1888, 1895, "flag-of-the-qing-dynasty-1889-1912", "Qing dynasty flag", 0],
+    [1895, 1895, "flag-of-the-republic-of-formosa-1895", "Taiwan Democratic Republic flag", 0],
+    [1895, 1902, "flag-of-japan-18701999", "Flag of Japan", 0],
+    [1942, 1945, "flag-of-japan-18701999", "Flag of Japan", 0],
+    [1945, 1954, "flag-of-the-republic-of-china", "Flag of the Republic of China", 0],
+    [2000, 9999, "flag-of-the-republic-of-china", "Flag of the Republic of China", 0]
+  ]
+}

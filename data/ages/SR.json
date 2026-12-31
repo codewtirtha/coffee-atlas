@@ -1,0 +1,573 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "blouse", "c": "#dccaa4", "l": "skirt", "d": "#8a6a4a", "n": "L", "f": "bare"},
+      "m": {"g": "bare", "c": "#bccbca", "l": "breeches", "d": "#8a6a4a", "s": "n", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#857465", "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Paantje (pangi)",
+          "A plain light cotton wrap tied at the waist; upper body bare or covered by a small triangular bobbelap, head uncovered, hair tied back, barefoot, without jewellery.",
+          "B",
+          [52, 53]
+        ],
+        "m": [
+          "Schaamdoek",
+          "A narrow plain cotton strip wrapped at the loins; bare torso, uncovered head, simply tied hair, no beard, bare feet and no jewellery.",
+          "B",
+          [52]
+        ],
+        "h": [
+          "Houten woonhuis",
+          "A small, simple timber dwelling on a low brick or stone base, steep thatched or shingled roof, door and modest shuttered windows; pale walls with dark shutters.",
+          "B",
+          [51, 16]
+        ],
+        "l": ["Mule", "A brown-grey pack mule with a simple cloth or rope pack saddle carrying sacks.", "B", [36, 45]],
+        "b": [
+          "Keenpont",
+          "A long, flat-bottomed wooden barge, poled along the rivers, sometimes roofed with thatch.",
+          "B",
+          [36, 45]
+        ]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "skirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#cbbfd0"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "shutter",
+        "d": "#4f6d4a",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "brick",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "shutter",
+        "d": "#4f6d4a",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Kotomisi",
+          "Printed-cotton koto with a full, cassava-starched skirt, short jacket and folded angisa headcloth.",
+          "B",
+          [26, 55]
+        ],
+        "h": [
+          "Volkswoning",
+          "One-bay timber house, about 4 × 7 m, steep corrugated-iron roof on a brick base; white walls, dark-green door and shutters.",
+          "B",
+          [51, 54]
+        ],
+        "s": [
+          "Winkel",
+          "Symmetrical timber frontage on a brick base, steep corrugated-iron roof; white boards, dark-green door and shutters.",
+          "B",
+          [54]
+        ],
+        "l": ["Human porter", "Load in a back-carried basket.", "B", [56, 57]],
+        "b": ["", "Korjaal: Wooden river boat.", "B", [56, 57]]
+      }
+    },
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "shutter",
+        "x": ["bal"],
+        "z": "m"
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "barge"},
+      "say": {
+        "h": [
+          "Bruynzeelwoning",
+          "A modest detached, prefabricated timber house, with vertical board siding, glazed shutters and a glazed sliding door opening onto a balcony; Paramaribo’s wooden houses were often white.",
+          "B",
+          [58, 59]
+        ],
+        "l": [
+          "Log lorry",
+          "Timber trucks hauled logs overland to a logyard; barges carried them onward to Paramaribo.",
+          "B",
+          [60]
+        ],
+        "b": ["", "River barge.", "B", [60]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#dbb79c", "n": "M", "s": "s", "f": "sneak"},
+      "m": {"g": "tee", "c": "#ccd2b3", "l": "shorts", "d": "#5f6672", "s": "s", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "paddle"},
+      "say": {
+        "w": [
+          "",
+          "Lightweight T-shirt or blouse with jeans, casual skirt or dress and sneakers; everyday urban casual wear, rather than ceremonial koto and angisa.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "",
+          "Lightweight T-shirt or shirt with jeans, trousers or shorts and sneakers; ordinary urban casual wear.",
+          "B",
+          [64, 18]
+        ],
+        "h": [
+          "Huis",
+          "A detached family dwelling, commonly three bedrooms, with concrete-block outer walls and a corrugated-metal roof.",
+          "B",
+          [62, 63]
+        ],
+        "s": [
+          "Coffee Mama",
+          "A café in a historic central Paramaribo wooden pand; plain, symmetrical timber frontage with a balcony, in the old town’s mostly wooden streetscape.",
+          "B",
+          [61, 5]
+        ],
+        "l": ["Kleine vrachtwagen", "Road trucks carry port cargo to shops and distribute goods inland.", "B", [66, 67]],
+        "b": ["Korjaal", "Narrow local riverboat serving river villages and mines.", "B", [66, 67]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "plant", "w": 0, "r": "sailor"}, {"g": "serve", "h": "plant", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "round",
+        "e": "#433f49",
+        "x": [["frock", "#433f49"], ["vest", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["seedling", "kettle"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["water", "ship", "chairs", "steps"],
+      "nm": "Waterkant, Paramaribo",
+      "at": [5.852, -55.204],
+      "say": {
+        "p": [
+          "Waterkant, Paramaribo",
+          "Open river landing; low timber houses face it, mostly palm-thatch roofs, small doors and shuttered windows; Fort Zeelandia anchors one end, houses line the other. A raised shell ridge begins behind the muddy tidal edge.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Two men: a sailor lifts several live potted plants from the boat; Hansbach, the governor’s gardener and a silversmith, receives them.",
+          "C",
+          [30, 31]
+        ],
+        "t": [
+          "Dutch merchantman",
+          "High-sided wooden ocean-going hull, square-rigged masts and dark lower planking, far taller than a person. Several live seedlings, roots held in small earthen pots nested in a wooden tub, are carried ashore.",
+          "C",
+          [31, 6]
+        ],
+        "x": [1, "First planting around 1712; scholarly account allows 1714 too.", [31, 30]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "d": "#b0493a",
+        "z": "s"
+      },
+      "fr": 1,
+      "q": 1,
+      "who": [{"g": "point"}, {"g": "point", "r": "sailor"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a", "f": "bare", "x": [["vest", "#5f6672"]]},
+      "no": ["crane"],
+      "th": ["barrel", "book"],
+      "l_b": {"k": "barge", "w": 1},
+      "l_l": {"k": "none"},
+      "sky": "day",
+      "snd": ["river", "water", "ship", "chairs"],
+      "nm": "Waterkant, Paramaribo",
+      "at": [5.852, -55.204],
+      "say": {
+        "p": [
+          "Waterkant, Paramaribo",
+          "Open riverfront landing; low timber houses with palm-thatch or shingle roofs, small shuttered windows and doors face the water; Fort Zeelandia lies toward one end, the houses toward the other; muddy tidal edge below the shell ridge.",
+          "B",
+          [28, 32]
+        ],
+        "w": [
+          "Five",
+          "Two enslaved Black porters, forced to unload and move coffee; two sailors steady the boat; one clerk records cargo. Porters bareheaded, in waistcloths or loose trousers, barefoot.",
+          "C",
+          [33, 34]
+        ],
+        "t": [
+          "De Vrijheid (traditional attribution)",
+          "Broad wooden Dutch merchantman, high-sided hull, square yards on three masts, dark lower planking, taller than people. A shallow wooden rowing barge brings coffee casks to the anchored ship.",
+          "C",
+          [35, 31]
+        ],
+        "x": [1, "First small exports are placed in 1723 by shipping history; 1718/De Vrijheid is disputed.", [31, 35]]
+      }
+    },
+    "2": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "u": "brick",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "d": "#7d9b72",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "plant"}, {"g": "point"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a", "h": "felt", "e": "#4a3b2f", "r": "long"},
+      "no": ["sack"],
+      "th": ["seedling", "crate", "pot"],
+      "sky": "day",
+      "snd": ["ship", "chairs", "water", "gulls"],
+      "nm": "Waterkant, Paramaribo",
+      "say": {
+        "p": [
+          "Waterkant, Paramaribo",
+          "Riverfront landing before a typical low, wide, one-storey timber house; symmetrical white façade, red-brick base, steep roof and green shutters.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "One known cultivator, Hansbach, the governor’s gardener, tends the coffee seedlings: a man in a light linen shirt, knee breeches, stockings, leather shoes and broad-brimmed hat, hair tied back, steadying a pot.",
+          "C",
+          [6, 38]
+        ],
+        "t": [
+          "Dutch merchant fluyt",
+          "Broad wooden hull, rounded bow, high stern, three masts with square sails; fragile live seedlings upright in small pots inside a slatted wooden crate, each pot smaller than a person.",
+          "C",
+          [36, 6]
+        ],
+        "x": [1, "Suriname introduction c. 1712–14, first germination c. 1713, not a documented 1724 arrival.", [36]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "u": "brick",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "d": "#7d9b72",
+        "z": "s"
+      },
+      "who": [{"g": "hoe", "h": "blade"}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a", "h": "felt", "e": "#4a3b2f", "r": "long"},
+      "no": ["sack"],
+      "th": ["seedling", "basket", "hoe"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "birds", "insects"],
+      "nm": "Nieuw Levant plantation, Cottica River, Suriname",
+      "say": {
+        "p": [
+          "Nieuw Levant plantation, Cottica River, Suriname",
+          "Flat, damp river-edge ground; narrow planted strips run inland from a typical one-storey timber house, wide and symmetrical, white-painted walls, red-brick base, steep roof and green shutters; river in front, forest and marsh behind.",
+          "B",
+          [30, 24]
+        ],
+        "w": [
+          "",
+          "One planter, S.L. de Neale, puts a few young plants into the soil. A European man in a light linen shirt, knee breeches, stockings, leather shoes and broad hat, hair tied back, holds a seedling and narrow spade.",
+          "C",
+          [30, 38]
+        ],
+        "x": [1, "Neale’s planting at Nieuw Levant belongs around 1712–13, not 1724.", [30]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver", "stilt", "yard"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "lift", "h": "basket", "r": "carrier"}, {"g": "crank"}],
+      "pw": {"g": "blouse", "c": "#dccaa4", "l": "wrapskirt", "d": "#b7c6b0", "n": "L"},
+      "th": ["basket", "branch", "mortar"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "water"],
+      "nm": "Suriname River plantation district, Paramaribo",
+      "at": [5.852, -55.204],
+      "say": {
+        "p": [
+          "Suriname River plantation district, Paramaribo",
+          "Flat, drained riverbank; a broad, low timber manager’s house on stone piers, one storey, deep veranda, shuttered windows, pale walls and steep shingle roof; kitchen and store sheds to either side, packed-earth yard and drying floor before it, fields behind.",
+          "B",
+          [24, 30]
+        ],
+        "w": [
+          "",
+          "About 71 people were enslaved on a typical c.1750 coffee estate, including roughly 41 field workers; a few weeding and hand-picking.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "About 140 coffee plantations, 1745.", [30, 33]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "point", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "pm": {
+        "g": "tunic",
+        "c": "#bccbca",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "f": "bare",
+        "x": [["vest", "#5f6672"]]
+      },
+      "no": ["crane"],
+      "th": ["barrel", "scale", "ledger", "sugar"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "ship", "chairs", "cups"],
+      "nm": "Waterkant, Paramaribo",
+      "at": [5.852, -55.204],
+      "say": {
+        "p": [
+          "Waterkant, Paramaribo",
+          "Open river quay; three landing places, a short jetty and tree-lined waterfront, with timber warehouses and merchant houses behind; low wooden fronts, shuttered openings, broad loading space at the river edge, sandy ground and ships offshore.",
+          "B",
+          [41, 16]
+        ],
+        "w": [
+          "",
+          "Three to five barge hands row or shift cargo, including enslaved workers; a clerk weighs and records while a trader checks the marks.",
+          "B",
+          [32, 36]
+        ],
+        "t": [
+          "Surinamese coffee casks",
+          "Staved tropical-wood barrels about 1.15 m high, with vine hoops and fitted end pieces, waist-to-shoulder high beside a person; a covered wooden pondo carries them to a moored square-sailed merchantman; cargo is weighed at the house, not by a modern crane or scale.",
+          "B",
+          [35, 32]
+        ],
+        "x": [
+          0,
+          "Coffee’s value lead over sugar was established by the 1750s; about 295 coffee plantations c.1770.",
+          [33, 31]
+        ]
+      }
+    },
+    "7": {
+      "who": [{"g": "serve", "h": "box", "r": "sailor"}, {"g": "serve"}, {"g": "point", "h": "pot"}],
+      "no": ["packets", "sack"],
+      "th": ["seeds", "money"],
+      "l_b": {"k": "steamer"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "ship", "chairs", "machine"],
+      "at": [5.852, -55.204],
+      "say": {
+        "t": [
+          "",
+          "Marnix: 1867-built second-class screw-steamer, long low hull, steam engine and stern screw, 60.6 m long beside a person. Seeds and living plants from Africa ride in small seed parcels and ventilated wooden plant boxes.",
+          "C",
+          [42, 43]
+        ],
+        "x": [0, "Plants carried on Marnix in 1880; plantation introduction 1881.", [43, 42]]
+      }
+    },
+    "8": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "crank"}, {"g": "point", "h": "sack", "r": "worker"}],
+      "no": ["roaster", "drying"],
+      "th": ["bottle", "sack"],
+      "sky": "late",
+      "snd": ["machine", "beans", "sack", "paper"],
+      "nm": "Peperpot Coffee Factory, Commewijne",
+      "sg": "Peperpot Coffee Factory",
+      "at": [5.768, -55.125],
+      "say": {
+        "p": [
+          "Peperpot Coffee Factory, Commewijne",
+          "Broad, low plantation hall on stone footings, timber walls, steep roof, repeated ventilation windows and wide loading doors; packed-earth ground beside a drainage channel and sluice, with the drying shed and estate buildings nearby.",
+          "C",
+          [44, 45]
+        ],
+        "t": [
+          "",
+          "Beans enter through a hopper and tumble as it rotates. Coarse tan jute sacks, long and bulging, receive the dried beans; tied mouths reach an adult’s waist.",
+          "B",
+          [46, 45]
+        ],
+        "x": [0, "Factory closed in 1998.", [44, 47]]
+      }
+    },
+    "9": {
+      "who": [{"g": "serve", "h": "sack", "r": "operator"}, {"g": "point"}],
+      "th": ["sack"],
+      "sky": "late",
+      "wx": ["wet"],
+      "snd": ["machine", "beans", "sack", "type"],
+      "at": [5.768, -55.125],
+      "say": {"x": [1, "1998, not 1996.", [44, 47]]}
+    },
+    "10": {
+      "who": [{"g": "pour", "h": "scoop", "r": "founder"}, {"g": "stamp", "h": "box", "w": 1}],
+      "th": ["bottle", "packets"],
+      "sky": "day",
+      "snd": ["beans", "machine", "paper", "street"],
+      "sg": "COFFEE MAMA",
+      "wd": "COFFEE MAMA",
+      "say": {
+        "x": [1, "Founded 2020; brand public by 2022. Costerstraat café opened in 2023, not the founding venue.", [48, 49]]
+      }
+    }
+  },
+  "f": [
+    [1712, 1775, "flag-of-the-netherlands", "Dutch Republic tricolour", 0],
+    [1815, 1959, "flag-of-the-netherlands", "Flag of the Netherlands", 0],
+    [1975, 9999, "flag-of-suriname", "Flag of Suriname", 0],
+    [2000, 9999, "flag-of-suriname", "National flag of Suriname", 0]
+  ]
+}

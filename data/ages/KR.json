@@ -1,0 +1,626 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "jeogori", "c": "#f6f0e1", "d": "#f6f0e1", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "topknot",
+        "b": 2,
+        "f": "sandal",
+        "x": [["jacket", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "lattice",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Jeogori and chima",
+          "Plain, roomy cotton jacket, pale or white, over a narrow brown or indigo skirt hitched up for work, showing white baji; hair in eonjeun meori, bareheaded, white beoseon, straw sandals, no jewellery.",
+          "B",
+          [77, 78]
+        ],
+        "m": [
+          "Jeogori",
+          "Hip-length white cotton jacket and loose white baji, ankle-tied with daenim, white beoseon and straw sandals; black horsehair gat over a tied topknot, with a simple white durumagi outdoors; moustache and short chin beard.",
+          "B",
+          [79, 80]
+        ],
+        "h": [
+          "Choga samgan",
+          "A small three-bay timber-framed home, pale mud-plastered walls, a low straw-thatched roof, kitchen and two ondol rooms, with wooden doors and small paper-latticed openings.",
+          "B",
+          [76]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "jeogori", "c": "#e3cf9f", "d": "#345f9c", "r": "braid", "f": "sandal"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Chima-jeogori",
+          "Short cotton jeogori with a long, full chima gathered high around the chest; hair braided or coiled in a chignon, straw jipsin shoes.",
+          "B",
+          [81, 82]
+        ],
+        "s": [
+          "Kakadu dabang",
+          "First-floor premises in a three-storey brick building; brick exterior and a street-level shopfront.",
+          "A",
+          [44]
+        ],
+        "l": [
+          "Rail freight",
+          "Steam locomotive and freight cars for long hauls, with a human-pulled two-wheeled handcart for local delivery.",
+          "B",
+          [83, 84]
+        ],
+        "b": ["", "Han River: Wooden river boat.", "B", [83, 84]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#7d5636", "l": "trouser", "d": "#7d5636", "s": "s", "h": "kerchief", "e": "#eae0c8"},
+      "m": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "r": "crop", "x": [["jacket", "#6f6558"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "wide",
+        "z": "l"
+      },
+      "l": {"k": "handcart"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "갈옷 차림",
+          "A faded cotton 갈적삼 blouse and brown persimmon-dyed 갈몸뻬 work trousers; hair tied back beneath a light scarf, socks and black rubber shoes, without conspicuous jewelry.",
+          "B",
+          [87, 88]
+        ],
+        "m": [
+          "",
+          "일복: A plain cotton shirt, dark straight trousers and a worn cotton jacket, sometimes reused and persimmon-dyed; bareheaded, short-haired and clean-shaven, with socks and rubber shoes.",
+          "B",
+          [87, 88]
+        ],
+        "h": [
+          "양옥(농촌표준주택)",
+          "A single-storey, rectangular 100–130 m² home; pale cement-block walls, dark-gray slate roof, enlarged windows and a plain front door, with one or two outbuildings.",
+          "B",
+          [85, 86]
+        ],
+        "l": [
+          "손수레",
+          "A low two-wheeled rear-pull cart, iron frame and black wheels, flat weathered wooden bed carrying sacks or crates.",
+          "B",
+          [89, 90]
+        ],
+        "b": ["덕남호", "A small wooden coastal passenger-and-cargo boat on the Jeju–Mokpo route.", "B", [89, 90]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "x": [["jacket", "#8a6a4a"], ["cardigan", "#50719a"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#48464a", "l": "trouser", "d": "#48464a", "r": "crop"},
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "d": "#6d93b0",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "평상복",
+          "Soft 니트 or cardigan, wide-leg trousers or straight denim, long coat in cool weather; uncovered head, dark straight or tied hair, white 운동화 or loafers, small earrings.",
+          "B",
+          [93, 94]
+        ],
+        "m": [
+          "평상복",
+          "Plain white 면 티셔츠 under an open loose shirt, charcoal straight trousers or dark jeans, white leather 운동화; short dark hair, clean-shaven, bareheaded.",
+          "B",
+          [93]
+        ],
+        "h": [
+          "아파트",
+          "Tall, rectangular concrete apartment block, flat roof, repeated rows of dark-framed windows and shallow balconies, pale gray or cream exterior.",
+          "B",
+          [92]
+        ],
+        "s": [
+          "",
+          "카페: three-storey café front, aged red brick, broad glazed grid windows, glass entry, pale sky-blue trim, warm light behind the glass; a compact urban storefront.",
+          "A",
+          [91]
+        ],
+        "l": [
+          "현대 포터 II",
+          "Compact cab-over one-ton truck, two axles, four wheels, open cargo bed, usually white.",
+          "B",
+          [95, 96]
+        ],
+        "b": ["", "Coastal freight ship.", "B", [95, 96]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "lattice",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "h": "pen", "w": 0, "r": "writer"}, {"g": "point", "h": "scroll", "w": 0}, {"g": "serve", "w": 0}],
+      "sex": "m",
+      "th": ["letter", "ink"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "birds"],
+      "nm": "Hong Bongju's house, Jaam village, Hanyang",
+      "say": {
+        "p": [
+          "Hong Bongju's house, Jaam village, Hanyang",
+          "A modest one-storey, three-bay timber hanok, pale mud-plastered walls, low straw roof, paper lattice doors and windows, packed-earth yard, a plain gate and close-set village houses to either side.",
+          "C",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "One concealed French Catholic bishop writes seated; white cotton jeogori and loose baji, pale hemp durumagi, black gat over tied hair, cotton socks, straw shoes set by the threshold, pen in hand.",
+          "B",
+          [33, 34]
+        ],
+        "x": [0, "Request 6 March 1860; arrival 7 April 1861.", [35, 36]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#77797a",
+        "o": "shutter",
+        "z": "m"
+      },
+      "who": [
+        {"g": "write", "h": "pen", "r": "clerk"},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "serve", "h": "sack", "r": "porter"}
+      ],
+      "th": ["letter", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["surf", "gulls", "steps", "paper"],
+      "nm": "Japanese Consulate, Jemulpo (Incheon)",
+      "wd": "コーヒー",
+      "say": {
+        "p": [
+          "Japanese Consulate, Jemulpo (Incheon)",
+          "Two-storey timber office of imported materials, gabled tiled roof, pale wood and plaster, front door and shuttered windows; a packed-earth settlement road, neighboring wooden offices and the harbor below.",
+          "C",
+          [37, 38]
+        ],
+        "x": [1, "1883 Incheon is not the earliest trade-list coffee record.", [37]]
+      }
+    },
+    "2": {
+      "in": "office",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "drink", "h": "cup", "w": 0}, {"g": "point", "h": "pot", "w": 0}, {"g": "point", "w": 0}],
+      "pw": {"g": "jeogori", "c": "#e3cf9f", "d": "#d2b03a"},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#7c5a44"},
+      "sex": "m",
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["cups", "paper", "voices", "steps"],
+      "nm": "Former Russian Legation, Seoul",
+      "at": [37.566, 126.978],
+      "say": {
+        "p": [
+          "Former Russian Legation, Seoul",
+          "A broad, two-storey Renaissance brick block on raised ground, H-shaped with arched arcades, a tower at one side and an arched main gate; barracks, Korean houses and a stable stood within the compound.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "Two",
+          "Gojong sits with the crown prince beside him, lifting a cup while the prince watches. Both wear white mourning durumagi over jeogori and baji, black horsehair hats over tied hair, white socks and cloth shoes.",
+          "B",
+          [39, 41]
+        ],
+        "x": [0, "1896; Russian Legation, Jeong-dong, Seoul.", [39, 42]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#77797a",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "pot"}, {"g": "serve", "h": "cup", "w": 0, "r": "partner"}, {"g": "point", "h": "lamp"}],
+      "pm": {"g": "shirt", "c": "#8a5a38", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"], ["tie", "#4a5a3a"]]},
+      "th": ["tray", "bottle", "pot", "lamp"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "steps", "street"],
+      "nm": "Kakadew, Seoul",
+      "at": [37.566, 126.978],
+      "say": {
+        "p": [
+          "Kakadew, Seoul",
+          "A ground-floor corner shop beneath a three-storey brick house in Kwanhun-dong, with a narrow street frontage, shop door and window, shallow tiled roof, and entrance at lane level.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "Two operators",
+          "Lee Gyeong-sun prepares and serves coffee; the woman he brought from Hawaii works beside him. He wears a dark serge suit, shirt, tie and leather shoes, short hair.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "Kakadew coffee service",
+          "A small ceramic cup and saucer, teaspoon, shallow tray, lidded pot and milk vessel; warm or evaporated milk, or black coffee, suits the period. The cup on the wool-covered table; each serving fits one hand.",
+          "B",
+          [45, 47]
+        ],
+        "x": [0, "1927; Kakadew, Kwanhun-dong, Seoul.", [43, 45]]
+      }
+    },
+    "4": {
+      "who": [
+        {"g": "plant", "w": 0, "r": "worker"},
+        {"g": "serve", "h": "plant", "w": 0, "r": "worker"},
+        {"g": "point", "w": 0}
+      ],
+      "sex": "m",
+      "th": ["seedling", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "wd": "열대식물 무럭무럭, 제주도에 황금의 꿈",
+      "say": {
+        "w": [
+          "",
+          "Rural Development Administration field staff sow ten seeds at Seogwipo and transplant the sprouts to Jeju City. Typical 1960s Jeju fieldwear: men’s cotton undershirt, loose trousers or 감물-dyed 갈중이, cloth headwrap, black rubber shoes.",
+          "B",
+          [48, 49]
+        ],
+        "t": [
+          "Coffee seed",
+          "Small oval seed with a lengthwise crease; ten were sown. The seedling has opposite glossy dark-green oval leaves with wavy edges; a hand gombe breaks clods and covers seeds, its short shaft and blunt head sized for one hand.",
+          "C",
+          [48, 50]
+        ],
+        "x": [0, "1962: seeds sown in Seogwipo, sprouts transferred to Jeju City.", [48]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "i": -1, "o": "sash", "x": ["yard"], "z": "l"},
+      "who": [{"g": "pour", "h": "box"}, {"g": "pour", "h": "box"}],
+      "pm": {
+        "g": "tunic",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "cap",
+        "e": "#4a3b2f",
+        "x": [["jacket", "#6f6558"]]
+      },
+      "th": ["packets", "cups", "tins"],
+      "sky": "dawn",
+      "snd": ["fire", "steam", "water", "cups"],
+      "nm": "Dong Suh Foods Bupyeong Plant, Bupyeong, Incheon",
+      "sg": "맥스웰하우스 커피믹스",
+      "wd": "맥스웰하우스 커피믹스",
+      "say": {
+        "p": [
+          "Dong Suh Foods Bupyeong Plant, Bupyeong, Incheon",
+          "A broad, low one-storey factory block, plain concrete walls, shallow industrial roof, repeated tall windows and loading doors; low factory wings flank a hard yard.",
+          "C",
+          [51]
+        ],
+        "w": [
+          "",
+          "Development staff blend coffee, creamer and sugar; intended outdoor users open the pouch and add hot water. Typical period dress: cotton shirt, pale work smock, dark trousers, short hair under cloth cap, low shoes.",
+          "C",
+          [52, 53]
+        ]
+      }
+    },
+    "6": {
+      "in": "cafe",
+      "b": {"n": 3, "p": "row", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["sign", "lamp"], "z": "s"},
+      "who": [
+        {"g": "walk", "w": 1, "r": "student"},
+        {"g": "write", "h": "pen", "w": 1, "r": "barista"},
+        {"g": "walk", "h": "scroll", "w": 1, "r": "guest"}
+      ],
+      "pw": {"g": "blouse", "c": "#bccbca", "l": "trouser", "d": "#433f49", "f": "sneak", "x": [["apron", "#4f7f55"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "r": "queue",
+        "f": "sneak",
+        "x": [["apron", "#4f7f55"]]
+      },
+      "sex": "w",
+      "th": ["espresso", "ledger", "newspaper"],
+      "sky": "day",
+      "snd": ["voices", "steps", "grinder", "steam"],
+      "nm": "Starbucks Edae, Seoul",
+      "sg": "Starbucks Edae",
+      "at": [37.558, 126.946],
+      "say": {
+        "p": [
+          "Starbucks Edae, Seoul",
+          "Narrow-fronted three-storey shop, about 80 pyeong overall, near the campus-gate corner; gray concrete walls, flat parapet roof, glazed windows, glass door, green Siren sign and paved walk; counter, about 100 seats, wood tables, sofas and warm lamps within.",
+          "C",
+          [56, 57]
+        ],
+        "w": [
+          "",
+          "40 opening partners on staff; roughly 700 customer visits daily, chiefly women in their twenties. Baristas handwrite cup orders and call them; guests queue, talk or read papers.",
+          "C",
+          [58, 56]
+        ],
+        "t": [
+          "Espresso machine",
+          "Counter-top commercial type, boxy steel body with group heads and steam wand, waist-high on the bar; hand-sized paper takeaway cups with green Siren and handwritten orders; newspapers and magazines on tables.",
+          "C",
+          [59, 58]
+        ],
+        "x": [0, "1999; Starbucks Edae, near Ewha Womans University, Seoul.", [57, 60]]
+      }
+    },
+    "7": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "w": 0, "r": "grower"}, {"g": "point", "h": "tray", "w": 0}, {"g": "pour", "w": 0}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "baggy", "d": "#433f49", "h": "felt", "e": "#3b3a40", "f": "boot"},
+      "sex": "m",
+      "th": ["chairs", "seeds", "tray", "pot", "tins"],
+      "sky": "grey",
+      "snd": ["paper", "hoe", "water", "beans"],
+      "nm": "Jeju City coffee plot, Jeju",
+      "say": {
+        "p": [
+          "Jeju City coffee plot, Jeju",
+          "A one-storey hoop greenhouse, translucent vinyl over a light frame, end door and earthen path, seed pots within; greenhouse cultivation was familiar locally. This is a growing place.",
+          "C",
+          [61]
+        ],
+        "w": [
+          "",
+          "One male grower sows and tends the seeds. Typical farmwear: cotton long-sleeved shirt, loose dark trousers, cloth sun hat over short hair, work gloves and rubber boots; seed tray in hand.",
+          "C",
+          [61]
+        ]
+      }
+    },
+    "8": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "plant"}, {"g": "point", "w": 1}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "baggy", "d": "#433f49"},
+      "no": ["sack"],
+      "th": ["seedling", "pot", "tins", "chairs"],
+      "sky": "day",
+      "snd": ["hoe", "birds"],
+      "nm": "Roh Jin-yi Coffee Community Farm, Samyang 2-dong, Jeju City",
+      "at": [33.512, 126.591],
+      "say": {
+        "p": [
+          "Roh Jin-yi Coffee Community Farm, Samyang 2-dong, Jeju City",
+          "Level farm plot; a single-span greenhouse, about 5–6 m wide and one storey, galvanized-pipe ribs under clear plastic, rounded roof and roll-up end; nursery pots inside, bare ground and neighboring farm plots.",
+          "B",
+          [62, 63]
+        ],
+        "w": [
+          "",
+          "One principal planter, Roh Jin-yi, sows the seeds. Long-sleeved cotton work shirt, dark loose trousers, tied-back hair beneath a plain sun scarf, black rubber shoes; seeds in hand.",
+          "B",
+          [62, 64]
+        ],
+        "t": [
+          "Arabica seed",
+          "About 1,000 pale oval seeds, buried in nursery pots; at sowing no plant stands above ground. A hand trowel and watering can; pots carried by hand.",
+          "B",
+          [62, 64]
+        ]
+      }
+    },
+    "9": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "r": "grower"}, {"g": "point"}, {"g": "plant"}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#8a7560", "h": "cap", "e": "#3b3a40", "m": 1, "f": "boot"},
+      "no": ["sack"],
+      "th": ["packets", "seedling", "pot", "tins", "seeds"],
+      "sky": "grey",
+      "snd": ["paper", "hoe", "water", "beans"],
+      "nm": "Goheung, Goheung-gun",
+      "at": [34.604, 127.276],
+      "say": {
+        "p": ["Goheung, Goheung-gun", "Seed pots on bare ground, cultivated plots alongside.", "B", [65, 66]],
+        "w": [
+          "",
+          "Four farm growers, one at each participating farm, bring in and sow the seeds. Each wears a long-sleeved cotton work shirt, loose full-length trousers, a plain sun cap and rubber boots; hair tucked away.",
+          "C",
+          [65, 67]
+        ],
+        "t": [
+          "Coffee seed",
+          "Small pale oval seeds in plain paper packets, hand-sown into nursery pots. A hand trowel and watering can.",
+          "B",
+          [65, 66]
+        ],
+        "x": [0, "2009 four-farm trial; 2012 refers to later county support.", [65, 68]]
+      }
+    },
+    "10": {
+      "out": "farm",
+      "b": {"n": 1, "p": "row", "w": "mud", "c": "#b0835a", "r": "gable", "m": "tile", "t": "#b4573a", "o": "arch", "z": "s"},
+      "who": [{"g": "read", "h": "branch", "r": "technician"}, {"g": "plant", "h": "plant", "r": "worker"}],
+      "th": ["basket"],
+      "l_l": {"k": "handcart"},
+      "sky": "grey",
+      "snd": ["steam", "leaves", "paper"],
+      "nm": "Goheung Agricultural Technology Center special-crop research plot, Goheung",
+      "at": [34.617, 127.283],
+      "say": {
+        "p": [
+          "",
+          "Low single-storey protected rows beneath translucent white film on metal hoops, arched roof, clear sidewalls and narrow end door; level earth inside, service yard and open plots beyond.",
+          "B",
+          [69, 70]
+        ],
+        "x": [
+          1,
+          "2011 was a test-cultivation milestone, not commercial production; first harvest followed around 2015.",
+          [70, 71]
+        ]
+      }
+    },
+    "11": {
+      "in": "office",
+      "b": {"n": 6, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "serve", "r": "officer"}, {"g": "point", "h": "plant", "r": "grower"}],
+      "th": ["seedling", "sack", "pot", "letter"],
+      "sky": "grey",
+      "snd": ["paper", "pen", "chairs"],
+      "nm": "Goheung County Office, Goheung-eup",
+      "wd": "고흥로컬 커피 융복합산업화 사업계획",
+      "at": [34.617, 127.283],
+      "say": {
+        "p": [
+          "Goheung County Office, Goheung-eup",
+          "Broad six-storey public block, pale concrete-and-glass front, flat roof, repeated windows and recessed glazed doors; paved forecourt, with low office buildings on either side.",
+          "B",
+          [72, 73]
+        ],
+        "x": [1, "Selection launched a 2019–2022 local-industry project, not a cooperative foundation.", [74, 75]]
+      }
+    }
+  },
+  "f": [
+    [1883, 1896, "flag-of-korea-18821910", "Taegeukgi (Joseon national flag)", 0],
+    [1910, 1945, "flag-of-japan", "Japanese national flag (Hinomaru)", 0],
+    [1962, 1984, "flag-of-south-korea-19491984", "National flag of South Korea (Taegeukgi)", 0],
+    [1984, 1997, "flag-of-south-korea-19841997", "National flag of South Korea (Taegeukgi)", 0],
+    [1997, 1999, "flag-of-south-korea-19972011", "National flag of South Korea (Taegeukgi)", 0]
+  ]
+}

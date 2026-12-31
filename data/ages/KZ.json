@@ -1,0 +1,179 @@
+{
+  "ages": {
+    "1960": {
+      "l": {"k": "artic", "c": "#a5382b"},
+      "say": {"l": ["Freight train", "Locomotive hauling goods wagons on the national rail network.", "C", [47, 48]]}
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#e3cf9f", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+      "m": {"g": "tee", "c": "#cbbfd0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {"n": 5, "p": "block", "w": "panel", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["espresso", "p", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Everyday city wear: uncovered hair, cotton T-shirt or blouse, straight blue jeans or trousers, flat sneakers; a light coat in cold weather.",
+          "B",
+          [51, 52]
+        ],
+        "m": [
+          "",
+          "Everyday city wear: short hair, usually clean-shaven; plain T-shirt or shirt, straight jeans or trousers, sneakers; a restrained dark jacket or warm coat in cold weather.",
+          "B",
+          [53, 52]
+        ],
+        "h": [
+          "Пәтер",
+          "A family flat in a nine-storey block; light-toned composite-panel façade over a concrete-module frame, metal-plastic windows; flats about 34–103 m².",
+          "B",
+          [50]
+        ],
+        "s": [
+          "SKETO",
+          "A coffee room in an older building, broad stained-glass windows and transparent doors; the open bar is visible through the glazing; about 120 m².",
+          "A",
+          [49]
+        ],
+        "l": ["Road lorry", "Articulated freight truck with box trailer and multiple rubber-tired axles.", "B", [54, 55]],
+        "b": ["Barys", "Kazakh-flagged 113-metre, 350-TEU container ship on the Caspian.", "B", [54, 55]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {"n": 5, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "serve", "h": "box", "r": "baker"}
+      ],
+      "th": ["cups", "cake", "crate"],
+      "sky": "day",
+      "snd": ["grinder", "cups", "voices", "machine"],
+      "nm": "Madlen, Shymkent",
+      "sg": "Madlen",
+      "at": [42.31, 69.6],
+      "say": {
+        "p": [
+          "Madlen, Shymkent",
+          "A typical five-storey panel apartment block, grey concrete façade, rectangular windows, shared entrance, flat roof and paved frontage.",
+          "B",
+          [31, 32]
+        ],
+        "x": [0, "1997, Madlen, Shymkent.", [33, 31]]
+      }
+    },
+    "1": {
+      "in": "works",
+      "who": [{"g": "point", "h": "scoop", "r": "operator"}, {"g": "crank"}],
+      "no": ["roaster"],
+      "th": ["sack", "bottle"],
+      "sky": "day",
+      "snd": ["fire", "machine", "wheels", "beans"],
+      "at": [49.802, 73.102],
+      "say": {"x": [0, "2009, Serikov Coffee Company, Karaganda.", [34, 35]]}
+    },
+    "2": {
+      "in": "office",
+      "b": {"n": 4, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["tab"], "z": "l"},
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "serve", "h": "cup", "r": "guest"}],
+      "th": ["cups", "grinder2"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Traveler’s Coffee, Almaty",
+      "sg": "Traveler’s Coffee",
+      "wd": "Traveler’s Coffee",
+      "at": [43.245, 76.947],
+      "say": {
+        "p": [
+          "Traveler’s Coffee, Almaty",
+          "Kurmangazy 43, a ground-floor shop in a multi-storey city block; a broad glazed shopfront and door face the paved sidewalk, with neighboring storefronts on both sides; pale masonry, flat roof, asphalt street.",
+          "C",
+          [36, 37]
+        ],
+        "x": [1, "Almaty, not Astana.", [36, 37]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "pm": {"g": "shirt", "c": "#2f2b30", "l": "trouser", "d": "#2f2b30", "x": [["jacket", "#eae0c8"], ["apron", "#2f2b30"]]},
+      "th": ["cups", "grinder2"],
+      "sky": "day",
+      "snd": ["steam", "grinder", "cups", "voices"],
+      "nm": "MEGA Alma-Ata, Almaty",
+      "sg": "Costa Coffee",
+      "wd": "Costa Coffee",
+      "at": [43.203, 76.892],
+      "say": {
+        "p": [
+          "MEGA Alma-Ata, Almaty",
+          "A broad, freestanding multi-level mall with a glazed entrance band, pale walls, low roofline and paved parking forecourt; inside, Costa occupied a 100-square-metre food-court unit, with counter, upholstered sofas, small tables, bright ceiling lamps and hard floor.",
+          "C",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "A barista prepares coffee; guests sit on sofas. The worker in a red-and-black shirt, black trousers, long black apron and black shoes, hair restrained; guests wear shirts or blouses, light jackets, trousers or skirts and street shoes.",
+          "C",
+          [40, 39]
+        ],
+        "x": [1, "Almaty, not Astana. MEGA’s 2013 second wing was not yet open.", [38, 41]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "roaster"}, {"g": "point", "h": "tray"}],
+      "th": ["roaster", "bottle", "chairs", "packets", "tray"],
+      "sky": "dawn",
+      "snd": ["fire", "steam", "machine", "beans"],
+      "say": {
+        "t": [
+          "Small-batch drum roaster",
+          "Steel frame, horizontal metal cylinder turns above a burner, hopper above, cooling tray and agitator below, controls at the side, chest-high; beans go into squat foil-paper retail pouches with a one-way valve.",
+          "C",
+          [42, 43]
+        ]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "who": [{"g": "serve", "h": "cup", "r": "guest"}, {"g": "point", "h": "pot"}, {"g": "point"}],
+      "pw": {"g": "blouse", "c": "#e3cf9f", "l": "trouser", "d": "#7c5a44", "h": "knit", "e": "#dccaa4", "f": "boot"},
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#8a6a4a", "h": "knit", "e": "#bccbca", "f": "boot"},
+      "th": ["cups"],
+      "sky": "dawn",
+      "snd": ["steps", "chairs", "bell", "grinder"],
+      "at": [43.264, 76.929],
+      "say": {
+        "w": [
+          "",
+          "At least 200 customers queued before opening; trained baristas served inside, and the first 50 guests received gifts. Women and men in winter coats, scarves, knit caps, trousers and boots.",
+          "C",
+          [44, 45]
+        ],
+        "x": [1, "18 December 2015, Mega Park, Almaty—not Astana.", [44, 46]]
+      }
+    }
+  },
+  "f": [
+    [1992, 9999, "flag-of-kazakhstan", "State Flag of Kazakhstan", 1],
+    [2000, 9999, "flag-of-kazakhstan", "Flag of Kazakhstan", 0]
+  ]
+}

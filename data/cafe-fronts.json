@@ -1,0 +1,6486 @@
+{
+  "AD": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+    "h": {
+      "n": 5,
+      "p": "block",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "flat",
+      "i": -1,
+      "o": "wide",
+      "x": ["bal"],
+      "z": "l"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#6b5138",
+          "o": "sash",
+          "x": ["sign", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "AE": {
+    "n": {
+      "n": 1,
+      "p": "court",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "flat",
+      "o": "sash",
+      "x": ["lamp", "yard"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "stone",
+      "c": "#cdbb98",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "arch",
+      "x": ["orn"],
+      "z": "l"
+    }
+  },
+  "AF": {
+    "n": {
+      "n": 1,
+      "p": "row",
+      "w": "brick",
+      "c": "#ad6246",
+      "r": "flat",
+      "o": "shutter",
+      "x": ["sign", "lamp", "noawn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 2, "p": "rect", "w": "brick", "c": "#a9a8a2", "r": "flat", "o": "wide", "z": "s"}
+  },
+  "AG": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "plank",
+      "c": "#eddfc0",
+      "r": "hip",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "shutter",
+      "x": ["ver", "bal"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#eddfc0",
+      "r": "hip",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "i": -1,
+      "o": "louvre",
+      "d": "#b0493a",
+      "x": ["ver"],
+      "z": "s"
+    }
+  },
+  "AL": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#6d93b0", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+    "h": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#e6cfae",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#6fa08c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["lamp", "orn"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "AM": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+    "h": {"n": 5, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"}
+  },
+  "AO": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "wide", "x": ["sign"], "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "mudbrick",
+      "c": "#bf9160",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "tiny",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "AR": {
+    "n": {"n": 1, "p": "row", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+    "h": {"n": 8, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "AT": {
+    "n": {"n": 4, "p": "rect", "w": "concrete", "c": "#eed9a0", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+    "h": {"n": 5, "p": "block", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["sign", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "AU": {
+    "n": {
+      "n": 3,
+      "p": "row",
+      "f": 1,
+      "w": "stone",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "wide",
+      "x": ["awn", "sign", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "brick",
+      "c": "#9a5238",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": -1,
+      "o": "wide",
+      "x": ["ver"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "brick",
+          "c": "#9a5238",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "shutter",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign", "orn"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "AZ": {"n": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["sign"], "z": "m", "sh": 1}},
+  "BA": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["tab"],
+      "z": "s",
+      "sh": 1
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "court",
+          "w": "stone",
+          "c": "#cdbb98",
+          "u": "stone",
+          "w2": "half",
+          "r": "hip",
+          "m": "wood",
+          "t": "#8a6242",
+          "i": 1,
+          "o": "lattice",
+          "x": ["yard"],
+          "z": "s"
+        }
+      ]
+    }
+  },
+  "BB": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "i": -1,
+      "o": "wide",
+      "z": "l"
+    }
+  },
+  "BD": {
+    "n": {"n": 8, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "x": ["lamp"], "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "tiny",
+      "x": ["stilt"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "bamboo",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "BE": {
+    "n": {
+      "n": 3,
+      "p": "row",
+      "w": "plank",
+      "c": "#7d9b72",
+      "r": "front",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "arch",
+      "a": "#3a3538",
+      "x": ["sign", "orn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "row",
+      "w": "brick",
+      "c": "#9a5238",
+      "r": "front",
+      "m": "slate",
+      "t": "#6d7480",
+      "o": "sash",
+      "x": ["yard"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "shutter",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "hip",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "arch",
+          "x": ["orn"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "BF": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "louvre",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "BG": {
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "slate",
+          "t": "#6d7480",
+          "o": "sash",
+          "x": ["ver", "orn"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "BH": {
+    "n": {
+      "n": 1,
+      "p": "row",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "flat",
+      "o": "sash",
+      "a": "#f3ead6",
+      "x": ["awn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "sash", "z": "l"}
+  },
+  "BI": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#7fa9a3",
+      "r": "flat",
+      "o": "wide",
+      "x": ["tab", "yard"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b0835a", "r": "gable", "m": "tin", "t": "#a7adab", "o": "tiny", "z": "s"},
+    "g": 1
+  },
+  "BJ": {
+    "n": {
+      "n": 1,
+      "p": "stall",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "shed",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plaster",
+          "c": "#efe6d2",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["awn"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "BN": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "flat",
+      "o": "wide",
+      "x": ["awn", "sign", "lamp"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#6b5138",
+      "o": "wide",
+      "z": "l"
+    },
+    "g": 1
+  },
+  "BO": {
+    "h": {"n": 1, "p": "rect", "w": "reed", "c": "#b0835a", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "s"},
+    "g": 1
+  },
+  "BR": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#dfa79a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "d": "#7d9b72",
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#dfd0b0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#6b5138",
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "BS": {
+    "h": {"n": 2, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "gable", "m": "concrete", "o": "sash", "z": "s"}
+  },
+  "BT": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f0e2c2",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "lamp", "noawn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 3,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#a9774c",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "i": 1,
+      "o": "sash",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "BW": {
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "wide", "z": "l"},
+    "g": 1
+  },
+  "BY": {
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "d": "#b0493a",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "BZ": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "i": -1,
+      "o": "wide",
+      "x": ["sign", "lamp", "noawn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tin",
+          "t": "#b3b2a8",
+          "o": "shutter",
+          "x": ["ver", "stilt"],
+          "z": "m"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CA": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "brick",
+      "c": "#ad6246",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "arch",
+      "x": ["sign", "tab"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "row",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "i": -1,
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "CD": {
+    "n": {
+      "n": 3,
+      "p": "stall",
+      "w": "concrete",
+      "c": "#a9a8a2",
+      "r": "shed",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "wide",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#96693f",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#b98f50",
+      "i": 1,
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "bamboo",
+          "c": "#a9774c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "tiny",
+          "x": ["bay"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CF": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#e0a86a", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "mud",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "tiny",
+      "z": "m"
+    },
+    "g": 1
+  },
+  "CG": {
+    "n": {
+      "n": 1,
+      "p": "stall",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "shed",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "tiny",
+      "x": ["awn", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f0e2c2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "shutter",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["ver", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CH": {
+    "n": {
+      "n": 4,
+      "p": "row",
+      "w": "concrete",
+      "c": "#e6cfae",
+      "r": "flat",
+      "o": "sash",
+      "x": ["tab", "orn"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 5,
+      "p": "block",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": -1,
+      "o": "wide",
+      "x": ["bal"],
+      "z": "s"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 4,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "flat",
+          "o": "sash",
+          "x": ["sign"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "CI": {
+    "n": {
+      "n": 1,
+      "p": "court",
+      "w": "bamboo",
+      "c": "#d0ab66",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "x": ["yard"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "mudbrick",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "tiny",
+      "z": "s"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "arch",
+          "x": ["arc", "tab"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CL": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#e6cfae",
+      "r": "flat",
+      "o": "wide",
+      "x": ["awn", "sign"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "s"},
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "half",
+          "c": "#f1e4c6",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "sash",
+          "x": ["bal", "arc"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "CM": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "mud",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "tiny",
+      "z": "s"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#7d5736",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CN": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#a9a8a2",
+      "r": "eaves",
+      "m": "tile",
+      "t": "#77797a",
+      "i": -1,
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#eddfc0",
+          "r": "eaves",
+          "m": "tile",
+          "t": "#6b5138",
+          "o": "arch",
+          "x": ["awn", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "arch",
+          "x": ["sign"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CO": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "wide",
+      "d": "#96693f",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#f4ead2",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "tin",
+          "c": "#aab0ae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CR": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "flat",
+      "o": "wide",
+      "x": ["awn", "lamp"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "x": ["ver"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "mudbrick",
+          "c": "#cf9a4e",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CU": {
+    "n": {"n": 3, "p": "row", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+    "h": {"n": 1, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "m": "concrete", "o": "shutter", "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#f4ead2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["awn", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CV": {
+    "n": {"n": 3, "p": "rect", "w": "panel", "c": "#e3bd62", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "flat",
+      "m": "concrete",
+      "o": "wide",
+      "x": ["tab"],
+      "z": "l"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "CY": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "flat",
+      "o": "sash",
+      "x": ["sign", "tab", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#f7f0e0",
+      "r": "flat",
+      "m": "concrete",
+      "o": "wide",
+      "x": ["yard"],
+      "z": "m"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "CZ": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "brick",
+      "c": "#ad6246",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "m"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 4,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "flat",
+          "o": "louvre",
+          "x": ["bay", "sign"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "DE": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#7d9b72",
+      "r": "flat",
+      "o": "wide",
+      "d": "#7d9b72",
+      "a": "#6d93b0",
+      "x": ["awn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#dfd0b0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "half",
+          "c": "#b0493a",
+          "u": "brick",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "sash",
+          "z": "m"
+        }
+      ],
+      "1850": [
+        {
+          "n": 5,
+          "p": "block",
+          "w": "stone",
+          "c": "#d9b679",
+          "r": "flat",
+          "o": "wide",
+          "x": ["bal", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#6b5138",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "sash",
+          "x": ["yard"],
+          "z": "s"
+        }
+      ]
+    }
+  },
+  "DJ": {
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "lava",
+          "c": "#4a4548",
+          "r": "flat",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "coral",
+          "c": "#f4ead2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "DK": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": -1,
+      "o": "sash",
+      "x": ["yard"],
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eed9a0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "d": "#f3ead6",
+          "x": ["chi"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 5,
+          "p": "block",
+          "w": "brick",
+          "c": "#b0493a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "wide",
+          "z": "s"
+        }
+      ]
+    }
+  },
+  "DM": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "stone",
+      "c": "#cdbb98",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "shutter",
+      "d": "#b0493a",
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#ecd9b4",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "tiny",
+          "z": "s"
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "hip",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "shutter",
+          "x": ["yard"],
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "DO": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["sign", "tab", "orn"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "palm",
+      "c": "#b08a55",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "louvre",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "z": "m"
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "palm",
+          "c": "#b08a55",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "row",
+          "w": "plaster",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["bal", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "DZ": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#b0835a", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+    "h": {"n": 3, "p": "court", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "sash", "x": ["tab", "yard"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#d58a4c",
+          "r": "flat",
+          "o": "arch",
+          "x": ["arc", "tab", "orn"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [{"n": 2, "p": "row", "w": "brick", "c": "#c0704a", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"}]
+    }
+  },
+  "EC": {
+    "n": {
+      "n": 4,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "lamp"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "mud",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "tiny",
+      "x": ["ver", "tab"],
+      "z": "m"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "row",
+          "w": "plaster",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "tiny",
+          "x": ["orn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "EE": {
+    "h": {"n": 5, "p": "block", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "shutter",
+          "x": ["lamp", "noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 7,
+          "p": "block",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "r": "flat",
+          "o": "wide",
+          "x": ["orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "EG": {
+    "n": {"n": 3, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["noawn"], "z": "s", "sh": 1},
+    "h": {"n": 7, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "o": "wide", "z": "l"},
+    "o": {"1700": [{"n": 3, "p": "row", "w": "plaster", "c": "#efe6d2", "r": "dome", "o": "sash", "z": "l", "sh": 1}]}
+  },
+  "ER": {
+    "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b98a5a", "r": "flat", "o": "tiny", "x": ["ver"], "z": "m"},
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "flat",
+          "o": "sash",
+          "x": ["awn", "sign"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "ES": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["sign"], "z": "s", "sh": 1},
+    "h": {"n": 4, "p": "row", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["tab"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["sign", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#f6eedc",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": -1,
+          "o": "tiny",
+          "z": "s"
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "panel",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "ET": {
+    "n": {
+      "n": 3,
+      "p": "row",
+      "w": "brick",
+      "c": "#ad6246",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "arch",
+      "x": ["lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "round",
+      "w": "mud",
+      "c": "#b98a5a",
+      "r": "cone",
+      "m": "thatch",
+      "t": "#cda45c",
+      "i": -1,
+      "o": "tiny",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "FI": {
+    "n": {
+      "n": 1,
+      "p": "round",
+      "w": "plank",
+      "c": "#f7f0e0",
+      "r": "cone",
+      "m": "slate",
+      "t": "#45474a",
+      "o": "wide",
+      "d": "#7d9b72",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 4,
+          "p": "rect",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "flat",
+          "o": "sash",
+          "x": ["lamp", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "s"
+        }
+      ]
+    }
+  },
+  "FJ": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#eddfc0", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "sash", "z": "l"},
+    "g": 1
+  },
+  "FM": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "wide",
+      "x": ["ver"],
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": -1,
+          "o": "sash",
+          "x": ["ver", "noawn"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "FR": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#4a4548", "r": "flat", "o": "sash", "x": ["sign"], "z": "m", "sh": 1},
+    "h": {
+      "n": 6,
+      "p": "block",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "mansard",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "wide",
+      "x": ["bal"],
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "row",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "GA": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "gable", "m": "tin", "t": "#a86a50", "o": "sash", "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "z": "m"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "GB": {
+    "n": {
+      "n": 5,
+      "p": "block",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "flat",
+      "o": "wide",
+      "x": ["awn", "sign"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+    "o": {
+      "1920": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "brick",
+          "c": "#b0493a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver", "tab"],
+          "z": "s"
+        }
+      ]
+    }
+  },
+  "GD": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "wide",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#e3bd62",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "brick",
+          "c": "#b0493a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "GE": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "brick",
+      "c": "#9a5238",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "lamp", "orn"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 4, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "s"}
+  },
+  "GH": {
+    "n": {"n": 5, "p": "block", "w": "concrete", "c": "#d98f80", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "GM": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "sash", "x": ["tab"], "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#e6cfae",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "tiny",
+      "x": ["yard"],
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["bal", "arc"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "GN": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "mud",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "i": -1,
+      "o": "tiny",
+      "z": "m"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tin",
+          "t": "#9aa3a3",
+          "o": "shutter",
+          "x": ["ver", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "round",
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "cone",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "GQ": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#b0835a", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "sash", "z": "m"},
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plank",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "GR": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "tab"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "court",
+          "w": "stone",
+          "c": "#cdbb98",
+          "w2": "plank",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["bal", "yard"],
+          "z": "l"
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f1e2bd",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["bal", "awn", "lamp", "orn"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "GT": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#d98f80", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "u": "stone",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "arch",
+          "x": ["ver", "arc", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "u": "stone",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "arch",
+          "x": ["ver", "arc"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "GW": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "flat",
+      "m": "concrete",
+      "o": "wide",
+      "x": ["awn", "tab", "lamp"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "mud",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "tiny",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "GY": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "a": "#e3bd62",
+      "x": ["awn", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "louvre",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "court",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a7adab",
+          "o": "shutter",
+          "d": "#7d9b72",
+          "x": ["stilt"],
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "HN": {
+    "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b0835a", "r": "gable", "m": "wood", "t": "#8a6242", "o": "tiny", "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "mudbrick",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "HR": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f0e2c2",
+      "r": "gable",
+      "m": "tile",
+      "t": "#4a4548",
+      "o": "wide",
+      "x": ["tab", "lamp"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 5,
+      "p": "block",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": -1,
+      "o": "wide",
+      "x": ["bal"],
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "tent",
+          "w": "stone",
+          "c": "#cdbb98",
+          "k": 1,
+          "r": "tent",
+          "o": "sash",
+          "x": ["ver", "awn", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn", "tab", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "HT": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#e8c9b0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "sash",
+      "x": ["tab", "yard"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "shutter",
+      "x": ["ver"],
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "HU": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plank",
+      "c": "#6d93b0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "d": "#f3ead6",
+      "a": "#6d93b0",
+      "x": ["awn", "tab"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "s"}
+  },
+  "ID": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["ver", "yard"],
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#efe6d2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "shutter",
+          "x": ["stilt"],
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "IE": {
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "slate",
+          "t": "#6d7480",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 4,
+          "p": "row",
+          "w": "plaster",
+          "c": "#efe6d2",
+          "r": "front",
+          "m": "slate",
+          "t": "#6d7480",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "IL": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#d0a040",
+      "r": "flat",
+      "o": "shutter",
+      "d": "#7d9b72",
+      "x": ["bal", "orn"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "flat",
+          "o": "shutter",
+          "a": "#a5382b",
+          "x": ["awn", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "IN": {
+    "n": {
+      "n": 1,
+      "p": "row",
+      "w": "concrete",
+      "c": "#55525a",
+      "r": "flat",
+      "o": "sash",
+      "a": "#a5382b",
+      "x": ["awn"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "row",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "mud",
+          "c": "#b98a5a",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "tiny",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "IQ": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#eed9a0",
+      "r": "flat",
+      "o": "arch",
+      "x": ["sign", "orn"],
+      "z": "m",
+      "sh": 1
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#b0835a",
+          "r": "flat",
+          "o": "lattice",
+          "x": ["noawn"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "IR": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "gable",
+      "m": "tile",
+      "t": "#7d9b72",
+      "o": "wide",
+      "x": ["awn", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1850": [{"n": 1, "p": "row", "w": "mud", "c": "#b0835a", "r": "flat", "o": "tiny", "x": ["noawn"], "z": "s", "sh": 1}]
+    }
+  },
+  "IS": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plank",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["noawn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 3, "p": "block", "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1920": [
+        {
+          "n": 2,
+          "p": "row",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tin",
+          "t": "#6b5138",
+          "o": "sash",
+          "x": ["awn", "sign", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "IT": {
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["arc", "sign", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "JM": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "gable",
+      "m": "concrete",
+      "o": "sash",
+      "x": ["ver"],
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "tiny",
+          "z": "s"
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tin",
+          "t": "#b3b2a8",
+          "o": "louvre",
+          "x": ["ver"],
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "JO": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["sign"], "z": "m", "sh": 1},
+    "h": {"n": 4, "p": "block", "w": "stone", "c": "#f7f0e0", "r": "flat", "o": "shutter", "z": "s"},
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#efe6d2",
+          "r": "flat",
+          "o": "shutter",
+          "x": ["bal"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "JP": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#d58a4c",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["sign"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "eaves",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "hip",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "l"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "KE": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "row",
+          "f": 1,
+          "w": "brick",
+          "c": "#f6eedc",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a7adab",
+          "o": "shutter",
+          "x": ["ver", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "KG": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "tin",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"}
+  },
+  "KH": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f0e2c2",
+      "r": "flat",
+      "o": "wide",
+      "x": ["ver", "lamp"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "i": 1,
+      "o": "shutter",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "KI": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "sash",
+      "x": ["sign"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "sash",
+      "z": "s"
+    }
+  },
+  "KM": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "flat",
+      "o": "wide",
+      "x": ["awn", "tab", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "tin", "c": "#aab0ae", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "s"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "court",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "x": ["yard"],
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "KN": {
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "hip",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "i": -1,
+      "o": "wide",
+      "z": "l"
+    },
+    "g": 1
+  },
+  "KP": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "noawn"],
+      "z": "m",
+      "sh": 1
+    }
+  },
+  "KR": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "d": "#6d93b0",
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "KW": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "flat",
+      "o": "sash",
+      "x": ["awn", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 2, "p": "court", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["yard"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#b0835a",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": -1,
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "mudbrick",
+          "c": "#f7f0e0",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "KZ": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+    "h": {"n": 5, "p": "block", "w": "panel", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"}
+  },
+  "LA": {
+    "n": {
+      "n": 1,
+      "p": "row",
+      "b": 1,
+      "w": "plaster",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "d": "#b0493a",
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#e6cfae",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "i": 1,
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "bamboo",
+          "c": "#d0ab66",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "sash",
+          "x": ["ver", "stilt"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "LB": {
+    "h": {"n": 5, "p": "block", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1920": [
+        {
+          "n": 3,
+          "p": "row",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "flat",
+          "o": "sash",
+          "a": "#a5382b",
+          "x": ["awn", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "LC": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "wide",
+      "x": ["awn", "sign", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "louvre",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver", "stilt", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "LI": {
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#6b5138",
+      "o": "wide",
+      "z": "m"
+    }
+  },
+  "LK": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "f": 1,
+          "w": "mud",
+          "c": "#a9774c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#e8c9b0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["awn", "bay", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f6eedc",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "lattice",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "LR": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "shutter",
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "LS": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#a9a8a2",
+      "r": "shed",
+      "m": "tin",
+      "t": "#a7adab",
+      "i": -1,
+      "o": "sash",
+      "z": "l"
+    }
+  },
+  "LT": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#f1e2bd",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "d": "#b0493a",
+      "x": ["sign", "tab", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 6, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "shutter",
+          "x": ["sign", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "LU": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "flat",
+      "o": "wide",
+      "d": "#b0493a",
+      "x": ["tab"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": 1,
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "row",
+          "f": 1,
+          "w": "stone",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "slate",
+          "t": "#6d7480",
+          "i": 1,
+          "o": "shutter",
+          "x": ["sign"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "LV": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#dfd0b0",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "panel", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 4,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn", "lamp", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "LY": {
+    "h": {
+      "n": 1,
+      "p": "court",
+      "w": "stone",
+      "c": "#cdbb98",
+      "r": "flat",
+      "m": "concrete",
+      "o": "sash",
+      "x": ["yard"],
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f7f0e0",
+          "r": "flat",
+          "o": "sash",
+          "x": ["tab", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "MA": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "flat",
+      "o": "wide",
+      "x": ["awn", "tab"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+    "o": {
+      "1920": [{"n": 1, "p": "court", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"}]
+    }
+  },
+  "MC": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+    "h": {
+      "n": 5,
+      "p": "block",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["bal"],
+      "z": "s"
+    }
+  },
+  "MD": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["tab", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "shutter",
+          "x": ["noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["lamp", "orn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn", "tab", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "ME": {"h": {"n": 1, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["bal"], "z": "l"}},
+  "MG": {
+    "n": {
+      "n": 1,
+      "p": "stall",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "shed",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "sash",
+      "x": ["awn", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "mud",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": 1,
+      "o": "sash",
+      "x": ["bal"],
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["awn", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "reed",
+          "c": "#cfae6c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "MH": {
+    "h": {
+      "n": 1,
+      "p": "court",
+      "w": "concrete",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "x": ["yard"],
+      "z": "s"
+    }
+  },
+  "MK": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["ver"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "ML": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "court",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "flat",
+      "m": "concrete",
+      "o": "sash",
+      "x": ["tab", "yard"],
+      "z": "l"
+    }
+  },
+  "MM": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "panel",
+      "c": "#96693f",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "reed",
+          "c": "#cfae6c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "x": ["stilt", "awn", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#efe6d2",
+          "r": "hip",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "arch",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "MN": {},
+  "MR": {
+    "h": {
+      "n": 1,
+      "p": "court",
+      "w": "plaster",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "sash",
+      "x": ["yard"],
+      "z": "s"
+    }
+  },
+  "MT": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "stone",
+          "c": "#cdbb98",
+          "w2": "plank",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver", "awn", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "MU": {
+    "h": {"n": 1, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "gable", "m": "concrete", "o": "wide", "z": "m"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "tiny",
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "MV": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#efe6d2",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "noawn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 4, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"}
+  },
+  "MW": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#d98f80",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "x": ["sign"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#9a5238", "r": "gable", "m": "tin", "t": "#a86a50", "o": "sash", "z": "m"},
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "MX": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "a": "#6d93b0",
+      "x": ["awn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#f4ead2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plaster",
+          "c": "#efe6d2",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "MY": {
+    "n": {
+      "n": 2,
+      "p": "row",
+      "w": "plaster",
+      "c": "#4a4548",
+      "r": "gable",
+      "m": "tile",
+      "t": "#6b5138",
+      "o": "wide",
+      "x": ["sign", "lamp"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "row",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["ver", "yard"],
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#6b5138",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "MZ": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["sign", "tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "i": 1,
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "coral",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["ver", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "NA": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "i": -1,
+      "o": "sash",
+      "z": "s"
+    }
+  },
+  "NE": {
+    "h": {"n": 1, "p": "court", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"}
+  },
+  "NG": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#e2c36c", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "z": "l"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "mudbrick",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#a9774c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "NI": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "sash", "x": ["sign"], "z": "m", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "z": "l"
+    },
+    "g": 1
+  },
+  "NL": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "flat",
+      "o": "wide",
+      "a": "#7d9b72",
+      "x": ["awn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#e6cfae",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["yard"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "row",
+          "f": 1,
+          "w": "brick",
+          "c": "#9a5238",
+          "r": "step",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["sign", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "NO": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "stone",
+      "c": "#cdbb98",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "d": "#7d9b72",
+      "x": ["orn"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "row",
+          "f": 1,
+          "w": "mud",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#6b5138",
+          "o": "shutter",
+          "x": ["sign", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["yard"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "row",
+          "w": "plaster",
+          "c": "#efe6d2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "NP": {
+    "n": {
+      "n": 1,
+      "p": "row",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["sign", "tab"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 2, "p": "rect", "w": "stone", "c": "#a9a8a2", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "sash", "z": "s"},
+    "o": {
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "brick",
+          "c": "#b0493a",
+          "w2": "plank",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["noawn"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "NR": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "tin",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "x": ["noawn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "z": "l"
+    }
+  },
+  "NZ": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#e3bd62", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+    "h": {"n": 2, "p": "rect", "w": "plank", "c": "#eddfc0", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "wide", "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "row",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "tiny",
+          "x": ["sign", "noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#eddfc0",
+          "r": "step",
+          "m": "tin",
+          "t": "#b3b2a8",
+          "o": "sash",
+          "x": ["ver", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "OM": {
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "flat",
+      "m": "concrete",
+      "o": "wide",
+      "x": ["yard"],
+      "z": "s"
+    },
+    "g": 1
+  },
+  "PA": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#e6cfae",
+      "r": "flat",
+      "o": "wide",
+      "x": ["sign", "lamp", "noawn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "bamboo",
+          "c": "#96693f",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "x": ["lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a86a50",
+          "o": "shutter",
+          "z": "s"
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a86a50",
+          "i": 1,
+          "o": "shutter",
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "PE": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "mud",
+      "c": "#b0835a",
+      "r": "gable",
+      "m": "wood",
+      "t": "#8a6242",
+      "o": "sash",
+      "x": ["bal"],
+      "z": "m"
+    },
+    "g": 1
+  },
+  "PG": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "bamboo",
+      "c": "#d0ab66",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "i": 1,
+      "o": "tiny",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tin",
+          "t": "#9aa3a3",
+          "o": "shutter",
+          "x": ["ver", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "PH": {
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "gable", "m": "tin", "t": "#a86a50", "o": "sash", "z": "m"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "court",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["yard"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "PK": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {"n": 3, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "m": "concrete", "o": "sash", "z": "l"},
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "flat",
+          "o": "sash",
+          "a": "#a5382b",
+          "x": ["awn", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "PL": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#e2c36c",
+      "r": "flat",
+      "i": -1,
+      "o": "wide",
+      "x": ["noawn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "shutter",
+          "x": ["awn", "sign"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["sign", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "PS": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["bal"], "z": "m", "sh": 1},
+    "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["bal"], "z": "l"},
+    "o": {
+      "1850": [{"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "dome", "o": "sash", "x": ["yard"], "z": "s"}],
+      "1920": [{"n": 1, "p": "rect", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "sash", "z": "m", "sh": 1}]
+    }
+  },
+  "PT": {
+    "n": {
+      "n": 2,
+      "p": "row",
+      "w": "concrete",
+      "c": "#dfd0b0",
+      "r": "flat",
+      "o": "arch",
+      "x": ["sign", "orn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "lava",
+      "c": "#f6eedc",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": 1,
+      "o": "tiny",
+      "x": ["chi"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 4,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#ecd9b4",
+          "r": "flat",
+          "o": "arch",
+          "x": ["arc", "sign", "lamp", "noawn"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "concrete",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "arch",
+          "x": ["orn"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "PW": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#eddfc0", "r": "gable", "m": "tin", "t": "#a7adab", "o": "sash", "z": "m"}
+  },
+  "PY": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "brick",
+      "c": "#ad6246",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "wide",
+      "x": ["ver"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "brick",
+      "c": "#9a5238",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["ver", "yard"],
+      "z": "s"
+    },
+    "g": 1
+  },
+  "QA": {
+    "n": {"n": 3, "p": "rect", "w": "plank", "c": "#f7f0e0", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+    "h": {"n": 4, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"}
+  },
+  "RO": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+    "h": {
+      "n": 5,
+      "p": "block",
+      "f": 1,
+      "w": "concrete",
+      "c": "#dfd0b0",
+      "r": "flat",
+      "m": "concrete",
+      "o": "wide",
+      "x": ["bal", "tab"],
+      "z": "l"
+    }
+  },
+  "RS": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#e6cfae",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "row",
+          "w": "plank",
+          "c": "#6b5138",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["chi"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["lamp", "noawn"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "RU": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#6d93b0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["sign", "noawn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 8, "p": "block", "w": "panel", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "mud",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#6b5138",
+          "o": "shutter",
+          "x": ["noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "RW": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "sash",
+      "x": ["ver", "sign"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "mudbrick",
+      "c": "#a9774c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "tiny",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "SA": {
+    "n": {
+      "n": 8,
+      "p": "block",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "g": 1
+  },
+  "SB": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "bamboo",
+      "c": "#96693f",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "sash",
+      "x": ["stilt"],
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "z": "s"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "SC": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#7fa9a3",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "i": 1,
+      "o": "louvre",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "z": "s"
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "row",
+          "f": 1,
+          "w": "coral",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a7adab",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "coral",
+          "c": "#f4ead2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": 1,
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "SD": {
+    "n": {
+      "n": 1,
+      "p": "stall",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "shed",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "x": ["arc", "awn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "court", "w": "mud", "c": "#b0493a", "r": "flat", "o": "wide", "x": ["yard"], "z": "m"}
+  },
+  "SE": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "stone",
+      "c": "#cdbb98",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "arch",
+      "a": "#a5382b",
+      "x": ["awn", "sign", "orn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "d": "#f3ead6",
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a8482f",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "x": ["noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 3,
+          "p": "court",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["yard"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "SG": {
+    "h": {"n": 4, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "louvre",
+          "x": ["ver", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "louvre",
+          "d": "#b0493a",
+          "x": ["orn"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "brick",
+          "c": "#ad6246",
+          "w2": "plank",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "a": "#a5382b",
+          "x": ["awn", "sign"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "SI": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f0e2c2",
+      "r": "flat",
+      "o": "shutter",
+      "d": "#b0493a",
+      "x": ["sign"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["yard"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "row",
+          "w": "tin",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#6b5138",
+          "o": "shutter",
+          "x": ["lamp", "noawn"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "dome",
+          "m": "tin",
+          "t": "#a86a50",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "SK": {
+    "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 3,
+          "p": "block",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "wide",
+          "z": "s"
+        }
+      ]
+    }
+  },
+  "SL": {
+    "n": {
+      "n": 1,
+      "p": "stall",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "shed",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "tiny",
+      "x": ["sign"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "mud", "c": "#c08f55", "r": "gable", "m": "tin", "t": "#6b5138", "o": "tiny", "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "m"
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "tin",
+          "c": "#aab0ae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#7d9b72",
+          "u": "stone",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "shutter",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "SM": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "stone",
+      "c": "#eed9a0",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "x": ["awn", "sign", "lamp"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#f1e2bd",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": -1,
+      "o": "shutter",
+      "z": "m"
+    }
+  },
+  "SN": {
+    "n": {
+      "n": 1,
+      "p": "stall",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "shed",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "tiny",
+      "x": ["awn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "court",
+      "f": 1,
+      "w": "concrete",
+      "c": "#eddfc0",
+      "r": "flat",
+      "m": "concrete",
+      "i": -1,
+      "o": "sash",
+      "x": ["yard"],
+      "z": "s"
+    }
+  },
+  "SO": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "arch", "x": ["ver"], "z": "l", "sh": 1},
+    "h": {"n": 1, "p": "rect", "w": "tin", "c": "#a9a8a2", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "tiny", "z": "s"},
+    "g": 1
+  },
+  "SR": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "x": ["bal"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "u": "stone",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": 1,
+          "o": "shutter",
+          "z": "s"
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "u": "brick",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a86a50",
+          "i": 1,
+          "o": "shutter",
+          "d": "#4f6d4a",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "SS": {
+    "h": {
+      "n": 1,
+      "p": "round",
+      "f": 1,
+      "w": "mud",
+      "c": "#a9774c",
+      "r": "cone",
+      "m": "thatch",
+      "t": "#cda45c",
+      "i": 1,
+      "o": "tiny",
+      "z": "s"
+    },
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "ST": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "shutter",
+      "x": ["ver", "lamp"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "shutter",
+      "x": ["stilt"],
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#96693f",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["stilt"],
+          "z": "m"
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "SV": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "x": ["orn"], "z": "m", "sh": 1},
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#dfd0b0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "mudbrick",
+          "c": "#bf9160",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "tiny",
+          "x": ["ver"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "SY": {
+    "h": {"n": 5, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m"},
+    "o": {"1920": [{"n": 1, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "flat", "o": "sash", "z": "s", "sh": 1}]}
+  },
+  "SZ": {
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "sash", "z": "s"},
+    "o": {
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "hip",
+          "m": "tin",
+          "t": "#9aa3a3",
+          "i": -1,
+          "o": "sash",
+          "x": ["ver"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "TD": {
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "TG": {
+    "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b0835a", "r": "gable", "m": "tin", "t": "#a7adab", "o": "tiny", "z": "s"},
+    "g": 1
+  },
+  "TH": {
+    "n": {
+      "n": 2,
+      "p": "row",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "x": ["lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#ecd9b4",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "i": -1,
+      "o": "wide",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "bamboo",
+          "c": "#d0ab66",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "row",
+          "w": "plank",
+          "c": "#7d5736",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "TJ": {"h": {"n": 1, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "i": -1, "o": "wide", "z": "l"}},
+  "TL": {
+    "n": {"n": 3, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#a9a8a2",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "sash",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "tiny",
+          "x": ["bay", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "TM": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#f0e2c2",
+      "r": "flat",
+      "o": "sash",
+      "x": ["awn", "tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "l"}
+  },
+  "TN": {
+    "h": {"n": 1, "p": "row", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "m": "concrete", "o": "sash", "z": "m"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "flat",
+          "o": "shutter",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "TO": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "sash", "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#f7f0e0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "TR": {
+    "o": {
+      "1850": [{"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["awn"], "z": "l", "sh": 1}]
+    }
+  },
+  "TT": {
+    "n": {
+      "n": 2,
+      "p": "rect",
+      "w": "plank",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "shutter",
+      "x": ["ver", "sign", "lamp"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "stone",
+      "c": "#eddfc0",
+      "r": "hip",
+      "m": "tin",
+      "t": "#b3b2a8",
+      "o": "wide",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "shed",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#e6cfae",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver", "bal", "awn", "bay", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["awn", "lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "TV": {
+    "h": {
+      "n": 2,
+      "p": "rect",
+      "w": "plank",
+      "c": "#6d93b0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "x": ["stilt"],
+      "z": "m"
+    }
+  },
+  "TW": {
+    "n": {"n": 1, "p": "rect", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["lamp"], "z": "m", "sh": 1},
+    "h": {"n": 2, "p": "row", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "row",
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "eaves",
+          "m": "tile",
+          "t": "#6b5138",
+          "o": "shutter",
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "TZ": {
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#9a5238", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "s"},
+    "g": 1
+  },
+  "UA": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "brick",
+      "c": "#ad6246",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "wide",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 3,
+          "p": "row",
+          "w": "tin",
+          "c": "#b0493a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "UG": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#d3ae66",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "o": "sash",
+      "x": ["tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#9a5238", "r": "gable", "m": "tin", "t": "#a7adab", "o": "wide", "z": "m"},
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "shed",
+          "m": "thatch",
+          "t": "#cda45c",
+          "i": -1,
+          "o": "tiny",
+          "x": ["awn"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a7adab",
+          "o": "tiny",
+          "x": ["ver"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "US": {
+    "n": {
+      "n": 4,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#dfd0b0",
+      "r": "flat",
+      "o": "wide",
+      "a": "#7d9b72",
+      "x": ["sign"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "i": -1, "o": "wide", "z": "l"},
+    "o": {
+      "1850": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "stone",
+          "c": "#f7f0e0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "UY": {
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "mudbrick",
+          "c": "#bf9160",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "tiny",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "court",
+          "w": "plaster",
+          "c": "#ecd9b4",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["tab", "yard"],
+          "z": "s"
+        }
+      ],
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#dfd0b0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "UZ": {
+    "n": {
+      "n": 3,
+      "p": "row",
+      "w": "concrete",
+      "c": "#efe6d2",
+      "r": "flat",
+      "o": "wide",
+      "d": "#3f8a88",
+      "x": ["lamp", "noawn"],
+      "z": "s",
+      "sh": 1
+    },
+    "h": {"n": 5, "p": "block", "w": "brick", "c": "#ad6246", "r": "flat", "o": "wide", "z": "l"}
+  },
+  "VA": {
+    "o": {
+      "1700": [
+        {
+          "n": 2,
+          "p": "row",
+          "f": 1,
+          "w": "stone",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "shutter",
+          "z": "s"
+        }
+      ],
+      "1920": [
+        {
+          "n": 3,
+          "p": "rect",
+          "w": "stone",
+          "c": "#cdbb98",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["sign", "orn"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "VC": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "concrete",
+      "c": "#f7f0e0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#9aa3a3",
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#a87a4c",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "i": -1,
+          "o": "sash",
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "VE": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "bamboo",
+      "c": "#b0835a",
+      "u": "stone",
+      "r": "gable",
+      "m": "wood",
+      "t": "#8a6242",
+      "o": "tiny",
+      "z": "m"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "mud",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "tiny",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "VN": {
+    "n": {
+      "n": 4,
+      "p": "row",
+      "w": "concrete",
+      "c": "#e6cfae",
+      "r": "flat",
+      "o": "shutter",
+      "d": "#7d9b72",
+      "x": ["bal", "awn", "sign"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "plaster",
+      "c": "#f0e2c2",
+      "r": "gable",
+      "m": "tile",
+      "t": "#b4573a",
+      "o": "sash",
+      "z": "m"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "stone",
+          "c": "#b0835a",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "sash",
+          "x": ["lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#6b4830",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#cda45c",
+          "o": "sash",
+          "x": ["stilt"],
+          "z": "l"
+        }
+      ]
+    },
+    "g": 1
+  },
+  "VU": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "plank",
+      "c": "#a87a4c",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#b98f50",
+      "o": "tiny",
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "bamboo",
+      "c": "#c49a5a",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "i": 1,
+      "o": "tiny",
+      "z": "s"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "reed",
+          "c": "#cfae6c",
+          "r": "gable",
+          "m": "thatch",
+          "t": "#b98f50",
+          "o": "tiny",
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "WS": {
+    "h": {"n": 1, "p": "rect", "w": "plank", "c": "#eddfc0", "r": "gable", "m": "tin", "t": "#a7adab", "o": "sash", "z": "m"},
+    "o": {
+      "1920": [
+        {
+          "n": 2,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "x": ["ver"],
+          "z": "l",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "XK": {
+    "n": {
+      "n": 3,
+      "p": "rect",
+      "w": "concrete",
+      "c": "#ecd9b4",
+      "r": "flat",
+      "o": "wide",
+      "x": ["ver", "tab", "lamp"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b0493a", "r": "gable", "m": "tile", "t": "#b4573a", "o": "tiny", "z": "l"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plank",
+          "c": "#7d5736",
+          "r": "gable",
+          "m": "wood",
+          "t": "#8a6242",
+          "o": "tiny",
+          "x": ["lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    }
+  },
+  "YE": {
+    "h": {"n": 1, "p": "rect", "w": "brick", "c": "#ad6246", "r": "flat", "o": "sash", "z": "s"},
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "brick",
+          "c": "#ad6246",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "stall",
+          "w": "plank",
+          "c": "#b0835a",
+          "r": "shed",
+          "m": "tile",
+          "t": "#b4573a",
+          "o": "sash",
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "ZA": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "sash",
+      "x": ["noawn"],
+      "z": "l",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "round",
+      "f": 1,
+      "w": "mud",
+      "c": "#b0835a",
+      "r": "cone",
+      "m": "tin",
+      "t": "#a7adab",
+      "o": "tiny",
+      "z": "s"
+    },
+    "o": {
+      "1700": [
+        {
+          "n": 1,
+          "p": "rect",
+          "f": 1,
+          "w": "brick",
+          "c": "#f6eedc",
+          "r": "flat",
+          "o": "shutter",
+          "d": "#7d9b72",
+          "x": ["ver", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ],
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#eddfc0",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a7adab",
+          "i": -1,
+          "o": "shutter",
+          "x": ["awn", "lamp"],
+          "z": "s",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  },
+  "ZM": {
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "w": "mud",
+      "c": "#b98a5a",
+      "r": "gable",
+      "m": "thatch",
+      "t": "#cda45c",
+      "o": "tiny",
+      "z": "s"
+    },
+    "g": 1
+  },
+  "ZW": {
+    "n": {
+      "n": 1,
+      "p": "rect",
+      "w": "brick",
+      "c": "#b0493a",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "x": ["sign", "tab"],
+      "z": "m",
+      "sh": 1
+    },
+    "h": {
+      "n": 1,
+      "p": "rect",
+      "f": 1,
+      "w": "brick",
+      "c": "#eddfc0",
+      "r": "gable",
+      "m": "tin",
+      "t": "#a86a50",
+      "o": "sash",
+      "z": "l"
+    },
+    "o": {
+      "1850": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "brick",
+          "c": "#b0493a",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a86a50",
+          "o": "arch",
+          "z": "m",
+          "sh": 1
+        }
+      ],
+      "1920": [
+        {
+          "n": 1,
+          "p": "rect",
+          "w": "plaster",
+          "c": "#f0e2c2",
+          "r": "gable",
+          "m": "tin",
+          "t": "#a86a50",
+          "o": "sash",
+          "x": ["ver", "stilt", "lamp"],
+          "z": "m",
+          "sh": 1
+        }
+      ]
+    },
+    "g": 1
+  }
+}

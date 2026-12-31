@@ -1,0 +1,315 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "pole"},
+      "b": {"k": "outrigger", "s": 1},
+      "say": {
+        "h": [
+          "Luma",
+          "A small, low-sided house, 25–30 by 15–20 feet, bamboo frame and pandanus- or palm-leaf gable thatch, one dark oblong entrance and no windows; natural unpainted leaf and wood tones.",
+          "A",
+          [39, 40]
+        ],
+        "l": ["", "Foot porter: Goods borne on a pole.", "B", [41, 42]],
+        "b": ["", "Dugout canoe, sometimes with plank-built sides and an outrigger, paddled or sailed.", "B", [41, 42]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "M",
+        "s": "s",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "shorts", "d": "#5f6672", "s": "s", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "pickup", "c": "#c8a04a"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Sulu",
+          "Below-knee printed cotton wrap skirt and loose short-sleeved blouse; bareheaded, hair tied in a bun, simple rubber sandals, little jewellery.",
+          "B",
+          [45, 46]
+        ],
+        "m": [
+          "Western workwear",
+          "Short-sleeved cotton shirt and knee-length shorts; bareheaded, short hair, simple sandals, little or no jewellery.",
+          "B",
+          [45, 47]
+        ],
+        "h": [
+          "Leaf-house",
+          "Small, single-storey; timber-and-bamboo frame, woven bush-material walls, steep gable roof of sago thatch, raised split-palm floor, doorway and few small windows; natural tan and brown.",
+          "B",
+          [43, 44]
+        ],
+        "l": ["Hilux pickup", "Four wheels, open bed for sacks, commonly light-colored.", "B", [48, 49]],
+        "b": ["", "Narrow wooden outboard canoe for coastal and inter-island loads.", "B", [48, 49]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "wrapskirt",
+        "d": "#eae0c8",
+        "q": "print",
+        "n": "M",
+        "s": "s",
+        "r": "bun",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Lavalava",
+          "A light blouse with a loose, printed skirt below the knee; bareheaded, black hair tied in a bun, flat sandals, no ceremonial jewellery.",
+          "B",
+          [51, 45]
+        ],
+        "h": [
+          "Leaf-house",
+          "A compact, raised timber family home with plank or woven-bamboo walls, corrugated-metal gable roof, simple door and windows, brown wood or pale paint.",
+          "B",
+          [50, 43]
+        ],
+        "l": ["Light-duty open truck", "White, four wheels, cab and open bed carrying market produce.", "B", [52, 53]],
+        "b": ["", "Front-loading coastal cargo vessel carrying goods to island jetties.", "B", [52, 53]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "w": 0}, {"g": "plant", "h": "plant", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#b9a472"},
+      "sex": "m",
+      "no": ["roaster"],
+      "th": ["crate", "shrub"],
+      "l_b": {"k": "steamer"},
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["surf", "birds", "water", "leaves"],
+      "nm": "Tulagi government experimental gardens, Tulagi",
+      "at": [-9.101, 160.147],
+      "say": {
+        "p": [
+          "Tulagi government experimental gardens, Tulagi",
+          "An open trial plot on red-clay ground below the timber residency; stone-and-concrete steps climb from the landing, palms edge the garden, and the sheltered harbour lies beyond.",
+          "B",
+          [25]
+        ],
+        "w": [
+          "",
+          "Two men: Norwegian trader Oscar Svensen supplies coffee plants to Resident Commissioner Charles Woodford. Both wear pale cotton drill shirts, khaki trousers, leather shoes and pith helmets.",
+          "C",
+          [26, 27]
+        ],
+        "t": [
+          "Burns Philp SS Titus",
+          "760-ton coal steamer, low dark hull, one funnel and mast, pale deckhouse, far taller than a person; the coffee plants travel in a small slatted wooden crate with damp fibre around the roots.",
+          "C",
+          [28, 26]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "point", "h": "branch", "r": "grower"}, {"g": "crank"}, {"g": "lift", "h": "sack"}],
+      "th": ["branch", "drying", "sack"],
+      "sky": "day",
+      "snd": ["birds", "wind", "beans", "steps"],
+      "sg": "LCFA"
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "pick", "h": "branch", "r": "picker"}],
+      "th": ["seedling", "basket", "branch"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["leaves", "birds", "steps"],
+      "nm": "Guadalcanal mountain Robusta plots, Guadalcanal",
+      "say": {
+        "p": [
+          "Guadalcanal mountain Robusta plots, Guadalcanal",
+          "Steep, rain-heavy slopes carry trial rows below forest shade. At the edge, a one-storey leaf-house with woven bush-material walls and a low sago-thatch roof; forest closes both sides, with bare earth underfoot.",
+          "B",
+          [0, 30]
+        ],
+        "x": [0, "1980s, Guadalcanal mountain Robusta pilot.", [0, 30]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "d": "#b0493a",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "point", "h": "sack", "w": 1},
+        {"g": "lift", "h": "cup", "w": 1, "r": "child"},
+        {"g": "point", "h": "lamp"}
+      ],
+      "pw": {"g": "dress", "c": "#433f49", "p": "print", "n": "M", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "shorts", "d": "#b83a5a", "q": "print", "s": "s", "f": "sandal"},
+      "th": ["sack", "lamp", "cups"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["cups", "rain", "voices"],
+      "nm": "Tasimboko village trade store, Guadalcanal",
+      "say": {
+        "p": [
+          "Tasimboko village trade store, Guadalcanal",
+          "A small one-storey shop with plank front, patched corrugated roof, shuttered door and dark window; leaf houses stand nearby, forested slopes rise behind, and packed earth covers the frontage.",
+          "C",
+          [31, 30]
+        ],
+        "w": [
+          "",
+          "Six from the storekeeper’s household—a husband, wife and four children—wait together to leave; the adults hold a few clothes and cooking utensils.",
+          "C",
+          [31, 32]
+        ],
+        "x": [0, "Guadalcanal tension began in 1998; the shop closed late 1999.", [31, 33]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "scoop", "r": "worker"}, {"g": "point", "h": "pot"}, {"g": "point"}],
+      "pw": {"g": "blouse", "c": "#eae0c8", "l": "wrapskirt", "d": "#ccd2b3", "n": "L", "s": "s", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "shorts", "d": "#5f6672", "s": "s", "f": "bare"},
+      "th": ["scale", "sack"],
+      "sky": "day",
+      "snd": ["beans", "cups", "grinder"],
+      "nm": "Solomon Choice and Kolomola Spices, Honiara",
+      "say": {
+        "p": [
+          "Solomon Choice and Kolomola Spices, Honiara",
+          "Ranadi Industrial Estate factory; broad one-storey front, unpainted grey block walls, low corrugated-zinc roof, one loading door and small high windows; plain sheds flank it, on a gravel-earth apron.",
+          "C",
+          [34]
+        ],
+        "w": [
+          "Three factory workers receive coffee from Ysabel growers",
+          "One weighs beans, one fills bags, one heat-seals them. Light cotton work shirts, shorts or lava-lavas, sandals or bare feet; uncovered heads.",
+          "C",
+          [34, 35]
+        ],
+        "x": [1, "Varivao Holdings; trade begins in 1993. Fiji-bound roasting and export belong to the later phase.", [35]]
+      }
+    },
+    "6": {
+      "who": [{"g": "pick", "h": "branch", "r": "farmer"}, {"g": "pour", "h": "sack"}, {"g": "read", "h": "ledger"}],
+      "th": ["basket", "branch", "ledger", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "voices"]
+    },
+    "7": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "w": "tin", "c": "#aab0ae", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "sash", "z": "s"},
+      "who": [{"g": "pour", "h": "sack", "r": "worker"}, {"g": "point", "h": "pot", "r": "roaster"}],
+      "th": ["pulper", "roaster", "bottle", "sack", "grinder2"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["sack", "paper", "machine", "beans"],
+      "nm": "Varivao Holdings processing factory, Ranadi, Honiara",
+      "at": [-9.424, 160.009],
+      "say": {
+        "p": [
+          "Varivao Holdings processing factory, Ranadi, Honiara",
+          "A broad-fronted, long single-storey shed; corrugated-metal walls, pitched iron roof, wide loading doors, high narrow windows, faded cream walls and red-brown roof, gravel apron, low workshops to either side.",
+          "C",
+          [36, 37]
+        ],
+        "x": [1, "2012, not 2011; SBD 200,000 reported.", [7, 38]]
+      }
+    },
+    "9": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "plant"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["hoe", "beans", "birds", "leaves"]
+    }
+  },
+  "f": [
+    [1884, 1900, "flag-of-the-german-empire", "German Empire", 0],
+    [1893, 1906, "flag-of-the-united-kingdom", "Union Jack, British Solomon Islands Protectorate", 0],
+    [1978, 1993, "flag-of-solomon-islands", "National flag of Solomon Islands", 0],
+    [2000, 9999, "flag-of-the-solomon-islands", "National flag of the Solomon Islands", 0]
+  ]
+}

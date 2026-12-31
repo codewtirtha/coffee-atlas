@@ -1,0 +1,553 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "sarafan",
+        "c": "#bccbca",
+        "n": "L",
+        "u": "#f6f0e1",
+        "h": "kerchief",
+        "e": "#cbbfd0",
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "gown", "c": "#433f49", "n": "K", "h": "felt", "e": "#3b3a40", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#9a6b41",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "dome",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "l": "sack"},
+      "b": {"k": "row"},
+      "t": ["pot", "w", "#b8794a"],
+      "say": {
+        "w": [
+          "Rubakha",
+          "Long white linen shirt with straight neck slit and broad sleeves; plain dyed-wool sarafan over it; kerchief tied under chin over a braid, linen footwraps and bast lapti, simple metal earrings and cross.",
+          "B",
+          [66, 67]
+        ],
+        "m": [
+          "Rubakha",
+          "Short loose homespun linen shirt, low belt, coarse wool porty; plain dark zipun or knee-length kaftan; felt kolpak, hair beneath it, full beard, footwraps and bast lapti.",
+          "C",
+          [66, 65]
+        ],
+        "h": [
+          "Izba",
+          "A small one-storey log house, smoke-dark inside; steep two-slope timber or thatch roof, two tiny upper light openings and a higher smoke vent, small shuttered windows, bare brown wood.",
+          "B",
+          [64, 65]
+        ],
+        "s": [
+          "Lavka",
+          "A small vaulted shop in two stacked rows inside the walled Gostiny dvor; whitewashed stone frontage, timber door and shuttered hatch, above a many-coloured tiled gate-tower.",
+          "B",
+          [62, 63]
+        ],
+        "l": [
+          "Telega",
+          "Brown timber freight cart on four wooden wheels, horse-drawn, carrying sacks and barrels; winter loads went on a wooden sledge.",
+          "C",
+          [62, 68]
+        ],
+        "b": ["Doshchanik", "Long brown wooden river-freight boat.", "C", [62, 68]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "sarafan",
+        "c": "#4b6fa0",
+        "n": "L",
+        "u": "#ebe0c5",
+        "h": "kerchief",
+        "e": "#e3cf9f",
+        "r": "braid",
+        "x": [["apron", "#dccaa4"], ["sash", "#8a7560"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "gown", "c": "#ebe0c5", "n": "K", "h": "round", "e": "#6b5a45"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "tiny",
+        "x": ["orn"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "shutter",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Rubakha",
+          "Long linen shirt under a red or blue sarafan, apron and woven belt; hair braided and covered by a kerchief, small earrings, wool stockings and plain leather shoes.",
+          "B",
+          [72, 73]
+        ],
+        "m": [
+          "Kaftan",
+          "Plain knee-length wool coat, short kamzol, linen shirt and knee breeches; stockings, leather buckle shoes, simple cap, short hair and a shaved face.",
+          "B",
+          [74, 75]
+        ],
+        "h": [
+          "Izba",
+          "A small one-storey home, squared log walls, simple steep shingle roof, small windows and one door; brown timber, little ornament.",
+          "C",
+          [70, 71]
+        ],
+        "s": [
+          "Austerya",
+          "Two storeys, mud-plastered walls, a tiled pitched roof, plain door and small shuttered windows; pale clay walls and dark roof.",
+          "C",
+          [43]
+        ],
+        "l": ["Horse cart", "A brown wooden four-wheel wagon carrying sacks; in winter a wooden sledge.", "B", [76, 77]],
+        "b": [
+          "Neva barge",
+          "Long, low timber cargo boat, hauled upstream by horses and moving downstream with the current.",
+          "B",
+          [76, 77]
+        ]
+      }
+    },
+    "1960": {
+      "w": {"g": "dress", "c": "#b7c6b0", "n": "M", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#7d5636", "r": "crop", "x": [["jacket", "#7d5636"]]},
+      "h": {"n": 4, "p": "block", "w": "panel", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Plate",
+          "Simple everyday dress; platok tied beneath the chin covers her hair; wool or cotton stockings, sandals with cotton socks, little jewellery.",
+          "B",
+          [80]
+        ],
+        "m": [
+          "Costyum",
+          "Ordinary gray or dark-brown suit over a plain shirt and tie; short neat hair, clean-shaven, dark leather shoes, bareheaded.",
+          "B",
+          [80, 81]
+        ],
+        "h": [
+          "Khrushchyovka",
+          "Plain four- or five-storey block of grey concrete panels, flat roof, repeated small windows and occasional shallow balconies; compact family flats.",
+          "B",
+          [78, 79]
+        ],
+        "l": ["GAZ-51A", "Box-bodied bread-delivery lorry.", "B", [82, 83]],
+        "b": ["River barge", "Long, low cargo vessel on the Moskva waterway.", "B", [82, 83]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "jumper",
+        "c": "#8d8d8a",
+        "l": "trouser",
+        "d": "#50719a",
+        "h": "knit",
+        "e": "#efe4c9",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "jumper",
+        "c": "#8d8d8a",
+        "l": "trouser",
+        "d": "#6f6558",
+        "h": "knit",
+        "e": "#433f49",
+        "r": "crop",
+        "x": [["jacket", "#8d8d8a"]]
+      },
+      "h": {"n": 8, "p": "block", "w": "panel", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#6d93b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["sign", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da", "t": "#8a8d8c"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Shapka",
+          "Plain knitted cap over tied-back hair; straight dark down coat over a gray sweater, blue jeans and sturdy black leather botinki, with small plain earrings.",
+          "B",
+          [87, 88]
+        ],
+        "m": [
+          "Shapka",
+          "Dark knitted cap, practical short jacket over a gray sweater, straight dark-blue dzhinsy and black leather botinki; short hair, clean-shaven.",
+          "B",
+          [89, 90]
+        ],
+        "h": [
+          "Panelka",
+          "A compact family flat in a 16–17-storey concrete-panel block, regular windows and balconies, blue or brown tile cladding with white balcony bands, and a flat roof.",
+          "B",
+          [85, 86]
+        ],
+        "s": [
+          "Kofeynya",
+          "Ground-floor Moscow café frontage, blue-painted wall, glazed entry and broad shop window, a small café sign above and a black wall light.",
+          "B",
+          [84]
+        ],
+        "l": ["KAMAZ", "White-cab tractor pulling a gray covered semitrailer on black tires.", "B", [91, 92]],
+        "b": ["", "Volga-Don-class dry-cargo river ship, with a long steel hull.", "B", [91, 92]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "palace",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "point", "h": "pot", "w": 0, "r": "clerk"}],
+      "pm": {"g": "gown", "c": "#ebe0c5", "n": "L", "h": "round", "e": "#3b3a40", "r": "long", "f": "boot"},
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["letter", "ink"],
+      "sky": "day",
+      "snd": ["pen", "paper", "steps"],
+      "nm": "Apothecary Chancery, Moscow",
+      "wd": "вареное кафе, Персянем и Турком знаемое",
+      "at": [55.752, 37.617],
+      "say": {
+        "p": [
+          "Apothecary Chancery, Moscow",
+          "A long, three-storey Kremlin office, red-brick walls with pale trim, pitched roof, rows of small windows and a plain door; enclosed service yard below, a tower to its right and palace buildings to the left.",
+          "B",
+          [39]
+        ],
+        "w": [
+          "",
+          "Two men: Collins leans over the desk and dictates; a Russian clerk copies. The doctor wears a dark wool doublet, linen shirt, breeches, stockings, leather shoes, broad-brimmed hat, shoulder-length hair.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Collins’s coffee report",
+          "A long narrow scroll of joined paper strips, dense black-ink Cyrillic lines in one column. A goose quill, inkpot and plain wooden writing board lie beside it, the scroll extending beyond one forearm.",
+          "B",
+          [40, 42]
+        ],
+        "x": [0, "20 January 1665 (Old Style), Collins’s prescription for Tsar Alexei in Moscow.", [42]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "half",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "server"},
+        {
+          "g": "serve",
+          "h": "pot",
+          "w": 0,
+          "r": "guest",
+          "s": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#8a7560",
+            "h": "felt",
+            "e": "#6b5a45",
+            "x": [["vest", "#7c5a44"]]
+          }
+        },
+        {"g": "pour", "h": "pot", "w": 0, "r": "keeper"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "felt",
+        "e": "#6b5a45",
+        "x": [["vest", "#7c5a44"], ["apron", "#ccd2b3"]]
+      },
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["pot", "tray", "games", "pipe", "cake"],
+      "l_b": {"k": "galleon"},
+      "sky": "dusk",
+      "snd": ["voices", "fire", "cups"],
+      "nm": "Austeria “Four Frigates,” St Petersburg",
+      "at": [59.953, 30.326],
+      "say": {
+        "p": [
+          "Austeria “Four Frigates,” St Petersburg",
+          "On Trinity Square opposite the fortress, left of Petrovsky Bridge; a broad, two-storey half-timbered inn, whitewashed walls, tiled roof, front door and small-paned windows; packed-earth square with market stalls.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "Four men: a foreign skipper and shipwright sit with mugs and cards; the keeper minds the counter; a server carries the coffee pot.",
+          "B",
+          [44, 45]
+        ],
+        "t": [
+          "Four Frigates",
+          "A palm-sized copper or tin coffee pot, rounded body, fitted lid, narrow spout and loop handle; clay mugs, tin plates and a pewter tray; plank table with cards, tobacco pipe and bread. Coffee service is simple.",
+          "B",
+          [44, 46]
+        ],
+        "x": [
+          0,
+          "1720: Austeria received the name “Four Frigates”; Petersburg’s first formal coffeehouse is usually dated 1740.",
+          [44, 46]
+        ]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 6,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "wide",
+        "x": ["bal", "tab", "orn"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "filter", "r": "attendant"}, {"g": "pour", "h": "cup", "w": 1}, {"g": "point"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "M",
+        "h": "bonnet",
+        "e": "#f6f0e1",
+        "r": "bun",
+        "x": [["apron", "#433f49"]]
+      },
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#5f6672", "x": [["jacket", "#5f6672"]]},
+      "th": ["filter", "cups", "espresso"],
+      "sky": "day",
+      "nm": "Eliseevsky Grocer, Leningrad",
+      "sg": "Eliseevsky Grocer",
+      "at": [59.934, 30.338],
+      "say": {
+        "p": [
+          "Eliseevsky Grocer, Leningrad",
+          "Malaya Sadovaya side of the six-storey early-Modern block; a restrained granite-pier frontage, broad triple shop windows, entrance and upper balconies below an ornate roofline; classical street blocks flank it, with sidewalk and carriageway.",
+          "B",
+          [47, 48]
+        ],
+        "w": [
+          "",
+          "Hungarian licensed works the two machines; one shop attendant operates them as a crowd queues through the two rooms.",
+          "C",
+          [47, 49]
+        ],
+        "x": [1, "Leningrad (now Saint Petersburg), September 1963—not Moscow.", [47, 50]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["col", "tab"], "z": "l"},
+      "fr": 1,
+      "who": [
+        {
+          "g": "point",
+          "h": "coin",
+          "w": 1,
+          "r": "cashier",
+          "s": {
+            "g": "dress",
+            "c": "#7d5636",
+            "n": "M",
+            "s": "s",
+            "h": "bonnet",
+            "e": "#dbb79c",
+            "r": "bun",
+            "x": [["apron", "#f6f0e1"]]
+          }
+        },
+        {"g": "lift", "h": "cup", "w": 1, "r": "guest"},
+        {"g": "pour", "h": "pot"}
+      ],
+      "pw": {
+        "g": "dress",
+        "c": "#7d5636",
+        "n": "M",
+        "s": "s",
+        "h": "bonnet",
+        "e": "#dbb79c",
+        "r": "bun",
+        "x": [["apron", "#f6f0e1"]]
+      },
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#5f6672", "x": [["jacket", "#5f6672"]]},
+      "th": ["money", "tray", "pot"],
+      "sky": "day",
+      "nm": "Shokoladnitsa, Moscow",
+      "sg": "Shokoladnitsa",
+      "wd": "Шоколадница",
+      "at": [55.729, 37.612],
+      "say": {
+        "p": [
+          "Shokoladnitsa, Moscow",
+          "Bolshaya Yakimanka by Oktyabrskaya; a nine-storey concrete block with flat roof, broad glazed café frontage, street door, neighboring shopfronts, sidewalk and roadway.",
+          "B",
+          [51, 52]
+        ],
+        "w": [
+          "",
+          "Guests include young couples and families; they choose food on trays and pay at the counter, with no table waiter at first.",
+          "C",
+          [53, 51]
+        ],
+        "x": [
+          1,
+          "Official founding date: 1964; a 2026 account says public opening was November 1966 after the building was completed in 1965. The later nationwide chain and its modern branding were not there.",
+          [54, 51]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {"n": 5, "p": "block", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "who": [
+        {"g": "serve", "w": 1, "r": "cook"},
+        {"g": "walk", "h": "coin", "w": 1, "r": "cashier"},
+        {"g": "pour", "h": "cup", "w": 1}
+      ],
+      "pw": {"g": "dress", "c": "#7d5636", "n": "M", "s": "s", "x": [["apron", "#f6f0e1"]]},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "sarong", "d": "#f6f0e1", "n": "L", "s": "s"},
+      "sex": "w",
+      "no": ["roaster", "packets", "tins"],
+      "th": ["espresso", "money", "tray"],
+      "sky": "day",
+      "snd": ["steam", "cups", "voices"],
+      "nm": "Shokoladnitsa Café, Moscow",
+      "sg": "Shokoladnitsa Café",
+      "wd": "Шоколадница",
+      "at": [55.731, 37.612],
+      "say": {
+        "p": [
+          "Shokoladnitsa Café, Moscow",
+          "A broad, ground-floor glazed frontage beneath apartment floors, with panoramic windows, a glass entrance, pale masonry and a flat roofline; neighboring shopfronts and a paved sidewalk complete the street face.",
+          "C",
+          [55, 51]
+        ],
+        "w": [
+          "",
+          "Two women: one cooks pancakes, the other staffs the self-service counter and takes payment. Brown work dresses, white cotton aprons and caps, hair tucked up, dark low shoes; the cook holds a turner, the cashier a tray.",
+          "B",
+          [51, 53]
+        ],
+        "t": [
+          "Omnia espresso machine",
+          "Hungarian countertop unit, boxy metal boiler, group head, locking handle, steam wand and cup tray; metallic finish; it fills a small white porcelain cup, beside a standing worker.",
+          "C",
+          [56]
+        ],
+        "x": [1, "1964, not 1965; Moscow, USSR.", [57, 55]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "l"},
+      "who": [{"g": "point", "r": "operator"}, {"g": "walk"}, {"g": "pour", "r": "worker"}],
+      "th": ["tins"],
+      "sky": "day",
+      "snd": ["machine", "water", "fire", "beans"],
+      "nm": "Dnepropetrovsk Food Concentrates Plant, Dnipropetrovsk",
+      "wd": "Кофе натуральный растворимый",
+      "at": [48.468, 35.042],
+      "say": {
+        "p": [
+          "Dnepropetrovsk Food Concentrates Plant, Dnipropetrovsk",
+          "Broad, low-rise workshop blocks with flat roofs, pale rendered walls, rows of windows, loading doors and a gate; a paved service yard, production wings to either side.",
+          "C",
+          [58, 59]
+        ],
+        "x": [0, "1972, Dnipropetrovsk, Ukrainian SSR; now Dnipro, Ukraine.", [60, 59]]
+      }
+    }
+  },
+  "f": [
+    [1705, 1917, "flag-of-russia", "Russian merchant flag, white-blue-red", 4],
+    [1963, 1972, "flag-of-the-soviet-union", "Flag of the Soviet Union", 0],
+    [
+      1963,
+      1972,
+      "flag-of-the-russian-soviet-federative-socialist-republic-19541991",
+      "Flag of the Russian Soviet Federative Socialist Republic",
+      0
+    ],
+    [2000, 9999, "flag-of-russia", "State Flag of the Russian Federation", 1]
+  ]
+}

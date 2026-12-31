@@ -1,0 +1,704 @@
+{
+  "iso": "BJ",
+  "name": "Benin",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "yes",
+  "culture": "Robusta was introduced in the 1920s–1930s at French colonial research stations (Niaouli, Porto-Novo, Abomey). Coffee was once a notable export crop but production has collapsed since the 1990s. Today drinking culture centers on robusta: instant coffee with powdered milk, spiced street coffee like Café Touba, and modern espresso shops in Cotonou.",
+  "cultureSrc": "https://www.omwani.com/post/benin-coffee-a-crop-in-decline",
+  "growing": "About 55 tonnes of green coffee in 2024 (FAO/FAOSTAT estimate), grown mainly in the south; record was 3,000 t in 1984, output fell sharply after the 1990s.",
+  "growingSrc": "https://beanesis.com/origins/benin/",
+  "capital": "Porto-Novo",
+  "lang": "fr-FR",
+  "top": 570,
+  "beans": [
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Coffea canephora",
+      "where": "Southern Benin",
+      "note": "Primary crop; low elevations (~200 m) preclude Arabica; harvest Nov–Feb.",
+      "src": "https://www.omwani.com/post/benin-coffee-a-crop-in-decline",
+      "shape": "robusta"
+    },
+    {
+      "n": "Niaouli (Robusta cultivar)",
+      "sp": "Coffea canephora",
+      "where": "Southern Benin",
+      "note": "Local cultivar name shared with neighboring Togo.",
+      "src": "https://www.omwani.com/post/benin-coffee-a-crop-in-decline",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Southern Benin",
+      "note": "Grown in small amounts alongside Robusta.",
+      "src": "https://bunaa.de/en/benin-2/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Excelsa",
+      "sp": "Coffea",
+      "where": "Southern Benin",
+      "note": "Robust plant that tolerates dry soil conditions.",
+      "src": "https://bunaa.de/en/benin-2/",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Arabusta",
+      "sp": "Coffea arabica × Coffea canephora",
+      "note": "Used in Agrotechnic's Côte Noire ground coffee, described as grown and processed in Benin",
+      "src": "http://connectuemoa.com/shop/product/bj-agt-cm-cn-bp-500g-cafe-moulu-cote-noire-agrotechnic-boite-en-plastique-500g-43",
+      "shape": "robusta",
+      "par": [["hybrid of", "Coffea arabica"], ["hybrid of", "Coffea canephora (Robusta)"]]
+    },
+    {
+      "n": "Arabusta (Coffea x arabusta)",
+      "sp": "hybrid",
+      "where": "Benin (country-wide)",
+      "note": "Robusta × arabica hybrid cultivated in Benin alongside robusta; production too low for global statistics.",
+      "src": "https://coffeegeek.co/coffee/history-and-culture/producteurs-cafe-afrique",
+      "shape": "arabica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Atakora / Natitingou",
+      "note": "Listed as a main variety for the Atakora/Natitingou origin, with Catimor and Typica.",
+      "src": "https://im-co.com/benin",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Catimor",
+      "sp": "arabica × canephora hybrid",
+      "where": "Atakora / Natitingou",
+      "note": "Listed as a main variety for the Atakora/Natitingou origin, with Bourbon and Typica.",
+      "src": "https://im-co.com/benin",
+      "shape": "robusta",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Atakora / Natitingou",
+      "note": "Listed as a main variety for the Atakora/Natitingou origin, with Bourbon and Catimor.",
+      "src": "https://im-co.com/benin",
+      "shape": "typica"
+    },
+    {
+      "n": "Coffea canephora var. Kouillouensis",
+      "sp": "Coffea canephora",
+      "where": "Niaouli station (Plateau)",
+      "note": "Trialed at the Niaouli station in the 1920s; fairly resistant, two unequal fruitings; described as excellent, productive, well acclimatized, small-grained.",
+      "src": "https://openknowledge.fao.org/server/api/core/bitstreams/95b9246b-47d2-4fbe-87d5-a2f48a49a0f4/content",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea stenophylla (Rio Nuñez)",
+      "sp": "Coffea stenophylla",
+      "where": "Niaouli station (Plateau)",
+      "note": "Trialed at Niaouli; vigorous but drought-sensitive, single harvest.",
+      "src": "https://openknowledge.fao.org/server/api/core/bitstreams/95b9246b-47d2-4fbe-87d5-a2f48a49a0f4/content",
+      "shape": "wild"
+    },
+    {
+      "n": "Coffee clones bank (40 clones)",
+      "where": "Niaouli (CRA-Sud)",
+      "note": "40 coffee clones maintained in the living collection at the CRA-Sud/Niaouli research center.",
+      "src": "https://www.fao.org/4/i1500e/Benin.pdf",
+      "shape": "arabica"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "Conilon (Kouilou)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:abomey-zagnanado-zone-benin",
+      "n": "Abomey-Zagnanado zone",
+      "x": -0.481,
+      "y": -3.355,
+      "area": "Abomey, Zagnanado and Zou circles north of the Lama River; Zou department (Agbangnizoun, Bohicon, Djidja)",
+      "alt": "20-200 m plateau split by the Zou valley",
+      "lo": 20,
+      "hi": 200,
+      "harvest": "November to February (ICO)",
+      "months": [1, 2, 11, 12],
+      "near": "Abomey",
+      "lat": 7.18286,
+      "lon": 1.99119,
+      "src": "https://openknowledge.fao.org/server/api/core/bitstreams/95b9246b-47d2-4fbe-87d5-a2f48a49a0f4/content"
+    },
+    {
+      "id": "region:atakora-natitingou-benin",
+      "n": "Atakora / Natitingou",
+      "x": -1.428,
+      "y": 1.577,
+      "area": "Natitingou, Atakora department (northwest)",
+      "alt": "400-800 m",
+      "lo": 400,
+      "hi": 800,
+      "harvest": "November to February (ICO)",
+      "months": [1, 2, 11, 12],
+      "proc": "Almost entirely natural; washed rare due to limited infrastructure; mixed agroforestry with shade trees, avocado and fruit",
+      "vars": "Bourbon, Catimor, Typica",
+      "cup": "Sweet, simple, smooth; medium body, low acidity; cocoa, nuts, caramel, dried fruit, cane sugar",
+      "near": "Natitingou",
+      "lat": 10.30416,
+      "lon": 1.37962,
+      "src": "https://im-co.com/benin"
+    },
+    {
+      "id": "region:bassila-southern-donga-benin",
+      "n": "Bassila (southern Donga)",
+      "x": -0.987,
+      "y": -0.471,
+      "area": "South of Donga department, Bassila sub-prefecture; the only coffee zone outside the 97% southern-department core",
+      "near": "Bassila",
+      "lat": 9.00814,
+      "lon": 1.6654,
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "id": "region:couffo-and-atlantique-southern-smallholdings-benin",
+      "n": "Couffo and Atlantique (southern smallholdings)",
+      "x": -0.964,
+      "y": -3.749,
+      "area": "Couffo department (Aplahoué, Djakotomey, Dogbo, Klouékanmè, Lalo, Toviklin) and Atlantique department (Cotonou, Ouidah, Abomey-Calavi)",
+      "alt": "20-200 m southern plateau",
+      "lo": 20,
+      "hi": 200,
+      "harvest": "November to February (ICO)",
+      "months": [1, 2, 11, 12],
+      "proc": "Family farms, often intercropped with cocoa",
+      "vars": "Arabica and robusta, per this source; other sources give robusta only",
+      "cup": "Robusta described as earthy, bitter, rubbery/green with a long aftertaste",
+      "near": "Aplahoué",
+      "lat": 6.93333,
+      "lon": 1.68333,
+      "visit": "Small family farms around Ouidah and Abomey-Calavi; urban coffee culture in Cotonou and Porto-Novo cafés",
+      "src": "https://www.javawithoutborders.com/benin-coffee"
+    },
+    {
+      "id": "region:niaouli-research-area-benin",
+      "n": "Niaouli research area",
+      "x": -0.23,
+      "y": -4.173,
+      "area": "Niaouli forest near village of Attogon, Allada, Plateau department; Zogbadjè, Calavi",
+      "alt": "Southern plateau (plateau above Allada)",
+      "harvest": "November to February (ICO)",
+      "months": [1, 2, 11, 12],
+      "vars": "Local canephora population ('Niaouli'), coffee interplanted with palm; 40 coffee clones kept at CRA-Sud",
+      "near": "Allada",
+      "lat": 6.66547,
+      "lon": 2.15138,
+      "visit": "Guided visits of the forest and coffee/cocoa fields, groups of up to 12, ~70 km from Cotonou; lodging and meals available on site",
+      "src": "https://www.ecobenin.org/autres-informations43/"
+    },
+    {
+      "id": "region:plateau-mono-zou-coffee-belt-zone-vi-benin",
+      "n": "Plateau-Mono-Zou coffee belt (Zone VI)",
+      "x": -0.913,
+      "y": -4.214,
+      "area": "Plateau, Mono, Ouémé to Zou departments",
+      "alt": "Plateaus of 200-400 m (continental terminal); hills around Dassa-Zoumè",
+      "lo": 200,
+      "hi": 400,
+      "vars": "Coffee listed among Zone VI cash crops",
+      "near": "Mono (Lokossa)",
+      "lat": 6.63869,
+      "lon": 1.71674,
+      "src": "https://espressocoffeeguide.com/gourmet-coffee/arabian-and-african-coffees/benin-coffee/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bj-4a968d05",
+      "n": "Beninese lemongrass coffee (breakfast)",
+      "ing": "2 cups lemongrass water, 1/2 tsp instant coffee, 2 sugar cubes, 1 mounded Tbs honey, 2 Tbs powdered milk",
+      "how": "Boil lemongrass in water then remove; add coffee, sugar, honey and powdered milk to a small bowl in that order, stirring after each.",
+      "src": "http://twoyearsasayovo.blogspot.com/2012/07/beninese-breakfast.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Coffee dripper / filter",
+      "use": "Drip brewing for Café Touba and local filter coffee, often served from a large thermos by street vendors.",
+      "src": "https://www.love2drinkcoffee.com/coffee-around-the-world/benin",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Thermos",
+      "use": "Holds and serves hot spiced coffee from street vendors.",
+      "src": "https://www.love2drinkcoffee.com/coffee-around-the-world/benin",
+      "std": "Thermos flask",
+      "m": "thermos"
+    },
+    {
+      "n": "Mortar and pestle / grinder",
+      "use": "Grinds roasted coffee beans and spices (Guinea pepper, cloves) together for spiced brews.",
+      "src": "https://www.love2drinkcoffee.com/coffee-around-the-world/benin",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bj-le_petit_cafe-cotonou",
+      "n": "Le petit café",
+      "city": "Cotonou",
+      "kind": "Espresso café",
+      "t": "cafe",
+      "why": "Noted as Cotonou's go-to spot for Italian-style espresso drinks.",
+      "order": "Italian-style espresso",
+      "addr": "9C7W+4CC, Cotonou",
+      "x": 0.244,
+      "y": -4.643,
+      "lat": 6.36775,
+      "lon": 2.45385,
+      "prec": "venue",
+      "hours": "Daily 9am–10pm",
+      "said": "The best and only place in Cotonou for Italian-style espresso, with friendly staff and affordable prices.",
+      "saidSrc": "https://le-petit-cafe-1.bizmapdir.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.367745%2C2.453853",
+      "src": "https://le-petit-cafe-1.bizmapdir.com/"
+    },
+    {
+      "id": "venue:bj-blackup_cafe-cotonou",
+      "n": "BLACKUP CAFE",
+      "city": "Cotonou",
+      "kind": "Modern café",
+      "t": "cafe",
+      "why": "Modern café with a signature caramel latte and homemade granola",
+      "order": "Latte Caramel",
+      "addr": "Facing the entrance of the Cotonou civil prison",
+      "x": 0.189,
+      "y": -4.647,
+      "lat": 6.36536,
+      "lon": 2.41833,
+      "prec": "city",
+      "reach": "Face the entrance of the Prison Civile",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=BLACKUP%20CAFE%2C%20Facing%20the%20entrance%20of%20the%20Cotonou%20civil%20prison%2C%20Benin",
+      "src": "https://oukoikan.com/2025/11/18/8-pepites-gourmandes-pour-un-petit-dejeuner-inoubliable-a-cotonou/"
+    },
+    {
+      "id": "venue:bj-cafe_restaurant_nasuba_food-parakou",
+      "n": "Café Restaurant Nasuba Food",
+      "city": "Parakou",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "Northern Benin café-restaurant with coffee on its hot drinks menu and in breakfast combinations",
+      "order": "Breakfast combo with coffee",
+      "x": 0.518,
+      "y": 0.048,
+      "lat": 9.33716,
+      "lon": 2.63031,
+      "prec": "city",
+      "hours": "08:00–22:00 daily",
+      "said": "A visitor in February 2026 found it simple, beautiful and relaxing",
+      "saidSrc": "https://www.tripadvisor.co.nz/Restaurant_Review-g1841343-d33393561-Reviews-Cafe_Restaurant_Nasuba_Food-Parakou_Borgou_Department.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Restaurant%20Nasuba%20Food%2C%20Parakou%2C%20Benin",
+      "src": "https://www.tripadvisor.co.nz/Restaurant_Review-g1841343-d33393561-Reviews-Cafe_Restaurant_Nasuba_Food-Parakou_Borgou_Department.html"
+    },
+    {
+      "id": "venue:bj-cafe_etoile_benin-cotonou",
+      "n": "Café Étoile Bénin",
+      "city": "Cotonou",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Relaxed neighbourhood café by the Etoile Rouge roundabout, known for homemade tartines and pressed juices",
+      "order": "Tartines and fresh-pressed juice with coffee",
+      "addr": "Etoile Rouge, beside the Infinix shop",
+      "x": 0.189,
+      "y": -4.647,
+      "lat": 6.36536,
+      "lon": 2.41833,
+      "prec": "city",
+      "reach": "Beside the Infinix shop at Etoile Rouge roundabout",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20%C3%89toile%20B%C3%A9nin%2C%20Etoile%20Rouge%2C%20beside%20the%20Infinix%20shop%2C%20Benin",
+      "src": "https://oukoikan.com/2025/11/18/8-pepites-gourmandes-pour-un-petit-dejeuner-inoubliable-a-cotonou/"
+    },
+    {
+      "id": "venue:bj-felicita_cafe_coo-cotonou",
+      "n": "Felicita_cafe_coo",
+      "city": "Cotonou",
+      "kind": "Coffee shop and brunch spot",
+      "t": "cafe",
+      "why": "Bohemian brunch spot serving 100 percent arabica coffee",
+      "order": "Brunch Félicita and arabica coffee",
+      "addr": "Route des Pêches, Fidjrossè",
+      "x": 0.189,
+      "y": -4.647,
+      "lat": 6.36536,
+      "lon": 2.41833,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Felicita_cafe_coo%2C%20Route%20des%20P%C3%AAches%2C%20Fidjross%C3%A8%2C%20Benin",
+      "src": "https://oukoikan.com/2025/11/18/8-pepites-gourmandes-pour-un-petit-dejeuner-inoubliable-a-cotonou/"
+    },
+    {
+      "id": "venue:bj-l_epicurienne_cafe-cotonou",
+      "n": "L'Epicurienne Café",
+      "city": "Cotonou",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Top-rated Cotonou coffee shop, a cool air-conditioned escape popular for brunch and working.",
+      "order": "Coffee and frappés",
+      "addr": "Ladji, Cotonou",
+      "x": 0.2,
+      "y": -4.643,
+      "lat": 6.3677,
+      "lon": 2.42525,
+      "prec": "city",
+      "hours": "Mon 7am–6pm; Tue–Thu 7am–11pm; Fri–Sat 7am–11:30pm; Sun 9am–6pm",
+      "said": "A charming, air-conditioned spot with warm service and high-quality coffee and frappés.",
+      "saidSrc": "https://dotryvisit.com/cotonou/p/l-epicurienne-cafe-97hv",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=L%27Epicurienne%20Caf%C3%A9%2C%20Ladji%2C%20Cotonou%2C%20Benin",
+      "src": "https://dotryvisit.com/cotonou/p/l-epicurienne-cafe-97hv"
+    },
+    {
+      "id": "venue:bj-l_imprevu-cotonou",
+      "n": "L'Imprévu",
+      "city": "Cotonou",
+      "kind": "Guesthouse restaurant-café",
+      "t": "cafe",
+      "why": "Guesthouse restaurant open from morning, with a breakfast that includes coffee",
+      "addr": "Rue des Hindous",
+      "x": 0.189,
+      "y": -4.647,
+      "lat": 6.36536,
+      "lon": 2.41833,
+      "prec": "city",
+      "hours": "Mon–Fri 08:00–23:00; Sat 08:00–15:00 and 18:00–23:00; closed Sunday",
+      "said": "A hotel guest praised the breakfast, with coffee, tea or chocolate, fresh orange juice, omelette and pastries",
+      "saidSrc": "https://hotel.routard.com/hotel/bj/l-39-imprevu.en-gb.html?aid=304142",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=L%27Impr%C3%A9vu%2C%20Rue%20des%20Hindous%2C%20Benin",
+      "src": "https://www.tripadvisor.com.au/Restaurant_Review-g297314-d12675683-Reviews-L_Imprevu-Cotonou_Littoral_Department.html"
+    },
+    {
+      "id": "venue:bj-le_cafe_de_la_fondation_zinsou-cotonou",
+      "n": "Le Café de la Fondation Zinsou",
+      "city": "Cotonou",
+      "kind": "Art foundation cafe",
+      "t": "cafe",
+      "why": "Cafe of the Fondation Zinsou, listed first among the city's tea and coffee places",
+      "x": 0.2,
+      "y": -4.643,
+      "lat": 6.3677,
+      "lon": 2.42525,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Caf%C3%A9%20de%20la%20Fondation%20Zinsou%2C%20Cotonou%2C%20Benin",
+      "src": "https://www.tripinafrica.com/the-coffee/cotonou"
+    },
+    {
+      "id": "venue:bj-le_petit_four_cotonou-cotonou",
+      "n": "Le Petit Four Cotonou",
+      "city": "Cotonou",
+      "kind": "Tea room and pastry café",
+      "t": "cafe",
+      "why": "Haie Vive pastry shop and tea room known for almond croissants and coffee éclairs",
+      "order": "Almond croissant or coffee éclair",
+      "addr": "Piste Amalco, Haie Vive",
+      "x": 0.189,
+      "y": -4.647,
+      "lat": 6.36536,
+      "lon": 2.41833,
+      "prec": "city",
+      "web": "https://www.lart-lamaniere.com/notre_carte_des_boissons.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Petit%20Four%20Cotonou%2C%20Piste%20Amalco%2C%20Haie%20Vive%2C%20Benin",
+      "src": "https://oukoikan.com/2025/11/18/8-pepites-gourmandes-pour-un-petit-dejeuner-inoubliable-a-cotonou/"
+    },
+    {
+      "id": "venue:bj-roots_cafe-cotonou",
+      "n": "Roots Café",
+      "city": "Cotonou",
+      "kind": "Neighborhood café / coworking",
+      "t": "cafe",
+      "why": "Quiet, airy Sainte-Rita café that doubles as a coworking space with a rooftop.",
+      "order": "Signature espresso drinks",
+      "addr": "1526 N, Sainte-Rita",
+      "x": 0.2,
+      "y": -4.643,
+      "lat": 6.3677,
+      "lon": 2.42525,
+      "prec": "city",
+      "hours": "Tue–Fri 8am–12am; Sat 8am–1pm; Sun closed; Mon 8am–6pm",
+      "web": "http://contactnu.com/",
+      "said": "A true haven of peace in the heart of Cotonou for working, recharging and chilling.",
+      "saidSrc": "https://roots-cafe.bizmapdir.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Roots%20Caf%C3%A9%2C%201526%20N%2C%20Sainte-Rita%2C%20Benin",
+      "src": "https://roots-cafe.bizmapdir.com/"
+    },
+    {
+      "id": "venue:bj-cafe_boson-ouidah",
+      "n": "Café Boson",
+      "city": "Ouidah",
+      "kind": "Beachside coffee roaster",
+      "t": "roastery",
+      "why": "Unique beachfront roaster on Plage Benin with ocean views and locally roasted blends.",
+      "order": "Local coffee blends / iced coffee",
+      "addr": "plage Benin",
+      "x": -0.328,
+      "y": -4.712,
+      "lat": 6.32428,
+      "lon": 2.08959,
+      "prec": "venue",
+      "hours": "Open 24 hours, every day",
+      "reach": "From central Ouidah head south on Avenue de la Révolution to the coast, turn right and walk along the beach 10–15 min; café on the left.",
+      "said": "A cozy roaster on the sandy shore where you can sip fresh brews with Atlantic views at sunset.",
+      "saidSrc": "https://evendo.com/locations/benin/ouidah/attraction/cafe-boson",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.324281%2C2.089588",
+      "src": "https://evendo.com/locations/benin/ouidah/attraction/cafe-boson"
+    },
+    {
+      "id": "venue:bj-djabi_cafe-cotonou",
+      "n": "Djabi Café",
+      "city": "Cotonou",
+      "kind": "Specialty cafe",
+      "t": "cafe",
+      "why": "Serves Beninese robusta beside drinks such as a hibiscus (bissap) espresso tonic",
+      "order": "Robusta Bénin (1,500 FCFA) or Bissap Espresso Tonic (5,000 FCFA)",
+      "x": 0.2,
+      "y": -4.643,
+      "lat": 6.3677,
+      "lon": 2.42525,
+      "prec": "city",
+      "hours": "Daily 07:00-21:00",
+      "web": "https://djabicafe.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Djabi%20Caf%C3%A9%2C%20Cotonou%2C%20Benin",
+      "src": "https://djabicafe.com/"
+    },
+    {
+      "id": "venue:bj-guesthouse_bambou_beach-grand_popo",
+      "n": "Guesthouse Bambou Beach",
+      "city": "Grand-Popo",
+      "kind": "Beach guesthouse café",
+      "t": "cafe",
+      "why": "Beachfront guesthouse whose listing shows a coffee house on site",
+      "addr": "Route de Lomé",
+      "x": -0.747,
+      "y": -4.781,
+      "lat": 6.28036,
+      "lon": 1.82251,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Guesthouse%20Bambou%20Beach%2C%20Route%20de%20Lom%C3%A9%2C%20Benin",
+      "src": "https://bookitbutton.booking.com/hotel/bj/guesthouse-bambou-beach.en-gb.html"
+    },
+    {
+      "id": "venue:bj-pura_vida_cafe-cotonou",
+      "n": "Pura Vida Café",
+      "city": "Cotonou",
+      "kind": "Café with live music",
+      "t": "cafe",
+      "why": "Haie Vive café-restaurant serving African and Mexican food",
+      "addr": "Rue 954B, Haie Vive",
+      "x": 0.189,
+      "y": -4.647,
+      "lat": 6.36536,
+      "lon": 2.41833,
+      "prec": "city",
+      "caution": "Sources describe the food; coffee is not detailed.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Pura%20Vida%20Caf%C3%A9%2C%20Rue%20954B%2C%20Haie%20Vive%2C%20Benin",
+      "src": "https://www.tripinafrica.com/restaurants/cotonou/pura-vida-cafe"
+    },
+    {
+      "id": "venue:bj-tibi_concept_store_cafe-cotonou",
+      "n": "Tibi Concept Store & Café",
+      "city": "Cotonou",
+      "kind": "Concept store café",
+      "t": "cafe",
+      "why": "Design-led concept store pairing curated fashion and objects with a café in Cotonou's Ganhi district.",
+      "order": "Coffee, matcha and teas",
+      "addr": "Ganhi, Avenue Steinmetz, face à l'échangeur MTN",
+      "x": 0.2,
+      "y": -4.643,
+      "lat": 6.3677,
+      "lon": 2.42525,
+      "prec": "city",
+      "hours": "Café 8am–7pm, closed Mondays",
+      "web": "https://tibiconceptstore.com/",
+      "reach": "Ganhi, Avenue Steinmetz, opposite the MTN interchange.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tibi%20Concept%20Store%20%26%20Caf%C3%A9%2C%20Ganhi%2C%20Avenue%20Steinmetz%2C%20face%20%C3%A0%20l%27%C3%A9changeur%20MTN%2C%20Benin",
+      "src": "https://tibiconceptstore.com/"
+    }
+  ],
+  "towns": [
+    ["Cotonou", 0.189, -4.647, 679012],
+    ["Parakou", 0.518, 0.048, 255478],
+    ["Ouidah", -0.335, -4.65, 47616],
+    ["Grand-Popo", -0.747, -4.781, 9847]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 638.0],
+      ["2015", 900.0],
+      ["2016", 775.0],
+      ["2017", 734.0],
+      ["2018", 1432.0],
+      ["2019", 790.0],
+      ["2020", 1387.0],
+      ["2021", 2073.0],
+      ["2022", 1909.0],
+      ["2023", 1695.0]
+    ],
+    "per_capita_consumption": [["2019", 0.07], ["2020", 0.11], ["2021", 0.17], ["2022", 0.15]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Bon appétit",
+      "d": "In small eateries, say it as a greeting to people already eating, not only when serving food.",
+      "src": "https://threesisters.org/blog/2018/5/29/top-10-phrases-i-didnt-understand-in-on-my-first-trip-to-benin"
+    },
+    {
+      "n": "E vívi tawùn",
+      "d": "Say it after eating to please the cook; in small maquis it can even earn a free treat.",
+      "src": "https://parlons-fongbe.com/en/ordering-at-a-restaurant-in-fon-dishes-and-drinks/"
+    },
+    {
+      "n": "Speak Fon at a maquis",
+      "d": "Using Fon in local eateries creates a warmer bond with staff and may unlock better treatment.",
+      "src": "https://parlons-fongbe.com/en/ordering-at-a-restaurant-in-fon-dishes-and-drinks/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Festival International du Thé et du Café",
+      "d": "First edition at Place Amazone, with tastings, B2B meetings, roasting and transformation workshops.",
+      "when": "April 2025",
+      "m": 4,
+      "city": "Cotonou",
+      "x": 0.189,
+      "y": -4.647,
+      "src": "https://agridigitale.com/article/festival-du-the-cafe-et-cacao-a-cotonou"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Bolka Café moulu 250 g",
+      "p": "3,000 CFA",
+      "city": "Cotonou",
+      "src": "https://mark-ethic.com/produit/bolka-cafe-moulu-250-g/"
+    },
+    {"n": "Café lacté", "p": "1,000 CFA", "city": "Cotonou", "src": "https://cafe-cacao.com/"},
+    {"n": "Café noir", "p": "1,000 CFA", "city": "Cotonou", "src": "https://cafe-cacao.com/"},
+    {"n": "Terroir Robusta Bénin", "p": "1,500 FCFA", "city": "Cotonou", "src": "https://www.djabicafe.com/"}
+  ],
+  "roasters": [
+    {
+      "n": "Bolka",
+      "city": "Cotonou",
+      "d": "Buy Bolka ground coffee, 250 g, sold at Mark'Ethic in Fidjrossè.",
+      "src": "https://mark-ethic.com/produit/bolka-cafe-moulu-250-g/"
+    },
+    {
+      "n": "Café Nova",
+      "city": "Niaouli",
+      "d": "Robusta coffee cultivated in Benin and carefully roasted; sold via Heritage & Voyage.",
+      "src": "https://fr.linkedin.com/posts/sandra1_niaouli-b%C3%A9nin-activity-7427654160361172992-5eNx"
+    },
+    {
+      "n": "Djabi Café",
+      "city": "Cotonou",
+      "d": "Try Terroir Robusta Bénin, a local-tasting coffee drink.",
+      "web": "https://www.djabicafe.com/",
+      "src": "https://www.djabicafe.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Niaouli experimental station created",
+      "y": "1905",
+      "s": 1905,
+      "d": "Experimental station founded ~70 km northwest of Cotonou, north of Allada; by 1930 it held 38 ha including 8.5 ha of coffee grown under the local 'Niaouli' population of Coffea canephora.",
+      "src": "https://openknowledge.fao.org/server/api/core/bitstreams/95b9246b-47d2-4fbe-87d5-a2f48a49a0f4/content"
+    },
+    {
+      "n": "Three coffee types trialed at Niaouli",
+      "y": "1926",
+      "s": 1926,
+      "d": "Niaouli station tested three coffee types: Coffea stenophylla (Rio Nuñez), Coffea canephora var. Kouillouensis, and the early-maturing 'café Niaouli' (described as an Arabica × Kouilou hybrid).",
+      "src": "https://openknowledge.fao.org/server/api/core/bitstreams/95b9246b-47d2-4fbe-87d5-a2f48a49a0f4/content"
+    },
+    {
+      "n": "Robusta introduced to Benin",
+      "y": "1930",
+      "s": 1930,
+      "d": "OECD-dated introduction; robusta first cultivated at a research station; alternative reports put introduction around 1923.",
+      "src": "https://www.omwani.com/post/benin-coffee-a-crop-in-decline"
+    },
+    {
+      "n": "Export growth to 500 tonnes",
+      "y": "1940",
+      "s": 1940,
+      "d": "Dahomey coffee exports grew from about 100 tonnes in 1931 to 500 tonnes by 1940.",
+      "src": "https://openknowledge.fao.org/server/api/core/bitstreams/95b9246b-47d2-4fbe-87d5-a2f48a49a0f4/content"
+    },
+    {
+      "n": "Peak: priority cash crop era",
+      "y": "1960-1972",
+      "s": 1960,
+      "d": "Coffee was a priority industrial crop; Benin exported 10,000 tonnes from 5,000 ha of coffee plantations.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "n": "Priority crop era",
+      "y": "1960",
+      "s": 1960,
+      "d": "Coffee was a priority industrial crop, with about 10,000 t exported from 5,000 ha.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "n": "Post-1972 decline",
+      "y": "1993",
+      "s": 1993,
+      "d": "Plantations fell from 5,000 ha to about 600 ha, output around 150 t/year.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "n": "Price recovery",
+      "y": "1994",
+      "s": 1994,
+      "d": "CFA devaluation lifted producer price from 115 to 300 F/kg, reviving interest.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "n": "Revival after CFA devaluation",
+      "y": "1994",
+      "s": 1994,
+      "d": "After price crashes cut plantations from 5,000 to 600 ha, the CFA devaluation lifted farm price from 115 to 300 F/kg and about 2,000 producers restarted; 78.5 ha of new plantings were made 1997-99.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "n": "Replanting",
+      "y": "1997",
+      "s": 1997,
+      "d": "New coffee plantations of 78.50 ha were established.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    },
+    {
+      "n": "ICO membership step",
+      "y": "2001",
+      "s": 2001,
+      "d": "Benin was admitted as the 63rd member and moved to ratify the 2001 coffee accord.",
+      "src": "https://sgg.gouv.bj/doc/decret-2001-351/download"
+    }
+  ],
+  "ritual": {"k": "pour", "recipe": "recipe:bj-4a968d05"}
+}

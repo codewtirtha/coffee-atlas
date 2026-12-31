@@ -1,0 +1,500 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "deel", "c": "#dbb79c", "l": "trouser", "d": "#cbbfd0"},
+      "m": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "baggy",
+        "d": "#6f6558",
+        "h": "turban",
+        "e": "#b7c6b0",
+        "b": 2,
+        "x": [["vest", "#8a7560"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "flat",
+        "o": "shutter",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "b": {"k": "sloop"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Gömlek, loose şalvar and a long entari under an ankle-length ferace; plain cotton or wool, subdued red or black outer coat. White yaşmak covers hair and face; flat leather shoes, little or no jewellery.",
+          "B",
+          [49, 62]
+        ],
+        "m": [
+          "",
+          "Gömlek, loose şalvar, collarless cepken or yelek, and a kuşak; plain cotton and wool in muted colours. A wrapped cloth head covering over a külah, hair covered, short beard, and simple yellow leather pabuç.",
+          "B",
+          [37, 63]
+        ],
+        "h": [
+          "",
+          "Ev: a modest one-to-three-room timber house around a small courtyard, with a veranda-like sofa, plastered infill walls, shuttered openings and a pitched tile roof; pale walls with dark wood.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Kahvehane",
+          "A large Tahtakale dükkân, one open shop bay under a broad street awning, wooden shutters and display shelves at the front, pale plaster and dark timber; a small hanging lamp by the entrance.",
+          "B",
+          [58, 59]
+        ],
+        "l": ["Deve", "A tawny one-humped camel with a wooden pack saddle and balanced bales.", "B", [64, 65]],
+        "b": ["Tüccar yelkenlisi", "A wooden, sail-driven cargo ship.", "B", [64, 65]]
+      }
+    },
+    "1850": {
+      "w": {"g": "deel", "c": "#dccaa4", "l": "trouser", "d": "#cbbfd0", "h": "veil", "e": "#eae0c8", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "fez",
+        "e": "#a5382b",
+        "f": "sandal",
+        "x": [["frock", "#2f2b30"], ["vest", "#433f49"], ["sash", "#433f49"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "w2": "half",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "d": "#b0493a",
+        "x": ["bay"],
+        "z": "l"
+      },
+      "s": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["awn"], "z": "l", "sh": 1},
+      "l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "b": {"k": "paddle"},
+      "say": {
+        "w": [
+          "",
+          "Şalvar trousers, gömlek and long entari beneath a loose, ankle-length ferace; a light yashmak veils hair and face. Red or orange outer cloth, leather slippers; little visible jewellery.",
+          "B",
+          [37, 71]
+        ],
+        "m": [
+          "",
+          "Shirt and mintan over loose şalvar, with a dark vest and waist sash; a long black stambouline coat and yellow leather slippers.",
+          "B",
+          [49, 72]
+        ],
+        "h": [
+          "Türk evi",
+          "Usually two or three storeys, rubble-stone ground floor and plastered timber-frame upper walls, often projecting upper windows; rectangular openings and a red-tile roof under broad eaves.",
+          "B",
+          [69, 70]
+        ],
+        "s": [
+          "Kahvehane",
+          "A large stone coffeehouse with its street-facing wall opened low for stools and benches; a broad entrance opens onto the pavement, with shade from an awning or tree.",
+          "B",
+          [67, 68]
+        ],
+        "l": ["Pack mule", "A short-distance burden animal with balanced panniers.", "B", [64, 73]],
+        "b": ["Paddle-wheel ferry", "A small Bosphorus steamer carrying people and goods between shores.", "B", [64, 73]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "office",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "f": 1,
+        "w": "mud",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["bay", "yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "point", "h": "box", "w": 0}],
+      "pw": {
+        "g": "boubou",
+        "c": "#dbb79c",
+        "n": "L",
+        "l": "trouser",
+        "d": "#cbbfd0",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "x": [["sash", "#e0b848"]]
+      },
+      "pm": {
+        "g": "gown",
+        "c": "#8a6a4a",
+        "n": "L",
+        "l": "baggy",
+        "d": "#e3cf9f",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "x": [["sash", "#e0b848"]]
+      },
+      "th": ["ink", "packets", "lamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "steps"],
+      "nm": "Istanbul Kadı Court, Istanbul",
+      "at": [41.042, 29.007],
+      "say": {
+        "p": [
+          "Istanbul Kadı Court, Istanbul",
+          "A modest two-storey timber-fronted court room, whitewashed lower walls, overhanging upper floor, red-tiled roof, shuttered windows and plain door; a packed-earth lane meets a small walled court, trees at either side.",
+          "C",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "One court clerk sits cross-legged, bent over the deed, reed pen in hand; white wrapped turban, hair covered, cotton shirt, loose şalvar, wool robe and plain kaftan, sash, yellow leather shoes.",
+          "C",
+          [36, 37]
+        ],
+        "t": [
+          "Barbaros Hayreddin Pasha’s waqf deed",
+          "Cut reed pen, dark ink in a small brass inkwell, low wooden writing board and oil lamp, hand-sized beside the clerk.",
+          "C",
+          [34, 38]
+        ],
+        "x": [0, "1539; Barbaros Hayreddin Pasha’s Beşiktaş home.", [34, 35]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "walk", "h": "cup", "w": 0, "r": "server"}, {"g": "read", "h": "ledger", "w": 0}],
+      "pw": {
+        "g": "boubou",
+        "c": "#dbb79c",
+        "n": "L",
+        "l": "trouser",
+        "d": "#cbbfd0",
+        "h": "kerchief",
+        "e": "#e0b848",
+        "x": [["sash", "#6f6558"]]
+      },
+      "pm": {
+        "g": "gown",
+        "c": "#8a6a4a",
+        "n": "L",
+        "l": "baggy",
+        "d": "#e3cf9f",
+        "h": "turban",
+        "e": "#e0b848",
+        "x": [["sash", "#7c5a44"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pan", "mortar", "tray", "pot", "book", "games"],
+      "sky": "dusk",
+      "wx": ["wet"],
+      "snd": ["fire", "voices", "cups", "beans"],
+      "nm": "Tahtakale’s paired coffee shops, Istanbul",
+      "at": [41.017, 28.97],
+      "say": {
+        "p": [
+          "Tahtakale’s paired coffee shops, Istanbul",
+          "Two broad single-storey timber-and-masonry fronts, whitewashed walls, dark shutters, tiled roofs and open doors; close shops line the hard-packed lane. Inside: wall benches, low tables, a corner hearth, cup shelf and oil lamp.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "One keeper tends the hearth and one server carries cups among groups of 20–30 men; guests read, discuss poems, play chess or backgammon.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "Early coffee service",
+          "A shallow iron roasting pan, wooden mortar and pestle, small round-bellied copper brewing pot with long handle, plain unhandled bowls on a wooden tray; books, chessboard and backgammon pieces on low tables.",
+          "B",
+          [41, 39]
+        ],
+        "x": [0, "1554–55; Hakem of Aleppo and Şems of Damascus; two facing Tahtakale shops.", [39, 42]]
+      }
+    },
+    "2": {
+      "out": "camp",
+      "b": {"n": 1, "p": "tent", "w": "plaster", "c": "#f0e2c2", "r": "tent", "o": "tiny", "z": "m"},
+      "who": [{"g": "lift"}, {"g": "crank"}],
+      "th": ["letter", "tent", "sack"],
+      "sky": "day",
+      "snd": ["steps", "paper", "ship", "wind"],
+      "nm": "Kara Mustafa’s camp at Schmelz, Vienna",
+      "o": "AT",
+      "at": [48.208, 16.372],
+      "say": {
+        "p": [
+          "Kara Mustafa’s camp at Schmelz, Vienna",
+          "Open ground; low tents with dark entrances, ropes and scattered baggage, the damaged city walls beyond.",
+          "B",
+          [43, 44]
+        ],
+        "x": [
+          1,
+          "1683 was Vienna, Austria—not Istanbul or Türkiye; the 1685 privilege went to Johannes Deodat. The coffee-sack origin story is a later legend.",
+          [45, 46]
+        ]
+      }
+    },
+    "3": {
+      "in": "works",
+      "b": {"n": 2, "p": "row", "w": "brick", "c": "#ad6246", "r": "dome", "o": "sash", "x": ["yard"], "z": "s", "sh": 1},
+      "who": [
+        {"g": "pour", "h": "scoop", "w": 0, "r": "shopkeeper"},
+        {"g": "point", "w": 0},
+        {"g": "walk", "h": "sack", "w": 0, "r": "customer"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#b0392f",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "fez",
+        "e": "#a5382b",
+        "x": [["vest", "#433f49"], ["bag", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["mortar", "cups", "packets", "sack"],
+      "sky": "day",
+      "snd": ["fire", "mortar", "paper", "market"],
+      "nm": "Mehmet Efendi’s inherited shop, Istanbul",
+      "at": [41.017, 28.97],
+      "say": {
+        "p": [
+          "Mehmet Efendi’s inherited shop, Istanbul",
+          "A narrow street-front shop in a two-storey stone-and-brick Tahtakale han; shop opening below, upper windows, vaulted courtyard behind, adjoining shopfronts and rough stone lane.",
+          "C",
+          [47, 48]
+        ],
+        "w": [
+          "",
+          "One male shopkeeper roasts, pounds and packs coffee while male customers wait. A red fez, cotton shirt, dark wool waistcoat and trousers, leather shoes; hair covered, seller holding a pestle and paper bag.",
+          "B",
+          [47, 49]
+        ],
+        "t": [
+          "Dibek mortar",
+          "Fixed wooden bowl, struck by a hand-held metal mallet. Small folded, plain pale-paper bags by hand; each is hand-sized beside the seller.",
+          "B",
+          [50, 51]
+        ],
+        "x": [1, "1871, Mehmet Efendi’s shop on Tahmis Sokak, Eminönü, Istanbul—not a purpose-built factory.", [47, 52]]
+      }
+    },
+    "4": {
+      "in": "hall",
+      "b": {"n": 8, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "m"},
+      "who": [
+        {"g": "serve", "h": "pot", "r": "chair"},
+        {"g": "point", "r": "delegate"},
+        {"g": "pour", "h": "cezve", "r": "server"}
+      ],
+      "pw": {"g": "blouse", "c": "#eae0c8", "l": "skirt", "d": "#433f49", "n": "K", "s": "s"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#5f6672"},
+      "no": ["trophy"],
+      "th": ["chairs", "scroll", "microphone", "tray", "cezve"],
+      "sky": "grey",
+      "snd": ["voices", "paper", "chairs", "cups"],
+      "nm": "JW Marriott Absheron, Baku",
+      "o": "AZ",
+      "at": [40.374, 49.857],
+      "say": {
+        "p": [
+          "JW Marriott Absheron, Baku",
+          "A 23-storey mixed-use tower; its façade is about half coated, triple-glazed glass, with cast-stone panels and horizontal and vertical bands. It overlooks Azadlıq Square beside Government House; the open square pavement at its foot.",
+          "B",
+          [53, 54]
+        ],
+        "w": [
+          "",
+          "About 800 people from 103 countries registered; 24 member-state representatives form the committee. The chair declares the inscription adopted without objection; Turkey’s delegation thanks the hosts.",
+          "C",
+          [55]
+        ],
+        "t": [
+          "",
+          "The heritage coffee in small, palm-size fincan cups (about 50 ml) on saucers with a silver cup set and tray, water glass beside; pour foamy brew from a copper cezve, broad-based, narrowing upward, long-handled and side-spouted.",
+          "B",
+          [0, 41]
+        ],
+        "x": [1, "2013; Baku, Azerbaijan—not Istanbul.", [54, 0]]
+      }
+    }
+  },
+  "f": [
+    [1540, 1683, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+    [1844, 1922, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire national flag", 0],
+    [2000, 9999, "flag-of-turkey", "Türk bayrağı (Ay Yıldız)", 0]
+  ],
+  "far": {
+    "AT": {
+      "n": "Austria",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "de",
+      "la": 47.519,
+      "g": "no",
+      "f": [
+        [1645, 1685, "flag-of-austria-12301934-19452000", "Flag of the Archduchy of Austria (red-white-red)", 0],
+        [
+          1685,
+          1685,
+          "austrian-ensign-1685-1740",
+          "Austrian ensign (black double-headed eagle and Austrian shield on gold",
+          3
+        ],
+        [1720, 1806, "flag-of-the-habsburg-monarchy", "Habsburg Monarchy civil flag, black and yellow", 1],
+        [1749, 1786, "merchant-flag-of-the-archduchy-of-austria", "Archduchy of Austria merchant flag", 4],
+        [1804, 1808, "flag-of-the-habsburg-monarchy", "Austrian Empire flag, black and yellow", 0],
+        [2000, 9999, "flag-of-austria", "Flag of the Republic of Austria", 0],
+        [2000, 9999, "flag-of-austria-state", "Federal service flag of Austria", 0]
+      ],
+      "ages": {
+        "0": {
+          "h": {
+            "n": 4,
+            "p": "row",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "front",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "row",
+            "w": "plaster",
+            "c": "#ecd9b4",
+            "r": "front",
+            "m": "tile",
+            "t": "#b4573a",
+            "i": 1,
+            "o": "sash",
+            "z": "s",
+            "sh": 1
+          },
+          "say": {
+            "h": [
+              "Bürgerhaus",
+              "A narrow, attached stone-and-plaster town house, commonly three or four storeys, small rectangular windows, steep tiled gable roof; pale limewashed walls with restrained stone trim.",
+              "B",
+              ["https://utheses.univie.ac.at/detail/48569", "http://www.geschichtewiki.wien.gv.at/B%C3%BCrgerhaus"]
+            ],
+            "s": [
+              "Hachenbergisches Haus",
+              "Deodat served coffee from his street-front home on the Haarmarkt; a narrow, tall, plastered Bürgerhaus with a steep gabled roof, small-paned windows and a plain ground-floor doorway, no projecting café awning.",
+              "C",
+              ["http://www.geschichtewiki.wien.gv.at/Kaffee", "https://utheses.univie.ac.at/detail/48569"]
+            ]
+          }
+        }
+      }
+    },
+    "AZ": {
+      "n": "Azerbaijan",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "az",
+      "la": 40.402,
+      "g": "no",
+      "f": [
+        [1501, 1524, "safavid-flag", "Safavid state flag", 1],
+        [1524, 1576, "flag-of-shah-tahmasp-i", "Flag of Shah Tahmasp I", 0],
+        [1576, 1600, "safavid-flag", "Safavid state flag", 1],
+        [1578, 1600, "flag-of-the-ottoman-empire", "Ottoman Empire flag", 0],
+        [2000, 2026, "flag-of-azerbaijan", "State Flag of the Republic of Azerbaijan", 1]
+      ],
+      "ages": {
+        "2000": {
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "flat",
+            "o": "wide",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "say": {
+            "s": [
+              "Qəhvəxana",
+              "Stone-columned glass shopfront, green sign beside the entrance, tall avenue-facing windows; a contemporary neighbourhood café frontage.",
+              "B",
+              ["https://www.makan.rest/en/venues/sera-coffee-mx4e1v00"]
+            ],
+            "l": [
+              "Yük maşını",
+              "White-cab box lorry with a rectangular cargo body and black road wheels.",
+              "B",
+              [
+                "https://stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf",
+                "https://ereforms.gov.az/en/media/xeberler/azerbaycanin-neqliyyat-sektoru-2021-2025-ci-iller-uzre-kompleks-tehlilin-neticeleri-aciqlanib-2906"
+              ]
+            ],
+            "b": [
+              "Caspian cargo ship",
+              "Long steel hull and low cargo deck.",
+              "B",
+              [
+                "https://stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf",
+                "https://ereforms.gov.az/en/media/xeberler/azerbaycanin-neqliyyat-sektoru-2021-2025-ci-iller-uzre-kompleks-tehlilin-neticeleri-aciqlanib-2906"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#bccbca",
+        "x": [["vest", "#8a7560"], ["apron", "#b7c6b0"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#d9c8a2",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "long",
+        "b": 2,
+        "f": "boot",
+        "x": [["frock", "#5f6672"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "horsecart", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Kvinna",
+          "Coarse homespun linen särk, woollen bodice and vadmal skirt with a work apron; square woven headscarf over tucked hair, leather shoes, little jewellery.",
+          "B",
+          [57]
+        ],
+        "m": [
+          "",
+          "Coarse grey homespun shirt, woollen knee-length coat, simple breeches, wool stockings, leather boots and a round felt hat; natural hair, short beard.",
+          "B",
+          [57, 58]
+        ],
+        "h": [
+          "Parstuga",
+          "Compact, one-storey log dwelling, red-painted walls, steep shingle roof, small square-paned windows flanking a plain door; a low, broad farmhouse.",
+          "B",
+          [55, 56]
+        ],
+        "l": ["Bondekärra", "Small wooden two-wheeled horse cart, timber-brown, carrying sacks or barrels.", "B", [59, 60]],
+        "b": ["Sailing cargo ship", "Broad wooden hull, tar-dark sides, square canvas sails.", "B", [59, 60]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#b0392f",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#4b6fa0",
+        "x": [["jacket", "#b0392f"], ["apron", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "felt",
+        "e": "#b0392f",
+        "r": "long",
+        "f": "boot",
+        "x": [["frock", "#d9c8a2"], ["vest", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a8482f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsecart", "c": "#7a4a2e", "l": "sack"},
+      "b": {"k": "sloop"},
+      "say": {
+        "w": [
+          "Kvinna",
+          "Linen särk, wool skirt, red knitted jacket and broad white linen apron; blue cotton headcloth over tucked hair, wool stockings, leather shoes, little jewellery.",
+          "B",
+          [64]
+        ],
+        "m": [
+          "",
+          "Grey homespun wadmal coat, grey or blue waistcoat, linen shirt and knee breeches; wool stockings, leather boots, red felt hat, hair tied back and clean-shaven.",
+          "B",
+          [64, 57]
+        ],
+        "h": [
+          "Trähus",
+          "Modest two-storey timber dwelling, red-painted plank walls, pitched tiled roof, small-paned windows and a plain timber door.",
+          "B",
+          [61, 63]
+        ],
+        "s": [
+          "Kaffehus",
+          "Two-storey timber street house, painted red-ochre frontage, pitched tiled roof, small-paned windows and glazed ground-floor door; plain shuttered serving opening, no projecting awning.",
+          "B",
+          [61, 62]
+        ],
+        "l": [
+          "Tvåhjulig kärra",
+          "Plain unpainted wooden cart with wooden wheels, horse-drawn and carrying sacks.",
+          "B",
+          [65, 66]
+        ],
+        "b": ["Vedjakt", "Wooden gaff-rigged sailing boat, tall mast, large mainsail and bowsprit.", "B", [65, 66]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#8a5a38",
+        "r": "bun",
+        "x": [["jacket", "#8a7560"], ["shawl", "#e3cf9f"]]
+      },
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#7c5a44", "b": 1},
+      "h": {"n": 5, "p": "block", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "court",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "horsecart", "c": "#7a4a2e"},
+      "b": {"k": "steamer"},
+      "t": ["kettle", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Kjol and jacka",
+          "A long dark wool skirt, plain working jacket and blouse, with a shawl; hair pinned beneath a headscarf, simple leather shoes and little jewellery.",
+          "B",
+          [69, 70]
+        ],
+        "m": [
+          "Arbetare",
+          "Dark wool jacka and väst over a white cotton skjorta, straight long byxor, plain mössa, short hair, moustache and sturdy leather shoes.",
+          "B",
+          [70, 71]
+        ],
+        "h": [
+          "Hyreshus",
+          "A five-storey rental block, brick or plaster, with evenly spaced windows and pale gray or yellow façades; many apartments were small.",
+          "B",
+          [67, 68]
+        ],
+        "s": [
+          "Blanchs café",
+          "Ground-floor café in the corner Ateljébyggnaden; large upper-floor windows, with a glass-walled pavilion projecting toward Kungsträdgården.",
+          "A",
+          [51, 52]
+        ],
+        "l": ["Hästkärra", "A working horse pulls a plain wooden two-wheeled cart with iron-rimmed wheels.", "C", [72, 73]],
+        "b": ["Ångbåt", "A steam-driven harbor boat.", "C", [72, 73]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "h": "knit", "e": "#efe4c9", "f": "boot"},
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#48464a", "f": "boot", "x": [["frock", "#433f49"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "d": "#f3ead6",
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "a": "#a5382b",
+        "x": ["awn", "sign", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "t": ["dripmachine", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Mössa in cold weather; simply worn, sleek hair; a fine-knit jumper under a long wool coat, straight dark jeans, scarf, leather trainers or ankle boots, and small jewellery.",
+          "B",
+          [78]
+        ],
+        "m": [
+          "",
+          "Mössa, scarf and gloves in cold weather; plain shirt or fine-knit jumper under a dark wool coat, straight dark jeans, and minimal leather trainers or boots.",
+          "B",
+          [78]
+        ],
+        "h": [
+          "Småhus/villa",
+          "Commonly owner-occupied; a one- or two-storey timber-frame home, often red-painted with white trim.",
+          "B",
+          [76, 77]
+        ],
+        "s": [
+          "Kaffebar",
+          "Solkant, a street-level stone frontage with an arched window, neon sign and striped awning; a small café front on Pipersgatan.",
+          "B",
+          [75]
+        ],
+        "l": ["Lastbil", "A Swedish-registered heavy goods lorry carries road freight.", "A", [79, 80]],
+        "b": ["", "Ro-ro freight ferries link Swedish ports with nearby countries.", "A", [79, 80]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "office",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "tool", "w": 0}, {"g": "write", "h": "pen", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "long",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["crate", "presswork", "ink", "chairs", "certificate"],
+      "sky": "grey",
+      "snd": ["press", "type", "paper", "chairs"],
+      "nm": "Henrich Keyser’s Printshop, Stockholm",
+      "wd": "kaffe är en kockad drick af bönor",
+      "o": "BG",
+      "at": [44.117, 27.267],
+      "say": {
+        "p": [
+          "Henrich Keyser’s Printshop, Stockholm",
+          "A narrow two-storey timber-and-plaster frontage, steep red-tile roof, street door and small leaded windows; neighboring gabled houses press close on both sides, with cobbles underfoot.",
+          "C",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Two men: a compositor sets type at the case; a pressman inks and works the screw press. Linen shirts, dark wool waistcoats and coats, knee breeches, knitted stockings, leather shoes and brimmed hats; shoulder-length hair.",
+          "C",
+          [33]
+        ],
+        "t": [
+          "Rålamb’s Short Account",
+          "93-page Swedish quarto, folded rag-paper leaves in black type, sewn paper wrapper; metal type, wooden handpress with screw and platen, leather ink balls and a narrow composing bench.",
+          "C",
+          [32, 31]
+        ],
+        "x": [1, "1657: coffee served at Silistra, not Constantinople.", [34, 35]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "felt",
+        "e": "#433f49",
+        "r": "long",
+        "x": [["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["sack", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["water", "ship", "gulls", "voices"],
+      "nm": "Stora Hamnkanalen at Stora Bommen, Gothenburg",
+      "at": [57.707, 11.96],
+      "say": {
+        "p": [
+          "Stora Hamnkanalen at Stora Bommen, Gothenburg",
+          "Shallow water runs between stone quays and low timber packhouses with pitched roofs and waterside doors; the boom stands at the river end, barges lie alongside, and the muddy approach opens toward anchored ships.",
+          "B",
+          [33, 36]
+        ],
+        "w": [
+          "",
+          "Three men: a porter brings the small package from a barge, a clerk weighs and enters it, and a merchant watches.",
+          "B",
+          [33]
+        ],
+        "x": [0, "Summer 1685, Amsterdam to Gothenburg.", [35, 36]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "pot", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "tricorn",
+        "e": "#433f49",
+        "r": "long",
+        "x": [["frock", "#5f6672"], ["vest", "#6f6558"], ["apron", "#efe4c9"]]
+      },
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["kettle", "tray", "games", "pipe", "letter"],
+      "sky": "grey",
+      "snd": ["voices", "steam", "cups"],
+      "nm": "Riddarhustorget coffee-house district, Stockholm",
+      "at": [59.326, 18.066],
+      "say": {
+        "p": [
+          "Riddarhustorget coffee-house district, Stockholm",
+          "A narrow three-storey Gamla Stan shop-house, brick and granite, pale plaster, steep tiled roof; street door below, small-paned windows above, adjoining façades and cobbled ground.",
+          "C",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Several male guests talk, read, smoke or play cards; a keeper minds the room and a server carries coffee.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "Copper coffee kettle",
+          "Low oval body, sturdy loop handle and short spout; pour into a small serving pot of silver, brass or pewter. Chinese porcelain cups are palm-sized, bowl-shaped and handleless.",
+          "B",
+          [2, 40]
+        ],
+        "x": [1, "Stockholm had coffee houses by 1705; “first around 1710” is not secure.", [39, 37]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "r": "officer"}, {"g": "walk"}, {"g": "lift", "h": "kettle", "r": "keeper"}],
+      "no": ["espresso"],
+      "th": ["sign", "crate", "kettle", "sack", "cups"],
+      "sky": "grey",
+      "snd": ["paper", "steps", "voices", "steam"],
+      "nm": "Riddarhustorget, Stockholm",
+      "at": [59.326, 18.066],
+      "say": {
+        "p": [
+          "Riddarhustorget, Stockholm",
+          "The public notice beside a narrow three-storey brick-and-granite coffee-house, shop door below small-paned windows, steep roof, adjoining façades and cobbles; tables in the room behind.",
+          "C",
+          [41, 37]
+        ],
+        "t": [
+          "1756 Swedish coffee prohibition",
+          "An official printed notice on contemporary Swedish orders, with black Fraktur and a crown mark; the officer holds it chest-high.",
+          "B",
+          [42, 41]
+        ],
+        "x": [0, "1756 Riksdag ban; royal ordinance followed in 1766.", [41, 43]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "i": 1,
+        "o": "tiny",
+        "x": ["ver", "orn"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "scroll"}, {"g": "point", "h": "pot"}, {"g": "pour", "h": "pot"}],
+      "pw": {"g": "dress", "c": "#dccaa4", "n": "L", "r": "bun", "x": [["shawl", "#dbb79c"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "breeches",
+        "d": "#433f49",
+        "h": "round",
+        "e": "#2f2b30",
+        "x": [["frock", "#2f2b30"], ["vest", "#6f6558"]]
+      },
+      "th": ["sign", "microphone", "stamp", "pot", "cups"],
+      "sky": "grey",
+      "snd": ["bell", "paper", "fire", "cups"],
+      "nm": "Storkyrkan, Stockholm",
+      "at": [59.326, 18.07],
+      "say": {
+        "p": [
+          "Storkyrkan, Stockholm",
+          "Broad five-aisled brick-and-plaster church, Baroque tower, dark tiled roof, west portal and tall windows; Stortorget to the left, palace-side lane to the right, cobbles.",
+          "C",
+          [44, 45]
+        ],
+        "w": [
+          "",
+          "One priest reads from the pulpit; a few Stockholm adults listen. Priest: black wool clerical coat, white collar, dark breeches, stockings, leather shoes, black cap, sheet in hand.",
+          "C",
+          [44, 46]
+        ],
+        "t": [
+          "Royal notice",
+          "Black Fraktur on one paper sheet, read from the pulpit; royal signature and seal. Hand-sized copper coffee pot, rounded with lid, spout and handle; beans roasted then ground; small porcelain cups filled and used again.",
+          "B",
+          [47, 48]
+        ],
+        "x": [1, "1823; some accounts give 1822, ending 5 September.", [41, 49]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "arch",
+        "x": ["orn"],
+        "z": "l",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "read", "h": "news", "r": "guest"},
+        {"g": "shake", "r": "musician"}
+      ],
+      "pw": {"g": "dress", "c": "#ccd2b3", "n": "L", "h": "felt", "e": "#6b5a45", "r": "bun"},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "tophat",
+        "e": "#3b3a40",
+        "x": [["frock", "#2f2b30"], ["vest", "#433f49"]]
+      },
+      "th": ["tray", "pot", "sugar", "newspaper"],
+      "sky": "day",
+      "snd": ["paper", "cups", "voices"],
+      "nm": "Ateljébyggnaden (Blanchs café), Stockholm",
+      "at": [59.332, 18.07],
+      "say": {
+        "p": [
+          "Ateljébyggnaden (Blanchs café), Stockholm",
+          "Broad three-level grey-yellow plaster façade, French neo-Renaissance; tall arched studio windows above, café door and shop windows below, dark tiled roof; Hamngatan right, Kungsträdgården left, paved street.",
+          "B",
+          [50, 51]
+        ],
+        "w": [
+          "",
+          "One keeper, one male waiter, three guests—two men and a woman. Men: dark wool bonjours, waistcoats, white collars, high hats, leather shoes; woman: long silk gown, pinned hair, hat, parasol, gloves, shoes.",
+          "B",
+          [51, 52]
+        ],
+        "t": [
+          "Coffee service",
+          "Polished nickel-silver pot, rounded with lid, spout and handle, hand-sized; matching cream jug and sugar bowl; porcelain cups and saucers. An oval tray carries cups; marble tables, white-clothed, hold newspapers and water glasses.",
+          "B",
+          [2, 51]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1663, 1685, "flag-of-sweden", "Swedish merchant flag", 4],
+    [1761, 1813, "sweden-1761-army-fleet", "Archipelago Fleet ensign", 3],
+    [1815, 1823, "svensk-flagg-1815", "Swedish civil/merchant flag", 4],
+    [1818, 1823, "swedish-and-norwegian-merchant-flag-1818-1844", "Sweden–Norway distant-waters merchant ensign", 4],
+    [1844, 1905, "swedish-civil-ensign-18441905", "Swedish civil ensign with the Union mark", 4],
+    [1844, 1905, "jack-of-sweden-and-norway-18441905", "Sweden-Norway Union Jack, naval jack and diplomatic flag", 0],
+    [2000, 9999, "flag-of-sweden", "Swedish civil, national and state flag", 1]
+  ],
+  "far": {
+    "BG": {
+      "n": "Bulgaria",
+      "r": "Europe",
+      "s": "Eastern Europe",
+      "l": "bg",
+      "la": 42.509,
+      "g": "no",
+      "f": [
+        [1850, 1878, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire", 0],
+        [1878, 1885, "flag-of-eastern-rumelia", "Eastern Rumelia", 0],
+        [1879, 1908, "flag-of-bulgaria", "Principality of Bulgaria (Kingdom from 1908)", 0],
+        [2000, 2026, "flag-of-bulgaria", "Bulgarian national flag", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

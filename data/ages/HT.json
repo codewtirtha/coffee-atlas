@@ -1,0 +1,432 @@
+{
+  "ages": {
+    "1700": {
+      "m": {"g": "shirt", "c": "#cbbfd0", "l": "breeches", "d": "#8a6a4a", "b": 2, "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "say": {
+        "m": [
+          "Chemise et culotte",
+          "Rough, worn work clothes, often reduced to rags; bareheaded and barefoot, short hair and close beard.",
+          "B",
+          [53, 36]
+        ],
+        "h": [
+          "Kay",
+          "Small timber-frame dwelling, woven branches plastered with earth, twin-pitched roof and front porch; brown earthen walls and unpainted wood.",
+          "B",
+          [51, 52]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "hubbard", "c": "#2f2b30", "n": "L", "h": "straw", "e": "#dcbd7c"},
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#7c5a44"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": ["Mother Hubbard", "A voluminous black dress, with a massive wide-brimmed sisal-straw hat.", "A", [55]],
+        "m": ["Shirt and trousers", "A working man’s shirt and trousers in strongly contrasting colors.", "A", [55]],
+        "h": [
+          "Ti kay",
+          "Small, one-storey timber house with woven-stick walls plastered in mud, a twin-pitched corrugated-metal roof and front gallery; earth-brown walls.",
+          "B",
+          [54, 52]
+        ],
+        "l": ["Head porter", "A woman balances a large wicker basket of goods on her head.", "A", [56, 57]],
+        "b": ["", "Foreign cargo ship.", "A", [56, 57]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#2f7d74", "p": "print", "n": "M", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#dbb79c", "l": "baggy", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e8c9b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["tab", "yard"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Fanm",
+          "Colorful secondhand dress or skirt with a loose blouse, tied mouchwa over the hair, flat sandals and simple earrings; everyday pèpè fabrics vary in print and color.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Gason",
+          "Secondhand short-sleeved T-shirt and loose work trousers, light cloth, simple sandals; short hair, bare head and clean-shaven face.",
+          "B",
+          [62, 64]
+        ],
+        "h": [
+          "Kay",
+          "One-storey, two-room timber frame with plastered walls, a two-pitch tòl roof, front galri, double doors and shuttered windows; pale lime finish.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Angel Touch Café",
+          "Upstairs above Pizza Garden; pastel-painted walls, colorful waiting area, broad airy patio, hanging plants, white tables on a wooden deck.",
+          "A",
+          [58, 59]
+        ],
+        "l": ["Kamyon", "Medium road-freight truck, cab and load bed on large black tires.", "B", [65, 66]],
+        "b": ["Bato", "Small coastal cargo boat.", "B", [65, 66]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "plant", "h": "plant", "w": 0}, {"g": "point", "w": 0, "r": "worker"}],
+      "pw": {"g": "blouse", "c": "#e3cf9f", "l": "skirt", "d": "#8a7560", "n": "L"},
+      "pm": {"g": "gown", "c": "#2f2b30", "n": "L"},
+      "sex": "m",
+      "th": ["seeds", "shrub", "kettle"],
+      "l_b": {"k": "sloop"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "steps", "hoe"],
+      "nm": "Habitation Rouvray, Terrier-Rouge",
+      "at": [19.637, -71.955],
+      "say": {
+        "p": [
+          "Habitation Rouvray, Terrier-Rouge",
+          "A modest, one-storey, long plantation house with plain walls, a low tiled roof, shaded front gallery and shuttered openings; ochre wash faces a red-earth yard, a coffee plot left, cleared pasture right.",
+          "C",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Jesuit fathers bring and plant coffee; enslaved African workers are forced to labor on the estate. Fathers wear ankle-length black cassocks, white collars, black hats and leather shoes.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Inter-island sloop",
+          "Shallow wooden hull, one mast, fore-and-aft sail and open deck; unroasted Arabica seeds secured in a small lidded earthenware pot, hand-sized beside a person.",
+          "C",
+          [30, 32]
+        ],
+        "x": [0, "IDB gives 1715; INCAH places Arabica seedlings at Terrier-Rouge in 1725.", [30, 1]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "lift", "h": "plant", "w": 0}, {"g": "plant", "h": "plant", "w": 0, "r": "worker"}, {"g": "point", "w": 0}],
+      "pw": {"g": "blouse", "c": "#e3cf9f", "l": "skirt", "d": "#8a7560", "n": "L"},
+      "pm": {"g": "gown", "c": "#2f2b30", "n": "L"},
+      "sex": "m",
+      "th": ["seedling", "kettle", "crate"],
+      "l_b": {"k": "sloop"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "steps", "hoe"],
+      "nm": "Habitation Rouvray, Terrier-Rouge",
+      "at": [19.637, -71.955],
+      "say": {
+        "p": [
+          "Habitation Rouvray, Terrier-Rouge",
+          "A modest, one-storey, long plantation house with plain walls, a low tiled roof, shaded front gallery and shuttered openings; ochre wash faces a red-earth yard, a coffee plot left, cleared pasture right.",
+          "C",
+          [1, 28]
+        ],
+        "w": [
+          "",
+          "Jesuit fathers bring Arabica seedlings from Martinique; enslaved African workers are forced to labor on the estate. Fathers wear ankle-length black cassocks, white collars, black hats and leather shoes.",
+          "B",
+          [1, 31]
+        ],
+        "t": [
+          "Inter-island sloop",
+          "Shallow wooden hull, one mast, fore-and-aft sail and open deck; Arabica seedlings in damp-soil earthen pots, held upright in a slatted wooden crate beside a person.",
+          "C",
+          [1, 32]
+        ],
+        "x": [0, "INCAH gives 1725; its later sector framework gives 1726.", [1, 33]]
+      }
+    },
+    "2": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe", "r": "worker"}],
+      "no": ["sack"],
+      "th": ["seedling", "branch", "hoe", "scroll"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "steps", "birds", "water"],
+      "nm": "Dondon coffee plot, Dondon",
+      "at": [19.527, -72.243],
+      "say": {
+        "p": [
+          "Dondon coffee plot, Dondon",
+          "On a damp northern mountain slope near 450 m, a small patch is cut from forest; seedlings stand beside a low, single-storey pole shelter with stick walls, a steep thatch roof and open doorway, its brown posts against green woods and packed earth.",
+          "B",
+          [1, 34]
+        ],
+        "w": [
+          "Enslaved workers, forced labor",
+          "A small mixed crew; men hoe and set seedlings, women carry and plant them. Men wear rough pale-linen chemises, knee culottes, some caps; women chemises, short skirts and kerchiefs; plain hair, bare feet; hoes and seedlings in hand.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Typica Arabica seedlings",
+          "Short green, unfruited plants beside a person, set in loose quincunxes; iron hoes, scraper, axe and bill on wooden hafts.",
+          "B",
+          [37, 35]
+        ],
+        "x": [1, "Typica established in Haiti in 1735; Dondon restart about 1735, commercial crop reported 1738.", [37, 1]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "l"
+      },
+      "q": 1,
+      "who": [{"g": "walk", "r": "delegate"}, {"g": "wave", "h": "pot"}, {"g": "serve"}],
+      "no": ["flag"],
+      "th": ["cups"],
+      "sky": "night",
+      "wx": ["rain", "wind"],
+      "snd": ["drums", "voices", "rain", "insects"],
+      "nm": "Bois Caïman clearing, Plaine-du-Nord",
+      "at": [19.723, -72.273],
+      "say": {
+        "p": [
+          "Bois Caïman clearing, Plaine-du-Nord",
+          "A low, irregular opening in uncultivated forest on the Lenormand de Mézy estate near Morne-Rouge; dark trunks and broad leaves enclose packed earth, with a wooded rise beyond.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "About 200 enslaved delegates and laborers gathered, including drivers, coachmen, household workers and plantation representatives; one speaker addresses the circle, a woman leads ritual, others listen.",
+          "B",
+          [40, 36]
+        ],
+        "t": [
+          "Calabash cups and torches",
+          "Small brown hollow vessels pass hand to hand; wooden torches burn above the crowd; accounts mention a black pig, shown unharmed.",
+          "B",
+          [39, 41]
+        ],
+        "x": [0, "Mid-August 1791; the ceremony's date and precise site are debated.", [38, 39]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "wave", "h": "sack"}, {"g": "pour", "h": "scoop"}, {"g": "point"}],
+      "th": ["sack", "tins"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["beans", "sack", "birds", "voices"],
+      "nm": "Brostage coffee-cooperative site, Dondon",
+      "at": [19.527, -72.243],
+      "say": {
+        "p": [
+          "Brostage coffee-cooperative site, Dondon",
+          "A small, one-storey, roughly three-metre-wide rural house of timber wattle and pale mud, with a palm-thatch roof, plank door and two small shuttered openings; bare-earth yard and coffee shrubs.",
+          "B",
+          [42, 43]
+        ],
+        "x": [0, "Local history dates the origin to 1955; INCAH lists current CACGAVA creation in 2015.", [42, 43]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 8,
+        "p": "block",
+        "w": "concrete",
+        "c": "#dcc393",
+        "u": "stone",
+        "r": "flat",
+        "o": "arch",
+        "x": ["arc"],
+        "z": "l"
+      },
+      "who": [{"g": "serve"}, {"g": "point", "h": "pot"}, {"g": "point", "h": "ledger"}],
+      "pw": {"g": "blouse", "c": "#ccd2b3", "l": "trouser", "d": "#7c5a44", "x": [["jacket", "#8a7560"]]},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#7c5a44"},
+      "th": ["map", "sack"],
+      "sky": "day",
+      "snd": ["paper", "steps", "type", "water"],
+      "nm": "Inter-American Development Bank headquarters, Washington, D.C.",
+      "say": {
+        "p": [
+          "",
+          "Inter-American Development Bank headquarters, Washington, D.C.: twelve storeys around a curved corner; three-storey limestone-and-granite base, buff precast-concrete upper walls, tan glazed-brick window bands, central arched entrance, paved New York Avenue and H Street.",
+          "A",
+          [44, 45]
+        ],
+        "w": [
+          "Three authors",
+          "Economist Diego Arias reviews the analysis; consultants Emily Brearly and Gilles Damais check proofs. Office dress: dark suits, pale shirts and ties for the men.",
+          "C",
+          [30]
+        ],
+        "x": [0, "The 1955 figure appears in a study dated Washington, D.C., April 2006.", [30, 45]]
+      }
+    },
+    "8": {
+      "who": [{"g": "plant", "r": "worker"}, {"g": "lift", "h": "scroll", "r": "partner"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#c4452f",
+        "p": "print",
+        "l": "skirt",
+        "d": "#ece1c8",
+        "q": "print",
+        "n": "K",
+        "s": "s",
+        "h": "kerchief",
+        "e": "#ece1c8",
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#6f6558", "h": "straw", "e": "#dcbd7c", "f": "sandal"},
+      "no": ["rows"],
+      "th": ["branch", "tins", "letter"],
+      "sky": "day",
+      "snd": ["wheels", "machine", "voices"],
+      "at": [18.511, -72.633],
+      "say": {
+        "w": [
+          "Fifteen farm workers clear one canal team",
+          "Some loosen rubble with hoes, others carry it uphill. A woman wears a cotton blouse, floral skirt, pale kerchief over tied hair, sandals, and holds a hoe; a man wears a straw hat, plain shirt, trousers, sandals, and holds a shovel.",
+          "B",
+          [46, 47]
+        ],
+        "t": [
+          "Arabica Typica coffee",
+          "Woody, branching plants with green leaves and red-and-green cherries grow irregularly under taller banana and avocado shade trees; old stems can rise above a person.",
+          "B",
+          [48, 49]
+        ],
+        "x": [
+          1,
+          "12 January 2010, Mw 7.0; epicenter 18.457, -72.533; 2010 coffee 350,000 bags vs 351,000 in 2009.",
+          [48, 50]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1697, 1803, "pavillon-louisxiv", "French royal flag of Saint-Domingue", 1],
+    [1859, 1964, "flag-of-haiti-civil", "National flag, plain horizontal blue over red", 0],
+    [
+      1859,
+      1964,
+      "flag-of-haiti-18201849-18591964",
+      "State flag, blue over red with the arms on a central white square",
+      1
+    ],
+    [2000, 9999, "flag-of-haiti", "Flag of Haiti", 0]
+  ]
+}

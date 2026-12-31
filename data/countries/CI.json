@@ -1,0 +1,1018 @@
+{
+  "iso": "CI",
+  "name": "Côte d'Ivoire",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "yes",
+  "culture": "Coffee arrived under French colonial rule; Robusta (Coffea canephora) dominates, with the wild Guinean gene pool centred in the western mountains. Côte d'Ivoire was the world's third-largest producer in the 1970s, peaking near 380,000 t in 2000, before civil wars and cocoa pulled it back. Drinking culture historically favoured cheap instant sachets and café noir at kiosks; specialty espresso culture is now growing in Abidjan.",
+  "cultureSrc": "https://dailyextraction.com/world/cote-divoire/",
+  "growing": "46,932 tonnes in 2023, up ~53.6% to ~72,150 t in 2024. Main regions: Tonkpi (Man), Haut-Sassandra, Guémon, Cavally; robusta ~90%, arabica ~10%.",
+  "growingSrc": "https://data.gouv.ci/datasets/repartition-de-la-production-de-cafe-et-cacao-par-region-administrative-en-tonnes",
+  "capital": "Yamoussoukro",
+  "lang": "fr-FR",
+  "top": 742,
+  "tonnes": [79500, "2023/24"],
+  "beans": [
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Coffea canephora",
+      "where": "Western highlands (Man), Daloa, Gagnoa, Abengourou",
+      "note": "Around 90% of output; natural-processed; wild Guinean gene pool centred in western mountains",
+      "src": "https://once.finances.gouv.ci/focus/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabusta",
+      "sp": "Coffea arabica × C. canephora",
+      "where": "Mountains around Man (Tonkpi)",
+      "note": "Robusta–arabica hybrid grown since the 1960s around Man; once marketed as 'presidential coffee'",
+      "src": "https://dailyextraction.com/world/cote-divoire/",
+      "shape": "robusta",
+      "par": [["hybrid of", "Coffea arabica"], ["hybrid of", "Coffea canephora (Robusta)"]]
+    },
+    {
+      "n": "Arabica (Coffea arabica)",
+      "sp": "Coffea arabica",
+      "where": "Man highlands",
+      "note": "Small share (~10%); trials at high altitude around Man",
+      "src": "https://once.finances.gouv.ci/focus/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Guinean wild Coffea canephora",
+      "sp": "Coffea canephora (Guinean pool)",
+      "where": "Mountainous western Côte d'Ivoire",
+      "note": "Endemic wild landrace; primary centre of diversification; under threat from introduced Congolese types",
+      "src": "https://link.springer.com/article/10.1007/s10681-022-03004-0",
+      "shape": "robusta"
+    },
+    {
+      "n": "Kouilon / Kouilou",
+      "sp": "Coffea canephora",
+      "where": "Aboisso; Grand-Bassam, Bingerville, Abidjan, Adzopé and Dabou",
+      "note": "Gabon-origin canephora type planted from 1910 at Beynis near Aboisso and later spread to coastal and forest zones.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1939_num_19_209_5940",
+      "shape": "robusta"
+    },
+    {
+      "n": "Caféier Beynis",
+      "sp": "Coffea canephora",
+      "where": "Aboisso and east of Comoé, later Grand-Bassam to Dabou",
+      "note": "Local name for the early canephora planting from the Beynis estate near Aboisso, known among Agnis growers in Sanwi.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1939_num_19_209_5940",
+      "shape": "robusta"
+    },
+    {
+      "n": "Petit Indénié",
+      "sp": "Coffea canephora",
+      "where": "Indénié; Bingerville station and forest-zone plantations",
+      "note": "Wild Indénié canephora discovered by Chevalier and introduced to the Bingerville station in 1914; widely adopted from 1920.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1939_num_19_209_5940",
+      "shape": "robusta"
+    },
+    {
+      "n": "Gros Indénié",
+      "sp": "Coffea abeocutae",
+      "where": "Indénié; forest zone of Côte d’Ivoire",
+      "note": "Lagos-coffee type from Indénié named for larger commercial grain; listed for the forest zone in 1935.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1939_num_19_209_5940",
+      "shape": "arabica"
+    },
+    {
+      "n": "Excelsa Tonkin",
+      "where": "Forest zone, north of the Man–Vavoua–Bouaflé–Dimbokro line",
+      "note": "Excelsa type authorized for the forest zone in the 1933 conditioning rules described in 1935.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1935_num_15_161_5459",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Excelsa Java",
+      "where": "Forest zone of Côte d’Ivoire",
+      "note": "Excelsa type authorized for the forest zone in the 1933 conditioning rules described in 1935.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1935_num_15_161_5459",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Excelsa type Chari",
+      "where": "Savanna zone of Côte d’Ivoire",
+      "note": "Excelsa type listed for the savanna zone in the 1933 conditioning rules described in 1935.",
+      "src": "https://www.persee.fr/doc/jatba_0370-3681_1935_num_15_161_5459",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Coffea stenophylla",
+      "sp": "Coffea stenophylla",
+      "where": "Ira Forest, Ouellé area, eastern localities and CNRA collections",
+      "note": "Indigenous narrow-leaved coffee historically cultivated small-scale in Côte d’Ivoire and kept in CNRA collections; not a commercial crop today.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248357/",
+      "shape": "wild"
+    },
+    {
+      "n": "Kamaya / C. affinis",
+      "sp": "Coffea affinis",
+      "where": "Near Abengourou and Niabli",
+      "note": "Indigenous coffee associated with Portères’ C. stenophylla var. camaya; a few small plantations were established, but it is not commercially farmed.",
+      "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248357/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Gbatongoin arabusta",
+      "sp": "Arabica × robusta hybrid",
+      "where": "Gbatongoin, Tonkpi mountains around Man",
+      "note": "CNRA-developed labelled arabusta promoted in Tonkpi and described as combining robusta strength with floral character.",
+      "src": "https://dailyextraction.com/world/cote-divoire/tonkpi/",
+      "shape": "robusta"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "Coffea affinis", "shape": "arabica"},
+    {"n": "Conilon (Kouilou)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:agboville-cote-divoire",
+      "n": "Agboville",
+      "x": 1.803,
+      "y": -2.149,
+      "area": "Agboville.",
+      "alt": "300–600 m lowland-to-hill terrain.",
+      "lo": 300,
+      "hi": 600,
+      "harvest": "August to January for most Ivorian robusta; main season October to February.",
+      "months": [1, 2, 8, 9, 10, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Robusta.",
+      "cup": "Strong, cocoa-and-nut robusta typical of eastern Ivorian lowland lots.",
+      "near": "Agboville",
+      "lat": 5.92801,
+      "lon": -4.21319,
+      "visit": "Visit smallholder coffee-cocoa plots around Agboville in the eastern forest belt.",
+      "src": "https://roasttocup.coffee/dictionary/cote-divoire-country-overview/"
+    },
+    {
+      "id": "region:bongouanou-cote-divoire",
+      "n": "Bongouanou",
+      "x": 1.812,
+      "y": -1.181,
+      "area": "Bongouanou.",
+      "alt": "300–600 m lowland-to-hill terrain.",
+      "lo": 300,
+      "hi": 600,
+      "harvest": "August to January for most Ivorian robusta; main season October to February.",
+      "months": [1, 2, 8, 9, 10, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Robusta.",
+      "cup": "Strong, full-bodied, earthy robusta suited to espresso and blending.",
+      "near": "Bongouanou",
+      "lat": 6.65175,
+      "lon": -4.20406,
+      "visit": "Seek cooperative farm visits in Bongouanou’s cocoa-coffee smallholder zone.",
+      "src": "https://perfectdailygrind.com/2022/07/guide-to-coffee-sector-in-cote-divoire/"
+    },
+    {
+      "id": "region:centre-ouest-daloa-gagnoa-cote-divoire",
+      "n": "Centre-Ouest / Daloa–Gagnoa",
+      "x": -1.171,
+      "y": -0.881,
+      "area": "Daloa, Issia and Gagnoa departments.",
+      "alt": "200–400 m in the broader centre-west zone.",
+      "lo": 200,
+      "hi": 400,
+      "harvest": "Main national season is October to February; general Ivorian picking is commonly August to January.",
+      "months": [1, 2, 8, 9, 10, 11, 12],
+      "proc": "Natural and semi-dry farm processing; minor cooperative washing exists.",
+      "vars": "Local robusta clones; some CNRA improved clones in replanting.",
+      "cup": "Malt, cocoa and earthy; Daloa lots are described as earthy, cereal-like, full-bodied and low in acidity.",
+      "near": "Daloa",
+      "lat": 6.87735,
+      "lon": -6.45022,
+      "visit": "Use Daloa’s road access to Abidjan to visit cooperative farms and micro-washing stations in the Daloa–Gagnoa corridor.",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/cote-d-ivoire.html"
+    },
+    {
+      "id": "region:danane-western-highlands-cote-divoire",
+      "n": "Danané / western highlands",
+      "x": -3.43,
+      "y": -0.361,
+      "area": "Man and Danané highlands.",
+      "alt": "300–700 m hills on the Guinea and Liberia borders.",
+      "lo": 300,
+      "hi": 700,
+      "harvest": "November to January in Tonkpi.",
+      "months": [1, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Robusta, with arabusta in cooler Man areas.",
+      "cup": "Cocoa, nuts and strong; western highland robusta is described as softer and less bitter than centre coffee.",
+      "near": "Danané",
+      "lat": 7.25957,
+      "lon": -8.15498,
+      "visit": "Combine hill walks around Danané and Man with visits to mountain coffee slopes and local markets.",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/cote-d-ivoire.html"
+    },
+    {
+      "id": "region:dimbokro-cote-divoire",
+      "n": "Dimbokro",
+      "x": 1.147,
+      "y": -1.19,
+      "area": "Dimbokro.",
+      "alt": "300–600 m lowland-to-hill terrain in the eastern forest belt.",
+      "lo": 300,
+      "hi": 600,
+      "harvest": "August to January for most Ivorian robusta; main season October to February.",
+      "months": [1, 2, 8, 9, 10, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Robusta.",
+      "cup": "Strong, full-bodied commodity robusta typical of Ivorian lowland natural coffee.",
+      "near": "Dimbokro",
+      "lat": 6.64678,
+      "lon": -4.70519,
+      "visit": "Visit smallholder cooperative coffee farms in Dimbokro, where coffee is often mixed with cocoa and food crops.",
+      "src": "https://perfectdailygrind.com/2022/07/guide-to-coffee-sector-in-cote-divoire/"
+    },
+    {
+      "id": "region:east-abengourou-cote-divoire",
+      "n": "East / Abengourou",
+      "x": 2.751,
+      "y": -1.074,
+      "area": "Abengourou and Agnibilékrou near the Ghana border.",
+      "alt": "150–300 m; the 2010 terroir table records 196 m.",
+      "lo": 150,
+      "hi": 300,
+      "harvest": "Main season October to February.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural processing is the norm.",
+      "vars": "Robusta.",
+      "cup": "Cocoa and cereal; ICO terroir work described Abengourou as astringent, herbal and bitter.",
+      "near": "Abengourou",
+      "lat": 6.72972,
+      "lon": -3.49639,
+      "visit": "Visit ageing smallholder coffee-cocoa farms around Abengourou, where many trees are old and cooperative structures are present.",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/cote-d-ivoire.html"
+    },
+    {
+      "id": "region:guemon-cavally-cote-divoire",
+      "n": "Guémon–Cavally",
+      "area": "Guémon and Cavally western coffee zones, with Dananá nearby.",
+      "alt": "300–600 m eastern lowland hills.",
+      "lo": 300,
+      "hi": 600,
+      "harvest": "August to January for much robusta; national main season October to February.",
+      "months": [1, 2, 8, 9, 10, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Robusta.",
+      "cup": "Strong, earthy, full-bodied robusta; western highland lots are described as softer and less bitter.",
+      "near": "Yamoussoukro",
+      "lat": 6.82055,
+      "lon": -5.27674,
+      "visit": "Travel through the western forest zones around Guiglo, Duékoué and Danané to see smallholder coffee farms.",
+      "src": "https://roasttocup.coffee/dictionary/cote-divoire-country-overview/",
+      "rough": 1
+    },
+    {
+      "id": "region:haut-sassandra-cote-divoire",
+      "n": "Haut-Sassandra",
+      "x": -1.171,
+      "y": -0.881,
+      "area": "Haut-Sassandra production zone around Daloa.",
+      "alt": "300–400 m for most robusta in the region.",
+      "lo": 300,
+      "hi": 400,
+      "harvest": "August to January for much robusta; national main season October to February.",
+      "months": [1, 2, 8, 9, 10, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Robusta.",
+      "cup": "Earthy, cereal, full-bodied commercial robusta.",
+      "near": "Daloa",
+      "lat": 6.87735,
+      "lon": -6.45022,
+      "visit": "Visit the Coffee-Cocoa Council’s Daloa office area and cooperative farms marketing coffee in the Haut-Sassandra zone.",
+      "src": "https://dailyextraction.com/world/cote-divoire/"
+    },
+    {
+      "id": "region:san-pedro-cote-divoire",
+      "n": "San Pedro",
+      "x": -1.423,
+      "y": -3.727,
+      "area": "San Pedro.",
+      "alt": "100–300 m in the southwest lowlands.",
+      "lo": 100,
+      "hi": 300,
+      "harvest": "October to February.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural sun-drying.",
+      "vars": "Local robusta clones.",
+      "cup": "Strong, nutty and low in acidity; woody, earthy and cereal-like.",
+      "near": "San-Pédro",
+      "lat": 4.74851,
+      "lon": -6.6363,
+      "visit": "Use San-Pédro’s port town as a base for coffee, cocoa and export-trade visits in the southern forest belt.",
+      "src": "https://vauldt.github.io/all-about-coffee/coffee/coffee-geography/soubre-coffee-region/"
+    },
+    {
+      "id": "region:sassandra-bas-sassandra-cote-divoire",
+      "n": "Sassandra / Bas Sassandra",
+      "x": -0.689,
+      "y": -3.454,
+      "area": "Sassandra and surrounding Bas Sassandra area.",
+      "alt": "100–300 m in former southwestern rainforest.",
+      "lo": 100,
+      "hi": 300,
+      "harvest": "October to February.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural processing.",
+      "vars": "Local robusta clones.",
+      "cup": "Strong, nutty, low acidity; earthy commodity robusta.",
+      "near": "Sassandra",
+      "lat": 4.95384,
+      "lon": -6.08531,
+      "visit": "Visit coffee-cocoa farms around Sassandra, noting recent conversion of some coffee land to rubber and palm oil.",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/cote-d-ivoire.html"
+    },
+    {
+      "id": "region:soubre-san-pedro-cote-divoire",
+      "n": "Soubré / San-Pédro",
+      "x": -1.364,
+      "y": -2.343,
+      "area": "Soubré, San-Pédro and surrounding lower-Sassandra forest belt.",
+      "alt": "100–500 m from near sea level to low hills.",
+      "lo": 100,
+      "hi": 500,
+      "harvest": "Main harvest October to February.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Farm-level natural sun-drying of whole cherry; wet processing is essentially absent.",
+      "vars": "Unselected local robusta clones, with some CNRA improved clones in replanting.",
+      "cup": "Strong, nutty, low acidity; woody, earthy, cereal and mild dark chocolate with full body.",
+      "near": "Soubré",
+      "lat": 5.78377,
+      "lon": -6.59388,
+      "visit": "Trace coffee through San-Pédro’s port area and visit smallholder coffee-cocoa farms in the Soubré forest belt.",
+      "src": "https://vauldt.github.io/all-about-coffee/coffee/coffee-geography/soubre-coffee-region/"
+    },
+    {
+      "id": "region:south-divo-gagnoa-cote-divoire",
+      "n": "South / Divo–Gagnoa",
+      "x": 0.281,
+      "y": -2.273,
+      "area": "Divo and Gagnoa area, about 200 km northeast of Abidjan.",
+      "alt": "50–200 m near the coast.",
+      "lo": 50,
+      "hi": 200,
+      "harvest": "Hand-picking mainly August to January; national season starts 1 October.",
+      "months": [1, 8, 9, 10, 11, 12],
+      "proc": "Natural processing; CNRA at Divo has compared dry and wet methods.",
+      "vars": "Robusta; cocoa and rubber often dominate nearby farms.",
+      "cup": "Soft, cocoa; ICO work described Divo as earthy with bitter body.",
+      "near": "Divo",
+      "lat": 5.83739,
+      "lon": -5.35723,
+      "visit": "Visit CNRA’s Divo facility and cooperative smallholder farms on the Divo–Gagnoa granitic terroir.",
+      "src": "https://perfectdailygrind.com/2022/07/guide-to-coffee-sector-in-cote-divoire/"
+    },
+    {
+      "id": "region:sud-comoe-aboisso-adiake-cote-divoire",
+      "n": "Sud-Comoé / Aboisso–Adiaké",
+      "x": 3.143,
+      "y": -2.759,
+      "area": "Aboisso, Ayamé, Yaou and Bianouan along the Aboisso–Abengourou road; historic Elima is in Adiaké.",
+      "alt": "50–200 m; the 2010 terroir table records 76 m for Aboisso.",
+      "lo": 50,
+      "hi": 200,
+      "harvest": "Main season October to February.",
+      "months": [1, 2, 10, 11, 12],
+      "proc": "Natural processing is typical for the lowland forest belt.",
+      "vars": "Robusta.",
+      "cup": "Soft, cocoa; ICO work described Aboisso as acidulous with good aromatic quality.",
+      "near": "Aboisso",
+      "lat": 5.46779,
+      "lon": -3.20711,
+      "visit": "Tour village plantations and COOPEBIA around Ayamé, Yaou and Bianouan; see the intact 1881 Verdier processing-site remains at Elima.",
+      "src": "https://www.yeclo.com/agrotourisme-du-sud-comoe-la-decouverte/"
+    },
+    {
+      "id": "region:tonkpi-man-highlands-cote-divoire",
+      "n": "Tonkpi / Man highlands",
+      "x": -2.71,
+      "y": 0.276,
+      "area": "Man, Biankouma, Danané, Zouan-Hounien and Sipilou in Tonkpi.",
+      "alt": "About 500 m in the terroir comparison; mountains over a third of CNRA’s Man area, sometimes above 1,000 m in the north.",
+      "lo": 500,
+      "hi": 1000,
+      "harvest": "November to January; national marketing season opens 1 October.",
+      "months": [1, 10, 11, 12],
+      "proc": "Predominantly natural drying; OIPI’s label description mentions washing, sun-drying and hand sorting.",
+      "vars": "Robusta dominates; arabusta is grown in the mountains.",
+      "cup": "Pleasant, slightly sweet, intense aroma and little bitterness; terroir studies also describe full-bodied, balanced dry-process coffee.",
+      "near": "Biankouma",
+      "lat": 7.73909,
+      "lon": -7.61377,
+      "visit": "Visit CNRA’s Man coffee collections at Zélé and Mont Tonkpi, and seek Café des Montagnes de Man producers around Biankouma.",
+      "src": "https://dailyextraction.com/world/cote-divoire/tonkpi/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ci-d20c6b5d",
+      "n": "Café Touba",
+      "ing": "40 g green Robusta beans, 5 g Selim (djar) pods, 5 g cloves, 400 ml water, sugar to taste",
+      "how": "Roast beans with Selim and cloves until dark brown; cool and grind; pour boiling water through a fabric filter; sweeten and pour between cups to froth; serve hot in small glasses.",
+      "src": "https://www.crazycoffeebean.com/cafe-touba-recipe/"
+    },
+    {
+      "id": "recipe:ci-451cab54",
+      "n": "Café Touba (traditional)",
+      "ing": "100 g green Robusta, 10 g djar, 10 g cloves, 800 ml water, plenty of sugar",
+      "how": "Roast together in a metal pan until evenly dark; grind; pour boiling water through a filter, repeat 2–3 times; add sugar; serve very hot.",
+      "src": "https://www.createaction.org/blog/cafe-touba/"
+    },
+    {
+      "id": "recipe:ci-856d2a1e",
+      "n": "Café aboki",
+      "ing": "Coffee, sweet or unsweetened milk, sugar if needed and hot water.",
+      "how": "Boil the coffee for a long time with milk and hot water, then serve as a large sweet milk coffee.",
+      "src": "https://www.agencepresseradio.com/podcast/show/LES-PETITS-M%C3%89TIERS-D%E2%80%99ABIDJAN---LE-CAF%C3%89-ABOKI-DU-23-JANVIER-2021"
+    },
+    {
+      "id": "recipe:ci-47eb7cae",
+      "n": "Café baoulé",
+      "ing": "Coffee, sugar and hot water; often eaten with pain rassi, locally pain godio.",
+      "how": "Make a simple sweet coffee drink with sugar cubes or spoonfuls and hot water, served casually.",
+      "src": "https://gensdici.wordpress.com/2014/12/22/le-cafe-baoule-une-recette-a-livoirienne/"
+    },
+    {
+      "id": "recipe:ci-f5675c53",
+      "n": "Café de chariot",
+      "ing": "Instant coffee powder, sugar and hot water; often Nescafé, Top Lait or Olinda sachets.",
+      "how": "Empty a sachet into a cup, add a spoon of sugar and hot water, then pour between two cups to foam it.",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    },
+    {
+      "id": "recipe:ci-e75ae546",
+      "n": "Café serré",
+      "ing": "Ground coffee and optionally sugar.",
+      "how": "Brew the grounds in a kiosk machine to extract black coffee, served as café noir or stronger as serré.",
+      "src": "https://www.lebanco.net/news/43605-cote-divoire-le-cafe-noir-nourrit-bien-son-homme.html"
+    },
+    {
+      "id": "recipe:ci-40f1e291",
+      "n": "O’gbata latté",
+      "ing": "Ivorian robusta or Man-region coffee, milk or cacao powder for latté drinks.",
+      "how": "Serve hot or over ice; the Caviar menu uses coffee-based and cacao-based latté creations.",
+      "src": "https://www.lemediacitoyen.com/retour-au-pays-deux-entrepreneurs-ivoiriens-lancent-ogbata/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cloth or paper filter",
+      "use": "Drains boiled water over spiced grounds to brew café Touba",
+      "src": "https://www.createaction.org/blog/cafe-touba/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Mortar and pestle / spice grinder",
+      "use": "Grinds roasted coffee and Selim pepper together",
+      "src": "https://www.createaction.org/blog/cafe-touba/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Two jugs / small cups",
+      "use": "Pour coffee back and forth to froth, then serve in small glasses",
+      "src": "https://www.crazycoffeebean.com/cafe-touba-recipe/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ci-bushman_cafe-abidjan",
+      "n": "Bushman Café",
+      "city": "Abidjan",
+      "kind": "Café, hotel & arts space",
+      "t": "cafe",
+      "why": "Bohemian fusion of café, hotel and creative-arts space with live music and poetry",
+      "order": "Cappuccino or jus de bissap",
+      "addr": "Carrefour Sol Beni, après Unicef, à gauche, Cocody, Abidjan",
+      "x": 2.15,
+      "y": -2.947,
+      "lat": 5.33018,
+      "lon": -3.95374,
+      "prec": "venue",
+      "bus": "Coqivoire (40 m)",
+      "said": "Described as a chaotic, intoxicating mix of caffeine, art and vibes, with roasted arabusta aroma.",
+      "saidSrc": "https://www.eater.com/maps/best-restaurants-abidjan-cote-divoire",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.330177%2C-3.953739",
+      "src": "https://www.eater.com/maps/best-restaurants-abidjan-cote-divoire"
+    },
+    {
+      "id": "venue:ci-caffe_del_mondo_abidjan-abidjan",
+      "n": "Caffe del Mondo Abidjan",
+      "city": "Abidjan",
+      "kind": "Coffee boutique & roaster",
+      "t": "roastery",
+      "why": "Lets you taste many origins and blend Ivorian robusta with world arabicas",
+      "order": "Taste beans then order a caramel macchiato",
+      "addr": "Zone 4, Rue Thomas Edison, Marcory, Abidjan",
+      "x": 2.107,
+      "y": -2.993,
+      "lat": 5.29633,
+      "lon": -3.98627,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30–18:00; Sat 9:00–14:00; Sun closed",
+      "web": "https://caffedelmondo.net/",
+      "bus": "ECG (180 m)",
+      "said": "A reviewer praised the wide variety of coffee beans and equipment, calling it the top spot to buy coffee in Côte d'Ivoire.",
+      "saidSrc": "https://ci.africabz.com/abidjan/caffe-del-mondo-abidjan-534937",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.296327%2C-3.986266",
+      "src": "https://caffedelmondo.net/"
+    },
+    {
+      "id": "venue:ci-cafe_continent_zone_3_square-abidjan",
+      "n": "Café Continent – Zone 3 Square",
+      "city": "Abidjan",
+      "kind": "Specialty roaster & café",
+      "t": "roastery",
+      "why": "First Ivorian specialty roaster, sourcing and roasting local coffee in-house",
+      "order": "Café Touba or flat white",
+      "addr": "Galerie Square Center, Rue Clément Ader, Zone 3, Abidjan",
+      "x": 2.105,
+      "y": -2.995,
+      "lat": 5.29502,
+      "lon": -3.98746,
+      "prec": "venue",
+      "hours": "Mon–Wed 07:00–19:30; Thu–Sat 07:00–20:30; Sun 09:00–20:30",
+      "web": "https://www.cafecontinent.com/",
+      "bus": "ECG (140 m)",
+      "said": "A visitor called the espresso delicious and said they would be coming back to this simply decorated coffee house.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-continent-zone-03-square-abidjan-Rs4q9z9jbLe",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.295025%2C-3.987459",
+      "src": "https://worldcoffeemap.com/reviews/abidjan/cafe-continent"
+    },
+    {
+      "id": "venue:ci-la_maison_du_cafe_tazibuo-daloa",
+      "n": "La Maison du Café (Tazibuo)",
+      "city": "Daloa",
+      "kind": "Local café",
+      "t": "cafe",
+      "why": "Popular coffee café in Daloa, a core coffee city outside the capital",
+      "order": "Local Ivorian coffee",
+      "addr": "Unnamed Road, Tazibuo, Daloa",
+      "x": -1.157,
+      "y": -0.861,
+      "lat": 6.89276,
+      "lon": -6.43988,
+      "prec": "venue",
+      "hours": "Mon–Sat 9:00–19:00; Sun closed",
+      "web": "https://facebook.com/107764811072938",
+      "said": "A well-rated Daloa café, rated 3.9 across dozens of reviews.",
+      "saidSrc": "https://exa.ai/library/places?ids=ssvr16kzz19",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.89276%2C-6.43988",
+      "src": "http://ci.near-place.com/la-maison-du-cafe-tazibuo-daloa-unnamed-road/en"
+    },
+    {
+      "id": "venue:ci-man_coffee_plantation_tonkpi_highlands-man",
+      "n": "Man Coffee Plantation (Tonkpi highlands)",
+      "city": "Man",
+      "kind": "Coffee plantation / farm",
+      "t": "farm",
+      "why": "Home of the labelled 'café des montagnes' high-altitude robusta around Mount Tonkoui",
+      "order": "Fresh farm-roasted highland robusta",
+      "addr": "Man, Tonkpi region, western highlands",
+      "x": -2.635,
+      "y": -0.162,
+      "lat": 7.412,
+      "lon": -7.556,
+      "prec": "venue",
+      "hours": "Guided tours; book day before",
+      "reach": "Daily Abidjan bus from Adjame Station ~8h; shared taxis from Daloa via Bouaflé",
+      "said": "A tour ends with a fresh cup that makes supermarket brew taste like brown water.",
+      "saidSrc": "https://thingstodoinivorycoast.com/city/man/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=7.412%2C-7.556",
+      "src": "https://plizio.com/en/ivory-coast/ci-mtn/man-coffee-plantation/"
+    },
+    {
+      "id": "venue:ci-plaza_cafe-abidjan",
+      "n": "Plaza Café",
+      "city": "Abidjan",
+      "kind": "Speak-easy coffee shop & gallery",
+      "t": "museum",
+      "why": "Work–relax–recharge coffee shop doubling as a gallery for rising Ivorian artists",
+      "order": "Espresso or cappuccino spéculoos",
+      "addr": "Ave Nogues, Plateau, Abidjan",
+      "x": 2.068,
+      "y": -2.964,
+      "lat": 5.31814,
+      "lon": -4.01536,
+      "prec": "venue",
+      "rail": "Gare Abidjan-Lagune (610 m)",
+      "bus": "Arrêt Résidence Nabil (30 m)",
+      "said": "A hidden gem in central Plateau whose art gallery promotes emerging Ivorian artists.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/289986/best-coffee-shops-and-best-cafes-in-abidjan",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.318137%2C-4.015359",
+      "src": "https://baab.ci/coffee-shops-le-plaisir-dun-bon-cafe/"
+    },
+    {
+      "id": "venue:ci-sakka_restaurant-daloa",
+      "n": "Sakka restaurant",
+      "city": "Daloa",
+      "kind": "Coffee shop / restaurant",
+      "t": "cafe",
+      "why": "Late-opening Daloa coffee spot in a major coffee-producing city",
+      "order": "Coffee and late-night food",
+      "addr": "VHM3+6J6, Daloa",
+      "x": -1.165,
+      "y": -0.874,
+      "lat": 6.88304,
+      "lon": -6.44598,
+      "prec": "venue",
+      "hours": "Mon–Thu 8:00–01:00; Fri–Sun open late",
+      "said": "A Daloa coffee shop rated 4.0, open very late into the night.",
+      "saidSrc": "https://exa.ai/library/places?ids=ssvr16kzz19",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.883037%2C-6.445984",
+      "src": "http://ci.near-place.com/sakka-restaurant-vhm36j6-daloa/en"
+    },
+    {
+      "id": "venue:ci-karibu_coffee-abidjan",
+      "n": "Karibu Coffee",
+      "city": "Abidjan",
+      "kind": "African specialty café",
+      "t": "cafe",
+      "why": "Avenue-side café pairing traceable African beans with art and culture",
+      "order": "Single-origin African coffee",
+      "addr": "Bd Arsène Usher Assouan, Riviera 3, Cocody, Abidjan",
+      "x": 2.152,
+      "y": -2.926,
+      "lat": 5.34595,
+      "lon": -3.95261,
+      "prec": "street",
+      "web": "https://karibu-coffee.com/",
+      "reach": "Near the Ste. Agathe pharmacy and 9 kilo roundabout",
+      "bus": "Mel Théodore (20 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Karibu%20Coffee%2C%20Bd%20Ars%C3%A8ne%20Usher%20Assouan%2C%20Riviera%203%2C%20Cocody%2C%20Abidjan%2C%20C%C3%B4te%20d%27Ivoire",
+      "src": "https://karibu-coffee.com/"
+    },
+    {
+      "id": "venue:ci-africafe_itc-abidjan",
+      "n": "Africafé (ITC)",
+      "city": "Abidjan",
+      "kind": "African coffee shop",
+      "t": "cafe",
+      "why": "Continent-focused African coffee shop inside the ITC trade centre",
+      "order": "African specialty coffee or weekend brunch",
+      "addr": "ITC Ivoire Trade Center, Abidjan",
+      "x": 2.067,
+      "y": -2.961,
+      "lat": 5.32036,
+      "lon": -4.01611,
+      "prec": "city",
+      "web": "https://www.myafricafe.com/",
+      "said": "Locals stop just for expertly brewed Ivorian coffee and fresh pastries at the adjoining café.",
+      "saidSrc": "https://www.eater.com/maps/best-restaurants-abidjan-cote-divoire",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Africaf%C3%A9%20%28ITC%29%2C%20ITC%20Ivoire%20Trade%20Center%2C%20Abidjan%2C%20C%C3%B4te%20d%27Ivoire",
+      "src": "https://www.myafricafe.com/"
+    },
+    {
+      "id": "venue:ci-dunia_coffee_ivoire-abidjan",
+      "n": "Dunia Coffee Ivoire",
+      "city": "Abidjan",
+      "kind": "Maison de café & roastery",
+      "t": "roastery",
+      "why": "Dedicated to elevating Ivorian specialty coffee, blending plantation know-how with small-batch roasting",
+      "order": "High-altitude Ivorian coffee",
+      "addr": "Prés de la Clinique Procréa, M'Badon, Abidjan",
+      "x": 2.067,
+      "y": -2.961,
+      "lat": 5.32036,
+      "lon": -4.01611,
+      "prec": "city",
+      "hours": "Mon–Sat 8:30–18:30; Sun closed",
+      "web": "https://duniacoffeeivoire.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Dunia%20Coffee%20Ivoire%2C%20Pr%C3%A9s%20de%20la%20Clinique%20Procr%C3%A9a%2C%20M%27Badon%2C%20Abidjan%2C%20C%C3%B4te%20d%27Ivoire",
+      "src": "https://duniacoffeeivoire.com/"
+    }
+  ],
+  "towns": [
+    ["Abidjan", 2.086, -2.915, 6321017],
+    ["Bouaké", 0.713, 0.21, 832371],
+    ["Daloa", -1.171, -0.881, 421871],
+    ["Gagnoa", -0.508, -1.879, 277044],
+    ["Man", -2.632, -0.161, 241969]
+  ],
+  "num": {
+    "exports": [
+      ["2014", 89349.0],
+      ["2015", 85103.0],
+      ["2016", 85923.0],
+      ["2017", 51277.0],
+      ["2018", 91347.0],
+      ["2019", 126255.0],
+      ["2020", 84925.0],
+      ["2021", 47398.0],
+      ["2022", 73385.0],
+      ["2023", 54541.0]
+    ],
+    "imports": [
+      ["2014", 6109.0],
+      ["2015", 3447.0],
+      ["2016", 3573.0],
+      ["2017", 1318.0],
+      ["2018", 1788.0],
+      ["2019", 1382.0],
+      ["2020", 1750.0],
+      ["2021", 3925.0],
+      ["2022", 6398.0],
+      ["2023", 2857.0]
+    ],
+    "per_capita_consumption": [["2019", 0.72], ["2020", 0.71], ["2021", 0.52], ["2022", 0.0]],
+    "production": [["2020/21", 54600.0], ["2021/22", 66600.0], ["2022/23", 61200.0], ["2023/24", 79500.0]],
+    "robusta_production": [["2020/21", 54600.0], ["2021/22", 66600.0], ["2022/23", 61200.0], ["2023/24", 79500.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Bouaké kiosk habit",
+      "d": "Bouaké has many small kiosks selling ground-coffee extraction, often with or without sugar, from early morning into the night.",
+      "src": "https://www.lebanco.net/news/43605-cote-divoire-le-cafe-noir-nourrit-bien-son-homme.html"
+    },
+    {
+      "n": "Class-linked formats",
+      "d": "Café noir is the everyday drink for many lower-income buyers, while wealthier consumers may choose capsules.",
+      "src": "https://perfectdailygrind.com/2026/01/specialty-coffee-culture-cote-divoire/"
+    },
+    {
+      "n": "Espresso-roast preference",
+      "d": "Ivorian buyers usually prefer a typical espresso roast and find very light, acidic roasts less appealing.",
+      "src": "https://perfectdailygrind.com/2026/01/specialty-coffee-culture-cote-divoire/"
+    },
+    {
+      "n": "Gbata gathering space",
+      "d": "O’gbata in Yopougon treats a wooden kiosk, called gbata, as a local gathering spot for coffee and cacao drinks.",
+      "src": "https://www.lemediacitoyen.com/retour-au-pays-deux-entrepreneurs-ivoiriens-lancent-ogbata/"
+    },
+    {
+      "n": "Grin as coffee pause",
+      "d": "In Abidjan’s Treichville, a grin is a corner kiosk where workers pause for a small, quiet café serré and social exchange.",
+      "src": "https://news.abidjan.net/articles/623300/animation-et-convivialite-dans-la-commune-ce-que-cachent-les-grins"
+    },
+    {
+      "n": "Street-cart drinking",
+      "d": "Abidjan’s red instant-coffee carts are a street tradition; many Ivorians mostly drink coffee outside the home.",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café brute",
+      "d": "Basic black coffee served by a small kiosk.",
+      "use": "Order the ordinary single glass before upgrading to a stronger dose.",
+      "src": "https://osetv.net/gagner-son-pain-grace-au-cafe-noir/"
+    },
+    {
+      "n": "Café latte",
+      "d": "Coffee with milk, sold as a richer street-cart option.",
+      "use": "Order the milkier cart drink at about twice the black-coffee price.",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    },
+    {
+      "n": "Café noir",
+      "d": "Black brewed coffee, the basic kiosk drink.",
+      "use": "Order the standard strong black coffee at a kiosk.",
+      "src": "https://www.lebanco.net/news/43605-cote-divoire-le-cafe-noir-nourrit-bien-son-homme.html"
+    },
+    {
+      "n": "Kɔɔfe",
+      "d": "Coffee in Dioula, the market lingua franca around Abidjan and Bouaké.",
+      "use": "Use in informal Dioula contexts to mean coffee.",
+      "src": "https://www.targumi.com/vocabulaire/dioula"
+    },
+    {
+      "n": "Nescafé",
+      "d": "Instant-coffee sachet, commonly Nescafé or a cheaper substitute.",
+      "use": "Order street-cart instant coffee by brand name.",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    },
+    {
+      "n": "Petit café serré",
+      "d": "A small coffee, often strong, taken as a quick pause.",
+      "use": "Order a short working pause at a grin or kiosk.",
+      "src": "https://news.abidjan.net/articles/623300/animation-et-convivialite-dans-la-commune-ce-que-cachent-les-grins"
+    },
+    {
+      "n": "Serré",
+      "d": "Strong black coffee, a concentrated dose.",
+      "use": "Ask for a stronger cup when you want more caffeine.",
+      "src": "https://osetv.net/gagner-son-pain-grace-au-cafe-noir/"
+    },
+    {
+      "n": "Top Lait / Olinda",
+      "d": "Budget instant-coffee options seen on Abidjan carts.",
+      "use": "Ask for a cheaper branded instant drink instead of Nescafé.",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Festival du café et du chocolat",
+      "d": "First Rwanda-Ivory Coast coffee-chocolate festival with tastings, trade stands and B2B sessions.",
+      "when": "October 2024",
+      "m": 10,
+      "city": "Abidjan",
+      "x": 2.086,
+      "y": -2.915,
+      "src": "https://www.aip.ci/aip-la-cote-divoire-et-le-rwanda-mettent-en-lumiere-leur-savoir-faire-en-matiere-de-cafe-et-de-chocolat/"
+    },
+    {
+      "n": "Festival du chocolat & du café d’Abidjan",
+      "d": "Fourth Festicca edition with tastings, contests, exhibitions and panels on local coffee-cocoa consumption.",
+      "when": "April 2026",
+      "m": 4,
+      "city": "Abidjan",
+      "x": 2.086,
+      "y": -2.915,
+      "src": "https://voiedefemme.net/2026/05/03/festival-du-chocolat-du-cafe-la-mise-en-valeur-du-cacao-ivoirien/"
+    },
+    {
+      "n": "Journées nationales du café et du cacao",
+      "d": "10th national coffee-cocoa days at the Parc des Expositions, with panels, trade meetings and exhibitions.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Abidjan-Port-Bouët",
+      "src": "https://www.fratmat.info/article/2644261/economie/cafe-cacao-la-transformation-locale-au-cur-des-jncc-2026"
+    },
+    {
+      "n": "Salon international du café",
+      "d": "First planned Sicafé at Caistab, with conferences, business meetings and a best-roaster contest.",
+      "when": "April 2020",
+      "m": 4,
+      "city": "Abidjan",
+      "x": 2.086,
+      "y": -2.915,
+      "src": "https://www.fratmat.info/article/201494/economie/salon-international-du-cafe-la-premiere-edition-lancee"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café Continent Man robusta, 250g",
+      "p": "4,000 FCFA",
+      "city": "Abidjan",
+      "src": "https://cafecontinent.com/cafes/nos-gammes/"
+    },
+    {
+      "n": "Glass of café noir",
+      "p": "100 FCFA",
+      "y": 2021,
+      "city": "Bouaké",
+      "src": "https://www.lebanco.net/news/43605-cote-divoire-le-cafe-noir-nourrit-bien-son-homme.html"
+    },
+    {
+      "n": "Street-cart café latte",
+      "p": "200 FCFA",
+      "y": 2024,
+      "city": "Abidjan",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    },
+    {
+      "n": "Street-cart café noir",
+      "p": "100 FCFA",
+      "y": 2024,
+      "city": "Abidjan",
+      "src": "https://www.infos.fr/en-direct/2024/08/10/vendeurs-de-cafe-dabidjan-evinces/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Caffé del Mondo",
+      "city": "Abidjan",
+      "d": "Buy Ivorian Man robusta and arabica blends, plus espresso, latte and frappé drinks.",
+      "web": "https://caffedelmondo.net/",
+      "src": "https://caffedelmondo.net/"
+    },
+    {
+      "n": "Café Continent",
+      "city": "Abidjan",
+      "d": "Buy specialty Ivorian robustas such as Man, Biankouma and Danané, in beans, ground or capsules.",
+      "web": "https://cafecontinent.com/",
+      "src": "https://cafecontinent.com/"
+    },
+    {
+      "n": "Couleur Café",
+      "city": "Abidjan",
+      "d": "Buy roasted Ivorian robusta and imported arabica, sold as a high-end coffee-shop brand.",
+      "web": "http://www.couleurcafe.ci",
+      "src": "https://en.wikipedia.org/wiki/Fabienne_Dervain"
+    },
+    {
+      "n": "Hamon Café",
+      "city": "Abidjan",
+      "d": "Ivorian roastery founded in 1997; buy coffee products including ginger and cocoa coffee lines.",
+      "web": "https://hamocafe.ci",
+      "src": "https://linkedin.com/company/cafehamon"
+    },
+    {
+      "n": "Le Coin Café",
+      "city": "Abidjan",
+      "d": "Buy Best Espresso 100% arabica beans, 1kg, for espresso-style brewing.",
+      "web": "https://lecoincafe.ci",
+      "src": "https://lecoincafe.ci/produit/best-espresso-grains-100-arabica/"
+    },
+    {
+      "n": "hELLO Café",
+      "city": "Abidjan",
+      "d": "Buy Abidjan-roasted Ivorian robusta: ground coffee, ginger coffee, beans, capsules and cold Gouro drinks.",
+      "web": "https://hellocafe.africa/",
+      "src": "https://hellocafe.africa/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Assinie plantation",
+      "y": "1881",
+      "s": 1881,
+      "d": "Arthur Verdier established the first 120-hectare coffee plantation at Assinie.",
+      "src": "https://www.fatom.org/pdf/guide_abidjan.pdf"
+    },
+    {
+      "n": "First Elima coffee plantation",
+      "y": "1881",
+      "s": 1881,
+      "d": "Arthur Verdier and Amédée Brétignière established an early coffee estate at Elima on Aby Lagoon using Liberian seed stock.",
+      "src": "https://www.reperci.org/what-we-do/products/coffee"
+    },
+    {
+      "n": "European coffee settlement",
+      "y": "1925",
+      "s": 1925,
+      "d": "European settler plantations expanded coffee across Abidjan, Grand-Bassam, Sassandra and other forest-zone concessions.",
+      "src": "https://www.reperci.org/what-we-do/products/coffee"
+    },
+    {
+      "n": "Plantation expansion",
+      "y": "1930",
+      "s": 1930,
+      "d": "Coffee estates were established at Bingerville, Gagnoa and Lahou, then later at Daloa and Bouaflé.",
+      "src": "https://www.reperci.org/what-we-do/products/coffee"
+    },
+    {
+      "n": "Colonial production rise",
+      "y": "1945",
+      "s": 1945,
+      "d": "Colonial coffee output rose from 22 tonnes in 1900 to 37,872 tonnes by 1945.",
+      "src": "https://www.fatom.org/pdf/guide_abidjan.pdf"
+    },
+    {
+      "n": "Third-largest coffee exporter",
+      "y": "1959",
+      "s": 1959,
+      "d": "With over 100,000 tonnes exported, Côte d’Ivoire ranked behind Brazil and Colombia.",
+      "src": "https://www.reperci.org/what-we-do/products/coffee"
+    },
+    {
+      "n": "Arabusta introduced",
+      "y": "1960s",
+      "s": 1960,
+      "d": "Arabusta was planted in the cooler mountains around Man at President Houphouët-Boigny’s initiative as a sweeter, milder coffee.",
+      "src": "https://dailyextraction.com/world/cote-divoire/tonkpi/"
+    },
+    {
+      "n": "Global top-three producer",
+      "y": "1970s",
+      "s": 1970,
+      "d": "Côte d’Ivoire was then the world’s third-largest coffee producer after Brazil and Colombia.",
+      "src": "https://perfectdailygrind.com/2026/01/specialty-coffee-culture-cote-divoire/"
+    },
+    {
+      "n": "Robusta production peak",
+      "y": "2000",
+      "s": 2000,
+      "d": "Robusta output reached 380,000 tonnes before civil conflict, ageing trees and cocoa conversion reduced production.",
+      "src": "https://dailyextraction.com/world/cote-divoire/"
+    },
+    {
+      "n": "Post-decline recovery",
+      "y": "2022",
+      "s": 2022,
+      "d": "Production rebounded to 94,900 tonnes, about a 50% increase from 62,190 tonnes in 2021.",
+      "src": "https://once.finances.gouv.ci/focus/"
+    },
+    {
+      "n": "Farmgate price increase",
+      "y": "2024",
+      "s": 2024,
+      "d": "The state raised the guaranteed coffee farmgate price from 900 to 1,500 FCFA per kilogram.",
+      "src": "https://once.finances.gouv.ci/focus/"
+    }
+  ],
+  "ritual": {"k": "touba", "recipe": "recipe:ci-451cab54"}
+}

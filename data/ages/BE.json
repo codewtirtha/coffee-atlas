@@ -1,0 +1,605 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "r": "bun"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "round",
+        "e": "#3b3a40",
+        "r": "long",
+        "x": [["frock", "#6f6558"], ["vest", "#5f6672"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#d9b679",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4, "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Vlaamse werkvrouw",
+          "Linen hemd, cotton jak or caraco over rok and onderrok, washable schort, white omslagdoek, linen cap over pinned hair, plain leather shoes, little jewellery.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "Vlaamse werkman",
+          "Plain linen shirt, waistcoat and close wool coat, knee breeches, wool stockings, low leather buckle shoes; simple cap, hair tied back, clean-shaven.",
+          "B",
+          [54, 56]
+        ],
+        "h": [
+          "Antwerpse stadswoning",
+          "Small, three-storey brick-and-sandstone house, once plastered and painted, with rectangular windows and a steep tiled roof.",
+          "B",
+          [53]
+        ],
+        "s": [
+          "Antwerpse herberg",
+          "Three storeys; plastered, painted masonry; steep tiled gable roof; street door and rectangular windows with wooden shutters.",
+          "B",
+          [52]
+        ],
+        "l": [
+          "Horse-drawn goods cart",
+          "Brown wooden four-wheel wagon with iron-rimmed wheels and sacks or barrels.",
+          "B",
+          [57, 58]
+        ],
+        "b": ["", "Horse-towed flat canal barge for bulky loads.", "B", [57, 58]]
+      }
+    },
+    "1850": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "tab"],
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "h": [
+          "Rijhuis",
+          "Modest two- to three-storey, two-bay brick terrace under a pitched roof; white-stone bands and arch stones, blue-limestone base, mostly arched openings, with rectangular ground-floor openings.",
+          "B",
+          [60]
+        ],
+        "s": [
+          "De Leeuw",
+          "Two storeys, brick walls with contrasting coloured brick, a hipped roof, rectangular openings beneath blind arch panels, and decorative iron anchors.",
+          "A",
+          [59]
+        ],
+        "l": ["Freight train", "Steam locomotive hauling goods wagons on iron rails.", "B", [61, 62]],
+        "b": ["Inland cargo barge", "Ordinary working boat on Belgium’s canals and rivers.", "B", [61, 62]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#e3cf9f", "n": "M", "h": "felt", "e": "#6b5a45", "r": "bun", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#4b6fa0",
+        "h": "felt",
+        "e": "#433f49",
+        "r": "crop",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 3,
+        "p": "row",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "n": 4, "l": "crate"},
+      "b": {"k": "barge"},
+      "t": [null, "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Robe évasée in cotton, fitted at the waist with a below-knee skirt, or a high-neck blouse and skirt; small hat, short or pinned-up hair, heeled sandals or pumps, gloves and modest jewellery.",
+          "B",
+          [66]
+        ],
+        "m": [
+          "Costume",
+          "A grey, brown or blue suit over a plain white shirt and tie, leather shoes; a dark felt hat, short neatly combed hair and either clean-shaven cheeks or a fine moustache.",
+          "B",
+          [66]
+        ],
+        "h": [
+          "Maison bruxelloise",
+          "A narrow attached row house, usually two to three storeys, with a street door, tall windows, pitched roof and rear garden; red-brown brick with pale stone trim.",
+          "B",
+          [64, 65]
+        ],
+        "s": [
+          "Le Cirio",
+          "Street-level café frontage beneath the 1909 shopfront, with a simplified glazed canopy braced by exterior tie-rods, installed in 1953.",
+          "B",
+          [63]
+        ],
+        "l": ["SNCB goods wagon", "Covered rectangular box wagon, four iron wheels, dark brown body.", "B", [67, 68]],
+        "b": ["Péniche", "Long, low steel canal barge with a boxy hull and small cabin.", "B", [67, 68]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#50719a",
+        "f": "sneak",
+        "x": [["jacket", "#4b6fa0"], ["cardigan", "#ccd2b3"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "row",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "front",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "row",
+        "w": "plank",
+        "c": "#7d9b72",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "a": "#3a3538",
+        "x": ["sign", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "barge"},
+      "t": ["espresso", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Tenue de ville",
+          "Bareheaded, shoulder-length hair loose or tied; cotton blouse, knit cardigan and weather coat over straight blue jeans, white sneakers; small stud earrings, little other jewellery.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "Tenue de ville",
+          "Short uncovered hair, clean-shaven or close stubble; pale blue shirt over a T-shirt, dark straight jeans, plain jacket and low white sneakers.",
+          "B",
+          [73, 75]
+        ],
+        "h": [
+          "Maison bruxelloise",
+          "Narrow attached two- or three-storey brick house, red-brown façade, slate-covered pitched gable roof, tall rectangular windows and a street door; compact front, small rear garden.",
+          "A",
+          [71, 72]
+        ],
+        "s": [
+          "Lil Bouche",
+          "Ground-floor café in a narrow old-town building beneath a painted gable; green carved timber shopfront, arched doorway and leaded-glass windows, gold lettering, small black awning and wall lantern.",
+          "B",
+          [70]
+        ],
+        "l": ["Articulated lorry", "White cab, long box trailer, black multi-axle wheels.", "B", [76, 77]],
+        "b": ["Binnenschip", "Long low steel cargo barge with aft wheelhouse and open hold.", "B", [76, 77]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "pour", "r": "clerk"}],
+      "th": ["sack", "scale"],
+      "l_l": {"k": "handcart"},
+      "sky": "grey",
+      "snd": ["sack", "paper", "wheels", "machine"],
+      "at": [51.22, 4.4],
+      "say": {"x": [1, "Antwerp, Austrian Netherlands, not Belgium (then).", [35, 36]]}
+    },
+    "1": {
+      "in": "works",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "worker"},
+        {"g": "point", "h": "pot"},
+        {"g": "point", "h": "scoop", "r": "worker"}
+      ],
+      "no": ["packets", "tent"],
+      "th": ["roaster", "fire", "bottle", "sack"],
+      "sky": "day",
+      "snd": ["beans", "steam", "chairs", "fire"],
+      "nm": "De Schutter coffee roastery, Antwerp",
+      "sg": "Beyers",
+      "at": [51.22, 4.4],
+      "say": {
+        "p": [
+          "De Schutter coffee roastery, Antwerp",
+          "A broad two-storey red-brick range under a pitched roof, with high double loading doors and small regularly spaced windows; brick stores on either side and a cobbled yard in front.",
+          "C",
+          [37, 38]
+        ],
+        "t": [
+          "Emmerich spherical roaster",
+          "Iron globe, about waist-high, turning over a fire; hopper and discharge opening, with hand crank. Plain paper coffee bag: folded, unprinted, tan, hand-filled, about hand-sized beside a worker.",
+          "B",
+          [39, 40]
+        ],
+        "x": [1, "Founded in Antwerp, not Puurs; 1880.", [37, 36]]
+      }
+    },
+    "2": {
+      "who": [{"g": "serve", "h": "scroll"}, {"g": "read", "h": "ledger", "r": "clerk"}],
+      "no": ["cups"],
+      "th": ["scroll", "tins", "filter"],
+      "sky": "day",
+      "snd": ["steps", "paper", "voices"],
+      "wd": "Loi réalisant le transfert à la Belgique",
+      "say": {
+        "t": [
+          "Transfer Act",
+          "Printed paper bill, folded or stacked, black type on pale paper, hand-held; the Rombouts filter belongs to 1958.",
+          "B",
+          [41, 3]
+        ],
+        "x": [0, "15 November 1908: Belgium assumed sovereignty.", [41, 42]]
+      }
+    },
+    "3": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "filter"},
+        {"g": "pour", "h": "kettle", "r": "visitor"},
+        {"g": "drink", "h": "cup", "r": "visitor"}
+      ],
+      "no": ["cups"],
+      "th": ["filter", "kettle", "letter"],
+      "sky": "grey",
+      "snd": ["steps", "market", "voices", "water"],
+      "nm": "Expo 58, Heysel, Brussels",
+      "wd": "The Rombouts Filter",
+      "at": [50.897, 4.339],
+      "say": {
+        "p": [
+          "Expo 58, Heysel, Brussels",
+          "The fair spread across broad grounds with concrete walkways and modern exhibition halls; the reused Centenary Palace had a temporary façade with stars and a peace dove, among pavilions and open paths.",
+          "B",
+          [43]
+        ],
+        "t": [
+          "Rombouts Filter",
+          "Hand-sized, open-topped tapered plastic cup holding ground coffee between two paper layers; it rests on a drinking cup as hot water is poured through. Pale neutral material, no lever, valve, gauge or powered machine.",
+          "A",
+          [3]
+        ],
+        "x": [0, "1958; Expo 58, Heysel, Brussels.", [3, 43]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "b": {"n": 6, "p": "block", "w": "tin", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l", "x": ["col"]},
+      "who": [{"g": "read", "h": "ledger"}, {"g": "pour", "h": "cup"}, {"g": "serve", "h": "cup"}],
+      "pw": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#8a5a38", "r": "long", "x": [["cardigan", "#efe4c9"]]},
+      "pm": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "x": [["jacket", "#433f49"], ["cardigan", "#b7c6b0"]]
+      },
+      "no": ["cups"],
+      "th": ["computer", "tray"],
+      "sky": "day",
+      "snd": ["type", "machine", "river", "cups"],
+      "nm": "De Bijenkorf, Rotterdam",
+      "sg": "De Bijenkorf",
+      "wd": "Senseo",
+      "o": "NL",
+      "at": [51.92, 4.479],
+      "say": {
+        "p": [
+          "De Bijenkorf, Rotterdam",
+          "An 85 m long, 60 m wide, six-level rectangular block with a flat roof, pale travertine honeycomb upper walls, slit windows, and dark-granite ground-level columns.",
+          "B",
+          [44, 45]
+        ],
+        "w": [
+          "",
+          "Two campaign figures: a male Philips appliance maker and a female Douwe Egberts pad maker meet, then brew together as home users.",
+          "C",
+          [44]
+        ],
+        "t": [
+          "Senseo Crema",
+          "Bowed tabletop appliance, 32 cm long by 23 wide, 33 high; molded plastic, metal and electronics; original colors black, white or blue.",
+          "A",
+          [46, 47]
+        ],
+        "x": [0, "Netherlands, 2001; Belgium, 2002.", [44, 47]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["orn"],
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "weigh", "h": "filter", "r": "barista"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "point"}],
+      "pm": {
+        "g": "jumper",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#50719a",
+        "r": "long",
+        "f": "sneak",
+        "x": [["apron", "#dccaa4"]]
+      },
+      "th": ["espresso", "scale", "tray", "grinder2", "sack"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "water", "cups"],
+      "nm": "MOK Specialty Coffee Roastery & Bar, Brussels",
+      "wd": "MOK",
+      "at": [50.853, 4.342],
+      "say": {
+        "p": [
+          "MOK Specialty Coffee Roastery & Bar, Brussels",
+          "A street-level shop in an old Art Nouveau row building, with sculpted timber shopfront and large windows; several upper storeys, masonry walls and a tiled pitched roof.",
+          "B",
+          [48, 49]
+        ],
+        "w": [
+          "Three adults",
+          "A barista measures grounds at the shared bar and serves; two guests sit at the front window, one sampling filter coffee, one espresso.",
+          "C",
+          [48, 49]
+        ],
+        "t": [
+          "MOK's La Marzocco Linea PB",
+          "Two-group, horizontal stainless-steel espresso machine, box-shaped body, twin group heads, controls, cup rail and drip tray; two Mythos1 grinders and tall EK43 for filter stand alongside.",
+          "B",
+          [48, 49]
+        ],
+        "x": [0, "MOK opened at 196 Rue Antoine Dansaert in 2016.", [48, 49]]
+      }
+    }
+  },
+  "f": [
+    [1831, 9999, "flag-of-belgium", "Flag of Belgium", 0],
+    [1880, 1908, "flag-of-belgium", "National flag of Belgium", 0],
+    [2000, 9999, "flag-of-belgium", "National flag of Belgium", 0]
+  ],
+  "far": {
+    "NL": {
+      "n": "Netherlands",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "nl",
+      "la": 52.422,
+      "g": "no",
+      "f": [
+        [1572, 1795, "prinsenvlag", "Prince's Flag (Prinsenvlag)", 0],
+        [1652, 1806, "statenvlag", "States' Flag (Statenvlag)", 0],
+        [1661, 1699, "statenvlag", "States Flag (Statenvlag)", 0],
+        [1937, 9999, "flag-of-the-netherlands", "National flag of the Netherlands", 0],
+        [2000, 9999, "flag-of-the-netherlands", "Dutch national flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#f6f0e1",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "r": "long",
+            "f": "sneak",
+            "x": [["jacket", "#50719a"], ["bag", "#8a5a38"]]
+          },
+          "m": {"g": "tee", "c": "#f6f0e1", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+          "h": {
+            "n": 2,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#e6cfae",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#efe6d2",
+            "r": "flat",
+            "o": "wide",
+            "a": "#7d9b72",
+            "x": ["awn"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#567f4d"},
+          "b": {"k": "barge"},
+          "say": {
+            "w": [
+              "Dameslook",
+              "Bare head, loose hair; white cotton T-shirt, light-wash wide-leg jeans and denim jacket, white sneakers; small crossbody bag, no prominent jewellery.",
+              "B",
+              [
+                "https://www.peek-cloppenburg.nl/nl/s/tips/modelexicon/streetstyle",
+                "https://www.visitingthedutchcountryside.com/general-information/packing-list-holland-netherlands-women"
+              ]
+            ],
+            "m": [
+              "Herenlook",
+              "Uncovered head, short hair; white T-shirt under a grey hoodie, blue straight-leg jeans and low white sneakers; casual cotton jersey and denim, clean-shaven, no prominent jewellery.",
+              "B",
+              [
+                "https://www.peek-cloppenburg.nl/nl/s/tips/modelexicon/streetstyle",
+                "https://dutchreview.com/culture/dutch-quirk-8-dress-the-same"
+              ]
+            ],
+            "h": [
+              "Rijtjeshuis",
+              "Modest two- or three-storey family house in a continuous row, sharing side walls, with its own street door and front and back gardens; repeated, compact rectangular façades.",
+              "A",
+              [
+                "https://longreads.cbs.nl/the-netherlands-in-numbers-2025/how-many-homes-are-there-in-the-netherlands",
+                "https://access-nl.org/housing-netherlands/housing"
+              ]
+            ],
+            "s": [
+              "Lot Sixty One",
+              "Compact, street-level corner coffee bar; angled glass entrance, tall windows along canal and street, broad dark-green awning over the canal window, benches outside.",
+              "A",
+              [
+                "https://www.brian-coffee-spot.com/2019/04/04/lot-sixty-one-coffee-roasters",
+                "https://caffeinehunter.com/city/amsterdam"
+              ]
+            ],
+            "l": [
+              "Vrachtwagen",
+              "Articulated tractor and closed semi-trailer on rubber tyres, the leading land-freight mode.",
+              "A",
+              [
+                "https://www.kimnet.nl/mobiliteitsbeeld/kerncijfers-mobiliteit-2026/goederenvervoer",
+                "https://www.cbs.nl/en-gb/news/2026/27/lower-volume-of-goods-transported-by-road-in-2025"
+              ]
+            ],
+            "b": [
+              "Binnenvaartschip",
+              "Long cargo barge on the inland waterways.",
+              "A",
+              [
+                "https://www.kimnet.nl/mobiliteitsbeeld/kerncijfers-mobiliteit-2026/goederenvervoer",
+                "https://www.cbs.nl/en-gb/news/2026/27/lower-volume-of-goods-transported-by-road-in-2025"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

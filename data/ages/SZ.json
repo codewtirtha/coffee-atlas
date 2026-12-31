@@ -1,0 +1,235 @@
+{
+  "ages": {
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#2f7d74",
+        "q": "print",
+        "n": "L",
+        "f": "sandal",
+        "x": [["shawl", "#7a4f33"], ["beads", "#3f8450"]]
+      },
+      "m": {"g": "wrap", "c": "#2f2b30", "s": "n", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "turf",
+        "c": "#96693f",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "hip",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck"},
+      "say": {
+        "w": [
+          "Lihiya",
+          "Printed cotton waist wrap with shoulder cloth over a cowhide sidvwaba; a married woman’s hair raised in sicolo, small beads at the neck, leather sandals.",
+          "B",
+          [35, 36]
+        ],
+        "m": [
+          "Lihiya",
+          "Bold red, white and black printed cloth, one length knotted at the shoulder and another at the waist, hide emajobo over it; short natural hair, clean-shaven, leather sandals.",
+          "B",
+          [35, 36]
+        ],
+        "h": [
+          "Indlu",
+          "Compact round hut, sapling frame with sod walls smoothed in brown clay, separate steep grass-thatch roof, one low doorway and few glazed openings; earth-brown and straw-gold.",
+          "B",
+          [33, 34]
+        ],
+        "s": [
+          "Sitolo",
+          "One storey, freestone walls, low hipped corrugated-iron roof, broad veranda on plain posts; timber door and small shaded windows, pale stone and dull grey roof.",
+          "B",
+          [31, 32]
+        ],
+        "l": [
+          "Road Motor Services bus",
+          "Freight-and-passenger road bus on rubber tyres, plain light body and dark tyres, carrying loads over gravel roads.",
+          "B",
+          [37, 38]
+        ]
+      }
+    },
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "hive",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "say": {
+        "h": [
+          "Indlu",
+          "Compact beehive hut, bent wattle framework roped with dry grass thatch and a top-knot, low crawl doorway, straw-brown roof and clay earthwork.",
+          "B",
+          [37]
+        ],
+        "l": ["Goods lorry", "Motor truck with enclosed cab and open cargo bed, used on the road network.", "B", [39]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#e3cf9f", "n": "M", "s": "s"},
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#a99c86", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "tarp", "c": "#efe9da", "t": "#a5382b"},
+      "say": {
+        "w": [
+          "Everyday dress",
+          "A blouse with a skirt or slacks, or a simple dress, in cotton or synthetic cloth, solid or printed; hair uncovered or tied back, flat shoes, little jewellery.",
+          "B",
+          [42, 43]
+        ],
+        "m": [
+          "Everyday dress",
+          "A button-down or African-style shirt with long, dark or neutral trousers; short hair, usually no headwear, a clean-shaven face, and clean, polished shoes.",
+          "B",
+          [42, 43]
+        ],
+        "h": [
+          "Umuti",
+          "A small, single-storey detached home, usually cement-block or brick walls, a sloping grey corrugated-metal roof, steel-framed windows and a plain door; rural homesteads may add older thatched huts.",
+          "B",
+          [40, 41]
+        ],
+        "l": [
+          "Road lorry",
+          "A medium rigid cargo truck with a cab, covered or open load bed and four or more wheels, commonly white or another fleet colour.",
+          "B",
+          [44, 45]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "pour", "h": "hoe"}],
+      "no": ["roaster"],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "steps", "press"],
+      "nm": "Mabuda Farm, Siteki",
+      "at": [-26.453, 31.947],
+      "say": {
+        "p": [
+          "Mabuda Farm, Siteki",
+          "A small plot lies on the Lubombo slope, with young coffee trees in a short row.",
+          "C",
+          [8, 24]
+        ],
+        "x": [0, "1959; Mabuda, Siteki, then Swaziland (now Eswatini).", [8, 24]]
+      }
+    },
+    "1": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "point", "h": "ledger"}],
+      "th": ["ledger", "ink", "seeds"],
+      "sky": "day",
+      "snd": ["pen", "paper", "chairs", "birds"],
+      "at": [-25.961, 31.247],
+      "say": {"x": [0, "1961; Piggs Peak, then Swaziland, now Eswatini.", [25, 26]]}
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "crate", "hoe"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "voices", "leaves"],
+      "at": [-26.465, 31.945],
+      "say": {"x": [0, "2010; Mabuda Farm, Siteki, Eswatini.", [8, 27]]}
+    },
+    "3": {
+      "who": [{"g": "plant", "h": "plant", "r": "founder"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "hoe", "sack"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "voices", "leaves"],
+      "at": [-26.546, 31.41],
+      "say": {"x": [0, "2017; eLwandle chiefdom, Eswatini.", [28, 29]]}
+    },
+    "4": {
+      "who": [{"g": "plant", "h": "plant", "r": "founder"}, {"g": "hoe", "h": "hoe", "r": "partner"}],
+      "no": ["roaster"],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds"],
+      "sg": "Eswatini Coffee",
+      "at": [-26.546, 31.41],
+      "say": {"x": [0, "Coffee initiative began 2017; company founded 2018.", [2, 29]]}
+    },
+    "5": {
+      "who": [{"g": "lift", "h": "basket", "r": "worker"}, {"g": "point", "h": "plant"}],
+      "no": ["roaster"],
+      "th": ["basket", "seedling", "cups"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "steps", "hoe"],
+      "at": [-26.465, 31.945],
+      "say": {"x": [0, "Coffee brand launched 2019; roastery followed in 2020.", [8, 5]]}
+    },
+    "7": {
+      "who": [{"g": "lift", "h": "scoop", "r": "roaster"}, {"g": "point", "h": "tray", "w": 0}],
+      "th": ["bottle", "roaster"],
+      "sky": "day",
+      "snd": ["beans", "machine", "cups"],
+      "sg": "Green Shed",
+      "at": [-26.465, 31.945]
+    }
+  },
+  "f": [
+    [1903, 1967, "flag-of-the-united-kingdom", "Union Jack (United Kingdom)", 0],
+    [2000, 9999, "flag-of-eswatini", "National flag of Swaziland/Eswatini", 0]
+  ]
+}

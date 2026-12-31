@@ -1,0 +1,506 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#cda873",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "shutter",
+        "x": ["ver", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "outrigger", "s": 1},
+      "say": {
+        "h": [
+          "Koiari house",
+          "Small timber-and-bamboo dwelling, raised on poles, woven leaf walls, steep grass-thatch roof, low doorway and few openings; natural tan walls, dark brown roof.",
+          "B",
+          [29, 65]
+        ],
+        "s": [
+          "Goldie’s store",
+          "Low single-storey timber shop, broad corrugated-iron roof and shaded verandah, plank door, shuttered windows, weathered brown boards and dull grey roof, with an oil lamp.",
+          "C",
+          [63, 64]
+        ],
+        "l": [
+          "Papuan carrier",
+          "One person straps a 35–45-pound load to the back for the rough inland tracks.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["Lagatoi", "Large double-hulled sailing canoe with a platform and mast.", "B", [66, 67]]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "schooner"},
+      "say": {
+        "h": [
+          "Haus",
+          "A small, low round house of bound wood poles, with low walls, a grass-thatched roof, tiny doorway and no chimney.",
+          "B",
+          [68, 69]
+        ],
+        "l": ["Carrier", "A human porter on foot, carrying about 20 kg along steep inland tracks.", "B", [70, 71]],
+        "b": ["", "Trading schooner.", "B", [70, 71]]
+      }
+    },
+    "1960": {
+      "w": {"g": "hubbard", "c": "#e3cf9f", "n": "L", "f": "sandal"},
+      "m": {"g": "tee", "c": "#cbbfd0", "l": "shorts", "d": "#5f6672", "s": "s", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Meri blouse",
+          "A loose, long cotton pullover, hip- or knee-length, over a printed cloth skirt or laplap; bareheaded, hair tied back, simple sandals, little jewellery.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "",
+          "A cotton shirt or T-shirt with short trousers or a cloth laplap; short hair, bareheaded, clean-shaven, sandals or bare feet, no prominent jewellery.",
+          "B",
+          [75, 74]
+        ],
+        "h": [
+          "Haus",
+          "A small Highlands family dwelling, raised on posts, with woven plant-fibre walls, a steep thatched roof, a low doorway and few or no windows; brown walls, pale grass roof.",
+          "B",
+          [20, 72]
+        ],
+        "l": [
+          "Highlands truck",
+          "Medium or heavy freight lorry on rubber tyres, carrying coffee sacks; plain, dust-marked body.",
+          "B",
+          [76, 77]
+        ],
+        "b": ["", "Coastal freighter: Steel cargo ship.", "B", [76, 77]]
+      }
+    },
+    "2000": {
+      "w": {"g": "hubbard", "c": "#e3cf9f", "n": "K", "f": "sandal"},
+      "m": {"g": "tee", "c": "#e3cf9f", "l": "shorts", "d": "#c4452f", "q": "print", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Meri blouse",
+          "A loose cotton blouse, hip- or knee-length, worn with a loose skirt; bareheaded, black hair tied back, flat rubber sandals and little jewellery; bright printed cloth.",
+          "B",
+          [73, 78]
+        ],
+        "m": [
+          "T-shirt",
+          "A short-sleeved shirt with knee-length shorts, plain or printed; bareheaded, closely cut black hair, clean-shaven, wearing rubber sandals.",
+          "C",
+          [79, 80]
+        ],
+        "h": [
+          "Haus",
+          "A compact family dwelling with timber posts and woven cane walls, topped by a steep kunai-grass roof; low doorway, few small openings; newer homes may use sawn timber and corrugated iron.",
+          "B",
+          [72, 20]
+        ],
+        "l": ["Flatbed truck", "Bagged coffee rides from the Highlands on a road lorry with black tyres.", "B", [81, 82]],
+        "b": ["Coastal cargo boat", "Sacks travel by sea toward Lae.", "B", [81, 82]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "point", "h": "scroll", "r": "page"}],
+      "th": ["ink", "letter"],
+      "sky": "day",
+      "snd": ["pen", "paper", "birds", "wind"],
+      "wd": "Annual Report on British New Guinea",
+      "at": [-9.479, 147.15],
+      "say": {"x": [1, "British New Guinea, not Papua New Guinea.", [28, 9]]}
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "write", "h": "pen"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Warirata staff sanatorium, Sogeri plateau above Laloki Gorge",
+      "at": [-9.417, 147.4],
+      "say": {
+        "p": [
+          "Warirata staff sanatorium, Sogeri plateau above Laloki Gorge",
+          "A low, raised, single-storey bungalow in the nearby Sogeri style, with palm-slab floor, mat walls, grass roof and broad veranda; coffee rows on the cleared ridge, grassed slope and valley beyond.",
+          "B",
+          [29, 30]
+        ],
+        "t": [
+          "Arabica coffee seedlings",
+          "Slim green starts with paired leaves and dark root soil, set in a straight nursery row beside a short-handled iron hoe with a wooden shaft, knee-high to the planter.",
+          "C",
+          [29, 9]
+        ],
+        "x": [1, "British New Guinea, not Papua New Guinea.", [29, 9]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "q": 1,
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "planter"}, {"g": "hoe", "h": "hoe", "w": 0, "r": "worker"}],
+      "sex": "m",
+      "th": ["seedling", "hoe", "basket", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "hoe", "leaves"],
+      "nm": "Sangara coffee plots, Sangara, Oro Province",
+      "at": [-8.823, 148.102],
+      "say": {
+        "p": [
+          "Sangara coffee plots, Sangara, Oro Province",
+          "Cleared planting ground on Mount Lamington’s northern foothills; a low, single-storey local-material hut with a thatched roof faces the rows, forest rising behind and rough earth underfoot.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Indigenous Papuan male statutory workers plant and tend the coffee under the coercive Native Plantations scheme; bare-chested, uncovered natural hair, bark-cloth loin wraps and bare feet, carrying seedlings and hand tools; this assigned labor was forced.",
+          "B",
+          [33, 31]
+        ]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "point", "h": "plant", "r": "officer"}],
+      "th": ["seedling", "branch", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "hoe", "voices"],
+      "nm": "Department of Agriculture experimental station, Wau",
+      "at": [-7.339, 146.717],
+      "say": {
+        "p": [
+          "Department of Agriculture experimental station, Wau",
+          "A five-acre trial block in the mountainous goldfields valley; a modest one-storey timber field office with a corrugated-iron roof and verandah faces the planted ground, rugged wooded slopes beyond.",
+          "B",
+          [36, 37]
+        ],
+        "t": [
+          "Blue Mountain Typica",
+          "Coffea arabica, a compact shrub with narrow leaves, horizontal branches and bronze young tips; seedlings set in the five-acre trial with a hand spade and hoe. Later cherries go in hand-carried woven baskets.",
+          "B",
+          [35, 38]
+        ],
+        "x": [0, "1928 Wau experimental Arabica plot; later sold to Wilde in 1931.", [36, 39]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "shutter",
+        "x": ["ver", "tab"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "rake", "r": "worker"}],
+      "pm": {"g": "shirt", "c": "#b9a472", "l": "shorts", "d": "#6f6558", "h": "felt", "e": "#6b5a45", "m": 1, "f": "bare"},
+      "no": ["rows"],
+      "th": ["seedling", "branch", "hoe", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "beans", "birds"],
+      "nm": "Aiyura Highlands Agricultural Experiment Station, Aiyura Valley near Kainantu",
+      "at": [-6.341, 145.904],
+      "say": {
+        "p": [
+          "Aiyura Highlands Agricultural Experiment Station, Aiyura Valley near Kainantu",
+          "A one-storey timber field cottage, broad low gabled corrugated-iron roof, shaded veranda, central door and shuttered windows; cleared nursery beds slope across grass, forest at left and open terraces at right.",
+          "C",
+          [9, 40]
+        ],
+        "w": [
+          "Named officer, his wife, and a small local crew",
+          "Bill Brechin plants coffee seedlings; Mrs. Brechin assists; local men clear and tend beds. Brechin wears khaki cotton shirt and shorts, felt sunhat, socks, leather boots; she wears a cotton work dress, sunhat and boots.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Blue Mountain Arabica (Typica)",
+          "A small upright coffee seedling with narrow leaves, bronze tips and horizontal branches, ankle-high beside a person; rows in earthen nursery beds under woven grass shade; a wooden-handled iron spade rests nearby.",
+          "B",
+          [9, 38]
+        ],
+        "x": [
+          1,
+          "1937 Aiyura trial, not conclusively the Highlands’ first coffee; Chimbu mission plantings may have preceded it.",
+          [9, 42]
+        ]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "block",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "scroll", "w": 0}, {"g": "read", "h": "ledger", "w": 0}, {"g": "point", "h": "pot", "w": 0}],
+      "sex": "m",
+      "th": ["scroll", "ledger", "sack"],
+      "sky": "day",
+      "snd": ["paper", "pen", "chairs", "street"],
+      "nm": "Farmers and Settlers Association building, Goroka",
+      "at": [-6.085, 145.387],
+      "say": {
+        "p": [
+          "Farmers and Settlers Association building, Goroka",
+          "A two-storey red-brick streetfront, low corrugated-iron roof, ground-floor door and upper apartment windows; footpath and town road, with street trees and neighboring shops framing the block.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "Six men: Lloyd Hurrell, Dick Hagon and David Falconer, planter-growers; Mr. Conroy, government officer; Bono Azanifa and Salain Sakaen, local coffee growers.",
+          "C",
+          [43, 45]
+        ],
+        "t": [
+          "Coffee Marketing Board Ordinance, 1964",
+          "A thin printed-paper volume, dark cloth cover, open on a waist-high wooden table beside a ruled ledger; a jute coffee sack and a small sample of green beans stand nearby, knee-high beside a seated member.",
+          "C",
+          [38]
+        ],
+        "x": [0, "Legislation in 1963; board appointed in March 1964 and operating in 1964; Goroka.", [38, 45]]
+      }
+    },
+    "6": {
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "director"}],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#b9a472", "s": "s", "h": "felt", "e": "#6b5a45", "f": "boot"},
+      "sex": "m",
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["steps", "leaves", "pen"],
+      "at": [-6.343, 145.908],
+      "say": {
+        "w": [
+          "Two male staff",
+          "A director coordinates the programme; a soils specialist checks the coffee plots. Cotton field shirts, khaki trousers, broad-brimmed hats, short hair and leather work boots; one carries a notebook, the other a soil auger.",
+          "C",
+          [46, 38]
+        ],
+        "x": [
+          1,
+          "March 1986; Coffee Research Institute at Aiyura, Eastern Highlands. The Coffee Industry Corporation did not yet exist.",
+          [38, 47]
+        ]
+      }
+    },
+    "8": {
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "pour", "h": "box", "r": "worker"}],
+      "th": ["roaster", "packets"],
+      "sky": "day",
+      "snd": ["machine", "beans", "fire"],
+      "say": {"x": [0, "2002 small-roast division start; Kongo Coffee, Simbu.", [48, 49]]}
+    },
+    "9": {
+      "who": [{"g": "lift", "h": "scroll", "w": 0}, {"g": "point", "h": "pot", "w": 0}, {"g": "serve", "h": "sack", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49"},
+      "sex": "m",
+      "th": ["scroll", "certificate", "crate", "sack"],
+      "sky": "day",
+      "snd": ["paper", "pen", "sack", "grinder"],
+      "at": [-5.632, 143.888],
+      "say": {
+        "w": [
+          "",
+          "One man, founder Patrick Komba, presents the licence beside the mill; pale long-sleeved collared shirt of light cloth, dark trousers, leather shoes, short hair, bareheaded, paper in hand.",
+          "B",
+          [50, 51]
+        ],
+        "t": [
+          "CIC export licence",
+          "A small rectangular paper certificate with black print and signature, hand-held; beside it, one tan, coarse-woven 60-kg hessian export sack, hip-high.",
+          "C",
+          [50, 38]
+        ]
+      }
+    },
+    "10": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "wave"}, {"g": "walk", "r": "delegate"}, {"g": "pour", "h": "kettle", "r": "host"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#7c5a44", "n": "M"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49"},
+      "th": ["microphone", "kettle", "chairs", "cups"],
+      "sky": "grey",
+      "snd": ["voices", "cups", "grinder"],
+      "nm": "PNG International Convention Centre, Port Moresby",
+      "at": [-9.426, 147.187],
+      "say": {
+        "p": [
+          "PNG International Convention Centre, Port Moresby",
+          "Broad, low-rise modern complex with pale walls, a glazed central entrance, high window bands and a shallow roofline; paved forecourt, parking and lawns at either side, Parliament precinct nearby.",
+          "C",
+          [53, 54]
+        ],
+        "w": [
+          "Over 300",
+          "Speakers present from the front; growers, exporters, legislators, officials and business delegates listen and visit expo booths.",
+          "B",
+          [53, 55]
+        ],
+        "t": [
+          "Trade Expo tables",
+          "Waist-high rectangular stands with dark cloth, small coffee packs and bowls of beans; tasting bowls, spoons, kettle and small cups, all hand- to table-sized; brewed samples served in cups.",
+          "C",
+          [53, 56]
+        ]
+      }
+    },
+    "11": {
+      "who": [{"g": "lift", "h": "scroll", "w": 0}],
+      "th": ["certificate", "scroll", "crate", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "sack", "rain", "street"],
+      "at": [-5.858, 144.243],
+      "say": {
+        "t": [
+          "CIC registration certificate",
+          "A single A4 white-paper rectangle with printed fields and licence conditions on the reverse, held across two hands at waist height; beside it, one thigh-high 60-kg double-jute coffee sack, tan and coarse.",
+          "B",
+          [58, 59]
+        ],
+        "x": [1, "April 2024; Togoba Kofi Ltd, Mt Hagen. August 8 product launch is later.", [60, 61]]
+      }
+    }
+  },
+  "f": [
+    [1884, 1899, "service-flag-of-german-new-guinea", "Service flag of German New Guinea Company", 3],
+    [1884, 1971, "flag-of-the-united-kingdom-1-2", "Flag of the United Kingdom", 0],
+    [1888, 1906, "flag-of-british-new-guinea-18881906", "Flag of British New Guinea", 0],
+    [1906, 1942, "flag-of-the-territory-of-papua", "Territory of Papua", 0],
+    [1921, 1942, "flag-of-the-territory-of-new-guinea", "Territory of New Guinea", 0],
+    [1921, 1942, "flag-of-australia", "Australian Blue Ensign", 3],
+    [1964, 1975, "flag-of-australia", "Australia (Commonwealth Blue Ensign)", 3],
+    [1971, 1999, "flag-of-papua-new-guinea", "Papua New Guinea", 0],
+    [2000, 2026, "flag-of-papua-new-guinea", "National Flag of Papua New Guinea", 0]
+  ]
+}

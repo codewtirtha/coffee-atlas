@@ -1,0 +1,357 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "flat",
+        "o": "shutter",
+        "d": "#7d9b72",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "camel", "c": "#c9a06a", "l": "bale"},
+      "b": {"k": "galleon"},
+      "say": {
+        "h": [
+          "Housh",
+          "Compact one-storey courtyard home, rough limestone walls lime-plastered white, flat palm-trunk roof, inward-facing rooms, tiny street openings, plain wooden door and green shutters.",
+          "B",
+          [32, 43]
+        ],
+        "l": ["Camel", "Tan single-humped dromedary with a padded pack saddle and tied bundles.", "B", [44, 45]],
+        "b": ["", "Wooden Mediterranean merchant ship with mast and sail.", "B", [44, 45]]
+      }
+    },
+    "1850": {
+      "w": {"g": "blouse", "c": "#b7c6b0", "l": "trouser", "d": "#6f6558", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "fez",
+        "e": "#2f2b30",
+        "f": "sandal",
+        "x": [["shawl", "#f6f0e1"]]
+      },
+      "h": {"n": 2, "p": "court", "f": 1, "w": "stone", "c": "#f4ead2", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f7f0e0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["tab", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Barracan",
+          "White outer wrap drawn over covered hair and body, leaving one eye visible; beneath, a plain loose blouse and trousers, with simple leather slippers and little conspicuous jewellery.",
+          "B",
+          [46, 48]
+        ],
+        "m": [
+          "Qamis and sirwal",
+          "Loose cotton shirt and trousers, with a wool barracan wrapped over the shoulders; white fez, and leather sandals.",
+          "B",
+          [49, 46]
+        ],
+        "h": [
+          "Housh",
+          "Compact two-storey courtyard house, thick sandy limestone walls limewashed white, flat roof, small street windows and a heavy wooden door opening through a bent passage to the inner court.",
+          "B",
+          [43, 47]
+        ],
+        "s": [
+          "Qahwa",
+          "A low, white-plastered souk front beneath a flat roof, its broad doorway open to the street; patrons sit outside, with an electric streetlamp nearby.",
+          "B",
+          [46]
+        ],
+        "l": ["Dromedary camel", "Tawny, single-humped, with a pack saddle and tied bales in a caravan.", "B", [50, 51]],
+        "b": ["", "Coastal steamship.", "B", [50, 51]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#6f6558", "n": "M", "s": "s"},
+      "m": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "r": "crop",
+        "x": [["jacket", "#8a7560"], ["tie", "#2f3d5c"]]
+      },
+      "h": {"n": 2, "p": "court", "w": "brick", "c": "#ad6246", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Farashiya",
+          "A long white cotton or silk wrap covering the body and head, worn outdoors over ordinary clothes; hair concealed, with the face mostly covered. Simple shoes and little visible jewellery complete this working-day look.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "Western suit",
+          "A collared shirt, jacket and straight trousers in ordinary woven cloth, with a narrow tie and leather shoes; short hair and usually clean-shaven. Urban men also wore traditional clothes, but Western dress was common in the city.",
+          "B",
+          [56, 57]
+        ],
+        "h": [
+          "Haush",
+          "A modest, low two-storey home, often a compact two- or three-room unit with an inner courtyard; brick or stone walls faced with cement, small street openings and a flat roof.",
+          "B",
+          [52, 53]
+        ],
+        "l": ["Lorry", "A motor truck carrying goods on the expanding coastal roads.", "B", [58, 59]],
+        "b": ["", "Merchant cargo ship at Tripoli’s Mediterranean port.", "B", [58, 59]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#50719a", "l": "trouser", "d": "#50719a"},
+      "m": {"g": "shirt", "c": "#50719a", "l": "trouser", "d": "#50719a"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "m": "concrete",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "t": ["espresso", "c", "#fffaf0"],
+      "say": {
+        "w": ["", "A long-sleeved top over jeans or straight trousers, the ordinary urban working-day outfit.", "A", [61]],
+        "m": ["", "A shirt with trousers or jeans, the ordinary urban working-day outfit.", "A", [61]],
+        "h": [
+          "Haush",
+          "Urban family house of stone masonry or concrete blocks, a reduced courtyard, and a flat concrete or travetti roof; compact, plain street-facing rooms.",
+          "B",
+          [60]
+        ],
+        "l": ["Mitsubishi Canter 6 Dado", "Small/medium goods lorry for local loads.", "A", [62, 63]],
+        "b": ["", "Cargo ship at Tripoli’s Mediterranean port.", "A", [62, 63]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "tiny", "z": "s"},
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point", "r": "trader"}, {"g": "point"}],
+      "no": ["sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "wx": ["wind"],
+      "snd": ["water", "ship", "chairs", "steps"],
+      "nm": "Tripoli Harbour, Tripoli",
+      "at": [32.902, 13.186],
+      "say": {
+        "p": [
+          "Tripoli Harbour, Tripoli",
+          "A modest stone landing at the sandy water-edge; the strong Hafsid wall and castle rise behind it, date palms on the landward edge and the Mediterranean before it. A low, pale-stone landing and compact town buildings to either side.",
+          "C",
+          [27, 28]
+        ],
+        "x": [
+          1,
+          "North African spread is clearest in the early 1500s; a 15th-century Libyan arrival is often repeated but less secure.",
+          [29, 28]
+        ]
+      }
+    },
+    "1": {
+      "out": "market",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "shutter", "z": "s", "sh": 1},
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "server"},
+        {"g": "crank", "w": 0, "r": "keeper"},
+        {"g": "serve", "w": 0, "r": "guest"}
+      ],
+      "pw": {
+        "g": "boubou",
+        "c": "#bccbca",
+        "n": "L",
+        "l": "trouser",
+        "d": "#b7c6b0",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#6f6558"]]
+      },
+      "pm": {
+        "g": "gown",
+        "c": "#5f6672",
+        "n": "L",
+        "l": "baggy",
+        "d": "#ccd2b3",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "th": ["tray", "fire", "games", "pot"],
+      "sky": "late",
+      "snd": ["voices", "cups", "type", "fire"],
+      "nm": "First Tripoli coffeehouse, Tripoli",
+      "at": [32.887, 13.191],
+      "say": {
+        "p": [
+          "First Tripoli coffeehouse, Tripoli",
+          "A narrow, one-storey, pale plaster-and-stone market shop, flat roof, plain facade, open door and shuttered opening; shopfronts close on both sides, dusty paving.",
+          "C",
+          [1, 30]
+        ],
+        "w": [
+          "",
+          "Men only: merchant and foreign-consul guests talk; the keeper tends the hearth and a male server carries coffee.",
+          "B",
+          [1, 31]
+        ],
+        "x": [
+          1,
+          "Tripoli’s 1551 coffeehouse claim is separate from Istanbul’s debated 1551, 1553, and 1554–55 dates.",
+          [1, 30]
+        ]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {"n": 2, "p": "row", "w": "stone", "c": "#cdbb98", "w2": "plank", "r": "flat", "o": "sash", "z": "s"},
+      "who": [
+        {"g": "walk", "h": "tray", "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot"}
+      ],
+      "pm": {"g": "tunic", "c": "#ccd2b3", "l": "baggy", "d": "#f6f0e1", "h": "turban", "e": "#f6f0e1", "f": "sandal"},
+      "no": ["espresso"],
+      "th": ["cezve", "fire", "tray", "pipe"],
+      "sky": "day",
+      "snd": ["cups", "fire", "voices", "steam"],
+      "nm": "Qahwat al-Sheikh al-Bilad, Tripoli",
+      "at": [32.897, 13.178],
+      "say": {
+        "p": [
+          "Qahwat al-Sheikh al-Bilad, Tripoli",
+          "A narrow two-storey Ottoman shop-house in al-Turk souq, pale plastered masonry, flat roof, recessed timber door and small upper windows; adjoining stalls crowd both sides of the stone lane.",
+          "C",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "One keeper, one server and a small group of male guests, the sheikh among them. The men wear white wool barracan over tunics and loose Turkish trousers, white stockings, leather slippers, white fez or wrapped turban.",
+          "B",
+          [1, 34]
+        ],
+        "t": [
+          "Cezve",
+          "Hand-high, round copper pot with long spout and handle over charcoal; tiny glazed cups on a brass tray, low wooden tables and a narghile pipe. Cups fit a palm; the pot is smaller than a seated man’s torso.",
+          "B",
+          [27, 35]
+        ],
+        "x": [
+          0,
+          "1870: the Sheikh’s café and donated Dar al-Nadwa both served municipal affairs; a later office moved outside the walls.",
+          [32, 36]
+        ]
+      }
+    },
+    "3": {
+      "in": "works",
+      "who": [{"g": "plant", "r": "keeper"}],
+      "th": ["filter", "cups"],
+      "sky": "day",
+      "snd": ["fire", "steam", "type", "cups"],
+      "at": [32.897, 13.178],
+      "say": {"x": [0, "1911 marks occupation; machine espresso displaced Arabic coffee gradually, by the 1940s.", [1, 37]]}
+    },
+    "4": {
+      "out": "market",
+      "b": {"n": 2, "p": "rect", "w": "plaster", "c": "#f6eedc", "r": "flat", "o": "tiny", "z": "s", "sh": 1, "x": ["twr"]},
+      "who": [{"g": "lift", "h": "cezve", "r": "attendant"}, {"g": "point", "h": "pot"}],
+      "th": ["cezve", "cups"],
+      "sky": "dusk",
+      "snd": ["voices", "cups", "fire", "steam"],
+      "at": [32.896, 13.179],
+      "say": {
+        "p": [
+          "",
+          "Across the square, a small café fits the medina’s whitewashed two-storey, flat-roofed houses; ground-floor door, small windows; clock tower and souk entrance flank the cobbled open ground.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "No 1970 coffee decree sheet or posted text",
+          "Later accounts describe Arabic coffee in the surviving, monitored cafés. A small rounded copper cezve with narrow neck, spout and long handle, darkened by heat, beside small cups and roasted beans.",
+          "B",
+          [1]
+        ],
+        "x": [0, "1970 is the Italian-property decree/expulsion; coffee restrictions are dated to the late 1970s.", [1, 40]]
+      }
+    },
+    "5": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "flat",
+        "o": "tiny",
+        "x": ["tab", "twr"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "walk", "h": "filter", "r": "barista"}, {"g": "lift", "h": "cup", "r": "server"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#2f2b30"]]},
+      "no": ["roaster", "packets"],
+      "th": ["espresso", "grinder2"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["grinder", "steam", "cups", "street"],
+      "nm": "Caffè Casa, Clock Tower Square, Tripoli",
+      "sg": "Caffè Casa",
+      "at": [32.896, 13.179],
+      "say": {
+        "p": [
+          "Caffè Casa, Clock Tower Square, Tripoli",
+          "Narrow one-bay, two-storey whitewashed medina frontage, flat roof, ground-floor door and small windows; the Ottoman clock tower stands across the cobbled square, with the souk entrance nearby and café tables outside.",
+          "B",
+          [1, 39]
+        ],
+        "w": [
+          "",
+          "One barista tamps grounds and draws espresso; one server carries cups. White cotton shirts, dark trousers, black waist aprons, uncovered short hair and black leather shoes; one holds a portafilter, the other a tray.",
+          "C",
+          [1, 41]
+        ],
+        "x": [0, "2005 first Tripoli outlet; company timeline separately lists 2008.", [1, 42]]
+      }
+    }
+  },
+  "f": [
+    [1510, 1530, "royal-banner-of-the-crown-of-castille-habsburg-style", "Spanish Castile-and-León royal banner", 1],
+    [1530, 1551, "flag-of-the-sovereign-military-order-of-malta", "Hospitaller flag", 0],
+    [1870, 1911, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire flag", 0],
+    [1911, 1911, "flag-of-italy-1861-1946-crowned", "Kingdom of Italy flag", 0],
+    [1969, 1972, "flag-of-libya-19691972", "Libyan Arab Republic", 0],
+    [2000, 2011, "flag-of-libya-19772011", "Libyan Arab Jamahiriya national flag", 0],
+    [2011, 9999, "flag-of-libya", "National flag of Libya", 0]
+  ]
+}

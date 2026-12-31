@@ -1,0 +1,620 @@
+{
+  "iso": "SO",
+  "name": "Somalia",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "small",
+  "culture": "Somali coffee is a hospitality drink tied to greeting, debate, and celebration. Qaxwo is spiced, strong coffee, while shaah is the separate spiced tea. After civil war reduced public café life, returning diaspora helped revive cafés in Mogadishu, Hargeisa, Garowe and Bosaso. The phrase “hot with hot” captures drinking steaming coffee even at midday.",
+  "cultureSrc": "https://www.trtafrika.com/english/article/2feb7c0936b0",
+  "growing": "Somalia grows a few hundred tons of green coffee annually, mostly in the Cal Madow/Al Madow mountains of Sanaag, Somaliland, with almost none exported. Source year: 2025.",
+  "growingSrc": "https://gemini.ua/en/somalias-coffee-market/",
+  "capital": "Mogadishu",
+  "lang": "so-SO",
+  "top": 1656,
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Cal Madow/Al Madow, Sanaag",
+      "note": "Main domestically grown coffee type, mostly in semi-wild northern plantations.",
+      "src": "https://gemini.ua/en/somalias-coffee-market/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Somalia",
+      "note": "Rare in domestic Somali production according to market overview.",
+      "src": "https://gemini.ua/en/somalias-coffee-market/",
+      "shape": "robusta"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:al-madow-calmadow-sanaag-somalia",
+      "n": "Al Madow / Calmadow (Sanaag)",
+      "x": 0.716,
+      "y": 3.254,
+      "area": "Al Madow/Calmadow range, Sanaag (Puntland); villages Dadan, Markad, Mayer; Lasqoray, Daallo, Calmiskaad districts; towns Bossaso, Badhan",
+      "alt": "Range averages ~800 m; highest point Mount Shimbiris 2,460 m; Calmadow parts above 2,000 m; plantations cited at 2,600–3,300 ft.",
+      "lo": 800,
+      "hi": 2600,
+      "proc": "Mostly sun-dried (qashir/jafal); specialty lots washed/wet-processed and hand-picked.",
+      "vars": "Arabica (semi-wild plantations)",
+      "cup": "Bold body, berry and fruity notes, bright acidity, clean finish; traditional spiced qaxwo with ginger, cinnamon, cardamom.",
+      "near": "Sanaag (Ceerigaabo)",
+      "lat": 10.61616,
+      "lon": 47.36795,
+      "visit": "Reach via donkey tracks from Markad transit village (~35–50 km) to Bossaso; 60+ farms in Lasqoray district; poor roads, 4x4 access.",
+      "src": "https://radioergo.org/en/2019/07/somali-coffee-farmers-vexed-by-poor-roads-and-transport-in-puntland-mountain-areas/"
+    },
+    {
+      "id": "region:galgala-mountains-somalia",
+      "n": "Galgala Mountains",
+      "area": "Galgala mountains, Somaliland",
+      "near": "Mogadishu",
+      "lat": 2.03711,
+      "lon": 45.34375,
+      "visit": "Small irrigated farms marketing coffee to nearby towns; no visitor detail given.",
+      "src": "https://documents1.worldbank.org/curated/en/533261522164798691/pdf/124652-WP-P159009-PUBLIC-Somalia-CEM-Agriculture-Report-Main-Report-Appendices-Mar-2018.pdf",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:so-c25d4ab7",
+      "n": "Bun, fried coffee beans",
+      "ing": "25 g coffee beans with hull, 474 mL water, 237 mL oil, optional 30 mL ghee; toor uses corn nuts, raisins, almonds, candy, sugar and bun oil.",
+      "how": "Wash and boil beans 1 minute, dry, fry in hot oil on medium heat 35–40 minutes, finish with ghee if desired, and serve hot in a kurbin.",
+      "src": "https://xawaash.com/recipes/bun-and-toor/"
+    },
+    {
+      "id": "recipe:so-55d20367",
+      "n": "Café Mocha",
+      "ing": "Espresso, dark chocolate, steamed milk and whipped cream.",
+      "how": "Melt chocolate with espresso and steamed milk, then crown with whipped cream, drizzle and shavings.",
+      "src": "https://beydancoffee.com/"
+    },
+    {
+      "id": "recipe:so-f3496988",
+      "n": "Cortado",
+      "ing": "Espresso and warm milk.",
+      "how": "Combine equal parts espresso and warm milk for a balanced short coffee.",
+      "src": "https://beydancoffee.com/"
+    },
+    {
+      "id": "recipe:so-899de6b4",
+      "n": "Espresso",
+      "ing": "Espresso shot.",
+      "how": "Extract a concentrated shot of dark-roasted coffee.",
+      "src": "https://sadasomali.com/"
+    },
+    {
+      "id": "recipe:so-7ed3e84a",
+      "n": "Iced Latte",
+      "ing": "Espresso and cold milk over ice.",
+      "how": "Serve espresso with chilled milk and ice as an iced latte.",
+      "src": "https://sadasomali.com/"
+    },
+    {
+      "id": "recipe:so-b6255fae",
+      "n": "Qahwe milk coffee",
+      "ing": "2 cups milk, 2 tbsp sugar, 2 tbsp freshly ground coffee, 7 crushed cardamom seeds, 2 cinnamon sticks.",
+      "how": "Boil milk on medium heat, add crushed cardamom, cinnamon and coffee, then steep on low heat for 3–4 minutes.",
+      "src": "https://www.mysomalifood.com/qahwe/"
+    },
+    {
+      "id": "recipe:so-b0eeb106",
+      "n": "Qaxwo spiced coffee",
+      "ing": "48 g light-roast ground coffee, 1 tsp ground cinnamon, 1/2 tsp ground cardamom, 1/2 tsp ground ginger, 4 cups water, optional sugar and milk.",
+      "how": "Heat water until hot, add coffee and spices, bring to rolling boil, lift and repeat two more times for 1–2 minutes, then strain and serve with sugar or milk.",
+      "src": "https://cdispatch.com/lifestyles/a-different-kind-of-holiday-brew/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Jebena",
+      "use": "Clay long-necked pot for brewing spiced coffee.",
+      "src": "https://kitchendemy.com/how-to-make-somali-coffee/",
+      "m": "jebena",
+      "l": "jebenaneck"
+    },
+    {
+      "n": "Mukecha",
+      "use": "Mortar and pestle for grinding roasted beans and cardamom.",
+      "src": "https://kitchendemy.com/how-to-make-somali-coffee/",
+      "std": "Mortar and pestle",
+      "m": "mortar"
+    },
+    {
+      "n": "Finjal",
+      "use": "Small handleless cup for serving coffee.",
+      "src": "https://kitchendemy.com/how-to-make-somali-coffee/",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Xeero",
+      "use": "Wooden bowl used to serve traditional coffee with milk.",
+      "src": "http://openresearch.gau.ac.ke:82/artifacts",
+      "m": "calabash",
+      "l": "woodmug"
+    },
+    {
+      "n": "Kurbin",
+      "use": "Special vessel for serving fried coffee beans.",
+      "src": "https://xawaash.com/recipes/bun-and-toor/",
+      "m": "basket"
+    },
+    {
+      "n": "Fandhaal",
+      "use": "Carved wooden spoon for stirring butter-fried coffee beans.",
+      "src": "https://www.ethnorema.it/wp-content/uploads/22-06-Bandini.pdf",
+      "m": "spoon",
+      "l": "woodspoon"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:so-banadiria_coffee-mogadishu",
+      "n": "Banadiria Coffee",
+      "city": "Mogadishu",
+      "kind": "specialty coffee roaster",
+      "t": "roastery",
+      "why": "Somalia's first and largest specialty roasting facility, rooted in a family legacy since 1974.",
+      "order": "Roasted Arabica coffee",
+      "addr": "28P6+6JC, W Taleex, Hodan",
+      "x": -0.5,
+      "y": -1.866,
+      "lat": 2.03556,
+      "lon": 45.31152,
+      "prec": "venue",
+      "hours": "Mon–Thu 7 AM–7 PM; Fri closed; Sat–Sun 7 AM–7 PM",
+      "web": "http://Www.banadiria.com/",
+      "bus": "Kilometre 4 Roundabout (460 m)",
+      "said": "Visitors describe a small, tidy, clean and peaceful café atmosphere.",
+      "saidSrc": "https://exa.ai/library/place/bqhynfqzb2j",
+      "g": "A",
+      "since": 1974,
+      "map": "https://www.google.com/maps/search/?api=1&query=2.035562%2C45.311516",
+      "src": "https://www.yellowmega.com/SO/Mogadishu/113308337108588/Banadiria-coffee"
+    },
+    {
+      "id": "venue:so-beydan-mogadishu",
+      "n": "Beydan",
+      "city": "Mogadishu",
+      "kind": "coffeehouse and bakery",
+      "t": "heritage",
+      "why": "Homegrown Mogadishu chain expanded to Hargeisa and Garowe with roastery.",
+      "order": "Cortado, iced matcha latte or café mocha",
+      "addr": "28M7+4JP, Hodan",
+      "x": -0.498,
+      "y": -1.867,
+      "lat": 2.03284,
+      "lon": 45.31408,
+      "prec": "venue",
+      "hours": "Mon–Thu 7:30 AM–10:30 PM; Fri 1–10 PM; Sat–Sun 7:30 AM–10:30 PM",
+      "web": "https://beydancoffee.com/scan/",
+      "bus": "Kilometre 4 Roundabout (440 m)",
+      "said": "Visitors say it feels warm and inviting, with high-quality coffee, desserts and attentive service.",
+      "saidSrc": "https://exa.ai/library/place/cbj4blsf55c",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=2.032837%2C45.314078",
+      "src": "https://dotryvisit.com/mogadishu/p/beydan-taleex-l5jj"
+    },
+    {
+      "id": "venue:so-harrar_coffeehouse_restaurant-hargeisa",
+      "n": "Harrar Coffeehouse & Restaurant",
+      "city": "Hargeisa",
+      "kind": "café and restaurant",
+      "t": "cafe",
+      "why": "Long-open Hargeisa café with Ethiopian-style name and daily hours.",
+      "order": "Coffee and restaurant dishes",
+      "addr": "H367+H2P, Hargeisa",
+      "x": -1.229,
+      "y": 2.626,
+      "lat": 9.56146,
+      "lon": 44.06258,
+      "prec": "venue",
+      "hours": "Daily 6:30 AM–10:30 PM",
+      "said": "Visitors give it mostly positive ratings, with 70% five-star reviews among 33 listed reviews.",
+      "saidSrc": "https://dotryvisit.com/hargeisa/p/harrar-coffeehouse-restaurant-1al9",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=9.561462%2C44.062578",
+      "src": "https://dotryvisit.com/hargeisa/p/harrar-coffeehouse-restaurant-1al9"
+    },
+    {
+      "id": "venue:so-salool_cafe-mogadishu",
+      "n": "Salool Café",
+      "city": "Mogadishu",
+      "kind": "specialty café",
+      "t": "cafe",
+      "why": "Mogadishu specialty chain with app ordering and three branches.",
+      "order": "House specialty coffee and sweets",
+      "addr": "Kobac Apartments, KM5 Hodan District, Kobac Street, Hodan",
+      "x": -0.503,
+      "y": -1.865,
+      "lat": 2.03636,
+      "lon": 45.30575,
+      "prec": "venue",
+      "hours": "Mon–Thu 7:30 AM–10 PM; Fri 2–10 PM; Sat–Sun 7:30 AM–10 PM",
+      "web": "http://salool.com/",
+      "said": "Visitors describe rich, consistent coffee, friendly staff and a warm, cozy interior suited to friends or family.",
+      "saidSrc": "https://exa.ai/library/place/ssj81l8q38p",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=2.036356%2C45.305751",
+      "src": "https://dotryvisit.com/mogadishu/p/salool-cafe-jvj5"
+    },
+    {
+      "id": "venue:so-jefel_cafe-garoowe",
+      "n": "Jefel Cafe",
+      "city": "Garoowe",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Garowe coffee shop on the Galkacyo road with late-night hours.",
+      "order": "Coffee",
+      "addr": "Garoowe Galkacyo Road, Garoowe",
+      "x": 1.368,
+      "y": 1.934,
+      "lat": 8.39956,
+      "lon": 48.46534,
+      "prec": "venue",
+      "hours": "Mon–Sat 8 AM–12 AM; Fri 8 AM–11:30 PM",
+      "said": "Visitors say the coffee is high quality and the environment is pleasant for relaxation.",
+      "saidSrc": "https://exa.ai/library/place/bn8h20px6mj",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=8.39956%2C48.465343",
+      "src": "https://exa.ai/library/place/bn8h20px6mj"
+    },
+    {
+      "id": "venue:so-sanaag_caffe-bosaso",
+      "n": "Sanaag Caffe",
+      "city": "Bosaso",
+      "kind": "beachfront café",
+      "t": "cafe",
+      "why": "Beachfront Bosaso café with ocean views and outdoor seating.",
+      "order": "Spiced Somali Coffee with cardamom and ginger",
+      "addr": "75QM+J4W, Bosaso",
+      "x": 1.778,
+      "y": 3.659,
+      "lat": 11.28911,
+      "lon": 49.18283,
+      "prec": "venue",
+      "reach": "Walkable beachfront location, 686 m from the beach",
+      "said": "Visitors rate it 5.0 and describe panoramic Gulf of Aden views, sea breezes and relaxed service.",
+      "saidSrc": "https://onlybeaches.com/place/sanaag-caffe-bosaso-c3c5k",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.289112%2C49.182828",
+      "src": "https://onlybeaches.com/place/sanaag-caffe-bosaso-c3c5k"
+    },
+    {
+      "id": "venue:so-ruut_coffee-mogadishu",
+      "n": "Ruut Coffee",
+      "city": "Mogadishu",
+      "kind": "neighbourhood coffee shop",
+      "t": "cafe",
+      "why": "Calm community-focused coffee space with branches at Dabka and KM4.",
+      "order": "Espresso, iced drink or signature matcha",
+      "addr": "Maka Al-Mukarama, Mogadishu",
+      "x": -0.49,
+      "y": -1.866,
+      "lat": 2.0355,
+      "lon": 45.328,
+      "prec": "address",
+      "hours": "Sat–Thu 6:30 AM–11 PM; Fri 8:30 AM–11 PM",
+      "web": "https://ruutcoffee.com/",
+      "reach": "KM4 branch is opposite SOMIL Gas Station",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=2.0355%2C45.328",
+      "src": "https://ruutcoffee.com/"
+    },
+    {
+      "id": "venue:so-cafe_laasgeel-hargeisa",
+      "n": "Café Laasgeel",
+      "city": "Hargeisa",
+      "kind": "café",
+      "t": "cafe",
+      "why": "Highly reviewed Hargeisa café ranked first among the city's ranked cafés.",
+      "order": "Coffee or café menu items",
+      "addr": "Ali Gobanimo Business Center, 2nd Togheer Ave, 26th June District, Hargeisa 09010",
+      "x": -1.229,
+      "y": 2.627,
+      "lat": 9.56173,
+      "lon": 44.0618,
+      "prec": "city",
+      "hours": "Mon–Thu 7 AM–11 PM; Fri 9 AM–noon and 1:30–11 PM; Sat–Sun 7 AM–11 PM",
+      "said": "Review distribution is heavily positive, with 76% five-star ratings among 300 listed reviews.",
+      "saidSrc": "https://dotryvisit.com/hargeisa/p/cafe-laasgeel-1ocr",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Laasgeel%2C%20Ali%20Gobanimo%20Business%20Center%2C%202nd%20Togheer%20Ave%2C%2026th%20June%20District%2C%20Hargeisa%2009010%2C%20Somalia",
+      "src": "https://dotryvisit.com/hargeisa/p/cafe-laasgeel-1ocr"
+    },
+    {
+      "id": "venue:so-prime_coffee_restaurant-mogadishu",
+      "n": "Prime Coffee & Restaurant",
+      "city": "Mogadishu",
+      "kind": "coffee restaurant",
+      "t": "cafe",
+      "why": "New Wadajir venue blending specialty coffee with a full restaurant menu.",
+      "order": "Spanish latte, iced Spanish latte or Somali tea",
+      "addr": "Danwadaagta, Wadajir, Mogadishu",
+      "x": -0.482,
+      "y": -1.866,
+      "lat": 2.03493,
+      "lon": 45.34192,
+      "prec": "city",
+      "web": "https://primecoffeesomalia.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Prime%20Coffee%20%26%20Restaurant%2C%20Danwadaagta%2C%20Wadajir%2C%20Mogadishu%2C%20Somalia",
+      "src": "https://primecoffeesomalia.com/"
+    },
+    {
+      "id": "venue:so-ocean_oasis_coffee-mogadishu",
+      "n": "Ocean Oasis Coffee",
+      "city": "Mogadishu",
+      "kind": "specialty coffee house and meeting space",
+      "t": "cafe",
+      "why": "Somali-owned specialty coffee space designed for conversation, focus and meetings.",
+      "order": "Specialty coffee, fresh refreshments or refined snacks",
+      "addr": "Sundus Plaza, Bondhere District, Mogadishu",
+      "x": -0.482,
+      "y": -1.866,
+      "lat": 2.03493,
+      "lon": 45.34192,
+      "prec": "city",
+      "hours": "Every day 7:00 AM–10:00 PM",
+      "web": "https://oceanoasis.llc/coffee",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ocean%20Oasis%20Coffee%2C%20Sundus%20Plaza%2C%20Bondhere%20District%2C%20Mogadishu%2C%20Somalia",
+      "src": "https://oceanoasis.llc/coffee"
+    }
+  ],
+  "towns": [
+    ["Mogadishu", -0.48, -1.865, 2587183],
+    ["Hargeysa", -1.227, 2.626, 477876],
+    ["Bosaso", 1.777, 3.656, 74287],
+    ["Garoowe", 1.378, 1.935, 57300]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.02], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Fadhi ku dirir",
+      "d": "Cafés echo the elders’ sit-and-debate gathering in Mogadishu’s KM4, Taleh and Liido beach.",
+      "src": "https://www.trtafrika.com/english/article/2feb7c0936b0"
+    },
+    {
+      "n": "Guest offering",
+      "d": "Hosts bring coffee out for guests as a mark of welcome rather than waiting for a request.",
+      "src": "https://africanstores.co.uk/blog/somali-coffee"
+    },
+    {
+      "n": "Hot with hot",
+      "d": "Locals describe drinking steaming coffee under midday sun as ‘hot with hot’.",
+      "src": "https://www.trtafrika.com/english/article/2feb7c0936b0"
+    },
+    {
+      "n": "Regional café habit",
+      "d": "Modern café habits extend beyond Mogadishu to Hargeisa, Kismayo, Baidoa, Jowhar, Dhuusamareeb and Garowe.",
+      "src": "https://www.trtafrika.com/english/article/2feb7c0936b0"
+    },
+    {
+      "n": "Shared pot brewing",
+      "d": "Coffee is brewed with the spices so flavours steep together, then poured out hot for sharing.",
+      "src": "https://africanstores.co.uk/blog/somali-coffee"
+    },
+    {
+      "n": "Small-cup service",
+      "d": "Coffee is poured into small cups, shared slowly and often set beside dates or a sweet snack.",
+      "src": "https://africanstores.co.uk/blog/somali-coffee"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bun",
+      "d": "Coffee bean.",
+      "use": "Refer to beans rather than the brewed cup.",
+      "src": "https://africanstores.co.uk/blog/somali-coffee"
+    },
+    {
+      "n": "Caano",
+      "d": "Milk.",
+      "use": "Ask for milk with coffee or tea.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Fadlan, kafee i sii",
+      "d": "Please give me coffee.",
+      "use": "Ask staff to bring coffee.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Kafee",
+      "d": "Coffee, common in Somali café usage.",
+      "use": "Order coffee in a café or restaurant.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Kafee ma heli karaa?",
+      "d": "Can I have coffee?",
+      "use": "Polite request for a cup.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Ma haysaan kafee?",
+      "d": "Do you have coffee?",
+      "use": "Check availability at a shop or café.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Qahwa",
+      "d": "Alternative Somali term for the brewed coffee drink.",
+      "use": "Use when ordering coffee, especially with milk or spices.",
+      "src": "https://africanstores.co.uk/blog/somali-coffee"
+    },
+    {
+      "n": "Qaxwo",
+      "d": "Somali spiced coffee drink.",
+      "use": "Ask for the traditional brewed coffee.",
+      "src": "https://africanstores.co.uk/blog/somali-coffee"
+    },
+    {
+      "n": "Sonkor",
+      "d": "Sugar.",
+      "use": "Specify sweetness when ordering.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    },
+    {
+      "n": "Waxaan rabaa kafee",
+      "d": "I would like coffee.",
+      "use": "Direct polite order in a café.",
+      "src": "https://letslearnsomali.com/lessons/food-and-drinks/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Africa Food Show Kenya",
+      "d": "Banadiria barista Nabil Ibrahim represented Somalia in the Mezani Barista Competition.",
+      "when": "August 2026",
+      "m": 8,
+      "city": "Nairobi",
+      "src": "https://www.linkedin.com/posts/banadiria-coffee_banadiracoffee-somalicoffee-somalia-activity-7495546007108329473-_g2t"
+    },
+    {
+      "n": "Mogadishu Coffee Festival",
+      "d": "First edition spotlighted Somali entrepreneurs blending international techniques with local coffee traditions.",
+      "when": "October 2022",
+      "m": 10,
+      "city": "Mogadishu",
+      "x": -0.48,
+      "y": -1.865,
+      "src": "https://www.omwani.com/post/somalia-coffee-production-and-sourcing-guide"
+    },
+    {
+      "n": "Somali Business and Health Expo",
+      "d": "Banadiria sponsored and showcased premium coffee blends at the expo.",
+      "when": "July 2024",
+      "m": 7,
+      "city": "Mogadishu",
+      "x": -0.48,
+      "y": -1.865,
+      "src": "https://somalimagazine.so/banadiria-coffee-sponsors-somali-business-and-health-expo-2024-showcases-premium-products/"
+    }
+  ],
+  "prices": [
+    {"n": "Cappuccino at Matan Café", "p": "$2.00", "city": "Mogadishu", "src": "https://matancafe.com/"},
+    {
+      "n": "Cappuccino in expat area",
+      "p": "35,000 SOS",
+      "y": 2024,
+      "city": "Mogadishu",
+      "src": "https://www.expatistan.com/price/cappuccino/mogadishu/EUR"
+    },
+    {"n": "Espresso at Matan Café", "p": "$1.50", "y": 2026, "city": "Mogadishu", "src": "https://matancafe.com/"},
+    {"n": "Espresso at Sada Coffee", "p": "$1.50", "y": 2026, "city": "Mogadishu", "src": "https://sadasomali.com/"}
+  ],
+  "roasters": [
+    {
+      "n": "Banadiria Coffee Roasters",
+      "city": "Mogadishu",
+      "d": "Buy Safa and Javos blends, traditional spiced coffee and retail Arabica packs.",
+      "web": "https://www.linkedin.com/company/banadiria-coffee",
+      "src": "https://www.linkedin.com/company/banadiria-coffee"
+    },
+    {
+      "n": "Beydan Coffee",
+      "city": "Mogadishu",
+      "d": "Visit cafés in Mogadishu, Hargeisa and Garowe for signature café mocha and cortado.",
+      "web": "https://beydancoffee.com/",
+      "src": "https://beydancoffee.com/about/"
+    },
+    {
+      "n": "Joba Coffee",
+      "city": "Mogadishu",
+      "d": "Buy small-batch roasts such as House Blend, Espresso Blend and Single Origin.",
+      "web": "https://www.joba.so/",
+      "src": "https://www.joba.so/"
+    },
+    {
+      "n": "Sada Coffee",
+      "city": "Mogadishu",
+      "d": "Order espresso, cappuccino, café latte and iced latte at its Taleh café.",
+      "web": "https://sadasomali.com/",
+      "src": "https://sadasomali.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Linnaeus describes Coffea arabica",
+      "y": "1756",
+      "s": 1756,
+      "d": "Botanist Linnaeus described and systematized the plant under the name Coffee arabica; coffee beans had long since reached Somalia via trade.",
+      "src": "https://freidok.uni-freiburg.de/data/3932"
+    },
+    {
+      "n": "British handbook recommends Golis range for coffee",
+      "y": "1919",
+      "s": 1919,
+      "d": "A British protectorate handbook noted the Golis mountain range offered excellent prospects for coffee cultivation, conditions similar to Harrar, Abyssinia.",
+      "src": "https://arcadia.sba.uniroma3.it/bitstream/2307/2960/1/The%20scramble%20in%20the%20Horn%20of%20Africa.%20History%20of%20Somalia%20(1827-1977).pdf"
+    },
+    {
+      "n": "Banadiria family roasting starts",
+      "y": "1970s",
+      "s": 1970,
+      "d": "A family trade that later became Banadiria Coffee Roasters began roasting coffee.",
+      "src": "https://www.omwani.com/post/somalia-coffee-production-and-sourcing-guide"
+    },
+    {
+      "n": "Coffee first planted in Calmadow",
+      "y": "1980s",
+      "s": 1980,
+      "d": "Coffee was first planted in Calmadow, Sanaag, during the decline of Siyaad Barre's regime.",
+      "src": "https://wardheernews.com/bunka-calmadow-waxsoosaar-bilyan-doolar-ah-oo-ku-xanniban-sanaag/"
+    },
+    {
+      "n": "Coffee industry collapse",
+      "y": "1990s",
+      "s": 1990,
+      "d": "Civil war disrupted the coffee ecosystem and pushed traders and roasters abroad.",
+      "src": "https://www.omwani.com/post/somalia-coffee-production-and-sourcing-guide"
+    },
+    {
+      "n": "Replanting after state collapse",
+      "y": "1990s",
+      "s": 1990,
+      "d": "Coffee was replanted in Calmadow during the early collapse of the central state in the 1990s.",
+      "src": "https://wardheernews.com/bunka-calmadow-waxsoosaar-bilyan-doolar-ah-oo-ku-xanniban-sanaag/"
+    },
+    {
+      "n": "Banadiria processing unit set up",
+      "y": "2012",
+      "s": 2012,
+      "d": "Banadiria Coffee Roasters established its coffee and spice processing unit in Somalia; founder's family first roasted coffee in the 1970s.",
+      "src": "https://somalimagazine.so/banadiria-coffee-2/"
+    },
+    {
+      "n": "Banadiria re-established",
+      "y": "2012",
+      "s": 2012,
+      "d": "Ibrahim Ali Shiddo returned to Mogadishu and re-established the family coffee business.",
+      "src": "https://www.omwani.com/post/somalia-coffee-production-and-sourcing-guide"
+    },
+    {
+      "n": "Beydan first café opens",
+      "y": "2019",
+      "s": 2019,
+      "d": "Beydan’s first flagship café opened in Mogadishu, helping launch the modern café wave.",
+      "src": "https://www.trtafrika.com/english/article/a6da352b1aa8"
+    },
+    {
+      "n": "First Mogadishu Coffee Festival",
+      "y": "2022",
+      "s": 2022,
+      "d": "The first Mogadishu Coffee Festival was held.",
+      "src": "https://www.omwani.com/post/somalia-coffee-production-and-sourcing-guide"
+    }
+  ],
+  "ritual": {"k": "jebena", "recipe": "recipe:so-b0eeb106"}
+}

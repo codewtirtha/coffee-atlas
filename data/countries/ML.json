@@ -1,0 +1,503 @@
+{
+  "iso": "ML",
+  "name": "Mali",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "no",
+  "culture": "Mali’s drink culture is shaped by Sahel hospitality, French colonial influence and urban café life. Tea remains central, while coffee is consumed as strong sweet traditional brews, instant coffee and espresso-style drinks in Bamako. Markets and street vendors serve dark, spiced coffee, and modern cafés cater to a growing middle class.",
+  "cultureSrc": "https://www.love2drinkcoffee.com/coffee-around-the-world/mali",
+  "growing": "Mali shows no FAO green-coffee production for 2017-2022 and is not an established coffee-growing region; a 2023 trade figure records 494 tonnes of coffee exports.",
+  "growingSrc": "https://www.ccrjournal.com/index.php/ccrj/article/download/593/507",
+  "capital": "Bamako",
+  "lang": "fr-FR",
+  "top": 704,
+  "recipes": [
+    {
+      "id": "recipe:ml-e05d908d",
+      "n": "Café au poivre sélim",
+      "ing": "Ground black coffee and selim pepper.",
+      "how": "Crush the selim peppers, mix with ground coffee, toast two minutes in a pan, then brew the blend.",
+      "src": "https://www.davidvanille.com/fr/recette/41-cafe-touba-au-poivre-selim-tonifiant"
+    },
+    {
+      "id": "recipe:ml-dd40190e",
+      "n": "Café instantané au lait",
+      "ing": "Instant or brewed coffee, hot water, sugar; powdered or fresh milk optional.",
+      "how": "Dissolve or prepare coffee, sweeten, and add milk if desired; common in homes, offices and basic eateries.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "id": "recipe:ml-60e0b714",
+      "n": "Café noir pressé",
+      "ing": "Ground coffee, hot water, optional sugar.",
+      "how": "Press or filter freshly brewed black coffee and serve it as a small strong cup.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "id": "recipe:ml-ff6b0bbd",
+      "n": "Café touba",
+      "ing": "Dark coffee, sugar, djar/Selim pepper, sometimes cloves",
+      "how": "Prepared very sweet and dark, then poured from a large thermos flask into a small glass by street vendors.",
+      "src": "https://fiestaforks.com/mali/"
+    },
+    {
+      "id": "recipe:ml-77c1f577",
+      "n": "Nescafé",
+      "ing": "Instant coffee granules, hot water, sugar, powdered or fresh milk",
+      "how": "Make instant Nescafé and serve it with hot milk and sugar.",
+      "src": "https://outernotes.blog/2015/03/07/whats-to-eat-24/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Large thermos flask",
+      "use": "Holds café touba for street vending",
+      "src": "https://fiestaforks.com/mali/",
+      "std": "Thermos flask",
+      "m": "thermos"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ml-cafe_matin-bamako",
+      "n": "Café Matin",
+      "city": "Bamako",
+      "kind": "Specialty croissanterie café",
+      "t": "cafe",
+      "why": "Paris-inspired Bamako café using Malongo espresso machines and French-style pastries.",
+      "order": "Cappuccino and croissant",
+      "addr": "ACI 2000, Bamako",
+      "x": -2.155,
+      "y": -2.737,
+      "lat": 12.62461,
+      "lon": -8.03103,
+      "prec": "venue",
+      "hours": "Tue-Sat 07:00-20:00; Mon-Sun closed",
+      "web": "https://cafematin.com/",
+      "bus": "Boulangerie Da (420 m)",
+      "said": "A visitor called it a best coffee shop in town with nice coffee, fresh bread and the best croissanterie.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-matin-bamako-thLyTEDaL2i",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.624609%2C-8.031034",
+      "src": "https://cafematin.com/"
+    },
+    {
+      "id": "venue:ml-eleven_cafe_bamako-bamako",
+      "n": "Eleven Café Bamako",
+      "city": "Bamako",
+      "kind": "Brunch café",
+      "t": "cafe",
+      "why": "Highly rated Commune IV brunch spot with calm décor, soft music and affordable lattes.",
+      "order": "Latte and brunch",
+      "addr": "Commune IV, Bamako",
+      "x": -2.152,
+      "y": -2.735,
+      "lat": 12.62717,
+      "lon": -8.02529,
+      "prec": "venue",
+      "hours": "Mon-Thu 8:30am-9:30pm; Fri 8:30am-10:30pm; Sat-Sun 9:30am-10:30pm",
+      "web": "http://www.elevenmali.com/",
+      "bus": "Carrefour Camp Para (490 m)",
+      "said": "Reviewers described a calm, sober atmosphere, excellent generous food and quality service.",
+      "saidSrc": "https://exa.ai/library/place/bvrn4zdpndh",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.627174%2C-8.02529",
+      "src": "https://www.iambeezy.app/beezpages/eleven-cafe-bamako-bamako-5ylk"
+    },
+    {
+      "id": "venue:ml-l_atelier_des_saveurs-bamako",
+      "n": "L'Atelier des Saveurs",
+      "city": "Bamako",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Well-reviewed Séma coffee shop ranked among Bamako’s top cafés in a Dec 2026 directory.",
+      "order": "Coffee",
+      "addr": "Séma, Bamako",
+      "x": -2.132,
+      "y": -2.738,
+      "lat": 12.62316,
+      "lon": -7.9872,
+      "prec": "venue",
+      "hours": "Mon-Thu 6am-1am; Fri 6am-1:30am; Sat-Sun 6am-2am",
+      "bus": "Palais de la Culture Amadou Hampaté Ba (50 m)",
+      "said": "Its 108-review spread shows a regular local crowd, with 47% five-star and 32% four-star ratings.",
+      "saidSrc": "https://dotryvisit.com/bamako/p/l-atelier-des-saveurs-1nre",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.623162%2C-7.987203",
+      "src": "https://dotryvisit.com/bamako/p/l-atelier-des-saveurs-1nre"
+    },
+    {
+      "id": "venue:ml-la_croissanterie-bamako",
+      "n": "La Croissanterie",
+      "city": "Bamako",
+      "kind": "Bakery and coffee stop",
+      "t": "cafe",
+      "why": "Roadside bakery and coffee stop on Route de Sikasso, useful outside central Bamako.",
+      "order": "Croissant and coffee",
+      "addr": "RN7, Route de Sikasso, Village CAN No 1",
+      "x": -2.107,
+      "y": -2.767,
+      "lat": 12.57239,
+      "lon": -7.9403,
+      "prec": "venue",
+      "web": "https://www.lacroissanterie.fr/",
+      "bus": "Toguna Da (60 m)",
+      "said": "Rated 4.3 from seven ratings in a Dec 2026 Bamako places listing.",
+      "saidSrc": "https://exa.ai/library/places?ids=kvvswnxyfxy%2Cmnh2l8kvpzp%2Cbvrn4zdpndh%2C5tck8f7slrh%2Ccq20pm5r7nd%2C8b220358vlq%2Cmc02bt8wdh7%2Ccfp0z10ny0j%2C3j07f4fgy6d%2Cpbpj6rh41gb",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.57239%2C-7.9403",
+      "src": "https://annuaire.kumba.media/entreprise/la-croissanterie-afrique"
+    },
+    {
+      "id": "venue:ml-agora_cafe_bamako-bamako",
+      "n": "AGÓRA Cafe Bamako",
+      "city": "Bamako",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Compact Commune IV coffee shop noted for aroma, breakfast and a Lebanese-community atmosphere.",
+      "order": "Coffee and breakfast",
+      "addr": "JXJ9+78V, Rue 413, Commune IV",
+      "x": -2.156,
+      "y": -2.733,
+      "lat": 12.63074,
+      "lon": -8.0317,
+      "prec": "venue",
+      "hours": "Mon-Thu 8am-1am; Fri-Sat 8am-3am; Sun 8am-1am",
+      "web": "http://menu.omegasoftware.ca/skylacofeshop?fbclid=PAZXh0bgNhZW0CMTEAAabnhSut3_RhFVzPcZ077OmYTLsXjI66ma_eV_iHJoQt_mTUJno9jLwXdC0_aem_JI5Sq1ZyAc0DBB3b1QMmTw",
+      "bus": "Arret Sotrama (500 m)",
+      "said": "Visitors praised excellent service, pleasant coffee aroma and decent drinks, though prices felt high.",
+      "saidSrc": "https://exa.ai/library/place/kvvswnxyfxy",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.630737%2C-8.031703",
+      "src": "https://www.restaurants10.com/ML/Aci-2000/112214274931459/Agora-Coffee-Shop.-Bamako"
+    },
+    {
+      "id": "venue:ml-bio_cafe-bamako",
+      "n": "Bio-Café",
+      "city": "Bamako",
+      "kind": "24-hour tea room",
+      "t": "cafe",
+      "why": "Rare around-the-clock drinking stop near Avenue Oua, useful for early or late coffee.",
+      "order": "Coffee or tea",
+      "addr": "à 10m du Broadway, Avenue Oua",
+      "x": -2.128,
+      "y": -2.741,
+      "lat": 12.61693,
+      "lon": -7.97963,
+      "prec": "venue",
+      "hours": "Open 24 hours, Monday-Sunday",
+      "bus": "Lycée Da (110 m)",
+      "said": "Rated 4.8 from six ratings on the Dec 2026 place listing.",
+      "saidSrc": "https://exa.ai/library/places?ids=kvvswnxyfxy%2Cmnh2l8kvpzp%2Cbvrn4zdpndh%2C5tck8f7slrh%2Ccq20pm5r7nd%2C8b220358vlq%2Cmc02bt8wdh7%2Ccfp0z10ny0j%2C3j07f4fgy6d%2Cpbpj6rh41gb",
+      "caution": "Found only in a listing of several places; confirm the details",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.61693%2C-7.97963",
+      "src": "https://exa.ai/library/places?ids=kvvswnxyfxy%2Cmnh2l8kvpzp%2Cbvrn4zdpndh%2C5tck8f7slrh%2Ccq20pm5r7nd%2C8b220358vlq%2Cmc02bt8wdh7%2Ccfp0z10ny0j%2C3j07f4fgy6d%2Cpbpj6rh41gb"
+    },
+    {
+      "id": "venue:ml-ciber_djiguiya-bamako",
+      "n": "Ciber Djiguiya",
+      "city": "Bamako",
+      "kind": "Neighborhood café",
+      "t": "cafe",
+      "why": "Late-opening Kalaban Koura café near the bridge road, suitable for local daytime coffee.",
+      "order": "Coffee",
+      "addr": "H2Q7+3C5, kalaban-Daoudabougou face au goudron de pont, Kalaban Koura",
+      "x": -2.132,
+      "y": -2.758,
+      "lat": 12.58764,
+      "lon": -7.98639,
+      "prec": "venue",
+      "hours": "Mon-Sat 8am-11pm; Sun closed",
+      "bus": "Station SKF (220 m)",
+      "said": "Listed at 3.7 from seven ratings in a Dec 2026 place roundup.",
+      "saidSrc": "https://exa.ai/library/places?ids=kvvswnxyfxy%2Cmnh2l8kvpzp%2Cbvrn4zdpndh%2C5tck8f7slrh%2Ccq20pm5r7nd%2C8b220358vlq%2Cmc02bt8wdh7%2Ccfp0z10ny0j%2C3j07f4fgy6d%2Cpbpj6rh41gb",
+      "caution": "Found only in a listing of several places; confirm the details",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.587637%2C-7.986391",
+      "src": "https://exa.ai/library/places?ids=kvvswnxyfxy%2Cmnh2l8kvpzp%2Cbvrn4zdpndh%2C5tck8f7slrh%2Ccq20pm5r7nd%2C8b220358vlq%2Cmc02bt8wdh7%2Ccfp0z10ny0j%2C3j07f4fgy6d%2Cpbpj6rh41gb"
+    },
+    {
+      "id": "venue:ml-taxi_bamako-bamako",
+      "n": "Taxi Bamako",
+      "city": "Bamako",
+      "kind": "Garden restaurant and art space",
+      "t": "cafe",
+      "why": "Korofina garden venue combining contemporary art, décor shop, vegetarian food and coffee.",
+      "order": "Coffee and homemade juice",
+      "addr": "Hippodrome, pas loin de Nicecream, Korofina",
+      "x": -2.123,
+      "y": -2.717,
+      "lat": 12.66089,
+      "lon": -7.97173,
+      "prec": "venue",
+      "hours": "Fri 3-9pm; Sat-Sun 11am-5pm; Mon-Thu closed",
+      "web": "http://www.taxibamako.com/",
+      "bus": "Arret (490 m)",
+      "said": "A visitor called it a peaceful, artsy oasis with notable coffee, hospitable staff and great vegetarian food.",
+      "saidSrc": "https://exa.ai/library/place/8b220358vlq",
+      "caution": "One listing marks it permanently closed (undated); check first",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.66089%2C-7.971728",
+      "src": "https://www.facebook.com/p/Taxi-Bamako-100057503797252/"
+    },
+    {
+      "id": "venue:ml-bko_coffee-bamako",
+      "n": "Bko coffee",
+      "city": "Bamako",
+      "kind": "Weekend café",
+      "t": "cafe",
+      "why": "Unusual weekend-only Bako Djikoroni café with a strong local review base.",
+      "order": "Coffee",
+      "addr": "Bako Djikoroni, Bamako",
+      "x": -2.131,
+      "y": -2.743,
+      "lat": 12.61327,
+      "lon": -7.98512,
+      "prec": "city",
+      "hours": "Fri 6pm-10pm; Sat 1pm-10pm; closed other days",
+      "said": "Its 91-review profile shows a mostly positive local following, with 70% five-star ratings.",
+      "saidSrc": "https://dotryvisit.com/bamako/p/bko-coffee-19ve",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bko%20coffee%2C%20Bako%20Djikoroni%2C%20Bamako%2C%20Mali",
+      "src": "https://dotryvisit.com/bamako/p/bko-coffee-19ve"
+    },
+    {
+      "id": "venue:ml-oudy_k_so-bamako",
+      "n": "Oudy K Sô",
+      "city": "Bamako",
+      "kind": "Concept-store coffee shop",
+      "t": "cafe",
+      "why": "Hippodrome concept store combining coffee shop, coworking, pool, creative workshops and game nights.",
+      "order": "House drinks and coffee",
+      "addr": "Rue 218, Hippodrome 1, Bamako",
+      "x": -2.147,
+      "y": -2.735,
+      "lat": 12.62763,
+      "lon": -8.01572,
+      "prec": "street",
+      "hours": "Tue-Sun 11am-5pm",
+      "web": "https://www.oudykso.net/",
+      "bus": "Ablebougou (30 m)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Oudy%20K%20S%C3%B4%2C%20Rue%20218%2C%20Hippodrome%201%2C%20Bamako%2C%20Mali",
+      "src": "https://www.oudykso.net/blog-4-1/blog-post-title-two-g9g7w"
+    }
+  ],
+  "towns": [["Bamako", -2.125, -2.746, 4227569]],
+  "num": {
+    "imports_from_india": [["2023-24", 1926.0]],
+    "per_capita_consumption": [["2019", 0.13], ["2020", 0.0], ["2021", 0.0], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café-bakery model",
+      "d": "Bamako cafés often serve pastries, sandwiches, desserts and cold drinks alongside espresso-based coffee.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "Grin coffee gatherings",
+      "d": "Coffee now gathers young men in grins, such as seven evening regulars at Yirimadio, though tea remains present more modestly.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "Individual café ordering",
+      "d": "Espresso, cappuccino and latte are typically ordered individually in modern Bamako cafés rather than prepared communally.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "Market ginger preference",
+      "d": "At Dabanani grand marché, shoppers seek ground black coffee, with ginger-flavoured varieties especially prized and bought weekly.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "Street coffee",
+      "d": "Mobile pushcarts and roadside sellers near markets provide quick, inexpensive coffee for workers and shoppers.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "Urban commercial contrast",
+      "d": "In Bamako and Mopti, coffee is mainly urban and commercial, unlike tea’s communal three-round grin ritual.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    }
+  ],
+  "words": [
+    {
+      "n": "café au gingembre",
+      "d": "Ginger-flavoured coffee.",
+      "use": "Ask for the prized ginger variety at Bamako markets.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "café noir pressé",
+      "d": "Pressed black coffee.",
+      "use": "Order the trendy strong drink popular in Bamako grins.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "cappuccino",
+      "d": "Espresso with steamed milk and foam.",
+      "use": "Order in contemporary Bamako coffee shops.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "espresso",
+      "d": "Espresso shot.",
+      "use": "Order in modern Bamako cafés and hotels.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "kafe",
+      "d": "Bambara word for coffee.",
+      "use": "Use when asking for coffee in Bambara.",
+      "src": "https://en.wikivoyage.org/wiki/Bambara_phrasebook"
+    },
+    {
+      "n": "kafe-ji",
+      "d": "Bambara phrase for coffee as a drink.",
+      "use": "Use for a cup or serving of coffee.",
+      "src": "https://en.wikivoyage.org/wiki/Bambara_phrasebook"
+    },
+    {
+      "n": "noir",
+      "d": "Black coffee.",
+      "use": "Common in transport-driver and public-transport talk.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "p’tit noir",
+      "d": "A small black coffee.",
+      "use": "Use at a café counter or office machine.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Festival international du thé et du café",
+      "d": "Tea and coffee festival with exhibitions, tastings, brand presentations and a tea-miss event at Palais de la culture.",
+      "when": "September 2016",
+      "m": 9,
+      "city": "Bamako",
+      "x": -2.125,
+      "y": -2.746,
+      "src": "https://www.maliweb.net/art-culture/festival-international-the-cafe-2eme-edition-se-tiendra-1er-4-septembre-1761482.html"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Nespresso capsules, assorted",
+      "p": "4,500 CFA",
+      "y": 2026,
+      "city": "Bamako",
+      "src": "https://minicim.ml/shop/epi-0249-cafe-nespresso-tout-genre-130"
+    },
+    {
+      "n": "Sachet of ground coffee",
+      "p": "1,000–5,000 FCFA",
+      "y": 2025,
+      "city": "Bamako",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "Small coffee-making tool",
+      "p": "2,500–4,000 FCFA",
+      "y": 2025,
+      "city": "Bamako",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "Thé et Café Gourmands Intracon",
+      "p": "3,000 CFA",
+      "y": 2026,
+      "city": "Bamako",
+      "src": "https://ikasougou.com/madeinmali/produit/the-cafe-gourmand-intracon/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Agora Coffee Shop",
+      "city": "Bamako",
+      "d": "ACI 2000 coffee shop serving coffee, breakfast and light meals.",
+      "web": "https://agora-coffee.com/",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "BKO Coffee",
+      "city": "Bamako",
+      "d": "Contemporary café at Bacojicorni; try espresso-style drinks and café fare.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "Broadway Café",
+      "city": "Bamako",
+      "d": "Modern Bamako café listed for contemporary coffee service.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "Café Niger",
+      "city": "Bamako",
+      "d": "Heritage Malian brand; buy pure robusta coffee for home or gifting.",
+      "web": "https://nigerinternational.com/about",
+      "src": "https://nigerinternational.com/about"
+    },
+    {
+      "n": "Intracon Thé et Café Gourmands",
+      "city": "Bamako",
+      "d": "Made-in-Mali gourmet coffee product; use a fine filter when brewing.",
+      "web": "https://ikasougou.com/madeinmali/produit/the-cafe-gourmand-intracon/",
+      "src": "https://ikasougou.com/madeinmali/produit/the-cafe-gourmand-intracon/"
+    },
+    {
+      "n": "La Maison du Café",
+      "city": "Bamako",
+      "d": "Cafétéria near Maison de la Presse, Médina Coura, selling Ivorian coffee and drinks.",
+      "src": "https://maliactu.net/de-livreur-de-cafe-a-promoteur-et-grossiste-un-parcours-exemplaire-dentrepreneuriat-reussi/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Long-standing consumer habit",
+      "y": "1987",
+      "s": 1987,
+      "d": "A Bamako electronics seller began drinking coffee after discovering it in Côte d’Ivoire.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "Café Niger founded in Bamako",
+      "y": "2003",
+      "s": 2003,
+      "d": "NIGER INTERNATIONAL says Café Niger was founded in Bamako as a premium pure-robusta distribution brand.",
+      "src": "https://nigerinternational.com/about"
+    },
+    {
+      "n": "Café Niger brand begins",
+      "y": "2005",
+      "s": 2005,
+      "d": "Café Niger was launched as an in-house Malian coffee brand by SOYADIS/Yara group.",
+      "src": "https://soyadis.com/a-propos"
+    },
+    {
+      "n": "Import controls tightened",
+      "y": "2024",
+      "s": 2024,
+      "d": "Border controls and taxes on coffee imports were strengthened, according to a Dabanani seller.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    },
+    {
+      "n": "Import-dependent market",
+      "y": "2024",
+      "s": 2024,
+      "d": "Mali recorded about 163 tonnes of coffee imports, showing its market depends on external supply.",
+      "src": "https://www.javawithoutborders.com/mali-coffee/"
+    },
+    {
+      "n": "Pressed coffee trend",
+      "y": "2024",
+      "s": 2024,
+      "d": "Pressed black coffee became a noticeable evening trend in a Yirimadio grin of seven young men.",
+      "src": "https://amap.ml/2025/04/09/bamako-le-cafe-creuse-son-sillon-face-aux-traditionnels-trois-normaux/"
+    }
+  ],
+  "ritual": {"k": "touba", "recipe": "recipe:ml-ff6b0bbd"}
+}

@@ -1,0 +1,480 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#9a6a42",
+        "l": "wrapskirt",
+        "d": "#9a6a42",
+        "q": "print",
+        "n": "L",
+        "h": "veil",
+        "e": "#dccaa4",
+        "m": 1,
+        "r": "braid",
+        "f": "sandal",
+        "x": [["shawl", "#9a6a42"], ["beads", "#b83a5a"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "sarong",
+        "d": "#dbb79c",
+        "n": "L",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal",
+        "x": [["blanket", "#9a6a42"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "arch",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "n": 4},
+      "t": [null, "w", "#fffaf0"],
+      "say": {
+        "w": [
+          "Chikisa",
+          "Short hide or bark-fibre wrap skirt, with a bark-cloth covering over the shoulders; dark-brown hide, pale patterned fibre, bead and copper-bracelet ornaments, uncovered head, simply braided hair, bare feet or hide sandals.",
+          "B",
+          [53, 54]
+        ],
+        "m": [
+          "Nhembe",
+          "Narrow skin loincloth, with a warm bark-fibre blanket slung over one shoulder; brown hide and tan bark, bead or hand ornaments, bare head, close-cropped hair, little beard, bare feet or hide sandals.",
+          "B",
+          [55, 54]
+        ],
+        "h": [
+          "Imba",
+          "Small round hut of poles plastered with earth-brown daga, a steep conical grass-thatch roof, one low doorway and no glazed windows; straw-tan roof.",
+          "B",
+          [51, 52]
+        ],
+        "s": [
+          "Market Hall",
+          "Squat brick market building with a corrugated-iron roof, tall arched doors, flanking shop and office fronts, and a central gable; brick red and dull iron grey.",
+          "B",
+          [50]
+        ],
+        "l": [
+          "Ox-wagon",
+          "Large timber freight wagon on four wheels, drawn by a team of oxen and loaded with provisions or trade goods.",
+          "B",
+          [56, 57]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#b7c6b0", "n": "M"},
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#6f6558", "r": "crop", "x": [["frock", "#8a7560"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["ver", "stilt", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "say": {
+        "w": [
+          "European-style day dress",
+          "Modest cotton dress with a below-knee skirt and covered shoulders; head uncovered, hair smoothed or straightened, simple low shoes, little jewellery.",
+          "B",
+          [61]
+        ],
+        "m": [
+          "Everyday clothes",
+          "Cotton shirt, long trousers, plain coat when needed, and shoes; head uncovered, short hair, generally clean-shaven.",
+          "B",
+          [61]
+        ],
+        "h": [
+          "Imba",
+          "Small family dwelling with pole-and-dagga walls coated in earth, a grass-thatch roof, a low door and few small openings; brown walls, straw roof.",
+          "B",
+          [60]
+        ],
+        "s": [
+          "Shop",
+          "One-storey retail frontage, timber-framed shop windows and entrance beneath a deep pavement canopy on cast-iron posts; concealed double-pitched corrugated-iron roof and projecting lantern.",
+          "B",
+          [59]
+        ],
+        "l": [
+          "Rhodesia Railways Road Motor Service lorry",
+          "Four-wheeled freight truck carrying farm goods between farms and railheads.",
+          "B",
+          [62]
+        ]
+      }
+    },
+    "1960": {
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#6f6558", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "l": {"k": "artic", "c": "#c8a04a"},
+      "b": {"k": "launch"},
+      "say": {
+        "m": [
+          "Everyday dress",
+          "A close-fitting collared shirt and flared trousers, belt, short hair, clean-shaven face, and leather shoes; plain cotton in muted colors.",
+          "B",
+          [65, 61]
+        ],
+        "h": [
+          "Musha",
+          "A village homestead of separate low rooms, with mud-and-stick or brick walls; a two-bedroom main house with a front verandah and corrugated-metal roof beside a round grass-thatched kitchen.",
+          "B",
+          [63, 64]
+        ],
+        "l": ["Freight train", "A locomotive hauling steel goods wagons, carrying agricultural produce.", "B", [66, 67]],
+        "b": ["", "Small motorboat on Kariba Dam.", "B", [66, 67]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#dbb79c", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["sign", "tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "say": {
+        "w": [
+          "Mukadzi",
+          "T-shirt or top with jeans or sweatpants, finished with sneakers; inexpensive second-hand everyday streetwear rather than ceremonial dress.",
+          "A",
+          [71, 72]
+        ],
+        "h": [
+          "Imba",
+          "Modest multiroom urban house, burnt-brick or cement-block walls, corrugated-metal or tiled roof, rectangular openings, brick or pale plaster exterior.",
+          "B",
+          [69, 70]
+        ],
+        "s": [
+          "Freshly Ground",
+          "Red-brick shopfront with a coffee-bar sign above a shaded terrace; white chairs and a planted bed at the frontage.",
+          "A",
+          [68]
+        ],
+        "l": [
+          "Chinese two-tonne truck",
+          "Small motor truck used for agricultural loads and market deliveries.",
+          "B",
+          [73, 74]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 4,
+        "p": "row",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen"}, {"g": "read", "h": "ledger", "w": 0}],
+      "th": ["book", "lamp", "ink"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "wheels"],
+      "nm": "John Murray's No. 50 Albemarle Street, London",
+      "o": "BW",
+      "at": [-18.289, 23.836],
+      "say": {
+        "p": [
+          "",
+          "John Murray's No. 50 Albemarle Street, London: a narrow four-storey Georgian townhouse, red-brown brick walls, slate roof behind a parapet, white sash windows and a dark central panelled door; attached houses stand on both sides, with a stone pavement below.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Missionary Travels and Researches in South Africa",
+          "One thick, forearm-high volume in embossed brown cloth, gilt spine; black English serif type, portrait, woodcuts and two folding maps. A steel-nib dip pen, glass inkwell and oil lamp sit on a flat timber desk beside the writer.",
+          "B",
+          [32, 31]
+        ],
+        "x": [1, "1853 Linyanti, not Zimbabwe; book issued 1857.", [32, 33]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "mud",
+        "c": "#9a5238",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "pour", "h": "box", "r": "settler"}],
+      "pw": {"g": "dress", "c": "#b83a5a", "p": "print", "n": "L"},
+      "pm": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#8a5f3c",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "bare",
+        "x": [["vest", "#8a7560"], ["braces", "#8a5f3c"]]
+      },
+      "th": ["seeds", "packets", "shrub"],
+      "l_l": {"k": "oxcart", "c": "#8a6547", "n": 4},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["bell", "wheels", "chairs", "birds"],
+      "nm": "Waterfall Farm, Chipinge",
+      "at": [-20.087, 32.648],
+      "say": {
+        "p": [
+          "Waterfall Farm, Chipinge",
+          "Beside three clear waterfalls, a low one-storey rondavel about ten feet wide, poles plastered red-brown with mud, conical thatch roof, one low doorway and no glazed windows; open grass and wagon tracks stretch to both sides, with green hills behind.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Moodie’s 21-person eastbound party—14 men, four women and three small children—reaches Waterfall; men lead and unhitch oxen, women keep children beside the bundles.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "South African covered ox-wagon",
+          "Seven timber-bodied wagons, about 18 feet long, wooden wheels with iron rims, front axle and long pole, canvas hood and rope lashings, pulled by spans of oxen; a small tan cloth pouch holds arabica seed beans beneath the hood.",
+          "C",
+          [34, 36]
+        ],
+        "x": [0, "One coffee history says 1891; Moodie’s party reached Waterfall 3 January 1893.", [37, 34]]
+      }
+    },
+    "2": {
+      "who": [{"g": "lift", "h": "branch", "r": "grower"}, {"g": "write", "h": "pen", "w": 0}, {"g": "point", "h": "ledger"}],
+      "th": ["letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "steam", "steps", "hoe"],
+      "at": [-20.2, 32.62],
+      "say": {"x": [0, "Southern Rhodesia in the 1920s; now Zimbabwe.", [38, 39]]}
+    },
+    "3": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "serve", "h": "plant", "r": "grower"}],
+      "th": ["ledger", "seedling", "certificate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "paper", "rain"],
+      "at": [-20.2, 32.62],
+      "say": {"x": [0, "Southern Rhodesia, 1958 (now Zimbabwe).", [38, 39]]}
+    },
+    "4": {
+      "who": [
+        {"g": "pick", "h": "branch", "r": "grower"},
+        {"g": "lift", "h": "basket", "r": "picker"},
+        {"g": "point", "h": "pot"}
+      ],
+      "th": ["basket", "drying"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "steps", "hoe"],
+      "at": [-20.2, 32.62],
+      "say": {"x": [0, "Commercial expansion in the 1950s; c.1960 in Chipinge.", [40, 41]]}
+    },
+    "5": {
+      "in": "office",
+      "who": [{"g": "point", "r": "grower"}, {"g": "point"}, {"g": "point", "h": "phone"}],
+      "th": ["pulper", "sack"],
+      "sky": "day",
+      "snd": ["machine", "beans", "sack"],
+      "wd": "Coffee Growers Association",
+      "at": [-18.971, 32.671],
+      "say": {"x": [0, "1961; Umtali (now Mutare).", [3, 40]]}
+    },
+    "6": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "branch", "r": "assistant"}, {"g": "point", "h": "plant", "r": "researcher"}, {"g": "serve"}],
+      "th": ["seedling", "certificate", "branch", "ledger"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "water", "birds", "paper"],
+      "nm": "Coffee Research Station, Chipinge",
+      "at": [-20.2, 32.617],
+      "say": {
+        "p": [
+          "",
+          "A low, single-storey brick-and-plaster block with shallow corrugated-metal roof, shaded front veranda, plain door and paired windows; coffee rows flank a red-earth path, with moist highland greenery beyond.",
+          "C",
+          [38]
+        ],
+        "t": [
+          "Coffea arabica",
+          "Young upright seedlings with paired glossy oval leaves in nursery rows; a hand lens, measuring rule, soil auger and ruled field ledger serve the trials. A person-high shrub bears white star flowers and green-to-red berries.",
+          "C",
+          [42, 43]
+        ],
+        "x": [1, "Chipinga (now Chipinge), Rhodesia, 1964. Trickle irrigation came later.", [38, 44]]
+      }
+    },
+    "7": {
+      "who": [{"g": "walk"}, {"g": "wave", "h": "flag", "r": "crowd"}],
+      "pw": {"g": "dress", "c": "#345f9c", "p": "print", "n": "M", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a5a38", "s": "s", "r": "crop"},
+      "no": ["flag"],
+      "th": ["crane"],
+      "sky": "night",
+      "snd": ["ship", "clap", "drums", "music"],
+      "at": [-17.854, 31.038],
+      "say": {
+        "w": [
+          "",
+          "About 40,000 spectators fill the terraces; bands, dancers and choirs perform on the pitch. Men wear caps, fitted cotton shirts, flared trousers and leather shoes; women patterned dresses or wraps, headscarves and sandals.",
+          "C",
+          [45, 46]
+        ],
+        "t": [
+          "Zimbabwe national flag",
+          "A long cloth flag, twice as long as high, with seven equal green-yellow-red-black-red-yellow-green stripes and a black-edged white hoist triangle bearing a red star and gold Bird; raised on a rope above the field saluting platform; spectators carry small flags and cloth banners.",
+          "A",
+          [47, 45]
+        ],
+        "x": [0, "Salisbury, Zimbabwe, 18 April 1980; the ceremony begins at midnight on 17–18 April.", [45, 48]]
+      }
+    },
+    "9": {
+      "in": "office",
+      "who": [{"g": "walk", "h": "sack", "r": "grower"}, {"g": "pour", "h": "scoop"}, {"g": "point", "h": "pot"}],
+      "th": ["scale", "sack", "tray", "handmill"],
+      "sky": "day",
+      "snd": ["sack", "beans", "cups", "voices"],
+      "sg": "ZCM",
+      "at": [-18.971, 32.671],
+      "say": {"x": [0, "1992 growers’ initiative; Taringana dates CGA’s formation of ZCM to 1993.", [49, 41]]}
+    }
+  },
+  "f": [
+    [1920, 1923, "flag-of-the-british-south-africa-company", "British South Africa Company flag", 3],
+    [1923, 1958, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1924, 1953, "flag-of-southern-rhodesia-19241964", "Flag of Southern Rhodesia", 0],
+    [
+      1953,
+      1958,
+      "flag-of-the-federation-of-rhodesia-and-nyasaland-19531963",
+      "Flag of the Federation of Rhodesia and Nyasaland",
+      0
+    ],
+    [1960, 1963, "flag-of-the-federation-of-rhodesia-and-nyasaland", "Federation of Rhodesia and Nyasaland", 0],
+    [1960, 1968, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1964, 1968, "flag-of-rhodesia-19641968", "Southern Rhodesian flag", 0],
+    [1968, 1979, "flag-of-rhodesia-19681979", "Rhodesian flag", 0],
+    [1979, 1979, "flag-of-zimbabwe-rhodesia-1979", "Zimbabwe Rhodesia flag", 0],
+    [1979, 1980, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1980, 1992, "flag-of-zimbabwe", "Zimbabwe flag", 0],
+    [2000, 9999, "flag-of-zimbabwe", "Zimbabwe national flag", 0]
+  ],
+  "far": {
+    "BW": {
+      "n": "Botswana",
+      "r": "Africa",
+      "s": "Southern Africa",
+      "l": "en",
+      "la": -22.103,
+      "g": "small",
+      "f": [[2000, 9999, "flag-of-botswana", "Flag of Botswana", 0]],
+      "ages": {}
+    }
+  }
+}

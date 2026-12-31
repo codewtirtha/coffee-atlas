@@ -1,0 +1,893 @@
+{
+  "iso": "BD",
+  "name": "Bangladesh",
+  "region": "Asia",
+  "sub": "Southern Asia",
+  "grows": "yes",
+  "culture": "Bangladesh has no dramatic coffee origin story; cultivation began quietly in the Chittagong Hill Tracts after seeds and saplings arrived from Mizoram, with Lama in Bandarban the first known area in the 1950s. Government interest grew in the 1990s and organised cultivation followed at Khagrachhari in 2001. Coffee remains a young cash crop beside tea and fruit orchards, while urban specialty cafes have expanded in Dhaka and Chattogram. Local beans are now roasted into hill-tract blends, though imports still meet most demand.",
+  "cultureSrc": "https://www.thedailystar.net/business/news/cup-coffee-grown-closer-home-4264951",
+  "growing": "Bangladesh produced 95 tonnes of processed ground coffee from about 2,000 hectares in 2025, according to DAE data reported by The Daily Star; main regions are Bandarban, Khagrachhari and Rangamati, with newer areas in Sylhet, Tangail, Rangpur, Nilphamari and Sherpur.",
+  "growingSrc": "https://www.thedailystar.net/business/news/cup-coffee-grown-closer-home-4264951",
+  "capital": "Dhaka",
+  "lang": "bn-BD",
+  "top": 487,
+  "intro": {"year": "1950s", "sort": 1950, "frm": "india"},
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Bandarban, Khagrachhari, Rangamati; Sylhet and northern plains trials",
+      "note": "Main CHT production variety; preferred in Bandarban and growing well across hill districts.",
+      "src": "https://www.thedailystar.net/business/news/cup-coffee-grown-closer-home-4264951",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Bandarban, Khagrachhari and other hilly areas",
+      "note": "Introduced from Tripura, India; more disease-resistant and suitable for local conditions.",
+      "src": "https://bdnews24.com/bangladesh/elvw5vxuos",
+      "shape": "robusta"
+    },
+    {
+      "n": "Chandragiri",
+      "where": "Chimbuk hills, Bandarban",
+      "note": "Reported as a higher-yielding variety gaining ground among hill farmers.",
+      "src": "https://www.thedailystar.net/news/bangladesh/agriculture/news/hill-farmers-turn-coffee-better-earnings-4046176",
+      "shape": "arabica",
+      "par": [["hybrid of", "Hybrido de Timor"], ["hybrid of", "Villa Sarchi"]]
+    },
+    {
+      "n": "BARI Coffee-1",
+      "sp": "Coffea canephora",
+      "where": "Bangladesh, especially Khagrachhari",
+      "note": "Robusta variety developed by BARI in 2023 to improve yields and reduce disease problems.",
+      "src": "https://bdnews24.com/bangladesh/elvw5vxuos",
+      "shape": "robusta"
+    },
+    {
+      "n": "BARI Coffee-2",
+      "sp": "Coffea arabica",
+      "where": "Bangladesh hill districts",
+      "note": "Arabica variety developed by BARI in 2025 for better adaptation and yields.",
+      "src": "https://bdnews24.com/bangladesh/elvw5vxuos",
+      "shape": "arabica"
+    },
+    {
+      "n": "CC Kha 001",
+      "sp": "Robusta",
+      "where": "Khagrachhari",
+      "note": "Robusta germplasm evaluated at HARS Khagrachhari; harvest mid-January to mid-February.",
+      "src": "https://doi.org/10.36344/ccijavs.2024.v06i01.003",
+      "shape": "robusta"
+    },
+    {
+      "n": "CA Rai 041",
+      "sp": "Arabica",
+      "where": "Raikhali, Rangamati",
+      "note": "Arabica germplasm at Raikhali; highest berry and seed yields in trial.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "CC Rai-063",
+      "sp": "Robusta",
+      "where": "Raikhali, Rangamati",
+      "note": "Robusta germplasm at Raikhali; high filled-seed percentage and yield.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "CA Kha 001",
+      "sp": "Arabica",
+      "where": "Khagrachhari",
+      "note": "Promising Arabica accession with highest 100-fruit weight at Khagrachhari.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "CA Kha 004",
+      "sp": "Arabica",
+      "where": "Khagrachhari",
+      "note": "Arabica accession with highest trial yield, 3.91 kg.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "CA Kha 020",
+      "sp": "Arabica",
+      "where": "Khagrachhari",
+      "note": "Listed as promising Arabica germplasm for future breeding.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "CR Jai-001",
+      "sp": "Robusta",
+      "where": "Jaintapur, Sylhet",
+      "note": "Robusta accession with maximum tree height, stem girth and canopy spread.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "CA Jai-001",
+      "sp": "Arabica",
+      "where": "Jaintapur, Sylhet",
+      "note": "Arabica genotype at Jaintapur; largest recorded canopy spread.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-crc-jaintiapur-sylhet/2024/12/635f2cd989d04808a542d218dd7192b8.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "CA Jai-002",
+      "sp": "Arabica",
+      "where": "Jaintapur, Sylhet",
+      "note": "Arabica genotype at Jaintapur; tallest trial plant, 1.50 m.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-crc-jaintiapur-sylhet/2024/12/635f2cd989d04808a542d218dd7192b8.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "CA Jai-003",
+      "sp": "Arabica",
+      "where": "Jaintapur, Sylhet",
+      "note": "Arabica genotype at Jaintapur; maximum stem girth, 7 cm.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-crc-jaintiapur-sylhet/2024/12/635f2cd989d04808a542d218dd7192b8.pdf",
+      "shape": "arabica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:chimbuk-hills-bangladesh",
+      "n": "Chimbuk hills",
+      "x": 2.48,
+      "y": -2.144,
+      "area": "Chimbuk hill, Rowangchhari, Taracha Union, Babuchhara Para, Bandarban.",
+      "alt": "About 2,500 ft; roaster lot says 900-1,200 m.",
+      "lo": 900,
+      "hi": 1200,
+      "harvest": "Cherries ripen from late November; winter picking Dec-Feb.",
+      "months": [1, 2, 11, 12],
+      "proc": "Shade orchards; natural drying or washed, raised-bed sun-drying.",
+      "vars": "Arabica, Robusta, Catimor and local heirloom plants.",
+      "cup": "Cereal, cashew, dry molasses; other lot: chocolate, toasted nuts, citrus.",
+      "near": "Bāndarban",
+      "lat": 22.19534,
+      "lon": 92.21946,
+      "visit": "Day trip by hired jeep from Bandarban town along the Bandarban-Thanchi road.",
+      "src": "https://www.thedailystar.net/news/bangladesh/agriculture/news/hill-farmers-turn-coffee-better-earnings-4046176"
+    },
+    {
+      "id": "region:golapganj-sylhet-bangladesh",
+      "n": "Golapganj, Sylhet",
+      "x": 1.975,
+      "y": 1.748,
+      "area": "Golapganj upazila, Sylhet.",
+      "alt": "Hillocks",
+      "vars": "Arabica and Robusta.",
+      "near": "Sylhet",
+      "lat": 24.89904,
+      "lon": 91.87198,
+      "visit": "Alvina Coffee Garden offers daily garden visits and fresh coffee tasting.",
+      "src": "https://today.thefinancialexpress.com.bd/print/plan-to-boost-rural-economy-with-tea-coffee-tourism-1691170527"
+    },
+    {
+      "id": "region:haluaghat-mymensingh-bangladesh",
+      "n": "Haluaghat, Mymensingh",
+      "x": 0.059,
+      "y": 1.532,
+      "area": "Haluaghat, Mymensingh.",
+      "alt": "Hill trial site",
+      "harvest": "First harvest recorded 12 December 2024.",
+      "months": [12],
+      "proc": "Research trial; processing not detailed.",
+      "vars": "Arabica and Robusta genotypes.",
+      "near": "Mymensingh",
+      "lat": 24.75636,
+      "lon": 90.40646,
+      "visit": "Research-farm visit in Haluaghat.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf"
+    },
+    {
+      "id": "region:jaintapur-research-station-bangladesh",
+      "n": "Jaintapur research station",
+      "x": 1.975,
+      "y": 1.748,
+      "area": "Jaintapur, Sylhet.",
+      "alt": "Lowland station, 36 m above sea level.",
+      "lo": 36,
+      "proc": "Research evaluation; processing not detailed.",
+      "vars": "CA Jai-001, CA Jai-002, CA Jai-003 and Robusta accessions.",
+      "near": "Sylhet",
+      "lat": 24.89904,
+      "lon": 91.87198,
+      "visit": "Citrus Research Station field-genebank visit.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-crc-jaintiapur-sylhet/2024/12/635f2cd989d04808a542d218dd7192b8.pdf"
+    },
+    {
+      "id": "region:khagrachhari-bangladesh",
+      "n": "Khagrachhari",
+      "x": 2.133,
+      "y": -0.832,
+      "area": "Khagrachhari district, Hill Agriculture Research Centre gardens.",
+      "alt": "Hill research area",
+      "harvest": "Robusta Dec-Jan; Arabica early November.",
+      "months": [1, 11, 12],
+      "proc": "Research-centre processing planned; cherries dried after depulping.",
+      "vars": "Arabica, Robusta and named germplasm lines.",
+      "near": "Khagrachhari",
+      "lat": 23.10787,
+      "lon": 91.97007,
+      "visit": "Visit research gardens near Khagrachhari town with local DAE guidance.",
+      "src": "https://www.thedailystar.net/business/economy/news/coffee-cultivation-shows-promise-ctg-hill-tracts-3191361"
+    },
+    {
+      "id": "region:lama-bangladesh",
+      "n": "Lama",
+      "x": 2.48,
+      "y": -2.144,
+      "area": "Lama upazila, Bandarban.",
+      "alt": "Historic first hill area",
+      "vars": "Coffee cultivation recorded",
+      "near": "Bāndarban",
+      "lat": 22.19534,
+      "lon": 92.21946,
+      "visit": "Include in a Bandarban Sadar, Ruma and Lama hill itinerary.",
+      "src": "https://www.bangladeshpost.net/posts/jhum-farmers-switching-to-coffee-cultivation-71817"
+    },
+    {
+      "id": "region:madhupur-tangail-bangladesh",
+      "n": "Madhupur, Tangail",
+      "x": -0.584,
+      "y": 0.803,
+      "area": "Madhupur upazila, Tangail.",
+      "alt": "Plains",
+      "proc": "Some farmers sell pulp and dried coffee products.",
+      "vars": "Arabica and Robusta.",
+      "near": "Tangail",
+      "lat": 24.24984,
+      "lon": 89.91655,
+      "visit": "Farmer orchards around Madhupur, known for pineapple.",
+      "src": "https://bdnews24.com/bangladesh/elvw5vxuos"
+    },
+    {
+      "id": "region:moulvibazar-bangladesh",
+      "n": "Moulvibazar",
+      "x": 1.797,
+      "y": 0.892,
+      "area": "Akbarpur, Srimangal, Rajnagar and Moulvibazar Sadar.",
+      "alt": "Hilly plains",
+      "proc": "Historic estate processing; current farmer processing not detailed.",
+      "vars": "Arabica and Robusta.",
+      "near": "Srimangal",
+      "lat": 24.30652,
+      "lon": 91.72955,
+      "visit": "Visit farms and Uttarbagh Tea Garden plot in Rajnagar.",
+      "src": "https://www.thedailystar.net/news/bangladesh/news/coffee-cultivation-gains-ground-moulvibazar-3999601"
+    },
+    {
+      "id": "region:raikhali-rangamati-bangladesh",
+      "n": "Raikhali, Rangamati",
+      "x": 2.435,
+      "y": -1.499,
+      "area": "Raikhali, Kaptai, Rangamati.",
+      "alt": "Raikhali hill station",
+      "harvest": "CA Rai 041 early Nov-early Jan; CC Rai-063 late Dec-mid Feb.",
+      "months": [1, 2, 11, 12],
+      "proc": "Research evaluation of germplasm; processing not detailed.",
+      "vars": "CA Rai 041 and CC Rai-063 germplasm.",
+      "near": "Rangamati",
+      "lat": 22.64317,
+      "lon": 92.19186,
+      "visit": "Research-station visit in Raikhali, Rangamati.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf"
+    },
+    {
+      "id": "region:ruma-bangladesh",
+      "n": "Ruma",
+      "x": 2.48,
+      "y": -2.144,
+      "area": "Ruma upazila, Bandarban.",
+      "alt": "Hill upazila; no exact altitude stated.",
+      "harvest": "Robusta Dec-Jan; Arabica early November.",
+      "months": [1, 11, 12],
+      "proc": "Raw cherry sale; parchment after depulping and drying.",
+      "vars": "Arabica and Robusta.",
+      "cup": "Hill-tract beans; nutty, chocolate and spice in blended roasts.",
+      "near": "Bāndarban",
+      "lat": 22.19534,
+      "lon": 92.21946,
+      "visit": "Reach via Bandarban hill roads; farmers sell through local collectors.",
+      "src": "https://www.thedailystar.net/business/economy/news/coffee-cultivation-shows-promise-ctg-hill-tracts-3191361"
+    },
+    {
+      "id": "region:sajek-rangamati-bangladesh",
+      "n": "Sajek, Rangamati",
+      "x": 2.435,
+      "y": -1.499,
+      "area": "Sajek area, Rangamati.",
+      "alt": "Hill area",
+      "harvest": "Arabica early November; Robusta Dec-Jan.",
+      "months": [1, 11, 12],
+      "proc": "Saplings and small gardens; drying not detailed.",
+      "vars": "Arabica and Robusta.",
+      "near": "Rangamati",
+      "lat": 22.64317,
+      "lon": 92.19186,
+      "visit": "Combine with Sajek valley hill tourism in Rangamati.",
+      "src": "https://www.thedailystar.net/business/economy/news/coffee-cultivation-shows-promise-ctg-hill-tracts-3191361"
+    },
+    {
+      "id": "region:sherpur-hill-valleys-bangladesh",
+      "n": "Sherpur hill valleys",
+      "x": -0.449,
+      "y": 1.911,
+      "area": "Gandhigaon and Jinaighati, Sherpur.",
+      "alt": "Hill trial sites",
+      "proc": "Research trial; processing not detailed.",
+      "vars": "Arabica and Robusta genotypes.",
+      "near": "Sherpur",
+      "lat": 25.01881,
+      "lon": 90.01751,
+      "visit": "Research-farm visit in Sherpur hill valleys.",
+      "src": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bari/2026/8/173c3f11-9367-49d2-bdae-0d2978edb3a7.pdf"
+    },
+    {
+      "id": "region:sylhet-northern-upazilas-bangladesh",
+      "n": "Sylhet northern upazilas",
+      "x": 1.975,
+      "y": 1.748,
+      "area": "Beanibazar, Fenchuganj and Jaintapur upazilas, Sylhet.",
+      "alt": "Hillocks",
+      "vars": "Arabica and Robusta.",
+      "near": "Sylhet",
+      "lat": 24.89904,
+      "lon": 91.87198,
+      "visit": "Visit small hill plots in Sylhet's northern upazilas.",
+      "src": "https://bdnews24.com/bangladesh/elvw5vxuos"
+    },
+    {
+      "id": "region:thanchi-bangladesh",
+      "n": "Thanchi",
+      "x": 2.48,
+      "y": -2.144,
+      "area": "Thanchi upazila, Bandarban.",
+      "alt": "Hill upazila; no exact altitude stated.",
+      "harvest": "Robusta Dec-Jan; Arabica early November.",
+      "months": [1, 11, 12],
+      "proc": "Cherries sold raw; parchment after drying.",
+      "vars": "Arabica and Robusta.",
+      "cup": "Hill-tract Arabica used in local blends.",
+      "near": "Bāndarban",
+      "lat": 22.19534,
+      "lon": 92.21946,
+      "visit": "Combine with the Chimbuk hill drive from Bandarban.",
+      "src": "https://www.thedailystar.net/business/economy/news/coffee-cultivation-shows-promise-ctg-hill-tracts-3191361"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bd-029c11e4",
+      "n": "Coffee Milk / Coffee Chaa",
+      "ing": "Freshly brewed coffee, hot milk, sugar to taste",
+      "how": "Brew coffee in a borshoi, mix with hot milk and sugar, then froth through a metal strainer.",
+      "src": "https://rdmilkltd.blogspot.com/2023/02/coffee-milk-in-bangladesh-popular-drink.html"
+    },
+    {
+      "id": "recipe:bd-3fa7470a",
+      "n": "Gahwa / Arabic coffee",
+      "ing": "2 cups hot water, 1-2 teaspoons coffee, a little ground cardamom or nutmeg",
+      "how": "Boil water, add coffee and simmer lightly for 20 minutes covered, stir in spices, simmer 5 minutes, and serve unsweetened in small cups.",
+      "src": "https://www.prothomalo.com/lifestyle/recipe/%E0%A6%97%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%99%E0%A6%BC%E0%A6%BE%E0%A6%AC-%E0%A6%93-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B9%E0%A7%BE-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9T"
+    },
+    {
+      "id": "recipe:bd-2b76a1aa",
+      "n": "Homemade Bangladeshi milk coffee",
+      "ing": "1.5 teaspoons instant coffee, 2 cups thick milk, 1.5 teaspoons sugar",
+      "how": "Heat milk until very thick and hot, add sugar and coffee, then pour repeatedly between cups to froth and serve.",
+      "src": "https://udrajirannaghor.wordpress.com/2012/11/10/%E0%A6%B0%E0%A6%AF%E0%A6%B8%E0%A6%BF%E0%A6%AA%E0%A6%BF-%E0%A6%95%E0%A6%AB%E0%A6%BF-%E0%A6%B6%E0%A7%81%E0%A6%AD-%E0%A6%B8%E0%A6%95%E0%A6%BE%E0%A6%B2%E0%A5%BE%E0%A6%BC-%E0%A6%97%E0%A7%81%E0%A6%A1/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Borshoi",
+      "use": "Traditional coffee pot used to brew coffee for Coffee Milk.",
+      "src": "https://rdmilkltd.blogspot.com/2023/02/coffee-milk-in-bangladesh-popular-drink.html",
+      "m": "cezve",
+      "l": "briki"
+    },
+    {
+      "n": "Metal strainer",
+      "use": "Used to froth the coffee-and-milk mixture into a creamy texture.",
+      "src": "https://rdmilkltd.blogspot.com/2023/02/coffee-milk-in-bangladesh-popular-drink.html",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Small handleless cup",
+      "use": "Finjan-style cup for serving small sips of spiced Arabic coffee.",
+      "src": "https://www.prothomalo.com/lifestyle/recipe/%E0%A6%97%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%99%E0%A6%BE%E0%A6%AD%E0%A6%BC%E0%A6%BE%E0%A6%AC-%E0%A6%93-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B9%E0%A7%BE-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A7%9F",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Jebena",
+      "use": "Traditional pot used in Dhaka Dough's Ethiopian-style Bunna ceremony.",
+      "src": "https://epfs.thedailystar.net/TDS/2016/04/12/MAI/5_48/d576f3688b1dbd49_48.pdf",
+      "m": "jebena"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bd-arshi_nagor_coffee_house-srimangal",
+      "n": "Arshi Nagor Coffee House",
+      "city": "Srimangal, Sylhet",
+      "kind": "Village-style coffee house",
+      "t": "cafe",
+      "why": "Simple 24-hour coffee house with rural views near Sylhet's tea-and-coffee hills.",
+      "order": "Coffee and biscuits",
+      "addr": "8Q39+QGM",
+      "x": 1.849,
+      "y": 0.89,
+      "lat": 24.30446,
+      "lon": 91.7688,
+      "prec": "venue",
+      "hours": "Open 24 hours",
+      "said": "A visitor praises the beautiful natural setting and nostalgic village-style interior, especially in the evening.",
+      "saidSrc": "https://exa.ai/library/place/wjm7kwhk07z",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=24.304462%2C91.768797",
+      "src": "https://sylhetdirectory.com/arshi-nagor-coffee-house-sreemangal/"
+    },
+    {
+      "id": "venue:bd-rangdhanu_7_layer_tea_coffee_house-srimangal",
+      "n": "Rangdhanu 7 Layer Tea & Coffee House",
+      "city": "Srimangal, Sylhet",
+      "kind": "Layered tea and coffee stall",
+      "t": "street",
+      "why": "Known for visually layered drinks and a street-stall experience in Srimangal.",
+      "order": "Seven-layer tea or amloki tea",
+      "addr": "8P5P+758",
+      "x": 1.805,
+      "y": 0.895,
+      "lat": 24.30816,
+      "lon": 91.73545,
+      "prec": "venue",
+      "hours": "Daily 8:00 AM–11:00 PM",
+      "rail": "Sreemangal Railway Station (180 m)",
+      "bus": "Vanugach Bus Stand (30 m)",
+      "said": "A visitor says the layered tea is well presented and friendly service comes with reasonable prices, though queues can form.",
+      "saidSrc": "https://exa.ai/library/place/thtwpnpyq3x",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=24.308162%2C91.735453",
+      "src": "https://vymaps.com/BD/Rangdhanu-7-Layer-Tea-Coffee-House--19423/"
+    },
+    {
+      "id": "venue:bd-cafe_adda-panchagarh",
+      "n": "Cafe Adda",
+      "city": "Panchagarh, Rangpur",
+      "kind": "Neighbourhood café",
+      "t": "cafe",
+      "why": "A rare listed coffee café in far-northern border town Panchagarh.",
+      "order": "Coffee break with fried rice",
+      "addr": "Mohila College Road",
+      "x": -2.331,
+      "y": 3.822,
+      "lat": 26.33528,
+      "lon": 88.55701,
+      "prec": "venue",
+      "hours": "Daily 9:00 AM–11:00 PM",
+      "web": "https://www.facebook.com/107271015207940/",
+      "bus": "Panchagarh Bus Stop (500 m)",
+      "said": "A visitor finds the food tasty, service good, and the atmosphere pleasant despite high prices.",
+      "saidSrc": "https://exa.ai/library/place/3svd4kmp39x",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=26.335283%2C88.557013",
+      "src": "https://exa.ai/library/place/3svd4kmp39x"
+    },
+    {
+      "id": "venue:bd-chiklee_water_garden_coffee_bar-jalkar",
+      "n": "Chiklee Water Garden Coffee Bar",
+      "city": "Jalkar, Rangpur",
+      "kind": "Lake-view coffee bar",
+      "t": "cafe",
+      "why": "Coffee served inside a scenic water-park setting on the north bank of Chiklee Beel.",
+      "order": "Cappuccino with latte art and brownie ice cream",
+      "addr": "Q772+26X Chiklee Water Park",
+      "x": -1.442,
+      "y": 2.988,
+      "lat": 25.76261,
+      "lon": 89.25061,
+      "prec": "venue",
+      "hours": "Daily 10:00 AM–10:30 PM",
+      "said": "Visitors describe a quiet, well-decorated lake-view setting with skilled barista work and affordable prices.",
+      "saidSrc": "https://exa.ai/library/place/qwgf2rkllm6",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=25.762613%2C89.250609",
+      "src": "https://exa.ai/library/place/qwgf2rkllm6"
+    },
+    {
+      "id": "venue:bd-chungdar_cafe-ramharipara",
+      "n": "Chungdar Cafe",
+      "city": "Ramharipara, Chittagong",
+      "kind": "Hilltop nature café",
+      "t": "cafe",
+      "why": "Unusual hilltop peak café in the coffee-growing Bandarban area with bamboo seating.",
+      "order": "Coffee with papaya",
+      "addr": "37M5+5P4, Bandarban - Thanchi Rd",
+      "x": 2.535,
+      "y": -2.305,
+      "lat": 22.08289,
+      "lon": 92.25933,
+      "prec": "venue",
+      "hours": "Daily 8:00 AM–7:00 PM",
+      "reach": "Short walk from Sairu Hill Resort near Bandarban-Thanchi road",
+      "said": "A visitor notes bamboo seating, breeze, affordable prices and a relaxing natural hilltop view.",
+      "saidSrc": "https://exa.ai/library/place/t1gjzsb4rg5",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.082887%2C92.259328",
+      "src": "https://exa.ai/library/place/t1gjzsb4rg5"
+    },
+    {
+      "id": "venue:bd-north_end_coffee_roasters_dhanmondi-dhaka",
+      "n": "NORTH END coffee roasters Dhanmondi",
+      "city": "Dhaka",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "One of Bangladesh's best-known roasters, selling local CHT hill-tract coffee alongside imported beans.",
+      "order": "Hill Tracts Blend or flat white",
+      "addr": "House 57, Old Ahmed & Kazi Tower, Lift 3rd, 35 Road 2",
+      "local": "House 57, Old Ahmed & Kazi Tower, Lift 3rd, 35 সড়ক-২",
+      "x": 0.022,
+      "y": 0.064,
+      "lat": 23.73828,
+      "lon": 90.37816,
+      "prec": "venue",
+      "hours": "Daily 7:30–22:30",
+      "web": "http://www.northendcoffee.com/",
+      "bus": "Jhigatola Bus stop (240 m)",
+      "said": "A visitor calls it a warm, rustic retreat where the coffee stays consistently bold and the brownies are worth the queue.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/282261/best-coffee-shops-and-best-cafes-in-dhaka-city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=23.73828%2C90.378161",
+      "src": "https://wanderlog.com/list/geoCategory/282261/best-coffee-shops-and-best-cafes-in-dhaka-city"
+    },
+    {
+      "id": "venue:bd-osman_shuk_point-bandarban",
+      "n": "Osman Shuk Point",
+      "city": "Bandarban",
+      "kind": "Round-the-clock coffee point",
+      "t": "cafe",
+      "why": "24-hour coffee stop on a main Bandarban road in the country's largest coffee district.",
+      "order": "Coffee or tea after work",
+      "addr": "662H+V3X, Bandarban - Rowangchhari Rd",
+      "x": 2.491,
+      "y": -2.133,
+      "lat": 22.20224,
+      "lon": 92.22773,
+      "prec": "venue",
+      "hours": "Open 24 hours",
+      "said": "A visitor says the tea is good and it is a nice rest stop after work, though food can sometimes be cold.",
+      "saidSrc": "https://exa.ai/library/place/6h1y6c5rzcd",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.202238%2C92.227734",
+      "src": "https://exa.ai/library/place/6h1y6c5rzcd"
+    },
+    {
+      "id": "venue:bd-shrimongal_coffee_shop-bhanugach",
+      "n": "Shrimongal Coffee Shop",
+      "city": "Bhanugach, Sylhet",
+      "kind": "Garden tea-and-coffee shop",
+      "t": "cafe",
+      "why": "Natural garden setting in the Srimangal tea region, where coffee cultivation is also expanding.",
+      "order": "Fresh aromatic tea or coffee",
+      "addr": "8Q4C+Q26, Bhanugach, 3210",
+      "x": 1.851,
+      "y": 0.893,
+      "lat": 24.30691,
+      "lon": 91.77002,
+      "prec": "venue",
+      "hours": "Daily 8:30 AM–10:00 PM",
+      "said": "A visitor says the tea is fresh, aromatic and flavorful amid lush green gardens.",
+      "saidSrc": "https://exa.ai/library/place/1f4b824vhrw",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=24.306912%2C91.770016",
+      "src": "https://exa.ai/library/place/1f4b824vhrw"
+    },
+    {
+      "id": "venue:bd-awake_coffee_roasters_banani-dhaka",
+      "n": "Awake Coffee Roasters, Banani",
+      "city": "Dhaka",
+      "kind": "Roastery café and barista academy",
+      "t": "roastery",
+      "why": "Visible on-site roasting plus hands-on barista training makes it a coffee-learning destination.",
+      "order": "Spanish latte, espresso or mocha",
+      "addr": "H# 25, Lift-2, R# 11, Dhaka 1212",
+      "x": 0.068,
+      "y": 0.142,
+      "lat": 23.79242,
+      "lon": 90.41247,
+      "prec": "address",
+      "hours": "Opening hours not listed",
+      "web": "https://www.awakeroastery.com",
+      "rail": "Banani railway station (1230 m)",
+      "bus": "Dhaka Chaka Bus Stop (230 m)",
+      "said": "A visitor recommends visiting after Jummah for a quieter, cozy setting and pretty latte art.",
+      "saidSrc": "https://wanderboat.ai/restaurants/bangladesh/dhaka-metropolitan/awake-coffee-roasters%2C-banani/qqIOVrlOQoqE37amGFIFuA",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=23.792417%2C90.41247",
+      "src": "https://worldcoffeemap.com/reviews/dhaka/awake-coffee-roasters"
+    },
+    {
+      "id": "venue:bd-east_bengal_coffee_roasters_gulshan-dhaka",
+      "n": "East Bengal Coffee Roasters Gulshan",
+      "city": "Dhaka",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Roasts single origins and a dedicated Bandarban Blend, linking hill farms to urban cups.",
+      "order": "Bandarban Blend or classic cold brew",
+      "addr": "Ground floor, EK House, 4D Rd No 73, Dhaka 1212",
+      "x": -0.122,
+      "y": 0.273,
+      "lat": 23.8827,
+      "lon": 90.26822,
+      "prec": "address",
+      "hours": "Daily 08:00–22:00",
+      "web": "https://www.eastbengal.coffee/",
+      "bus": "Jahangir Nagar University, Bus stop (580 m)",
+      "said": "A recent visitor praised the calm solo-work atmosphere, rich cold brew, excellent tiramisu, and resident kittens.",
+      "saidSrc": "https://wanderboat.ai/restaurants/bangladesh/dhaka-metropolitan/east-bengal-coffee-roasters-gulshan/DZ9S_8HFQXqJmlHDpfIPyg",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=23.882696%2C90.268224",
+      "src": "https://worldcoffeemap.com/reviews/dhaka/east-bengal-coffee-roasters-gulshan"
+    }
+  ],
+  "towns": [
+    ["Dhaka", 0.061, 0.024, 10356500],
+    ["Chattogram", 1.961, -1.943, 3920222],
+    ["Bāndarban", 2.48, -2.144, 495272],
+    ["Dhanmondi", 0.031, 0.067, 54210],
+    ["Khagrachhari", 2.133, -0.832, 50364],
+    ["Panchagarh", -2.33, 3.82, 48531],
+    ["Srimangal", 1.797, 0.892, 23332],
+    ["Bhanugach", 1.851, 0.893, 0],
+    ["Jalkar", -1.442, 2.988, 0],
+    ["Ramharipara", 2.535, -2.305, 0]
+  ],
+  "num": {
+    "imports_from_india": [["2023-24", 2868.0]],
+    "per_capita_consumption": [["2019", 0.02], ["2020", 0.02], ["2021", 0.03], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Adda-friendly cafés",
+      "d": "Cafés support adda: lingering conversation where hierarchy relaxes and regulars are known by their usual order.",
+      "src": "https://www.thedailystar.net/culture/news/tea-may-have-built-the-nation-coffee-booked-the-meeting-4287976"
+    },
+    {
+      "n": "Coffee as an invitation",
+      "d": "In Dhaka offices, a bare “Coffee?” is an invitation to step out and talk, not just a drink request.",
+      "src": "https://www.thedailystar.net/culture/news/tea-may-have-built-the-nation-coffee-booked-the-meeting-4287976"
+    },
+    {
+      "n": "Pay for the hangout",
+      "d": "Dhaka café coffee is sold as space and time as much as caffeine, often far above neighbourhood tea-stall prices.",
+      "src": "https://www.dhakapost.com/national/487137"
+    },
+    {
+      "n": "Tea first, coffee second",
+      "d": "Tea remains the default home and hospitality drink; coffee is newer, more urban and often an aspirational outing.",
+      "src": "https://www.thedailystar.net/culture/news/tea-may-have-built-the-nation-coffee-booked-the-meeting-4287976"
+    },
+    {
+      "n": "Urban café neighbourhoods",
+      "d": "Gulshan, Banani, Dhanmondi, Uttara and Bashundhara cafés serve students, professionals and evening adda crowds.",
+      "src": "https://www.dhakapost.com/national/487137"
+    }
+  ],
+  "words": [
+    {
+      "n": "Asho",
+      "d": "“Come”, used to summon people to a coffee tasting or break.",
+      "use": "A casual call to join the cup.",
+      "src": "https://www.thedailystar.net/culture/news/tea-may-have-built-the-nation-coffee-booked-the-meeting-4287976"
+    },
+    {
+      "n": "Coffee?",
+      "d": "A colleague’s brief invitation to take a coffee break and talk.",
+      "use": "Used in offices as a social cue.",
+      "src": "https://www.thedailystar.net/culture/news/tea-may-have-built-the-nation-coffee-booked-the-meeting-4287976"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Brëwhaus National Barista Cup",
+      "d": "National two-day barista competition at Daffodil International University judging espresso and latte art.",
+      "when": "January 2027",
+      "m": 1,
+      "city": "Dhaka",
+      "x": 0.061,
+      "y": 0.024,
+      "src": "https://brewhaus.coffee/baristacup/"
+    },
+    {
+      "n": "Coffee Festival Dhaka",
+      "d": "ICCB Bashundhara festival included a barista championship for espresso, cappuccino and latte art.",
+      "when": "May 2025",
+      "m": 5,
+      "city": "Dhaka",
+      "x": 0.061,
+      "y": 0.024,
+      "src": "https://www.dhakacoffeefestival.com/events-sign-up/"
+    },
+    {
+      "n": "Coffee Festival Dhaka – Summer Edition",
+      "d": "ICCB Bashundhara festival with roaster showcase, live brewing, barista performances and workshops.",
+      "when": "May 2026",
+      "m": 5,
+      "city": "Dhaka",
+      "x": 0.061,
+      "y": 0.024,
+      "src": "https://www.dhakacoffeefestival.com/previous-editions-2026/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "North End Americano",
+      "p": "Tk 250",
+      "y": 2026,
+      "city": "Dhaka",
+      "src": "https://www.dhakapost.com/national/487137"
+    },
+    {
+      "n": "North End latte or cappuccino",
+      "p": "Tk 320",
+      "y": 2026,
+      "city": "Dhaka",
+      "src": "https://www.dhakapost.com/national/487137"
+    },
+    {
+      "n": "Segafredo Zanetti Espresso drinks",
+      "p": "Tk 160–520",
+      "y": 2021,
+      "city": "Chattogram",
+      "src": "https://www.tbsnews.net/features/food/food-happiness-drinks-dessert-chattogram-310639"
+    },
+    {
+      "n": "Sunset Beans Yirgacheffe V60 pour-over",
+      "p": "Tk 380",
+      "y": 2026,
+      "city": "Dhaka",
+      "src": "https://sunsetbeans.com/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Coffee Glory International",
+      "city": "Dhaka",
+      "d": "Buy Espresso Roast, French Roast, Brazil or Nairobi Blend beans.",
+      "web": "https://coffeeglory.com/coffee-bean/",
+      "src": "https://coffeeglory.com/coffee-bean/"
+    },
+    {
+      "n": "East Bengal Coffee Roasters",
+      "city": "Dhaka",
+      "d": "Buy Bandarban Chimbuk single region or Signature Espresso blend.",
+      "web": "https://www.eastbengal.coffee/our-coffee/",
+      "src": "https://www.eastbengal.coffee/our-coffee/"
+    },
+    {
+      "n": "KIVA HAN Coffee Co.",
+      "city": "Dhaka",
+      "d": "Buy single-origin or blend beans, machines and barista accessories.",
+      "web": "https://kivahancoffee.com/our-company/",
+      "src": "https://kivahancoffee.com/our-company/"
+    },
+    {
+      "n": "North End Coffee Roasters",
+      "city": "Dhaka",
+      "d": "Buy Hill Tract Blend, Espresso Roast or French Roast beans.",
+      "web": "https://www.northendcoffee.com/",
+      "src": "https://www.northendcoffee.com/"
+    },
+    {
+      "n": "Sunset Beans",
+      "city": "Dhaka",
+      "d": "Buy Sylhet Hilltop Reserve or Colombian Huila 250g bags.",
+      "web": "https://sunsetbeans.com/",
+      "src": "https://sunsetbeans.com/"
+    },
+    {
+      "n": "Udoy Coffee",
+      "city": "Dhaka",
+      "d": "Buy Malabar Coast, Echoes of the East or fresh micro-roast bags.",
+      "web": "https://udoycoffee.com/",
+      "src": "https://udoycoffee.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "1786 Chattogram coffee reference",
+      "y": "1786",
+      "s": 1786,
+      "d": "Sir William Jones's letter described coffee blossoms on Chattogram hillocks, suggesting pre-colonial presence.",
+      "src": "https://www.tbsnews.net/features/curious-past-chattograms-coffee-cultivation-781682"
+    },
+    {
+      "n": "Earliest written reference",
+      "y": "1786",
+      "s": 1786,
+      "d": "A letter by Sir William Jones hinted at coffee trees growing around Chattogram.",
+      "src": "https://www.thedailystar.net/supplements/coffee-tales/news/history-bangladeshs-coffee-industry-4287446"
+    },
+    {
+      "n": "Chittagong coffee company proposal",
+      "y": "1843",
+      "s": 1843,
+      "d": "Proposal for the Chittagong Joint Stock Coffee Company reached colonial authorities before that year’s tea proposal.",
+      "src": "https://www.thedailystar.net/supplements/coffee-tales/news/history-bangladeshs-coffee-industry-4287446"
+    },
+    {
+      "n": "Hill-tract cultivation begins",
+      "y": "1950s",
+      "s": 1950,
+      "d": "Farmers brought seeds and saplings from Mizoram; Lama became the first known coffee-growing area.",
+      "src": "https://www.thedailystar.net/supplements/coffee-tales/news/history-bangladeshs-coffee-industry-4287446"
+    },
+    {
+      "n": "Lama, Bandarban hill cultivation begins",
+      "y": "1950s",
+      "s": 1950,
+      "d": "Farmers brought seeds and saplings from Mizoram; Lama became the first known coffee-growing area.",
+      "src": "https://www.thedailystar.net/business/news/cup-coffee-grown-closer-home-4264951"
+    },
+    {
+      "n": "Nestlé enters coffee marketing",
+      "y": "1998",
+      "s": 1998,
+      "d": "Nestlé began formal coffee marketing in Bangladesh, making Nescafé a familiar instant-coffee name.",
+      "src": "https://www.thedailystar.net/supplements/coffee-tales/news/history-bangladeshs-coffee-industry-4287446"
+    },
+    {
+      "n": "Khagrachhari research-station cultivation",
+      "y": "2001",
+      "s": 2001,
+      "d": "Organised research cultivation began at Khagrachhari Hill Agriculture Research Centre with Robusta and Arabica saplings.",
+      "src": "https://www.thedailystar.net/business/economy/news/coffee-cultivation-shows-promise-ctg-hill-tracts-3191361"
+    },
+    {
+      "n": "Research-station cultivation",
+      "y": "2001",
+      "s": 2001,
+      "d": "Organised cultivation started at the Khagrachhari Agricultural Research Station.",
+      "src": "https://www.thedailystar.net/supplements/coffee-tales/news/history-bangladeshs-coffee-industry-4287446"
+    },
+    {
+      "n": "North End opens",
+      "y": "2011",
+      "s": 2011,
+      "d": "Rick and Chris Hubbard opened North End Coffee Roasters in Shahjadpur, starting small-batch local roasting.",
+      "src": "https://www.thedailystar.net/supplements/coffee-tales/news/history-bangladeshs-coffee-industry-4287446"
+    },
+    {
+      "n": "National cashew-coffee project launched",
+      "y": "2021",
+      "s": 2021,
+      "d": "Government launched the Tk 211 crore Cashew Nut and Coffee Research, Development and Extension Project.",
+      "src": "https://www.thedailystar.net/business/news/cup-coffee-grown-closer-home-4264951"
+    },
+    {
+      "n": "BARI coffee varieties released",
+      "y": "2023/2025",
+      "s": 2023,
+      "d": "BARI released locally developed Robusta and Arabica varieties for hill cultivation.",
+      "src": "https://bdnews24.com/bangladesh/elvw5vxuos"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:bd-2b76a1aa"}
+}

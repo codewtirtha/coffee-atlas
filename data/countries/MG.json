@@ -1,0 +1,995 @@
+{
+  "iso": "MG",
+  "name": "Madagascar",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Coffee arrived via Réunion/French settlers in the late 1800s and became a top export by the 1930s, before a post-1990s price crash collapsed exports. Today it is a daily social ritual: 'andao hisotro kafe' (let's go drink coffee) opens most Malagasy days. Strong black coffee with condensed milk is sold on every street by vendors who roast, pound and filter beans themselves. About 80% of production is now consumed domestically.",
+  "cultureSrc": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+  "growing": "Madagascar produced about 49,561 tonnes of green coffee in 2024 (FAOSTAT), ranking 23rd globally; roughly 90-95% is robusta, with arabica in the central highlands.",
+  "growingSrc": "https://husfarm.com/production/coffee/madagascar/",
+  "capital": "Antananarivo",
+  "lang": "fr-FR",
+  "top": 1888,
+  "intro": {"year": "1901", "sort": 1901},
+  "beans": [
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Coffea canephora",
+      "where": "East coast (Vatovavy, Fitovinany, Antalaha, Tamatave), Nosy Be, Sambirano",
+      "note": "Dominant at ~90-95% of production; east-coast lowlands 100-300m",
+      "src": "https://husfarm.com/production/coffee/madagascar/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Kouilou / Conilon",
+      "sp": "Coffea canephora",
+      "where": "East coast lowlands",
+      "note": "Common robusta subtype, smaller beans",
+      "src": "https://royalcoffee.com/pages/madagascar-coffee-origin-guide-regions-history-flavor-profile",
+      "shape": "robusta"
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Central highlands, Itasy, around Antananarivo and Lake Alaotra",
+      "note": "Main arabica varietal in highlands; grown at Zebu Estate",
+      "src": "https://resources.omwani.com/producer-partners/zebu-coffee",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon (Red/Yellow, incl. Bourbon Pointu/Laurina)",
+      "sp": "Coffea arabica",
+      "where": "Itasy, Bealanana, highlands",
+      "note": "Arabica introduced from Réunion; rare low-caffeine Bourbon Pointu in Itasy",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+      "shape": "laurina"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Hybrid",
+      "note": "Robusta-arabica hybrid reported among supply lots",
+      "src": "https://royalcoffee.com/pages/madagascar-coffee-origin-guide-regions-history-flavor-profile",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "C. liberica",
+      "sp": "Coffea liberica",
+      "note": "Minor cultivated species (~2% of cultivated coffees)",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "liberica"
+    },
+    {
+      "n": "Ratelo (hybrid)",
+      "sp": "Hybrid",
+      "note": "FOFIFA hybrid (C. eugenioides x C. canephora) x C. arabica under trial",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "arabica",
+      "par": [
+        ["hybrid of", "Coffea arabica"],
+        ["hybrid of", "Coffea canephora (Robusta)"],
+        ["hybrid of", "Coffea eugenioides"]
+      ]
+    },
+    {
+      "n": "Mascarocoffea wild species",
+      "sp": "Various Coffea",
+      "where": "North and across island",
+      "note": "~61 endemic wild coffee species, mostly low/caffeine-free, not commercially produced",
+      "src": "https://specialprojects.sprudge.com/?p=696",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catuaí",
+      "sp": "Coffea arabica",
+      "where": "Analamanga central highlands",
+      "note": "Washed highland arabica from 95-producer cooperative; lychee, lime, green mango cup.",
+      "src": "https://lamaison-soleil.com/en/cooperative-route-dantananarivo/",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Coffea arabica",
+      "where": "Amoron’i Mania",
+      "note": "Listed among arabica varieties for Amoron’i Mania in supplier’s regional account.",
+      "src": "https://www.onlinecoffeeguide.com/origins/madagascar",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "ET6",
+      "sp": "Coffea arabica",
+      "where": "Highland Madagascar",
+      "note": "FOFIFA-selected highland arabica candidate for multi-location adaptation testing.",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "ET11",
+      "sp": "Coffea arabica",
+      "where": "Highland Madagascar",
+      "note": "FOFIFA-selected highland arabica candidate for multi-location adaptation testing.",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "ET58",
+      "sp": "Coffea arabica",
+      "where": "Highland Madagascar",
+      "note": "FOFIFA-selected highland arabica candidate for multi-location adaptation testing.",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "ET59-62 (1906)",
+      "sp": "Coffea arabica",
+      "where": "Highland Madagascar",
+      "note": "FOFIFA-selected highland arabica candidate group for adaptation testing.",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Cattura",
+      "sp": "Coffea arabica",
+      "where": "Highland Madagascar",
+      "note": "Named in FOFIFA slide among highland arabica selection options; likely local spelling of Caturra.",
+      "src": "https://www.fofifa.mg/wp-content/uploads/2025/09/PPT-FIA-2025-CAFE_-Quelles-sont-les-meilleures-varietes-adaptees_Dr-RAHARIMALALA-Eva-Nathalie-FOFIFA-vf.pdf",
+      "shape": "arabica"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "Coffea liberica", "shape": "liberica"},
+    {"n": "Conilon (Kouilou)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:amoroni-mania-madagascar",
+      "n": "Amoron’i Mania",
+      "x": 0.199,
+      "y": -1.215,
+      "area": "Amoron’i Mania highlands",
+      "alt": "1,200–1,600 m",
+      "lo": 1200,
+      "hi": 1600,
+      "harvest": "Highland season, commonly May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed or natural depending on lot",
+      "vars": "Red/Yellow Bourbon, Caturra",
+      "cup": "Highland arabica; lot-specific notes depend on producer",
+      "near": "Amoron'i Mania (Ambositra)",
+      "lat": -20.53034,
+      "lon": 47.24344,
+      "visit": "Arrange through Antananarivo-based exporters or specialty roasters sourcing the plateau.",
+      "src": "https://www.onlinecoffeeguide.com/origins/madagascar"
+    },
+    {
+      "id": "region:antsirabe-ambatomenaloha-madagascar",
+      "n": "Antsirabe–Ambatomenaloha",
+      "x": 0.062,
+      "y": -0.753,
+      "area": "Ambatomenaloha southwest of Antsirabe",
+      "alt": "800–2,000 m central spine",
+      "lo": 800,
+      "hi": 2000,
+      "proc": "Small-farm; home-roasted in many parts",
+      "vars": "Arabica and some robusta",
+      "cup": "Small-scale highland arabica",
+      "near": "Antsirabe",
+      "lat": -19.86586,
+      "lon": 47.03333,
+      "visit": "Visit from Antsirabe on RN7; small-scale arabica centre.",
+      "src": "https://www.roughguides.com/madagascar/central-madagascar/"
+    },
+    {
+      "id": "region:east-coast-corridor-madagascar",
+      "n": "East-coast corridor",
+      "x": 1.338,
+      "y": -0.389,
+      "area": "Tamatave/Toamasina, Vatomandry, Mahanoro, Mananjary",
+      "alt": "100–300 m",
+      "lo": 100,
+      "hi": 300,
+      "harvest": "June–July onwards",
+      "months": [6, 7],
+      "proc": "Natural, smallholder cooperative drying",
+      "vars": "Robusta",
+      "cup": "Strong, dark, bold everyday coffee",
+      "near": "Vatomandry",
+      "lat": -19.33018,
+      "lon": 48.97791,
+      "visit": "Drive RN5/RN2 south from Tamatave; fields are visible between vanilla and rice.",
+      "src": "https://voyagiste-madagascar.com/madagascar-coffee-growing-regions-best-beans-and-where-to-buy-them/"
+    },
+    {
+      "id": "region:fianarantsoa-anjoma-itsara-madagascar",
+      "n": "Fianarantsoa–Anjoma Itsara",
+      "x": 0.095,
+      "y": -1.856,
+      "area": "Anjoma Itsara northwest of Fianarantsoa",
+      "alt": "800–2,000 m central spine",
+      "lo": 800,
+      "hi": 2000,
+      "proc": "Small-farm; home-roasted in many parts",
+      "vars": "Arabica and some robusta",
+      "cup": "Small-scale highland arabica",
+      "near": "Fianarantsoa",
+      "lat": -21.45267,
+      "lon": 47.08569,
+      "visit": "Visit from Fianarantsoa; coffee may be harvested like a wild crop.",
+      "src": "https://www.roughguides.com/madagascar/central-madagascar/"
+    },
+    {
+      "id": "region:haute-matsiatra-madagascar",
+      "n": "Haute Matsiatra",
+      "area": "Haute Matsiatra south-central highlands",
+      "alt": "1,300–1,700 m",
+      "lo": 1300,
+      "hi": 1700,
+      "harvest": "Highland season, commonly May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed or natural depending on lot",
+      "vars": "Red/Yellow Bourbon",
+      "cup": "Highland arabica; producer-specific",
+      "near": "Antananarivo",
+      "lat": -18.91368,
+      "lon": 47.53613,
+      "visit": "Pair with Fianarantsoa highland itinerary; ask local exporters for farm access.",
+      "src": "https://www.onlinecoffeeguide.com/origins/madagascar",
+      "rough": 1
+    },
+    {
+      "id": "region:itasy-central-highlands-madagascar",
+      "n": "Itasy central highlands",
+      "x": -0.135,
+      "y": -0.267,
+      "area": "Soavinandriana district, Miarinarivo, Arivonimamo",
+      "alt": "1,200–1,500 m",
+      "lo": 1200,
+      "hi": 1500,
+      "harvest": "April–August; MCC lot Aug–May",
+      "months": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "proc": "Washed at MCC central mill; natural also used",
+      "vars": "Red/Yellow Bourbon, Catimor; Typica/Bourbon at Zebu",
+      "cup": "Clean, full-bodied; washed lots show plum, papaya, strawberry, brown sugar",
+      "near": "Soavinandriana",
+      "lat": -19.16667,
+      "lon": 46.73333,
+      "visit": "Day trip from Antananarivo; visit MCC mill or Zebu Estate near Ambodimanga.",
+      "src": "https://www.onlinecoffeeguide.com/origins/madagascar"
+    },
+    {
+      "id": "region:kianjavato-research-station-madagascar",
+      "n": "Kianjavato research station",
+      "x": 0.095,
+      "y": -1.856,
+      "area": "Kianjavato, midway between Ranomafana and coast; Fianarantsoa site",
+      "alt": "50–150 m station; highland genebank at 1,300 m",
+      "lo": 50,
+      "hi": 1300,
+      "proc": "Research and genebank maintenance",
+      "vars": "Endemic wild coffees and improved collections",
+      "cup": "Research collections, not a commercial cup",
+      "near": "Fianarantsoa",
+      "lat": -21.45267,
+      "lon": 47.08569,
+      "visit": "Tour the coffee research station to see endemic collections; book in advance.",
+      "src": "https://www.roughguides.com/madagascar/central-madagascar/"
+    },
+    {
+      "id": "region:lake-itasy-specialty-zone-madagascar",
+      "n": "Lake Itasy specialty zone",
+      "x": 0.393,
+      "y": -0.092,
+      "area": "Itasy west of Antananarivo",
+      "alt": "1,200 m around Lake Itasy",
+      "lo": 1200,
+      "hi": 1200,
+      "harvest": "April–August at Zebu; May–June at MIMA",
+      "months": [4, 5, 6, 7, 8],
+      "proc": "Washed and natural small lots",
+      "vars": "Arabica",
+      "cup": "Specialty arabica from small operations",
+      "near": "Antananarivo",
+      "lat": -18.91368,
+      "lon": 47.53613,
+      "visit": "Most accessible arabica zone; day trip from Antananarivo to farms and roasters.",
+      "src": "https://voyagiste-madagascar.com/madagascar-coffee-growing-regions-best-beans-and-where-to-buy-them/"
+    },
+    {
+      "id": "region:mima-womens-cooperative-madagascar",
+      "n": "MIMA Women’s Cooperative",
+      "x": -0.135,
+      "y": -0.267,
+      "area": "Avaratriniavo, Itasy",
+      "alt": "1,300 m",
+      "lo": 1300,
+      "hi": 1300,
+      "harvest": "May–June",
+      "months": [5, 6],
+      "proc": "Natural; sun-dried on raised beds",
+      "vars": "Red Bourbon arabica",
+      "cup": "Red berries, citrus and caramel",
+      "near": "Itasy (Soavinandriana)",
+      "lat": -19.16667,
+      "lon": 46.73333,
+      "visit": "Request a cooperative visit through Antananarivo specialty roasters or export partners.",
+      "src": "https://www.onlinecoffeeguide.com/origins/madagascar"
+    },
+    {
+      "id": "region:route-dantananarivo-cooperative-madagascar",
+      "n": "Route d’Antananarivo cooperative",
+      "x": 0.393,
+      "y": -0.092,
+      "area": "Analamanga highlands near Antananarivo",
+      "alt": "1,300–1,600 m",
+      "lo": 1300,
+      "hi": 1600,
+      "harvest": "June–September",
+      "months": [6, 7, 8, 9],
+      "proc": "Washed; fermented and dried",
+      "vars": "Catuaí arabica; old robusta plots for blending",
+      "cup": "Lychee, lime, green mango; juicy and light",
+      "near": "Antananarivo",
+      "lat": -18.91368,
+      "lon": 47.53613,
+      "visit": "Visit the 95-producer cooperative near the capital; 6-tonne pilot partnership since 2024.",
+      "src": "https://lamaison-soleil.com/en/cooperative-route-dantananarivo/"
+    },
+    {
+      "id": "region:sava-highland-experiments-madagascar",
+      "n": "SAVA highland experiments",
+      "x": 2.176,
+      "y": 3.12,
+      "area": "Sambava–Antalaha high elevations",
+      "alt": "Higher elevations near Marojejy massif",
+      "proc": "Shade-grown replanting experiments",
+      "vars": "Bourbon Pointu revival plots; robusta in lower SAVA",
+      "cup": "Shade-grown experimental lots",
+      "near": "Sambava",
+      "lat": -14.26667,
+      "lon": 50.16667,
+      "visit": "Ask Sambava cooperative about shade-grown replanting during vanilla-route travel.",
+      "src": "https://voyagiste-madagascar.com/madagascar-coffee-growing-regions-best-beans-and-where-to-buy-them/"
+    },
+    {
+      "id": "region:sava-northeast-madagascar",
+      "n": "SAVA northeast",
+      "x": 2.176,
+      "y": 3.12,
+      "area": "Sambava, Antalaha, Vohemar, Andapa",
+      "alt": "100–300 m",
+      "lo": 100,
+      "hi": 300,
+      "harvest": "June–July onwards",
+      "months": [6, 7],
+      "proc": "Natural",
+      "vars": "Lowland robusta; some higher-elevation arabica",
+      "cup": "Strong, bold lowland coffee",
+      "near": "Sambava",
+      "lat": -14.26667,
+      "lon": 50.16667,
+      "visit": "Combine with vanilla-route visits; ask local cooperatives about shade replanting.",
+      "src": "https://perfectdailygrind.com/2021/09/a-guide-to-coffee-production-in-madagascar/"
+    },
+    {
+      "id": "region:sambirano-nosy-be-madagascar",
+      "n": "Sambirano–Nosy Be",
+      "x": 1.024,
+      "y": 3.55,
+      "area": "Ambanja, Sambirano River, Nosy Be",
+      "alt": "100–300 m",
+      "lo": 100,
+      "hi": 300,
+      "harvest": "June–July onwards",
+      "months": [6, 7],
+      "proc": "Natural, hand-picked",
+      "vars": "Lowland robusta",
+      "cup": "Smooth, balanced robusta with strong finish",
+      "near": "Ambanja",
+      "lat": -13.669,
+      "lon": 48.453,
+      "visit": "Visit farms around Ambanja and Nosy Be; see drying plots in the river valley.",
+      "src": "https://perfectdailygrind.com/2021/09/a-guide-to-coffee-production-in-madagascar/"
+    },
+    {
+      "id": "region:zebu-coffee-estate-madagascar",
+      "n": "Zebu Coffee Estate",
+      "x": -0.135,
+      "y": -0.267,
+      "area": "Ambodimanga, Itasy",
+      "alt": "1,137 m",
+      "lo": 1137,
+      "hi": 1137,
+      "harvest": "April–August",
+      "months": [4, 5, 6, 7, 8],
+      "proc": "Natural and fully washed; drying up to 15 days",
+      "vars": "Typica/Bourbon",
+      "cup": "Specialty arabica; first fully washed Malagasy specialty lot described as balanced",
+      "near": "Itasy (Soavinandriana)",
+      "lat": -19.16667,
+      "lon": 46.73333,
+      "visit": "Visit the small family-run estate near Ambodimanga during harvest.",
+      "src": "https://resources.omwani.com/producer-partners/zebu-coffee"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:mg-63273399",
+      "n": "Café à la vanille",
+      "ing": "32 g Madagascar coffee, 500 ml water, half a small vanilla pod, optional sugar.",
+      "how": "Infuse vanilla in hot water, then pour 92–96 °C water over medium-ground coffee by hand.",
+      "src": "https://www.recettesafricaines.com/recettes/9400038"
+    },
+    {
+      "id": "recipe:mg-7803eb45",
+      "n": "Kafe gasy (Malagasy street coffee)",
+      "ing": "Roasted robusta beans (coarse, pounded), hot water, sugar, sweetened condensed milk",
+      "how": "Roast beans dark over charcoal/wood fire, pound in mortar and pestle, brew by pouring boiling water through a cloth tantiny filter, boil, then pour hot into a small cup and top with a generous pour of condensed milk",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/"
+    },
+    {
+      "id": "recipe:mg-2a6b6fca",
+      "n": "Kafe mainty (black Malagasy coffee)",
+      "ing": "Roasted robusta, hot water, sugar",
+      "how": "Same dark-roasted, pounded, cloth-filtered brew served strong and black without condensed milk",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "recipe:mg-16c578fa",
+      "n": "Kafe sy mofo",
+      "ing": "Strong brewed Malagasy coffee, sugar and warm rice-flour or coconut mofo cakes.",
+      "how": "Serve coffee very hot in small cups; dip freshly cooked mofo gasy or coastal mokary into it.",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "recipe:mg-90a7461c",
+      "n": "Koba ravina",
+      "ing": "Ground peanuts, brown sugar and sweet rice-flour dough; banana-leaf wrapping.",
+      "how": "Roll into a bundle, boil until caramelised, then sell in thick slices for dipping.",
+      "src": "https://worldstroll.com/countries/madagascar/food"
+    },
+    {
+      "id": "recipe:mg-b0e3631b",
+      "n": "Mokary with coffee",
+      "ing": "Coconut-milk rice-flour batter for mokary and strong dark coffee.",
+      "how": "Cook rice cakes in greased moulds over charcoal and serve warm with hot coffee.",
+      "src": "https://worldstroll.com/countries/madagascar/food"
+    },
+    {
+      "id": "recipe:mg-c90fcc60",
+      "n": "Thé-cola",
+      "ing": "Pounded sun-dried cola-nut powder, water, sugar or condensed milk, optional ginger and lime.",
+      "how": "Boil nut powder, strain, sweeten, and serve as a caffeinated northern alternative.",
+      "src": "https://madacamp.com/Th%C3%A9-cola"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Charcoal/wood-fired stove",
+      "use": "Roasts green beans and boils the brewed coffee at street stalls",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/",
+      "std": "Charcoal brazier",
+      "m": "brazier"
+    },
+    {
+      "n": "Mortar and pestle (pilon)",
+      "use": "Pounds roasted beans into a coarse grind by hand",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Tantiny / tantina cloth filter",
+      "use": "Woven cloth sack that filters the drip brew",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Tin cups / aluminium pot",
+      "use": "Serve and hold the hot coffee; condensed-milk tin doubles as scoop",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "tinmug"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mg-dune_coffee_shop-antananarivo",
+      "n": "Dune Coffee Shop",
+      "city": "Antananarivo",
+      "kind": "Coffee shop/restaurant",
+      "t": "cafe",
+      "why": "One of the few Tana spots offering latte art and an extensive global coffee menu",
+      "order": "Specialty latte with latte art from worldwide selection",
+      "addr": "3GRP+P6M, Lalana Pastora Rabeony Hans",
+      "x": 0.393,
+      "y": -0.088,
+      "lat": -18.90816,
+      "lon": 47.53555,
+      "prec": "venue",
+      "hours": "Mon-Sat 7AM-9PM; Sun closed",
+      "bus": "Antsakaviro Total (50 m)",
+      "said": "Called the best coffee in Tana, with a peaceful terrace ideal for working.",
+      "saidSrc": "https://wanderlog.com/place/details/10723462/dune-coffee-shop",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-18.908163%2C47.535547",
+      "src": "https://wanderlog.com/place/details/10723462/dune-coffee-shop"
+    },
+    {
+      "id": "venue:mg-madagascar_coffee_roasters-antananarivo",
+      "n": "Madagascar Coffee Roasters",
+      "city": "Antananarivo",
+      "kind": "Specialty roastery",
+      "t": "roastery",
+      "why": "Ranked #1 café in Antananarivo; a dedicated Malagasy specialty roastery",
+      "order": "Single-origin Madagascar espresso / roast to take away",
+      "addr": "Andraharo, en face de Brico Land, Antananarivo 101",
+      "x": 0.386,
+      "y": -0.089,
+      "lat": -18.91001,
+      "lon": 47.52558,
+      "prec": "city",
+      "hours": "Mon-Wed 7AM-4PM; Thu-Fri 7AM-8PM; Sat 9:30AM-6PM; Sun closed",
+      "said": "Top-rated roastery in the capital, praised for fresh local beans and a buzzing, modern space.",
+      "saidSrc": "https://dotryvisit.com/antananarivo/p/madagascar-coffee-roasters-3fu7",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Madagascar%20Coffee%20Roasters%2C%20Andraharo%2C%20en%20face%20de%20Brico%20Land%2C%20Antananarivo%20101%2C%20Madagascar",
+      "src": "https://dotryvisit.com/antananarivo/p/madagascar-coffee-roasters-3fu7"
+    },
+    {
+      "id": "venue:mg-cafe_liegeois-antananarivo",
+      "n": "Café Liégeois",
+      "city": "Antananarivo",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Classic café pairing Malagasy espresso with French-style coffee desserts",
+      "order": "Espresso, long/short coffee or cappuccino with coffee ice cream",
+      "x": 0.386,
+      "y": -0.089,
+      "lat": -18.91001,
+      "lon": 47.52558,
+      "prec": "city",
+      "said": "Serves espresso and a French coffee ice-cream dessert with chantilly.",
+      "saidSrc": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Li%C3%A9geois%2C%20Antananarivo%2C%20Madagascar",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "venue:mg-fanihy_cafe-ampefy",
+      "n": "Fanihy Café",
+      "city": "Ampefy, Itasy",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Small café in coffee country serving Bourbon-based espresso and rum coffee",
+      "order": "Italian-style espresso from Bourbon varieties or rum coffee",
+      "x": -0.135,
+      "y": -0.18,
+      "lat": -19.0415,
+      "lon": 46.73238,
+      "prec": "city",
+      "reach": "Arrange via Ramartour or Jacarando tours in advance",
+      "said": "Serves Italian-style Bourbon espresso and rum coffee just outside Ampefy town.",
+      "saidSrc": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Fanihy%20Caf%C3%A9%2C%20Ampefy%2C%20Itasy%2C%20Madagascar",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "venue:mg-kmkfi_co_operative-itasy",
+      "n": "KMKFI Co-operative",
+      "city": "Itasy",
+      "kind": "Cooperative/farm tours",
+      "t": "farm",
+      "why": "Itasy 'kafendrazana' co-op offering hands-on coffee history tours",
+      "order": "Join a farm-to-cup coffee tour and tasting",
+      "x": 0.036,
+      "y": -0.177,
+      "lat": -19.03657,
+      "lon": 46.99375,
+      "prec": "city",
+      "said": "Smallholder farmers run tours of the full coffee process and local history.",
+      "saidSrc": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=KMKFI%20Co-operative%2C%20Itasy%2C%20Madagascar",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "venue:mg-la_patisserie_colbert-antananarivo",
+      "n": "La Pâtisserie Colbert",
+      "city": "Antananarivo",
+      "kind": "Historic pâtisserie",
+      "t": "heritage",
+      "why": "Antananarivo's most famous historic coffee-and-dessert establishment since 1946",
+      "order": "Malagasy coffee with chocolate and desserts",
+      "x": 0.386,
+      "y": -0.089,
+      "lat": -18.91001,
+      "lon": 47.52558,
+      "prec": "city",
+      "said": "A famous 1946 institution known for superb Malagasy coffee and desserts.",
+      "saidSrc": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+      "g": "C",
+      "since": 1946,
+      "map": "https://www.google.com/maps/search/?api=1&query=La%20P%C3%A2tisserie%20Colbert%2C%20Antananarivo%2C%20Madagascar",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "venue:mg-maka_coffee_shop-antananarivo",
+      "n": "Maka Coffee Shop",
+      "city": "Antananarivo",
+      "kind": "Coffee counter",
+      "t": "cafe",
+      "why": "New downtown espresso counter tucked in the Radama Hôtel grounds",
+      "order": "Crafted espresso or cappuccino with pancakes",
+      "addr": "Enceinte Radama Hôtel, 22 Avenue Général Ramanantsoa",
+      "x": 0.386,
+      "y": -0.089,
+      "lat": -18.91001,
+      "lon": 47.52558,
+      "prec": "city",
+      "said": "A modern, calming counter with delicious coffee and great breakfast inside Radama Hôtel.",
+      "saidSrc": "https://novovibe.com/en/madagascar/antananarivo/breakfast-and-brunch/maka-coffee-shop",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Maka%20Coffee%20Shop%2C%20Enceinte%20Radama%20H%C3%B4tel%2C%2022%20Avenue%20G%C3%A9n%C3%A9ral%20Ramanantsoa%2C%20Madagascar",
+      "src": "https://novovibe.com/en/madagascar/antananarivo/breakfast-and-brunch/maka-coffee-shop"
+    },
+    {
+      "id": "venue:mg-maniry_plantation-itasy",
+      "n": "Maniry Plantation",
+      "city": "Itasy",
+      "kind": "Plantation visit",
+      "t": "farm",
+      "why": "Rolling-highlands plantation where the former Zebu estate tours now operate",
+      "order": "Highland coffee among lemon and avocado fields",
+      "x": 0.036,
+      "y": -0.177,
+      "lat": -19.03657,
+      "lon": 46.99375,
+      "prec": "city",
+      "web": "http://www.maniry.mg",
+      "reach": "Book in advance via info@maniry.mg",
+      "said": "Immersive highland plantation visit with local guides and product tastings.",
+      "saidSrc": "https://hilarybradt.com/madagascar-updates/chapter-7/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Maniry%20Plantation%2C%20Itasy%2C%20Madagascar",
+      "src": "https://hilarybradt.com/madagascar-updates/chapter-7/"
+    },
+    {
+      "id": "venue:mg-taf_le_gourmet-antananarivo",
+      "n": "TAF Le Gourmet",
+      "city": "Antananarivo",
+      "kind": "Coffee brand shop/tea room",
+      "t": "cafe",
+      "why": "Iconic national coffee brand founded in 1945 with a tasting tea room",
+      "order": "Flagship TAF Malagasy coffee, try several varieties",
+      "addr": "Patrice Lumumba Street, near Railway Station",
+      "x": 0.386,
+      "y": -0.089,
+      "lat": -18.91001,
+      "lon": 47.52558,
+      "prec": "city",
+      "said": "A must-try Malagasy coffee brand with a shop and a tasting tea room.",
+      "saidSrc": "https://www.bradtguides.com/coffee-culture-in-madagascar/",
+      "g": "C",
+      "since": 1945,
+      "map": "https://www.google.com/maps/search/?api=1&query=TAF%20Le%20Gourmet%2C%20Patrice%20Lumumba%20Street%2C%20near%20Railway%20Station%2C%20Madagascar",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "id": "venue:mg-zebu_coffee_estate-itasy_ambodimanga",
+      "n": "Zebu Coffee Estate",
+      "city": "Itasy (Ambodimanga)",
+      "kind": "Specialty Arabica farm",
+      "t": "farm",
+      "why": "Madagascar's first and only dedicated specialty Arabica plantation in Itasy",
+      "order": "Taste first Malagasy specialty Typica/Bourbon arabica",
+      "x": 0.036,
+      "y": -0.177,
+      "lat": -19.03657,
+      "lon": 46.99375,
+      "prec": "city",
+      "web": "https://zebu-coffee.com/",
+      "said": "The island's only dedicated specialty Arabica farm, ~700kg/yr, organic shade-grown.",
+      "saidSrc": "https://resources.omwani.com/producer-partners/zebu-coffee",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Zebu%20Coffee%20Estate%2C%20Itasy%20%28Ambodimanga%29%2C%20Madagascar",
+      "src": "https://resources.omwani.com/producer-partners/zebu-coffee"
+    }
+  ],
+  "towns": [
+    ["Antananarivo", 0.393, -0.092, 1349501],
+    ["Antsirabe", 0.062, -0.753, 260907],
+    ["Antsiranana", 1.601, 4.482, 136959],
+    ["Manakara", 0.691, -2.342, 46850],
+    ["Ambohijanaka", -0.135, -0.267, 0],
+    ["Ampefy", -0.135, -0.18, 0],
+    ["Itasy", -0.135, -0.267, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 198.0],
+      ["2015", 275.0],
+      ["2016", 208.0],
+      ["2017", 485.0],
+      ["2018", 2754.0],
+      ["2019", 1356.0],
+      ["2020", 368.0],
+      ["2021", 416.0],
+      ["2022", 1372.0],
+      ["2023", 1403.0]
+    ],
+    "per_capita_consumption": [["2019", 0.82], ["2020", 0.79], ["2021", 0.2], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Children drink coffee",
+      "d": "Children as young as five or six may drink sugary coffee with parents or grandparents.",
+      "src": "https://vokybe.com/culture-love-coffee-get-it-local/"
+    },
+    {
+      "n": "Funeral coffee",
+      "d": "In some southern Antanosy traditions, small cups are served to mourners for three days.",
+      "src": "https://vokybe.com/culture-love-coffee-get-it-local/"
+    },
+    {
+      "n": "Heavy sweetening",
+      "d": "Coffee is commonly very sweet; several spoonfuls of sugar and condensed milk are normal.",
+      "src": "https://vokybe.com/culture-love-coffee-get-it-local/"
+    },
+    {
+      "n": "Rinse shared cup",
+      "d": "At roadside stalls, ask for a fresh brew and rinse a shared cup with hot coffee first.",
+      "src": "https://vokybe.com/culture-love-coffee-get-it-local/"
+    },
+    {
+      "n": "Scoop pricing",
+      "d": "Markets sell green beans by the scoop using a 390 g condensed-milk tin as the measure.",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/"
+    },
+    {
+      "n": "Unasked guest coffee",
+      "d": "Visitors are often offered coffee without asking; refusing can feel like rejecting hospitality.",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Andao hisotro kafe",
+      "d": "Let’s go drink coffee.",
+      "use": "Everyday invitation to a coffee stop.",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/"
+    },
+    {
+      "n": "Café Maison",
+      "d": "House coffee or locally brewed coffee, versus imported pod espresso.",
+      "use": "Ask in tourist restaurants for local coffee.",
+      "src": "https://vokybe.com/culture-love-coffee-get-it-local/"
+    },
+    {
+      "n": "Kafe",
+      "d": "Coffee.",
+      "use": "Basic word for ordering a coffee.",
+      "src": "https://www.wildmadagascar.org/people/malagasy-english.html"
+    },
+    {
+      "n": "Kafe iray kaopy",
+      "d": "One cup of coffee.",
+      "use": "Order a single cup.",
+      "src": "https://www.wildmadagascar.org/people/malagasy-english.html"
+    },
+    {
+      "n": "Kafé misy ronono",
+      "d": "Coffee with milk.",
+      "use": "Order coffee made or served with milk.",
+      "src": "http://www.wordsrus.info/mlg/aliment.htm"
+    },
+    {
+      "n": "Mba kafe tsy misy ronono azafady",
+      "d": "Coffee without milk, please.",
+      "use": "Ask before milk is poured into the glass.",
+      "src": "https://rootsandplants.food/dishes/kafe-gasy/"
+    },
+    {
+      "n": "Mba omeo … aho",
+      "d": "Please give me…",
+      "use": "Polite opener before naming a drink.",
+      "src": "https://worldly.academy/words/malagasy/ordering"
+    },
+    {
+      "n": "Tsy asiana siramamy",
+      "d": "Without sugar; literally do not put in sugar.",
+      "use": "Modify a sweet coffee order.",
+      "src": "https://worldly.academy/words/malagasy/ordering"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Festival Café Arabica",
+      "d": "Second edition includes Arabica cultivation training, farm visit and talent contest.",
+      "when": "June 2026",
+      "m": 6,
+      "city": "Antsirabe",
+      "x": 0.062,
+      "y": -0.753,
+      "src": "https://expressimmobilier.com/festival-cafe-arabica-2eme-edition/"
+    },
+    {
+      "n": "Takarivan'ny Fizahan-tany",
+      "d": "Valahara Café hosts an innovation and ecotourism salon with a coffee theme.",
+      "when": "March 2026",
+      "m": 3,
+      "city": "Antsirabe",
+      "x": 0.062,
+      "y": -0.753,
+      "src": "https://madatsara.com/evenement_takarivanny-fizahan-tany-valahara-cafe-antsirabe-salon-innovation-ecotourisme-2026.html"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "6,000 MGA",
+      "y": 2026,
+      "city": "Antananarivo",
+      "src": "https://hikersbay.com/prices/madagascar?lang=en"
+    },
+    {
+      "n": "Espresso",
+      "p": "4,200 MGA",
+      "y": 2026,
+      "city": "Antananarivo",
+      "src": "https://hikersbay.com/prices/madagascar?lang=en"
+    },
+    {
+      "n": "Street black coffee, plus condensed milk",
+      "p": "500 Ariary",
+      "y": 2018,
+      "city": "Antsiranana",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/"
+    },
+    {
+      "n": "TAF Arabica ground coffee, 250 g",
+      "p": "21,500 Ar",
+      "y": 2026,
+      "city": "Antananarivo",
+      "src": "https://www.zoma.mg/petit-dejeuner/73861-cafe-arabica-moulu-250g.html"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Kanto Coffee",
+      "city": "Antananarivo",
+      "d": "Highland Typica and Bourbon heirloom Arabica, medium roast, washed and sun-dried.",
+      "web": "https://kantocoffee.shop/madagascar-kanto-coffee-arabica",
+      "src": "https://kantocoffee.shop/madagascar-kanto-coffee-arabica"
+    },
+    {
+      "n": "Madagascar Coffee Company",
+      "city": "Antananarivo",
+      "d": "Locally roasted premium, house and specialty collections from multiple Malagasy regions.",
+      "web": "https://madagascar.madagascarcoffeecompany.com/",
+      "src": "https://madagascar.madagascarcoffeecompany.com/"
+    },
+    {
+      "n": "Moli Company",
+      "city": "Ambohijanaka",
+      "d": "Royal Café Zanatany, pure Itasy Arabica in beans, ground, capsules or filters.",
+      "web": "https://www.molicompany.mg/",
+      "src": "https://www.molicompany.mg/"
+    },
+    {
+      "n": "TAF",
+      "city": "Antananarivo",
+      "d": "Heritage master roaster since 1945; buy Arabica–Robusta blends and café products.",
+      "web": "https://societe.taf.mg/en/",
+      "src": "https://societe.taf.mg/en/"
+    },
+    {
+      "n": "Tompoko",
+      "city": "Manakara",
+      "d": "Organic single-origin Slami Estate coffee; buy ground, whole bean or vanilla-infused roast.",
+      "web": "https://www.tompokocoffee.com/",
+      "src": "https://www.tompokocoffee.com/"
+    },
+    {
+      "n": "Zebu Coffee",
+      "city": "Itasy",
+      "d": "Small organic Typica/Bourbon Arabica farm, natural or fully washed processing.",
+      "web": "https://zebu-coffee.com/",
+      "src": "https://resources.omwani.com/producer-partners/zebu-coffee"
+    }
+  ],
+  "history": [
+    {
+      "n": "East-coast Manajanty plantings",
+      "y": "1820",
+      "s": 1820,
+      "d": "Réunion-based planter Julien Gaultier de Rontaunay planted 150,000 coffee trees at Manajanty on the east coast, as coffee cultivation began on the main island.",
+      "src": "https://fr.wikipedia.org/wiki/Caf%C3%A9iculture_%C3%A0_Madagascar"
+    },
+    {
+      "n": "French invasion",
+      "y": "1894",
+      "s": 1894,
+      "d": "French invasion began colonial rule under which coffee production expanded sharply.",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "n": "Robusta introduction",
+      "y": "1901",
+      "s": 1901,
+      "d": "Robusta was introduced to replace arabica damaged by leaf rust, beginning the lowland east-coast robusta era.",
+      "src": "https://royalcoffee.com/pages/madagascar-coffee-origin-guide-regions-history-flavor-profile"
+    },
+    {
+      "n": "Primary export status",
+      "y": "1930",
+      "s": 1930,
+      "d": "Coffee had become the island’s primary export product by this year, with exports exceeding 40,000 tons by the end of the decade.",
+      "src": "https://link.springer.com/article/10.1007/s10457-024-00975-y"
+    },
+    {
+      "n": "French district status",
+      "y": "1946",
+      "s": 1946,
+      "d": "Madagascar was declared an official district of France, attracting Réunion settlers.",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "n": "1947 insurrection",
+      "y": "1947",
+      "s": 1947,
+      "d": "The nationalist insurrection and French repression hit producing areas along the east coast, leading to abandoned plantations.",
+      "src": "https://link.springer.com/article/10.1007/s10457-024-00975-y"
+    },
+    {
+      "n": "Sakay colonisation scheme",
+      "y": "1950",
+      "s": 1950,
+      "d": "Sakay scheme settled Réunion families in Itasy, planting Arabica varieties.",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "n": "Kianjavato genebank founded",
+      "y": "1954",
+      "s": 1954,
+      "d": "FOFIFA’s Kianjavato field genebank was established to improve C. canephora through selection and serve southeastern growers.",
+      "src": "https://worldcoffeeresearch.org/index.php/actions/wcr/downloads/download?assetUid=9eca7af9-d417-465c-b0cd-70af434b2f06"
+    },
+    {
+      "n": "Independence",
+      "y": "1960",
+      "s": 1960,
+      "d": "Independence ended formal colonial rule while close cooperation ties continued.",
+      "src": "https://perfectdailygrind.com/2018/09/the-daily-life-of-madagascars-coffee-vendors/"
+    },
+    {
+      "n": "Operation Café",
+      "y": "1966",
+      "s": 1966,
+      "d": "Operation Café extension programme launched along the east coast, later helping production exceed 80,000 tons most years in the 1970s.",
+      "src": "https://link.springer.com/article/10.1007/s10457-024-00975-y"
+    },
+    {
+      "n": "Malagasy revolt",
+      "y": "1975",
+      "s": 1975,
+      "d": "Ratsiraka-led revolt severed close France ties; many Réunion farmers left Itasy.",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    },
+    {
+      "n": "Export peak",
+      "y": "1979",
+      "s": 1979,
+      "d": "Annual coffee exports peaked at 81,000 tonnes before later sector decline.",
+      "src": "https://www.bradtguides.com/coffee-culture-in-madagascar/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:mg-7803eb45"}
+}

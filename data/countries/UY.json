@@ -1,0 +1,643 @@
+{
+  "iso": "UY",
+  "name": "Uruguay",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "no",
+  "culture": "Uruguay's coffee culture blends 19th-century Montevideo café life, Italian espresso habits and mate’s dominance. Historic literary cafés, dark roasts and milk drinks gave way to a fast-growing specialty scene focused on roasters, pour-overs and single origins.",
+  "cultureSrc": "https://www.javawithoutborders.com/uruguay-coffee/",
+  "growing": "Uruguay grows no commercial coffee; it imported about 2.33 million kg of green coffee in 2024, mainly from Brazil, and exported about 881,630 kg of processed coffee that year.",
+  "growingSrc": "https://www.javawithoutborders.com/uruguay-coffee/",
+  "capital": "Montevideo",
+  "lang": "es-AR",
+  "top": 326,
+  "recipes": [
+    {
+      "id": "recipe:uy-adcf6267",
+      "n": "Café Escocés",
+      "ing": "Extended espresso; 1 shot whiskey; 2 tbsp sugar; whipped cream; grated chocolate",
+      "how": "Mix espresso with whiskey and sugar, top with whipped cream and grated chocolate.",
+      "src": "https://bunaa.de/en/uruguay-2/"
+    },
+    {
+      "id": "recipe:uy-80cb0682",
+      "n": "Café Galeano",
+      "ing": "Extended espresso; Amaretto; dulce de leche; whipped cream",
+      "how": "Layer espresso over Amaretto and dulce de leche, then top with whipped cream.",
+      "src": "https://bunaa.de/en/uruguay-2/"
+    },
+    {
+      "id": "recipe:uy-212875c5",
+      "n": "Café con leche",
+      "ing": "1 shot 30 ml strong espresso or 60 ml strong brewed coffee; 200 ml whole milk; sugar to taste",
+      "how": "Brew strong coffee, heat milk until steaming without boiling, pour milk over coffee, stir and sweeten.",
+      "src": "https://sophieathome.com/traditional-uruguayan-drinks/"
+    },
+    {
+      "id": "recipe:uy-5cfac073",
+      "n": "Café irlandés",
+      "ing": "1 tsp light sugar; Irish whiskey; espresso; liquid cream",
+      "how": "Warm sugar and whiskey, add espresso, then float cream slowly over a spoon.",
+      "src": "https://delicatessen.uy/2017/02/28/cafe-cafe-parte-ii-sylvana-cabrera/"
+    },
+    {
+      "id": "recipe:uy-b17c8525",
+      "n": "Carajillo oriental",
+      "ing": "Espresso, grapamiel Rosa Negra, milk foam.",
+      "how": "Combine coffee and grapamiel, then top with soft milk foam.",
+      "src": "https://www.elpais.com.uy/bienestar/nutricion/especias-frutas-y-otras-magias-cafes-y-bebidas-de-autor-en-montevideo-para-ponerle-calor-a-los-dias-frios"
+    },
+    {
+      "id": "recipe:uy-58dd0f29",
+      "n": "Carajillo with Licor 43",
+      "ing": "Espresso, Licor 43.",
+      "how": "Combine freshly extracted espresso with the liqueur; serve direct or shaken, hot or over ice.",
+      "src": "https://cafedeljardin.net/cartasbebidas"
+    },
+    {
+      "id": "recipe:uy-bc2ed17e",
+      "n": "Cortado",
+      "ing": "Espresso; small dash of milk or milk foam",
+      "how": "Pull espresso and cut it with a little steamed milk or foam.",
+      "src": "https://bunaa.de/en/uruguay-2/"
+    },
+    {
+      "id": "recipe:uy-62c129a6",
+      "n": "El Uruguayo",
+      "ing": "Espresso double shot, grape grappa, milk foam.",
+      "how": "Mix espresso and grappamiel, crown with soft milk foam.",
+      "src": "https://cafedeljardin.net/cartasbebidas"
+    },
+    {
+      "id": "recipe:uy-b878938e",
+      "n": "Latte de mate",
+      "ing": "Concentrated yerba mate infusion, texturized milk.",
+      "how": "Balance a strong mate extraction with steamed milk for a creamy herbal coffee alternative.",
+      "src": "https://cafedeljardin.net/cartasbebidas"
+    },
+    {
+      "id": "recipe:uy-51c22729",
+      "n": "Submarino",
+      "ing": "250 ml whole milk, 40 g dark chocolate bar, sugar optional.",
+      "how": "Heat milk without boiling, submerge chocolate in a tall glass, stir until melted and sweeten.",
+      "src": "https://dicesia.com/receta/submarino-2"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Italian moka pot",
+      "use": "Home stove brewing for strong, full-bodied coffee.",
+      "src": "https://www.elobservador.com.uy/nota/la-ciencia-del-cafe-de-especialidad-consejos-y-recomendaciones-para-hacerlo-en-casa-201884550",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "French press",
+      "use": "Immersion brewing and texturizing milk at home.",
+      "src": "https://thelab.com.uy/blogs/news/prensa-francesa-mocha-en-casa",
+      "m": "press"
+    },
+    {
+      "n": "V60 dripper",
+      "use": "Manual filter pour-over for lighter specialty coffee.",
+      "src": "https://www.elobservador.com.uy/nota/la-ciencia-del-cafe-de-especialidad-consejos-y-recomendaciones-para-hacerlo-en-casa-201884550",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Chemex",
+      "use": "Paper-filter brewing producing a cleaner cup.",
+      "src": "https://www.elobservador.com.uy/nota/la-ciencia-del-cafe-de-especialidad-consejos-y-recomendaciones-para-hacerlo-en-casa-201884550",
+      "m": "chemex"
+    },
+    {
+      "n": "Aeropress",
+      "use": "Portable immersion extraction with adjustable strength.",
+      "src": "https://www.elobservador.com.uy/nota/la-ciencia-del-cafe-de-especialidad-consejos-y-recomendaciones-para-hacerlo-en-casa-201884550",
+      "m": "aeropress"
+    },
+    {
+      "n": "Siphon",
+      "use": "Vacuum brewing with theatrical heat-based extraction.",
+      "src": "https://www.elobservador.com.uy/nota/la-ciencia-del-cafe-de-especialidad-consejos-y-recomendaciones-para-hacerlo-en-casa-201884550",
+      "std": "Syphon",
+      "m": "siphon"
+    },
+    {
+      "n": "Gooseneck kettle",
+      "use": "Controls pour speed and temperature for filter coffee.",
+      "src": "https://www.elobservador.com.uy/nota/la-ciencia-del-cafe-de-especialidad-consejos-y-recomendaciones-para-hacerlo-en-casa-201884550",
+      "m": "gooseneck"
+    },
+    {
+      "n": "Bombilla",
+      "use": "Filtered metal straw for shared mate alongside coffee culture.",
+      "src": "https://sophieathome.com/traditional-uruguayan-drinks/",
+      "m": "spoon",
+      "l": "bombilla"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:uy-cafe_brasilero-montevideo",
+      "n": "Café Brasilero",
+      "city": "Montevideo",
+      "kind": "Historic literary café",
+      "t": "heritage",
+      "why": "Montevideo's oldest surviving café, associated with writers such as Onetti and Galeano since 1877.",
+      "order": "Café Galeano or cortado",
+      "addr": "Ituzaingó 1447",
+      "x": -0.639,
+      "y": -4.164,
+      "lat": -34.90567,
+      "lon": -56.20469,
+      "prec": "venue",
+      "hours": "Mon–Fri 9–19; Sat 10–19",
+      "web": "https://www.instagram.com/cafebrasilero.uy?igsh=MTNqbG8zMnIwd2E5Yw==",
+      "bus": "S - Suburbanos (440 m)",
+      "said": "A visitor found dark wood, old photos and quiet historic atmosphere made it a must-visit.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/18420/best-coffee-shops-and-best-cafes-in-montevideo",
+      "g": "A",
+      "since": 1877,
+      "map": "https://www.google.com/maps/search/?api=1&query=-34.905669%2C-56.204693",
+      "src": "https://www.somosohlala.com/revista/historico/montevideo-a-traves-de-sus-bares-6-propuestas-imperdibles-para-cafetear-nid05032022"
+    },
+    {
+      "id": "venue:uy-cafe_dore-montevideo",
+      "n": "Café Doré",
+      "city": "Montevideo",
+      "kind": "Historic specialty café",
+      "t": "heritage",
+      "why": "A compact Cordón café noted for history, culture and its own roasted beans.",
+      "order": "Cortado or lemon brownie",
+      "addr": "Av. Rivera 2628",
+      "x": -0.572,
+      "y": -4.159,
+      "lat": -34.90323,
+      "lon": -56.15839,
+      "prec": "venue",
+      "hours": "Mon–Fri 8–20; Sat–Sun 13–20",
+      "web": "https://www.cafe-dore.com/",
+      "said": "A visitor praised fresh specialty coffee and charming pastries in a small, personal space.",
+      "saidSrc": "https://wanderlog.com/place/details/3328779/caf%C3%A9-dor%C3%A9",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-34.903233%2C-56.158387",
+      "src": "https://www.elpais.com.uy/bienestar/nutricion/celebra-el-dia-del-cafe-10-lugares-en-montevideo-para-disfrutar-del-cafe-de-especialidad"
+    },
+    {
+      "id": "venue:uy-culto_cafe-montevideo",
+      "n": "Culto Café",
+      "city": "Montevideo",
+      "kind": "Roaster-café",
+      "t": "roastery",
+      "why": "Founded the Uruguayan specialty-coffee movement and roasts visibly in the Cordón shop.",
+      "order": "Espresso or pour-over",
+      "addr": "Canelones 2154",
+      "x": -0.639,
+      "y": -4.167,
+      "lat": -34.90747,
+      "lon": -56.20499,
+      "prec": "venue",
+      "hours": "Daily 8–20",
+      "web": "http://www.cultocafe.uy/",
+      "bus": "S - Suburbanos (580 m)",
+      "said": "A guide describes it as an early specialty roaster-café with on-site roasting.",
+      "saidSrc": "https://worldcoffeemap.com/reviews/montevideo/culto-cafe",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-34.907475%2C-56.204994",
+      "src": "https://www.javawithoutborders.com/uruguay-coffee/"
+    },
+    {
+      "id": "venue:uy-la_farmacia-montevideo",
+      "n": "La Farmacia",
+      "city": "Montevideo",
+      "kind": "Specialty café in former pharmacy",
+      "t": "heritage",
+      "why": "Restored pharmacy shelves, marble mortars and specialty coffee create a time-travel Old City atmosphere.",
+      "order": "Specialty espresso or flat white",
+      "addr": "Cerrito 550",
+      "x": -0.639,
+      "y": -4.162,
+      "lat": -34.90474,
+      "lon": -56.20509,
+      "prec": "venue",
+      "hours": "Mon–Fri 8–19; Sat 9–19",
+      "web": "https://instagram.com/cafelafarmacia?igshid=MzRlODBiNWFlZA==",
+      "bus": "S - Suburbanos (440 m)",
+      "said": "A visitor called the former-pharmacy setting charming and said the coffee and pastries were excellent.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/18420/best-coffee-shops-and-best-cafes-in-montevideo",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-34.904742%2C-56.205089",
+      "src": "https://www.elpais.com.uy/bienestar/nutricion/celebra-el-dia-del-cafe-10-lugares-en-montevideo-para-disfrutar-del-cafe-de-especialidad"
+    },
+    {
+      "id": "venue:uy-the_lab_coffee_roasters-montevideo",
+      "n": "The Lab Coffee Roasters",
+      "city": "Montevideo",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "A glass box beside the National Museum of Visual Arts combines trees, birdsong and specialty coffee.",
+      "order": "Cappuccino with hot sandwich or mocha",
+      "addr": "Av. Tomás Giribaldi 2283 esq. Patria",
+      "x": -0.645,
+      "y": -4.169,
+      "lat": -34.90888,
+      "lon": -56.20917,
+      "prec": "venue",
+      "hours": "Tue–Sun 8:30–20",
+      "web": "https://www.thelab.com.uy/",
+      "said": "The owner recommends its cappuccino and Belgian-chocolate mocha as signature stops.",
+      "saidSrc": "https://www.somosohlala.com/revista/historico/montevideo-a-traves-de-sus-bares-6-propuestas-imperdibles-para-cafetear-nid05032022",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-34.908876%2C-56.209166",
+      "src": "https://www.somosohlala.com/revista/historico/montevideo-a-traves-de-sus-bares-6-propuestas-imperdibles-para-cafetear-nid05032022"
+    },
+    {
+      "id": "venue:uy-abstrakto_cafe_de_especialidad-punta_del_este",
+      "n": "Abstrakto Café de Especialidad",
+      "city": "Punta del Este",
+      "kind": "Award-winning specialty café",
+      "t": "cafe",
+      "why": "Inside cultural centre Kalvin, focused on filtered coffee, plant-based food and rotating origins.",
+      "order": "Filtered coffee or Matcha Latte",
+      "addr": "Calderon de la Barca",
+      "x": 1.184,
+      "y": -4.188,
+      "lat": -34.91792,
+      "lon": -54.94125,
+      "prec": "street",
+      "hours": "Wed–Fri 9:30–19; Mon, Sun 10:30–19; Sat 10:30–18:30; Tue closed",
+      "web": "http://www.abstraktocafe.com/",
+      "said": "Visitors praised outstanding specialty coffee, vegan food and a peaceful work-friendly atmosphere.",
+      "saidSrc": "https://wanderlog.com/place/details/12373473/abstrakto-caf%C3%A9-de-especialidad",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Abstrakto%20Caf%C3%A9%20de%20Especialidad%2C%20Calderon%20de%20la%20Barca%2C%20Uruguay",
+      "src": "https://www.elpais.com.uy/vida-actual/verano/donde-merendar-o-tomar-un-buen-cafe-en-el-este-novedades-aperturas-y-clasicos-para-este-verano"
+    },
+    {
+      "id": "venue:uy-apartao_cafe-san_jose",
+      "n": "Apartao Café",
+      "city": "San José",
+      "kind": "Historic station café",
+      "t": "heritage",
+      "why": "Located in Estación Mal Abrigo, a nationally declared historic monument in the countryside.",
+      "order": "Specialty coffee and merienda",
+      "addr": "General José Gervasio Artigas esq. Aparicio Saravia",
+      "x": -1.24,
+      "y": -3.375,
+      "lat": -34.455,
+      "lon": -56.61694,
+      "prec": "city",
+      "hours": "Thu–Sun from 11 until sunset",
+      "web": "https://www.instagram.com/apartao_cafe",
+      "said": "Owners describe it as a rural specialty-café stop using fresh artisanal products.",
+      "saidSrc": "https://www.busqueda.com.uy/gastronomia/semana-turismo-donde-comer-cada-departamento-uruguay-n5411618",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Apartao%20Caf%C3%A9%2C%20General%20Jos%C3%A9%20Gervasio%20Artigas%20esq.%20Aparicio%20Saravia%2C%20Uruguay",
+      "src": "https://www.busqueda.com.uy/gastronomia/semana-turismo-donde-comer-cada-departamento-uruguay-n5411618"
+    },
+    {
+      "id": "venue:uy-forajida_cafe-piriapolis",
+      "n": "Forajida Café",
+      "city": "Piriápolis",
+      "kind": "Hillside roastery-café",
+      "t": "roastery",
+      "why": "Roasts specialty coffee on the forested slope of Cerro Pan de Azúcar.",
+      "order": "Flat white or cold brew",
+      "addr": "Gregorio Sanabria 909 esq. Rambla de los Argentinos",
+      "x": 0.707,
+      "y": -4.099,
+      "lat": -34.8689,
+      "lon": -55.27245,
+      "prec": "city",
+      "hours": "Daily 7:30–19:30",
+      "web": "http://www.forajida.com/",
+      "said": "A 2026 visitor called it Piriápolis's best coffee, praising fast friendly service and pastries.",
+      "saidSrc": "https://guiacomercial.uy/ficha/forajida-cafe-piriapolis/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Forajida%20Caf%C3%A9%2C%20Gregorio%20Sanabria%20909%20esq.%20Rambla%20de%20los%20Argentinos%2C%20Uruguay",
+      "src": "https://www.busqueda.com.uy/gastronomia/el-mapa-gourmet-piriapolis-se-expande-n5396111"
+    },
+    {
+      "id": "venue:uy-radio_cafe-la_barra",
+      "n": "Radio Café",
+      "city": "La Barra",
+      "kind": "Listening-bar café",
+      "t": "cafe",
+      "why": "Described as Uruguay's first listening bar, pairing specialty coffee with vintage sound and music.",
+      "order": "Specialty coffee",
+      "addr": "Ruta 10, entre Barradas y Eguzquiza",
+      "x": 1.299,
+      "y": -4.184,
+      "lat": -34.91459,
+      "lon": -54.86141,
+      "prec": "city",
+      "said": "A guide describes it as a sensorial cultural meeting point, not just a café.",
+      "saidSrc": "https://www.elpais.com.uy/vida-actual/verano/donde-merendar-o-tomar-un-buen-cafe-en-el-este-novedades-aperturas-y-clasicos-para-este-verano",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Radio%20Caf%C3%A9%2C%20Ruta%2010%2C%20entre%20Barradas%20y%20Eguzquiza%2C%20Uruguay",
+      "src": "https://www.elpais.com.uy/vida-actual/verano/donde-merendar-o-tomar-un-buen-cafe-en-el-este-novedades-aperturas-y-clasicos-para-este-verano"
+    },
+    {
+      "id": "venue:uy-oro_del_rihn-montevideo",
+      "n": "Oro del Rihn",
+      "city": "Montevideo",
+      "kind": "Historic German confectionery café",
+      "t": "heritage",
+      "why": "Opened in 1927 by German confectioners and still run by descendants with original recipes.",
+      "order": "Café Mozart or Eiskaffee",
+      "addr": "Colonia 897 esq. Convención",
+      "x": -0.619,
+      "y": -4.164,
+      "lat": -34.90589,
+      "lon": -56.19131,
+      "prec": "city",
+      "hours": "Mon–Sat 8:30–20",
+      "web": "https://www.instagram.com/orodelrhin/",
+      "said": "The guide presents it as a mythic European-style tea salon worth visiting.",
+      "saidSrc": "https://www.somosohlala.com/revista/historico/montevideo-a-traves-de-sus-bares-6-propuestas-imperdibles-para-cafetear-nid05032022",
+      "g": "C",
+      "since": 1927,
+      "map": "https://www.google.com/maps/search/?api=1&query=Oro%20del%20Rihn%2C%20Colonia%20897%20esq.%20Convenci%C3%B3n%2C%20Uruguay",
+      "src": "https://www.somosohlala.com/revista/historico/montevideo-a-traves-de-sus-bares-6-propuestas-imperdibles-para-cafetear-nid05032022"
+    }
+  ],
+  "towns": [
+    ["Montevideo", -0.615, -4.159, 1270737],
+    ["Punta del Este", 1.194, -4.24, 9277],
+    ["Piriápolis", 0.704, -4.089, 7968],
+    ["La Barra", 1.299, -4.184, 0],
+    ["San José", -1.382, -3.169, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 3738.0],
+      ["2015", 3689.0],
+      ["2016", 3402.0],
+      ["2017", 3497.0],
+      ["2018", 3547.0],
+      ["2019", 3687.0],
+      ["2020", 3376.0],
+      ["2021", 3915.0],
+      ["2022", 4261.0],
+      ["2023", 3424.0]
+    ],
+    "per_capita_consumption": [["2019", 1.03], ["2020", 0.94], ["2021", 0.87], ["2022", 0.92]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café torrado",
+      "d": "Torrado beans are roasted with sugar until glazed; instant and torrado dominate sales, specialty is a smaller share.",
+      "src": "https://www.cafeography.com/uruguay"
+    },
+    {
+      "n": "Mate comes first",
+      "d": "Mate is the national drink, carried in a thermos and shared in a rueda; coffee remains secondary but urban.",
+      "src": "https://www.cafeography.com/uruguay"
+    },
+    {
+      "n": "Order by vessel",
+      "d": "Cup size is part of the order: pocillo is small, jarrito is larger and usually signals a double.",
+      "src": "https://www.cafeography.com/guides/southern-cone-cafe-culture"
+    },
+    {
+      "n": "Submarino is seasonal",
+      "d": "Winter bars serve it in a tall handled glass, usually with medialunas or bizcochos.",
+      "src": "https://dicesia.com/receta/submarino-2"
+    },
+    {
+      "n": "Sweetness is historical",
+      "d": "Sugar-glazed roasted coffee stayed popular, so many drinks default sweeter; ask sin azúcar when preferred.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Tertulia culture",
+      "d": "Montevideo’s historic cafés centered on tertulias, regular tables of political, literary or tango conversation.",
+      "src": "https://www.cafeography.com/uruguay"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café con leche",
+      "d": "Coffee and hot milk in roughly equal parts.",
+      "use": "Typical breakfast drink; specify more coffee or milk.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Café en jarrito",
+      "d": "Double espresso served in a larger handled glass or cup.",
+      "use": "Ask when a single pocillo is too small.",
+      "src": "https://www.cafeography.com/guides/southern-cone-cafe-culture"
+    },
+    {
+      "n": "Cold brew",
+      "d": "Coffee steeped in water for many hours, often more than 20.",
+      "use": "Iced, smoother, higher-caf ine specialty drink.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Cortado",
+      "d": "Espresso cut with a small amount of steamed milk and microfoam.",
+      "use": "One of the most common specialty and bar orders.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Espresso tonic",
+      "d": "Cold drink made from espresso and tonic water.",
+      "use": "Try a modern specialty café’s refreshment.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Flat white",
+      "d": "Two ristretto shots with lightly textured milk and microfoam.",
+      "use": "Small, stronger specialty alternative to café con leche.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Lágrima",
+      "d": "Hot milk with only a drop or tear of coffee.",
+      "use": "Milk-forward order for people wanting little coffee.",
+      "src": "https://www.cafeography.com/guides/southern-cone-cafe-culture"
+    },
+    {
+      "n": "Macchiato",
+      "d": "Espresso stained with one or two small spoonfuls of milk foam.",
+      "use": "Order a mostly black coffee with just foam.",
+      "src": "https://www.elpais.com.uy/bienestar/descanso/flat-white-espresso-cold-brew-latte-una-guia-para-saber-como-pedir-cafes-de-especialidad"
+    },
+    {
+      "n": "Submarino",
+      "d": "Very hot milk with a dark chocolate bar melted into it; no coffee.",
+      "use": "Winter café order, often with pastries.",
+      "src": "https://dicesia.com/receta/submarino-2"
+    },
+    {
+      "n": "Un café / café chico",
+      "d": "Single espresso served in a small cup, called pocillo.",
+      "use": "Default black-coffee order in a bar.",
+      "src": "https://www.cafeography.com/guides/southern-cone-cafe-culture"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Expo Café Uruguay 2026",
+      "d": "Fifth edition at LATU with national Latte Art and AeroPress championships plus packaging contest.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Montevideo",
+      "x": -0.615,
+      "y": -4.159,
+      "src": "https://expocafe.uy/inicio-2026/"
+    },
+    {
+      "n": "Festival de Café, Edición Radisson",
+      "d": "One-day Radisson festival with espresso, sensory and coffee-cocktail workshops plus Latte Art and AeroPress tournaments.",
+      "when": "April 2024",
+      "m": 4,
+      "city": "Montevideo",
+      "x": -0.615,
+      "y": -4.159,
+      "src": "https://expocafe.uy/evento/festival-de-cafe-edicion-radisson/"
+    },
+    {
+      "n": "Uruguay AeroPress Championship 2024",
+      "d": "First Uruguay AeroPress Championship; winner represented Uruguay at the World AeroPress Championship in Lisbon.",
+      "when": "September 2024",
+      "m": 9,
+      "city": "Montevideo",
+      "x": -0.615,
+      "y": -4.159,
+      "src": "https://expocafe.uy/campeonato-de-aeropress-2024/"
+    },
+    {
+      "n": "Uruguay AeroPress Championship 2026",
+      "d": "National AeroPress round inside Expo Café; winner qualified for the World AeroPress Championship.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Montevideo",
+      "x": -0.615,
+      "y": -4.159,
+      "src": "https://expocafe.uy/inicio-2026/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café in a cafetería",
+      "p": "U$YU 160–200",
+      "y": 2025,
+      "city": "Montevideo",
+      "src": "https://www.debate.com.uy/El-costo-oculto-de-la-vida-cotidiana-en-Uruguay-t202502230001.html"
+    },
+    {
+      "n": "Cortado",
+      "p": "U$YU 135",
+      "y": 2026,
+      "city": "Montevideo",
+      "src": "https://antojo.cambio-uruguay.com/restaurante/baldomero-cafe-590914572619429525"
+    },
+    {
+      "n": "Espresso",
+      "p": "U$YU 95",
+      "y": 2026,
+      "city": "Montevideo",
+      "src": "https://antojo.cambio-uruguay.com/restaurante/baldomero-cafe-590914572619429525"
+    },
+    {
+      "n": "Espresso at Acento Café",
+      "p": "U$YU 160",
+      "y": 2026,
+      "city": "Montevideo",
+      "src": "https://antojo.cambio-uruguay.com/local/495555"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Carioca",
+      "city": "Montevideo",
+      "d": "Heritage brand since 1916; buy Intenso, Clásico, Selecto or Supremo blends.",
+      "web": "https://cafecarioca.com.uy/",
+      "src": "https://cafecarioca.com.uy/"
+    },
+    {
+      "n": "Cardenal Coffee Roasters",
+      "city": "Montevideo",
+      "d": "Roaster with Casa Central, Cordón and Carrasco stores; buy its specialty coffees.",
+      "web": "https://cardenal.com.uy/",
+      "src": "https://cardenal.com.uy/"
+    },
+    {
+      "n": "Seis Montes Café",
+      "city": "Montevideo",
+      "d": "Buy Brazil, Colombia, Huaman, Gakenke or Africa single-origin lots.",
+      "web": "https://www.seismontes.com/cafes",
+      "src": "https://www.seismontes.com/cafes"
+    },
+    {
+      "n": "The Lab Coffee Roasters",
+      "city": "Montevideo",
+      "d": "Buy Blend 01, Ethiopia, Tanzania or Costa Rica Geisha microlote.",
+      "web": "https://thelab.com.uy/",
+      "src": "https://thelab.com.uy/"
+    },
+    {
+      "n": "Valontano Café",
+      "city": "Montevideo",
+      "d": "Small-batch Montevideo roaster; buy 250 g washed Huila, Colombia 84 SCA.",
+      "web": "https://valontano.uy/",
+      "src": "https://valontano.uy/"
+    },
+    {
+      "n": "Villa Dora Café",
+      "city": "Montevideo",
+      "d": "Aguada roaster; buy Bourbon Amarillo, Brazil, Bolivia or three-origin tasting box.",
+      "web": "https://villadoracafe.com.uy/",
+      "src": "https://villadoracafe.com.uy/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Café torrado arrives",
+      "y": "1726",
+      "s": 1726,
+      "d": "Canarian settlers brought sugar-roasted coffee to the bay of Montevideo, creating the lasting torrado habit.",
+      "src": "http://armandolveira.blogspot.com/2011/07/juan-jose-dominguez-vicepresidente-de.html"
+    },
+    {
+      "n": "First major coffee factory",
+      "y": "1875",
+      "s": 1875,
+      "d": "Dos Americanos opened as Uruguay’s first major steam-milled coffee factory under Portuguese immigrant Joaquín da Silva.",
+      "src": "http://armandolveira.blogspot.com/2011/07/juan-jose-dominguez-vicepresidente-de.html"
+    },
+    {
+      "n": "Tupí-Nambá opens",
+      "y": "1889",
+      "s": 1889,
+      "d": "Tupí-Nambá, one of Montevideo’s emblematic literary cafés, opened near Teatro Solís.",
+      "src": "https://ambmontevideo.esteri.it/wp-content/uploads/2023/11/13-11-2023altaLaCocinaItalianaenUruguay.pdf"
+    },
+    {
+      "n": "El Chaná founded",
+      "y": "1899",
+      "s": 1899,
+      "d": "Juan Pastorino’s Chaná company began grinding coffee in a Cordón shed, later becoming a landmark brand.",
+      "src": "http://armandolveira.blogspot.com/2011/07/juan-jose-dominguez-vicepresidente-de.html"
+    },
+    {
+      "n": "Café Carioca begins",
+      "y": "1916",
+      "s": 1916,
+      "d": "Café Carioca traces its Montevideo brand to this year, positioning it as a heritage coffee name.",
+      "src": "https://cafecarioca.com.uy/"
+    },
+    {
+      "n": "El Chaná emporium opens",
+      "y": "1920",
+      "s": 1920,
+      "d": "El Chaná Gran Emporio opened as a purpose-built 3,000 m² coffee factory and sales palace.",
+      "src": "http://armandolveira.blogspot.com/2011/07/juan-jose-dominguez-vicepresidente-de.html"
+    }
+  ],
+  "ritual": {"k": "moka", "recipe": "recipe:uy-bc2ed17e"}
+}

@@ -1,0 +1,593 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "f": "bare",
+        "x": [["jacket", "#7c5a44"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "bare",
+        "x": [["jacket", "#8a7560"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "court",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Plantation worker",
+          "Plain cotton shift and petticoat, coarse jacket, simple headcloth over tied hair, bare feet, little or no jewellery.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "Plantation worker",
+          "Coarse woollen jacket, cotton cloth shirt, canvas trousers, plain hat; short hair, clean-shaven, bare feet.",
+          "B",
+          [61, 62]
+        ],
+        "h": [
+          "Plantation house",
+          "Small timber dwelling raised on brick piers, with a steep thatched roof, broad eaves, front steps and shuttered openings; natural brown wood.",
+          "B",
+          [26]
+        ],
+        "s": [
+          "Court of Policy Hall",
+          "Single-storey brick building divided into three compartments, on Fort Island at the Essequibo estuary.",
+          "A",
+          [60]
+        ],
+        "l": ["Porter", "Produce in a woven basket carried on the back.", "B", [41, 63]],
+        "b": ["", "Wooden punt, open and propelled by oars through plantation waterways.", "B", [41, 63]]
+      }
+    },
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "paddle"},
+      "say": {
+        "h": [
+          "Small house",
+          "Rectangular timber body-house on brick columns, steep roof, wide eaves, verandah, open front stair and wooden shutters; modest, raised one-storey form.",
+          "B",
+          [26, 65]
+        ],
+        "s": ["Robertson Building", "Brick commercial block replacing the wooden shops on its site in 1912.", "A", [64]],
+        "l": ["West Coast Railway train", "Steam locomotive and freight wagons carried shop goods.", "A", [66, 67]],
+        "b": ["", "River steamer on the Demerara and Essequibo.", "A", [66, 67]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#dccaa4", "n": "M", "h": "headwrap", "e": "#b7c6b0", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "d": "#7d9b72",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "paddle"},
+      "say": {
+        "w": [
+          "",
+          "Frock and petticoat, plain working cut; hair wrapped in a tied kerchief; barefoot on workdays, with imitation jewellery.",
+          "B",
+          [70]
+        ],
+        "h": [
+          "Small house",
+          "Timber, about 20 by 14 feet, raised on piles; pitched corrugated-iron roof, shuttered windows, white boards and green shutters.",
+          "B",
+          [68, 69]
+        ],
+        "l": ["Government railway", "Steam locomotive hauling freight wagons.", "B", [43, 71]],
+        "b": ["", "River steamer to Charity, with launch service onward to Kabakaburi.", "B", [43, 71]]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#cbbfd0", "n": "K", "s": "s", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#eae0c8", "l": "shorts", "d": "#6f6558", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "louvre",
+        "z": "l"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "a": "#e3bd62",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Loose, lightweight cotton sundress, short sleeves and knee-to-calf hem, plain or small-print; uncovered head, hair tied back, flat sandals and small earrings.",
+          "C",
+          [75, 76]
+        ],
+        "m": [
+          "T-shirt",
+          "Light cotton, short-sleeved, with knee-length shorts and rubber flip-flops; bareheaded, short hair and clean-shaven.",
+          "C",
+          [75, 77]
+        ],
+        "h": [
+          "Separate house",
+          "Modest one-storey concrete-block home, pale-painted walls, corrugated galvanized-metal roof, rectangular louvre windows and a simple front doorway.",
+          "B",
+          [73, 74]
+        ],
+        "s": [
+          "Petit Four",
+          "Low, light-painted café frontage with a broad glazed door and windows; a yellow awning projects over the street opening, with small electric lights beneath it.",
+          "C",
+          [72]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "shutter",
+        "x": ["stilt"],
+        "z": "m"
+      },
+      "q": 1,
+      "who": [{"g": "plant", "h": "basket", "r": "picker"}, {"g": "pour", "h": "basket", "r": "carrier"}],
+      "pw": {"g": "blouse", "c": "#bccbca", "l": "skirt", "d": "#7c5a44", "n": "L"},
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#7c5a44", "x": [["jacket", "#8a7560"]]},
+      "no": ["rows"],
+      "th": ["basket", "hoe", "branch", "drying", "horse"],
+      "l_b": {"k": "barge", "w": 1},
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "paper", "water"],
+      "nm": "Berbice River coffee fields, Berbice",
+      "say": {
+        "p": [
+          "Berbice River coffee fields, Berbice",
+          "Flat cleared banks; green coffee rows about 8–10 feet apart beneath scattered shade trees. At the edge, a low raised timber dwelling with brown thatch, one door and shuttered windows.",
+          "C",
+          [25, 26]
+        ],
+        "w": [
+          "",
+          "Enslaved African workers, forced to clear, plant and pick by hand; harvesters gather ripe cherries into baskets. Men wear coarse jackets, hats and canvas trousers; women plain cotton wraps and jackets.",
+          "C",
+          [25, 27]
+        ],
+        "t": [
+          "Arabica Typica coffee",
+          "Glossy shrubs pruned no higher than a person, rows 8–10 feet apart; hands pick red cherries into woven baskets; wooden shovels turn fruit on a flat stone drying floor; a brown riding horse and river barge.",
+          "C",
+          [28, 29]
+        ],
+        "x": [1, "1721 cultivation claim; 1722 estates; 1725 transfer and 1752 planting are alternate dates.", [25, 30]]
+      }
+    },
+    "1": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "rake", "r": "rower"}, {"g": "lift", "h": "plant"}, {"g": "point", "h": "plant", "r": "carrier"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "m": 1,
+        "f": "bare",
+        "x": [["frock", "#8a7560"]]
+      },
+      "no": ["flag"],
+      "th": ["seedling", "kettle", "basket"],
+      "l_b": {"k": "barge", "w": 1},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "chairs", "birds", "voices"],
+      "nm": "Fort Nassau, Berbice",
+      "at": [5.753, -57.662],
+      "say": {
+        "p": [
+          "Fort Nassau, Berbice",
+          "Low square earthen bank and timber palisade, one gate facing the river; a small brick council house stands inside beneath a plain pitched roof, with a door and narrow windows; muddy landing, forest at either side, red brick and brown wood.",
+          "C",
+          [31, 26]
+        ],
+        "w": [
+          "",
+          "Dutch company agents receive the seedlings while enslaved African boatmen row and carry them ashore; their labor is forced. Boatmen wear plain cotton or canvas shirts and trousers, bareheaded and barefoot.",
+          "C",
+          [25, 27]
+        ],
+        "t": [
+          "Berbice river barge",
+          "Shallow, flat-bottomed open timber boat, low pointed bow, stern oars and short mast, brown wood, deck near a person’s waist; upright young coffee plants in earth-filled clay pots, secured among baskets.",
+          "C",
+          [32, 33]
+        ],
+        "x": [1, "1721 cultivation claim; plantations by 1722; 1725 and 1752 alternatives.", [25, 30]]
+      }
+    },
+    "2": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "box", "r": "messenger"}, {"g": "plant", "h": "plant", "r": "worker"}, {"g": "point"}],
+      "th": ["packets", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "chairs", "birds", "hoe"],
+      "nm": "Fort Nassau, Berbice",
+      "at": [5.753, -57.662],
+      "say": {
+        "p": [
+          "Fort Nassau, Berbice",
+          "Low square earth-and-timber walls carried wooden palisades and four corner half-bastions; a brick government house stood inside.",
+          "B",
+          [34, 35]
+        ],
+        "x": [
+          1,
+          "Coffee cultivated in Berbice by 1721; river plantations established by 1722, under Dutch rule. British Guiana was not yet the colony’s name.",
+          [30, 36]
+        ]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "q": 1,
+      "who": [{"g": "lift", "h": "sack"}, {"g": "weigh", "r": "clerk"}],
+      "th": ["sack", "scale"],
+      "l_l": {"k": "none"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["sack", "ship", "water", "chairs"],
+      "nm": "Fort Nassau, Berbice",
+      "say": {
+        "p": [
+          "Fort Nassau, Berbice",
+          "Low square earth-and-timber ramparts, timber palisades, four half-bastions and an inner brick government house; one low storey, timber gate and shuttered openings, bare earth at the river landing, Berbice in front, scattered settlement and garden plots to left and right.",
+          "B",
+          [37, 35]
+        ]
+      }
+    },
+    "4": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "fr": 1,
+      "q": 1,
+      "who": [{"g": "plant", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "p": "check",
+        "l": "trouser",
+        "d": "#4b6fa0",
+        "q": "check",
+        "h": "round",
+        "e": "#4a3b2f",
+        "f": "bare",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["barrel", "scale", "ledger", "trophy"],
+      "l_b": {"k": "galleon"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["sack", "ship", "chairs", "river"],
+      "nm": "King’s Stelling, Stabroek",
+      "at": [6.813, -58.165],
+      "say": {
+        "p": [
+          "King’s Stelling, Stabroek",
+          "A riverfront timber landing; behind it, timber warehouses among dwellings, the brick-paved middle street to one side and a tidal canal to the other; muddy river edge below.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "A working group: enslaved porters move coffee; one clerk tallies, one trader directs. Men wear rough osnaburg or checked cotton trousers, a blue jacket or coarse shirt, simple cap or hat, bare feet.",
+          "B",
+          [40]
+        ],
+        "t": [
+          "Coffee casks",
+          "Waist-high staved wood, iron-hooped; loose bales lie alongside. A handbarrow and beam scale wait on the quay; rope tackle lowers the load to a square-rigged wooden merchant ship at anchor.",
+          "B",
+          [41, 38]
+        ],
+        "x": [0, "1810 Stabroek; Georgetown name dates from 1812.", [42, 39]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "x": ["ver", "stilt", "yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "read", "h": "ledger"}, {"g": "walk", "r": "boatman"}],
+      "pw": {"g": "sari", "c": "#dccaa4", "u": "#d9912f", "h": "headwrap", "e": "#b7c6b0", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#6f6558", "h": "turban", "e": "#ccd2b3", "f": "sandal"},
+      "th": ["basket", "branch", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "insects", "birds"],
+      "nm": "Pomeroon coffee field, Charity",
+      "at": [7.4, -58.6],
+      "say": {
+        "p": [
+          "Pomeroon coffee field, Charity",
+          "Low, flat, well-drained alluvial bank; coffee rows under shade, a one-storey raised timber house/store with broad veranda, pitched metal roof and shutters, doorway facing the plot, cleared drying yard and river landing.",
+          "C",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "Local free cultivators inspect trees and pick ripe cherries. A man wears a light cotton shirt, loose trousers, headcloth and sandals; a woman wears a cotton sari, work headscarf and bare feet; each holds a woven basket.",
+          "C",
+          [45, 46]
+        ],
+        "t": [
+          "Liberian coffee",
+          "Evergreen trees potentially 20–40 feet tall, set about 8–12 feet apart; broad leathery leaves and red cherries. A hand hoe and pruning knife, woven picking basket, and small wooden river punt complete the plot.",
+          "B",
+          [47, 43]
+        ],
+        "x": [0, "1924 British Guiana; Charity, Pomeroon.", [43, 48]]
+      }
+    },
+    "7": {
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "worker"},
+        {"g": "point", "h": "pot", "r": "roaster"},
+        {"g": "pour", "h": "box", "r": "packer"}
+      ],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "no": ["tins", "tent"],
+      "th": ["roaster", "bottle", "tray", "packets"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["fire", "steam", "machine", "beans"],
+      "at": [6.824, -58.122],
+      "say": {
+        "w": [
+          "Five workers",
+          "One tips green beans into the roaster, one monitors the drum, one feeds the grinder, two fill and close pouches. Light cotton short-sleeved shirts, dark trousers, hair tucked under simple caps or nets, closed shoes.",
+          "C",
+          [49, 50]
+        ],
+        "t": [
+          "Toper TKMSX 10",
+          "Floor-mounted upright drum roaster with hopper, burner, exhaust and chaff collector, sample glass and cooling tray; the drum rotates, tray arms sweep. About adult-height, dark metal.",
+          "B",
+          [51, 52]
+        ],
+        "x": [0, "Liliendaal plant, Pomeroon-grown beans.", [21, 53]]
+      }
+    },
+    "8": {
+      "who": [{"g": "point", "r": "president"}, {"g": "serve", "h": "tray", "r": "farmer"}],
+      "th": ["seedling", "tray"],
+      "sky": "day",
+      "snd": ["river", "birds", "steps", "surf"],
+      "at": [7.494, -58.644],
+      "say": {
+        "t": [
+          "Coffea liberica seed lot",
+          "Small oval pale-green seeds in a shallow plain nursery tray, about fingernail-sized beside an adult. NAREI recorded 1,000 seeds gathered from Wakapau and sown at Mon Repos; 24,000 further seeds were planned across six sites.",
+          "C",
+          [54, 55]
+        ],
+        "x": [0, "Pomeroon-Supenaam, Region Two.", [55, 56]]
+      }
+    },
+    "9": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "stick", "r": "staff"}, {"g": "pour", "h": "plant"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "h": "felt", "e": "#4a3b2f", "f": "boot"},
+      "th": ["seedling", "tray", "sack"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "insects", "steps", "leaves"],
+      "nm": "NAREI main building, Mon Repos",
+      "at": [6.788, -58.06],
+      "say": {
+        "p": [
+          "NAREI main building, Mon Repos",
+          "Shade-house frame at one flank, nursery beds at the other, on a grass-edged gravel-earth forecourt.",
+          "C",
+          [57, 54]
+        ],
+        "w": [
+          "",
+          "CATIE specialists demonstrate propagation to more than 50 NAREI staff, who handle seedlings during the five-day course.",
+          "C",
+          [58, 59]
+        ],
+        "t": [
+          "Coffee seedlings",
+          "Liberica and Arabica cultivars, short upright green saplings in black polyethylene nursery bags with dark soil visible, ankle-to-knee-high beside an adult; a shallow tray holds seeds. About 2,400 plants were distributed.",
+          "C",
+          [58, 54]
+        ],
+        "x": [1, "NAREI site: Mon Repos, not Georgetown.", [57, 58]]
+      }
+    }
+  },
+  "f": [
+    [1721, 1781, "statenvlag", "Dutch States Flag", 0],
+    [1721, 1781, "prinsenvlag", "Prince’s Flag", 0],
+    [1781, 1782, "flag-of-great-britain-17071800", "Kingdom of Great Britain flag", 0],
+    [1784, 1795, "statenvlag", "Dutch States Flag", 0],
+    [1795, 1796, "flag-of-the-batavian-republic", "Batavian Republic flag", 0],
+    [1796, 1800, "flag-of-great-britain-17071800", "Kingdom of Great Britain flag", 0],
+    [1801, 9999, "flag-of-the-united-kingdom", "Union Flag of the United Kingdom", 0],
+    [1802, 1803, "flag-of-the-batavian-republic", "Batavian Republic flag", 0],
+    [1803, 1810, "flag-of-the-united-kingdom", "United Kingdom flag", 0],
+    [1906, 1919, "flag-of-british-guiana-1906-1919", "Flag of British Guiana", 0],
+    [1919, 1955, "flag-of-british-guiana-19191955", "British Guiana Blue Ensign", 3],
+    [2000, 9999, "flag-of-guyana", "Golden Arrowhead (Flag of Guyana)", 0]
+  ]
+}

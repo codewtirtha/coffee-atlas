@@ -1,0 +1,471 @@
+{
+  "iso": "LI",
+  "name": "Liechtenstein",
+  "region": "Europe",
+  "sub": "Western Europe",
+  "grows": "no",
+  "culture": "Liechtenstein's coffee culture blends Austrian Viennese café traditions with Swiss influences. Historically, coffee was often a chicory or malt substitute, with weak milk coffee kept on the stove all day. Today, classic Melange, Einspänner and Verlängerter dominate alongside modern espresso drinks, and one small-batch roastery supplies the country.",
+  "cultureSrc": "https://historisches-lexikon.li/Ern%C3%A4hrung",
+  "growing": "Liechtenstein does not grow coffee. FAO records show no coffee production (unknown/zero); its agriculture is dairy, forage, wheat, barley, corn and potatoes. All coffee is imported and roasted domestically, chiefly by Demmel AG in Schaan.",
+  "growingSrc": "https://www.statistikportal.li/statistikportal/publications/103-liechtenstein-in-figures/2026/01/1/102.2026.01.1_02_liechtenstein-in-figures-2026.pdf",
+  "capital": "Vaduz",
+  "lang": "de-DE",
+  "top": 2217,
+  "recipes": [
+    {
+      "id": "recipe:li-d8384353",
+      "n": "Milchkaffee",
+      "ing": "Medium-roast ground coffee, optional roasted chicory, whole milk, sugar to taste.",
+      "how": "Brew mild filter coffee, mix equal parts with hot milk, serve in a wide cup.",
+      "src": "https://podiumplatescookbook.com/recipe/liechtenstein-milchkaffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Small-batch drum coffee roaster",
+      "use": "Onsite roasting of green coffee beans in Schaan",
+      "src": "https://en.tourismus.li/map/poi/dem-kaffee-sommelier-uber-die-schultern-schauen-a33286ab-9988-4822-9afe-fa056add749a.html",
+      "std": "Drum roaster",
+      "m": "drum"
+    },
+    {
+      "n": "Espresso machine / filter brewer",
+      "use": "Preparing espresso-based and brewed coffee drinks in cafés",
+      "src": "https://giessen.li/coffeehouse/",
+      "std": "Espresso machine",
+      "m": "espresso"
+    },
+    {
+      "n": "Wasserglas",
+      "use": "Small water glass served beside Melange to rinse the palate before sipping.",
+      "src": "https://spinyourdestination.com/guides/liechtenstein/wine-drinks/",
+      "m": "glass",
+      "l": "waterglass"
+    },
+    {
+      "n": "Kaffemili / Kaffeemühle",
+      "use": "Traditional hand crank grinder for freshly roasted beans; examples displayed at Café Guflina, Triesenberg.",
+      "src": "https://www.walsermuseum.ch/arbeit/bauen/kaffemili-220",
+      "std": "Hand coffee grinder",
+      "m": "handmill",
+      "l": "boxmill"
+    },
+    {
+      "n": "Kaffeekanne",
+      "use": "Coffee pot found at Bendern, Gamprin, showing long-standing household coffee service.",
+      "src": "https://www.academia.edu/31595424/Die_Ausgrabungen_auf_dem_Kirchh%C3%BCgel_von_Bendern_Gemeinde_Gamprin_F%C3%BCrstentum_Liechtenstein_Band_2_Die_Geschirrkeramik_vom_12_bis_20_Jahrhundert_Neuerscheinung_Herbst_2016",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "karlsbad"
+    },
+    {
+      "n": "Kaffeeschale / Tasse",
+      "use": "Wide ceramic cup or bowl used for everyday brewed coffee.",
+      "src": "https://www.academia.edu/31595424/Die_Ausgrabungen_auf_dem_Kirchh%C3%BCgel_von_Bendern_Gemeinde_Gamprin_F%C3%BCrstentum_Liechtenstein_Band_2_Die_Geschirrkeramik_vom_12_bis_20_Jahrhundert_Neuerscheinung_Herbst_2016",
+      "m": "mug",
+      "l": "widecup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:li-demmel_kaffee-schaan",
+      "n": "Demmel Kaffee",
+      "city": "Schaan",
+      "kind": "Specialty coffee roastery & café",
+      "t": "roastery",
+      "why": "Liechtenstein's only proper third-wave roastery; watch beans roasted through glass walls by sommelier Peter Demmel",
+      "order": "Freshly roasted espresso, koko-chino or cold brew; coffee beans to take home",
+      "addr": "Landstrasse 85, 9494 Schaan",
+      "x": -1.178,
+      "y": 0.213,
+      "lat": 47.16214,
+      "lon": 9.50887,
+      "prec": "venue",
+      "hours": "Mon 09:00–12:00; Tue–Fri 09:00–12:00, 13:30–18:00; Sat 09:00–12:00",
+      "web": "http://www.demmel.li/",
+      "rail": "Schaan-Vaduz (690 m)",
+      "bus": "Schaan Laurentiusbad (150 m)",
+      "said": "Visitors praise the onsite roasting demo and top-tier service; coffee roasted within 48 hours.",
+      "saidSrc": "https://coffeeshopreviews.co.uk/venues/demmel-kaffee-Oe0t",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.162141%2C9.508869",
+      "src": "https://en.tourismus.li/map/poi/dem-kaffee-sommelier-uber-die-schultern-schauen-a33286ab-9988-4822-9afe-fa056add749a.html"
+    },
+    {
+      "id": "venue:li-giessen_coffeehouse-vaduz",
+      "n": "Giessen Coffeehouse",
+      "city": "Vaduz",
+      "kind": "Hotel coffeehouse",
+      "t": "heritage",
+      "why": "Modern hotel coffeehouse with organic focus and local specialty coffee supplier",
+      "order": "Specialty coffee from local roaster, flat white, bagels",
+      "addr": "Zollstrasse 16, 9490 Vaduz",
+      "x": -0.821,
+      "y": -1.156,
+      "lat": 47.13298,
+      "lon": 9.52006,
+      "prec": "venue",
+      "web": "https://giessen.li/coffeehouse/",
+      "bus": "Vaduz Auring (120 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.132979%2C9.520063",
+      "src": "https://giessen.li/coffeehouse/"
+    },
+    {
+      "id": "venue:li-cafe_amann-vaduz",
+      "n": "Café Amann",
+      "city": "Vaduz",
+      "kind": "Historic bakery-café",
+      "t": "heritage",
+      "why": "Family-run bakery and café serving Vaduz since 1874, now self-service",
+      "order": "Chocolate croissants, daily soup, coffee",
+      "addr": "Aeulestrasse 56, 9490 Vaduz",
+      "x": -0.783,
+      "y": -0.88,
+      "lat": 47.13885,
+      "lon": 9.52127,
+      "prec": "address",
+      "hours": "Mon–Fri 07:00–17:30",
+      "web": "https://amann-ag.li/cafe-amann",
+      "bus": "Vaduz Post (40 m)",
+      "said": "Where locals go; plentiful food, delightful baked goods, friendly service.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g190371-d12277729-Reviews-Cafe_Amann-Vaduz.html",
+      "g": "A",
+      "since": 1874,
+      "map": "https://www.google.com/maps/search/?api=1&query=47.138846%2C9.521273",
+      "src": "https://amann-ag.li/cafe-amann"
+    },
+    {
+      "id": "venue:li-cafe_bar_vanini-vaduz",
+      "n": "Café Bar Vanini",
+      "city": "Vaduz",
+      "kind": "Historic Austrian-style café",
+      "t": "heritage",
+      "why": "Daytime café of a 1908 family gasthaus serving traditional Austrian coffee in old Vaduz",
+      "order": "Melange, Verlängerter or Einspänner with pastries from Bakery Frick",
+      "addr": "Herrengasse 2, 9490 Vaduz",
+      "x": -0.791,
+      "y": -0.763,
+      "lat": 47.14135,
+      "lon": 9.52101,
+      "prec": "address",
+      "hours": "Mon–Fri 08:00–17:30; closed Sat & Sun",
+      "web": "https://www.adler.li/vanini-cafe-bar",
+      "bus": "Vaduz Städtle (20 m)",
+      "said": "Quiet classical-music-and-newspapers atmosphere; ideal to sit an hour and read on the pedestrian zone.",
+      "saidSrc": "https://spinyourdestination.com/guides/liechtenstein/wine-drinks/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.14135%2C9.521012",
+      "src": "https://spinyourdestination.com/guides/liechtenstein/wine-drinks/"
+    },
+    {
+      "id": "venue:li-44_cafe_im_hof-vaduz",
+      "n": "44 Café im Hof",
+      "city": "Vaduz",
+      "kind": "Boutique café",
+      "t": "cafe",
+      "why": "Café in the courtyard of the Liechtensteinische Landesbank, across from the National Museum",
+      "order": "Cappuccino or Americano, homemade milkshakes, fruit tart",
+      "addr": "Städtle 44, 9490 Vaduz",
+      "x": -0.757,
+      "y": -0.914,
+      "lat": 47.13814,
+      "lon": 9.52206,
+      "prec": "address",
+      "web": "https://44-cafeimhof.li/",
+      "reach": "5 minutes' walk from the civil registry office",
+      "bus": "Vaduz Post (30 m)",
+      "said": "Americanos served with water and a complimentary chocolate ball; rich, smooth coffee.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.138137%2C9.522064",
+      "src": "https://44-cafeimhof.li/"
+    },
+    {
+      "id": "venue:li-centrum_grill_vaduz-vaduz",
+      "n": "Centrum Grill Vaduz",
+      "city": "Vaduz",
+      "kind": "Restaurant & café",
+      "t": "cafe",
+      "why": "Central modern restaurant serving local specialties and coffee in heart of Vaduz",
+      "order": "Coffee, cake, breakfast menu, local specialties at lunch",
+      "addr": "Städtle 5, 9490 Vaduz",
+      "x": -0.756,
+      "y": -0.77,
+      "lat": 47.14119,
+      "lon": 9.52209,
+      "prec": "address",
+      "web": "http://www.centrum.li/",
+      "bus": "Vaduz Altenbach (60 m)",
+      "said": "Cozy spot to unwind with coffee and cake; extensive breakfast menu.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.141191%2C9.522089",
+      "src": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz"
+    },
+    {
+      "id": "venue:li-keramicafe-nendeln",
+      "n": "Keramicafé",
+      "city": "Nendeln",
+      "kind": "Ceramics workshop café",
+      "t": "cafe",
+      "why": "Unusual setting inside the Schädler ceramics workshop; see cup production through windows",
+      "order": "Finest coffee roasted in Liechtenstein, cake, regional drinks",
+      "addr": "Churerstrasse 60, 9485 Nendeln",
+      "x": -0.138,
+      "y": 1.862,
+      "lat": 47.19727,
+      "lon": 9.54147,
+      "prec": "address",
+      "web": "https://schaedler-keramik.com",
+      "rail": "Nendeln (350 m)",
+      "bus": "Nendeln Tonwarenfabrik (40 m)",
+      "said": "Stand among home-made ceramics and watch cups being painted while you drink.",
+      "saidSrc": "https://en.tourismus.li/map/poi/keramicafe-f0c9da4a-980b-4a10-b511-70ea9713c949.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.197272%2C9.541468",
+      "src": "https://en.tourismus.li/map/poi/keramicafe-f0c9da4a-980b-4a10-b511-70ea9713c949.html"
+    },
+    {
+      "id": "venue:li-american_bagel_coffee_co-vaduz",
+      "n": "American Bagel & Coffee Co.",
+      "city": "Vaduz",
+      "kind": "Bagel & coffee shop",
+      "t": "cafe",
+      "why": "Seattle-inspired café in central Vaduz with castle views from the window",
+      "order": "Caramel latte, cappuccino, bagels",
+      "addr": "Städtle 28, 9490 Vaduz",
+      "x": -0.759,
+      "y": -0.838,
+      "lat": 47.13974,
+      "lon": 9.52201,
+      "prec": "venue",
+      "hours": "Daily 08:00–18:00",
+      "web": "https://www.instagram.com/americanbagelandcoffeeco/",
+      "bus": "Vaduz Post (110 m)",
+      "said": "Cozy Seattle-style décor with a view of Vaduz Castle; friendly staff and strong coffee.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.139742%2C9.522012",
+      "src": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz"
+    },
+    {
+      "id": "venue:li-cafe_etagere-vaduz",
+      "n": "Café Etagere",
+      "city": "Vaduz",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Central Vaduz café offering multiple milk options and a healthy corner",
+      "order": "Selected coffee, milk drinks (whole, soy, lactose-free), sandwiches",
+      "addr": "Herrengasse 6, 9490 Vaduz",
+      "x": -0.805,
+      "y": -0.748,
+      "lat": 47.14167,
+      "lon": 9.52055,
+      "prec": "venue",
+      "hours": "Tue–Sat (per Greber AG)",
+      "web": "https://www.greber-ag.li/",
+      "bus": "Vaduz Städtle (40 m)",
+      "said": "Delightful haven for coffee, cakes and breakfast options in a cozy central setting.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.141666%2C9.520554",
+      "src": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz"
+    },
+    {
+      "id": "venue:li-cafe_barduz-vaduz",
+      "n": "Café BarDuz",
+      "city": "Vaduz",
+      "kind": "Café-bar",
+      "t": "cafe",
+      "why": "Contrasty cosy café-bar on the main pedestrian street with a personal, old-school touch",
+      "order": "Coffee, hot chocolate, local beer, toasts",
+      "addr": "Städtle 35, 9490 Vaduz",
+      "x": -0.736,
+      "y": -0.861,
+      "lat": 47.13926,
+      "lon": 9.52274,
+      "prec": "address",
+      "web": "https://www.facebook.com/p/BarDuz-100063508991279/",
+      "bus": "Vaduz Post (90 m)",
+      "said": "Cosy, friendly centre spot near Kunstmuseum and Postmuseum; owner serves personally.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g190371-d21333695-Reviews-Cafe_Barduz-Vaduz.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=47.139263%2C9.522743",
+      "src": "https://wanderlog.com/list/geoCategory/284552/best-coffee-shops-and-best-cafes-in-vaduz"
+    }
+  ],
+  "towns": [
+    ["Schaan", -1.184, 0.347, 5998],
+    ["Vaduz", -0.774, -0.755, 5197],
+    ["Mauren", -0.05, 2.837, 4404],
+    ["Nendeln", -0.089, 1.918, 1407]
+  ],
+  "customs": [
+    {
+      "n": "German with Alemannic accent",
+      "d": "Standard German is understood in cafés; residents often use Alemannic but will switch for visitors.",
+      "src": "https://www.mustseespots.com/liechtenstein/articles/understanding-liechtenstein-essential-german-phrases-for-travelers/"
+    },
+    {
+      "n": "Polite formality",
+      "d": "Use formal Sie and polite phrases with staff; small German effort is appreciated.",
+      "src": "https://www.mustseespots.com/liechtenstein/articles/understanding-liechtenstein-essential-german-phrases-for-travelers/"
+    },
+    {
+      "n": "Viennese café habit",
+      "d": "Austrian-style coffee houses cluster on Vaduz’s pedestrian zone, pairing long coffee with pastry.",
+      "src": "https://spinyourdestination.com/guides/liechtenstein/wine-drinks/"
+    },
+    {
+      "n": "Water first",
+      "d": "A Vaduz Melange arrives with a small glass of water; drink it first to clear the palate.",
+      "src": "https://spinyourdestination.com/guides/liechtenstein/wine-drinks/"
+    },
+    {
+      "n": "Z’Gsundheit",
+      "d": "Older company may say a second “Z’Gsundheit” after the first sip.",
+      "src": "https://spinyourdestination.com/guides/liechtenstein/wine-drinks/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Ich hätte gern",
+      "d": "“I would like…”",
+      "use": "Polite opener for a café order.",
+      "src": "https://www.mustseespots.com/liechtenstein/articles/understanding-liechtenstein-essential-german-phrases-for-travelers/"
+    },
+    {
+      "n": "Kaffee",
+      "d": "Coffee, the general noun for a cup of coffee.",
+      "use": "Order plainly: “Einen Kaffee, bitte” (a coffee, please).",
+      "src": "https://www.mustseespots.com/liechtenstein/articles/understanding-liechtenstein-essential-german-phrases-for-travelers/"
+    },
+    {
+      "n": "bitte",
+      "d": "“Please”.",
+      "use": "Add at the end of an order.",
+      "src": "https://www.mustseespots.com/liechtenstein/articles/understanding-liechtenstein-essential-german-phrases-for-travelers/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Genussfestival Vaduz",
+      "d": "Café stand offering espresso, cappuccino, flat white and Kaffee mit Schuss at the regional food festival.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Vaduz",
+      "x": -0.774,
+      "y": -0.755,
+      "src": "https://www.genussfestival.li/koeche/elad-kahlon"
+    },
+    {
+      "n": "Mittwoch Feierabend: Genussmittel Kaffee",
+      "d": "Landesmuseum evening on coffee’s history and tasting, tied to the 300-year Vaduz county purchase.",
+      "when": "September 2012",
+      "m": 9,
+      "city": "Vaduz",
+      "x": -0.774,
+      "y": -0.755,
+      "src": "https://www.presseportal.ch/de/pm/100000148/100724066"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino / Milchkaffee, Café im Hof 44",
+      "p": "CHF 5.80",
+      "y": 2025,
+      "city": "Schaan",
+      "src": "https://44-cafeimhof.li/wp-content/uploads/2025/05/2025_05_Cafe44_Angebot_A5_DE.pdf"
+    },
+    {
+      "n": "Cappuccino, Brasserie Burg",
+      "p": "CHF 6.50",
+      "y": 2026,
+      "city": "Vaduz",
+      "src": "https://www.adler.li/application/files/9616/7386/6923/Brasserie_Burg_Speisekarte.pdf"
+    },
+    {
+      "n": "Espresso, Brasserie Burg",
+      "p": "CHF 4.90",
+      "y": 2026,
+      "city": "Vaduz",
+      "src": "https://www.adler.li/application/files/9616/7386/6923/Brasserie_Burg_Speisekarte.pdf"
+    },
+    {
+      "n": "Milchkaffee, Café Rhyner",
+      "p": "CHF 0.70",
+      "y": 1968,
+      "city": "Vaduz",
+      "src": "https://brudiland.li/1968-war-der-kaffee-fuer-70-rappen-zu-haben/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Bohnenblick",
+      "city": "Mauren",
+      "d": "Buy Santa Cristina Espresso, a honey-processed El Salvador Bourbon blend from the Rheintal.",
+      "web": "https://www.bohnenblick.li/",
+      "src": "https://www.bohnenblick.li/"
+    },
+    {
+      "n": "Demmel Fair Trade range",
+      "city": "Schaan",
+      "d": "Look for the “Liechtenstein goes fair” certified organic Santiago and Flowroast© roasts.",
+      "web": "https://demmel.li/",
+      "src": "https://en.liechtenstein-marketing.li/marke/markenpartner/uebersicht/detail/demmel-kaffee-6a7a91da-cc30-44e1-bc61-7e1c43fc68ec.html"
+    },
+    {
+      "n": "Demmel Kaffee",
+      "city": "Schaan",
+      "d": "Buy DLG-awarded Verona Espresso, Cafe Creme Vienna or fair-trade Bio Santiago.",
+      "web": "https://demmel.li/",
+      "src": "https://demmel.li/"
+    },
+    {
+      "n": "Demmel Museumskaffee",
+      "city": "Schaan",
+      "d": "Museum-shop 250g Espresso Verona, a soft schokoladisch Arabica blend made in Schaan.",
+      "web": "https://shop.landesmuseum.li/produkt/museumskaffee/",
+      "src": "https://shop.landesmuseum.li/produkt/museumskaffee/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee reaches Central Europe",
+      "y": "1683",
+      "s": 1683,
+      "d": "The 1683 Ottoman siege of Vienna is dated as the start of coffee’s spread through Central Europe.",
+      "src": "https://www.presseportal.ch/de/pm/100000148/100724066"
+    },
+    {
+      "n": "Café Rhyner price memory",
+      "y": "1968",
+      "s": 1968,
+      "d": "Café Rhyner in Vaduz recalled 1968 milk-coffee and café-crème prices.",
+      "src": "https://brudiland.li/1968-war-der-kaffee-fuer-70-rappen-zu-haben/"
+    },
+    {
+      "n": "Demmel roastery opens",
+      "y": "2009",
+      "s": 2009,
+      "d": "Peter Demmel opened what local press called Liechtenstein’s first coffee roastery in Schaan.",
+      "src": "https://www.vol.at/schaan-zweifach-gold-medaille-fuer-demmel-kaffee/3499594"
+    },
+    {
+      "n": "Coffee master title",
+      "y": "2011",
+      "s": 2011,
+      "d": "Peter Demmel was awarded the title Österreichischer Kaffeemeister.",
+      "src": "https://www.vol.at/schaan-zweifach-gold-medaille-fuer-demmel-kaffee/3499594"
+    },
+    {
+      "n": "DLG double gold",
+      "y": "2013",
+      "s": 2013,
+      "d": "Demmel’s Espresso Verona received two DLG gold medals for quality.",
+      "src": "https://www.vol.at/schaan-zweifach-gold-medaille-fuer-demmel-kaffee/3499594"
+    }
+  ],
+  "ritual": {"k": "pour", "recipe": "recipe:li-d8384353"}
+}

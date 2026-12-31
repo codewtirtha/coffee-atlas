@@ -1,0 +1,416 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "dress", "c": "#433f49", "n": "L", "f": "bare", "x": [["sash", "#5f6672"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "sarong",
+        "d": "#b7c6b0",
+        "n": "L",
+        "x": [["jacket", "#4b6fa0"], ["vest", "#5f6672"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "outrigger"},
+      "say": {
+        "w": [
+          "Maimai",
+          "Knee-length calico cloth belted at the waist, or a long closed calico dress; dark hair tied back, uncovered head, bare feet, little jewellery.",
+          "B",
+          [43, 44]
+        ],
+        "m": [
+          "Koahl",
+          "Plain hibiscus-fibre skirt or loincloth with a short cotton vest or jacket, often blue or white; short dark hair, bare head and feet, little or no beard.",
+          "B",
+          [43, 44]
+        ],
+        "h": [
+          "Imw",
+          "Small rectangular dwelling, under 20 feet to ridge, on a 4–5-foot basalt or coral platform; low reed/cane walls tied with coconut fibre, narrow door, palm-leaf thatch with projecting eaves; natural brown and tan.",
+          "B",
+          [42, 41]
+        ],
+        "s": [
+          "Nahs",
+          "A one-storey open-sided feast-house, long U-shaped raised platform, rear wall and pitched palm-thatch roof, timber posts, no shop windows; thatch and wood in natural brown.",
+          "B",
+          [40, 41]
+        ],
+        "l": [
+          "Foot porter",
+          "A person carrying a plaited pandanus or coconut-leaf basket along muddy footpaths.",
+          "B",
+          [45, 46]
+        ],
+        "b": [
+          "",
+          "Small wooden outrigger canoe, crossbeams lashed with coconut fibre, used for travel over water.",
+          "B",
+          [45, 46]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#f6f0e1", "n": "M", "h": "bonnet", "e": "#ccd2b3", "m": 1, "r": "bun", "f": "bare"},
+      "m": {"g": "shirt", "c": "#b0392f", "l": "trouser", "d": "#b0392f", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["ver", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Calico dress",
+          "A long, loose Western-style cotton dress in white, red or blue, with a bonnet outdoors; hair gathered or loose, bare feet and no jewellery.",
+          "B",
+          [50, 51]
+        ],
+        "m": [
+          "Shirt",
+          "Imported cotton shirt and straight trousers, in plain red, blue or dark cloth; short hair, clean-shaven, bare feet and no hat.",
+          "B",
+          [51, 52]
+        ],
+        "h": [
+          "Imw",
+          "A small rectangular dwelling on a raised piled-stone platform, tall timber posts, bamboo floor and reed walls, steep palm-thatch roof, low walls and a narrow door; natural brown materials.",
+          "B",
+          [41, 49]
+        ],
+        "s": [
+          "Nambo shop",
+          "One-storey timber frontage, low sloping roof, broad doorway and large windows beneath a deep verandah; plain brown wood, no awning, on Kolonia’s lit shop street.",
+          "C",
+          [47, 48]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "p": "embr",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "M",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#433f49", "l": "shorts", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "pickup", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Urohs",
+          "Loose calf-length skirt of dark cloth with bright island-flower embroidery; light modest short-sleeved blouse, bare head, dark hair tied back, simple earrings and sohri rubber flip-flops.",
+          "B",
+          [55, 17]
+        ],
+        "m": [
+          "T-shirt",
+          "Lightweight cotton or collared island shirt, long shorts or trousers, bare head, short dark hair, clean-shaven face and sohri rubber flip-flops; plain or printed cloth, no formal uniform.",
+          "B",
+          [56, 57]
+        ],
+        "h": [
+          "Imw",
+          "Separate modest family dwelling, usually cement or concrete-block walls, corrugated sheet-metal roof, aluminum windows and a small veranda; low, multiroom, gray or lightly painted.",
+          "B",
+          [53, 54]
+        ],
+        "l": [
+          "Small pickup",
+          "One-ton, two-wheel-drive truck with four road wheels and an open bed for sacks and produce.",
+          "B",
+          [58, 59]
+        ],
+        "b": ["M/V Caroline Voyager", "Government cargo-and-passenger ship serving the island routes.", "B", [58, 59]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "box", "r": "carrier"}, {"g": "point", "h": "pot", "r": "grower"}, {"g": "point"}],
+      "th": ["packets"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "water", "steps", "leaves"],
+      "at": [6.983, 158.2],
+      "say": {"x": [0, "1886 begins the Spanish period; coffee is dated only to 1886–99.", [27, 28]]}
+    },
+    "1": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "h": "plant", "r": "officer"}, {"g": "serve", "r": "planter"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["surf", "water", "leaves", "birds"],
+      "nm": "Donwenu River Experimental Farm, Kolonia",
+      "at": [6.964, 158.208],
+      "say": {
+        "p": [
+          "Donwenu River Experimental Farm, Kolonia",
+          "Open riverside nursery ground with seedbeds beneath palms and a low, single-storey timber work shed with a corrugated roof; bare soil meets the riverbank, with the garden extending inland.",
+          "B",
+          [27]
+        ],
+        "x": [1, "1901 marks Hahl’s tenure endpoint, not a proven first-arrival day.", [27, 29]]
+      }
+    },
+    "2": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b0493a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "officer"}, {"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "th": ["seedling", "branch", "basket", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["river", "insects", "water", "leaves"],
+      "nm": "Donwenu River experimental farm, Kolonia",
+      "at": [6.964, 158.208],
+      "say": {
+        "p": [
+          "Donwenu River experimental farm, Kolonia",
+          "About 6 m wide, a one-storey timber field shed with an open front and red corrugated-iron roof; coffee rows lie left and right, palms behind, dark stream-side ground underfoot.",
+          "C",
+          [27, 30]
+        ],
+        "t": [
+          "",
+          "Coffee (Coffea spp.; German-era records include Arabica and Liberica): branching evergreen shrub, opposite glossy oval leaves, white flowers and red cherries, waist-high beside a worker; iron-bladed hoe, wooden dibble and small woven basket.",
+          "C",
+          [31]
+        ],
+        "x": [0, "Coffee trials expanded in 1904–05 at Pohnpei.", [27, 31]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "walk", "r": "sailor"}, {"g": "point", "h": "box", "r": "grower"}],
+      "th": ["packets", "seedling"],
+      "sky": "day",
+      "snd": ["machine", "water", "ship", "chairs"],
+      "nm": "Kolonia harbor, Kolonia",
+      "at": [6.964, 158.208],
+      "say": {
+        "p": [
+          "Kolonia harbor, Kolonia",
+          "A roughly 50-m stone landing wall ends at a 6-m pier; a one-storey timber storehouse with corrugated roof stands back from the water, palms frame it, and dark reef-strewn ground meets the shore.",
+          "B",
+          [30, 32]
+        ],
+        "x": [1, "Japanese-era 1920s; Pohnpei (then Ponape), not a proven single 1920 event.", [0, 31]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "rake", "h": "blade", "r": "partner"}, {"g": "plant"}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "birds", "insects"],
+      "nm": "Walter coffee plot, Kolonia",
+      "say": {
+        "p": [
+          "Walter coffee plot, Kolonia",
+          "A roughly 6-metre-wide, one-storey concrete-block farm house, pale walls, corrugated-metal roof, one door, louvered windows; mixed trees flank damp dark ground.",
+          "B",
+          [0, 33]
+        ],
+        "x": [0, "2009 Pohnpei coffee revival; formal name: FSM Coffee Farmers Association.", [0]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "z": "l"
+      },
+      "who": [{"g": "point"}, {"g": "point", "h": "pot"}],
+      "pm": {"g": "shirt", "c": "#ccd2b3", "l": "shorts", "d": "#7c5a44", "s": "s", "f": "sandal"},
+      "th": ["branch", "basket", "seeds"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Walter Coffee Farm, Kolonia",
+      "say": {
+        "p": [
+          "Walter Coffee Farm, Kolonia",
+          "A roughly 6-metre-wide, one-storey concrete-block house, pale walls, corrugated-metal roof, door and louvered windows; breadfruit and coconut shade trees flank coffee on damp dark soil.",
+          "B",
+          [34, 33]
+        ],
+        "w": [
+          "",
+          "Wilbur and Senator Magdalena Walter, the two hosts, inspect fruiting trees and discuss their pilot; first harvest is due next month. He wears a short-sleeved shirt, shorts and flip-flops; she a floral dress and sandals; bareheaded.",
+          "B",
+          [34, 35]
+        ],
+        "x": [0, "2013; Kolonia, Pohnpei; Pohnpei Buzz Coffee Pilot Project.", [34]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": 1,
+        "o": "wide",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "lift", "w": 1, "r": "grower"},
+        {"g": "read", "h": "ledger", "w": 1, "r": "official"},
+        {"g": "walk", "h": "branch", "w": 1}
+      ],
+      "pm": {"g": "tee", "c": "#ece1c8", "l": "shorts", "d": "#433f49", "s": "s", "f": "sandal"},
+      "sex": "w",
+      "th": ["book", "branch"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "rain", "beans", "paper"],
+      "nm": "Pohnpei State Department of Resources and Development, Kolonia",
+      "at": [6.961, 158.211],
+      "say": {
+        "p": [
+          "Pohnpei State Department of Resources and Development, Kolonia",
+          "A broad two-storey, Micronesian-style office, pale concrete walls, steep brown roof, deep eaves and veranda, glazed doors and square windows; palms to the left, parking apron to the right, trimmed grass underfoot.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "A grower raises a coffee sprig; an agriculture official opens the plan. The grower wears a pale cotton T-shirt, dark knee-length shorts, no hat, short dark hair and rubber sandals.",
+          "B",
+          [2, 38]
+        ],
+        "t": [
+          "Pohnpei State Food Security Policy 2025",
+          "A 65-page, letter-size paper booklet, black type on white sheets, a thin hand-held stack; beside it, a hand-held coffee sprig with paired green leaves and red berries, shown under shade.",
+          "B",
+          [2, 39]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1886, 1899, "flag-of-spain-17851873-18751931", "Spanish flag", 0],
+    [1899, 1905, "flag-of-the-german-empire", "German Empire flag", 0],
+    [1914, 1944, "flag-of-japan-1870-1999", "Japanese flag", 0],
+    [2000, 2026, "flag-of-the-federated-states-of-micronesia", "Flag of the Federated States of Micronesia", 0]
+  ]
+}

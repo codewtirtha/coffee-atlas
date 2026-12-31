@@ -1,0 +1,614 @@
+{
+  "iso": "SI",
+  "name": "Slovenia",
+  "region": "Europe",
+  "sub": "Southern Europe",
+  "grows": "no",
+  "culture": "Coffee reached Slovenia via Trieste in the 17th–18th century; Ljubljana's first coffeehouse opened in the 1700s and Viennese-style kavarne became social hubs. At home Slovenians boil unfiltered 'Turkish' coffee in a džezva (Barcaffè dominates the market), while at the bar they drink Italian-style espresso. A third-wave specialty scene has grown since the 2010s, led by local roasters.",
+  "cultureSrc": "https://www.cafeography.com/slovenia",
+  "growing": "Slovenia grows no coffee; FAO lists 'No data' for green bean production. In 2015 it imported 12,648 t of coffee (€45.5m) and exported 2,826 t (€14.4m).",
+  "growingSrc": "https://www.stat.si/StatWeb/en/News/Index/6199",
+  "capital": "Ljubljana",
+  "lang": "sl-SI",
+  "top": 1954,
+  "recipes": [
+    {
+      "id": "recipe:si-de10a5ed",
+      "n": "Bela kava (white coffee)",
+      "ing": "1 espresso shot (medium/dark roast), 3–3.5 parts steamed & foamed milk (250–330 ml total)",
+      "how": "Pull espresso, froth milk to 55–70°C with a smooth glistening foam, pour over the espresso.",
+      "src": "https://specialtykava.si/en/understanding-white-coffee-worldwide/"
+    },
+    {
+      "id": "recipe:si-ac29befd",
+      "n": "Cankarjeva kava",
+      "ing": "15 g finely ground Arabica blend; 150 ml water; džezva.",
+      "how": "Heat water with coffee, stir before boiling, remove as it rises, let it settle, then pour.",
+      "src": "https://escobar.si/cankarjeva-kava.html"
+    },
+    {
+      "id": "recipe:si-1cc8f9cd",
+      "n": "Kava iz kafetjere (moka-pot coffee)",
+      "ing": "Coarsely ground coffee, water (roughly 1 cup water per serving)",
+      "how": "Fill lower chamber with cold water, add coffee to the filter, screw on top, heat on medium until it gurgles up, then remove.",
+      "src": "https://www.student.si/lajf-je/hrana/kako-skuham-kavo-v-kafetjeri-dzezvi-french-press-in-drip-aparatu/"
+    },
+    {
+      "id": "recipe:si-547693fd",
+      "n": "Kava s smetano",
+      "ing": "Espresso; whipped cream.",
+      "how": "Serve espresso with whipped cream added at the table.",
+      "src": "https://sublearn.com/learn/sl/vocabulary/kava"
+    },
+    {
+      "id": "recipe:si-b3a62eca",
+      "n": "Kava z mlekom (coffee with milk)",
+      "ing": "Espresso (or filter) with a small amount of hot or cold milk",
+      "how": "Serve a shot with a splash of steamed milk, less foamy than bela kava.",
+      "src": "https://specialtykava.si/en/understanding-white-coffee-worldwide/"
+    },
+    {
+      "id": "recipe:si-3ed5bbc4",
+      "n": "Kavica z mlekom",
+      "ing": "Espresso; small amount of steamed milk.",
+      "how": "Prepare espresso and top it with a little steamed milk.",
+      "src": "https://www.slovenia-spirit.com/blog/slovenia-coffee-culture/"
+    },
+    {
+      "id": "recipe:si-d9d4ec93",
+      "n": "Ledena kava",
+      "ing": "Espresso or brewed coffee; ice; optionally milk, ice cream or cream.",
+      "how": "Serve coffee over ice, with cream or ice cream according to the café.",
+      "src": "https://thesloveniaguide.com/coffee-and-drinks-ljubljana/"
+    },
+    {
+      "id": "recipe:si-edfeaddd",
+      "n": "Podaljšana kava",
+      "ing": "25–30 ml espresso; 70–120 ml hot water at 90–95°C.",
+      "how": "Brew a standard espresso, then add hot water after extraction to make 100–150 ml.",
+      "src": "https://feelrooty.si/blogs/kava/podaljsana-kava"
+    },
+    {
+      "id": "recipe:si-34cb3c4a",
+      "n": "Turška kava (Slovenian boiled 'Turkish' coffee)",
+      "ing": "1 small cup water, 1 tsp finely ground coffee, 1 tsp sugar",
+      "how": "Boil water in the džezva, remove, add coffee and sugar, mix, return to heat and bring to boil twice, let stand, pour into a small cup.",
+      "src": "https://annainslovenia.wordpress.com/2024/07/01/taste-of-slovenia-turkish-coffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Džezva (cezve)",
+      "use": "Long-handled pot to boil unfiltered Turkish-style coffee",
+      "src": "https://www.student.si/lajf-je/hrana/kako-skuham-kavo-v-kafetjeri-dzezvi-french-press-in-drip-aparatu/",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Kafetjera",
+      "use": "Stovetop moka-style brewer, common in Primorska households",
+      "src": "https://www.student.si/lajf-je/hrana/kako-skuham-kavo-v-kafetjeri-dzezvi-french-press-in-drip-aparatu/",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "Mlinček (coffee grinder)",
+      "use": "Grinds beans to fine/medium for the chosen method",
+      "src": "https://www.student.si/lajf-je/hrana/kako-skuham-kavo-v-kafetjeri-dzezvi-french-press-in-drip-aparatu/",
+      "std": "Hand coffee grinder",
+      "m": "handmill",
+      "l": "boxmill"
+    },
+    {
+      "n": "Skodelica (small cup)",
+      "use": "Small serving cup for boiled coffee",
+      "src": "https://annainslovenia.wordpress.com/2024/07/01/taste-of-slovenia-turkish-coffee/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "demitasse"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:si-caffe_neptun-piran",
+      "n": "Caffe Neptun",
+      "city": "Piran",
+      "kind": "seaside specialty café",
+      "t": "cafe",
+      "why": "Seaside specialty spot with panoramic views of Piran Bay and old town",
+      "order": "Oat-milk flat white, chemex or cold brew",
+      "addr": "Dantejeva ulica 4, 6330 Piran",
+      "x": -4.07,
+      "y": -2.61,
+      "lat": 45.525,
+      "lon": 13.56717,
+      "prec": "venue",
+      "hours": "Mon, Wed–Sun 07:15–20:00; closed Tue",
+      "web": "http://caffeneptun.net/",
+      "reach": "At the seaside entrance to Piran old town, near the bus station",
+      "bus": "Avtobusna postaja Piran (10 m)",
+      "said": "Guests praise the three-grinder setup, chocolatey Brazilian beans and sunset terrace views of the bay.",
+      "saidSrc": "https://wanderlog.com/place/details/2869342/caffe-neptun",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=45.524999%2C13.567173",
+      "src": "https://specialtykava.si/en/caffe-neptun-a-specialty-coffee-place-with-a-nice-view-in-piran/"
+    },
+    {
+      "id": "venue:si-escobar_specialty_coffee_roasters-vrhnika",
+      "n": "Escobar Specialty Coffee Roasters",
+      "city": "Vrhnika",
+      "kind": "roastery café",
+      "t": "roastery",
+      "why": "Slovenia's first specialty micro-roastery, in the Vrhnika cultural centre",
+      "order": "Espresso, filter or Turkish-style coffee",
+      "addr": "Tržaška cesta 32, 1360 Vrhnika",
+      "x": -1.9,
+      "y": -0.795,
+      "lat": 45.95954,
+      "lon": 14.29279,
+      "prec": "venue",
+      "hours": "Mon–Fri 09:00–16:00; Sat 08:00–12:00",
+      "web": "http://www.escobar.si/",
+      "bus": "776021 ~ Vrhnika Voljčeva (360 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=45.959544%2C14.292792",
+      "src": "https://escobar.si/kavarna-escobar"
+    },
+    {
+      "id": "venue:si-kavarna_specialka_goat_story-ljubljana",
+      "n": "Kavarna Specialka (Goat Story)",
+      "city": "Ljubljana",
+      "kind": "specialty café / coworking",
+      "t": "cafe",
+      "why": "Specialty bar and coworking space inside the old Rog bicycle factory",
+      "order": "Espresso, flat white or the rose latte",
+      "addr": "Trubarjeva cesta 72, 1000 Ljubljana",
+      "x": -1.242,
+      "y": -0.409,
+      "lat": 46.05147,
+      "lon": 14.5151,
+      "prec": "venue",
+      "web": "https://www.specialka.coffee/",
+      "rail": "Ljubljana (830 m)",
+      "bus": "Poljanska (130 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.051473%2C14.515096",
+      "src": "https://www.journal.si/lifestyle/gastronomija/speciality-kavarne-v-sloveniji-seznam/"
+    },
+    {
+      "id": "venue:si-kavarna_in_cukrarija-kranj",
+      "n": "Kavarna in cukrarija",
+      "city": "Kranj",
+      "kind": "café & confectionery",
+      "t": "cafe",
+      "why": "Charming café-patisserie in the heart of Kranj's main square",
+      "order": "Coffee with a homemade cake or iced tea",
+      "addr": "Glavni trg 11, Kranj",
+      "x": -1.707,
+      "y": 0.386,
+      "lat": 46.23834,
+      "lon": 14.35526,
+      "prec": "venue",
+      "rail": "Kranj (540 m)",
+      "bus": "Kranj Novi dom (280 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.23834%2C14.355259",
+      "src": "https://www.journal.si/lifestyle/gastronomija/speciality-kavarne-v-sloveniji-seznam/"
+    },
+    {
+      "id": "venue:si-pisarna-maribor",
+      "n": "Pisarna",
+      "city": "Maribor",
+      "kind": "student café / coworking",
+      "t": "cafe",
+      "why": "Café-coworking space created by and for Maribor students",
+      "order": "Espresso, macchiato or latte",
+      "addr": "Vetrinjska ulica 30, Maribor",
+      "x": 2.122,
+      "y": 1.714,
+      "lat": 46.55059,
+      "lon": 15.6647,
+      "prec": "venue",
+      "rail": "Maribor (1360 m)",
+      "bus": "Pokopališče Pobrežje (40 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.550591%2C15.664696",
+      "src": "https://www.journal.si/lifestyle/gastronomija/speciality-kavarne-v-sloveniji-seznam/"
+    },
+    {
+      "id": "venue:si-crno_zrno-ljubljana",
+      "n": "Črno Zrno",
+      "city": "Ljubljana",
+      "kind": "specialty coffee bar",
+      "t": "cafe",
+      "why": "Hole-in-the-wall bar serving only Colombian specialty coffee beneath the castle",
+      "order": "Colombian flat white or filter; ask about panela lemonade",
+      "addr": "Gornji trg 17, 1000 Ljubljana",
+      "x": -1.264,
+      "y": -0.43,
+      "lat": 46.04663,
+      "lon": 14.50776,
+      "prec": "venue",
+      "hours": "Mon–Fri 9:00–17:00; Sat 8:00–16:00; Sun 8:00–17:00",
+      "web": "http://www.crnozrno.com/",
+      "rail": "Ljubljana Tivoli (1130 m)",
+      "bus": "Gornji trg (140 m)",
+      "said": "A tiny, tile-decked bar where the Colombian owner explains each bean; guests call it the best coffee in Ljubljana.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/17170/best-coffee-shops-and-best-cafes-in-ljubljana",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.04663%2C14.507756",
+      "src": "https://specialtykava.si/en/an-ultimate-guide-to-specialty-coffee-shops-in-ljubljana/"
+    },
+    {
+      "id": "venue:si-kavarna_stow_city_museum-ljubljana",
+      "n": "Kavarna STOW (City Museum)",
+      "city": "Ljubljana",
+      "kind": "specialty roaster café",
+      "t": "museum",
+      "why": "Flagship specialty café inside the Ljubljana City Museum, roasting in Kamnik",
+      "order": "Single-origin V60 or chemex brew",
+      "addr": "Gosposka ulica 15, 1000 Ljubljana",
+      "x": -1.275,
+      "y": -0.428,
+      "lat": 46.04697,
+      "lon": 14.50406,
+      "prec": "address",
+      "hours": "Closed Mon; Tue–Wed 10:00–18:00; Thu–Sat 10:00–21:00; Sun 10:00–18:00",
+      "web": "http://stow.si/",
+      "rail": "Ljubljana Tivoli (850 m)",
+      "bus": "Križanke (100 m)",
+      "said": "Visitors praise the glass-walled garden setting and exceptional chemex/V60 brews, worth the higher price.",
+      "saidSrc": "https://wanderlog.com/list/geoCategory/17170/best-coffee-shops-and-best-cafes-in-ljubljana",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.046974%2C14.504062",
+      "src": "https://stow.si/stow-kavarne/"
+    },
+    {
+      "id": "venue:si-rooster_coffee-maribor",
+      "n": "Rooster Coffee",
+      "city": "Maribor",
+      "kind": "roastery café",
+      "t": "roastery",
+      "why": "Central Maribor café of the local Tovarna kave roastery, beans roasted weekly",
+      "order": "Filter coffee, cappuccino or a smoothie bowl",
+      "addr": "Ulica 10. oktobra 1, 2000 Maribor",
+      "x": 2.068,
+      "y": 1.751,
+      "lat": 46.55942,
+      "lon": 15.64654,
+      "prec": "address",
+      "hours": "Mon–Fri 08:00–19:00; Sat–Sun 09:00–18:00",
+      "web": "http://tovarnakave.si/",
+      "rail": "Maribor Tabor (870 m)",
+      "bus": "Glavni trg - Elektro (220 m)",
+      "said": "Reviewers call it Maribor's go-to for fresh specialty coffee, friendly staff and affordable prices.",
+      "saidSrc": "https://wanderlog.com/place/details/2856961/rooster-coffee",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=46.559416%2C15.64654",
+      "src": "https://specialtykava.si/en/rooster-coffee-in-maribor-always-fresh-and-tasty/"
+    },
+    {
+      "id": "venue:si-iconic_coffee-trbovlje",
+      "n": "Iconic Coffee",
+      "city": "Trbovlje",
+      "kind": "roastery / coffee experience",
+      "t": "roastery",
+      "why": "Small Trbovlje roastery offering a bookable 'Črno zlato' coffee experience",
+      "order": "Freshly roasted single-origin beans; guided tasting",
+      "addr": "Novi dom 6a, 1420 Trbovlje",
+      "x": 0.327,
+      "y": 0.004,
+      "lat": 46.14965,
+      "lon": 15.0487,
+      "prec": "street",
+      "web": "https://www.coffeeiconic.com/",
+      "bus": "Tržnica (260 m)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Iconic%20Coffee%2C%20Novi%20dom%206a%2C%201420%20Trbovlje%2C%20Slovenia",
+      "src": "https://www.visittrbovlje.si/dozivetja/kavno-dozivetje-crno-zlato-kulinaricno-dozivetje/"
+    },
+    {
+      "id": "venue:si-kolektiv_22-zirovnica_near_bled",
+      "n": "Kolektiv 22",
+      "city": "Žirovnica (near Bled)",
+      "kind": "family roastery",
+      "t": "roastery",
+      "why": "Family roastery in an Alpine village below the Julians, near Lake Bled",
+      "order": "Single-origin coffee (online or at partner restaurants)",
+      "addr": "Smokuč 108, 4274 Žirovnica",
+      "x": -2.345,
+      "y": 1.097,
+      "lat": 46.40461,
+      "lon": 14.13532,
+      "prec": "city",
+      "web": "https://www.kolektiv22.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kolektiv%2022%2C%20Smoku%C4%8D%20108%2C%204274%20%C5%BDirovnica%2C%20Slovenia",
+      "src": "https://specialtykava.si/en/kolektiv-22-a-specialty-roastery-under-the-mountains/"
+    }
+  ],
+  "towns": [
+    ["Ljubljana", -1.272, -0.411, 272220],
+    ["Maribor", 2.067, 1.736, 96209],
+    ["Kranj", -1.706, 0.388, 37966],
+    ["Trbovlje", 0.337, 0.023, 15163],
+    ["Kamnik", -0.954, 0.329, 13644],
+    ["Domžale", -1.009, -0.045, 13204],
+    ["Vrhnika", -1.894, -0.778, 8413],
+    ["Piran", -4.06, -2.599, 4192],
+    ["Trebnje", 0.251, -1.037, 3477],
+    ["Žirovnica", -2.331, 1.097, 601],
+    ["Podpeč", -1.532, -0.754, 529]
+  ],
+  "num": {"imports_from_india": [["2023-24", 3153.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Bar versus home",
+      "d": "Espresso is the usual bar style, while home breakfast often uses a small pot for boiled coffee.",
+      "src": "https://www.cafeography.com/slovenia"
+    },
+    {
+      "n": "Coffee as gift",
+      "d": "A bag of classic ground coffee is a conventional host gift when visiting friends.",
+      "src": "https://www.cafeography.com/slovenia"
+    },
+    {
+      "n": "Kofetkanje",
+      "d": "Ljubljana tables favour slow Viennese-style sitting; one coffee and free tap water can last about 90 minutes.",
+      "src": "https://www.slovenia-spirit.com/blog/slovenia-coffee-culture/"
+    },
+    {
+      "n": "Mountain-hut coffee",
+      "d": "In the Julian Alps, mountain-hut visitors may be served strong unfiltered coffee boiled in a džezva.",
+      "src": "https://www.slovenia-spirit.com/blog/slovenia-coffee-culture/"
+    },
+    {
+      "n": "Na kavo",
+      "d": "Coffee is a social invitation for conversation, work or a date, not merely a drink.",
+      "src": "https://www.cafeography.com/slovenia"
+    },
+    {
+      "n": "Regional order split",
+      "d": "Coastal Primorska is more espresso-centric, while much of Slovenia orders milk coffee, cappuccino or white coffee.",
+      "src": "https://www.metropolitan.si/novice/mednarodni-dan-kava-intervju-tomaz-milic/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Dvojna kava",
+      "d": "Double espresso.",
+      "use": "Ask for a stronger working coffee.",
+      "src": "https://www.slovenia-spirit.com/blog/slovenia-coffee-culture/"
+    },
+    {
+      "n": "Eno kavo, prosim",
+      "d": "Coffee, please; the default order is usually a small espresso.",
+      "use": "Say it at a bar or café for the standard drink.",
+      "src": "https://thesloveniaguide.com/coffee-and-drinks-ljubljana/"
+    },
+    {
+      "n": "Greva na kavo?",
+      "d": "Shall we go for coffee? It means an invitation to talk.",
+      "use": "Use socially rather than as a literal drink request.",
+      "src": "https://sublearn.com/learn/sl/vocabulary/kava"
+    },
+    {
+      "n": "Kapučino",
+      "d": "Cappuccino.",
+      "use": "Order espresso with steamed and foamed milk.",
+      "src": "https://thesloveniaguide.com/coffee-and-drinks-ljubljana/"
+    },
+    {
+      "n": "Kava",
+      "d": "Coffee in general.",
+      "use": "Use as the base word when asking for a specific coffee.",
+      "src": "https://thesloveniaguide.com/coffee-and-drinks-ljubljana/"
+    },
+    {
+      "n": "Kava s smetano",
+      "d": "Coffee with whipped cream.",
+      "use": "Add cream instead of milk to a small coffee.",
+      "src": "https://sublearn.com/learn/sl/vocabulary/kava"
+    },
+    {
+      "n": "Kavica",
+      "d": "Little coffee; a standard single espresso.",
+      "use": "Order a small, traditional espresso.",
+      "src": "https://www.slovenia-spirit.com/blog/slovenia-coffee-culture/"
+    },
+    {
+      "n": "Ledena kava",
+      "d": "Iced coffee, often with ice, ice cream or cream.",
+      "use": "Order a cold coffee in warmer months.",
+      "src": "https://thesloveniaguide.com/coffee-and-drinks-ljubljana/"
+    },
+    {
+      "n": "Podaljšana kava",
+      "d": "Espresso diluted with hot water after extraction, similar to a small Americano.",
+      "use": "Order a milder, longer coffee, especially in eastern Slovenia.",
+      "src": "https://sublearn.com/learn/sl/vocabulary/kava"
+    },
+    {
+      "n": "Račun, prosim",
+      "d": "The bill, please.",
+      "use": "Ask for payment when leaving.",
+      "src": "https://thesloveniaguide.com/coffee-and-drinks-ljubljana/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Festival kave ob jezeru",
+      "d": "Lake-side coffee festival with boutique roasters, equipment, desserts and evening music.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Podpeč",
+      "x": -1.532,
+      "y": -0.754,
+      "src": "https://www.zsks.si/en/festivals"
+    },
+    {
+      "n": "Ljubljana Coffee Festival",
+      "d": "Slovenia's flagship specialty-coffee event with competitions, cuppings, talks and exhibitors.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Ljubljana",
+      "x": -1.272,
+      "y": -0.411,
+      "src": "https://www.zsks.si/en/festivals"
+    },
+    {
+      "n": "Vrhnika Coffee Festival",
+      "d": "Culinary-market festival featuring boutique roasters, sensory championship, workshops and live music.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Vrhnika",
+      "x": -1.894,
+      "y": -0.778,
+      "src": "https://www.zsks.si/en/festivals"
+    },
+    {
+      "n": "ZSKS National Coffee Championships",
+      "d": "National barista, latte-art, sensory and brewers-cup championships.",
+      "when": "November",
+      "m": 11,
+      "city": "Ljubljana",
+      "x": -1.272,
+      "y": -0.411,
+      "src": "https://zsks.si/en/championships"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Average podaljšana kava",
+      "p": "about €1.60",
+      "y": 2025,
+      "city": "Maribor",
+      "src": "https://vecer.com/slovenija/pregled-na-kavi-v-petih-mestih-od-italijanske-mojstrovine-do-mariborske-podaljsane-10380410"
+    },
+    {
+      "n": "Espresso at Kavarna KULT316",
+      "p": "€1.50",
+      "y": 2024,
+      "city": "Ljubljana",
+      "src": "https://www.kult316.si/wp-content/uploads/2024/10/KULT316_cenik_kavarna_2024_07_v2_WEB-2-1.pdf"
+    },
+    {
+      "n": "Espresso at Slovenska hiša",
+      "p": "€2.20",
+      "y": 2026,
+      "city": "Ljubljana",
+      "src": "https://slovenskahisa.si/en/"
+    },
+    {
+      "n": "Extended coffee at Slovenska hiša",
+      "p": "€2.20",
+      "y": 2026,
+      "city": "Ljubljana",
+      "src": "https://slovenskahisa.si/en/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Barcaffè",
+      "city": "Ljubljana",
+      "d": "Buy the heritage brand's classic ground Turkish coffee, espresso blends, capsules or special editions.",
+      "web": "https://www.barcaffe.si/",
+      "src": "https://www.barcaffe.si/"
+    },
+    {
+      "n": "Escobar",
+      "city": "Vrhnika",
+      "d": "Buy Cankarjeva kava, an Arabica house blend for Turkish-style brewing, or fresh single-origin coffees.",
+      "web": "https://escobar.si/en/",
+      "src": "https://escobar.si/en/"
+    },
+    {
+      "n": "Iconic Coffee",
+      "city": "Trbovlje",
+      "d": "Buy freshly roasted specialty coffees selected for aromatic, high-quality cups.",
+      "web": "https://www.coffeeiconic.com",
+      "src": "https://www.journal.si/lifestyle/gastronomija/prazarne-v-sloveniji-kava/"
+    },
+    {
+      "n": "Kolektiv 22",
+      "city": "Slovenske Alpe",
+      "d": "Buy seasonal family-roasted coffee connected to local Alpine and Trieste-side traditions.",
+      "web": "https://www.kolektiv22.com",
+      "src": "https://www.journal.si/lifestyle/gastronomija/prazarne-v-sloveniji-kava/"
+    },
+    {
+      "n": "Mariposa Coffee Roasters",
+      "city": "Domžale",
+      "d": "Buy freshly roasted specialty coffees and grind options suited to Turkish, espresso or filter methods.",
+      "web": "https://mariposacoffee.si",
+      "src": "https://www.journal.si/lifestyle/gastronomija/prazarne-v-sloveniji-kava/"
+    },
+    {
+      "n": "Nanni",
+      "city": "Trebnje",
+      "d": "Buy long-established espresso blends and single-origin specialities from a fully automated roastery.",
+      "web": "https://nanni.si",
+      "src": "https://www.journal.si/lifestyle/gastronomija/prazarne-v-sloveniji-kava/"
+    },
+    {
+      "n": "STOW Coffee",
+      "city": "Kamnik",
+      "d": "Buy award-winning specialty single origins, including Colombia and Ethiopia blends, from its Kamnik roastery.",
+      "web": "https://stow.si/en/",
+      "src": "https://stow.si/en/"
+    },
+    {
+      "n": "Tovarna kave",
+      "city": "Maribor",
+      "d": "Buy fresh specialty beans and try them at Rooster Coffee on Gosposka ulica.",
+      "web": "https://www.tovarnakave.si",
+      "src": "https://www.journal.si/lifestyle/gastronomija/prazarne-v-sloveniji-kava/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Ljubljana kavarna",
+      "y": "1713",
+      "s": 1713,
+      "d": "Ljubljana received its first coffeehouse, in the Kazina.",
+      "src": "https://www.muzej-nz.si/ljubljanske-kavarne-center-mescanskega-druzabnega-druzabnega-zivljenja/"
+    },
+    {
+      "n": "Kavarna Union opens",
+      "y": "1905",
+      "s": 1905,
+      "d": "Kavarna Union opened with Grand Hotel Union and became a meeting place for artists and writers.",
+      "src": "https://www.cafeography.com/slovenia"
+    },
+    {
+      "n": "Barcaffè founded",
+      "y": "1970",
+      "s": 1970,
+      "d": "Barcaffè production began, first in Yugoslavia and later in Slovenia, in 100-gram bags.",
+      "src": "https://www.cafeography.com/slovenia"
+    },
+    {
+      "n": "STOW founded",
+      "y": "2015",
+      "s": 2015,
+      "d": "STOW founded its specialty roastery at the foot of the Kamnik Alps.",
+      "src": "https://stow.si/en/"
+    },
+    {
+      "n": "Ljubljana Coffee Festival launched",
+      "y": "2016",
+      "s": 2016,
+      "d": "Ljubljana Coffee Festival launched as Slovenia's largest specialty-coffee event.",
+      "src": "https://ljubljanacoffeefestival.si/en/"
+    },
+    {
+      "n": "Kolektiv 22 founded",
+      "y": "2017",
+      "s": 2017,
+      "d": "Kolektiv 22 began roasting seasonal coffee in a family micro-roastery.",
+      "src": "https://www.journal.si/lifestyle/gastronomija/prazarne-v-sloveniji-kava/"
+    }
+  ],
+  "ritual": {"k": "moka", "recipe": "recipe:si-1cc8f9cd"}
+}

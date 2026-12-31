@@ -1,0 +1,699 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "dress", "c": "#f6f0e1", "n": "L", "h": "straw", "e": "#dcbd7c", "x": [["jacket", "#8a6a4a"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "h": "cap",
+        "e": "#4a3b2f",
+        "m": 1,
+        "b": 2,
+        "f": "boot",
+        "x": [["frock", "#8a6a4a"], ["vest", "#6f6558"], ["braces", "#50719a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["sign", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Working-day dress",
+          "A white cotton shirtwaist, high-necked with long sleeves, tucked into a plain long brown or gray wool or linen skirt, with petticoats and a practical fitted jacket; a wide-brimmed straw hat.",
+          "B",
+          [87, 88]
+        ],
+        "m": [
+          "",
+          "Working man: a durable cotton or flannel shirt, wool or denim trousers held by suspenders, and a simple vest, with a short sack coat if needed; peaked cloth cap, short side-parted hair, moustache or beard, and dark leather ankle boots.",
+          "B",
+          [89, 90]
+        ],
+        "h": [
+          "Worker's cottage",
+          "A small, one- or two-story wood-frame home, clapboard or shingle siding, shingle roof, porch and stair, simple rectangular body, sash windows and street-facing door; modest compared with the city's larger houses.",
+          "B",
+          [85, 86]
+        ],
+        "s": [
+          "Café Zinkand",
+          "A ground-floor café in the Spreckels building, separate street entrances, polished white California-marble vestibules, heavy beveled plate-glass doors with sign lettering, and massive hammered wrought-iron electric lanterns on Market Street.",
+          "A",
+          [84]
+        ],
+        "l": [
+          "Horse-drawn freight wagon",
+          "A sturdy harness horse pulling a four-wheeled wooden wagon with iron-rimmed wheels and sacks or crates.",
+          "B",
+          [91, 92]
+        ],
+        "b": ["Steamship", "A coastal vessel carrying freight through San Francisco Bay.", "B", [91, 92]]
+      }
+    },
+    "1920": {
+      "w": {"g": "hubbard", "c": "#ebe0c5", "n": "L", "r": "bun", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#50719a",
+        "p": "check",
+        "l": "trouser",
+        "d": "#50719a",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop"
+      },
+      "h": {"n": 1, "p": "rect", "w": "plank", "c": "#7d5736", "r": "hip", "m": "tin", "t": "#b3b2a8", "o": "sash", "z": "m"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Muʻumuʻu",
+          "Loose, lightweight cotton or linen day dress, often a printed house dress; bare head, hair simply gathered, low rubber slippers, little jewellery.",
+          "B",
+          [95, 96]
+        ],
+        "m": [
+          "Palaka",
+          "Blue checked light-denim work shirt with long sleeves and denim trousers; woven lauhala work hat, short hair, clean-shaven face, sturdy work shoes.",
+          "B",
+          [97, 98]
+        ],
+        "h": [
+          "Uchida farmhouse",
+          "Modest one-storey, single-wall board-and-batten wood dwelling, corrugated-metal hipped roof, side entrance, dark weathered timber, simple doors and windows.",
+          "B",
+          [94]
+        ],
+        "s": [
+          "Keauhou Store",
+          "Timber shop, upper mezzanine, 1947 Art Deco façade, two original porch columns, hand-built doors and windows, broad front lānai for gathering.",
+          "B",
+          [93]
+        ],
+        "l": [
+          "Toyota Land Cruiser",
+          "Compact Japanese four-wheel-drive farm jeep on four rubber tires, carrying coffee sacks.",
+          "A",
+          [99, 100]
+        ],
+        "b": ["", "Inter-island freight boat.", "A", [99, 100]]
+      }
+    },
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "court",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "a": "#b0493a",
+        "x": ["awn", "sign", "yard"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "h": ["", "Ranch house.", "B", [102, 103]],
+        "s": [
+          "Caffé Espresso",
+          "Brick-walled, two-storey café with Spanish-tile roof trim; recessed floor-to-ceiling glass entrance, purple-and-red striped awning, gold circular saw-toothed hanging sign.",
+          "A",
+          [101]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "i": -1, "o": "wide", "z": "l"},
+      "s": {
+        "n": 4,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "flat",
+        "o": "wide",
+        "a": "#7d9b72",
+        "x": ["sign"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "",
+          "Bareheaded, dark hair tied back; cotton T-shirt or relaxed button shirt, light plain jacket, straight blue jeans, low white sneakers, small stud earrings.",
+          "B",
+          [108, 109]
+        ],
+        "m": [
+          "",
+          "Bareheaded, short hair, clean-shaven; plain cotton T-shirt under a dark jacket, straight dark-blue jeans, white leather sneakers.",
+          "B",
+          [110, 111]
+        ],
+        "h": [
+          "Apartment building",
+          "The common city home is in a multi-unit block, often six or more households; brick or masonry walls in red, tan, or brown, repeated rectangular windows, and a flat or low-slope roof.",
+          "B",
+          [106, 107]
+        ],
+        "s": [
+          "Coffee shop",
+          "One ground-floor storefront bay in a multi-storey street block, broad glass windows and glazed door, simple sign, black or dark-green canvas awning, warm window light; often red or brown brick surrounds.",
+          "B",
+          [104, 105]
+        ],
+        "l": ["Medium delivery truck", "White cab, enclosed rectangular box body, black rubber tires.", "B", [112, 113]],
+        "b": ["Container ship", "Large steel vessel with stacked rectangular freight containers.", "B", [112, 113]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "laborer"}, {"g": "point"}, {"g": "walk"}],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["sack", "leaves", "birds", "river"],
+      "nm": "Ka‘aipū coffee nursery, Mānoa, Honolulu",
+      "at": [21.298, -157.824],
+      "say": {
+        "p": [
+          "Ka‘aipū coffee nursery, Mānoa, Honolulu",
+          "Above the foothills, a small coffee patch sits beside cane on watered valley ground.",
+          "C",
+          [35, 36]
+        ],
+        "x": [1, "1825 successful planting, not Marin’s unsuccessful 1813 attempt.", [37, 38]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "hoe", "h": "hoe", "r": "worker"}],
+      "no": ["rows"],
+      "th": ["seedling", "hoe"],
+      "l_l": {"k": "ox", "c": "#b98f66", "l": "basket"},
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["hoe", "river", "water", "leaves"],
+      "nm": "Peck and Titcomb’s coffee plots, Kōloa, Kauaʻi",
+      "at": [21.908, -159.469],
+      "say": {
+        "p": [
+          "Peck and Titcomb’s coffee plots, Kōloa, Kauaʻi",
+          "Coffee, cotton and mulberry occupied fertile ground, with cane nearby. A small hale pili stands at the edge: one low room, 6–8 feet wide, lashed wood frame, brown pili-thatch walls and steep roof, one small doorway, no windows.",
+          "C",
+          [39, 40]
+        ],
+        "t": [
+          "Coffee plants",
+          "Young Arabica shrubs in loose trial rows beside cotton and mulberry; wooden ʻō‘ō sticks and iron hoes turn the soil. Oxen worked the plantation.",
+          "C",
+          [39, 41]
+        ],
+        "x": [0, "Kōloa, Kauaʻi, 1836; Kona District plantations, 1841.", [38, 39]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "crank"}, {"g": "lift", "h": "box", "w": 0}, {"g": "pour", "h": "scoop"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "f": "boot",
+        "x": [["apron", "#cbbfd0"], ["braces", "#ccd2b3"]]
+      },
+      "th": ["pan", "tins", "bottle", "chairs", "crate", "letter"],
+      "sky": "grey",
+      "wx": ["mist"],
+      "snd": ["beans", "gulls", "voices", "steps"],
+      "nm": "Pioneer Steam Coffee and Spice Mills, San Francisco",
+      "sg": "Folgers",
+      "at": [37.775, -122.419],
+      "say": {
+        "p": [
+          "Pioneer Steam Coffee and Spice Mills, San Francisco",
+          "On Powell between Broadway and Pacific; a narrow, one-storey timber mill, plank walls, low shingle roof, plain brown boards, a broad door and small sash windows.",
+          "B",
+          [42, 43]
+        ],
+        "w": [
+          "Worker",
+          "Fourteen-year-old James A. Folger, a carpenter helping build the mill, turning the roaster by hand; coarse off-white linen shirt, dark wool trousers, leather apron, suspenders, broad-brimmed felt hat, short hair, square-toed leather boots; both hands on the crank.",
+          "C",
+          [44, 45]
+        ],
+        "t": [
+          "Hand-operated Carter-type pull-out roaster and tin",
+          "A large iron cylindrical drum on a shaft, sliding into a brick furnace and turned by hand; a sliding door empties it. Beside it, a one-pound, hand-high, lidded sheet-metal tin, cylindrical, plain silver-gray.",
+          "B",
+          [46, 45]
+        ],
+        "x": [
+          1,
+          "1850: William H. Bovee owned Pioneer Mills; James A. Folger, 14, was a hired carpenter, not the founder. The mill's name did not prove it used steam.",
+          [47, 45]
+        ]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "pick", "h": "branch", "w": 1}, {"g": "plant", "w": 1}],
+      "pw": {"g": "dress", "c": "#4b6fa0", "n": "L", "h": "bonnet", "e": "#e3cf9f", "f": "boot", "x": [["apron", "#ebe0c5"]]},
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "sarong", "d": "#ebe0c5", "n": "L", "f": "boot"},
+      "sex": "w",
+      "no": ["rows"],
+      "th": ["branch", "basket", "drying"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["leaves", "birds", "voices", "water"],
+      "nm": "Atzeroth House and coffee garden, Fogartyville (now West Bradenton)",
+      "at": [27.5, -82.587],
+      "say": {
+        "p": [
+          "Atzeroth House and coffee garden, Fogartyville (now West Bradenton)",
+          "A narrow, one-storey raised frame cottage, pale clapboards, steep shingle roof, front porch, one door and sash windows; mixed flower, herb and vegetable beds flank coffee trees, with a sunny drying board on level sandy ground.",
+          "C",
+          [48, 49]
+        ],
+        "w": [
+          "Grower",
+          "Julia Atzeroth herself, tending and hand-picking coffee; blue cotton work dress, linen apron, cotton sunbonnet, hair tucked beneath it, leather ankle boots, small woven basket. She cultivated the crop with her own hands.",
+          "C",
+          [50, 51]
+        ],
+        "t": [
+          "Mexican coffee, likely Coffea arabica",
+          "Eight irregularly spaced shrubs in her four-acre mixed garden; one tree six feet tall, 80 branches, lower tips 16 feet around, glossy green leaves, clusters of five or six berries, 1½–2 inches.",
+          "B",
+          [48, 52]
+        ],
+        "x": [
+          1,
+          "1880: Julia Atzeroth's garden was in Fogartyville, not her earlier Terra Ceia homestead; one pound sent February 20.",
+          [53, 54]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "flat",
+        "i": -1,
+        "o": "wide",
+        "x": ["col", "tab"],
+        "z": "l",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "sack", "w": 0}, {"g": "drink", "h": "cup", "w": 0, "r": "buyer"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "bowler",
+        "e": "#4a3b2f",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["sack", "cups"],
+      "sky": "grey",
+      "snd": ["cups", "voices", "steps", "wheels"],
+      "nm": "Maxwell House Hotel, Nashville",
+      "sg": "Maxwell House Hotel",
+      "at": [36.164, -86.779],
+      "say": {
+        "p": [
+          "Maxwell House Hotel, Nashville",
+          "Broad five-story red-brown brick front; eight Corinthian columns flank the Fourth Avenue doors, with regular tall windows beneath a low roofline; the women’s entrance faces Church Street, commercial buildings stand close on both sides, and a paved street and sidewalks lie before it.",
+          "B",
+          [55]
+        ],
+        "w": [
+          "",
+          "Two men: Cheek hands a twenty-pound coffee sample to the hotel food buyer, who arranges its trial and service. Both wear dark wool sack suits, waistcoats, white stiff-collar shirts, narrow ties, straight trousers, leather shoes.",
+          "B",
+          [56, 57]
+        ],
+        "x": [0, "1892: Cheek’s blend served at Maxwell House Hotel, Nashville; plant production began in 1901.", [58, 59]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {
+        "n": 8,
+        "p": "block",
+        "b": 1,
+        "w": "plaster",
+        "c": "#eddfc0",
+        "u": "stone",
+        "r": "flat",
+        "o": "arch",
+        "x": ["ver", "bal", "arc", "orn"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "point", "w": 0, "r": "chairman"},
+        {"g": "write", "h": "pen", "w": 0, "r": "secretary"},
+        {"g": "point", "h": "pot", "w": 0, "r": "delegate"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "th": ["ink", "letter"],
+      "sky": "day",
+      "snd": ["chairs", "paper", "voices"],
+      "nm": "Planters House Hotel, St. Louis",
+      "sg": "Planters House Hotel",
+      "at": [38.626, -90.189],
+      "say": {
+        "p": [
+          "",
+          "Planters House Hotel, St. Louis: long ten-story E-shaped block; pale-stone lower two floors, square piers, shop windows and arched fanlights; seven brown-brick floors with paired windows, rounded bays and balconies.",
+          "B",
+          [60, 61]
+        ],
+        "w": [
+          "",
+          "Twenty-eight men: coffee-roaster delegates deliberate over the constitution; one chairs, another reads, the others discuss and take notes.",
+          "B",
+          [61, 62]
+        ],
+        "t": [
+          "Association constitution",
+          "A hand-sized cream paper document, dark-ink title and three clauses, opened on a hotel table beside a pen; it states fellowship, fair business conduct, and uniform pure-food laws.",
+          "B",
+          [61]
+        ],
+        "x": [
+          0,
+          "Organized at Planters Hotel, St. Louis, May 26–27, 1911; later called National Coffee Roasters Association.",
+          [61, 63]
+        ]
+      }
+    },
+    "7": {
+      "who": [{"g": "pour", "h": "scoop", "w": 0}, {"g": "point", "h": "pot", "w": 0, "r": "roaster"}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#7d5636"]]},
+      "sex": "m",
+      "th": ["roaster", "bottle", "sack", "grinder2", "packets"],
+      "sky": "grey",
+      "snd": ["machine", "wheels", "beans", "grinder"],
+      "sg": "Peet's Coffee",
+      "wd": "Peet’s Coffee, Tea & Spices",
+      "at": [37.88, -122.268],
+      "say": {
+        "w": [
+          "",
+          "One man, Alfred Peet, tends the roaster, weighs and grinds beans, and serves coffee. Pale cotton work shirt, dark trousers, brown leather apron, short hair, bareheaded, dark leather shoes; he holds a scoop.",
+          "B",
+          [64, 65]
+        ],
+        "t": [
+          "",
+          "Royal No. 5: A.J. Deer 25-pound batch drum roaster, boxy metal body, horizontal drum turning over a burner, with hopper, cooling tray and side door; about waist-high. Ground-to-order coffee goes into folded brown kraft-paper bags.",
+          "B",
+          [66, 64]
+        ],
+        "x": [1, "April 1, 1966; Berkeley, California. Major Dickason’s Blend and Starbucks came later.", [67, 66]]
+      }
+    },
+    "8": {
+      "who": [{"g": "walk"}, {"g": "drink", "h": "cup"}, {"g": "pour", "h": "pot", "r": "server"}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop"},
+      "th": ["microphone", "samovar", "cups"],
+      "sky": "late",
+      "wx": ["wind"],
+      "snd": ["voices", "cups", "water"],
+      "wd": "Kona Coffee Festival",
+      "at": [19.65, -155.994],
+      "say": {
+        "w": [
+          "",
+          "One woman contestant poses for Miss Kona Coffee; one male emcee presents her, visitors watch. She wears a floor-length pale floral polyester gown, curled shoulder-length hair and low heels.",
+          "C",
+          [68, 69]
+        ],
+        "x": [
+          1,
+          "1970; planning met in Hilo for a Kona-coast festival. “Cultural,” ten-day format and cupping contest came later.",
+          [68, 70]
+        ]
+      }
+    },
+    "9": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "flat",
+        "o": "sash",
+        "d": "#e3bd62",
+        "x": ["awn", "sign", "tab"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "point", "h": "scoop"}, {"g": "walk", "h": "scoop"}, {"g": "point"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "x": [["jacket", "#7d5636"]]},
+      "no": ["espresso"],
+      "th": ["scale", "sack", "packets", "kettle", "tins", "cups"],
+      "sky": "grey",
+      "wx": ["rain"],
+      "snd": ["water", "beans", "paper", "fire"],
+      "nm": "Harbor Heights Hotel, Seattle",
+      "sg": "Harbor Heights Hotel",
+      "wd": "Starbucks Coffee Tea Spices",
+      "say": {
+        "p": [
+          "Harbor Heights Hotel, Seattle",
+          "Small lower-level corner shop, yellow with tan trim, beneath upper hotel floors and a flat roofline; broad display windows, door, awning, brown hanging sign, sidewalk board; paved curb and neighboring shopfronts.",
+          "B",
+          [71]
+        ],
+        "w": [
+          "Six",
+          "Three founders, first customer Dan Chasan, his two-year-old daughter Sarah, and a wine-bearing friend; Siegl serves a sample, partners scoop and describe beans, Dan smells them, Sarah circles.",
+          "B",
+          [71, 72]
+        ],
+        "t": [
+          "Glass-fronted coffee bins",
+          "Rectangular display cases built into a wooden counter, sorted beans visible; a scale weighs them into one-pound brown paper bags.",
+          "B",
+          [71, 73]
+        ],
+        "x": [0, "1971: first shop at 2000 Western Avenue.", [74, 71]]
+      }
+    },
+    "10": {
+      "in": "office",
+      "fr": 1,
+      "who": [{"g": "serve", "r": "member"}, {"g": "point", "h": "pen"}, {"g": "lift", "h": "cup"}],
+      "pw": {"g": "blouse", "c": "#b7c6b0", "l": "skirt", "d": "#6f6558", "n": "M", "x": [["jacket", "#8a6a4a"]]},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44"},
+      "th": ["bottle", "cups"],
+      "sky": "dusk",
+      "wx": ["mist"],
+      "snd": ["paper", "steps", "chairs", "cups"],
+      "wd": "Specialty Coffee Association of America",
+      "at": [37.793, -122.414],
+      "say": {
+        "w": [
+          "",
+          "About 42 coffee professionals—roasters, importers and traders, women and men—discuss draft rules. Women wear tailored wool skirt suits, blouses, low heels, styled hair.",
+          "B",
+          [75, 76]
+        ],
+        "x": [1, "1982 formation; about 30 companies signed in 1983. Signed charter belongs to 1983, not 1982.", [77, 78]]
+      }
+    },
+    "11": {
+      "out": "nursery",
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "farmer"}, {"g": "hoe", "h": "hoe", "w": 0, "r": "farmer"}],
+      "pm": {"g": "polo", "c": "#2f4568", "l": "trouser", "d": "#50719a", "s": "s", "h": "felt", "e": "#3b3a40", "f": "boot"},
+      "sex": "m",
+      "no": ["drying"],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["hoe", "water", "river", "birds"],
+      "nm": "Condor Ridge Ranch, Goleta",
+      "at": [34.468, -119.921],
+      "say": {
+        "p": [
+          "Condor Ridge Ranch, Goleta",
+          "A south-facing foothill slope about 650 feet up; coffee seedlings interspersed among mature avocado trees, their shade above mulched soil, with the Pacific and Channel Islands beyond.",
+          "B",
+          [79, 80]
+        ],
+        "w": [
+          "",
+          "One unforced male farmer planting seedlings. He wears a dark-blue polo, denim jeans, floppy sun hat, sunglasses, hair beneath it, and sturdy work boots; a hand shovel in his grip.",
+          "B",
+          [81, 82]
+        ],
+        "x": [0, "2002; Jay Ruskey; Condor Ridge Ranch, Goleta.", [79, 81]]
+      }
+    }
+  },
+  "f": [
+    [1825, 1836, "flag-of-the-united-states-1822-1836", "24-star flag of the United States", 0],
+    [1836, 1836, "flag-of-the-united-states-1836-1837", "25-star flag of the United States", 0],
+    [1850, 1851, "flag-of-the-united-states-18481851", "30-star United States flag", 0],
+    [1851, 1858, "flag-of-the-united-states-18511858", "31-star United States flag", 0],
+    [1858, 1859, "flag-of-the-united-states-18581859", "32-star United States flag", 0],
+    [1859, 1861, "flag-of-the-united-states-18591861", "33-star United States flag", 0],
+    [1861, 1863, "flag-of-the-united-states-18611863", "34-star United States flag", 0],
+    [1863, 1865, "flag-of-the-united-states-18631865", "35-star United States flag", 0],
+    [1865, 1867, "flag-of-the-united-states-18651867", "36-star United States flag", 0],
+    [1867, 1877, "flag-of-the-united-states-18671877", "37-star United States flag", 0],
+    [1877, 1890, "flag-of-the-united-states-18771890", "38-star United States flag", 0],
+    [1890, 1891, "flag-of-the-united-states-18901891", "43-star United States flag", 0],
+    [1891, 1896, "flag-of-the-united-states-18911896", "44-star United States flag", 0],
+    [1896, 1908, "flag-of-the-united-states-18961908", "45-star United States flag", 0],
+    [1898, 1959, "flag-of-hawaii", "Hawaiian territorial flag", 0],
+    [1908, 1911, "flag-of-the-united-states-19081912", "46-star United States flag", 0],
+    [1912, 1959, "flag-of-the-united-states-1912-1959", "United States 48-star flag", 0],
+    [1960, 9999, "flag-of-the-united-states-ddd-f-416e-specifications", "50-star United States flag", 0],
+    [2000, 2026, "flag-of-the-united-states", "Flag of the United States", 0]
+  ]
+}

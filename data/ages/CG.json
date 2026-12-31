@@ -1,0 +1,625 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "palm",
+        "c": "#b08a55",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["ver", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Case",
+          "A narrow, low family dwelling about 8 by 2.5 metres, with palm-leaf walls and a steep two-slope palm roof, one narrow doorway, no windows, and a smoke-darkened interior.",
+          "B",
+          [43]
+        ],
+        "s": [
+          "Factorerie",
+          "A low trading house with brick walls and a thatched roof, a veranda, framed openings with curtains, and a small sales hatch; a palm-oil wick lamp by the entrance.",
+          "B",
+          [41, 42]
+        ],
+        "l": ["Loango porter", "A man carrying a roughly 30-kilogram parcel along a footpath.", "B", [44, 45]],
+        "b": [
+          "Pirogue",
+          "Long wooden dugout, about 12 metres, cargo amidships, poled at the bow and paddled aft.",
+          "B",
+          [44, 45]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "wrapskirt",
+        "d": "#c4452f",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#dccaa4",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Brightly printed cotton cloth wrapped as a long skirt, with a simple blouse; a tied cloth headwrap, hair held beneath it, flat sandals and little jewellery.",
+          "B",
+          [49, 50]
+        ],
+        "h": [
+          "Maison",
+          "Compact family dwelling, usually rectangular, with raw or fired-brick walls in earth red or ochre; thatch or corrugated zinc roof, a wood door and small windows; one storey, modest in size.",
+          "B",
+          [48]
+        ],
+        "s": [
+          "Kiosque",
+          "One low, single-storey stall on the street, made of rough boards and corrugated metal sheets; open serving front, no glazed windows, a shallow sheet-metal awning and a small lamp; dull brown wood and grey metal.",
+          "B",
+          [46, 47]
+        ],
+        "l": ["Camion", "A heavy, open-bed cargo lorry on rubber tyres, carrying sacks and freight.", "B", [51, 52]],
+        "b": ["Barge", "A long, low river freight vessel towed or pushed on the Congo and its tributaries.", "B", [51, 52]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#3f8450", "p": "print", "l": "wrapskirt", "d": "#345f9c", "q": "print", "n": "L", "s": "s"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Pagne wax",
+          "Vivid printed cotton sewn as a blouse and long skirt, or wrapped from waist to ankles for going out; motifs vary across bright cloth.",
+          "A",
+          [49, 55]
+        ],
+        "h": [
+          "Maison auto-construite",
+          "A low, mostly single-storey horizontal dwelling, bare or plastered cement-block walls, small openings with wooden shutters or no glazing, corrugated-metal roof; plain gray masonry.",
+          "B",
+          [53, 54]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "forest",
+      "who": [{"g": "lift", "h": "plant", "r": "worker"}, {"g": "plant", "h": "plant"}, {"g": "plant"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#b7c6b0",
+        "f": "bare"
+      },
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "sarong", "d": "#cbbfd0", "n": "L", "r": "crop", "f": "bare"},
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["leaves", "fire", "birds", "voices"],
+      "nm": "Magna Matali, Mayombé on the Kouilou",
+      "say": {
+        "p": [
+          "Magna Matali, Mayombé on the Kouilou",
+          "A steep wooded mountainside above the river, with forest cleared in patches and felled scrub burned; coffee rows on the exposed slope, much of the planting under forest shade, and damp ground beneath tall trees and vines.",
+          "B",
+          [21]
+        ],
+        "w": [
+          "Several African plantation workers",
+          "Some clear brush and fell trees, others dig holes and transplant seedlings; recruitment was difficult. Men wear cotton shirts and waist-wrapped pagnes, bareheaded and barefoot.",
+          "B",
+          [21, 22]
+        ],
+        "x": [0, "1893; Magna Matali, French Congo.", [21]]
+      }
+    },
+    "1": {
+      "out": "road",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "tab"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "walk"},
+        {
+          "g": "point",
+          "h": "flag",
+          "r": "official",
+          "s": {"g": "shirt", "c": "#f6f0e1", "l": "shorts", "d": "#4b6fa0", "s": "s", "r": "crop"}
+        },
+        {"g": "clap", "r": "crowd"}
+      ],
+      "pw": {"g": "blouse", "c": "#e3cf9f", "l": "wrapskirt", "d": "#c4452f", "q": "print", "n": "L", "s": "s"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8a7560", "r": "crop", "x": [["jacket", "#6f6558"]]},
+      "no": ["flag"],
+      "th": ["crane", "drum"],
+      "sky": "day",
+      "snd": ["voices", "clap", "drums", "steps"],
+      "nm": "Former Congo-Pharmacie corner, central Brazzaville",
+      "at": [-4.267, 15.283],
+      "say": {
+        "p": [
+          "Former Congo-Pharmacie corner, central Brazzaville",
+          "A level street-front bordered by low plastered shops with deep shaded arcades and shuttered windows; broad road and sidewalks before it, avenue trees at the sides, open ground for the crowd and speakers.",
+          "B",
+          [23, 24]
+        ],
+        "w": [
+          "",
+          "A large crowd gathers; schoolboys in white cotton shirts, blue shorts and neckerchiefs sing, while officials raise the flag. Women wear patterned cotton pagnes, blouses and headscarves; men wear light shirts and trousers, some jackets.",
+          "B",
+          [25, 22]
+        ],
+        "t": [
+          "Republic of the Congo flag",
+          "Cloth rectangle, about two-thirds a person’s height, green at the hoist and red at the fly, divided by a rising yellow diagonal band; officials raise it on a pole. Speakers address the crowd from the open ground.",
+          "A",
+          [25, 6]
+        ],
+        "x": [0, "Republic of the Congo, Brazzaville, 15 August 1960; coffee output 481 t, from 67 t in 1957.", [6, 11]]
+      }
+    },
+    "3": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "louvre",
+        "x": ["yard"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "point", "h": "box"}],
+      "th": ["roaster", "bottle", "sack", "packets"],
+      "sky": "grey",
+      "snd": ["machine", "beans", "paper"],
+      "nm": "Office du Café et du Cacao (OCC) roasting unit, Brazzaville",
+      "at": [-4.266, 15.283],
+      "say": {
+        "p": [
+          "Office du Café et du Cacao (OCC) roasting unit, Brazzaville",
+          "A broad single-storey shed, pale cement-block walls, low corrugated-metal roof, wide double loading doors and small high louvered windows; plain work sheds flank it, with a packed-earth and gravel yard.",
+          "C",
+          [26, 27]
+        ],
+        "t": [
+          "Batch drum roaster",
+          "Industrial horizontal steel cylinder in a fixed box frame, burner below and exhaust above; the cylindrical drum turns. Waist-high. Roasted coffee goes into small, flat brown kraft-paper packets, hand-sized.",
+          "C",
+          [26, 28]
+        ],
+        "x": [0, "1985, Republic of the Congo.", [26, 29]]
+      }
+    },
+    "4": {
+      "who": [{"g": "walk", "h": "plant"}, {"g": "write", "h": "pen"}, {"g": "serve", "h": "branch"}],
+      "th": ["certificate", "specimen", "branch", "hoe", "sack"],
+      "sky": "grey",
+      "snd": ["birds", "insects", "leaves", "pen"],
+      "at": [-0.482, 15.9],
+      "say": {
+        "t": [
+          "Coffea congensis",
+          "A woody, waist-to-shoulder-high shrub with opposite glossy oval leaves, small white star flowers and paired berries ripening green to red; paper plant press, pencil labels, hand lens and pruning knife beside it.",
+          "C",
+          [30, 31]
+        ],
+        "x": [0, "1985; People’s Republic of the Congo.", [30, 32]]
+      }
+    },
+    "5": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "louvre",
+        "z": "l"
+      },
+      "who": [
+        {"g": "lift", "h": "plant", "r": "grower"},
+        {"g": "point", "h": "plant", "r": "agronomist"},
+        {"g": "serve", "h": "scroll", "r": "clerk"}
+      ],
+      "pw": {"g": "blouse", "c": "#dccaa4", "l": "wrapskirt", "d": "#b83a5a", "q": "print", "n": "L", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["seedling", "crate", "ledger"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "voices", "birds"],
+      "nm": "Ministry of Agriculture, Livestock and Fisheries, Brazzaville",
+      "wd": "Unité Travail Progrès",
+      "o": "CF",
+      "at": [4.269, 15.271],
+      "say": {
+        "p": [
+          "Ministry of Agriculture, Livestock and Fisheries, Brazzaville",
+          "A plain office block, about 10 m wide and two storeys, pale rendered concrete, shallow corrugated-metal roof, central double door and louvred windows; hard forecourt, similar low offices either side.",
+          "C",
+          [33]
+        ],
+        "w": [
+          "",
+          "Ministry agronomists brief family growers; nursery workers sort seedlings, and transport and processing representatives listen. Men: cotton shirts, trousers, belts and sandals.",
+          "C",
+          [33]
+        ],
+        "t": [
+          "Coffee seedlings",
+          "Upright green-leaved young plants in small black polythene nursery sleeves, about forearm high beside a person; a paper project sheet and open ledger lie on a plain table.",
+          "C",
+          [33]
+        ],
+        "x": [0, "2020, Republic of the Congo.", [33, 34]]
+      }
+    },
+    "6": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "louvre",
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "minister"}, {"g": "serve", "h": "scroll", "r": "grower"}, {"g": "point", "h": "plant"}],
+      "pw": {"g": "blouse", "c": "#dbb79c", "l": "wrapskirt", "d": "#3f8450", "q": "print", "n": "L", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["packets", "chairs", "certificate", "seedling"],
+      "sky": "day",
+      "snd": ["chairs", "paper", "rain", "water"],
+      "nm": "Lékoumou Departmental Council meeting hall, Sibiti",
+      "wd": "Eric Arabica · ya beto mosi",
+      "o": "CM",
+      "at": [3.685, 13.351],
+      "say": {
+        "p": [
+          "Lékoumou Departmental Council meeting hall, Sibiti",
+          "A modest one-storey public block, about 8 m wide, pale plastered walls, shallow metal roof, double entrance and paired louvred windows; red-earth forecourt, low offices on either side.",
+          "C",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "One minister addresses one prefect; ministry cadres, local officials and coffee growers from Lékoumou, Niari and Bouenza listen and confer.",
+          "C",
+          [35]
+        ],
+        "t": [
+          "Café Eric Arabica",
+          "A hand-high 250 g paper packet, upright rectangular with folded top and printed label; beside it, a coffee seedling in a black nursery sleeve.",
+          "B",
+          [37, 35]
+        ],
+        "x": [0, "2023 meeting; brand began in 2016.", [37, 35]]
+      }
+    },
+    "7": {
+      "in": "office",
+      "who": [{"g": "serve"}, {"g": "read", "h": "ledger"}],
+      "th": ["pot", "letter"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "voices"],
+      "at": [-4.266, 15.283]
+    },
+    "8": {
+      "who": [
+        {"g": "point", "h": "plant", "r": "farmer"},
+        {"g": "hoe", "h": "hoe", "r": "minister"},
+        {"g": "walk", "h": "pot", "r": "grower"}
+      ],
+      "no": ["roaster", "packets"],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["voices", "leaves", "cups", "birds"],
+      "at": [-3.683, 13.641],
+      "say": {"x": [0, "2026, Mayéyé, Republic of the Congo.", [1, 39]]}
+    }
+  },
+  "f": [
+    [1830, 1958, "flag-of-france-17941815-18301958", "French Tricolour", 0],
+    [1960, 1969, "flag-of-the-republic-of-the-congo", "Republic of the Congo diagonal tricolour", 0],
+    [2000, 2026, "flag-of-the-republic-of-the-congo", "Flag of the Republic of the Congo", 0]
+  ],
+  "far": {
+    "CF": {
+      "n": "Central African Republic",
+      "r": "Africa",
+      "s": "Middle Africa",
+      "l": "fr",
+      "la": 6.99,
+      "g": "yes",
+      "f": [
+        [1903, 1960, "flag-of-france-1794-1815", "French Tricolour", 0],
+        [1921, 1942, "flag-of-france-1794-1815", "French tricolour", 0],
+        [1960, 1960, "flag-of-france-1794-1815", "Flag of France", 0],
+        [1960, 1991, "flag-of-the-central-african-republic", "Flag of the Central African Republic", 0],
+        [2000, 2026, "flag-of-the-central-african-republic", "Central African Republic", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#b83a5a",
+            "p": "print",
+            "l": "wrapskirt",
+            "d": "#b83a5a",
+            "q": "print",
+            "n": "L",
+            "s": "s",
+            "h": "headwrap",
+            "e": "#b83a5a",
+            "k": 1,
+            "f": "sandal"
+          },
+          "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "o": "tiny",
+            "z": "m"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#e0a86a",
+            "r": "flat",
+            "o": "wide",
+            "x": ["tab"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "tuk", "c": "#567f4d"},
+          "b": {"k": "launch"},
+          "say": {
+            "w": [
+              "Pagne",
+              "Printed cotton wrap skirt with a matching blouse; a colorful moussor covers the hair, with bright jewelry and simple flat sandals.",
+              "B",
+              [
+                "https://omirenstyles.com/pagne-raffia-central-african-textile-traditions",
+                "https://www.outfiten.com/central-african-republic-traditional-clothing"
+              ]
+            ],
+            "m": [
+              "Chemise et pantalon",
+              "Light short-sleeved button-up shirt and straight slacks; bare head, close-cropped hair, clean-shaven face and plain sandals.",
+              "B",
+              [
+                "https://www.vagabondjourney.com/clothing-in-central-african-republic",
+                "https://lifecircu.com/central-african-republic-traditional-clothing-styles"
+              ]
+            ],
+            "h": [
+              "Maison en banco",
+              "One-storey family dwelling with earth-brick walls, pale whitewashed finish, timber window frames and a corrugated metal roof.",
+              "A",
+              [
+                "https://documents1.worldbank.org/curated/en/842831468239090212/pdf/E24790French0AFR1EA1P104595.pdf",
+                "https://maison-monde.com/les-maisons-en-republique-centrafricaine"
+              ]
+            ],
+            "s": [
+              "Le Grand Café",
+              "Street-facing Bangui café on Avenue Boganda, large glass windows around a bright interior and an outdoor terrace along the road.",
+              "A",
+              [
+                "https://www.petitfute.co.uk/v57171-bangui/c1165-restaurants/c1031-cuisines-du-monde/361815-le-grand-cafe.html",
+                "https://www.google.com/maps/place?q=place_id:ChIJUQZRAa3vuBARxkglFQhGs44"
+              ]
+            ],
+            "l": [
+              "Triporteur",
+              "Open-bed motor tricycle on three wheels hauling bananas, charcoal and market goods.",
+              "A",
+              [
+                "https://www.radiondekeluka.org/41149-centrafrique-les-triporteurs-gagnent-du-terrain-dans-le-transport-a-bangui",
+                "https://www.afdb.org/sites/default/files/publie_-_rapport_eies_cd14_pont_zongo-bangui_afdb-jbnz-si_bad.pdf"
+              ]
+            ],
+            "b": [
+              "Baleinière",
+              "Long motorized river craft carrying cargo on the Ubangi.",
+              "A",
+              [
+                "https://www.radiondekeluka.org/41149-centrafrique-les-triporteurs-gagnent-du-terrain-dans-le-transport-a-bangui",
+                "https://www.afdb.org/sites/default/files/publie_-_rapport_eies_cd14_pont_zongo-bangui_afdb-jbnz-si_bad.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "CM": {
+      "n": "Cameroon",
+      "r": "Africa",
+      "s": "Middle Africa",
+      "l": "fr",
+      "la": 4.585,
+      "g": "yes",
+      "f": [
+        [1884, 1916, "flag-of-germany-18671918", "German Empire (imperial flag)", 1],
+        [1916, 1960, "flag-of-france-17941815-18301958", "French flag in French Cameroon", 0],
+        [1916, 1961, "flag-of-the-united-kingdom-1-2", "United Kingdom flag in British Cameroons", 0],
+        [1960, 1961, "flag-of-cameroon-1957-1961", "First flag of Cameroon", 0],
+        [1961, 1975, "flag-of-cameroon-1961-1975", "Second flag of Cameroon", 0],
+        [1975, 1991, "flag-of-cameroon", "Flag of Cameroon", 0],
+        [2000, 2026, "flag-of-cameroon", "Cameroon national flag, vertical green-red-yellow with one gold star c", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#dbb79c",
+            "l": "wrapskirt",
+            "d": "#cbbfd0",
+            "q": "print",
+            "n": "L",
+            "s": "s",
+            "h": "headwrap",
+            "e": "#cbbfd0",
+            "k": 1,
+            "f": "sandal"
+          },
+          "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a86a50",
+            "o": "tiny",
+            "z": "s"
+          },
+          "l": {"k": "artic", "c": "#567f4d", "l": "container"},
+          "b": {"k": "freighter"},
+          "say": {
+            "w": [
+              "Pagne",
+              "A long, brightly printed wrapper worn as a skirt, with a short-sleeved blouse and matching head tie; simple sandals.",
+              "B",
+              [
+                "https://www.awayfromafrica.com/2009/08/cameroon-street-fashion-ladies-first.html",
+                "https://www.ynyoo.com/destinations/africa/79572.html"
+              ]
+            ],
+            "m": [
+              "Everyday city clothes",
+              "A light cotton shirt with long trousers or jeans and low sneakers.",
+              "B",
+              [
+                "https://www.awayfromafrica.com/2009/09/duala-mens-attire.html",
+                "https://www.ynyoo.com/destinations/africa/79572.html"
+              ]
+            ],
+            "h": [
+              "Poto-poto",
+              "Earthen walls, sometimes cement-plastered, beneath a corrugated-metal roof; modest, compact urban housing.",
+              "B",
+              ["https://dicames.online/jspui/bitstream/20.500.12177/11657/1/FASLH_MEM_BC_23_0159.Pdf"]
+            ],
+            "l": [
+              "Container truck",
+              "A road lorry carrying boxed freight.",
+              "A",
+              [
+                "https://gttc.online/en/sectors",
+                "https://trade.gov/country-commercial-guides/cameroon-distribution-sales-channels"
+              ]
+            ],
+            "b": [
+              "",
+              "Cargo ships at the Douala and Kribi ports.",
+              "A",
+              [
+                "https://gttc.online/en/sectors",
+                "https://trade.gov/country-commercial-guides/cameroon-distribution-sales-channels"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "donkey", "c": "#80593c", "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "h": [
+          "Wattle-and-daub hut",
+          "Small, rectangular, two-room; upright poles woven with twigs and plastered in ochre mud, a low door and few unglazed openings, thatched with cane trash or palm leaves.",
+          "B",
+          [37]
+        ],
+        "l": [
+          "Donkey (assinego)",
+          "Compact brown pack animal carrying goods in leather bags beneath a tarred cloth.",
+          "B",
+          [38, 39]
+        ],
+        "b": ["Lighter", "Broad, shallow wooden rowing boat carrying goods between wharf and ship.", "B", [38, 39]]
+      }
+    },
+    "1960": {
+      "w": {"g": "dress", "c": "#eae0c8", "n": "M", "s": "s", "r": "long", "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "s": "s",
+        "r": "crop",
+        "x": [["jacket", "#7c5a44"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "hip",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Work dress",
+          "Short-sleeved dress or light suit in plain, breathable cloth; neat shoulder-length hair, uncovered head, low shoes and small earrings.",
+          "B",
+          [42]
+        ],
+        "m": [
+          "Shirt-jack",
+          "Short-sleeved safari-style collared jacket with matching trousers, plain light cloth; bare head, short hair, clean-shaven, closed leather shoes.",
+          "B",
+          [42]
+        ],
+        "h": [
+          "Wall house",
+          "Compact one-storey concrete-block bungalow, shallow hipped roof, modest window openings, separate living and kitchen rooms, pale rendered walls.",
+          "B",
+          [40, 41]
+        ],
+        "l": ["Light goods truck", "Small road lorry, typically with two axles and a cargo bed.", "B", [43, 44]],
+        "b": ["", "Container ship calling at Bridgetown’s deep-water port.", "B", [43, 44]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#eae0c8", "l": "shorts", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "l": {"k": "artic", "c": "#567f4d", "t": "#efe9da", "l": "container"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "",
+          "A light cotton blouse and knee-length skirt or shorts, often a bright print; uncovered head, hair simply tied back, flat sandals and small gold earrings.",
+          "C",
+          [47, 48]
+        ],
+        "m": [
+          "",
+          "A short-sleeved cotton polo or T-shirt with light shorts or casual trousers; bareheaded, short hair, clean-shaven, and in simple sandals or sneakers.",
+          "B",
+          [49, 50]
+        ],
+        "h": [
+          "Wall house",
+          "Modest concrete-block home, about 70 m², pale-painted walls, low-gabled corrugated-sheet roof, rectangular glass windows and a simple metal door.",
+          "B",
+          [45, 46]
+        ],
+        "l": [
+          "Container lorry",
+          "Tractor cab hauling a 40-foot steel box trailer, multiple black wheels, white cab and blue container.",
+          "B",
+          [34, 51]
+        ],
+        "b": ["Container ship", "Long steel hull carrying stacked rectangular containers.", "B", [34, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "coral",
+        "c": "#ead9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "plant", "r": "porter"}, {"g": "serve", "r": "sailor"}],
+      "no": ["packets"],
+      "th": ["seedling", "book"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["water", "ship", "chairs", "gulls"],
+      "nm": "The Careenage, Bridgetown",
+      "wd": "Arbor Yemensis fructum cofè ferens",
+      "at": [13.097, -59.614],
+      "say": {
+        "p": [
+          "The Careenage, Bridgetown",
+          "A long, two-storey coral-stone warehouse with thick walls, buttresses, arched doorway, round windows and parapet; pale stone, water and a lighter to the left, storehouses to the right, packed wharf underfoot.",
+          "B",
+          [23]
+        ],
+        "x": [1, "1720, Barbados, not Martinique’s 1723 planting.", [24, 25]]
+      }
+    },
+    "1": {
+      "who": [{"g": "walk", "h": "filter", "r": "barista"}, {"g": "point", "h": "cup"}],
+      "th": ["espresso", "bottle"],
+      "sky": "dawn",
+      "snd": ["machine", "steam", "cups", "grinder"],
+      "wd": "Italia D’Oro",
+      "at": [13.097, -59.614],
+      "say": {"x": [0, "1998; company began with its first gourmet coffee shop.", [26, 27]]}
+    },
+    "2": {
+      "who": [
+        {"g": "serve", "h": "cup", "r": "founder"},
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "point", "h": "cup"}
+      ],
+      "no": ["roaster"],
+      "th": ["cups"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["grinder", "steam", "cups", "type"],
+      "sg": "Wyndhams",
+      "at": [13.098, -59.617],
+      "say": {
+        "x": [
+          1,
+          "Café opened 2001; brand formed 2013, roasting began 2014. Wyndhams Bajan Crafted Coffee and its specialty-roasting line did not yet exist.",
+          [28, 29]
+        ]
+      }
+    },
+    "3": {
+      "in": "works",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["sign", "yard"], "z": "s"},
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "roaster"},
+        {"g": "crank", "r": "operator"},
+        {"g": "weigh", "h": "scoop", "r": "worker"}
+      ],
+      "th": ["roaster", "bottle", "seedling", "scale", "packets"],
+      "sky": "day",
+      "snd": ["beans", "machine"],
+      "nm": "The Roastery, Christ Church",
+      "at": [13.081, -59.596],
+      "say": {
+        "p": [
+          "The Roastery, Christ Church",
+          "Two plain, low commercial buildings beside one another, small exterior sign, pale concrete-block walls, simple metal doors and windows on a hard yard; old bakery/office rooms hold a packing table and roaster, with adjacent showroom containing refurbished chairs and tables.",
+          "C",
+          [30, 31]
+        ],
+        "t": [
+          "Diedrich 12-kg coffee roaster",
+          "Tall metal drum machine with a turning drum, front control panel, cooling air and external chaff cyclone, about 2.1 m high; beside it, a hand-length sealed coffee pouch with folded base, small valve and plain brown or foil surface.",
+          "C",
+          [30, 31]
+        ],
+        "x": [0, "Wyndhams Bajan Crafted Coffee formed in 2013; roasting began in 2014.", [28, 29]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "walk", "r": "worker"}, {"g": "serve"}, {"g": "serve"}],
+      "no": ["crane"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["machine", "gulls", "water"],
+      "nm": "Port of Bridgetown, Bridgetown",
+      "at": [13.107, -59.627],
+      "say": {
+        "p": [
+          "Port of Bridgetown, Bridgetown",
+          "A broad covered cargo shed beside the open container yard; a long, low industrial front with loading doors, a simple metal roof and pale walls. Container stacks stand to either side; flat paved hardstanding meets the quay.",
+          "B",
+          [32, 33]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1707, 1801, "flag-of-great-britain-17071800", "Kingdom of Great Britain (Union Flag)", 0],
+    [1966, 9999, "flag-of-barbados", "Flag of Barbados", 0],
+    [2000, 2026, "flag-of-barbados", "Flag of Barbados", 0]
+  ]
+}

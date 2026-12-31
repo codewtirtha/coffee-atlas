@@ -1,0 +1,630 @@
+{
+  "iso": "MT",
+  "name": "Malta",
+  "region": "Europe",
+  "sub": "Southern Europe",
+  "grows": "no",
+  "culture": "Coffee reached Malta via Turkish/Ottoman slaves in the 1600s and was drunk in the Knights' era; by 1784 Valletta alone held dozens of licensed coffee houses. The British brought tea, but Maltese kept coffee, which is cheaper and deeply rooted. The signature drink, kafè Malti, blends coffee with chicory, aniseed and cloves. Today specialty roasters coexist with traditional village cafés.",
+  "cultureSrc": "https://timesofmalta.com/article/from-turkish-slaves-starbucks-malta-growing-coffee-culture.1100152",
+  "growing": "Malta does not grow coffee; FAOSTAT/Our World in Data report 'no data' for green coffee production and Commo Atlas shows only imports (~$11M, 2024).",
+  "growingSrc": "https://ourworldindata.org/grapher/coffee-bean-production",
+  "capital": "Valletta",
+  "lang": "en-GB",
+  "top": 230,
+  "recipes": [
+    {
+      "id": "recipe:mt-bf14db9c",
+      "n": "Caramel Frappe",
+      "ing": "2 tsp instant coffee, 60 ml hot water, 120 ml warm milk, ice, vanilla, caramel syrup.",
+      "how": "Mix coffee, water, vanilla and syrup; blend with ice and milk until smooth.",
+      "src": "https://www.nescafe.com/mt/recipes/caramel-frappe"
+    },
+    {
+      "id": "recipe:mt-62075e03",
+      "n": "Clove coffee from Birgu",
+      "ing": "180 ml water, 12 g ground coffee, 6 g sugar, 2 cloves.",
+      "how": "Heat coffee and water off-heat at first foam; add sugar and cloves, rest 2 minutes, then pour.",
+      "src": "https://panulio.com/en/ricette/caffe-ai-chiodi-di-garofano-di-birgu/"
+    },
+    {
+      "id": "recipe:mt-4edc3884",
+      "n": "Imbuljuta tal-Qastan",
+      "ing": "200 g dried chestnuts, water, tangerine rind, cinnamon, cloves, cocoa, chocolate, brown sugar.",
+      "how": "Soak chestnuts overnight, simmer with spices and cocoa about an hour, then serve hot.",
+      "src": "https://apronandwhisk.com/imbuljuta-tal-qastan-maltese-christmas-chestnut-drink/"
+    },
+    {
+      "id": "recipe:mt-acaccf04",
+      "n": "Kafè Malti (moka pot)",
+      "ing": "5 tbsp ground coffee, 2 tsp roasted chicory, ½ tsp ground cloves, ½ tsp ground aniseed (optional orange/tangerine zest)",
+      "how": "Mix, press into moka pot funnel, fill base with water, brew and serve hot.",
+      "src": "https://www.buongiornocoffee.mt/blogs/recipes/traditional-maltese-coffee"
+    },
+    {
+      "id": "recipe:mt-8322d8ba",
+      "n": "Kafè Msajjar (stovetop)",
+      "ing": "2 cups water, 4 tbsp traditional ground coffee mix; optional aniseed/cloves",
+      "how": "Boil, simmer ~5 min, add 2 cups water, brew 5 min, rest so sediment sinks or strain.",
+      "src": "https://www.yellow.com.mt/news/food-drink/6-ways-to-make-your-coffee-the-maltese-way/"
+    },
+    {
+      "id": "recipe:mt-72cf3079",
+      "n": "Savina Tal-Istanjata brew",
+      "ing": "Ground coffee and chicory blend; no milk required.",
+      "how": "Simmer about 3 tablespoons in 1 litre water for 1-3 hours, then let sediment settle.",
+      "src": "https://www.savina.com.mt/coffee/tal-istanjata-maltese-ground-coffee/"
+    },
+    {
+      "id": "recipe:mt-88ebc485",
+      "n": "Traditional stanjata Maltese coffee",
+      "ing": "1 litre water, ~3 tbsp Savina Maltese ground coffee (57% arabica, 28% chicory, 14% aniseed & cloves)",
+      "how": "Boil water, simmer with coffee 1–3 hours, let sediment settle, serve.",
+      "src": "https://www.savina.com.mt/coffee/tal-istanjata-maltese-ground-coffee"
+    },
+    {
+      "id": "recipe:mt-11ab7fce",
+      "n": "Vicky Traditional Maltese Coffee",
+      "ing": "Arabica and robusta beans with chicory, aniseed and cloves.",
+      "how": "Brew as French press or filter coffee for a traditional Maltese-style cup.",
+      "src": "https://vickycoffee.com/product/traditional-maltese-coffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Stanjata (coffee pot/kettle)",
+      "use": "Slow-cooking pot in which traditional Maltese coffee simmers all day",
+      "src": "https://www.maltaproducts.com/product-category/drinks-beverages-maltese-drinks/coffee-tea-hot-chocolates/",
+      "std": "Kettle",
+      "m": "kettle"
+    },
+    {
+      "n": "Moka pot (espresso percolator)",
+      "use": "Stovetop brewer for home Maltese coffee",
+      "src": "https://www.buongiornocoffee.mt/blogs/recipes/traditional-maltese-coffee",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "V60 pour-over",
+      "use": "Specialty filter method used by Maltese roasters",
+      "src": "https://coffeedash.com/malta/",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Chemex",
+      "use": "Glass filter brewer at specialty cafés",
+      "src": "https://coffeedash.com/malta/",
+      "m": "chemex"
+    },
+    {
+      "n": "AeroPress",
+      "use": "Pressure-based specialty brewer",
+      "src": "https://coffeedash.com/malta/",
+      "m": "aeropress"
+    },
+    {
+      "n": "Espresso machine (Victoria Arduino)",
+      "use": "Barista espresso machine for serving",
+      "src": "https://whatscookingmalta.com/the-best-independent-specialty-coffee-shops-in-malta/",
+      "std": "Espresso machine",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mt-berta-gargur",
+      "n": "Berta",
+      "city": "Għargħur",
+      "kind": "Converted historic bar",
+      "t": "heritage",
+      "why": "Repurposed one of the oldest bars in Malta into a light café",
+      "order": "Coffee or artisan tea",
+      "addr": "Triq Karmnu Zarb, Ħal Għargħur GHR 1101",
+      "x": 1.575,
+      "y": -0.37,
+      "lat": 35.92364,
+      "lon": 14.4535,
+      "prec": "venue",
+      "hours": "Mon 8am–2:30pm; Wed–Thu 8:15am–3pm; Fri 8:15am–11pm; Sat 8am–11pm; Sun 8am–3pm; closed Tue",
+      "web": "http://www.bertaboutiquecafe.com/",
+      "reach": "Quiet street just behind the Għargħur church",
+      "bus": "Ħal Għargħur - Għargħur (60 m)",
+      "said": "Described as a tiny, elegant café in one of Malta's oldest bars, with delicious coffee and lovely service.",
+      "saidSrc": "https://scrolltheglobe.com/malta/15-best-coffee-shops-in-malta/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.923644%2C14.453498",
+      "src": "https://maltalist.mt/business/gharghur/berta"
+    },
+    {
+      "id": "venue:mt-coffee_strangers-sliema",
+      "n": "COFFEE & strangers",
+      "city": "Sliema",
+      "kind": "Espresso bar / coffee institute",
+      "t": "cafe",
+      "why": "Malta's accredited SCA/CQI coffee education institute and sensory espresso bar",
+      "order": "Single-origin espresso or V60",
+      "addr": "Manwel Dimech Street, Sliema",
+      "x": 2.466,
+      "y": -0.7,
+      "lat": 35.91039,
+      "lon": 14.49755,
+      "prec": "venue",
+      "hours": "Open; Friday late (Coffee Into The Night)",
+      "bus": "Tas-Sliema - Savoy (40 m)",
+      "said": "A Reddit user recommended it for specialty coffee imported from well-known European roasters, rotating monthly.",
+      "saidSrc": "https://reddit.sentinel-team.org/posts/1t6gy81/snapshots/2026-05-09T02%3A14%3A49.21203Z",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.910387%2C14.497545",
+      "src": "https://coffeedash.com/malta/"
+    },
+    {
+      "id": "venue:mt-caffe_cordina-valletta",
+      "n": "Caffe Cordina",
+      "city": "Valletta",
+      "kind": "Historic café",
+      "t": "heritage",
+      "why": "Opened 1837, brought Malta's first espresso machine in 1957; member of European Historic Cafés",
+      "order": "Maltese coffee or a classic espresso with a pastry",
+      "addr": "244 Republic Street, Valletta VLT 1114",
+      "x": 2.783,
+      "y": -0.991,
+      "lat": 35.89872,
+      "lon": 14.51321,
+      "prec": "venue",
+      "hours": "Mon–Sat 7:30am–11pm; Sun 7:30am–5pm",
+      "web": "https://caffecordina.com.mt/",
+      "reach": "On Republic Street, opposite the National Library",
+      "bus": "Valletta - Kristofru (130 m)",
+      "said": "A reviewer called it a wonderful historic café with top-notch coffee and friendly service, a must-visit in Valletta.",
+      "saidSrc": "https://restaurantguru.com/Caffe-Cordina-Valletta",
+      "g": "A",
+      "since": 1837,
+      "map": "https://www.google.com/maps/search/?api=1&query=35.898724%2C14.513212",
+      "src": "https://maltalist.mt/business/valletta/caffe-cordina"
+    },
+    {
+      "id": "venue:mt-coffee_circus_lisboa-valletta",
+      "n": "Coffee Circus Lisboa",
+      "city": "Valletta",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Basement café with its own Malta roastery and Money Heist-themed naming",
+      "order": "V60 pour-over or Chemex",
+      "addr": "Triq San Gwann, Valletta",
+      "x": 2.773,
+      "y": -1.037,
+      "lat": 35.89686,
+      "lon": 14.5127,
+      "prec": "venue",
+      "hours": "Open, closes 21:00",
+      "reach": "On the alley leading down to the Three Cities and Gozo ferries",
+      "bus": "Valletta - Gang (40 m)",
+      "said": "Described as a cosy rustic cellar with locally roasted specialty coffee and Portuguese touches.",
+      "saidSrc": "https://www.explorinmalta.com/blog/best-coffee-shops-valletta-malta",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.896862%2C14.512701",
+      "src": "https://www.caffeatlas.com/city-guides/europe/malta"
+    },
+    {
+      "id": "venue:mt-fontanella_tea_garden-mdina",
+      "n": "Fontanella Tea Garden",
+      "city": "Mdina",
+      "kind": "Bastion-edge café",
+      "t": "cafe",
+      "why": "Built into Mdina's bastion wall with panoramic views over the central plain",
+      "order": "Coffee or tea with chocolate cake",
+      "addr": "1 Bastion Street, Mdina",
+      "x": 0.568,
+      "y": -1.281,
+      "lat": 35.88716,
+      "lon": 14.4037,
+      "prec": "venue",
+      "hours": "10:00–23:30",
+      "web": "http://www.fontanellateagarden.com.mt/",
+      "reach": "Car-free Mdina; park at Main Gate/Rabat and walk under 10 min; buses 51,52,53,56,186",
+      "bus": "Ir-Rabat - Rabat 1 (340 m)",
+      "said": "A reviewer noted it was crowded but the rooftop terrace and colorful cakes were worth booking ahead.",
+      "saidSrc": "https://us.trip.com/moments/poi-fontanella-tea-garden-19925737/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.887164%2C14.403695",
+      "src": "https://hubpymalta.com/what-to-do/fontanella-malta.html"
+    },
+    {
+      "id": "venue:mt-little_chief-marsaskala",
+      "n": "Little Chief",
+      "city": "Marsaskala",
+      "kind": "Specialty roaster",
+      "t": "roastery",
+      "why": "Melbourne-style specialty coffee with hands-on barista courses",
+      "order": "Pour-over or turmeric 'dirty golden' latte",
+      "addr": "Square, Marsaskala",
+      "x": 3.748,
+      "y": -1.882,
+      "lat": 35.86297,
+      "lon": 14.56081,
+      "prec": "venue",
+      "reach": "On the main square in southern Marsaskala",
+      "bus": "Marsaskala - Marsaskala 1 (30 m)",
+      "said": "A Reddit user named Little Chief (Marsaskala) as a local roaster worth trying in the south.",
+      "saidSrc": "https://reddit.sentinel-team.org/posts/1t6gy81/snapshots/2026-05-09T02%3A14%3A49.21203Z",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.862972%2C14.56081",
+      "src": "https://whatscookingmalta.com/the-best-independent-specialty-coffee-shops-in-malta/"
+    },
+    {
+      "id": "venue:mt-lot_61_coffee_roasters-valletta",
+      "n": "Lot 61 Coffee Roasters",
+      "city": "Valletta",
+      "kind": "Specialty roaster",
+      "t": "roastery",
+      "why": "Roasts ~500kg of beans weekly in Malta; supplies 40+ outlets",
+      "order": "Flat white or V60 pour-over",
+      "addr": "30 Old Theatre Street, Valletta VLT 1234",
+      "x": 2.802,
+      "y": -1.013,
+      "lat": 35.89785,
+      "lon": 14.51416,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30am–6pm; Sat–Sun 8am–6pm",
+      "web": "https://www.lotsixtyonecoffeemalta.com/",
+      "bus": "Valletta - Nawfraġju (60 m)",
+      "said": "A Reddit user named Lot61 among the top local specialty roasters worth supporting in Malta.",
+      "saidSrc": "https://reddit.sentinel-team.org/posts/1t6gy81/snapshots/2026-05-09T02%3A14%3A49.21203Z",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.897846%2C14.514162",
+      "src": "https://restaurantguru.com/Lot-Sixty-One-Coffee-Roasters-Valletta"
+    },
+    {
+      "id": "venue:mt-tal_kafe-valletta",
+      "n": "Tal-Kafe'",
+      "city": "Valletta",
+      "kind": "Traditional café",
+      "t": "heritage",
+      "why": "Situated beside spice shop Tal-Hwawar, infusing historic spiced Maltese coffee",
+      "order": "Traditional kafè Malti with halva",
+      "addr": "162 St. Christopher's Street, Valletta",
+      "x": 2.838,
+      "y": -0.995,
+      "lat": 35.89854,
+      "lon": 14.51595,
+      "prec": "venue",
+      "hours": "Mon–Fri 8am–3pm; closed Sat–Sun",
+      "bus": "Valletta - Duminku (60 m)",
+      "said": "A visitor found its Maltese coffee strong and classic, feeling transported back 200 years while sipping it.",
+      "saidSrc": "https://jamiechancetravels.com/blog/cafes-and-coffee-shops-in-valletta/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.89854%2C14.51595",
+      "src": "https://localmalta.net/b/tal-kafe-valletta"
+    },
+    {
+      "id": "venue:mt-victoria_central-victoria_gozo",
+      "n": "Victoria Central",
+      "city": "Victoria (Gozo)",
+      "kind": "Coffee roastery",
+      "t": "roastery",
+      "why": "Gozo's only coffee roastery, with cupping workshops",
+      "order": "House Maltese coffee (chicory, clove, aniseed) or single-origin V60",
+      "addr": "1 Independence Square, Victoria, Gozo VCT 1022",
+      "x": -2.759,
+      "y": 2.663,
+      "lat": 36.04505,
+      "lon": 14.23901,
+      "prec": "venue",
+      "hours": "Daily 8am–10pm (site says to 11:30pm)",
+      "web": "https://www.victoriacentral.com.mt/",
+      "reach": "On the main square in Gozo's capital",
+      "bus": "Victoria (Ir-Rabat) - Savina (90 m)",
+      "said": "A Tripadvisor reviewer called it fabulous, self-roasted coffee, best on the island, with friendly staff.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g190317-d23411295-Reviews-Victoria_Central-Victoria_Island_of_Gozo.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.045046%2C14.239011",
+      "src": "https://www.victoriacentral.com.mt/find-us/"
+    },
+    {
+      "id": "venue:mt-caffe_berry-sliema",
+      "n": "Caffé Berry",
+      "city": "Sliema",
+      "kind": "Independent cafe",
+      "t": "cafe",
+      "why": "Small indie cafe a short walk from the Sliema waterfront",
+      "x": 2.578,
+      "y": -0.726,
+      "lat": 35.90935,
+      "lon": 14.50312,
+      "prec": "venue",
+      "bus": "Tas-Sliema - Ferries 4 (90 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=35.909353%2C14.503118",
+      "src": "https://traveltriangle.com/blog/cafes-in-malta/"
+    },
+    {
+      "id": "venue:mt-capri_caffe-valletta",
+      "n": "Capri Caffè",
+      "city": "Valletta",
+      "kind": "Traditional cafe",
+      "t": "heritage",
+      "why": "Early-opening local cafe near the City Gate",
+      "addr": "Jean de Valette Square",
+      "x": 2.734,
+      "y": -1.052,
+      "lat": 35.89628,
+      "lon": 14.51081,
+      "prec": "street",
+      "bus": "Valletta - Kastilja (90 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Capri%20Caff%C3%A8%2C%20Jean%20de%20Valette%20Square%2C%20Malta",
+      "src": "https://whatisawinvalletta.com/coffee-shops-in-valletta/historic-cafes/"
+    },
+    {
+      "id": "venue:mt-de_bono_coffee_shop-valletta",
+      "n": "De Bono Coffee Shop",
+      "city": "Valletta",
+      "kind": "Pistachio-drink café",
+      "t": "cafe",
+      "why": "Known for signature pistachio drinks and traditional ftira",
+      "order": "Pistachio latte or iced coffee with pistachio cream",
+      "addr": "Triq San Gwann / St Paul St area, Valletta",
+      "x": 2.792,
+      "y": -0.984,
+      "lat": 35.899,
+      "lon": 14.51366,
+      "prec": "city",
+      "hours": "Mon–Fri 9:30am–8pm; Sat–Sun 10am–8pm",
+      "web": "https://www.facebook.com/debonocafe",
+      "reach": "A few metres from the Valletta Food Market",
+      "said": "Famous for generous pistachio-cream drinks plus ftira, making it a good quick-lunch stop.",
+      "saidSrc": "https://scrolltheglobe.com/malta/15-best-coffee-shops-in-malta/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=De%20Bono%20Coffee%20Shop%2C%20Triq%20San%20Gwann%20/%20St%20Paul%20St%20area%2C%20Valletta%2C%20Malta",
+      "src": "https://maltalist.mt/business/valletta/de-bono-coffee-shop"
+    }
+  ],
+  "towns": [
+    ["Mosta", 1.012, -0.725, 23482],
+    ["Sliema", 2.551, -0.648, 22591],
+    ["Marsaskala", 3.873, -1.901, 10024],
+    ["Valletta", 2.815, -0.967, 6794],
+    ["Victoria", -2.715, 2.655, 6596],
+    ["Cospicua", 3.073, -1.319, 6096],
+    ["Xewkija", -2.418, 2.39, 3303],
+    ["Għargħur", 1.575, -0.37, 0],
+    ["Mdina", 0.568, -1.281, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1478.0],
+      ["2015", 979.0],
+      ["2016", 1112.0],
+      ["2017", 1005.0],
+      ["2018", 1163.0],
+      ["2019", 1402.0],
+      ["2020", 1449.0],
+      ["2021", 1925.0],
+      ["2022", 2132.0],
+      ["2023", 1894.0]
+    ],
+    "per_capita_consumption": [["2019", 2.81], ["2020", 2.78], ["2021", 3.52], ["2022", 3.89]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Bar versus table price",
+      "d": "Seated service can cost more than ordering at the bar, notably in Valletta.",
+      "src": "https://islandviewscollection.com/discover/places-in-malta/maltese-cafe-culture/"
+    },
+    {
+      "n": "Breakfast cappuccino",
+      "d": "Cappuccino is especially a breakfast drink, but afternoon orders are tolerated.",
+      "src": "https://islandviewscollection.com/discover/places-in-malta/maltese-cafe-culture/"
+    },
+    {
+      "n": "Linger politely",
+      "d": "Café seating is relaxed; staying a while after a coffee is accepted.",
+      "src": "https://islandviewscollection.com/discover/places-in-malta/maltese-cafe-culture/"
+    },
+    {
+      "n": "Optional tipping",
+      "d": "Rounding up or leaving a small coin is common, but no tip is obligatory.",
+      "src": "https://islandviewscollection.com/discover/places-in-malta/maltese-cafe-culture/"
+    },
+    {
+      "n": "Table service",
+      "d": "Sit and wait for a waiter in many Maltese cafés, especially seated areas.",
+      "src": "https://islandviewscollection.com/discover/places-in-malta/maltese-cafe-culture/"
+    },
+    {
+      "n": "Village café habit",
+      "d": "Parish-square cafés and band clubs host morning coffee chats, with low prices.",
+      "src": "https://islandviewscollection.com/discover/places-in-malta/maltese-cafe-culture/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Nixtieq",
+      "d": "I would like.",
+      "use": "Courteous way to start an order.",
+      "src": "https://maltahandbook.com/ordering-coffee-in-malta-cafe-lingo-for-first-timers/"
+    },
+    {
+      "n": "grazzi",
+      "d": "Thank you.",
+      "use": "Friendly way to finish the exchange.",
+      "src": "https://maltahandbook.com/ordering-coffee-in-malta-cafe-lingo-for-first-timers/"
+    },
+    {
+      "n": "jekk jogħġbok",
+      "d": "Please.",
+      "use": "Polite ending to an order.",
+      "src": "https://maltahandbook.com/ordering-coffee-in-malta-cafe-lingo-for-first-timers/"
+    },
+    {
+      "n": "kafè",
+      "d": "Coffee, or a cup of coffee.",
+      "use": "General word when ordering.",
+      "src": "https://maltahandbook.com/ordering-coffee-in-malta-cafe-lingo-for-first-timers/"
+    },
+    {
+      "n": "kafè bil-ħalib",
+      "d": "Coffee with milk.",
+      "use": "Use when describing the drink rather than naming a menu style.",
+      "src": "https://maltahandbook.com/ordering-coffee-in-malta-cafe-lingo-for-first-timers/"
+    },
+    {
+      "n": "mingħajr zokkor",
+      "d": "Without sugar.",
+      "use": "Add to request an unsweetened coffee.",
+      "src": "https://maltahandbook.com/ordering-coffee-in-malta-cafe-lingo-for-first-timers/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Coffee Cupping Experience",
+      "d": "Vicky Coffee's 1.5-hour roastery cupping, including brewing and bean tasting.",
+      "when": "February-May 2026",
+      "m": 2,
+      "city": "Victoria",
+      "x": -2.715,
+      "y": 2.655,
+      "src": "https://www.islandofgozo.org/what-to-do/events/coffee-cupping-experience/"
+    },
+    {
+      "n": "Lavazza Barista Challenge Malta",
+      "d": "First national Lavazza barista challenge; winner advanced to the Turin final.",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Malta",
+      "src": "https://www.linkedin.com/posts/p%2Ecutajar-%26-co-ltd_the-first-ever-lavazza-barista-challenge-activity-7399440919202000896-o3Sc"
+    },
+    {
+      "n": "Sip the Past Coffee Workshop",
+      "d": "Malta AgriFair coffee workshop on Maltese coffee culture, 11:00-12:30.",
+      "when": "April 2026",
+      "m": 4,
+      "city": "Ta' Qali",
+      "src": "https://agrifair.gov.mt/events/coffee-workshop-3/"
+    },
+    {
+      "n": "The Ultimate Barista",
+      "d": "Little Chief Coffee's inaugural latte-art competition, judged on symmetry and contrast.",
+      "when": "March 2024",
+      "m": 3,
+      "city": "Marsaskala",
+      "x": 3.873,
+      "y": -1.901,
+      "src": "https://lovinmalta.com/sponsored/the-ultimate-barista-maltas-first-ever-latte-art-competition/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino at Café Capitolino",
+      "p": "€2.50",
+      "y": 2026,
+      "city": "Valletta",
+      "src": "https://cafecapitolino.com/"
+    },
+    {
+      "n": "Glass of coffee at Mosta Bar",
+      "p": "€0.50",
+      "y": 2024,
+      "city": "Mosta",
+      "src": "https://timesofmalta.com/article/from-turkish-slaves-starbucks-malta-growing-coffee-culture.1100152"
+    },
+    {
+      "n": "Maltese coffee at Café Capitolino",
+      "p": "€5.00",
+      "y": 2026,
+      "city": "Valletta",
+      "src": "https://cafecapitolino.com/"
+    },
+    {
+      "n": "Vicky Coffee cupping workshop",
+      "p": "€35 per person",
+      "y": 2026,
+      "city": "Victoria",
+      "src": "https://www.islandofgozo.org/what-to-do/events/coffee-cupping-experience/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Black Eye Coffee Roasters",
+      "city": "Malta",
+      "d": "Buy Maltese Spice Blend from €7.50 or chilli-lime infused coffee.",
+      "web": "https://shop.blackeyeartisancoffee.com/",
+      "src": "https://shop.blackeyeartisancoffee.com/"
+    },
+    {
+      "n": "Coffee Circus",
+      "city": "Valletta",
+      "d": "Buy Latino Blend house espresso or Kenya Peaberry Zawadi single origin.",
+      "web": "https://www.coffeecircus.com.mt/",
+      "src": "https://www.coffeecircus.com.mt/"
+    },
+    {
+      "n": "Lot61",
+      "city": "Burmarrad",
+      "d": "Buy Melita espresso blend or Brasil 250g; roasted locally twice weekly.",
+      "web": "https://lot61.com.mt/",
+      "src": "https://lot61.com.mt/shop/"
+    },
+    {
+      "n": "Savina",
+      "city": "Xewkija",
+      "d": "Buy Tal-Istanjata 250g Maltese ground coffee with chicory, aniseed and cloves.",
+      "web": "https://www.savina.com.mt/coffee/tal-istanjata-maltese-ground-coffee/",
+      "src": "https://www.savina.com.mt/coffee/tal-istanjata-maltese-ground-coffee/"
+    },
+    {
+      "n": "Vicky Coffee",
+      "city": "Victoria",
+      "d": "Buy Traditional Maltese Coffee €9.50 or single-origin pour-over bags.",
+      "web": "https://vickycoffee.com/",
+      "src": "https://vickycoffee.com/product/traditional-maltese-coffee/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First licensed coffee house",
+      "y": "1633",
+      "s": 1633,
+      "d": "Earliest documented coffee house was licensed in Vittoriosa.",
+      "src": "https://www.savina.com.mt/coffee/tal-istanjata-maltese-ground-coffee/"
+    },
+    {
+      "n": "Fifty-plus coffee houses",
+      "y": "1784",
+      "s": 1784,
+      "d": "Licensed coffee houses in the harbour towns had grown to well over 50.",
+      "src": "https://www.savina.com.mt/coffee/tal-istanjata-maltese-ground-coffee/"
+    },
+    {
+      "n": "Coffee cheaper than tea",
+      "y": "1824",
+      "s": 1824,
+      "d": "Coffee cost one shilling and 10 pence per pound, cheaper than tea.",
+      "src": "https://timesofmalta.com/article/from-turkish-slaves-starbucks-malta-growing-coffee-culture.1100152"
+    },
+    {
+      "n": "Caffe Cordina origins",
+      "y": "1837",
+      "s": 1837,
+      "d": "Cordina family began selling goods from Cospicua, later becoming Caffe Cordina.",
+      "src": "https://timesofmalta.com/article/from-turkish-slaves-starbucks-malta-growing-coffee-culture.1100152"
+    },
+    {
+      "n": "Caffe Cordina moves to Valletta",
+      "y": "1944",
+      "s": 1944,
+      "d": "Caffe Cordina opened at its present Republic Street, Valletta location.",
+      "src": "https://timesofmalta.com/article/from-turkish-slaves-starbucks-malta-growing-coffee-culture.1100152"
+    },
+    {
+      "n": "Starbucks enters Malta",
+      "y": "2019",
+      "s": 2019,
+      "d": "Starbucks opened its first Maltese outlet at Valletta Waterfront.",
+      "src": "https://timesofmalta.com/article/from-turkish-slaves-starbucks-malta-growing-coffee-culture.1100152"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:mt-8322d8ba"}
+}

@@ -1,0 +1,397 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "row"},
+      "say": {
+        "h": [
+          "Case",
+          "A small, single-room hut on low stone supports, plain unpainted walls, latanier-leaf thatch, one doorway and unglazed openings; natural brown.",
+          "B",
+          [41, 42]
+        ],
+        "l": ["Porter", "A worker on foot with a bundle.", "B", [24, 43]],
+        "b": ["Rowing boat", "A small craft carrying people ashore from the ship.", "B", [24, 43]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#b7c6b0",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "coral",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#54403a", "l": "basket"},
+      "b": {"k": "schooner"},
+      "t": ["dripmachine", "w", "#b8794a"],
+      "say": {
+        "w": [
+          "Kazak and penwar",
+          "Light cotton waist-length blouse with a long skirt, plain or patterned; kerchief over tied hair, simple sandals, little jewellery.",
+          "B",
+          [47, 48]
+        ],
+        "h": [
+          "Lakaz",
+          "Modest timber dwelling on short stone piers, steep sloping corrugated-iron roof, broad doors and windows, a small veranda; dark wood with pale limewash.",
+          "B",
+          [45, 46]
+        ],
+        "s": [
+          "Bazaar",
+          "Low street-front market shop, coral-limestone walls with timber framing, a corrugated-iron roof, open doorway and shuttered windows under a simple shade; pale limewash, dark wood, oil-lamp light.",
+          "B",
+          [31, 44]
+        ],
+        "l": ["Mule", "Dark-coated pack mule with a simple pack saddle and paired panniers.", "C", [49, 47]],
+        "b": ["", "Small wooden inter-island schooner.", "C", [49, 47]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "kameez",
+        "c": "#dccaa4",
+        "l": "wrapskirt",
+        "d": "#b7c6b0",
+        "n": "L",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "baggy",
+        "d": "#6f6558",
+        "s": "s",
+        "h": "felt",
+        "e": "#3b3a40",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#e2c36c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "coral",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "",
+          "Cotton smock with a wraparound sarong, locally made straw sun-hat, sandals; loose, lightweight working clothes.",
+          "B",
+          [48]
+        ],
+        "m": [
+          "",
+          "Hat, loose short-sleeved shirt and trousers; lightweight, practical Western-style working clothes.",
+          "B",
+          [48]
+        ],
+        "h": [
+          "Lakaz kreol",
+          "Small one- or two-room dwelling, timber or corrugated-iron walls, raised on squat stone footings; steep roof, broad door and window, bright paint.",
+          "B",
+          [52, 46]
+        ],
+        "s": [
+          "Boutik",
+          "Two storeys, ground-floor coral-rock blocks under lime plaster, residential attic above; steep roof, large double doors and windows, pastel-painted façade.",
+          "B",
+          [51, 46]
+        ],
+        "l": ["Lorry", "Motor truck for road transport.", "A", [53]],
+        "b": ["", "Motor launch Alouette, on the inter-island route.", "A", [53]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#eae0c8", "l": "skirt", "d": "#5f6672", "n": "K", "s": "s", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "shorts",
+        "d": "#8a6a4a",
+        "s": "s",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#7fa9a3",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": 1,
+        "o": "louvre",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "",
+          "Light T-shirt, knee-length skirt or simple day dress, sandals; modest town clothing in Victoria, with swimwear kept to the beach.",
+          "B",
+          [55, 56]
+        ],
+        "m": [
+          "",
+          "Light short-sleeved shirt, knee-length shorts and sandals for Victoria streets; light trousers suit evenings.",
+          "B",
+          [55, 56]
+        ],
+        "h": [
+          "Ti la kaz",
+          "Small bright-painted Creole home on four masonry stone blocks, with steps to an open varangue, steep roof, large doors and louvred windows; timber, cement, corrugated metal.",
+          "B",
+          [54]
+        ],
+        "l": ["Truck", "A road lorry carries point-to-point loads.", "B", [57, 35]],
+        "b": [
+          "Cargo boat",
+          "Locally made wood- or fibreglass-hulled vessel or landing craft moves break-bulk and containers among islands.",
+          "B",
+          [57, 35]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "q": 1,
+      "who": [{"g": "serve", "h": "sack", "r": "settler"}],
+      "pm": {
+        "g": "tunic",
+        "c": "#f6f0e1",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "r": "crop",
+        "f": "bare"
+      },
+      "th": ["seeds", "packets", "sack"],
+      "l_b": {"k": "galleon"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["water", "ship", "chairs", "surf"],
+      "at": [-4.6, 55.5],
+      "say": {
+        "w": [
+          "Twenty-eight arrive",
+          "Fifteen French men carry farm bundles; five enslaved Indian men, seven enslaved African men and one enslaved African woman disembark.",
+          "C",
+          [24, 25]
+        ],
+        "t": [
+          "Thélèmaque",
+          "A French brig, timber hull, two square-rigged masts, high bow and stern; larger than its small rowing boat. Coffee beans came in sackloads, with planting seed among bundles and farm equipment.",
+          "B",
+          [24, 26]
+        ],
+        "x": [0, "27 August 1770 is the settlers’ landing; coffee cultivation is dated about 1770.", [24, 26]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "coral",
+        "c": "#ead9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "r": "commissioner"}, {"g": "pour", "h": "plant", "r": "gardener"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "bare",
+        "x": [["jacket", "#ebe0c5"], ["vest", "#7c5a44"], ["tie", "#4a5a3a"]]
+      },
+      "th": ["fire", "packets", "seedling", "pot"],
+      "l_b": {"k": "steamer"},
+      "sky": "dawn",
+      "snd": ["water", "steam", "steps", "sack"],
+      "nm": "Government Pier, Victoria",
+      "at": [-4.617, 55.483],
+      "say": {
+        "p": [
+          "Government Pier, Victoria",
+          "A long, narrow quay reaches from Albert Street into Port Victoria; Queen’s warehouse stood at its landward corner. A low one-storey timber-and-coral store, corrugated-iron roof, loading door and shuttered windows.",
+          "B",
+          [27, 28]
+        ],
+        "w": [
+          "",
+          "Hooker sends seed from Kew; one Chief Commissioner, C. S. Salmon, receives it and reports about 150 plants; estate growers raise and set out the seedlings on Mahé.",
+          "C",
+          [29, 30]
+        ],
+        "t": [
+          "Messageries Maritimes mail steamer",
+          "It anchors offshore. Bring ashore a small protective box with paper-wrapped Kew seed, propagated young plants rather than a modern nursery tray.",
+          "C",
+          [29, 31]
+        ],
+        "x": [
+          1,
+          "Liberian coffee was present by the 1879 Kew report; local account says early 1880s. Mont Fleuri Botanical Garden began in 1901.",
+          [29, 32]
+        ]
+      }
+    },
+    "3": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "point", "h": "ledger"}],
+      "th": ["ink", "ledger"],
+      "sky": "day",
+      "snd": ["pen", "paper", "market", "voices"],
+      "at": [-4.62, 55.455]
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "point", "h": "pot"}, {"g": "point", "h": "cup"}],
+      "no": ["packets"],
+      "th": ["bottle", "cups", "filter"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["beans", "machine", "steam"],
+      "sg": "Seycafe",
+      "wd": "Seycafe",
+      "at": [-4.62, 55.455]
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "w": 0, "r": "porter"}, {"g": "point", "h": "pot", "w": 0, "r": "agent"}, {"g": "lift", "w": 0}],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "boot"},
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["sack", "scale", "letter"],
+      "l_b": {"k": "box"},
+      "l_l": {"k": "truck", "c": "#567f4d", "t": "#a5382b", "l": "container"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["sack", "paper", "gulls", "surf"],
+      "nm": "Mahé Quay, Victoria",
+      "at": [-4.623, 55.452],
+      "say": {
+        "p": [
+          "Mahé Quay, Victoria",
+          "Three long, single-storey transit sheds behind the 369-metre deck-on-pile quay; pale corrugated-metal walls, shallow pitched roofs, broad sliding doors and high vents; hard concrete apron, container stacks to the left, ship hull and water to the right.",
+          "C",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Two men: a porter lifts a sack from pallet to bay; a clearing agent checks the load and marks a clipboard.",
+          "C",
+          [37, 38]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Brown woven natural-fibre bags, about torso-high, beside a rectangular lined steel 20-foot container; a floor scale, forklift stacker and flatbed lorry occupy the concrete apron.",
+          "B",
+          [39, 35]
+        ],
+        "x": [0, "2024; Mahé Quay, Victoria.", [40, 35]]
+      }
+    }
+  },
+  "f": [
+    [1814, 1953, "flag-of-the-united-kingdom", "Union Flag (United Kingdom)", 0],
+    [1869, 1903, "flag-of-mauritius-18691906", "Flag of British Mauritius", 0],
+    [1903, 1961, "flag-of-seychelles-19031961", "Flag of the Crown Colony of Seychelles", 2.2],
+    [2000, 9999, "flag-of-seychelles", "Flag of Seychelles", 0]
+  ]
+}

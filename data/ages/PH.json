@@ -1,0 +1,557 @@
+{
+  "ages": {
+    "1700": {
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "p": "stripe",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "q": "stripe",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "court",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#5f5a58", "b": "buffalo", "l": "sack"},
+      "b": {"k": "row"},
+      "say": {
+        "m": [
+          "Baro",
+          "Loose coarse blue or blue-and-white-striped shirt over knee-length trousers, sleeves rolled for work; putong kerchief on the head, simple sandals, short dark hair, clean-shaven.",
+          "B",
+          [44, 54]
+        ],
+        "h": [
+          "Bahay kubo",
+          "Small raised one-room hut on wooden posts, woven bamboo and nipa walls, slatted floor, broad windows, steep thatched hipped roof, open shaded space below.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Alcaicería",
+          "Two-storey octagonal market with shop fronts opening onto a central courtyard and transient merchant lodgings; timber-framed doors face the court.",
+          "B",
+          [50, 51]
+        ],
+        "l": [
+          "Bullcart",
+          "Low two-wheeled wooden cart loaded with coffee sacks, drawn by a carabao over rough roads.",
+          "B",
+          [55, 56]
+        ],
+        "b": ["Casco", "Shallow-draft wooden river freight boat.", "B", [55, 56]]
+      }
+    },
+    "1850": {
+      "m": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "cone",
+        "e": "#dcbd7c",
+        "r": "topknot",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#5f5a58", "b": "buffalo"},
+      "b": {"k": "schooner"},
+      "say": {
+        "m": [
+          "Camisa de chino",
+          "Loose, collarless rough-cotton shirt, worn untucked; durable drawstring salawal, plain or checked, to the lower leg; woven rattan or bamboo salakot; short hair or topknot; barefoot, or wooden bakya.",
+          "B",
+          [58]
+        ],
+        "h": [
+          "Bahay kubo",
+          "Small raised dwelling on posts, with woven bamboo walls, a steep nipa-thatch roof, broad open windows and a slatted floor; natural straw, bamboo and wood colours.",
+          "B",
+          [38, 57]
+        ],
+        "l": ["Carabao-drawn cart", "Farm cart carrying coffee berries along Lipa’s streets.", "B", [10, 43]],
+        "b": ["", "Coastal cargo boat.", "B", [10, 43]]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#b7c6b0", "n": "M", "s": "s", "r": "bun"},
+      "m": {"g": "polo", "c": "#eae0c8", "l": "trouser", "d": "#b9a472", "s": "s", "h": "felt", "e": "#433f49", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt", "awn"],
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Day dress",
+          "Cotton shirtwaist with short sleeves and a printed, calf-length skirt; dark hair pinned back, bare head, plain low shoes and little jewellery.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "Polo",
+          "Light cotton short-sleeved shirt with collar, khaki or cotton trousers, woven sun hat, short dark hair, clean-shaven face and plain leather shoes.",
+          "B",
+          [63, 64]
+        ],
+        "h": [
+          "Bahay kubo",
+          "Small raised house on posts, bamboo and timber walls, steep nipa-palm roof, broad eaves and open or awning-like windows; natural tan and brown.",
+          "B",
+          [59, 60]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "K",
+        "s": "s",
+        "r": "curl",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "polo", "c": "#ccd2b3", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "sash",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Blusa and saya",
+          "Bright short-sleeved blouse with shoulder pads and a knee-length skirt in light cotton or polyester; bareheaded, curled hair, small earrings and flat sandals.",
+          "B",
+          [64, 66]
+        ],
+        "m": [
+          "Polo-barong",
+          "Short-sleeved, front-opening cotton or polyester shirt with a small geometric design, worn over dark trousers; bareheaded, short hair, clean-shaven, in simple sandals.",
+          "B",
+          [67, 68]
+        ],
+        "h": [
+          "Bahay kubo",
+          "Small raised timber-and-bamboo house, slatted openings and steep nipa roof; by this period corrugated grey iron roofing and some hollow-block walls also appeared.",
+          "B",
+          [65]
+        ],
+        "l": ["Six-wheel straight truck", "Secondhand Japanese diesel lorry with six wheels and a cargo bed.", "B", [69, 70]],
+        "b": ["", "Scheduled inter-island freight liner.", "B", [69, 70]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "shorts", "d": "#50719a", "s": "s"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Kamiseta",
+          "Short-sleeved T-shirt with fitted maong jeans; long black hair, sneakers or tsinelas.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "Kamiseta or white sando",
+          "Short-sleeved top with maong shorts or jeans and rubber tsinelas; a plain, practical working-day outfit.",
+          "B",
+          [75, 74]
+        ],
+        "h": [
+          "Bahay",
+          "Usually a single-storey family house, concrete or brick outer walls, galvanized-metal roof, ordinary door and window openings; gray concrete and silver roofing.",
+          "B",
+          [71, 72]
+        ],
+        "l": ["Six-wheel rigid truck", "Cab and enclosed cargo body, carrying goods by road.", "B", [76, 77]],
+        "b": ["RoRo ferry", "Steel vehicle-carrying vessel for inter-island routes.", "B", [76, 77]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "beach",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#7d9b72",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "plant", "w": 0, "r": "planter"},
+        {"g": "plant", "w": 0},
+        {"g": "point", "h": "basket", "w": 0}
+      ],
+      "sex": "m",
+      "no": ["cups", "trophy"],
+      "th": ["scroll", "money", "seedling", "basket", "hoe"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "insects"],
+      "nm": "Jala-Jala estate, Jalajala, Rizal",
+      "at": [14.353, 121.323],
+      "say": {
+        "p": [
+          "Jala-Jala estate, Jalajala, Rizal",
+          "The lake-facing hewn-stone house stands above a green shore; woods and hills behind, with coffee, rice and sugar fields, pasture and a village.",
+          "C",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Paul de la Gironière supervises Filipino fieldworkers planting seedlings, with local hands carrying baskets and mattocks; a work crew. Men wear loose light cotton barong, trousers, woven salakot or putong, bare feet or sandals.",
+          "C",
+          [37, 39]
+        ],
+        "t": [
+          "Royal coffee premium",
+          "The 1828 decree promised 8,000 piasters, cash rather than a medal or cup; shaded seedbeds and young green coffee plants 12–18 inches tall, in rows 3 yards apart and 2 yards between plants, plus a mattock, waist basket and carabao.",
+          "B",
+          [37, 10]
+        ],
+        "x": [1, "Gironière’s documented award was 27 June 1837, not 1828.", [37, 40]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#7d7470",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "point", "h": "plant"}],
+      "pw": {"g": "blouse", "c": "#eae0c8", "l": "skirt", "d": "#8a6a4a", "n": "L", "h": "kerchief", "e": "#e3cf9f"},
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["sack", "leaves", "birds", "voices"],
+      "nm": "Amadeo coffee plots, Amadeo, Cavite",
+      "at": [14.171, 120.924],
+      "say": {
+        "p": [
+          "Amadeo coffee plots, Amadeo, Cavite",
+          "Rows follow the sloping upland over volcanic soil, retaining shade trees; a small raised timber-and-bamboo nipa hut sits beyond a dirt clearing.",
+          "C",
+          [41, 38]
+        ],
+        "w": [
+          "",
+          "A Filipino planting crew sets seedlings while a farm overseer directs; local day-wage or sharecropping workers, not enslaved. Men wear loose white cotton barongs, brown trousers, salakots or putong, bare feet.",
+          "C",
+          [10, 39]
+        ],
+        "t": [
+          "Coffee seedlings (Liberica claim disputed)",
+          "Small green seedlings in shade, not mature 15–20-foot trees; a mattock and waist-hung woven basket for later cherry picking, plus a carabao. Parallel lines about one braza apart, following nearby Batangas practice.",
+          "C",
+          [42, 10]
+        ],
+        "x": [1, "The 1876 planting was in Amadeo, Cavite. Whether it was Liberica is disputed.", [42, 10]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#a9a8a2",
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "w": 0, "r": "porter"}],
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["sack", "sugar"],
+      "l_b": {"k": "barge", "w": 1},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze", "wind"],
+      "snd": ["sack", "paper", "steps", "ship"],
+      "nm": "Port of Manila, Manila",
+      "at": [14.597, 120.954],
+      "say": {
+        "p": [
+          "Port of Manila, Manila",
+          "A broad stone quay fronts a low, one-storey camarin: masonry walls, pale limewash, gray galvanized roof, wide timber loading doors and high grilled windows.",
+          "B",
+          [10, 43]
+        ],
+        "w": [
+          "",
+          "Two male porters hoist sacks; one male clerk checks a ledger. All wear loose white or blue-striped cotton barongs and dark cotton trousers; one porter wears a woven salakot, the other a putong; short black hair, bare feet or chinelas.",
+          "B",
+          [39, 44]
+        ],
+        "t": [
+          "Coffee sack",
+          "Waist-high, coarse tan woven-fibre bag, rounded sides and tied neck; steam crane: black iron jib, chain and hook, taller than a man; casco lighter: low wooden hull with oars; coastal steamer: dark hull, deck, mast and funnel.",
+          "B",
+          [45, 43]
+        ],
+        "x": [
+          0,
+          "Manila was the export port; plantations and crop conversion were in Batangas; pest-driven decline began in 1889.",
+          [10, 43]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "who": [
+        {"g": "point", "h": "pot", "w": 0, "r": "grower"},
+        {"g": "hoe", "h": "hoe", "w": 0},
+        {"g": "walk", "h": "branch", "w": 0}
+      ],
+      "sex": "m",
+      "th": ["money", "pot", "hoe", "branch"],
+      "sky": "grey",
+      "wx": ["rain"],
+      "snd": ["rain", "leaves", "paper", "hoe"],
+      "nm": "Lipa Coffee Plantations, Lipa, Batangas",
+      "at": [13.941, 121.163],
+      "say": {
+        "p": [
+          "Lipa Coffee Plantations, Lipa, Batangas",
+          "After, yellowing, defoliated bushes and bare rows. Cleared plots carry sugarcane, rice, corn or abaca; earth paths and drying yards cross the ground.",
+          "B",
+          [10, 46]
+        ],
+        "w": [
+          "Two male growers",
+          "One turns a spotted leaf to inspect its underside; the other pulls a dead shrub with a hoe. They wear loose white or blue cotton baro, dark trousers, woven salakot, short black hair, bare feet or chinelas.",
+          "B",
+          [10, 39]
+        ],
+        "t": [
+          "Coffee leaf rust, Hemileia vastatrix",
+          "Pale-yellow flecks above leaves; round yellow-orange, dusty pustules beneath, coin-sized by May–June rain. Spores spread plant to plant with water; leaves dry and fall, branches bare, cherries fail.",
+          "B",
+          [10, 47]
+        ],
+        "x": [1, "Philippine rust reported in 1890; Batangas leaf damage described in 1891.", [10, 46]]
+      }
+    },
+    "5": {
+      "who": [{"g": "lift", "h": "branch", "r": "researcher"}, {"g": "point"}, {"g": "walk", "h": "pen"}],
+      "sky": "day",
+      "snd": ["leaves", "birds", "voices", "insects"]
+    },
+    "6": {
+      "in": "office",
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "official"},
+        {"g": "read", "h": "ledger", "r": "clerk"},
+        {"g": "write", "h": "pen"}
+      ],
+      "th": ["ledger", "ink"],
+      "sky": "grey",
+      "snd": ["paper", "steps", "voices", "pen"],
+      "wd": "International Coffee Agreement, 1976",
+      "o": "GB",
+      "at": [51.518, -0.137],
+      "say": {"x": [0, "Signed 12 September; accession effective 14 October 1980.", [48, 49]]}
+    }
+  },
+  "f": [
+    [1821, 1873, "flag-of-spain-1785-1873-and-1875-1931", "Spanish East Indies (Spain)", 0],
+    [1874, 1898, "flag-of-spain-1785-1873-and-1875-1931", "Spanish East Indies", 0],
+    [1946, 1985, "flag-of-the-philippines-19361985-19861998", "Flag of the Philippines", 0],
+    [2000, 9999, "flag-of-the-philippines", "Flag of the Philippines", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "1960": {
+          "w": {
+            "g": "blouse",
+            "c": "#d9c49a",
+            "l": "skirt",
+            "d": "#8a6a4a",
+            "n": "M",
+            "r": "long",
+            "x": [["jacket", "#6f6558"], ["ear", "#d9a93c"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "row",
+            "f": 1,
+            "w": "brick",
+            "c": "#ecd9b4",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "d": "#f3ead6",
+            "x": ["tab"],
+            "z": "m"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "f": 1,
+            "w": "brick",
+            "c": "#efe6d2",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "x": ["sign", "lamp"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "t": ["filter", "m", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "Softly tailored trouser suit and blouse, in beige or dark colours; bareheaded, loose shoulder-length hair, leather slingback shoes and small earrings.",
+              "B",
+              [
+                "https://www.aberdeencity.gov.uk/AAGM/museum-from-home/blogs/1990s-fashion",
+                "https://fashion-era.com/fashion-history/1990s-fashion-history"
+              ]
+            ],
+            "h": [
+              "Terraced house",
+              "Two storeys, brick or rendered walls, pitched tiled roof, front door and double-glazed windows, often white-framed; a modest family-sized urban home.",
+              "B",
+              [
+                "https://www.flettons.com/a-comprehensive-guide-to-buying-a-1990s-property-typical-defects-hazards-and-characteristics",
+                "https://historicengland.org.uk/images-books/publications/conserving-georgian-victorian-terraced-housing/heag277-conserving-georgian-and-victorian-terraced-housing"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront beneath upper brick storeys, with a painted signboard, glazed door and broad misted windows, a closed door, simple dark trim and one wall lamp.",
+              "B",
+              [
+                "https://flashbak.com/a-look-inside-london-cafes-and-greasy-spoons-in-the-early-1990s-468517",
+                "https://www.shutterstock.com/editorial/image-editorial/cafe-nero-coffee-shop-311284aw"
+              ]
+            ],
+            "l": [
+              "38-tonne articulated lorry",
+              "Five axles, box trailer, black tyres, commonly a white cab and pale trailer.",
+              "C",
+              [
+                "https://researchbriefings.files.parliament.uk/documents/RP99-42/RP99-42.pdf",
+                "https://publications.parliament.uk/pa/cm199900/cmselect/cmenvtra/296/29605.htm"
+              ]
+            ],
+            "b": [
+              "",
+              "Coastal cargo ship: Steel-hulled freighter.",
+              "C",
+              [
+                "https://researchbriefings.files.parliament.uk/documents/RP99-42/RP99-42.pdf",
+                "https://publications.parliament.uk/pa/cm199900/cmselect/cmenvtra/296/29605.htm"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

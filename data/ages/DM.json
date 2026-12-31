@@ -1,0 +1,549 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "wrapskirt",
+        "d": "#ebe0c5",
+        "n": "L",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "f": "bare",
+        "x": [["jacket", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#ebe0c5",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "bare",
+        "x": [["jacket", "#ebe0c5"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Chemise, jacket, wrapper and petticoat",
+          "Loose coarse linen or cotton, off-white or brown; plain work hat over bound hair, bare feet, little jewellery.",
+          "B",
+          [40, 41]
+        ],
+        "m": [
+          "Frock, jacket and trousers",
+          "Loose coarse linen or cotton, whitish or brownish; plain work hat, close-cropped hair, clean-shaven face, bare feet.",
+          "B",
+          [40, 41]
+        ],
+        "h": [
+          "Ti kai",
+          "Small one-room, single-storey hut on a raised base; plank or wattle-and-daub walls, thatch roof, plank floor, a door and sometimes small windows; brown timber, pale daub, straw-brown roof.",
+          "B",
+          [25]
+        ]
+      }
+    },
+    "1850": {
+      "w": {"g": "dress", "c": "#dccaa4", "n": "L", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Robe",
+          "A bright calico dress with a long train looped up by a waist cord over one undergarment; a bright bandanna wraps the head, and she goes barefoot.",
+          "A",
+          [44, 31]
+        ],
+        "h": [
+          "Ti kai",
+          "A small, usually two-room wooden cottage with a steep half-hip roof, simple shuttered windows and a swept yard.",
+          "B",
+          [42, 43]
+        ],
+        "l": ["Foot porter", "A person carrying a 40–60 lb load over rough bridle paths.", "A", [45, 46]],
+        "b": ["", "Sailing boat or coasting steamer.", "A", [45, 46]]
+      }
+    },
+    "1960": {
+      "m": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "hip",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": 1,
+        "o": "louvre",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "hip",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": 1,
+        "o": "louvre",
+        "x": ["ver", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "m": [
+          "",
+          "White or pale untucked shirt-jack, square-cut hem and four large pockets, dark flared trousers, short natural hair with sideburns, bareheaded, low leather shoes; clean-shaven.",
+          "B",
+          [50, 51]
+        ],
+        "h": [
+          "Ti kai",
+          "Compact one-storey rectangular timber house, local hardwood plank walls, steep half-hipped galvanized roof, louvred windows with wooden shutters; roughly 16 × 18 feet, natural wood or faded paint.",
+          "B",
+          [42, 49]
+        ],
+        "s": [
+          "Boutik",
+          "Two-storey Creole frontage, stone ground-floor shop with timber door and display windows, upper wooden verandah beneath a steep corrugated half-hip roof, jalousie shutters, pale painted walls and a small wall lamp.",
+          "B",
+          [47, 48]
+        ],
+        "l": [
+          "Lorry",
+          "Small open-bed commercial truck on four rubber wheels, weathered painted cab carrying baskets and produce.",
+          "B",
+          [35, 52]
+        ],
+        "b": ["", "Coastal cargo vessel, with harbor lighters transferring freight.", "B", [35, 52]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "shorts", "d": "#50719a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "d": "#b0493a",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "pickup", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["sock", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Casual shirt",
+          "Light, short-sleeved cotton with lightweight shorts or slacks; uncovered head, hair tied back, flat sandals, small earrings.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "Casual shirt",
+          "Light, short-sleeved cotton with lightweight shorts or jeans or slacks; bareheaded, close-cropped hair, clean-shaven, sandals or tennis shoes.",
+          "B",
+          [54, 55]
+        ],
+        "h": [
+          "Concrete-block house",
+          "Usually one or two storeys, painted masonry walls, glass windows, and a gable roof of corrugated metal; a compact family dwelling.",
+          "B",
+          [53, 49]
+        ],
+        "s": [
+          "Ruins Rock Café",
+          "Historic stone frontage, brightly coloured shutters around windows, and a street-level entrance; the stone exterior faces King George V Street.",
+          "A",
+          [20]
+        ],
+        "l": [
+          "Open pickup truck",
+          "Four-wheel road vehicle carrying farm produce in crates or sacks toward town and port.",
+          "B",
+          [56, 57]
+        ],
+        "b": ["", "Cargo ship.", "B", [56, 57]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "lava",
+        "c": "#7d7470",
+        "u": "stone",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "serve", "h": "box", "w": 0, "r": "settler"}, {"g": "serve", "w": 0, "r": "worker"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "turban",
+        "e": "#efe4c9",
+        "f": "bare",
+        "x": [["vest", "#8d7c68"]]
+      },
+      "sex": "m",
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "ship", "chairs", "steps"],
+      "nm": "Soufriere Bay, Soufriere",
+      "at": [15.232, -61.36],
+      "say": {
+        "p": [
+          "Soufriere Bay, Soufriere",
+          "Open volcanic cove and narrow rough landing; behind it a one-storey plank house, palm-thatch roof, pale walls, one door and shuttered windows; steep green slopes rise on both sides, with dark stone-and-sand ground.",
+          "C",
+          [23, 24]
+        ],
+        "w": [
+          "",
+          "Three figures: one French settler brings the plant; two enslaved African men receive and carry it ashore. Settler: linen shirt, muted waistcoat, knee breeches, stockings, buckled shoes, dark tricorne, tied hair.",
+          "B",
+          [0, 23]
+        ]
+      }
+    },
+    "1": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "d": "#7d9b72",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "serve", "h": "box", "w": 0, "r": "settler"}, {"g": "serve", "h": "pot", "w": 0, "r": "worker"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "turban",
+        "e": "#efe4c9",
+        "f": "bare",
+        "x": [["vest", "#eae0c8"]]
+      },
+      "sex": "m",
+      "th": ["seeds"],
+      "sky": "day",
+      "snd": ["surf", "steps"],
+      "nm": "Soufriere Bay, Soufriere",
+      "at": [15.232, -61.36],
+      "say": {
+        "p": [
+          "Soufriere Bay, Soufriere",
+          "Open volcanic cove and narrow rough landing; a low one-storey timber house inland, pale daub walls, steep thatch roof, central door and shuttered windows; green slopes frame the bay, dark stony ground meets the water.",
+          "C",
+          [23, 24]
+        ],
+        "w": [
+          "",
+          "Three figures: a French settler transfers Arabica seeds; two enslaved African men receive them for planting. Settler: white linen shirt, light waistcoat, knee breeches, stockings, leather shoes, dark tricorne, tied hair.",
+          "B",
+          [0, 23]
+        ],
+        "x": [1, "1743 is a crop benchmark, not a verified introduction date.", [0, 23]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#96693f",
+        "w2": "plank",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [
+        {"g": "lift", "h": "branch", "r": "picker"},
+        {"g": "pour", "h": "basket", "r": "carrier"},
+        {"g": "rake", "h": "branch"}
+      ],
+      "th": ["basket", "branch", "tray", "sugar"],
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["leaves", "paper", "chairs", "beans"],
+      "nm": "Morne Patate estate house, Soufriere",
+      "at": [15.227, -61.356],
+      "say": {
+        "p": [
+          "Morne Patate estate house, Soufriere",
+          "Earlier records give 55 × 40 ft; two storeys, gray masonry below, brown timber above, four balanced windows around a door, wooden-shingle roof and galleries; boucan left, drying glacée right, volcanic slope.",
+          "B",
+          [25, 26]
+        ],
+        "x": [0, "1827 estate return: 121 enslaved people; 25,075 lb coffee.", [25, 27]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "w2": "plank",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "r": "grower"},
+        {"g": "rake", "h": "blade", "w": 1},
+        {"g": "plant", "h": "plant", "r": "planter"}
+      ],
+      "th": ["seedling", "hoe"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "hoe", "beans"],
+      "nm": "St Aroment Estate, Roseau",
+      "say": {
+        "p": [
+          "St Aroment Estate, Roseau",
+          "A modest two-storey house, masonry ground floor, timber upper, four balanced windows around a door, wooden-shingle roof; lower volcanic slope, coffee squares and lime-tree shelter rows on either side; failing Arabica cleared for Liberian seedlings.",
+          "B",
+          [26, 28]
+        ],
+        "t": [
+          "Coffee white-fly leaf-miner, Cemiostoma coffeellum",
+          "Tiny dull-white/pale-gray moth; larva mines between leaf skins, leaving brown patches that crack and curl; wood/grass smoke was proposed against it.",
+          "B",
+          [28, 29]
+        ],
+        "x": [1, "Kew seedlings sent in 1874; 10,877 lb is reported for 1877, and blight began earlier.", [28, 30]]
+      }
+    },
+    "4": {
+      "out": "beach",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "r": "porter"}, {"g": "weigh", "r": "clerk"}],
+      "no": ["crane"],
+      "th": ["sack", "scale"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["steps", "sack", "cups", "water"],
+      "nm": "Roseau Bayfront, Roseau",
+      "at": [15.298, -61.389],
+      "say": {
+        "p": [
+          "Roseau Bayfront, Roseau",
+          "Broad open landing; a low, single-storey timber warehouse with weathered brown boards, a shingle roof, wide double doors and small shuttered windows; market lane behind, beach and sea in front, packed sand and cobbles.",
+          "C",
+          [31, 32]
+        ],
+        "x": [1, "Dominica, not Liberia; 1896 total coffee exports: 25,786 lb.", [33, 28]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#7d5736",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "r": "farmer"}, {"g": "point", "h": "scroll"}],
+      "th": ["branch", "letter"],
+      "sky": "day",
+      "wx": ["rain", "wind"],
+      "snd": ["wind", "leaves", "machine"],
+      "nm": "Roseau, Dominica",
+      "wd": "HURRICANE “DAVID",
+      "at": [15.298, -61.389],
+      "say": {
+        "p": [
+          "Roseau, Dominica",
+          "A narrow, single-storey wooden house with dark weatherboards, galvanized-silver roof, wooden door and shuttered windows; coffee shrubs and shade trees flank it, on rain-dark sloping ground strewn with snapped limbs and loose roofing.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Coffee shrubs",
+          "Waist-high green bushes with snapped limbs and ragged, browning leaves; taller shade trees splintered or uprooted, crowns laid downwind; galvanized roof sheets bent and scattered beside a person on muddy ground.",
+          "B",
+          [34, 36]
+        ],
+        "x": [0, "Dominica, 29 August 1979.", [35, 32]]
+      }
+    },
+    "6": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "walk", "r": "operator"},
+        {"g": "pour", "h": "branch", "r": "grower"},
+        {"g": "point", "h": "pot", "r": "roaster"}
+      ],
+      "th": ["roaster", "bottle", "branch", "hoe", "basket"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["machine", "birds", "water", "leaves"],
+      "nm": "One Mile Coffee Plant, Portsmouth",
+      "say": {
+        "p": [
+          "One Mile Coffee Plant, Portsmouth",
+          "Fenced 1.5-acre site around a concrete slab; grey walls, open hardstand on both sides, compacted-earth forecourt.",
+          "B",
+          [0, 37]
+        ],
+        "t": [
+          "Coffee-processing line",
+          "Donated industrial machinery, 2,000-tonne annual capacity; a waist-high steel hopper, short belt and enclosed drum roaster, dull grey.",
+          "B",
+          [0, 38]
+        ]
+      }
+    },
+    "7": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "lattice",
+        "z": "l"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "r": "grower"},
+        {"g": "serve", "h": "sack"},
+        {"g": "point", "h": "blade", "r": "worker"}
+      ],
+      "th": ["seedling", "sack", "branch"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "type", "birds", "voices"],
+      "nm": "Coffee Propagation Centre, One Mile, Portsmouth",
+      "say": {
+        "p": [
+          "Coffee Propagation Centre, One Mile, Portsmouth",
+          "A nursery shade-house beside it, gravel soil and banana-planted slope beyond.",
+          "B",
+          [0, 39]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1725, 1763, "royal-standard-of-the-king-of-france", "France", 0],
+    [1763, 1778, "flag-of-great-britain-17071800", "Great Britain", 0],
+    [1778, 1784, "royal-standard-of-the-king-of-france", "France", 0],
+    [1784, 1801, "flag-of-great-britain-17071800", "Great Britain", 0],
+    [1801, 1827, "flag-of-the-united-kingdom-1-2", "United Kingdom", 0],
+    [1874, 1875, "flag-of-the-united-kingdom-1-2", "United Kingdom flag", 0],
+    [1875, 1896, "flag-of-leeward-islands-18711952", "British Leeward Islands flag", 0],
+    [1978, 1981, "flag-of-dominica-19781981", "National flag of Dominica", 0],
+    [2000, 9999, "flag-of-dominica", "National Flag of Dominica", 0]
+  ]
+}

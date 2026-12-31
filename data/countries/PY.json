@@ -1,0 +1,831 @@
+{
+  "iso": "PY",
+  "name": "Paraguay",
+  "region": "Americas",
+  "sub": "South America",
+  "grows": "yes",
+  "culture": "Paraguay’s coffee culture began with 19th-century plantations near Asunción and Altos, expanded in the 1960s–70s, then collapsed after rust, low prices and soy expansion. The country is primarily an infusion nation: tereré, mate and cocido dominate daily life, while specialty coffee has grown since 2015 through micro-roasters, barista training and festivals.",
+  "cultureSrc": "https://perfectdailygrind.com/es/2021/01/19/cafe-de-especialidad-en-paraguay-reviviendo-la-historia/",
+  "growing": "Paraguay produced 363 tonnes of green coffee in 2024, an FAO-imputed figure; main growing regions are Canindeyú, Cordillera, Amambay, Alto Paraná and Concepción.",
+  "growingSrc": "https://husfarm.com/production/coffee/paraguay/",
+  "capital": "Asuncion",
+  "lang": "es-MX",
+  "top": 555,
+  "beans": [
+    {
+      "n": "Mundo Novo",
+      "sp": "Coffea arabica",
+      "where": "Canindeyú",
+      "note": "Arabica variation reported by Café Guarania as grown at low elevation around Canindeyú, about 600 m.",
+      "src": "https://perfectdailygrind.com/es/2021/01/19/cafe-de-especialidad-en-paraguay-reviviendo-la-historia/",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Canindeyú and Cordillera",
+      "note": "Likely variety in small Canindeyú and Cordillera plantations according to a coffee expert.",
+      "src": "https://www.forbes.com.py/negocios/paraguay-busca-construir-su-identidad-cafetera-pequenos-cultivos-interior-pais-n100071",
+      "shape": "arabica"
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Eastern production areas generally",
+      "note": "Listed among Paraguay’s grown arabica varieties.",
+      "src": "https://brewlogy.com/country/paraguay/",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Eastern production areas generally",
+      "note": "Listed among Paraguay’s grown arabica varieties.",
+      "src": "https://brewlogy.com/country/paraguay/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Eastern production areas generally",
+      "note": "Listed among Paraguay’s grown arabica varieties.",
+      "src": "https://brewlogy.com/country/paraguay/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "where": "Eastern highland regions generally",
+      "note": "Listed as an arabica variety grown in Paraguay.",
+      "src": "https://keithlyons.org/coffee-origins/paraguay",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Canephora",
+      "sp": "Robusta",
+      "where": "Canindeyú, Amambay and Cordillera",
+      "note": "Produced in quantity historically; cup notes include tobacco, grass and peanut.",
+      "src": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/la-estacion-del-cafe-1814691.html",
+      "shape": "robusta"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Robusta",
+      "where": "Lower eastern areas, including Corpus Christi zone",
+      "note": "Grown at lower altitudes and valued for pest and disease resistance.",
+      "src": "https://blog.agrobay.com.py/index.php/2023/10/24/el-renacimiento-del-cafe-paraguayo/",
+      "shape": "robusta"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:alto-parana-paraguay",
+      "n": "Alto Paraná",
+      "x": 3.583,
+      "y": -2.17,
+      "area": "Alto Paraná department.",
+      "alt": "200–600 m in eastern highlands.",
+      "lo": 200,
+      "hi": 600,
+      "harvest": "May–August.",
+      "months": [5, 6, 7, 8],
+      "proc": "Natural or washed.",
+      "vars": "Typica, Caturra and Catimor are listed.",
+      "cup": "Smooth, low-acidity, full-bodied with chocolate, nuts, earth and caramel.",
+      "near": "Alto Parana (Ciudad del Este)",
+      "lat": -25.50972,
+      "lon": -54.61111,
+      "visit": "Travel to small-scale eastern farms; coffee-tour infrastructure is minimal.",
+      "src": "https://keithlyons.org/coffee-origins/paraguay"
+    },
+    {
+      "id": "region:altos-cordillera-paraguay",
+      "n": "Altos, Cordillera",
+      "x": 1.135,
+      "y": -1.872,
+      "area": "Altos and San Bernardino in Cordillera.",
+      "harvest": "May–August.",
+      "months": [5, 6, 7, 8],
+      "proc": "A small local roaster processes coffee; legacy trees are found around homes and streams.",
+      "vars": "Canephora historically, with probable current arabica.",
+      "cup": "Canephora is described as tobacco, grass and peanut; arabica as citrus, fruit and spice.",
+      "near": "Altos",
+      "lat": -25.26263,
+      "lon": -57.25443,
+      "visit": "Look for legacy plants along streams and visit Caio Café’s Altos coffee story.",
+      "src": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/la-estacion-del-cafe-1814691.html"
+    },
+    {
+      "id": "region:amambay-paraguay",
+      "n": "Amambay",
+      "x": 2.602,
+      "y": 0.897,
+      "area": "Amambay department near the Brazilian border.",
+      "harvest": "May–August.",
+      "months": [5, 6, 7, 8],
+      "vars": "Canephora was produced in quantity.",
+      "cup": "Robusta/Canephora can taste of tobacco, grass and peanut.",
+      "near": "Amambay (Pedro Juan Caballero)",
+      "lat": -22.54722,
+      "lon": -55.73333,
+      "visit": "Part of the eastern coffee belt; look for old robusta trees and small farms.",
+      "src": "https://www.abc.com.py/edicion-impresa/suplementos/abc-revista/la-estacion-del-cafe-1814691.html"
+    },
+    {
+      "id": "region:asuncion-limpio-early-zone-paraguay",
+      "n": "Asunción–Limpio early zone",
+      "x": 0.77,
+      "y": -1.894,
+      "area": "Near Asunción and Limpio.",
+      "near": "Asunción",
+      "lat": -25.28646,
+      "lon": -57.647,
+      "visit": "Historical origin point; trace early plantations in the capital region's history.",
+      "src": "https://en.wikipedia.org/wiki/Coffee_production_in_Paraguay"
+    },
+    {
+      "id": "region:bella-vista-fram-itapua-paraguay",
+      "n": "Bella Vista–Fram, Itapúa",
+      "x": 2.678,
+      "y": -3.731,
+      "area": "Around Bella Vista and Fram in Itapúa.",
+      "harvest": "May–August.",
+      "months": [5, 6, 7, 8],
+      "proc": "Washed or dry processing, depending on the producer.",
+      "vars": "Arabica at higher areas; robusta at lower areas.",
+      "cup": "Described generally as high-quality eastern Paraguayan coffee.",
+      "near": "Bella Vista",
+      "lat": -27.05,
+      "lon": -55.55,
+      "visit": "Seek small farms in the Itapúa coffee corridor; tour infrastructure is limited.",
+      "src": "https://blog.agrobay.com.py/index.php/2023/10/24/el-renacimiento-del-cafe-paraguayo/"
+    },
+    {
+      "id": "region:caaguazu-paraguay",
+      "n": "Caaguazú",
+      "x": 2.282,
+      "y": -2.101,
+      "area": "Caaguazú department.",
+      "alt": "200–600 m in eastern highlands.",
+      "lo": 200,
+      "hi": 600,
+      "harvest": "May–August.",
+      "months": [5, 6, 7, 8],
+      "proc": "Natural or washed.",
+      "vars": "Typica, Caturra and Catimor are listed.",
+      "cup": "Smooth, low-acidity, full-bodied with chocolate and nut notes.",
+      "near": "Caaguazú",
+      "lat": -25.47104,
+      "lon": -56.01603,
+      "visit": "Combine farm visits with eastern Paraguay road trips; tours are limited.",
+      "src": "https://keithlyons.org/coffee-origins/paraguay"
+    },
+    {
+      "id": "region:concepcion-paraguay",
+      "n": "Concepción",
+      "x": 0.984,
+      "y": 0.042,
+      "area": "Concepción department.",
+      "near": "Concepción",
+      "lat": -23.39985,
+      "lon": -57.43236,
+      "visit": "Historically part of the 1974 coffee-growing map; visit as a legacy zone.",
+      "src": "https://www.abc.com.py/economia/2023/10/11/aun-producen-cafe-artesanal-en-la-zona-de-corpus-christi/"
+    },
+    {
+      "id": "region:corpus-christi-canindeyu-paraguay",
+      "n": "Corpus Christi, Canindeyú",
+      "x": 3.417,
+      "y": -0.648,
+      "area": "Corpus Christi and nearby small farms in Canindeyú.",
+      "alt": "About 600 m in the Canindeyú peaks.",
+      "lo": 600,
+      "hi": 600,
+      "harvest": "May–August, the national season given for eastern Paraguay.",
+      "months": [5, 6, 7, 8],
+      "proc": "Natural fermentation and sun drying.",
+      "vars": "Historical Canephora; current small-farm arabica also reported.",
+      "cup": "Low acidity, high sweetness and dark-chocolate notes.",
+      "near": "Corpus Christi",
+      "lat": -24.03333,
+      "lon": -54.83333,
+      "visit": "Visit working 3–5 ha farms, see sun-drying and buy artisanal roasted or ground coffee.",
+      "src": "https://infonegocios.com.py/conosur/cafe-guarania-una-marca-de-cafe-nacional-si-hecho-en-paraguay"
+    },
+    {
+      "id": "region:guaira-paraguay",
+      "n": "Guairá",
+      "x": 1.876,
+      "y": -2.413,
+      "area": "Guairá department.",
+      "near": "Guaira (Villarrica)",
+      "lat": -25.78056,
+      "lon": -56.44861,
+      "visit": "Historically part of the 1974 coffee-growing map; visit as a legacy zone.",
+      "src": "https://www.abc.com.py/economia/2023/10/11/aun-producen-cafe-artesanal-en-la-zona-de-corpus-christi/"
+    },
+    {
+      "id": "region:paraguari-paraguay",
+      "n": "Paraguarí",
+      "x": 1.231,
+      "y": -2.241,
+      "area": "Paraguarí department.",
+      "near": "Paraguarí",
+      "lat": -25.62075,
+      "lon": -57.14724,
+      "visit": "Historical planting area mentioned alongside Piribebuy and Concepción.",
+      "src": "https://meinparaguay.info/kaffee-aus-altos-iii"
+    },
+    {
+      "id": "region:pedro-juan-caballero-area-paraguay",
+      "n": "Pedro Juan Caballero area",
+      "x": 2.597,
+      "y": 0.895,
+      "area": "Land near Pedro Juan Caballero.",
+      "near": "Pedro Juan Caballero",
+      "lat": -22.54925,
+      "lon": -55.7387,
+      "visit": "Historical site; records, rather than large active plantations, define the visit.",
+      "src": "https://alacarta.com.py/notas/cafe-en-paraguay"
+    },
+    {
+      "id": "region:piribebuy-aregua-paraguay",
+      "n": "Piribebuy–Areguá",
+      "x": 1.135,
+      "y": -1.872,
+      "area": "Altos red earth, Piribebuy hills and Areguá.",
+      "cup": "Typical Paraguayan profile is intense and strongly chocolate-focused.",
+      "near": "Altos",
+      "lat": -25.26263,
+      "lon": -57.25443,
+      "visit": "Visit emerging specialty plantations advised by a Salvadoran coffee technician.",
+      "src": "https://revistafoco.com.py/business-foco/2025/07/16/paraguay-rumbo-a-un-buen-cafe-de-especialidad/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:py-262c382d",
+      "n": "Cocido quemado",
+      "ing": "4 tablespoons yerba mate, 4 tablespoons sugar, 1 litre water, optional 500 ml milk, 1 charcoal ember",
+      "how": "Toast yerba and sugar in a metal pot or over an ember until caramelized, add boiling water carefully, boil briefly, rest, strain and serve black or with hot milk.",
+      "src": "https://comida.com.py/recetas/cocido-paraguayo/"
+    },
+    {
+      "id": "recipe:py-05a95da4",
+      "n": "Cocido quemado con brasa",
+      "ing": "4 tablespoons yerba mate, 3 tablespoons sugar, 2–3 hot charcoal embers, 1 litre boiling water",
+      "how": "Mix yerba and sugar in a metal pot, add embers with tongs, stir until sugar caramelizes and yerba toasts, add boiling water, remove embers, rest one minute and strain.",
+      "src": "https://chiki.com.py/blog/como-hacer-cocido-quemado"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Olla de metal",
+      "use": "Heavy metal pot for caramelizing yerba and sugar with embers",
+      "src": "https://chiki.com.py/blog/como-hacer-cocido-quemado",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "saucepan"
+    },
+    {
+      "n": "Pinza",
+      "use": "Tongs for placing and removing hot charcoal embers",
+      "src": "https://chiki.com.py/blog/como-hacer-cocido-quemado",
+      "m": "tongs"
+    },
+    {
+      "n": "Colador de malla fina",
+      "use": "Fine-mesh strainer to separate yerba from the finished infusion",
+      "src": "https://comida.com.py/recetas/cocido-paraguayo/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    },
+    {
+      "n": "Pava vertedora",
+      "use": "Gooseneck kettle for controlled pour-over coffee brewing",
+      "src": "https://alacarta.com.py/notas/herramientas-del-barista",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Chemex",
+      "use": "Pour-over brewer producing a clean, low-oil cup",
+      "src": "https://alacarta.com.py/notas/herramientas-del-barista",
+      "m": "chemex"
+    },
+    {
+      "n": "AeroPress",
+      "use": "Versatile immersion-pressure brewer for intense or light coffee",
+      "src": "https://alacarta.com.py/notas/herramientas-del-barista",
+      "m": "aeropress"
+    },
+    {
+      "n": "V60",
+      "use": "Conical drip filter for specialty pour-over extraction",
+      "src": "https://alacarta.com.py/notas/herramientas-del-barista",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Taza",
+      "use": "Cup for serving cocido, café con leche or espresso drinks",
+      "src": "https://comida.com.py/recetas/cocido-paraguayo/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "demitasse"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:py-el_cafe_de_aca_villa_morra-asuncion",
+      "n": "El Café de Acá - Villa Morra",
+      "city": "Asunción",
+      "kind": "brunch café",
+      "t": "cafe",
+      "why": "Long-established café blending Paraguayan food and drink with international brunch in a garden house.",
+      "order": "Specialty coffee, Paraguayan brunch or tereré",
+      "addr": "Tte. Héctor Vera 1390 esq. Dr. Morra",
+      "x": 0.836,
+      "y": -1.896,
+      "lat": -25.28736,
+      "lon": -57.57587,
+      "prec": "venue",
+      "hours": "Daily 07:00–23:00",
+      "web": "https://www.instagram.com/elcafedeaca/",
+      "reach": "Villa Morra corner of Teniente Héctor Vera and Doctor Morra.",
+      "bus": "Line 18, 30-1, 30-2, 30-4, 37-B (300 m)",
+      "said": "A May 2025 visitor praised the plant-filled original location, friendly service and local tereré ritual.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294080-d2412225-Reviews-El_Cafe_de_Aca-Asuncion.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.287359%2C-57.57587",
+      "src": "https://www.asukeai.com.py/guides/cafes-especialidad-asuncion"
+    },
+    {
+      "id": "venue:py-kaffe_i_coffee_roasters-asuncion",
+      "n": "Kaffe'i - Coffee Roasters",
+      "city": "Asunción",
+      "kind": "micro-roastery",
+      "t": "roastery",
+      "why": "Paraguay’s only Top 100 South America café, roasting on site with the country’s first Q Grader.",
+      "order": "Single-origin filter coffee or Paraguayan-bean espresso",
+      "addr": "Palma 438",
+      "x": 0.781,
+      "y": -1.889,
+      "lat": -25.2813,
+      "lon": -57.63598,
+      "prec": "venue",
+      "hours": "Mon–Fri 07:00–20:00; Sat–Sun 09:00–20:00",
+      "web": "https://kaffei.com.py/",
+      "reach": "On iconic Calle Palma in the historic microcenter.",
+      "bus": "14 de mayo (220 m)",
+      "said": "A 2025 visitor called it a modern, stylish center café with high-quality coffee and Paraguayan beans.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g294080-d31757059-Reviews-Kaffe_i_Coffee_Roasters-Asuncion.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.281302%2C-57.635981",
+      "src": "https://visitparaguay.travel/establishments/kaffei"
+    },
+    {
+      "id": "venue:py-cafe_consulado-asuncion",
+      "n": "Café Consulado",
+      "city": "Asunción",
+      "kind": "historic specialty café",
+      "t": "heritage",
+      "why": "One of Asunción’s first specialty coffee bars, opened in 2015 in a gallery-like historic-center space.",
+      "order": "Pour-over coffee, flat white or mbeju",
+      "addr": "Oleary esquina Local 7, Palma 299",
+      "x": 0.779,
+      "y": -1.887,
+      "lat": -25.27966,
+      "lon": -57.63817,
+      "prec": "venue",
+      "hours": "Mon 15:00–21:00; Tue–Sat 09:00–21:00; Sun 15:00–21:00",
+      "reach": "At the end of Galería Santa Catalina in downtown Asunción.",
+      "bus": "9, 9-4, 12-2, 12-4, 12y43, 15-1, 15-2, 15-3, 15-4, 16-2, 23y24, 26, 28, 30, 30-3, 30-4, 30-5, 31-1, 36, 37-B, 56 (250 m)",
+      "said": "A March 2025 visitor loved the book-filled atmosphere, music, warm service and outstanding mbeju.",
+      "saidSrc": "https://www.tripadvisor.com.sg/Restaurant_Review-g294080-d9750526-Reviews-Cafe_Consulado-Asuncion.html",
+      "g": "B",
+      "since": 2015,
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.27966%2C-57.638173",
+      "src": "https://worldcoffeemap.com/reviews/asuncion"
+    },
+    {
+      "id": "venue:py-amba_cafe-aregua",
+      "n": "Amba Café",
+      "city": "Areguá",
+      "kind": "cultural café",
+      "t": "heritage",
+      "why": "Cultural center in Areguá pairing specialty coffee with art exhibitions, kombucha and lake-view setting.",
+      "order": "Orange café or strawberry latte",
+      "addr": "Avda. Mariscal Estigarribia 102",
+      "x": 1.016,
+      "y": -1.919,
+      "lat": -25.30841,
+      "lon": -57.38182,
+      "prec": "street",
+      "hours": "Tuesday–Sunday",
+      "web": "https://www.instagram.com/ambacafe",
+      "bus": "Parada de Bus Frutillita (320 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Amba%20Caf%C3%A9%2C%20Avda.%20Mariscal%20Estigarribia%20102%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/gastronomia/coffee-tour/11048/"
+    },
+    {
+      "id": "venue:py-diroma_caffe_e_panini-luque",
+      "n": "DiRoma Caffè e panini",
+      "city": "Luque",
+      "kind": "specialty café",
+      "t": "cafe",
+      "why": "Italian-inspired slow-food café in Luque combining sourdough focaccia paninis with specialty coffee.",
+      "order": "Arancione (espresso with orange juice) or cold brew",
+      "addr": "Alberdi y Mauricio José Troche",
+      "x": 0.914,
+      "y": -1.875,
+      "lat": -25.26654,
+      "lon": -57.49269,
+      "prec": "city",
+      "web": "https://www.instagram.com/diromapy",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=DiRoma%20Caff%C3%A8%20e%20panini%2C%20Alberdi%20y%20Mauricio%20Jos%C3%A9%20Troche%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/gastronomia/coffee-tour/11048/"
+    },
+    {
+      "id": "venue:py-keiki_bistro-asuncion",
+      "n": "Keiki Bistró",
+      "city": "Asunción",
+      "kind": "bistro café",
+      "t": "cafe",
+      "why": "Orchid-filled bistro offering drip and immersion specialty coffee in a serene urban setting.",
+      "order": "Capuchino, flat white or double espresso",
+      "addr": "Avda. Aviadores del Chaco y Campos Cervera",
+      "x": 0.782,
+      "y": -1.888,
+      "lat": -25.28005,
+      "lon": -57.63438,
+      "prec": "city",
+      "hours": "Tuesday–Sunday",
+      "web": "https://www.instagram.com/keikibistro",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Keiki%20Bistr%C3%B3%2C%20Avda.%20Aviadores%20del%20Chaco%20y%20Campos%20Cervera%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/gastronomia/coffee-tour/11048/"
+    },
+    {
+      "id": "venue:py-mocafe_cafe_caio-altos",
+      "n": "Mocafé / Café Caio",
+      "city": "Altos",
+      "kind": "traditional roastery",
+      "t": "heritage",
+      "why": "Preserves Altos’ historic coffee-roasting tradition, once the Paraguayan coffee capital, with wood-fired methods.",
+      "order": "Wood-roasted local arabica or lightly smoky infusion",
+      "addr": "Luis A. Del Parana",
+      "x": 1.14,
+      "y": -1.872,
+      "lat": -25.26173,
+      "lon": -57.24929,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mocaf%C3%A9%20/%20Caf%C3%A9%20Caio%2C%20Luis%20A.%20Del%20Parana%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/actualidad/nota-de-tapa/con-aroma-a-identidad/11018/"
+    },
+    {
+      "id": "venue:py-my_garden-asuncion",
+      "n": "My Garden",
+      "city": "Asunción",
+      "kind": "florist café",
+      "t": "cafe",
+      "why": "Long-established flower shop turned specialty café, unusual setting with plants and a garden room.",
+      "order": "Pinoquio (matcha, caramel, strawberry) or caramel latte",
+      "addr": "San José 161 casi Mcal. López",
+      "x": 0.782,
+      "y": -1.888,
+      "lat": -25.28005,
+      "lon": -57.63438,
+      "prec": "city",
+      "web": "https://www.instagram.com/mygardenflores",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=My%20Garden%2C%20San%20Jos%C3%A9%20161%20casi%20Mcal.%20L%C3%B3pez%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/gastronomia/coffee-tour/11048/"
+    },
+    {
+      "id": "venue:py-verapan-luque",
+      "n": "Verapan",
+      "city": "Luque",
+      "kind": "bakery café",
+      "t": "cafe",
+      "why": "Neighborhood sourdough bakery in Luque pairing artisan breads with specialty coffee.",
+      "order": "Iced latte with sourdough or cinnamon roll",
+      "addr": "Criollos de América y Silvio Parodi",
+      "x": 0.914,
+      "y": -1.875,
+      "lat": -25.26654,
+      "lon": -57.49269,
+      "prec": "city",
+      "hours": "Seven days a week",
+      "web": "https://www.instagram.com/verapan.py",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Verapan%2C%20Criollos%20de%20Am%C3%A9rica%20y%20Silvio%20Parodi%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/gastronomia/coffee-tour/11048/"
+    },
+    {
+      "id": "venue:py-villa_julia-asuncion",
+      "n": "Villa Julia",
+      "city": "Asunción",
+      "kind": "historic art déco café",
+      "t": "heritage",
+      "why": "1937 art déco house used for coffee, garden seating and private cultural events.",
+      "order": "Espresso, iced latte or flat white with chipa Paquita",
+      "addr": "Mcal. López esquina Constitución",
+      "x": 0.782,
+      "y": -1.888,
+      "lat": -25.28005,
+      "lon": -57.63438,
+      "prec": "city",
+      "web": "https://www.instagram.com/cafevillajulia",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Villa%20Julia%2C%20Mcal.%20L%C3%B3pez%20esquina%20Constituci%C3%B3n%2C%20Paraguay",
+      "src": "https://www.pausa.com.py/gastronomia/coffee-tour/11048/"
+    }
+  ],
+  "towns": [
+    ["Asunción", 0.77, -1.894, 1482200],
+    ["Pedro Juan Caballero", 2.597, 0.895, 75109],
+    ["Areguá", 1.014, -1.923, 11222],
+    ["Altos", 1.135, -1.872, 4763],
+    ["Corpus Christi", 3.316, -0.694, 1387],
+    ["Luque", 0.914, -1.875, 0],
+    ["Manorá", 0.77, -1.894, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1922.0],
+      ["2015", 2060.0],
+      ["2016", 2521.0],
+      ["2017", 2968.0],
+      ["2018", 3341.0],
+      ["2019", 2946.0],
+      ["2020", 3426.0],
+      ["2021", 3074.0],
+      ["2022", 3216.0],
+      ["2023", 2950.0]
+    ],
+    "per_capita_consumption": [["2019", 0.17], ["2020", 0.17], ["2021", 0.04], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Chipa pairing",
+      "d": "Chipa, cassava-and-cheese bread, commonly accompanies tereré or morning mate.",
+      "src": "https://www.targumi.com/en/survival-kit/guarani"
+    },
+    {
+      "n": "Interior breakfast sequence",
+      "d": "In rural Paraguay, people often drink mate with medicinal yuyos before breakfast, then coffee or cocido.",
+      "src": "https://www.lanacion.com.py/2016/07/15/desayunos-de-domingo/"
+    },
+    {
+      "n": "Relaxed pace",
+      "d": "Locals value being tranquilo; impatience at a café counter is noticeable.",
+      "src": "https://www.targumi.com/en/survival-kit/guarani"
+    },
+    {
+      "n": "Shared tereré",
+      "d": "Tereré is passed around a circle with one bombilla; refusing can be read as rude.",
+      "src": "https://www.targumi.com/en/survival-kit/guarani"
+    }
+  ],
+  "words": [
+    {
+      "n": "Aipota peteĩ kafe",
+      "d": "I would like a coffee.",
+      "use": "Polite Guarani way to ask for one coffee.",
+      "src": "https://worldly.academy/words/guarani/ordering"
+    },
+    {
+      "n": "Asuka'ỹre",
+      "d": "Without sugar.",
+      "use": "Ask for coffee unsweetened.",
+      "src": "https://worldly.academy/words/guarani/ordering"
+    },
+    {
+      "n": "Kafe",
+      "d": "Coffee.",
+      "use": "Basic word for coffee in Guarani-influenced ordering.",
+      "src": "https://worldly.academy/words/guarani/ordering"
+    },
+    {
+      "n": "Kóva",
+      "d": "This one.",
+      "use": "Point at a menu item or drink and say this.",
+      "src": "https://worldly.academy/words/guarani/ordering"
+    },
+    {
+      "n": "Para llevar",
+      "d": "To go.",
+      "use": "Ask for your coffee take away.",
+      "src": "https://spanishwithoutborders.com/drinks-in-spanish/"
+    },
+    {
+      "n": "Pe kuenta mína",
+      "d": "The bill, please.",
+      "use": "Ask for the check at a café.",
+      "src": "https://worldly.academy/words/guarani/ordering"
+    },
+    {
+      "n": "Tarjeta-pe",
+      "d": "By card.",
+      "use": "Say it when paying by card.",
+      "src": "https://worldly.academy/words/guarani/ordering"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Asu Coffee Fest",
+      "d": "First Paraguayan coffee festival, two days, with barista talks, tastings and exhibitions.",
+      "when": "August 2016",
+      "m": 8,
+      "city": "Asunción",
+      "x": 0.77,
+      "y": -1.894,
+      "src": "https://www.asuncion.gov.py/intendencia/organizadores-del-primer-festival-del-cafe-en-paraguay-estuvieron-en-oficinas-municipales"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café con leche at Bolsi",
+      "p": "G. 17,000",
+      "y": 2026,
+      "city": "Asunción",
+      "src": "https://ahendu.com.py/turismo/cafes-de-asuncion-guia-por-barrios"
+    },
+    {
+      "n": "Cappuccino tradicional at Bolsi",
+      "p": "G. 29,000",
+      "y": 2026,
+      "city": "Asunción",
+      "src": "https://ahendu.com.py/turismo/cafes-de-asuncion-guia-por-barrios"
+    },
+    {
+      "n": "Coffee drinks at KAFFE’i",
+      "p": "from G. 10,000",
+      "y": 2024,
+      "city": "Asunción",
+      "src": "https://asunciontimes.com/lifestyle/food-and-restaurants/kaffei-a-new-cafeteria-in-downtown-asuncion-where-paraguay-meets-asia/"
+    },
+    {
+      "n": "Espresso simple at Bolsi",
+      "p": "G. 12,000",
+      "y": 2026,
+      "city": "Asunción",
+      "src": "https://ahendu.com.py/turismo/cafes-de-asuncion-guia-por-barrios"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Alvica",
+      "city": "Corpus Christi, Canindeyú",
+      "d": "Buy 100% Paraguayan arabica, medium roast, ground, beans or torrado.",
+      "web": "https://alvica.com.py/",
+      "src": "https://infonegocios.com.py/infoagro/alvica-nuevo-cafe-100-paraguayo-que-busca-reivindicar-la-tradicion-cafetera-de-antano"
+    },
+    {
+      "n": "Benito Coffee Roasters",
+      "city": "Asunción",
+      "d": "Buy 250g Lattente Colombian single-origin bags or traceable specialty lots.",
+      "web": "https://www.benito.com.py/",
+      "src": "https://www.benito.com.py/"
+    },
+    {
+      "n": "Café Guarania",
+      "city": "Luque",
+      "d": "Buy 250g ground or whole-bean national coffee with low acidity and chocolate notes.",
+      "web": "https://www.facebook.com/Caf%C3%A9-Guarania-291768125054038/",
+      "src": "https://infonegocios.com.py/conosur/cafe-guarania-una-marca-de-cafe-nacional-si-hecho-en-paraguay"
+    },
+    {
+      "n": "Café Mayo",
+      "city": "Asunción",
+      "d": "Buy the heritage Paraguayan coffee brand known for popularizing commercial coffee.",
+      "web": "https://cafemayo.com.py",
+      "src": "https://www.alacarta.com.py/notas/cafe-en-paraguay"
+    },
+    {
+      "n": "Café Quinto",
+      "city": "Asunción",
+      "d": "Buy 250g microlots or nanolots such as Geisha, Paraíso and Esmeralda.",
+      "web": "https://cafequinto.com/",
+      "src": "https://cafequinto.com/"
+    },
+    {
+      "n": "Deux Coffee Roasters",
+      "city": "Asunción",
+      "d": "Buy fresh roasted beans, drip boxes and specialty accessories.",
+      "web": "https://deuxcoffee.com.py/home.html",
+      "src": "https://deuxcoffee.com.py/home.html"
+    },
+    {
+      "n": "Guaraní Coffee Roasters",
+      "city": "Manorá, Asunción",
+      "d": "Try smallholder Paraguayan beans from San Pedro and Caaguazú at the tasting room.",
+      "web": "https://www.facebook.com/maryscoffeehouse/",
+      "src": "https://latamcoffeetrip.com/cafes/guarani-coffee-roasters"
+    },
+    {
+      "n": "Kafa Tostadores / Café Capitán",
+      "city": "Asunción",
+      "d": "Buy Café Capitán, a dark-roast 100% arabica blend from Corpus Christi beans.",
+      "web": "https://kafatostadores.com/",
+      "src": "https://infonegocios.com.py/infoagro/cafe-capitan-de-especialidad-100-arabica-hecho-con-granos-nacionales-cosechados-en-corpus-christi"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Altos coffee colony",
+      "y": "1870",
+      "s": 1870,
+      "d": "General Bernardino Caballero is said to have founded the first coffee colony in Altos with German settlers after returning from Brazil.",
+      "src": "https://perfectdailygrind.com/es/2021/01/19/cafe-de-especialidad-en-paraguay-reviviendo-la-historia/"
+    },
+    {
+      "n": "First coffee colony at Altos",
+      "y": "1881",
+      "s": 1881,
+      "d": "General Bernardino Caballero settled 15 German families in Altos with Brazilian seeds after the Triple Alliance War.",
+      "src": "https://alacarta.com.py/notas/cafe-en-paraguay"
+    },
+    {
+      "n": "Early national coffee tree count",
+      "y": "1889",
+      "s": 1889,
+      "d": "Paraguay counted 83,966 coffee trees, with early plantations known near Asunción and Limpio.",
+      "src": "https://en.wikipedia.org/wiki/Coffee_production_in_Paraguay"
+    },
+    {
+      "n": "First national tree count",
+      "y": "1889",
+      "s": 1889,
+      "d": "A report counted 83,966 coffee trees, with early plantations near Asunción and Limpio.",
+      "src": "https://en.wikipedia.org/wiki/Coffee_production_in_Paraguay"
+    },
+    {
+      "n": "Peak-era production record",
+      "y": "1960",
+      "s": 1960,
+      "d": "National production reached 8,000 sacks, according to a Biblioteca Nacional record cited for Amambay S.A. lands near Pedro Juan Caballero.",
+      "src": "https://www.alacarta.com.py/notas/cafe-en-paraguay"
+    },
+    {
+      "n": "Large Pedro Juan Caballero plantation",
+      "y": "1961",
+      "s": 1961,
+      "d": "Amambay S.A. land near Pedro Juan Caballero was recorded as having 1,300,000 coffee plants.",
+      "src": "https://alacarta.com.py/notas/cafe-en-paraguay"
+    },
+    {
+      "n": "Café Mayo founded",
+      "y": "1966",
+      "s": 1966,
+      "d": "Café Mayo was founded by the Rivas brothers, helping popularize commercially processed coffee in Paraguay.",
+      "src": "https://www.alacarta.com.py/notas/cafe-en-paraguay"
+    },
+    {
+      "n": "Peak planted-area record",
+      "y": "1974",
+      "s": 1974,
+      "d": "ABC Color records say Paraguay had about 20,000 coffee hectares across seven departments.",
+      "src": "https://www.abc.com.py/economia/2023/10/11/aun-producen-cafe-artesanal-en-la-zona-de-corpus-christi/"
+    },
+    {
+      "n": "Modern production benchmark",
+      "y": "2006",
+      "s": 2006,
+      "d": "Coffea arabica output was 180 tons, with 36 tons exported.",
+      "src": "https://en.wikipedia.org/wiki/Coffee_production_in_Paraguay"
+    },
+    {
+      "n": "First specialty café",
+      "y": "2015",
+      "s": 2015,
+      "d": "Mary’s Coffee House opened in Asunción as the country’s first specialty coffee shop.",
+      "src": "https://perfectdailygrind.com/es/2021/01/19/cafe-de-especialidad-en-paraguay-reviviendo-la-historia/"
+    },
+    {
+      "n": "Café Guarania founded",
+      "y": "2018",
+      "s": 2018,
+      "d": "Juan Manuel Samudio and Francisco Munizaga founded Café Guarania to source and roast Paraguayan beans.",
+      "src": "https://infonegocios.com.py/conosur/cafe-guarania-una-marca-de-cafe-nacional-si-hecho-en-paraguay"
+    },
+    {
+      "n": "Café Guarania launches",
+      "y": "2019",
+      "s": 2019,
+      "d": "Café Guarania began commercializing 100% Paraguayan coffee after the company was constituted in 2018.",
+      "src": "https://perfectdailygrind.com/es/2021/01/19/cafe-de-especialidad-en-paraguay-reviviendo-la-historia/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:py-262c382d"}
+}

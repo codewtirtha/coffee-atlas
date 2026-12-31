@@ -1,0 +1,703 @@
+{
+  "iso": "BN",
+  "name": "Brunei",
+  "region": "Asia",
+  "sub": "South-Eastern Asia",
+  "grows": "small",
+  "culture": "Brunei’s coffee life centers on kopitiams, where sweet kopi and roti kahwin anchor breakfast and social chat. Hainanese and Chinese shopkeepers shaped the tradition, while recent specialty cafés added pour-overs and local roasts. Until 2012, all coffee was imported.",
+  "cultureSrc": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+  "growing": "Brunei grew coffee in Labi, Tutong, Belait and historical Temburong areas; DAA data cited by the study recorded 1,139 kg produced in 2020.",
+  "growingSrc": "https://www.worldscientific.com/doi/10.1142/S2737566822500074",
+  "capital": "Bandar Seri Begawan",
+  "lang": "ms-MY",
+  "top": 1204,
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Labi, Belait",
+      "note": "Grown at Labi Coffee Farm as part of a mixed plantation.",
+      "src": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Labi, Belait",
+      "note": "Grown at Labi Coffee Farm alongside Arabica.",
+      "src": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Labi",
+      "note": "Reported as better suited to Brunei’s tropical climate after earlier Arabica experiments; not yet specialty-grade.",
+      "src": "https://www.hudesmagazine.com/2024/11/brewing-dreams-in-brunei-inside-brunei.html",
+      "shape": "liberica"
+    },
+    {
+      "n": "Coffea canephora",
+      "sp": "Robusta species",
+      "where": "Rampayoh, Labi",
+      "note": "Named in official Labi tourism material as one of the two types grown at the first commercial plantation.",
+      "src": "https://www.bruneitourism.com/wp-content/uploads/2025/03/explore-labi.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Wild Temburong coffee",
+      "where": "Kg Sumbiling Lama, Temburong",
+      "note": "Naturally occurring beans gathered from jungle near Sumbiling to brew locally grown coffee for visitors.",
+      "src": "http://thescoop.co/2018/12/05/agritourism-it-takes-a-farm-to-grow-a-village/",
+      "shape": "arabica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:birau-research-station-brunei",
+      "n": "Birau research station",
+      "x": -0.216,
+      "y": 1.872,
+      "area": "Birau, Tutong District.",
+      "vars": "Wild coffee bushes observed.",
+      "near": "Tutong",
+      "lat": 4.80278,
+      "lon": 114.64917,
+      "visit": "No visitor access stated; source of early Labi coffee samples.",
+      "src": "https://www.bizbrunei.com/2017/09/brunei-first-homegrown-labi-coffee-to-debut-in-china-caexpo/"
+    },
+    {
+      "id": "region:buau-brunei",
+      "n": "Buau",
+      "x": 2.715,
+      "y": 1.266,
+      "area": "Buau, Temburong District.",
+      "near": "Temburong (Bangar)",
+      "lat": 4.71667,
+      "lon": 115.06667,
+      "visit": "No visitor access stated; small 2-acre farm operated 2006–2011.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "id": "region:bukit-udal-brunei",
+      "n": "Bukit Udal",
+      "x": -0.216,
+      "y": 1.872,
+      "area": "Bukit Udal, Tutong District.",
+      "near": "Tutong",
+      "lat": 4.80278,
+      "lon": 114.64917,
+      "visit": "No visitor access stated; Dusun family farms reported as of 2009.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "id": "region:rampayoh-labi-brunei",
+      "n": "Rampayoh, Labi",
+      "x": -3.151,
+      "y": 0.329,
+      "area": "Kampong Rampayoh, Mukim Labi, Belait District; near Teraja and Kuala Belait.",
+      "proc": "On-site drying for up to three weeks, pulping, water sorting, roasting and packaging.",
+      "vars": "Arabica and Robusta mixture; later reporting says the farm shifted to Liberica.",
+      "cup": "Moderate body and aroma, low sweetness, high bitterness, moderate acidity; closer to Vietnamese coffee.",
+      "near": "Kuala Belait",
+      "lat": 4.58361,
+      "lon": 114.2312,
+      "visit": "Book a BND15 farm tour for field walk, coffee knowledge sharing and brewing demo.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "id": "region:sumbiling-brunei",
+      "n": "Sumbiling",
+      "x": 2.715,
+      "y": 1.266,
+      "area": "Kg Sumbiling Lama, riverside Temburong District.",
+      "vars": "Wild coffee beans gathered from jungle.",
+      "near": "Temburong (Bangar)",
+      "lat": 4.71667,
+      "lon": 115.06667,
+      "visit": "Join Sumbiling Eco Village jungle foraging and local coffee experience.",
+      "src": "http://thescoop.co/2018/12/05/agritourism-it-takes-a-farm-to-grow-a-village/"
+    },
+    {
+      "id": "region:sungai-keluyoh-brunei",
+      "n": "Sungai Keluyoh",
+      "x": -3.151,
+      "y": 0.329,
+      "area": "Kampong Sungai Keluyoh, Belait District.",
+      "near": "Belait (Kuala Belait)",
+      "lat": 4.58361,
+      "lon": 114.2312,
+      "visit": "No visitor access stated; Chinese-Dusun farms reported in 2015.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "id": "region:tungku-brunei",
+      "n": "Tungku",
+      "x": -0.216,
+      "y": 1.872,
+      "area": "Tungku, Tutong District.",
+      "harvest": "First commercial harvest projected three to five years after planting.",
+      "proc": "Planned solar-shade, sensor and AI-supported plantation.",
+      "vars": "Arabica initially; hybrid varieties under research.",
+      "near": "Tutong",
+      "lat": 4.80278,
+      "lon": 114.64917,
+      "visit": "No public visit stated; 14-hectare project began in 2026.",
+      "src": "https://www.bizbrunei.com/2026/08/antrique-launches-nvidia-powered-ai-innovation-platform-in-brunei-with-coffee-plantation/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bn-6c8e0f6f",
+      "n": "Kopi",
+      "ing": "Dark-roasted Robusta, hot water, condensed milk and sugar; quantities vary by cup.",
+      "how": "Roast beans with sugar and margarine, grind, steep in a cloth-filter sock in a metal pot, then pour over condensed milk and sugar.",
+      "src": "https://www.Wikipedia.org/wiki/Kopi_O"
+    },
+    {
+      "id": "recipe:bn-41c1573a",
+      "n": "Kopi C",
+      "ing": "Dark-roasted Robusta, hot water, evaporated milk and sugar; quantities vary by cup.",
+      "how": "Brew grounds through a cloth filter and top with evaporated milk and sugar.",
+      "src": "https://www.Wikipedia.org/wiki/Kopi_O"
+    },
+    {
+      "id": "recipe:bn-f4f48248",
+      "n": "Kopi O",
+      "ing": "Dark-roasted Robusta, hot water and sugar; quantities vary by cup.",
+      "how": "Brew grounds through a cloth filter and serve black with sugar.",
+      "src": "https://www.bruneitourism.com/?p=9419"
+    },
+    {
+      "id": "recipe:bn-88d04a9a",
+      "n": "Kopi Tenom",
+      "ing": "Traditionally roasted coffee beans, optionally milk or palm sugar.",
+      "how": "Roast beans by a traditional method for an earthy, low-acidity cup.",
+      "src": "https://www.kabarbrunei.com/2024/11/09/kopi-khas-brunei-darussalam-tradisi-dan-kekayaan-budaya-dalam-secangkir-kopi/"
+    },
+    {
+      "id": "recipe:bn-89ba5554",
+      "n": "Kopi kunyit",
+      "ing": "Coffee and turmeric.",
+      "how": "Blend turmeric into coffee for a warm, slightly pungent traditional drink.",
+      "src": "https://www.kabarbrunei.com/2024/11/09/kopi-khas-brunei-darussalam-tradisi-dan-kekayaan-budaya-dalam-secangkir-kopi/"
+    },
+    {
+      "id": "recipe:bn-f4eb958f",
+      "n": "Kopi tarik",
+      "ing": "Strong coffee, sweetened condensed milk and optional sugar.",
+      "how": "Mix with boiling water, then pour repeatedly between two vessels to create froth.",
+      "src": "https://ecomely.io/en/recettes/kopi-tarik"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cloth filter sock",
+      "use": "Brews traditional kopitiam kopi by steeping ground beans in hot water.",
+      "src": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "kopisock"
+    },
+    {
+      "n": "Metal coffee pot",
+      "use": "Holds the sock and brews concentrated kopi for serving.",
+      "src": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "coffeepot"
+    },
+    {
+      "n": "Thick cup and saucer",
+      "use": "Serves small portions of kopitiam coffee.",
+      "src": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf",
+      "std": "Cup, mug or glass",
+      "m": "demitasse",
+      "l": "widecup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bn-batches_coffee-bandar_seri_begawan",
+      "n": "Batches Coffee",
+      "city": "Bandar Seri Begawan",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Old Batu Satu shophouse café with rotating global beans, books, murals and specialty brewing.",
+      "order": "Cortado, flat white or pour-over",
+      "addr": "Unit 6, Ground Floor, Block C, Bangunan Cenderawaseh Seri Sufri Complex Batu Satu, BA1712",
+      "x": 1.746,
+      "y": 2.482,
+      "lat": 4.88925,
+      "lon": 114.9286,
+      "prec": "venue",
+      "hours": "Mon-Wed 8:00-17:00; Thu 8:00-03:00; Fri 8:00-12:00; Sat 8:00-20:00; Sun closed",
+      "web": "http://instagram.com/batchescoffee",
+      "reach": "Waze may miss it; it is in the same row as Shack Side, with parking in front.",
+      "said": "A visitor praised free parking, a smooth low-acidity cortado and a chill mural-filled space good for work or friends.",
+      "saidSrc": "https://localbrunei.net/b/batches-coffee-bandar-seri-begawan",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.889246%2C114.928601",
+      "src": "https://localbrunei.net/b/batches-coffee-bandar-seri-begawan"
+    },
+    {
+      "id": "venue:bn-beanery_co-kuala_belait",
+      "n": "Beanery & Co.",
+      "city": "Kuala Belait",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Kuala Belait café mixing brunch, cakes and coffee in a calm town-centre setting.",
+      "order": "Freshly brewed coffee with chocolate or banoffee cake",
+      "addr": "No 81 A/1, Ground floor, Jalan Bunga Rambai, KA1131",
+      "x": -3.423,
+      "y": 0.323,
+      "lat": 4.5827,
+      "lon": 114.19234,
+      "prec": "venue",
+      "hours": "Mon-Thu 9:00-20:30; Fri 9:00-12:00; Sat 9:00-22:00; Sun 9:00-22:00",
+      "web": "http://linktr.ee/beanery.co",
+      "said": "Reviewers describe a peaceful European-Asian café with friendly service, generous food and standout freshly baked cakes.",
+      "saidSrc": "https://exa.ai/library/place/t2w3xqj2yzf",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.582695%2C114.192344",
+      "src": "https://www.tripadvisor.co.uk/Restaurant_Review-g1024131-d10961820-Reviews-Beanery_Co-Kuala_Belait_Belait_District.html"
+    },
+    {
+      "id": "venue:bn-chop_jing_chew-bandar_seri_begawan",
+      "n": "Chop Jing Chew",
+      "city": "Bandar Seri Begawan",
+      "kind": "Historic coffee shop (kopitiam)",
+      "t": "heritage",
+      "why": "Legendary coffee shop since 1946, associated with Brunei’s iconic roti kuning (yellow bread) and old-city coffee culture.",
+      "order": "Kopi (local coffee) with roti kuning kahwin (yellow bread with coconut jam) and soft-boiled eggs",
+      "addr": "Simpang 5, No.10, Jalan Gadong, BE4119",
+      "x": 1.728,
+      "y": 2.612,
+      "lat": 4.90772,
+      "lon": 114.92605,
+      "prec": "venue",
+      "hours": "Mon-Sat 6:30-17:30; Fri 6:30-12; Sun 6:30-12",
+      "web": "https://instagram.com/chopjingchew?igshid=Y2ZmNzg0YzQ=",
+      "reach": "Use the page’s Google Maps button for directions.",
+      "said": "Visitors recall a bustling nostalgic kopitiam where fresh bread, QR ordering and fast service make it a perennial breakfast favourite.",
+      "saidSrc": "https://localbrunei.net/b/chop-jing-chew-gadong",
+      "g": "A",
+      "since": 1946,
+      "map": "https://www.google.com/maps/search/?api=1&query=4.907719%2C114.926047",
+      "src": "https://www.tripadvisor.com.sg/Restaurant_Review-g293938-d7361471-Reviews-Chop_Jing_Chew_Since_1946-Bandar_Seri_Begawan_Brunei_Muara_District.html"
+    },
+    {
+      "id": "venue:bn-coffee_industry-seria",
+      "n": "Coffee Industry",
+      "city": "Seria",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Highly rated Seria coffee stop giving the oil town a specialty-coffee option.",
+      "order": "Espresso-based specialty coffee",
+      "addr": "Unit G4, Ground Floor, Lot 10 Jalan Sultan Omar Ali",
+      "x": -2.46,
+      "y": 0.543,
+      "lat": 4.61398,
+      "lon": 114.32954,
+      "prec": "venue",
+      "hours": "Mon-Thu 7:00-18:00; Fri 7:00-12:00; Sat-Sun 7:00-18:00",
+      "web": "https://linktr.ee/coffeeindustry",
+      "said": "Small minimalist café with the best coffee and fruit matcha in town; friendly staff and quick service.",
+      "saidSrc": "https://coool.cafe/cafe/coffee-industry-bandar-seri-begawan",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.613983%2C114.329541",
+      "src": "https://coool.cafe/cafe/coffee-industry-bandar-seri-begawan"
+    },
+    {
+      "id": "venue:bn-jumpa_coffee_roastery-bandar_seri_begawan",
+      "n": "Jumpa Coffee & Roastery",
+      "city": "Bandar Seri Begawan",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Mall roastery sourcing Gayo beans from Aceh and roasting them on site in Brunei.",
+      "order": "Gayo single-origin pour-over",
+      "addr": "1st Floor, Block F, The Promenade Samakaya, LOT C/3F, Simpang 561 Jalan Sungai Hanching Baru, BC2115",
+      "x": 2.092,
+      "y": 3.057,
+      "lat": 4.97084,
+      "lon": 114.97799,
+      "prec": "venue",
+      "hours": "Mon-Thu 10:00-22:00; Fri 14:00-22:30; Sat-Sun 10:00-22:00",
+      "web": "http://jumpacoffee.com/",
+      "reach": "Located on the first floor of The Promenade Samakaya.",
+      "said": "A recent visitor described the café as very comfortable and clean, inviting others to stop by.",
+      "saidSrc": "https://coool.cafe/cafe/jumpa-coffee-and-roastery-bandar-seri-begawan",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.970842%2C114.977993",
+      "src": "https://coool.cafe/cafe/jumpa-coffee-and-roastery-bandar-seri-begawan"
+    },
+    {
+      "id": "venue:bn-kapra_sg_tilong-bandar_seri_begawan",
+      "n": "Kapra Sg Tilong",
+      "city": "Bandar Seri Begawan",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Early Brunei third-wave café with visible on-site roasting and single-origin focus.",
+      "order": "Single-origin hand brew or house-blend cappuccino",
+      "addr": "Unit 26, Ground Floor, Block C, Simpang 440, Jalan Muara, BC3115",
+      "x": 2.078,
+      "y": 2.975,
+      "lat": 4.9592,
+      "lon": 114.97604,
+      "prec": "venue",
+      "hours": "Daily 7:00-17:00",
+      "web": "http://kapracoffee.com/",
+      "said": "Reviewers value knowledgeable staff, on-site roasting and a relaxing space, though it can feel noisy when full.",
+      "saidSrc": "https://exa.ai/library/place/77y231dvv7s",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.959195%2C114.97604",
+      "src": "https://www.lonelyplanet.com/pois/1601153"
+    },
+    {
+      "id": "venue:bn-labi_coffee_farm-rampayoh",
+      "n": "Labi Coffee Farm",
+      "city": "Rampayoh",
+      "kind": "Coffee farm",
+      "t": "farm",
+      "why": "Brunei’s first commercial plantation and agro-tourism venue, growing Arabica and Robusta in hilly Labi.",
+      "order": "Locally roasted Labi coffee tasting or whole beans",
+      "addr": "Jalan Rampayoh Timur, KE3337",
+      "x": -1.536,
+      "y": -1.13,
+      "lat": 4.37653,
+      "lon": 114.46124,
+      "prec": "venue",
+      "hours": "Mon-Tue 8:30-17; Wed 8-17; Thu 8:30-17; Fri 8:30-11:30; Sat 8:30-12; Sun closed",
+      "web": "https://www.instagram.com/labicoffee/?hl=en",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.376529%2C114.461235",
+      "src": "https://www.bruneitourism.com/?p=15423"
+    },
+    {
+      "id": "venue:bn-mei_fang_cafe-tutong",
+      "n": "Mei Fang Cafe",
+      "city": "Tutong",
+      "kind": "Traditional coffee shop (kopitiam)",
+      "t": "heritage",
+      "why": "Tutong coffee shop known for charcoal-grilled pulut panggang (sticky rice) as well as traditional coffee.",
+      "order": "Coffee with pulut panggang (grilled sticky rice)",
+      "addr": "RM34+VQX, Jalan Enchi Awang, Kampung Petani",
+      "x": -0.161,
+      "y": 1.886,
+      "lat": 4.80474,
+      "lon": 114.65698,
+      "prec": "venue",
+      "hours": "Daily 8:00-12:00",
+      "web": "https://m.facebook.com/pages/Chop-Mei-Fang/895834133829061",
+      "bus": "Pekan Tutong (90 m)",
+      "said": "The best pulut panggang in Tutong town and the oldest restaurant; simple with helpful, friendly owners.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g3135192-d11961495-Reviews-Mei_Fang_Restaurant-Tutong_Tutong_District.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.804738%2C114.656984",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g3135192-d11961495-Reviews-Mei_Fang_Restaurant-Tutong_Tutong_District.html"
+    },
+    {
+      "id": "venue:bn-piccolo_cafe-bandar_seri_begawan",
+      "n": "Piccolo Cafe",
+      "city": "Bandar Seri Begawan",
+      "kind": "Waterfront café",
+      "t": "cafe",
+      "why": "Waterfront setting opposite Kampong Ayer with specialty lattes and dessert-focused café culture.",
+      "order": "Cappuccino, latte or soufflé",
+      "addr": "11 Jalan McArthur, BS8711",
+      "x": 1.849,
+      "y": 2.468,
+      "lat": 4.8873,
+      "lon": 114.94339,
+      "prec": "venue",
+      "hours": "Mon-Thu 10:00-23:00; Fri 14:00-23:00; Sat-Sun 10:00-23:00",
+      "web": "https://facebook.com/487612451097878",
+      "reach": "Use the page’s Google Maps button for directions.",
+      "bus": "Bus to Kota Kinabalu (70 m)",
+      "said": "A quiet waterfront café with good coffee, fast Wi-Fi and pleasant staff, ideal for a relaxed coffee break.",
+      "saidSrc": "https://localbrunei.net/b/piccolo-cafe-bandar-seri-begawan",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.887298%2C114.943395",
+      "src": "https://www.bruneitourism.com/?p=9419"
+    },
+    {
+      "id": "venue:bn-roasted_sip_kiulap-bandar_seri_begawan",
+      "n": "Roasted Sip Kiulap",
+      "city": "Bandar Seri Begawan",
+      "kind": "Specialty roaster café",
+      "t": "roastery",
+      "why": "Jerudong-based roastery branch serving freshly roasted single origins and signature specialty drinks.",
+      "order": "Flat white, Jellate or Medovik cake",
+      "addr": "Unit No. 8, Ground Floor, Taibah Nest Complex, BE1518",
+      "x": 1.704,
+      "y": 2.566,
+      "lat": 4.90124,
+      "lon": 114.9227,
+      "prec": "venue",
+      "hours": "Daily 7:00-23:00",
+      "web": "https://roastedsip.com/",
+      "reach": "Located beside J Hotel in Kiulap.",
+      "bus": "Jame’ Asr Hassanil Bolkiah Mosque (New Mosque) (250 m)",
+      "said": "A visitor found it cozy beside J Hotel, praising great coffee, friendly staff and cakes worth trying.",
+      "saidSrc": "https://wanderlog.com/place/details/10346549/roasted-sip-kiulap",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.901244%2C114.922701",
+      "src": "https://wanderlog.com/place/details/10346549/roasted-sip-kiulap"
+    }
+  ],
+  "towns": [
+    ["Bandar Seri Begawan", 1.826, 2.489, 64409],
+    ["Kuala Belait", -3.151, 0.329, 31178],
+    ["Seria", -2.494, 0.489, 30097],
+    ["Tutong", -0.216, 1.872, 19151],
+    ["Kampung Jerudong", 1.087, 2.765, 3650],
+    ["Rampayoh", -1.536, -1.13, 0]
+  ],
+  "customs": [
+    {
+      "n": "Coffee-shop sociability",
+      "d": "Kopitiams are social spaces for breakfast, catching up and lingering.",
+      "src": "https://seasia.co/2025/10/05/from-kopitiams-to-cozy-cafes-bruneis-coffee-culture-is-quietly-brewing-its-own-identity"
+    },
+    {
+      "n": "Friday pause",
+      "d": "Many businesses, including eateries, close roughly noon to 2pm for prayers.",
+      "src": "https://swap.menu/guides/brunei-food-guide"
+    },
+    {
+      "n": "No tipping",
+      "d": "Pay the menu price at coffee shops; extra tips are not expected.",
+      "src": "https://swap.menu/guides/brunei-food-guide"
+    },
+    {
+      "n": "Ramadan restraint",
+      "d": "Avoid eating or drinking in public during daylight; evening bazaars are the focus.",
+      "src": "https://swap.menu/guides/brunei-food-guide"
+    },
+    {
+      "n": "Right-hand seniority",
+      "d": "Use the right hand and let the eldest diner start first.",
+      "src": "https://shunculture.com/dish/air-teh-tarik"
+    }
+  ],
+  "words": [
+    {"n": "Ais", "d": "Iced.", "use": "Add to a drink name for ice.", "src": "https://www.traveldojo.com/brunei/food/"},
+    {
+      "n": "Kopi",
+      "d": "Coffee with condensed milk unless modified.",
+      "use": "Order the default sweet milk coffee.",
+      "src": "https://www.traveldojo.com/brunei/food/"
+    },
+    {
+      "n": "Kurang manis",
+      "d": "Less sweet.",
+      "use": "Reduce the default sugar level.",
+      "src": "https://www.traveldojo.com/brunei/food/"
+    },
+    {
+      "n": "O",
+      "d": "Without milk; black coffee.",
+      "use": "Say kopi O for black coffee.",
+      "src": "https://pojokmungil.com/tea-o-ping-2/"
+    },
+    {
+      "n": "Ping",
+      "d": "Cold or iced temperature.",
+      "use": "Request a chilled drink.",
+      "src": "https://pojokmungil.com/tea-o-ping-2/"
+    },
+    {
+      "n": "Suam",
+      "d": "Warm or hot temperature.",
+      "use": "Request a hot drink.",
+      "src": "https://pojokmungil.com/tea-o-ping-2/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "BWN Coffee Convention 2025",
+      "d": "Three-day ASEAN coffee convention with 40+ vendors, cuppings, roasting demos and barista competitions.",
+      "when": "October 2025",
+      "m": 10,
+      "city": "Bandar Seri Begawan",
+      "x": 1.826,
+      "y": 2.489,
+      "src": "https://thebruneian.news/2025/10/04/coffeecon-2025-kicks-off-uniting-asean-coffee-culture-in-brunei/"
+    },
+    {
+      "n": "Bandar Coffee Festival",
+      "d": "Weekend festival at Yayasan Sultan Haji Hassanal Bolkiah Complex with eight coffee vendors.",
+      "when": "December 2025",
+      "m": 12,
+      "city": "Bandar Seri Begawan",
+      "x": 1.826,
+      "y": 2.489,
+      "src": "https://brudirect.com/post/Bandar-Coffee-Festival"
+    },
+    {
+      "n": "Bandar's Fastest Barista 2024",
+      "d": "Speed coffee-making competition at the Brunei History Centre open day.",
+      "when": "November 2024",
+      "m": 11,
+      "city": "Bandar Seri Begawan",
+      "x": 1.826,
+      "y": 2.489,
+      "src": "https://www.bruneinewsgazette.com/bandars-fastest-barista-2024-competition-draws-youth-interest-in-coffee-careers/"
+    },
+    {
+      "n": "Latte Art Throwdown",
+      "d": "Barista competition at BIBD Mega Karnival judged by regional and local coffee experts.",
+      "when": "November 2024",
+      "m": 11,
+      "city": "Bandar Seri Begawan",
+      "x": 1.826,
+      "y": 2.489,
+      "src": "https://bibd.com.bn/articles/news/bibd-celebrates-bruneis-growing-coffee-culture-with-latte-art-throwdown-at-bibd-mega-karnival/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "200g ground Labi Coffee",
+      "p": "BND 20–30",
+      "y": 2017,
+      "city": "Labi",
+      "src": "https://www.bizbrunei.com/2017/09/brunei-first-homegrown-labi-coffee-to-debut-in-china-caexpo/"
+    },
+    {
+      "n": "Cappuccino at modern cafés",
+      "p": "BND 5–7",
+      "y": 2025,
+      "city": "Brunei",
+      "src": "https://www.expat.com/en/guide/asia/brunei/"
+    },
+    {"n": "Coffee", "p": "BND 3", "y": 2025, "city": "Brunei", "src": "https://www.expat.com/en/guide/asia/brunei/"},
+    {
+      "n": "Coffee or cappuccino",
+      "p": "BND 1.35–3.40",
+      "y": 2026,
+      "city": "Jerudong",
+      "src": "https://pack-lightly.com/brunei/budget-saving/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Chop Jing Chew",
+      "city": "Gadong",
+      "d": "Order local coffee with freshly baked roti kahwin.",
+      "web": "https://instagram.com/chopjingchew?igshid=Y2ZmNzg0YzQ=",
+      "src": "https://www.explorebrunei.gov.bn/products-4/"
+    },
+    {
+      "n": "Kapra Coffee",
+      "city": "Bandar Seri Begawan",
+      "d": "Buy drip sachets or single-origin beans such as Ethiopia and Brazil.",
+      "web": "https://kapracoffee.com/",
+      "src": "https://www.borneoinsidersguide.com/2019/05/spilling-the-beans/"
+    },
+    {
+      "n": "Labi Coffee",
+      "city": "Labi",
+      "d": "Buy Brunei-grown arabica-robusta premium coffee available in local supermarkets.",
+      "src": "https://www.bruneitourism.com/wp-content/uploads/2025/03/BelaitDestinationPkgs.pdf"
+    },
+    {
+      "n": "Roasted Sip",
+      "city": "Jerudong",
+      "d": "Buy house blends or single-origin 250g bags, BND 18–25.",
+      "web": "https://roastedsip.com/",
+      "src": "https://roastedsip.com/"
+    },
+    {
+      "n": "TwentyFive Brunei",
+      "city": "Bandar Seri Begawan",
+      "d": "Buy premium beans and blends from a barista-led coffee supplier.",
+      "src": "https://www.borneoinsidersguide.com/2019/05/spilling-the-beans/"
+    },
+    {
+      "n": "Two Sons Coffee",
+      "city": "Kiulap",
+      "d": "Try filter coffee from rotating international roasters and baked goods.",
+      "src": "https://www.borneoinsidersguide.com/2019/05/spilling-the-beans/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Kopi Cap Kapak",
+      "y": "1970s",
+      "s": 1970,
+      "d": "Roasted coffee sold under the Axe Brand name in the capital using beans imported from Singapore and roasted locally by Chinese merchants.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "n": "Labi Coffee Farm established",
+      "y": "2012",
+      "s": 2012,
+      "d": "Yong Khian Fook planted about 2,000 coffee trees on a 19-hectare Labi farm, starting Brunei’s first commercial coffee plantation.",
+      "src": "https://www.bizbrunei.com/2017/09/brunei-first-homegrown-labi-coffee-to-debut-in-china-caexpo/"
+    },
+    {
+      "n": "Labi farm established",
+      "y": "2012",
+      "s": 2012,
+      "d": "Syarikat Pertanian Tropikal Utama began a 19-hectare coffee farm in Rampayoh, Labi.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "n": "First recorded local production",
+      "y": "2015",
+      "s": 2015,
+      "d": "Local coffee production was recorded at about 500 kg for all coffee types.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "n": "Kapra Coffee opens",
+      "y": "2016",
+      "s": 2016,
+      "d": "Kapra Coffee opened as Brunei's first local coffee roaster, supplying freshly roasted beans to cafés.",
+      "src": "https://www.borneoinsidersguide.com/2019/05/spilling-the-beans/"
+    },
+    {
+      "n": "Labi Coffee domestic launch",
+      "y": "2016",
+      "s": 2016,
+      "d": "Labi-grown coffee beans were marketed locally as Brunei’s first homegrown commercial product.",
+      "src": "https://www.comunicaffe.com/brunei-grown-coffee-to-hit-the-market-next-month/"
+    },
+    {
+      "n": "China-ASEAN Expo debut",
+      "y": "2017",
+      "s": 2017,
+      "d": "Labi Coffee debuted at the 14th China-ASEAN Expo in Nanning while Brunei was Country of Honour.",
+      "src": "https://www.asean.or.jp/main-site/wp-content/uploads/2024/03/221017_Masterfile_Asean-Coffee-booklet-EN_final-small_compressed.pdf"
+    },
+    {
+      "n": "Labi Coffee launch",
+      "y": "2017",
+      "s": 2017,
+      "d": "Labi Coffee entered the domestic market and debuted at the 14th China-ASEAN Expo.",
+      "src": "https://www.bizbrunei.com/2017/09/brunei-first-homegrown-labi-coffee-to-debut-in-china-caexpo/"
+    },
+    {
+      "n": "Production peak",
+      "y": "2019",
+      "s": 2019,
+      "d": "Local coffee-bean production reached 2,837 kg, the peak in the 2015–2020 series.",
+      "src": "https://www.worldscientific.com/doi/10.1142/S2737566822500074"
+    },
+    {
+      "n": "Government agro-tourism push",
+      "y": "2025",
+      "s": 2025,
+      "d": "A 21st Legislative Council minister said Labi Coffee was the only active coffee farmer, with agro-tourism still being developed.",
+      "src": "https://www.councils.gov.bn/08-08-25-push-for-brunei-grown-coffee-agro-tourism/"
+    },
+    {
+      "n": "Tungku AI coffee plantation groundbreaking",
+      "y": "2026",
+      "s": 2026,
+      "d": "Antrique began a planned 14-hectare Arabica plantation in Tungku, with first commercial harvest projected in three to five years.",
+      "src": "https://www.bizbrunei.com/2026/08/antrique-launches-nvidia-powered-ai-innovation-platform-in-brunei-with-coffee-plantation/"
+    }
+  ],
+  "ritual": {"k": "pull", "recipe": "recipe:bn-f4eb958f"}
+}

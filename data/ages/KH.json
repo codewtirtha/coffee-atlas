@@ -1,0 +1,306 @@
+{
+  "ages": {
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "x": ["stilt"],
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#857465", "l": "sack"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Pteah Khmer",
+          "Small raised timber house, roughly 4 by 6 metres, open space beneath, woven plant-fibre walls, steep thatched gable roof with ridge finials; brown wood and straw-gold thatch.",
+          "C",
+          [41, 42]
+        ],
+        "l": [
+          "Ox cart",
+          "A pair of grey-brown oxen in a wooden double yoke, pulling a two-wheeled timber cart with sacks.",
+          "B",
+          [43]
+        ],
+        "b": ["", "Narrow single-tree dugout canoe on the Mekong.", "B", [43]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#7d5636", "l": "wrapskirt", "d": "#7d5636", "n": "L", "r": "curl", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "p": "check",
+        "l": "trouser",
+        "d": "#ece1c8",
+        "q": "check",
+        "s": "s",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "oxcart", "c": "#b98f66"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Sampot",
+          "Brown curling hair, a soft blouse with handmade lace collar, a tight locally made skirt, bare feet indoors.",
+          "A",
+          [45]
+        ],
+        "m": [
+          "Krama",
+          "Short dark hair, bareheaded; light short-sleeved cotton shirt, pale cotton trousers, checked scarf at the neck, simple sandals.",
+          "B",
+          [46, 47]
+        ],
+        "h": [
+          "Phteah",
+          "Small timber-post dwelling with shallow supports, thatched walls and roof, brown plant-fiber surfaces; houses stand in a circular village arrangement.",
+          "B",
+          [28, 44]
+        ],
+        "b": ["", "River cargo boats and barges on Cambodia’s waterways.", "B", [48, 49]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "q": "check",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#433f49",
+        "p": "check",
+        "l": "trouser",
+        "d": "#433f49",
+        "q": "check",
+        "s": "s",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f0e2c2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["ver", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "barge"},
+      "t": ["sock", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "អាវ (av) blouse",
+          "Light cotton, short sleeves, with dark trousers or a simple sampot; checked krama over shoulder or head, dark hair tied back, flat sandals, small earrings.",
+          "B",
+          [53, 47]
+        ],
+        "m": [
+          "",
+          "Cotton shirt or T-shirt with dark trousers, a checked krama at the neck, short dark hair, usually clean-shaven, and rubber sandals.",
+          "B",
+          [53, 47]
+        ],
+        "h": [
+          "ផ្ទះខ្មែរ (phteah Khmer)",
+          "Small two-storey timber house on high posts, open shaded ground floor, steep gabled corrugated-zinc roof, plank upper walls and shuttered windows; brown wood, silver roof.",
+          "B",
+          [51, 52]
+        ],
+        "s": [
+          "ហាងកាហ្វេ (hang kafe)",
+          "Ground-floor street frontage, clear full-height glass panes and door, street-facing counter, warm amber lamps; a simple concrete frame, shallow canopy and no shutters.",
+          "B",
+          [50]
+        ],
+        "l": [
+          "ឡានដឹកទំនិញ (lan doch tomninh)",
+          "Used two-axle light cargo lorry, boxy cab, black rubber tires, dust-blue paint and open load bed.",
+          "B",
+          [54, 55]
+        ],
+        "b": ["", "Mekong cargo barge: Low, flat steel deck.", "B", [54, 55]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "plant", "h": "plant"}, {"g": "plant", "h": "plant", "r": "grower"}],
+      "th": ["seedling", "crate"],
+      "sky": "dawn",
+      "snd": ["birds", "insects", "leaves", "paper"],
+      "say": {"x": [0, "19th-century French colonial era.", [1, 27]]}
+    },
+    "1": {
+      "fr": 1,
+      "who": [{"g": "rake", "h": "plant", "r": "farmer"}, {"g": "point", "w": 0}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "baggy", "d": "#433f49", "s": "s", "f": "sandal"},
+      "no": ["sack"],
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "birds", "insects"],
+      "at": [13.74, 106.93],
+      "say": {
+        "w": [
+          "",
+          "One Tampoun smallholder tends the new coffee rows, clearing grass and adding hay around seedlings; plain short-sleeved cotton shirt, dark loose trousers, short black hair, bare head, simple sandals, holding hay.",
+          "C",
+          [28, 29]
+        ],
+        "t": [
+          "Coffee seedlings",
+          "About 700 young plants in rows, each a green stem with paired leaves rooted in earth; loose hay rings the trunks after nearby grass is cleared, beside a standing farmer.",
+          "A",
+          [28]
+        ]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe", "r": "worker"}],
+      "no": ["sack"],
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "at": [12.456, 107.188],
+      "say": {"x": [1, "2008 is modern commercial planting, not the province’s first coffee cultivation.", [0, 31]]}
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 4, "p": "row", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "lift", "h": "cup", "r": "server"}, {"g": "drink", "h": "cup", "r": "guest"}],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["grinder", "cups", "steam", "voices"],
+      "nm": "Brown Coffee, Phnom Penh",
+      "sg": "Brown Coffee",
+      "wd": "BROWN",
+      "at": [11.561, 104.926],
+      "say": {
+        "p": [
+          "Brown Coffee, Phnom Penh",
+          "Street 214’s narrow shop-house, about 4 metres across and several storeys, concrete walls, flat roof, open ground-floor shopfront, upper windows; pale plaster, dark metal frames, pavement outside.",
+          "B",
+          [32, 33]
+        ],
+        "x": [0, "2009, Phnom Penh.", [34, 32]]
+      }
+    },
+    "4": {
+      "who": [
+        {"g": "lift", "h": "scoop", "r": "operator"},
+        {"g": "read", "h": "ledger", "r": "worker"},
+        {"g": "weigh", "h": "sack"}
+      ],
+      "th": ["scale", "sack", "roaster"],
+      "sky": "day",
+      "snd": ["fire", "steam", "machine", "wheels"]
+    },
+    "5": {
+      "who": [{"g": "plant", "h": "plant", "r": "founder"}, {"g": "plant", "r": "partner"}, {"g": "point", "h": "pot"}],
+      "no": ["roaster"],
+      "th": ["seedling"],
+      "sky": "grey",
+      "wx": ["mist"],
+      "snd": ["birds", "leaves", "hoe", "beans"],
+      "at": [12.504, 107.167],
+      "say": {"x": [0, "Farm: Mondulkiri, 2016; roastery: Phnom Penh, 2017.", [21, 35]]}
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "sash",
+        "x": ["stilt", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "founder"}, {"g": "hoe", "h": "hoe", "r": "partner"}],
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "paper", "steps"],
+      "nm": "PIDA Coffee Farm, Sen Monorom",
+      "at": [12.505, 107.167],
+      "say": {
+        "p": [
+          "PIDA Coffee Farm, Sen Monorom",
+          "Hillside Catimor garden on red soil; a narrow-fronted, one-storey raised timber shelter, plank walls, low corrugated-metal roof, open doorway and two plain windows; avocado left, banana and durian right, red earth underfoot.",
+          "C",
+          [21, 36]
+        ],
+        "t": [
+          "Arabica Catimor",
+          "Young seedlings with green leaves and bronze tips; Pida’s dwarf bushes were pruned to 2.5 m. A narrow hand hoe opens a hole; a wooden waist basket carries seedlings.",
+          "C",
+          [36, 37]
+        ],
+        "x": [0, "2018, PIDA Coffee Farm, Mondulkiri, Cambodia.", [36, 35]]
+      }
+    },
+    "7": {
+      "who": [{"g": "pick", "h": "branch", "r": "picker"}, {"g": "serve", "h": "basket"}],
+      "th": ["branch", "basket", "hoe"],
+      "sky": "day",
+      "snd": ["birds", "leaves", "beans", "paper"],
+      "say": {
+        "t": [
+          "",
+          "Robusta (Coffea canephora; CQI sample TR4): pruned bushes roughly shoulder-high, 3 m apart on a slope, with scattered shade trees; pick ripe red cherries by hand into a waist-hung wooden basket; hand hoe.",
+          "C",
+          [38, 39]
+        ],
+        "x": [0, "Recognition in 2024; CQI sample harvest 2023/24.", [40, 39]]
+      }
+    }
+  },
+  "f": [
+    [1993, 9999, "flag-of-cambodia", "Kingdom of Cambodia national flag", 0],
+    [2000, 2026, "flag-of-cambodia", "National flag of Cambodia", 0]
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "iso": "AZ",
+  "name": "Azerbaijan",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "no",
+  "culture": "Coffee reached Azerbaijan through Ottoman and Persian contacts in the 16th century, and Safavid-era coffeehouses became social hubs before tea houses later absorbed their role. Traditional service centers on finely ground, unfiltered coffee brewed in a cezve and served with water and sweets. Coffee remains a household and hospitality drink, especially in morning and ceremonial settings, while tea dominates daily public life. Modern Baku and regional cities now blend this heritage with third-wave specialty cafés.",
+  "cultureSrc": "https://cyberleninka.ru/article/n/coffeehouses-of-the-safavids-period-historical-ethnographic-research",
+  "growing": "Azerbaijan does not grow coffee commercially; it imported 663 tons of coffee worth about $8 million in Jan–Nov 2025.",
+  "growingSrc": "https://www.abc.az/index.php/en/news/195992/azerbaijan-imported-coffee-from-6-countries-last-year",
+  "capital": "Baku",
+  "lang": "az-AZ",
+  "top": 3216,
+  "recipes": [
+    {
+      "id": "recipe:az-1b30019e",
+      "n": "Albalılı qəhvə (cherry coffee)",
+      "ing": "Coffee, cherry juice, chocolate syrup, sweet cream, grated chocolate, candied cherries",
+      "how": "Mix coffee with cherry juice and chocolate syrup, strain into cups, top with grated chocolate and cherries.",
+      "src": "https://kayzen.az/blog/kulinariya/16280/%C9%99n-dadl%C4%B1-q%C9%99hv%C9%99nin-haz%C4%B1rlamas%C4%B1.html"
+    },
+    {
+      "id": "recipe:az-249c7208",
+      "n": "Darçınlı qəhvə (cinnamon coffee)",
+      "ing": "Water, soluble coffee, cinnamon, black pepper, cardamom, sugar",
+      "how": "Boil cardamom and pepper in water 10 minutes, rest 3 minutes, add half a teaspoon coffee and sugar per cup, pour over, dust with cinnamon.",
+      "src": "https://kayzen.az/blog/kulinariya/16280/%C9%99n-dadl%C4%B1-q%C9%99hv%C9%99nin-haz%C4%B1rlamas%C4%B1.html"
+    },
+    {
+      "id": "recipe:az-e15632e4",
+      "n": "Kava",
+      "ing": "2 green cardamom pods, 15 g heavily roasted ground coffee, 150 ml water, 3 teaspoons sugar, pinch nutmeg",
+      "how": "Add coffee, sugar, nutmeg and cardamom seeds to a cezve, heat while stirring, remove three times as it nears boiling, then strain into cups.",
+      "src": "https://news.milli.az/kilinariya/177631.html"
+    },
+    {
+      "id": "recipe:az-26535dc7",
+      "n": "Lime latte (Coffee Bar signature)",
+      "ing": "Latte base, in-house cream caramel made with Himalayan salt, lime curd (egg yolk and lime)",
+      "how": "Pour the latte topped with homemade lime curd for a light, vanilla-toned signature drink at Baku's Coffee Bar.",
+      "src": "https://cafesociete.ru/magazine/tpost/54txyr61l1-coffee-bar-dvigatel-kofeinoi-kulturi-v-a"
+    },
+    {
+      "id": "recipe:az-07ce7275",
+      "n": "Qozlu kofe (Göygöl walnut coffee)",
+      "ing": "Plain brewed coffee, special cream, walnut paste",
+      "how": "Layer plain coffee in the lower half; top with the house cream and walnut paste; the recipe is kept secret by Göygöl vendors.",
+      "src": "https://www.marja.az/public/index.php/112284/hazirlanma-qaydasi-mexfi-saxlanilir-bir-fincani-250-manatdir"
+    },
+    {
+      "id": "recipe:az-c0df1dbb",
+      "n": "Sütlu qəhvə (milk coffee)",
+      "ing": "Strong coffee, milk boiled with sugar, cream",
+      "how": "Boil milk with sugar, stir in cream, pour the strong hot coffee over, then strain into cups.",
+      "src": "https://kayzen.az/blog/kulinariya/16280/%C9%99n-dadl%C4%B1-q%C9%99hv%C9%99nin-haz%C4%B1rlamas%C4%B1.html"
+    },
+    {
+      "id": "recipe:az-b095ebbb",
+      "n": "Türk qəhvəsi",
+      "ing": "1 cup cold water, 2 teaspoons fine coffee, 0–2 teaspoons sugar, optional cardamom",
+      "how": "Combine in a cezve, heat slowly without boiling over, and pour slowly into a fincan to keep foam.",
+      "src": "https://resept.az/enenevi-turk-qehvesi/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cezve / qəhvədan",
+      "use": "Small long-handled pot for brewing Turkish-style coffee over heat.",
+      "src": "https://az.wikipedia.org/wiki/Q%C9%99hv%C9%99",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Fincan",
+      "use": "Small 75–100 ml cup for serving unfiltered coffee.",
+      "src": "https://az.wikipedia.org/wiki/Q%C9%99hv%C9%99",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Podnos / sini",
+      "use": "Tray used to present cups, water and sweets together.",
+      "src": "https://az.wikipedia.org/wiki/Q%C9%99hv%C9%99",
+      "std": "Coffee tray",
+      "m": "tray"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:az-42_coffee_roasters-baku",
+      "n": "42 Coffee Roasters",
+      "city": "Baku",
+      "kind": "Specialty roaster-café",
+      "t": "roastery",
+      "why": "Baku roaster-café known for single-origin V60 beans, drip bags and calm specialty-brew focus.",
+      "order": "V60 single-origin or flat white",
+      "addr": "41 Khagani Street, Baku 1000",
+      "x": 3.528,
+      "y": 0.531,
+      "lat": 40.37487,
+      "lon": 49.84882,
+      "prec": "venue",
+      "hours": "Daily 8:00–22:00",
+      "web": "http://42coffeeroasters.az/",
+      "rail": "Sahil (500 m)",
+      "bus": "Azerbaijan Airlines CJSC (200 m)",
+      "said": "A 2026 visitor called it one of Baku's best specialty spots, praising fresh beans, V60 choices and friendly service.",
+      "saidSrc": "https://wanderlog.com/place/details/11831410/42-coffee-roasters",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.37487%2C49.848821",
+      "src": "https://wanderlog.com/place/details/11831410/42-coffee-roasters"
+    },
+    {
+      "id": "venue:az-art_garden-ganja",
+      "n": "Art Garden",
+      "city": "Ganja",
+      "kind": "Arts-incubator café",
+      "t": "cafe",
+      "why": "DIY arts incubator with murals, garden seating, book groups, music and a cooperative making workshop.",
+      "order": "Barista coffee",
+      "addr": "Vagif St, near a pir-shrine niche",
+      "x": -2.152,
+      "y": 1.152,
+      "lat": 40.67737,
+      "lon": 46.36264,
+      "prec": "venue",
+      "web": "https://www.instagram.com/artgardenganja/?hl=en",
+      "reach": "Behind a red-brick façade a few doors from the pir-shrine niche on Vagif St",
+      "bus": "Gəncə Dövlət Universiteti (270 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.67737%2C46.362636",
+      "src": "https://caspianpost.com/culture/ganjas-burgeoning-cafe-scene"
+    },
+    {
+      "id": "venue:az-baku_roasting_company-baku",
+      "n": "Baku Roasting Company",
+      "city": "Baku",
+      "kind": "Independent roastery café",
+      "t": "roastery",
+      "why": "Established in 2008 as Baku's first own-bean roastery café, with a long breakfast and dessert menu.",
+      "order": "Americano, breakfast bagel or cheesecake",
+      "addr": "12 Ələsgər Ələkbərov Küçəsi, Baku",
+      "x": 3.479,
+      "y": 0.516,
+      "lat": 40.36837,
+      "lon": 49.81848,
+      "prec": "venue",
+      "hours": "Mon–Sat 8:30–21:00; Sun 10:00–21:00",
+      "rail": "Elmler Akademiyasi (790 m)",
+      "bus": "225 nömrəli tam orta məktəb (140 m)",
+      "said": "A visitor remembered it as a cozy serious-coffee spot with strong Americanos and homemade desserts.",
+      "saidSrc": "https://wanderlog.com/place/details/1324137/baku-roasting-company",
+      "g": "B",
+      "since": 2008,
+      "map": "https://www.google.com/maps/search/?api=1&query=40.368371%2C49.818479",
+      "src": "https://wanderlog.com/place/details/1324137/baku-roasting-company"
+    },
+    {
+      "id": "venue:az-coffee_moffie-baku",
+      "n": "Coffee Moffie",
+      "city": "Baku",
+      "kind": "Movie-themed café",
+      "t": "cafe",
+      "why": "Bright film-poster café with a piano, balcony and terrace, popular for laptop work and evening chat.",
+      "order": "Flat white, cappuccino or green tea",
+      "addr": "09 İslam Səfərli, Baku 1005",
+      "x": 3.506,
+      "y": 0.524,
+      "lat": 40.37177,
+      "lon": 49.83528,
+      "prec": "venue",
+      "hours": "Daily 8:00–00:30",
+      "web": "https://coffeemoffie.com/",
+      "reach": "Near Fountain Square",
+      "rail": "Icherisheher (720 m)",
+      "bus": "Nizami bağı (210 m)",
+      "said": "A 2026 visitor loved the rooftop atmosphere, breeze and coffee-friendly, movie-poster-filled interior.",
+      "saidSrc": "https://wanderlog.com/place/details/1481561/coffee-moffie",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.371769%2C49.83528",
+      "src": "https://wanderlog.com/place/details/1481561/coffee-moffie"
+    },
+    {
+      "id": "venue:az-united_coffee_beans-baku",
+      "n": "United Coffee Beans",
+      "city": "Baku",
+      "kind": "Third-wave roastery café",
+      "t": "roastery",
+      "why": "Downtown roastery café offering alternative brews, coffee classes and balcony views over a quiet street.",
+      "order": "Raspberry Mocha, Golden Raf or Peanut Daf",
+      "addr": "6 Yusif Mammadaliyev St, Baku 1000",
+      "x": 3.531,
+      "y": 0.532,
+      "lat": 40.37513,
+      "lon": 49.85064,
+      "prec": "venue",
+      "hours": "Mon–Fri 8:00–23:00; Sat–Sun 9:00–23:00",
+      "web": "https://www.ucb.az/az#ucb",
+      "rail": "Jafar Jabbarly (520 m)",
+      "bus": "Government House (180 m)",
+      "said": "A 2026 reviewer praised the calm balcony setting, welcoming staff and comforting signature drinks.",
+      "saidSrc": "https://wanderlog.com/place/details/1184625/united-coffee-beans",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=40.375127%2C49.850636",
+      "src": "https://wanderlog.com/place/details/1184625/united-coffee-beans"
+    },
+    {
+      "id": "venue:az-lahij_coffee_museum-lahij",
+      "n": "Lahij Coffee Museum",
+      "city": "Lahij",
+      "kind": "Family-run village coffee museum",
+      "t": "museum",
+      "why": "Unexpected coffee stop inside an ancient copper-working Silk Road village with open workshops and river views.",
+      "order": "Coffee, tea or milkshake",
+      "x": 1.145,
+      "y": 1.511,
+      "lat": 40.85014,
+      "lon": 48.39388,
+      "prec": "city",
+      "reach": "About 180 km from Baku; park at village entrance and walk the cobblestone main street",
+      "said": "A guest praised the amazingly cozy family-run space, friendly host and striking river-valley view.",
+      "saidSrc": "https://luxline.az/en/blog/lahij-village-azerbaijan-travel-guide",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Lahij%20Coffee%20Museum%2C%20Lahij%2C%20Azerbaijan",
+      "src": "https://luxline.az/en/blog/lahij-village-azerbaijan-travel-guide"
+    },
+    {
+      "id": "venue:az-tor_coffee_shop-lankaran",
+      "n": "Tor Coffee Shop",
+      "city": "Lankaran",
+      "kind": "Social-business coffee shop",
+      "t": "cafe",
+      "why": "Described as Lankaran's first proper coffee-shop format, partly used to support Azerbaijani startups.",
+      "order": "Americano or espresso coffee",
+      "addr": "13 Qala Xiyabanı küçəsi, Lənkəran",
+      "x": 1.951,
+      "y": -2.965,
+      "lat": 38.75701,
+      "lon": 48.85478,
+      "prec": "venue",
+      "rail": "Lənkəran (380 m)",
+      "said": "A 2024 visitor called it a beautiful, cozy Lankaran coffee spot with excellent service and weekend events.",
+      "saidSrc": "https://novovibe.com/en/azerbaijan/lankaran/breakfast-and-brunch/tor-coffee-shop",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=38.757011%2C48.854776",
+      "src": "https://novovibe.com/en/azerbaijan/lankaran/breakfast-and-brunch/tor-coffee-shop"
+    },
+    {
+      "id": "venue:az-paus_brewing-lankaran",
+      "n": "Paus Brewing",
+      "city": "Lankaran",
+      "kind": "Fortress-district coffee and tea bar",
+      "t": "cafe",
+      "why": "Old-fortress setting pairing coffee with local tea, plus a Friday women's reading-club corner.",
+      "order": "Coffee with local Lankaran tea",
+      "addr": "Qala Xiyabanı, Lənkəran",
+      "x": 1.948,
+      "y": -2.962,
+      "lat": 38.75843,
+      "lon": 48.85315,
+      "prec": "street",
+      "reach": "In the old town fortress district on Qala Xiyabanı",
+      "rail": "Lənkəran (380 m)",
+      "said": "A 2026 visitor called it a hidden gem beside the historic fortress with cozy patio, good coffee and friendly staff.",
+      "saidSrc": "https://novovibe.com/en/azerbaijan/lankaran/bars/paus-brewing",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Paus%20Brewing%2C%20Qala%20Xiyaban%C4%B1%2C%20L%C9%99nk%C9%99ran%2C%20Azerbaijan",
+      "src": "https://novovibe.com/en/azerbaijan/lankaran/bars/paus-brewing"
+    },
+    {
+      "id": "venue:az-kucali-ganja",
+      "n": "Kucali",
+      "city": "Ganja",
+      "kind": "Contemporary barista café",
+      "t": "cafe",
+      "why": "Ganja's chill specialty barista spot, noted for well-made flat whites and Mazzer/Ibertal equipment.",
+      "order": "Flat white",
+      "addr": "Opposite the puppet theatre",
+      "x": -2.157,
+      "y": 1.158,
+      "lat": 40.67981,
+      "lon": 46.35972,
+      "prec": "city",
+      "web": "https://www.instagram.com/kucalicoffeeshop/",
+      "reach": "Opposite the puppet theatre",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kucali%2C%20Opposite%20the%20puppet%20theatre%2C%20Azerbaijan",
+      "src": "https://caspianpost.com/culture/ganjas-burgeoning-cafe-scene"
+    },
+    {
+      "id": "venue:az-more_coffee-nakhchivan",
+      "n": "More Coffee",
+      "city": "Nakhchivan",
+      "kind": "Hip specialty café",
+      "t": "cafe",
+      "why": "Notable specialty-coffee stop in Azerbaijan's remote Nakhchivan exclave, serving cakes alongside modern brews.",
+      "order": "Cold brew, flat white or blintz cake",
+      "x": -3.784,
+      "y": -1.943,
+      "lat": 39.2175,
+      "lon": 45.40697,
+      "prec": "city",
+      "said": "The 2024 guide called it the best coffee shop in Nakhchivan for cold brew, flat whites and cakes.",
+      "saidSrc": "https://travelinsighter.com/azerbaijan-nakhchivan-travel-guide/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=More%20Coffee%2C%20Nakhchivan%2C%20Azerbaijan",
+      "src": "https://travelinsighter.com/azerbaijan-nakhchivan-travel-guide/"
+    }
+  ],
+  "towns": [
+    ["Baku", 3.598, 0.539, 2351300],
+    ["Ganja", -2.154, 1.162, 330663],
+    ["Naxçıvan", -3.776, -1.962, 97200],
+    ["Lankaran", 1.944, -2.971, 89300],
+    ["Goygol", -2.226, 0.957, 19800],
+    ["Lahij", 1.127, 1.502, 800]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 646.0],
+      ["2015", 800.0],
+      ["2016", 483.0],
+      ["2017", 750.0],
+      ["2018", 1241.0],
+      ["2019", 2374.0],
+      ["2020", 2434.0],
+      ["2021", 3368.0],
+      ["2022", 4857.0],
+      ["2023", 4851.0]
+    ],
+    "per_capita_consumption": [["2019", 0.24], ["2020", 0.24], ["2021", 0.33], ["2022", 0.47]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Default is Turkish coffee",
+      "d": "Ordering just 'qəhvə' in a traditional place brings Turkish coffee in a small cup; specify Americano for a large cup.",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    },
+    {
+      "n": "Göygöl walnut coffee",
+      "d": "Qozlu kofe, plain coffee topped with a special cream and walnut paste, is sold only in Göygöl; vendors keep the recipe secret and sell 80–100 cups daily.",
+      "src": "https://www.marja.az/public/index.php/112284/hazirlanma-qaydasi-mexfi-saxlanilir-bir-fincani-250-manatdir"
+    },
+    {
+      "n": "Morning drink",
+      "d": "Coffee is typically a morning beverage; tea, not coffee, is the preferred evening drink, so strong black coffee is generally not drunk at night.",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    },
+    {
+      "n": "Polite ordering",
+      "d": "Polite requests use 'zəhmət olmasa' ('if it's no trouble'); add it to a single word like 'çay' to make a courteous order.",
+      "src": "https://www.hikasustravel.com/en/blog/essential-azerbaijani-words-phrases/"
+    },
+    {
+      "n": "Water with coffee",
+      "d": "A small glass of water on the side is traditional, meant to cleanse the palate; don't be surprised by it.",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    }
+  ],
+  "words": [
+    {
+      "n": "Kofe",
+      "d": "Coffee, Russian-derived, very common in casual speech",
+      "use": "Everyday ordering, e.g. 'qara kofe'",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    },
+    {
+      "n": "Qara qəhvə",
+      "d": "Black coffee (no milk), usually Americano/filter in modern cafés",
+      "use": "Ordering a milk-free cup; 'qara' first, always",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    },
+    {
+      "n": "Soyuq qəhvə",
+      "d": "Cold coffee",
+      "use": "Ordering iced coffee",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    },
+    {
+      "n": "Sütlu kofe",
+      "d": "Coffee with milk",
+      "use": "When you want milk in your coffee",
+      "src": "https://polyglotclub.com/wiki/Language/North-azerbaijani/Vocabulary/Drinks"
+    },
+    {
+      "n": "Tünd qara qəhvə",
+      "d": "Strong black coffee",
+      "use": "When you want it stronger",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    },
+    {
+      "n": "Zəhmət olmasa, … verin",
+      "d": "'Please, give me…' — polite order frame",
+      "use": "Polite way to order, e.g. 'bir qara qəhvə verin'",
+      "src": "https://sublearn.com/learn/az/phrases/qara-q%C9%99hv%C9%99"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Azerbaijan Coffee Cup 25",
+      "d": "First national championship among coffeeshops, run by Baristica; 15 venues competed on signature drinks and stage performance; Coffee Hub won.",
+      "when": "April 5, 2025",
+      "m": 4,
+      "city": "Baku",
+      "x": 3.598,
+      "y": 0.539,
+      "src": "https://nargismagazine.az/en/articles/n13-130-society-coffee-cup-2025/"
+    },
+    {
+      "n": "Baku Coffee and Tea Festival",
+      "d": "Three-day festival at Passage 1907 with SCA-organised national barista championships; winners went to the 2019 World Championships in Boston.",
+      "when": "January 11–13, 2019",
+      "m": 1,
+      "city": "Baku",
+      "x": 3.598,
+      "y": 0.539,
+      "src": "https://www.azernews.az/travel/143901.html"
+    },
+    {
+      "n": "Coffest",
+      "d": "Azerbaijan's first coffee festival, held in Baku White City; 30+ coffee shops, local and foreign coffee companies, three art centers.",
+      "when": "October 2022",
+      "m": 10,
+      "city": "Baku",
+      "x": 3.598,
+      "y": 0.539,
+      "src": "https://en.ajmedia.jp/azerbaijans-first-ever-coffee-festival-kicks-off-in-baku/"
+    },
+    {
+      "n": "United Coffee Fest",
+      "d": "Two-day festival at Chevre Community (former BTQ factory) with a Roastery Village, cuppings and the Azerbaijan AeroPress Championship final.",
+      "when": "September 5–6, 2026",
+      "m": 9,
+      "city": "Baku",
+      "x": 3.598,
+      "y": 0.539,
+      "src": "https://unitedcoffeefest.az/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Espresso (chain average, e.g. Gloria Jean's single)",
+      "p": "3.50 AZN",
+      "y": 2025,
+      "city": "Baku",
+      "src": "https://fed.az/az/lezzetli-yol-xeritesi/3-manatdan-14-manatadek-bakida-bir-fincan-kofe-neceyedir-si%CC%87yahi-qi%CC%87ymetler-unvanlar-238063"
+    },
+    {
+      "n": "Pourover V60 (CupCup Coffee)",
+      "p": "13.50 AZN",
+      "y": 2025,
+      "city": "Baku",
+      "src": "https://fed.az/az/lezzetli-yol-xeritesi/3-manatdan-14-manatadek-bakida-bir-fincan-kofe-neceyedir-si%CC%87yahi-qi%CC%87ymetler-unvanlar-238063"
+    },
+    {
+      "n": "Qozlu kofe (walnut-topped coffee)",
+      "p": "2.50 AZN",
+      "y": 2024,
+      "city": "Göygöl",
+      "src": "https://www.marja.az/public/index.php/112284/hazirlanma-qaydasi-mexfi-saxlanilir-bir-fincani-250-manatdir"
+    },
+    {
+      "n": "Turkish coffee, Baristica atilla Narin 100 g beans",
+      "p": "15 AZN",
+      "y": 2026,
+      "city": "Baku",
+      "src": "https://www.baristicaroastery.az/en"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "42 Coffee Roasters",
+      "city": "Baku",
+      "d": "Single origins (Ethiopia Goro Bedesa 38.60 AZN, Colombia Shaman 48.90 AZN) and drip bags, fresh-ground on request.",
+      "web": "https://42coffeeroasters.az/",
+      "src": "https://42coffeeroasters.az/"
+    },
+    {
+      "n": "Baristica Coffee Roastery",
+      "city": "Baku",
+      "d": "100% specialty Arabica roasted on a Loring; buy espresso/filter beans, drip bags, cascara tea; roast date on every bag.",
+      "web": "https://www.baristicaroastery.az/en",
+      "src": "https://www.baristicaroastery.az/en"
+    },
+    {
+      "n": "CoffeeBar Roastery",
+      "city": "Baku",
+      "d": "Roasts a dark Black Edition for espresso, Colombian decaf and filter lots; choose your own beans at the café.",
+      "web": "https://coffeedash.com/baku/coffeebar/",
+      "src": "https://coffeedash.com/baku/"
+    },
+    {
+      "n": "Cofferica Coffee Roasters",
+      "city": "Baku",
+      "d": "Baku supplier since 2012; buy Colombia El Mirador (30 AZN) or premium Brazil/Guatemala lots (65 AZN), whole or ground.",
+      "web": "https://coffeerica.az/en/",
+      "src": "https://coffeerica.az/en/"
+    },
+    {
+      "n": "Fine Cup Coffee Roasters",
+      "city": "Baku",
+      "d": "Fresh specialty roasts and a new café format; buy Kenya AB FAQ (28 AZN/500 g) or Costa Rica La Pastore.",
+      "web": "https://finecup.az/",
+      "src": "https://finecup.az/"
+    },
+    {
+      "n": "Kaffadan",
+      "city": "Baku",
+      "d": "Fresh-roasted mono-origins (Ethiopia, Kenya, Guatemala, 19.5 AZN/250 g) plus an espresso blend for home and pro machines.",
+      "web": "https://kaffadan.az/",
+      "src": "https://kaffadan.az/"
+    },
+    {
+      "n": "SENSUM Coffee",
+      "city": "Baku",
+      "d": "Own roasting centre; SCA-scored (80.75–87.5) Kenya, Ethiopia, Colombia lots poured at four Coffee & Bakery cafés.",
+      "web": "https://coffeedash.com/baku/sensum/",
+      "src": "https://coffeedash.com/baku/"
+    },
+    {
+      "n": "United Coffee Beans",
+      "city": "Baku",
+      "d": "Micro-lot roaster since 2017, third-wave pioneer; buy single origins like Tanzania Nyota Kusini (25 AZN).",
+      "web": "https://www.ucb.az/en",
+      "src": "https://www.ucb.az/en/about-us"
+    }
+  ],
+  "history": [
+    {
+      "n": "Safavid-era arrival",
+      "y": "1500s",
+      "s": 1500,
+      "d": "Coffee spread to Azerbaijan in the 16th century via Arab and Ottoman contacts; first coffeehouses appeared under the Safavids, e.g. Qazvin under Shah Tahmasib (1524–1576).",
+      "src": "https://doi.org/10.47500/2023.v16.i4.03"
+    },
+    {
+      "n": "Coffee-maker profession",
+      "y": "1600s",
+      "s": 1600,
+      "d": "Coffee was made into a profession: the court's head coffee maker (responsible for the king's coffee and rose water) is described in Mirza Rafia Ansari's 'Dastur al-muluk'.",
+      "src": "https://doi.org/10.47500/2023.v16.i4.03"
+    },
+    {
+      "n": "Tea displaces coffee",
+      "y": "1722",
+      "s": 1722,
+      "d": "Coffee houses ceased functioning after the 1722 Afghan occupation of Isfahan; cheaper black tea, later grown in Lankaran, displaced coffee and 'teahouse' replaced 'coffeehouse'.",
+      "src": "https://doi.org/10.47500/2023.v16.i4.03"
+    },
+    {
+      "n": "Import surge",
+      "y": "2017",
+      "s": 2017,
+      "d": "Coffee imports doubled year-on-year, from 120,000 tons in 2016 to 240,000 tons in 2017; Azerbaijan grows no coffee itself.",
+      "src": "https://az.wikipedia.org/wiki/Az%C9%99rbaycanda_q%C9%99hv%C9%99"
+    },
+    {
+      "n": "SCA Azerbaijan opens",
+      "y": "2017",
+      "s": 2017,
+      "d": "Specialty Coffee Association opened its Azerbaijan chapter, which ran the first 'Azerbaijan Coffee Days' with an unofficial barista championship at Baku Expo Center.",
+      "src": "https://kaspiy.az/ne-mnogie-v-azerbaidzane-umeyut-pravilno-zavarivat-kofe-kofeman-turgut-minasazov"
+    },
+    {
+      "n": "First third-wave café",
+      "y": "2018",
+      "s": 2018,
+      "d": "United Coffee Beans opened its first Baku café, positioning itself as a pioneer of the third-wave coffee movement in Azerbaijan.",
+      "src": "https://www.ucb.az/en/about-us"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:az-b095ebbb"}
+}

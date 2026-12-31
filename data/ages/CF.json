@@ -1,0 +1,545 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "blouse", "c": "#ccd2b3", "l": "skirt", "d": "#9a6a42", "n": "L", "f": "bare", "x": [["shawl", "#dbb79c"]]},
+      "m": {"g": "bare", "c": "#b7c6b0", "l": "sarong", "d": "#9a6a42", "n": "L", "s": "n", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "canoe"},
+      "t": [null, null, "#fffaf0"],
+      "say": {
+        "w": [
+          "Wrapped skirt",
+          "A bark-cloth or hand-woven cotton wrap from the waist below the knee, with a second cloth over one shoulder; simple, earth-toned, bare feet, little or no jewellery.",
+          "B",
+          [42]
+        ],
+        "m": [
+          "Waistcloth",
+          "A bark-cloth or hand-woven cotton wrap around the hips, with the upper body bare or lightly covered; plain earth tones, barefoot, without elaborate ornaments.",
+          "B",
+          [42]
+        ],
+        "h": [
+          "Round hut",
+          "A small circular dwelling of mud or wattle walls beneath a steep conical thatch roof, in earth-brown and straw tones.",
+          "B",
+          [41, 30]
+        ],
+        "l": ["Banda porter", "A person carrying the load on the head; horses were rarely usable.", "A", [43]],
+        "b": ["Pirogue", "A dugout canoe, paddled on the river.", "A", [43]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "wrapskirt",
+        "d": "#345f9c",
+        "q": "print",
+        "n": "M",
+        "h": "headwrap",
+        "e": "#bccbca",
+        "r": "braids",
+        "f": "bare",
+        "x": [["shawl", "#dccaa4"]]
+      },
+      "m": {"g": "bare", "c": "#e3cf9f", "l": "sarong", "d": "#a8744a", "n": "L", "s": "n", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#9a5238",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "handcart"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Printed cotton wrapped below the knee, a second cloth over the shoulders; close braids, simple head tie, small ear ornaments, bare feet.",
+          "B",
+          [42, 45]
+        ],
+        "m": [
+          "Pagne",
+          "Plain barkcloth or handwoven-cotton waist wrapper, bare upper body, no hat, close-cropped hair, clean-shaven face, bare feet.",
+          "C",
+          [42, 46]
+        ],
+        "h": [
+          "Case",
+          "Compact one-storey round house, wattle-and-daub walls, conical thatch roof, low doorway and small unglazed openings; red-brown earth and straw colours.",
+          "B",
+          [44, 41]
+        ],
+        "l": [
+          "Porter",
+          "One human carrier with an individually tied bundle, borne by hand or shoulder, rather than a draught animal or cart.",
+          "C",
+          [47, 48]
+        ],
+        "b": ["", "Dugout canoe on the Ubangi.", "C", [47, 48]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#8a3f78",
+        "q": "print",
+        "n": "M",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#8a3f78",
+        "k": 1,
+        "f": "sandal",
+        "x": [["beads", "#345f9c"]]
+      },
+      "m": {"g": "shirt", "c": "#433f49", "l": "baggy", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "tarp", "c": "#a5382b", "t": "#a5382b"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Bright printed cotton wrapped to below the knees, with a short blouse and matching moussor headscarf; hair covered, small bead jewelry, flat rubber sandals.",
+          "B",
+          [49, 50]
+        ],
+        "m": [
+          "Chemise",
+          "Plain short-sleeved cotton button shirt, loose dark trousers, bare head, short hair, usually clean-shaven, and simple rubber sandals; muted blue, white, or brown cloth.",
+          "B",
+          [50, 49]
+        ],
+        "h": [
+          "Case en banco",
+          "Compact, one-storey sun-dried earth-brick walls in ochre brown, steep grass-thatched roof, small door and few small openings; a simple family dwelling.",
+          "B",
+          [48]
+        ],
+        "l": [
+          "7-tonne cargo lorry",
+          "Boxy cab, open-sided or covered freight bed, four or more black tires, dust-colored paint.",
+          "B",
+          [51, 52]
+        ],
+        "b": ["", "Cargo barge on the Oubangui River.", "B", [51, 52]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#b83a5a",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#b83a5a",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#b83a5a",
+        "k": 1,
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "z": "m"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#e0a86a", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "l": {"k": "tuk", "c": "#567f4d"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Printed cotton wrap skirt with a matching blouse; a colorful moussor covers the hair, with bright jewelry and simple flat sandals.",
+          "B",
+          [57, 49]
+        ],
+        "m": [
+          "Chemise et pantalon",
+          "Light short-sleeved button-up shirt and straight slacks; bare head, close-cropped hair, clean-shaven face and plain sandals.",
+          "B",
+          [50, 58]
+        ],
+        "h": [
+          "Maison en banco",
+          "One-storey family dwelling with earth-brick walls, pale whitewashed finish, timber window frames and a corrugated metal roof.",
+          "A",
+          [55, 56]
+        ],
+        "s": [
+          "Le Grand Café",
+          "Street-facing Bangui café on Avenue Boganda, large glass windows around a bright interior and an outdoor terrace along the road.",
+          "A",
+          [53, 54]
+        ],
+        "l": [
+          "Triporteur",
+          "Open-bed motor tricycle on three wheels hauling bananas, charcoal and market goods.",
+          "A",
+          [59, 60]
+        ],
+        "b": ["Baleinière", "Long motorized river craft carrying cargo on the Ubangi.", "A", [59, 60]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "forest",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d9b679",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "plant", "w": 0},
+        {"g": "read", "h": "ledger", "w": 0},
+        {"g": "serve", "h": "scroll", "w": 0, "r": "porter"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#b9a472",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare",
+        "x": [["sash", "#8a7560"]]
+      },
+      "sex": "m",
+      "no": ["sack", "rows"],
+      "th": ["branch", "specimen"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["river", "paper", "birds", "fire"],
+      "nm": "Galerie forestière du Boro, near Ndélé",
+      "at": [8.411, 20.647],
+      "say": {
+        "p": [
+          "Galerie forestière du Boro, near Ndélé",
+          "The wild tree stood beside the stream under tall gallery trees and bamboo. Rocky quartzite and sandstone banks, a clearing, cultivated plots and nearby Ndofouti’s square, two-tier huts with rounded thatch.",
+          "A",
+          [22]
+        ],
+        "w": [
+          "",
+          "Two expedition men: Chevalier collects the tree, Courtet sketches specimens; local porters carry kit. Pale cotton-drill shirts, khaki trousers, broad-brimmed hats, socks, leather boots; porters barefoot in plain woven waistcloths.",
+          "C",
+          [22]
+        ],
+        "t": [
+          "Coffea excelsa",
+          "Wild giant coffee tree, 6–15 m high, sometimes 20, with a woody trunk, high branching leafy crown, broad evergreen leaves and red berries; several times a person’s height.",
+          "B",
+          [5, 22]
+        ],
+        "x": [1, "1902 discovery; 1905 species description; 1907 account.", [22, 23]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "box", "w": 0, "r": "boatman"}, {"g": "plant", "w": 0, "r": "porter"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "wrapskirt",
+        "d": "#dbb79c",
+        "n": "L",
+        "h": "felt",
+        "e": "#8a5a38",
+        "f": "bare"
+      },
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "baggy", "d": "#7c5a44", "r": "crop", "f": "bare"},
+      "sex": "m",
+      "th": ["shrub", "packets", "seeds"],
+      "l_b": {"k": "paddle"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["machine", "water", "ship", "paper"],
+      "nm": "Bangui River Port, Bangui",
+      "at": [4.361, 18.555],
+      "say": {
+        "p": [
+          "Bangui River Port, Bangui",
+          "A practical one-storey cargo shed beside the landing, pale plastered masonry walls, corrugated-metal roof, broad double doors, small shutters; river on one side, store and offices behind, hard earth and stones underfoot.",
+          "C",
+          [3, 24]
+        ],
+        "w": [
+          "",
+          "One river carrier hands the seed packet to one Bangui clerk; porters bring it ashore. The men wear pale cotton shirts and loose trousers.",
+          "C",
+          [25, 22]
+        ],
+        "t": [
+          "Coffea canephora",
+          "A palm-sized folded-paper packet of small oval green-grey seeds; a shallow-draft river steamer with low wooden hull, open cargo deck, chest-high rail and short black funnel.",
+          "C",
+          [25, 22]
+        ],
+        "x": [0, "1921, Congo-Léopoldville (then Belgian Congo).", [25, 26]]
+      }
+    },
+    "2": {
+      "who": [{"g": "walk", "h": "plant"}, {"g": "point", "r": "assistant"}, {"g": "point", "h": "scroll"}],
+      "th": ["branch", "map", "book"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["insects", "birds", "leaves", "ship"],
+      "at": [3.904, 17.918],
+      "say": {
+        "t": [
+          "Coffea excelsa",
+          "A robust coffee tree, usually 6–15 m tall, with woody stem, leafy crown and unevenly ripening cherries; a mature tree towering beside a person, with a paper field map and measuring chain for site selection.",
+          "B",
+          [5, 27]
+        ],
+        "x": [0, "1939; Oubangui-Chari (now Central African Republic).", [27, 28]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "who": [{"g": "hoe", "h": "hoe", "r": "worker"}, {"g": "point"}, {"g": "hoe", "h": "blade"}],
+      "th": ["branch"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "insects", "fire"],
+      "nm": "Excelsa coffee plantations, Bangui district",
+      "at": [4.361, 18.555],
+      "say": {
+        "p": [
+          "Excelsa coffee plantations, Bangui district",
+          "Before, dense green rows on gentle forest-edge ground; after, yellowing curled crowns, bare dead stems and gaps across the slope. Robusta (Coffea canephora) replacing lost excelsa.",
+          "B",
+          [29, 5]
+        ],
+        "t": [
+          "Coffee wilt (Fusarium xylarioides)",
+          "Excelsa leaves yellow, wilt, curl inward, dry and fall; branches die, cherries ripen early; trunk swells, bark forms vertical or spiral cracks with tiny dark fruiting bodies; wood stains blue-black.",
+          "B",
+          [29, 5]
+        ],
+        "x": [0, "1942; Oubangui-Chari (now Central African Republic).", [5, 29]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "stp", "ver"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "point", "h": "scroll", "w": 0},
+        {
+          "g": "wave",
+          "h": "scroll",
+          "w": 0,
+          "r": "boy",
+          "s": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "shorts",
+            "d": "#f6f0e1",
+            "h": "beret",
+            "e": "#6b5a45",
+            "r": "crop",
+            "f": "bare"
+          }
+        }
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "shorts",
+        "d": "#f6f0e1",
+        "h": "beret",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare"
+      },
+      "sex": "m",
+      "th": ["flag", "scroll", "microphone", "drum", "crane", "bike"],
+      "sky": "night",
+      "wx": ["wind", "wet"],
+      "snd": ["voices", "clap"],
+      "nm": "Palais de la Renaissance (former Hôtel du Gouverneur), Bangui",
+      "at": [4.365, 18.585],
+      "say": {
+        "p": [
+          "Palais de la Renaissance (former Hôtel du Gouverneur), Bangui",
+          "Symmetrical two-storey cement-block front, central doorway and matching wings, four-sided 2.8-m verandas, arcades and balustrades, pitched tiled and corrugated roofs; six steps raise it about a metre above natural ground.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Boys march barefoot in white shorts and white shirts, berets on their heads, paper national flags in hand; MESAN militants follow their party flag; dozens of young men in white push racing bicycles.",
+          "A",
+          [32]
+        ],
+        "t": [
+          "Central African flag",
+          "Cloth, 3:5, blue-white-green-yellow horizontal bands crossed by a red vertical band, with a yellow hoist star; boys carry paper copies, MESAN carries its party flag, and youths push racing bicycles.",
+          "A",
+          [32, 33]
+        ],
+        "x": [1, "13 August 1960: independence; 1 December 1958: Republic proclaimed.", [34, 35]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "branch", "r": "researcher"}, {"g": "serve", "h": "branch"}, {"g": "write", "h": "pen"}],
+      "pm": {"g": "shirt", "c": "#b9a472", "l": "trouser", "d": "#b9a472", "s": "s", "h": "felt", "e": "#6b5a45", "r": "crop"},
+      "th": ["branch", "letter", "scale"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "birds", "insects", "pen"],
+      "nm": "Boukoko Agricultural Research Centre, near M’Baïki",
+      "at": [3.904, 17.918],
+      "say": {
+        "p": [
+          "",
+          "Low one-storey field house with a shaded veranda, simple doors and windows, pale walls and a sheet-metal roof; broad coffee plots lie beneath tall Cassia shade trees, on leaf-strewn earth.",
+          "C",
+          [5, 27]
+        ],
+        "w": [
+          "",
+          "One field researcher walks the plots, tags large-bean trees, records row coordinates and collects ripe cherries; cotton field shirt, khaki trousers, brimmed hat and sturdy shoes, with notebook, pencil and white labels.",
+          "C",
+          [27]
+        ],
+        "t": [
+          "Robusta coffee tree",
+          "Branched evergreen shrub, glossy leaves and cherry clusters, about person-high; a white paper tag marks the selected tree by row and tree number; ripe-fruit sample, notebook, pencil and weighing balance.",
+          "B",
+          [5, 27]
+        ],
+        "x": [0, "1962 group-member accession; agreement signed 16 November; ICO began in 1963.", [36, 37]]
+      }
+    },
+    "7": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "d": "#b0493a",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "ledger", "r": "clerk"},
+        {"g": "lift", "h": "sack", "r": "porter"},
+        {"g": "write", "h": "pen", "r": "clerk"}
+      ],
+      "th": ["ledger", "scale", "sack", "ink"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["paper", "sack", "type", "birds"],
+      "nm": "ORCCPA headquarters, Bangui",
+      "at": [4.361, 18.555],
+      "say": {
+        "p": [
+          "ORCCPA headquarters, Bangui",
+          "A modest one-storey office, long front veranda, rammed-earth walls, timber louvered doors and windows, pitched corrugated-metal roof; low, broad frontage and a bare packed-earth forecourt, open on both sides.",
+          "B",
+          [38, 30]
+        ],
+        "x": [1, "ORCCPA operations were not yet under way.", [39, 40]]
+      }
+    }
+  },
+  "f": [
+    [1903, 1960, "flag-of-france-1794-1815", "French Tricolour", 0],
+    [1921, 1942, "flag-of-france-1794-1815", "French tricolour", 0],
+    [1960, 1960, "flag-of-france-1794-1815", "Flag of France", 0],
+    [1960, 1991, "flag-of-the-central-african-republic", "Flag of the Central African Republic", 0],
+    [2000, 2026, "flag-of-the-central-african-republic", "Central African Republic", 0]
+  ]
+}

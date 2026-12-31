@@ -1,0 +1,622 @@
+{
+  "iso": "BF",
+  "name": "Burkina Faso",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "small",
+  "culture": "Coffee in Burkina Faso is everyday rather than ceremonial: urban kiosks serve strong, very sweet coffee with a baguette and fried egg at breakfast, mostly instant Nescafé. Tea is equally central, and dolo millet beer and bissap juice dominate social drinking. A new specialty-coffee scene is emerging in Ouagadougou and Bobo-Dioulasso.",
+  "cultureSrc": "https://www.everyculture.com/Bo-Co/Burkina-Faso.html",
+  "growing": "Burkina Faso exported 881 tonnes of coffee in 2024 (US$58.5K); grown mainly in the southern and southwestern regions, overwhelmingly Robusta.",
+  "growingSrc": "https://www.selinawamucii.com/insights/prices/burkina-faso/coffee/",
+  "capital": "Ouagadougou",
+  "lang": "fr-FR",
+  "top": 541,
+  "beans": [
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Southern and southwestern regions",
+      "note": "100% of production; commodity-grade, earthy and bitter; grown amid Sudano-Sahelian challenges",
+      "src": "https://www.baristamagazine.com/burkina-faso-paves-a-path-for-processing-coffee-at-origin/",
+      "shape": "robusta"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:bagre-burkina-faso",
+      "n": "Bagré",
+      "area": "Individual growers producing and transforming coffee locally.",
+      "near": "Ouagadougou",
+      "lat": 12.36566,
+      "lon": -1.53388,
+      "visit": "Visit smallholder plots.",
+      "src": "https://liberationburkina.net/2026/05/12/entretien-filiere-cafe-cacao-millogo-zeziman-souro-esaie-pca-de-la-cooperative-burkina-cafe-cacao-de-la-region-du-guiriko-le-cafe-et-le-cacao-poussent-partout-au-burkina-faso/",
+      "rough": 1
+    },
+    {
+      "id": "region:banfora-burkina-faso",
+      "n": "Banfora",
+      "x": -3.654,
+      "y": -1.849,
+      "area": "NAFASO-selected zone for coffee/cocoa under IP-P3A.",
+      "near": "Banfora",
+      "lat": 10.64064,
+      "lon": -4.75285,
+      "visit": "IP-P3A multiplication/production site.",
+      "src": "https://fadimawebtv.info/burkina-faso-cafe-cacao-ananas-ces-cultures-impossibles-qui-deviennent-une-realite/"
+    },
+    {
+      "id": "region:bobo-dioulasso-burkina-faso",
+      "n": "Bobo-Dioulasso",
+      "x": -3.121,
+      "y": -1.223,
+      "area": "Hosts the Centre de multiplication des cultures spécifiques (with NAFASO) producing coffee seedlings.",
+      "near": "Bobo-Dioulasso",
+      "lat": 11.18064,
+      "lon": -4.29489,
+      "visit": "Visit the seedling multiplication centre.",
+      "src": "https://fadimawebtv.info/burkina-faso-cafe-cacao-ananas-ces-cultures-impossibles-qui-deviennent-une-realite/"
+    },
+    {
+      "id": "region:boucle-du-mouhoun-burkina-faso",
+      "n": "Boucle du Mouhoun",
+      "x": -2.153,
+      "y": 0.271,
+      "area": "NAFASO-selected agroclimatic zone for coffee/cocoa under IP-P3A.",
+      "near": "Boucle du Mouhoun (Dedougou)",
+      "lat": 12.46338,
+      "lon": -3.46075,
+      "visit": "IP-P3A multiplication/production site.",
+      "src": "https://fadimawebtv.info/burkina-faso-cafe-cacao-ananas-ces-cultures-impossibles-qui-deviennent-une-realite/"
+    },
+    {
+      "id": "region:guiriko-region-burkina-faso",
+      "n": "Guiriko region",
+      "area": "Cooperative Burkina café-cacao, ~180 members receiving state coffee seedlings; first-year planting.",
+      "near": "Ouagadougou",
+      "lat": 12.36566,
+      "lon": -1.53388,
+      "visit": "Cooperative plots.",
+      "src": "https://liberationburkina.net/2026/05/12/entretien-filiere-cafe-cacao-millogo-zeziman-souro-esaie-pca-de-la-cooperative-burkina-cafe-cacao-de-la-region-du-guiriko-le-cafe-et-le-cacao-poussent-partout-au-burkina-faso/",
+      "rough": 1
+    },
+    {
+      "id": "region:leo-burkina-faso",
+      "n": "Léo",
+      "x": -0.609,
+      "y": -1.331,
+      "area": "NAFASO-selected zone for coffee/cocoa under IP-P3A.",
+      "near": "Léo",
+      "lat": 11.10033,
+      "lon": -2.10654,
+      "visit": "IP-P3A multiplication/production site.",
+      "src": "https://fadimawebtv.info/burkina-faso-cafe-cacao-ananas-ces-cultures-impossibles-qui-deviennent-une-realite/"
+    },
+    {
+      "id": "region:orodara-burkina-faso",
+      "n": "Orodara",
+      "x": -3.84,
+      "y": -1.448,
+      "area": "Hauts-Bassins; individual growers with coffee fields; birthplace of COOPAKE cooperative.",
+      "near": "Orodara",
+      "lat": 10.98115,
+      "lon": -4.91885,
+      "visit": "Visit individual smallholder coffee fields.",
+      "src": "https://liberationburkina.net/2026/05/12/entretien-filiere-cafe-cacao-millogo-zeziman-souro-esaie-pca-de-la-cooperative-burkina-cafe-cacao-de-la-region-du-guiriko-le-cafe-et-le-cacao-poussent-partout-au-burkina-faso/"
+    },
+    {
+      "id": "region:samandeni-bobo-dioulasso-burkina-faso",
+      "n": "Samandéni (Bobo-Dioulasso)",
+      "x": -3.121,
+      "y": -1.223,
+      "area": "Houet Province, Bama Municipality; Natobe Zanga sources beans from here; Samandéni dam/irrigation.",
+      "alt": "Country largely 250–350 m",
+      "lo": 250,
+      "hi": 350,
+      "proc": "Beans processed and roasted domestically at Natobe Zanga (Ouagadougou).",
+      "vars": "Robusta; no named Arabica cultivar.",
+      "cup": "Earthy, bitter commodity cup (Robusta-dominant).",
+      "near": "Bobo-Dioulasso",
+      "lat": 11.18064,
+      "lon": -4.29489,
+      "visit": "Beans sold as Café Dia in Bobo-Dioulasso supermarkets; processing plant in Ouagadougou.",
+      "src": "https://www.baristamagazine.com/burkina-faso-paves-a-path-for-processing-coffee-at-origin/"
+    },
+    {
+      "id": "region:ziro-burkina-faso",
+      "n": "Ziro",
+      "x": -0.226,
+      "y": -0.8,
+      "area": "Chocolate maker Bayala André runs a coffee-cocoa experience and training centre here.",
+      "near": "Province du Ziro (Sapouy)",
+      "lat": 11.55444,
+      "lon": -1.77361,
+      "visit": "Bayala André's coffee-cocoa centre.",
+      "src": "https://liberationburkina.net/2026/05/12/entretien-filiere-cafe-cacao-millogo-zeziman-souro-esaie-pca-de-la-cooperative-burkina-cafe-cacao-de-la-region-du-guiriko-le-cafe-et-le-cacao-poussent-partout-au-burkina-faso/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:bf-a3509f12",
+      "n": "Café au lait burkinabè",
+      "ing": "3 tablespoons sweetened condensed milk, half a teaspoon instant coffee, 250 ml hot water.",
+      "how": "Put condensed milk and instant coffee in a cup, pour in hot water and stir vigorously until foamy; adjust sweetness.",
+      "src": "https://jp.ndish.com/recipe/re00009/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Calabash (alebasse)",
+      "use": "Serves traditional drinks such as dolo",
+      "src": "https://fr.wikipedia.org/wiki/Cuisine_burkinab%C3%A8",
+      "m": "calabash",
+      "l": "gourdcup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:bf-cafe_orleans-bobo_dioulasso",
+      "n": "Café ORLEANS",
+      "city": "Bobo-Dioulasso",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Central Bobo coffee shop on Avenue de la République with catering.",
+      "order": "Quality coffee with catering",
+      "addr": "5PF2+53M, Avenue de la République",
+      "x": -3.128,
+      "y": -1.231,
+      "lat": 11.17306,
+      "lon": -4.30093,
+      "prec": "venue",
+      "hours": "Mon-Sat 6AM-1:30AM; Sun 6AM-12AM",
+      "rail": "Sitarail (850 m)",
+      "bus": "DR SONAPOST (50 m)",
+      "said": "A pleasant relaxation space with good coffee and a catering service.",
+      "saidSrc": "https://exa.ai/library/place/2pffgm8lvlx",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.173064%2C-4.300935",
+      "src": "https://vymaps.com/BF/Caf-ORLEANS-3319579/"
+    },
+    {
+      "id": "venue:bf-cafe_village-ouagadougou",
+      "n": "Café Village",
+      "city": "Ouagadougou",
+      "kind": "Café / brunch spot",
+      "t": "cafe",
+      "why": "Popular brunch and coffee spot with a friendly, clean interior.",
+      "order": "Breakfast with fresh fruit and coffee",
+      "addr": "8G55+Q9, Ouaga 2000",
+      "x": 0.097,
+      "y": 0.083,
+      "lat": 12.30944,
+      "lon": -1.49156,
+      "prec": "venue",
+      "hours": "Mon-Sat 7AM-10PM; Sun 9AM-10PM",
+      "bus": "Clinique du Cœur (40 m)",
+      "said": "Fantastic breakfast with fresh fruit and well-prepared pancakes in a quiet, clean space.",
+      "saidSrc": "https://exa.ai/library/place/sz05gprtmf1",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.309437%2C-1.491562",
+      "src": "https://mnadiiye.com/r/cafe-village"
+    },
+    {
+      "id": "venue:bf-faso_cafe_patte_d_oie-ouagadougou",
+      "n": "Faso Café Patte d'oie",
+      "city": "Ouagadougou",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Wide coffee selection incl. Ivorian beans, clean, Wi-Fi, central Patte d'oie.",
+      "order": "Côte d'Ivoire coffee varieties",
+      "addr": "8FCC+PP7, N6, Patte d'oie",
+      "x": 0.055,
+      "y": 0.098,
+      "lat": 12.32179,
+      "lon": -1.5282,
+      "prec": "venue",
+      "hours": "Mon-Fri 6:30AM-8PM; Sat 8:30AM-8PM; Sun 8:30AM-5PM",
+      "web": "http://www.fasocafe-bf.com/",
+      "bus": "PHARMACIE DU FASO (20 m)",
+      "said": "A visitor called it the best coffee in Ouagadougou, near the Indian Royal Palace.",
+      "saidSrc": "https://www.roadto197.com/2024/12/11/trip-report-burkina-faso/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.321787%2C-1.528203",
+      "src": "https://www.restaurants10.com/BF/Ouagadougou/705371033246808/FASO-CAFE-Patte-d%27oie"
+    },
+    {
+      "id": "venue:bf-mokai_cafe-ouagadougou",
+      "n": "MōKaï Café",
+      "city": "Ouagadougou",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "High-quality coffee variety in the modern Ouaga 2000 district.",
+      "order": "High-quality specialty coffees",
+      "addr": "8F8Q+CP6, rue 15.293, Ouaga 2000",
+      "x": 0.075,
+      "y": 0.091,
+      "lat": 12.31604,
+      "lon": -1.51073,
+      "prec": "venue",
+      "hours": "Mon-Sat 7AM-8PM; Sun 9AM-12PM",
+      "said": "A welcoming spot to savor a fine cup of coffee despite simple decor.",
+      "saidSrc": "https://exa.ai/library/place/lpjn1gpxy01",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.316037%2C-1.510734",
+      "src": "https://www.foodbevg.com/BF/Ouagadougou/652935607895185/M%C5%8Dka%C3%AF-Caf%C3%A9"
+    },
+    {
+      "id": "venue:bf-asili_cafe_asili_concept_store-ouagadougou",
+      "n": "Asili Café (Asili Concept Store)",
+      "city": "Ouagadougou",
+      "kind": "Specialty café / concept store",
+      "t": "cafe",
+      "why": "Specialty roasts inside a designer concept store hosting cultural events.",
+      "order": "Lotus Biscoff Latte, specialty coffee roasts",
+      "addr": "1200 Logements, Avenue Babanguida",
+      "x": 0.094,
+      "y": 0.151,
+      "lat": 12.36684,
+      "lon": -1.49387,
+      "prec": "address",
+      "hours": "Tue-Thu 8:00-21:00; Fri-Sun 8:00-22:00; Mon closed",
+      "web": "https://asilistore.com/en",
+      "bus": "Saint Camille (30 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.366841%2C-1.493874",
+      "src": "https://asilistore.com/en"
+    },
+    {
+      "id": "venue:bf-cafe_de_paris-bobo_dioulasso",
+      "n": "Café de Paris",
+      "city": "Bobo-Dioulasso",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "European-style café on Rue Malherbe open from early morning.",
+      "order": "Coffee",
+      "addr": "Rue Malherbe",
+      "x": -3.126,
+      "y": -1.232,
+      "lat": 11.17274,
+      "lon": -4.29878,
+      "prec": "venue",
+      "hours": "Daily 6AM-12AM",
+      "rail": "Sitarail (1050 m)",
+      "bus": "DR LONAB (240 m)",
+      "said": "A long-hours Bobo café rated 4.0 by visitors.",
+      "saidSrc": "https://exa.ai/places?ids=kk9v6ktd2hk,49j8crdmyrr,2pffgm8lvlx",
+      "caution": "Found only in a listing of several places; confirm the details",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.17274%2C-4.29878",
+      "src": "https://exa.ai/places?ids=kk9v6ktd2hk,49j8crdmyrr,2pffgm8lvlx"
+    },
+    {
+      "id": "venue:bf-imperial_coffee_fastfood-bobo_dioulasso",
+      "n": "Imperial Coffee Fastfood",
+      "city": "Bobo-Dioulasso",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "High-review-volume espresso café in Bobo-Dioulasso, open until late.",
+      "order": "Espresso and cookies",
+      "addr": "5PHF+XXQ",
+      "x": -3.099,
+      "y": -1.224,
+      "lat": 11.17996,
+      "lon": -4.27502,
+      "prec": "venue",
+      "hours": "Daily 7AM-2AM",
+      "bus": "SONAPOST Koko (90 m)",
+      "said": "Good espresso and tasty cookies in a calm, affordable spot.",
+      "saidSrc": "https://exa.ai/library/place/49j8crdmyrr",
+      "caution": "One listing marks it closed (undated); check first",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=11.179963%2C-4.275016",
+      "src": "https://exa.ai/library/place/49j8crdmyrr"
+    },
+    {
+      "id": "venue:bf-cafe_simon-ouagadougou",
+      "n": "Café Simon",
+      "city": "Ouagadougou",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Tied to FESPACO African cinema culture; serves locally grown southwest Burkinabè beans.",
+      "order": "Burkinabè specialty coffee and millet biscuits",
+      "addr": "Avenue Dimdolobsom",
+      "x": 0.061,
+      "y": 0.171,
+      "lat": 12.38431,
+      "lon": -1.52289,
+      "prec": "street",
+      "reach": "Adjacent to Ciné Burkina",
+      "rail": "Gare de Ouagadougou (1250 m)",
+      "bus": "CSPS de Dapoya (490 m)",
+      "said": "The FESPACO café that opened for the film festival and stayed, serving Ouaga's creative community.",
+      "saidSrc": "https://restaurantsforkings.com/city/ouagadougou/cafe-simon-ouaga",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Simon%2C%20Avenue%20Dimdolobsom%2C%20Burkina%20Faso",
+      "src": "https://restaurantsforkings.com/city/ouagadougou/cafe-simon-ouaga"
+    },
+    {
+      "id": "venue:bf-cafe_sabari-ouagadougou",
+      "n": "Café Sabari",
+      "city": "Ouagadougou",
+      "kind": "Coffee shop / workspace",
+      "t": "cafe",
+      "why": "Quiet AC workspace café with natural wines in Rayongo.",
+      "order": "Coffee and natural wine",
+      "addr": "Secteur 48, Rayongo",
+      "x": 0.056,
+      "y": 0.152,
+      "lat": 12.36819,
+      "lon": -1.52709,
+      "prec": "city",
+      "said": "A calm, air-conditioned workspace with free Wi-Fi, ideal for work or chat.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-sabari-ouagadougou-1BVKOk0CayN",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Sabari%2C%20Secteur%2048%2C%20Rayongo%2C%20Burkina%20Faso",
+      "src": "https://www.postcard.inc/places/cafe-sabari-ouagadougou-1BVKOk0CayN"
+    },
+    {
+      "id": "venue:bf-koffi_gombo-ouagadougou",
+      "n": "Koffi GOMBO",
+      "city": "Ouagadougou",
+      "kind": "Coffee restaurant",
+      "t": "cafe",
+      "why": "Highly reviewed authentic local coffee spot in the Zogona neighborhood.",
+      "order": "Signature local coffee blends and pastries",
+      "addr": "9GG7+XR5, Zogona",
+      "x": 0.104,
+      "y": 0.163,
+      "lat": 12.37739,
+      "lon": -1.48539,
+      "prec": "venue",
+      "hours": "Daily 10AM-2AM",
+      "bus": "Station SKI (170 m)",
+      "said": "A Zogona cultural hub praised for locally sourced, authentic Burkinabè coffee.",
+      "saidSrc": "https://evendo.com/locations/burkina-faso/centre-east/restaurant/koffi-gombo",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=12.377387%2C-1.485391",
+      "src": "https://evendo.com/locations/burkina-faso/centre-east/restaurant/koffi-gombo"
+    }
+  ],
+  "towns": [
+    ["Ouagadougou", 0.049, 0.149, 2415266],
+    ["Bobo-Dioulasso", -3.121, -1.223, 904920],
+    ["Koudougou", -0.904, 0.017, 160239]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 4966.0],
+      ["2015", 7651.0],
+      ["2016", 5498.0],
+      ["2017", 6604.0],
+      ["2018", 7575.0],
+      ["2019", 6711.0],
+      ["2020", 6995.0],
+      ["2021", 7613.0],
+      ["2022", 6682.0],
+      ["2023", 8014.0]
+    ],
+    "per_capita_consumption": [["2019", 0.31], ["2020", 0.33], ["2021", 0.34], ["2022", 0.21]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Maquis culture",
+      "d": "A maquis is a neighbourhood bar-restaurant where people drink, eat and dance in the evening.",
+      "src": "https://www.toriyaba.org/expressions-francais/"
+    },
+    {
+      "n": "Sweet coffee",
+      "d": "Coffee is commonly instant Nescafé-style and taken very sweetly, especially in street kiosks.",
+      "src": "https://www.routard.com/fr/guide/a/gastronomie-ou-manger/afrique/burkina-faso"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café",
+      "d": "Coffee.",
+      "use": "Basic word for coffee in French and Mooré.",
+      "src": "https://wikitravel.org/en/Moor%C3%A9_phrasebook"
+    },
+    {
+      "n": "Café bé bi?",
+      "d": "Is there coffee?",
+      "use": "Ask a vendor or host whether coffee is available.",
+      "src": "https://wikitravel.org/en/Moor%C3%A9_phrasebook"
+    },
+    {
+      "n": "Café garçon",
+      "d": "Strong, highly spiced or concentrated coffee.",
+      "use": "Ask for a punchier, more intense cup.",
+      "src": "https://www.toriyaba.org/expressions-francais/"
+    },
+    {
+      "n": "Gaafara",
+      "d": "Please / excuse me.",
+      "use": "Polite opener when ordering or asking for something.",
+      "src": "https://www.evaneos.fr/burkina-faso/voyage/vocabulaire-de-survie/"
+    },
+    {
+      "n": "Mam kota",
+      "d": "I would like…",
+      "use": "Make a soft request, for example for coffee or sugar.",
+      "src": "https://www.evaneos.fr/burkina-faso/voyage/vocabulaire-de-survie/"
+    },
+    {
+      "n": "Ya wana",
+      "d": "How much does it cost?",
+      "use": "Ask the price before buying coffee or a packet.",
+      "src": "https://www.evaneos.fr/burkina-faso/voyage/vocabulaire-de-survie/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "CIGAF",
+      "d": "International gastronomy fair with culinary competitions, tastings and a food fair; coffee service is part of the hospitality scene.",
+      "when": "October 2025",
+      "m": 10,
+      "city": "Ouagadougou",
+      "x": 0.049,
+      "y": 0.149,
+      "src": "https://fr.wikipedia.org/wiki/Carrefour_international_de_la_gastronomie_du_Faso"
+    },
+    {
+      "n": "Koudou du Faso",
+      "d": "Local-products fair and culinary competition organised by Oxfam Burkina, featuring local foods and drinks.",
+      "when": "October 2017",
+      "m": 10,
+      "city": "Ouagadougou",
+      "x": 0.049,
+      "y": 0.149,
+      "src": "https://burkina24.com/2017/10/27/promotion-des-produits-locaux-voici-les-koudou-du-faso-4e-edition/"
+    },
+    {
+      "n": "Semaine de l'Hôtelier",
+      "d": "Hotelier week included six practical barista workshops for about 450 young people, sponsored around Nescafé.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Bobo-Dioulasso",
+      "x": -3.121,
+      "y": -1.223,
+      "src": "https://www.ouestinfo.bf/a-bobo-dioulasso-les-jeunes-decouvrent-les-opportunites-professionnelles-autour-de-nescafe/"
+    },
+    {
+      "n": "e-coffee Academy",
+      "d": "Four-day coffee-careers training for 21 young people, linked to Café-Fanga and Burkina’s large coffee consumption.",
+      "when": "November 2023",
+      "m": 11,
+      "city": "Ouagadougou",
+      "x": 0.049,
+      "y": 0.149,
+      "src": "https://faso7.com/2023/11/04/au-burkina-faso-cest-plus-de-100-000-tasses-de-cafe-consommees-par-heure-aissata-yago/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "K0-Fee local coffee",
+      "p": "3,900 F CFA",
+      "y": 2025,
+      "city": "Ouagadougou",
+      "src": "https://www.rodwoko.com/k0-fee-cafe-made-in-burkina/11986"
+    },
+    {
+      "n": "KO-Fee ground coffee",
+      "p": "2,250 F CFA",
+      "y": 2026,
+      "city": "Ouagadougou",
+      "src": "https://localyaar.bf/en/boutique/koo-fee-cafe-moulu-made-in-burkinabe"
+    },
+    {
+      "n": "Street-vended cup of coffee",
+      "p": "100 F CFA",
+      "y": 2024,
+      "city": "Ouagadougou",
+      "src": "https://www.artistesbf.org/ouagadougou-la-vente-du-cafe-une-pratique-ambulante/"
+    },
+    {
+      "n": "Tropic Café single-origin packs",
+      "p": "5,428–28,000 F CFA",
+      "y": 2026,
+      "city": "Ouagadougou",
+      "src": "https://tropic-cafe.com/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Dia / Natobe Zanga",
+      "city": "Bobo-Dioulasso",
+      "d": "Buy 100% Burkinabé coffee grown, processed and roasted domestically, sold in Bobo supermarkets.",
+      "src": "https://www.baristamagazine.com/burkina-faso-paves-a-path-for-processing-coffee-at-origin/"
+    },
+    {
+      "n": "Café Troïka",
+      "city": "Ouagadougou",
+      "d": "Buy a three-ingredient artisan-roasted coffee blend marketed by Béog-Néré.",
+      "src": "https://www.luckercar.com/produit/cafe-troika-3/"
+    },
+    {
+      "n": "K0-Fee",
+      "city": "Ouagadougou",
+      "d": "Buy local coffee in capsule or ground form from Patte d’Oie.",
+      "src": "https://www.rodwoko.com/k0-fee-cafe-made-in-burkina/11986"
+    },
+    {
+      "n": "KO-Fee",
+      "city": "Ouagadougou",
+      "d": "Buy made-in-Burkina ground coffee in aromatic delicate or stronger tonique styles.",
+      "src": "https://localyaar.bf/en/boutique/koo-fee-cafe-moulu-made-in-burkinabe"
+    },
+    {
+      "n": "Tropic Café",
+      "city": "Ouagadougou",
+      "d": "Buy locally roasted 100% Arabica single origins such as Kenya AA, Burundi or Éthiopie Limu.",
+      "web": "https://tropic-cafe.com/",
+      "src": "https://tropic-cafe.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Colonial labour for Ivorian coffee",
+      "y": "1936",
+      "s": 1936,
+      "d": "Colonial French administration created colonisation villages (Koudougou, Ouagadougou, Kaya, etc.) to staff coffee and cocoa plantations in Côte d'Ivoire; Upper Volta had no plantations of its own.",
+      "src": "https://www.migrationpolicy.org/journal/country-profile/burkina-faso-testing-tradition-circular-migration"
+    },
+    {
+      "n": "NAFASO seedling nurseries",
+      "y": "2024",
+      "s": 2024,
+      "d": "BN-GPB visited NAFASO nurseries in Bobo-Dioulasso; over one million coffee/cocoa seedlings ready for producers under the presidential agricultural initiative.",
+      "src": "https://faso7.com/2024/10/12/faso7-production-du-cafe-du-cacao-de-la-banane-plantain-le-bureau-national-des-grands-projets-du-burkina-se-rassure-de-levolution-des-pepinieres/"
+    },
+    {
+      "n": "Trial plots prepared",
+      "y": "2024",
+      "s": 2024,
+      "d": "Government prepared ~8 ha of trial plots at Naba-Koom 2 military camp, Ouagadougou, for coffee, cocoa, avocado and kola.",
+      "src": "https://sdgs.cloud/en/burkina-faso-cocoa-coffee-deforestation-traceability-oaph/"
+    },
+    {
+      "n": "Bobo-Dioulasso multiplication centre",
+      "y": "2025",
+      "s": 2025,
+      "d": "Centre de multiplication des cultures spécifiques in Bobo-Dioulasso mass-multiplied coffee, cocoa, avocado seedlings under the IP-P3A initiative with NAFASO.",
+      "src": "https://fadimawebtv.info/burkina-faso-cafe-cacao-ananas-ces-cultures-impossibles-qui-deviennent-une-realite/"
+    },
+    {
+      "n": "National coffee seedling push",
+      "y": "2025",
+      "s": 2025,
+      "d": "IP-P3A and Nafaso multiplied coffee seedlings at a Bobo-Dioulasso centre, targeting zones including Orodara, Banfora and Léo.",
+      "src": "https://fadimawebtv.info/burkina-faso-cafe-cacao-ananas-ces-cultures-impossibles-qui-deviennent-une-realite/"
+    },
+    {
+      "n": "Coffee import ban",
+      "y": "2026",
+      "s": 2026,
+      "d": "Burkina Faso stopped all coffee imports, relying wholly on local production for the domestic market.",
+      "src": "https://www.baristamagazine.com/burkina-faso-paves-a-path-for-processing-coffee-at-origin/"
+    },
+    {
+      "n": "Import-stop policy",
+      "y": "2026",
+      "s": 2026,
+      "d": "Burkina stopped coffee imports and promoted a fully domestic chain, with Café Dia sold in Bobo-Dioulasso supermarkets.",
+      "src": "https://www.baristamagazine.com/burkina-faso-paves-a-path-for-processing-coffee-at-origin/"
+    },
+    {
+      "n": "Natobe Zanga launch",
+      "y": "2026",
+      "s": 2026,
+      "d": "Natobe Zanga opened its first Burkinabé coffee processing plant in Ouagadougou, sourcing from Samadeni near Bobo-Dioulasso.",
+      "src": "https://www.baristamagazine.com/burkina-faso-paves-a-path-for-processing-coffee-at-origin/"
+    },
+    {
+      "n": "Samandéni coffee referenced by government",
+      "y": "2026",
+      "s": 2026,
+      "d": "President's flag-raising speech referenced coffee cultivation and processing around Samandéni and a policy of consuming domestically grown and processed products.",
+      "src": "https://sdgs.cloud/en/burkina-faso-cocoa-coffee-deforestation-traceability-oaph/"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:bf-a3509f12"}
+}

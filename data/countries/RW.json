@@ -1,0 +1,1086 @@
+{
+  "iso": "RW",
+  "name": "Rwanda",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Coffee arrived in Rwanda around 1904 via German missionaries and became a compulsory colonial cash crop; production peaked at 43,000 t in 1985, crashed to 1,274 t in the 1994 genocide, then rebuilt via hundreds of washing stations. Today ~400,000 smallholders grow washed arabica, and a new Kigali specialty-café culture is reviving domestic consumption after decades of tea, soda and beer.",
+  "cultureSrc": "https://coffearium.org/entries/rwanda/",
+  "growing": "FAO: 17,840 t green coffee produced in 2024 (31st globally); NAEB FY2023/24: 17,038 MT produced, 16,479 MT exported (USD 78.7m); ~42,429 ha, 400,000 smallholders. Main regions: Western (Lake Kivu), Southern (Huye/Nyamagabe), Eastern, Northern provinces.",
+  "growingSrc": "https://coffearium.org/entries/rwanda/",
+  "capital": "Kigali",
+  "lang": "fr-FR",
+  "top": 3273,
+  "intro": {"year": "1904", "sort": 1904, "by": "German missionaries"},
+  "beans": [
+    {
+      "n": "Bourbon (Red/French Mission)",
+      "sp": "Arabica",
+      "where": "Nationwide, esp. Lake Kivu & Huye",
+      "note": "Dominant, ~95% of trees; sweet, bright, fruity",
+      "src": "https://www.sucafina.com/emea/origins/rwanda",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Bourbon Mayaguez 139 (BM 139)",
+      "sp": "Arabica",
+      "where": "Rwanda & Burundi",
+      "note": "Important variety; susceptible to rust and CBD",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Bourbon Mayaguez 71 (BM 71)",
+      "sp": "Arabica",
+      "where": "Rwanda & Burundi",
+      "note": "Moderate yield; medium altitude",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Mibirizi",
+      "sp": "Arabica",
+      "where": "Western Rwanda",
+      "note": "Exceptional cup, drought tolerant; likely oldest variety, Typica-related",
+      "src": "https://varieties.worldcoffeeresearch.org/varieties/mibirizi",
+      "shape": "arabica"
+    },
+    {
+      "n": "Jackson 2/1257",
+      "sp": "Arabica",
+      "where": "Rwanda & Burundi",
+      "note": "Very vigorous, high yield; Bourbon group",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "bourbon",
+      "par": [["selected from", "Jackson"]]
+    },
+    {
+      "n": "Harar (Harrar Rwanda)",
+      "sp": "Arabica",
+      "where": "Rwanda",
+      "note": "High yield but short productive life; no longer recommended",
+      "src": "https://varieties.worldcoffeeresearch.org/varieties/harar-rwanda",
+      "shape": "arabica"
+    },
+    {
+      "n": "Pop3303/21",
+      "sp": "Arabica",
+      "where": "Mostly Rwanda",
+      "note": "High yield, tolerant of drought, rust and CBD",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica/varieties",
+      "shape": "arabica"
+    },
+    {
+      "n": "RAB C15",
+      "sp": "Arabica (Kent × C. robusta)",
+      "where": "Rwanda",
+      "note": "Released 2015; rust- and CBD-resistant selection of Sln.6",
+      "src": "https://varieties.worldcoffeeresearch.org/varieties/rab-c15",
+      "shape": "robusta",
+      "par": [["selected from", "Selection 6"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Rwanda",
+      "note": "Minor planted variety",
+      "src": "https://www.coffao.com/blogs/guides/cafe-du-rwanda",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catuaí",
+      "sp": "Arabica",
+      "where": "Rwanda",
+      "note": "Minor planted variety",
+      "src": "https://www.coffao.com/blogs/guides/cafe-du-rwanda",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Yellow Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Rwanda generally",
+      "note": "Uncommon variety found in small amounts alongside dominant Red Bourbon.",
+      "src": "https://www.harmonycoffee.co.uk/blogs/coffee-origins/rwanda",
+      "shape": "bourbon",
+      "par": [["form of", "Bourbon"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Coffea arabica",
+      "where": "Rwanda; trial sites include Huye, Rubona and Ngoma",
+      "note": "Specialty cultivar sourced in smaller volumes; also advancing toward formal RAB release.",
+      "src": "https://www.nordicapproach.no/post/complete-guide-to-rwandan-specialty-coffee",
+      "shape": "geisha"
+    },
+    {
+      "n": "SL-28",
+      "sp": "Coffea arabica",
+      "where": "Rwanda generally",
+      "note": "Sourced in smaller volumes by a specialty importer alongside Bourbon lots.",
+      "src": "https://www.nordicapproach.no/post/complete-guide-to-rwandan-specialty-coffee",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Rwanda generally",
+      "note": "Described as one of the most common traditional varieties grown, vulnerable to CLR and CBD.",
+      "src": "https://worldcoffeeresearch.org/news/rwanda-advances-climate-resilient-coffee-varieties",
+      "shape": "typica"
+    },
+    {
+      "n": "Blue Mountain",
+      "sp": "Coffea arabica",
+      "where": "Rwanda generally",
+      "note": "Listed among common Bourbon cultivars grown in Rwanda.",
+      "src": "https://falconcoffees.com/rwanda-origin/",
+      "shape": "typica",
+      "par": [["selected from", "Typica"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:akagera-southeast-rwanda",
+      "n": "Akagera / southeast",
+      "area": "Akagera area, southeast near Tanzania border",
+      "alt": "1,200–1,500 m",
+      "lo": 1200,
+      "hi": 1500,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at cooperative stations.",
+      "vars": "Bourbon-type arabica.",
+      "cup": "Earthier, lower acidity; mango, lychee, blackberry and spice.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Pair coffee visits with Akagera National Park wildlife trips.",
+      "src": "https://www.coffeeness.de/en/rwanda-coffee/",
+      "rough": 1
+    },
+    {
+      "id": "region:eastern-region-rwanda",
+      "n": "Eastern Region",
+      "x": 2.757,
+      "y": 0.831,
+      "alt": "1,300–1,900m (4,300–6,200ft)",
+      "lo": 1300,
+      "hi": 1900,
+      "harvest": "March–June",
+      "months": [3, 4, 5, 6],
+      "vars": "Bourbon, Mibirizi",
+      "lat": -1.74151,
+      "lon": 30.54043
+    },
+    {
+      "id": "region:eastern-growth-corridor-rwanda",
+      "n": "Eastern growth corridor",
+      "x": 2.674,
+      "y": -0.034,
+      "area": "Kayonza and Gatsibo Districts",
+      "alt": "1,600–2,100 m; higher pockets in east",
+      "lo": 1600,
+      "hi": 2100,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at wet mills; newer plantings and rejuvenated farms.",
+      "vars": "Bourbon cultivars, including Blue Mountain types.",
+      "cup": "Clean, bright, balanced microlots with citrus and floral notes.",
+      "near": "Kayonza",
+      "lat": -1.9509,
+      "lon": 30.5205,
+      "visit": "Visit expanding eastern washing stations and rejuvenation farms.",
+      "src": "https://falconcoffees.com/rwanda-origin/"
+    },
+    {
+      "id": "region:gakenke-rwanda",
+      "n": "Gakenke",
+      "area": "Gakenke District, Virunga slopes",
+      "alt": "1,400–1,900 m",
+      "lo": 1400,
+      "hi": 1900,
+      "harvest": "March–August, some areas until August.",
+      "months": [3, 4, 5, 6, 7, 8],
+      "proc": "Washed at COADECA/Muzo and other stations.",
+      "vars": "Bourbon-type arabica on volcanic soils.",
+      "cup": "Bright, sweet red fruit and florals; lively acidity.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Combine coffee visits with gorilla trekking in Volcanoes National Park.",
+      "src": "https://reveries.coffee/grounds/origins/rwanda",
+      "rough": 1
+    },
+    {
+      "id": "region:huye-maraba-rwanda",
+      "n": "Huye / Maraba",
+      "x": -0.55,
+      "y": -2.701,
+      "area": "Huye District, Maraba area near Butare",
+      "alt": "1,700–2,100 m",
+      "lo": 1700,
+      "hi": 2100,
+      "harvest": "March–July; peak picking April–May.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Fully washed at cooperative and private stations; naturals also made.",
+      "vars": "Bourbon-type arabica; specialty stations separate micro-lots.",
+      "cup": "Crisp, citrus-driven cup with lemon, lime, peach and florals.",
+      "near": "Butare",
+      "lat": -2.59667,
+      "lon": 29.73944,
+      "visit": "Huye Mountain Coffee runs a coffee tour and hilltop hike near Huye.",
+      "src": "https://reveries.coffee/grounds/origins/rwanda"
+    },
+    {
+      "id": "region:karongi-kibuye-rwanda",
+      "n": "Karongi / Kibuye",
+      "x": -2.167,
+      "y": -0.485,
+      "area": "Karongi District, around Kibuye on Lake Kivu",
+      "alt": "1,500–2,100 m",
+      "lo": 1500,
+      "hi": 2100,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at shore stations; some natural and honey experiments.",
+      "vars": "Bourbon-type arabica is the main crop.",
+      "cup": "Clean, sweet coffee with red fruit, citrus and floral notes.",
+      "near": "Kibuye",
+      "lat": -2.06028,
+      "lon": 29.34778,
+      "visit": "Coffee tours near Kibuye are arranged through agencies or the Rwanda Development Board.",
+      "src": "https://www.greenplantation.com/coffee-atlas/western-province-kivu"
+    },
+    {
+      "id": "region:kizi-rift-rwanda",
+      "n": "Kizi Rift",
+      "area": "Kizi Rift, from Virunga towards Nyungwe",
+      "alt": "1,800–2,000 m",
+      "lo": 1800,
+      "hi": 2000,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at communal wet mills.",
+      "vars": "Bourbon-type arabica on mineral-rich volcanic soils.",
+      "cup": "Balanced, smooth, clean with cherry, apricot, citrus and floral hints.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Route between Virunga and Nyungwe forest for coffee and forest walks.",
+      "src": "https://www.coffeeness.de/en/rwanda-coffee/",
+      "rough": 1
+    },
+    {
+      "id": "region:muhazi-eastern-plateaus-rwanda",
+      "n": "Muhazi / eastern plateaus",
+      "area": "Muhazi area, eastern Rwanda near Lake Muhazi",
+      "alt": "1,200–1,500 m",
+      "lo": 1200,
+      "hi": 1500,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at cooperative stations; lower-altitude lots.",
+      "vars": "Bourbon-type arabica.",
+      "cup": "Earthy, spicy-sweet cup with white chocolate, brown sugar and dates.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Visit eastern cooperative stations around Lake Muhazi from Kigali.",
+      "src": "https://www.coffeeness.de/en/rwanda-coffee/",
+      "rough": 1
+    },
+    {
+      "id": "region:nyamagabe-rwanda",
+      "n": "Nyamagabe",
+      "area": "Nyamagabe District, southern highlands around Maraba",
+      "alt": "1,700–2,100 m",
+      "lo": 1700,
+      "hi": 2100,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at stations; natural and honey lots are secondary.",
+      "vars": "Bourbon-dominated smallholder coffee.",
+      "cup": "Structured cup with plum, cocoa and black tea notes.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Visit cooperative washing stations in the Nyamagabe/Maraba highlands.",
+      "src": "https://www.harmonycoffee.co.uk/blogs/coffee-origins/rwanda",
+      "rough": 1
+    },
+    {
+      "id": "region:nyamasheke-rwanda",
+      "n": "Nyamasheke",
+      "area": "Nyamasheke District, Lake Kivu shore",
+      "alt": "1,600–2,100 m",
+      "lo": 1600,
+      "hi": 2100,
+      "harvest": "March–August, peak picking in the main March–July season.",
+      "months": [3, 4, 5, 6, 7, 8],
+      "proc": "Washed at washing stations; some natural and special preps.",
+      "vars": "Bourbon-dominated; importer also sources Geisha and SL-28.",
+      "cup": "Sweet, clear, complex; florals, citrus and dried fruit.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Washing stations near Nyamasheke run bean-to-cup tours; book via lake lodges.",
+      "src": "https://www.nordicapproach.no/post/complete-guide-to-rwandan-specialty-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:nyanza-rwanda",
+      "n": "Nyanza",
+      "x": -0.503,
+      "y": -1.69,
+      "area": "Nyanza District, southern rolling hills",
+      "alt": "1,600–2,000 m",
+      "lo": 1600,
+      "hi": 2000,
+      "harvest": "March–August.",
+      "months": [3, 4, 5, 6, 7, 8],
+      "proc": "Fully washed at private washing stations; naturals also sourced.",
+      "vars": "Bourbon-dominated, with smaller specialty cultivar lots.",
+      "cup": "Structured profile with plum, cocoa and black tea.",
+      "near": "Nyanza",
+      "lat": -2.35187,
+      "lon": 29.75089,
+      "visit": "Partner stations offer farm, washing and cupping visits during sourcing season.",
+      "src": "https://www.nordicapproach.no/post/complete-guide-to-rwandan-specialty-coffee"
+    },
+    {
+      "id": "region:nyaruguru-busanze-rwanda",
+      "n": "Nyaruguru / Busanze",
+      "area": "Nyaruguru District near the Burundi border",
+      "alt": "1,850–1,970 m",
+      "lo": 1850,
+      "hi": 1970,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Natural Red Bourbon at Busanze washing station.",
+      "vars": "Red Bourbon natural lots.",
+      "cup": "Natural-processed Red Bourbon fruit-forward cup.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Visit Busanze washing station for natural-process coffee near Nyaruguru.",
+      "src": "https://reveries.coffee/grounds/origins/rwanda",
+      "rough": 1
+    },
+    {
+      "id": "region:rusizi-cyangugu-rwanda",
+      "n": "Rusizi / Cyangugu",
+      "x": -3.983,
+      "y": -2.239,
+      "area": "Rusizi District, around Cyangugu at the southern Lake Kivu shore",
+      "alt": "1,500–2,100 m",
+      "lo": 1500,
+      "hi": 2100,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Washed at lakeside washing stations; naturals are smaller lots.",
+      "vars": "Bourbon-type arabica is the main crop.",
+      "cup": "Sweet, clean, juicy cup with red fruit and citrus.",
+      "near": "Cyangugu",
+      "lat": -2.4846,
+      "lon": 28.9075,
+      "visit": "Visit shore stations near Cyangugu, often combined with Lake Kivu boat trips.",
+      "src": "https://www.greenplantation.com/coffee-atlas/western-province-kivu"
+    },
+    {
+      "id": "region:rutsiro-kinunu-rwanda",
+      "n": "Rutsiro / Kinunu",
+      "area": "Rutsiro District, Boneza sector, Lake Kivu shore",
+      "alt": "1,450–2,100 m",
+      "lo": 1450,
+      "hi": 2100,
+      "harvest": "March–July.",
+      "months": [3, 4, 5, 6, 7],
+      "proc": "Fully washed at lakeside stations; some natural and honey lots.",
+      "vars": "Bourbon-type arabica dominates the station lots.",
+      "cup": "Clean, sweet, red fruit, citrus and honey with lighter body.",
+      "near": "Kigali",
+      "lat": -1.94995,
+      "lon": 30.05885,
+      "visit": "Visit lakeside Kinunu washing station; combine with boat trips and Rutsiro park.",
+      "src": "https://reveries.coffee/grounds/origins/rwanda",
+      "rough": 1
+    },
+    {
+      "id": "region:southern-and-western-region-rwanda",
+      "n": "Southern And Western Region",
+      "x": -1.099,
+      "y": -2.827,
+      "alt": "1,700–2,200m (5,600–7,200ft)",
+      "lo": 1700,
+      "hi": 2200,
+      "harvest": "March–June",
+      "months": [3, 4, 5, 6],
+      "vars": "Bourbon, Mibirizi",
+      "lat": -2.62721,
+      "lon": 29.6063
+    },
+    {
+      "id": "region:virunga-musanze-rwanda",
+      "n": "Virunga / Musanze",
+      "x": -0.982,
+      "y": 1.83,
+      "area": "Musanze and Burera Districts, Virunga region",
+      "alt": "1,500–2,000 m",
+      "lo": 1500,
+      "hi": 2000,
+      "harvest": "March–July; northern tail can reach August.",
+      "months": [3, 4, 5, 6, 7, 8],
+      "proc": "Washed at cooperative and private stations.",
+      "vars": "Bourbon-type arabica; volcanic soils favour quality.",
+      "cup": "Complex, bright cup with citrus, sweet cherry, caramel and florals.",
+      "near": "Musanze",
+      "lat": -1.49984,
+      "lon": 29.63497,
+      "visit": "Visitor-friendly Gorilla's Coffee tour near Musanze links farms with gorilla tourism.",
+      "src": "https://www.coffeeness.de/en/rwanda-coffee/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:rw-3de51979",
+      "n": "African Coffee",
+      "ing": "Espresso, grated ginger, optional cardamom, cinnamon, drinking chocolate, heated or steamed milk.",
+      "how": "Steep ginger and optional spices or chocolate in hot milk for 2 minutes, add hot espresso, stir and strain.",
+      "src": "http://healingheartsnorthwest.blogspot.com/2015/10/african-coffee.html"
+    },
+    {
+      "id": "recipe:rw-0b8a6146",
+      "n": "Golden Coffee African Coffee",
+      "ing": "Milk-based coffee with ginger, cinnamon and cardamom.",
+      "how": "Served as a milky spiced African coffee, described as reminiscent of Swahili coffee.",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html"
+    },
+    {
+      "id": "recipe:rw-8fdca343",
+      "n": "Iced Cascara Spritz",
+      "ing": "Cascara, ice and spritz-style mixer as served at Kivu Noir.",
+      "how": "Served iced as a refreshing cascara spritz, a coffee-cherry drink rather than brewed bean coffee.",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html"
+    },
+    {
+      "id": "recipe:rw-7a630d1e",
+      "n": "Rosemary Latte",
+      "ing": "Rwandan coffee, rosemary, milk and latte-style base implied by Kivu Noir’s mixed drink menu.",
+      "how": "Order as a specialty mixed latte; barista prepares an espresso-milk drink with rosemary flavour.",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html"
+    },
+    {
+      "id": "recipe:rw-0699841e",
+      "n": "Rwandan Highland Coffee Mocha",
+      "ing": "Rwandan coffee beans, cocoa powder, whole milk, brown sugar, vanilla extract.",
+      "how": "Make cocoa-sugar-vanilla base, brew coffee in French press, heat and froth milk, combine and top with foam.",
+      "src": "https://coffeelogik.com/recipes/rwanda-s-highland-coffee-mocha/"
+    },
+    {
+      "id": "recipe:rw-30d17d05",
+      "n": "Rwandan washed pour-over (ikawa / specialty)",
+      "ing": "60 g whole-bean washed Red Bourbon arabica, 1 L water at 94°C, paper filter; optional 1 tsp sugar per cup, 30 ml hot milk",
+      "how": "Rinse filter, add grounds, bloom 60 ml, then pour remaining water in three additions over 3–3.5 min; swirl, cool 1 min, drink warm. French press option: 60 g coarse, 1 L 94°C, stir at 4 min, plunge at 8 min.",
+      "src": "https://bakukitchen.com/rwandan-coffee/"
+    },
+    {
+      "id": "recipe:rw-424aa13e",
+      "n": "Traditional Rwandan coffee ceremony",
+      "ing": "Green arabica beans; charcoal fire; roasted peanuts or popcorn to serve",
+      "how": "Wash green beans in water, roast in a flat pan over charcoal ~15 min, grind with wooden mortar and pestle, brew grounds in an inyungu clay pot, pour from height; three rounds — awa (strong), kale (more water), baraka (weakest).",
+      "src": "https://www.silverbacktour.com/rwandan-coffee-ceremony-cultural-safari-tour-kigali/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Wooden mortar and pestle",
+      "use": "Pounds roasted beans to powder (also used for cassava)",
+      "src": "https://www.straitstimes.com/multimedia/graphics/2023/11/coffee-revival-rwanda/index.html",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Inyungu clay pot",
+      "use": "Brews coffee over fire during the traditional ceremony",
+      "src": "https://www.silverbacktour.com/rwandan-coffee-ceremony-cultural-safari-tour-kigali/",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "matka"
+    },
+    {
+      "n": "Flat roasting pan over charcoal",
+      "use": "Roasts green beans in the ceremony",
+      "src": "https://www.silverbacktour.com/rwandan-coffee-ceremony-cultural-safari-tour-kigali/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "menkeshkesh"
+    },
+    {
+      "n": "Brass pot with wooden ladle",
+      "use": "Roasts beans over an open fire in villages",
+      "src": "https://www.straitstimes.com/multimedia/graphics/2023/11/coffee-revival-rwanda/index.html",
+      "std": "Spoon or ladle",
+      "m": "pan"
+    },
+    {
+      "n": "Mesh sieve / mosquito net",
+      "use": "Filters coffee grounds before brewing",
+      "src": "https://www.straitstimes.com/multimedia/graphics/2023/11/coffee-revival-rwanda/index.html",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Small cups / glass mugs",
+      "use": "Serves coffee poured from height to create foam",
+      "src": "https://www.silverbacktour.com/rwandan-coffee-ceremony-cultural-safari-tour-kigali/",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "smallcups"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:rw-huye_mountain_coffee-huye",
+      "n": "Huye Mountain Coffee",
+      "city": "Huye",
+      "kind": "coffee estate & washing station",
+      "t": "farm",
+      "why": "Organic, Fair Trade estate of 50 ha with 1,300 smallholders; RAB C15 trials",
+      "order": "Farm-to-cup roast-and-brew experience",
+      "addr": "3b Butare Gikongoro Rd",
+      "x": -0.744,
+      "y": -2.495,
+      "lat": -2.54679,
+      "lon": 29.69226,
+      "prec": "venue",
+      "web": "https://www.huyemountaincoffee.com/",
+      "reach": "About 20 minutes / 10 km by moto taxi from Butare",
+      "said": "A farm-to-cup session roasting green beans in a clay pot then brewing smoky, rustic French-press coffee on the terrace.",
+      "saidSrc": "https://westwards.de/2025/07/rwandan-coffee/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-2.546794%2C29.692261",
+      "src": "https://westwards.de/2025/07/rwandan-coffee/"
+    },
+    {
+      "id": "venue:rw-kivu_noir-kigali",
+      "n": "Kivu Noir",
+      "city": "Kigali",
+      "kind": "specialty cafe (Caferwa)",
+      "t": "cafe",
+      "why": "Cups from Caferwa's own five farms; supports genocide survivors since 1995",
+      "order": "Rosemary latte or iced cascara spritz",
+      "addr": "2 KG 668 St, Kimihurura",
+      "x": 0.85,
+      "y": -0.024,
+      "lat": -1.94872,
+      "lon": 30.07865,
+      "prec": "venue",
+      "hours": "Daily 07:00–21:00",
+      "web": "https://www.kivunoir.rw/",
+      "bus": "La Colombier (330 m)",
+      "said": "Baristas treated coffee as art and science; the rosemary latte and iced cascara spritz shone.",
+      "saidSrc": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html",
+      "g": "A",
+      "since": 1995,
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.948716%2C30.078654",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html"
+    },
+    {
+      "id": "venue:rw-rubia_coffee_roasters-kigali",
+      "n": "Rubia Coffee Roasters",
+      "city": "Kigali",
+      "kind": "specialty roaster-cafe",
+      "t": "roastery",
+      "why": "First Rwandan cafe on World's 100 Best Coffee Shops 2026 (no. 54); roasts on-site",
+      "order": "Medium-roast Gakenke French press or pour-over",
+      "addr": "KG 2 Ave, Kimihurura",
+      "x": 0.875,
+      "y": -0.034,
+      "lat": -1.95109,
+      "lon": 30.08464,
+      "prec": "venue",
+      "hours": "Mon–Fri 07:00–20:00; Sat–Sun 08:00–20:00",
+      "web": "https://web.facebook.com/rubiacoffeeroasters",
+      "bus": "RIB (140 m)",
+      "said": "Tranquil garden café; the medium-roast Gakenke French press burst with tropical fruit, chocolate and molasses.",
+      "saidSrc": "https://westwards.de/2025/07/rwandan-coffee/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.951086%2C30.084644",
+      "src": "https://worldcoffeemap.com/reviews/kigali/rubia-coffee-roasters"
+    },
+    {
+      "id": "venue:rw-question_coffee_gishushu-kigali",
+      "n": "Question Coffee Gishushu",
+      "city": "Kigali",
+      "kind": "social-enterprise roastery & cafe",
+      "t": "roastery",
+      "why": "Social enterprise reinvesting in 40,000+ women farmers; onsite roastery and masterclasses",
+      "order": "Gashonga Chemex or Mayogi pour-over; Specialty Coffee Masterclass",
+      "addr": "8 KG 8 Ave, Gishushu",
+      "x": 0.958,
+      "y": -0.048,
+      "lat": -1.9545,
+      "lon": 30.10465,
+      "prec": "address",
+      "hours": "Mon–Fri 07:00–18:00; Sat–Sun 08:00–17:00",
+      "web": "https://www.questioncoffee.com/",
+      "bus": "Gishushu (270 m)",
+      "said": "A hillside branch among avocado trees where a bright, fruity Chemex Gashonga brew was a favourite coffee moment.",
+      "saidSrc": "https://westwards.de/2025/07/rwandan-coffee/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.954495%2C30.104654",
+      "src": "https://worldcoffeemap.com/reviews/kigali/question-coffee-gishushu"
+    },
+    {
+      "id": "venue:rw-golden_coffee_roastery-kigali",
+      "n": "Golden Coffee Roastery",
+      "city": "Kigali",
+      "kind": "roastery (founded in Addis Ababa)",
+      "t": "roastery",
+      "why": "First Rwandan branch of an Addis Ababa-founded roastery; rotates origin spotlights",
+      "order": "African coffee (milky brew with ginger, cinnamon, cardamom)",
+      "addr": "Plot 34 KG 9 Ave",
+      "x": 0.947,
+      "y": -0.042,
+      "lat": -1.95304,
+      "lon": 30.1021,
+      "prec": "street",
+      "bus": "Gishushu (80 m)",
+      "said": "A spacious, neighbourly compound serving Rwandan coffee daily and spotlights other origins; the milky African brew stood out.",
+      "saidSrc": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Golden%20Coffee%20Roastery%2C%20Plot%2034%20KG%209%20Ave%2C%20Rwanda",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html"
+    },
+    {
+      "id": "venue:rw-onecup_coffeehouse_lounge-kigali",
+      "n": "OneCup CoffeeHouse & Lounge",
+      "city": "Kigali",
+      "kind": "coffee house & lounge",
+      "t": "cafe",
+      "why": "Offers a unique traditional roast-and-brew experience plus cupping",
+      "order": "V60 or traditional roast-and-brew experience",
+      "addr": "16 KG 599 Street",
+      "x": 0.954,
+      "y": -0.058,
+      "lat": -1.95688,
+      "lon": 30.10375,
+      "prec": "street",
+      "bus": "Beauséjour (160 m)",
+      "said": "Staff serve the same coffee they export; guests can roast and brew using traditional East/Central African practices.",
+      "saidSrc": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=OneCup%20CoffeeHouse%20%26%20Lounge%2C%2016%20KG%20599%20Street%2C%20Rwanda",
+      "src": "https://sprudge.com/the-sprudge-guide-to-coffee-in-kigali-rwanda-378657.html"
+    },
+    {
+      "id": "venue:rw-rfcc_gorillas_coffee-kigali",
+      "n": "RFCC Gorillas Coffee",
+      "city": "Kigali",
+      "kind": "cafe (gorilla-conservation linked)",
+      "t": "cafe",
+      "why": "Café tied to gorilla conservation, in Kigali's Marembo area",
+      "order": "Espresso / cappuccino",
+      "addr": "KK 530 St, Marembo I",
+      "x": 0.874,
+      "y": -0.116,
+      "lat": -1.97094,
+      "lon": 30.08429,
+      "prec": "street",
+      "hours": "Mon–Fri 8 AM–5 PM",
+      "web": "http://gorillascoffee.com/",
+      "bus": "Magerwa (220 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=RFCC%20Gorillas%20Coffee%2C%20KK%20530%20St%2C%20Marembo%20I%2C%20Rwanda",
+      "src": "https://dotryvisit.com/kigali/p/rfcc-gorillas-coffee-fsly"
+    },
+    {
+      "id": "venue:rw-umurishyo_arts_gallery-kigali",
+      "n": "Umurishyo Arts Gallery",
+      "city": "Kigali",
+      "kind": "arts gallery / traditional ceremony venue",
+      "t": "museum",
+      "why": "Hands-on traditional ceremony venue in Kigali; proceeds fund an NGO",
+      "order": "Traditional coffee ceremony (50,000 Rwf) with 250g take-home bag",
+      "addr": "KG 206 St, Umwezi, Kigali",
+      "x": 1.037,
+      "y": -0.043,
+      "lat": -1.9532,
+      "lon": 30.12386,
+      "prec": "street",
+      "web": "https://umurishyo.rw/culture-experience/coffee-experience/",
+      "bus": "KIE (270 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Umurishyo%20Arts%20Gallery%2C%20KG%20206%20St%2C%20Umwezi%2C%20Kigali%2C%20Rwanda",
+      "src": "https://umurishyo.rw/culture-experience/coffee-experience/"
+    },
+    {
+      "id": "venue:rw-boneza_coffee_estate-nyamasheke",
+      "n": "Boneza Coffee Estate",
+      "city": "Nyamasheke",
+      "kind": "coffee estate with guesthouse, lakeside",
+      "t": "farm",
+      "why": "Lakeside estate with on-site guesthouse and coffee grown in the area since 1954",
+      "order": "Medium-roast Boneza 'Kahwa' cup; coffee tour",
+      "addr": "Boneza district, Lake Kivu",
+      "x": -2.964,
+      "y": -1.716,
+      "lat": -2.35802,
+      "lon": 29.15459,
+      "prec": "city",
+      "web": "https://www.bonezacoffee.com/",
+      "said": "Stayed at the estate guesthouse, toured the 15,000-tree nursery by the lake, and tasted a medium roast with molasses, tobacco and citrus notes.",
+      "saidSrc": "https://westwards.de/2025/07/rwandan-coffee/",
+      "g": "B",
+      "since": 1954,
+      "map": "https://www.google.com/maps/search/?api=1&query=Boneza%20Coffee%20Estate%2C%20Boneza%20district%2C%20Lake%20Kivu%2C%20Rwanda",
+      "src": "https://westwards.de/2025/07/rwandan-coffee/"
+    },
+    {
+      "id": "venue:rw-huye_washing_station_network-huye",
+      "n": "Huye Washing Station network",
+      "city": "Huye",
+      "kind": "washing station / farm tour",
+      "t": "farm",
+      "why": "Part of the 50-ha Huye network supplying a private, organically certified washing station",
+      "order": "Cupping of washed Huye lots",
+      "addr": "Butare Gikongoro Rd area",
+      "x": -0.547,
+      "y": -2.737,
+      "lat": -2.60534,
+      "lon": 29.74016,
+      "prec": "city",
+      "hours": "Mon–Fri and Sun 8AM–5PM; Sat closed",
+      "web": "https://www.huyemountaincoffee.com/",
+      "said": "Friendly guides led a farm walk, washing-station demo and fresh coffee tasting.",
+      "saidSrc": "https://westwards.de/2025/07/rwandan-coffee/",
+      "caution": "Probably the same visit as Huye Mountain Coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Huye%20Washing%20Station%20network%2C%20Butare%20Gikongoro%20Rd%20area%2C%20Rwanda",
+      "src": "https://westwards.de/2025/07/rwandan-coffee/"
+    }
+  ],
+  "towns": [
+    ["Kigali", 0.769, -0.029, 1132686],
+    ["Nyanza", -0.503, -1.69, 32016],
+    ["Huye", -0.744, -2.495, 0],
+    ["Nyamasheke", -2.964, -1.716, 0]
+  ],
+  "num": {
+    "exports": [
+      ["2014", 15341.0],
+      ["2015", 15761.0],
+      ["2016", 14660.0],
+      ["2017", 14756.0],
+      ["2018", 21022.0],
+      ["2019", 23976.0],
+      ["2020", 19985.0],
+      ["2021", 18351.0],
+      ["2022", 18158.0],
+      ["2023", 15913.0]
+    ]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café as third place",
+      "d": "Kigali cafés are social workspaces and meeting spots; check whether payment is at the counter first or at the table afterward.",
+      "src": "https://tabiara.com/blogs/journal-travel-guides/how-to-order-coffee-kigali"
+    },
+    {
+      "n": "Coffee as luxury",
+      "d": "Rwandans often describe coffee as pricier than tea, so café coffee reads as a treat rather than a utility drink.",
+      "src": "https://www.aljazeera.com/features/2018/9/11/rwandas-reluctant-love-affair-with-coffee"
+    },
+    {
+      "n": "Paysanat memory",
+      "d": "Before the 1990s rural households were expected to keep small coffee plots, so older locals may connect coffee to farm memory rather than café drinking.",
+      "src": "https://perfectdailygrind.com/2023/08/specialty-coffee-popular-rwanda/"
+    },
+    {
+      "n": "Rural strong brew",
+      "d": "Traditional home brewing often roasts beans over flame, grinds by hand, then adds grounds to hot water for a strong bitter cup.",
+      "src": "https://perfectdailygrind.com/2023/08/specialty-coffee-popular-rwanda/"
+    },
+    {
+      "n": "State sweetness early",
+      "d": "Ask whether sugar or milk is included; many homes and shops serve strong coffee sweetened, so say nta sukari if you want it black.",
+      "src": "https://tabiara.com/blogs/journal-travel-guides/how-to-order-coffee-kigali"
+    },
+    {
+      "n": "Tea-first context",
+      "d": "Many Rwandans drink more tea than coffee; outside cities, instant Nescafé with hot water, sugar and sometimes milk is common.",
+      "src": "https://ruminationsfromrwanda.blog/2019/07/21/basic-kinyarwanda-for-the-congo-nile-trail-and-beyond/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Amata",
+      "d": "Milk.",
+      "use": "Ask for milk with coffee.",
+      "src": "https://ruminationsfromrwanda.blog/2019/07/21/basic-kinyarwanda-for-the-congo-nile-trail-and-beyond/"
+    },
+    {
+      "n": "Fagitire, ndakwinginze",
+      "d": "The bill, please.",
+      "use": "Ask to pay.",
+      "src": "https://worldly.academy/words/kinyarwanda/ordering"
+    },
+    {
+      "n": "Ikawa",
+      "d": "Coffee; the basic word for ordering any coffee drink.",
+      "use": "Use at cafés, shops or homes.",
+      "src": "https://polyglotclub.com/wiki/Language/Kinyarwanda/Vocabulary/Eating-and-Drinking"
+    },
+    {
+      "n": "Kongye",
+      "d": "Cold.",
+      "use": "Ask for a cold drink or beverage.",
+      "src": "https://ruminationsfromrwanda.blog/2019/07/21/basic-kinyarwanda-for-the-congo-nile-trail-and-beyond/"
+    },
+    {
+      "n": "Mu mafaranga",
+      "d": "In cash.",
+      "use": "Choose cash payment.",
+      "src": "https://worldly.academy/words/kinyarwanda/ordering"
+    },
+    {
+      "n": "N'ikarita",
+      "d": "By card.",
+      "use": "Choose card payment; mobile money is more common.",
+      "src": "https://worldly.academy/words/kinyarwanda/ordering"
+    },
+    {
+      "n": "Ndashaka ikawa",
+      "d": "I would like coffee.",
+      "use": "Simple order at a counter.",
+      "src": "https://polyglotclub.com/wiki/Language/Kinyarwanda/Vocabulary/Eating-and-Drinking"
+    },
+    {
+      "n": "Ndashaka ikawa, nyamuneka",
+      "d": "I would like coffee, please.",
+      "use": "Polite café order.",
+      "src": "https://polyglotclub.com/wiki/Language/Kinyarwanda/Vocabulary/Eating-and-Drinking"
+    },
+    {
+      "n": "Ni angahe?",
+      "d": "How much is it?",
+      "use": "Ask price before ordering.",
+      "src": "https://worldly.academy/words/kinyarwanda/ordering"
+    },
+    {
+      "n": "Nta...",
+      "d": "Without...; nta sukari means no sugar.",
+      "use": "Modify a coffee order.",
+      "src": "https://worldly.academy/words/kinyarwanda/ordering"
+    }
+  ],
+  "fests": [
+    {
+      "n": "AFCA Taste of Harvest Competition",
+      "d": "AFCA and NAEB national taste-of-harvest cupping competition; COOCAMU won with an 87.5 score.",
+      "when": "January 2024",
+      "m": 1,
+      "city": "Kigali",
+      "x": 0.769,
+      "y": -0.029,
+      "src": "https://www.icu.it/en/coocamu-awared-to-be-the-first-winner-in-the-afca-taste-of-harvest-competition-23-25-01-2024-kigali-rwanda/"
+    },
+    {
+      "n": "Africa Coffee and Tea Expo 2025",
+      "d": "Inaugural two-day Africa coffee and tea expo at Kigali Convention Centre with exhibitions, barista competitions and cuppings.",
+      "when": "July 2025",
+      "m": 7,
+      "city": "Kigali",
+      "x": 0.769,
+      "y": -0.029,
+      "src": "https://www.naeb.gov.rw/publications/news/rwanda-hosted-the-first-of-its-kind-africa-coffee-and-tea-expo"
+    },
+    {
+      "n": "Africa Coffee and Tea Expo 2026",
+      "d": "Second ACT Expo, a three-day NAEB-organized industry expo with B2B meetings, cupping and product showcases.",
+      "when": "July 2026",
+      "m": 7,
+      "city": "Kigali",
+      "x": 0.769,
+      "y": -0.029,
+      "src": "https://www.naeb.gov.rw/1/updates/news-detail/rwanda-is-set-to-host-the-second-edition-of-the-africa-coffee-and-tea-expo-2026"
+    },
+    {
+      "n": "Best of Rwanda 2024",
+      "d": "National specialty coffee competition; award ceremony at Kigali Convention Centre, with later online auction of winning lots.",
+      "when": "July 2024",
+      "m": 7,
+      "city": "Kigali",
+      "x": 0.769,
+      "y": -0.029,
+      "src": "https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-2024-naeb-and-partners-to-award-rwandas-premier-coffee"
+    }
+  ],
+  "prices": [
+    {
+      "n": "House of Coffee cup",
+      "p": "RWF 1,500",
+      "y": 2018,
+      "city": "Kigali",
+      "src": "https://www.aljazeera.com/features/2018/9/11/rwandas-reluctant-love-affair-with-coffee"
+    },
+    {
+      "n": "Ijabo Kawa 1kg roasted coffee",
+      "p": "RWF 18,000",
+      "y": 2026,
+      "city": "Kigali",
+      "src": "https://ijabokawa.com/products"
+    },
+    {
+      "n": "Magda cappuccino, Kacyiru",
+      "p": "RWF 1,800",
+      "y": 2018,
+      "city": "Kigali",
+      "src": "https://www.aljazeera.com/features/2018/9/11/rwandas-reluctant-love-affair-with-coffee"
+    },
+    {
+      "n": "Village Nescafé cup",
+      "p": "RWF 200",
+      "y": 2018,
+      "city": "Nyanza",
+      "src": "https://www.aljazeera.com/features/2018/9/11/rwandas-reluctant-love-affair-with-coffee"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Caferwa / Kivu Noir",
+      "city": "Kigali",
+      "d": "Buy Caferwa roasted coffee or visit Kivu Noir café for specialty Rwandan beans and mixed drinks.",
+      "web": "https://www.caferwa.coffee/",
+      "src": "https://www.caferwa.coffee/"
+    },
+    {
+      "n": "Gorilla’s Coffee",
+      "city": "Kigali",
+      "d": "Buy 500g medium or dark roasted beans, fully washed 100% Arabica from Rwandan cooperatives.",
+      "web": "https://gorillascoffee.com/roasted-coffee/",
+      "src": "https://gorillascoffee.com/roasted-coffee/"
+    },
+    {
+      "n": "Ijabo Kawa",
+      "city": "Kigali",
+      "d": "Buy a 1kg small-batch roasted bag, whole bean or ground, from Rwandan highlands.",
+      "web": "https://ijabokawa.com/products",
+      "src": "https://ijabokawa.com/products"
+    },
+    {
+      "n": "Ikawa House / NDAJE Coffee",
+      "city": "Kigali",
+      "d": "Buy specialty green or roasted coffee, including local NDAJE roasted beans scoring 85+.",
+      "web": "https://www.ikawahouse.com/",
+      "src": "https://www.ikawahouse.com/"
+    },
+    {
+      "n": "KBL Coffee",
+      "city": "Kigali",
+      "d": "Buy weekly-roasted premium Rwandan specialty Arabica, noted for chocolate, red berries and floral finish.",
+      "web": "https://kblcoffee.com/",
+      "src": "https://kblcoffee.com/"
+    },
+    {
+      "n": "One Cup Roasters",
+      "city": "Kigali",
+      "d": "Buy 250g-1kg fully washed Bourbon Arabica in light, medium, medium-dark or dark roast.",
+      "web": "https://onecuproasters.com/pages/coffee.html",
+      "src": "https://onecuproasters.com/pages/coffee.html"
+    },
+    {
+      "n": "Remy Coffee",
+      "city": "Kigali",
+      "d": "Buy single-origin 250g, 500g or 1kg roasted bags from Huye, Nyamasheke, Rutsiro or Gakenke.",
+      "web": "https://remycoffee.rw/",
+      "src": "https://remycoffee.rw/"
+    },
+    {
+      "n": "Rwashoscco / Café de Maraba",
+      "city": "Kigali",
+      "d": "Buy Café de Maraba medium or dark roast, presented as Rwanda’s first specialty coffee.",
+      "web": "http://www.rwashoscco.com/",
+      "src": "http://www.rwashoscco.com/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced",
+      "y": "1904",
+      "s": 1904,
+      "d": "German missionaries introduced coffee; later accounts place first fields at Mibilizi and Nyundo.",
+      "src": "https://coffearium.org/entries/rwanda/"
+    },
+    {
+      "n": "Coffee introduction",
+      "y": "1904",
+      "s": 1904,
+      "d": "German missionaries introduced coffee to Rwanda, according to a 2012 study cited by Coffearium.",
+      "src": "https://coffearium.org/entries/rwanda/"
+    },
+    {
+      "n": "First exports",
+      "y": "1917",
+      "s": 1917,
+      "d": "First exports occurred after introduction, per a USAID-assessor retrospective on Rwandan coffee.",
+      "src": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/PNADG793.pdf"
+    },
+    {
+      "n": "Compulsory cultivation",
+      "y": "1933",
+      "s": 1933,
+      "d": "Belgian colonial authorities made coffee cultivation compulsory for Rwandan smallholders.",
+      "src": "https://coffearium.org/entries/rwanda/"
+    },
+    {
+      "n": "Maraba specialty start",
+      "y": "2002",
+      "s": 2002,
+      "d": "PEARL-supported Maraba station produced early fully washed specialty coffee, later sold commercially.",
+      "src": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/PNADG793.pdf"
+    },
+    {
+      "n": "UK retail sale",
+      "y": "2003",
+      "s": 2003,
+      "d": "Maraba coffee entered 350 Sainsbury’s supermarkets in the UK after specialty-buyer interest.",
+      "src": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/PNADG793.pdf"
+    },
+    {
+      "n": "Starbucks purchase",
+      "y": "2004",
+      "s": 2004,
+      "d": "First sales to Starbucks Coffee Company began, expanding Rwanda’s specialty export market.",
+      "src": "https://docs.aiddata.org/ad4/pdfs/usaid-archive/PNADG793.pdf"
+    },
+    {
+      "n": "Cup of Excellence",
+      "y": "2008",
+      "s": 2008,
+      "d": "Rwanda hosted Africa’s first Cup of Excellence competition; Maraba washing station in Huye district won.",
+      "src": "https://coffearium.org/entries/rwanda/"
+    },
+    {
+      "n": "First African Cup of Excellence",
+      "y": "2008",
+      "s": 2008,
+      "d": "Rwanda hosted Africa's first Cup of Excellence competition; Maraba won an award.",
+      "src": "https://coffearium.org/entries/rwanda/"
+    },
+    {
+      "n": "RAB C15 released",
+      "y": "2015",
+      "s": 2015,
+      "d": "Rwanda Agriculture Board released rust- and coffee berry disease-resistant RAB C15.",
+      "src": "https://worldcoffeeresearch.org/countries/rwanda"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:rw-424aa13e"}
+}

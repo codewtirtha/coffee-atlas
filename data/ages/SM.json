@@ -1,0 +1,450 @@
+{
+  "ages": {
+    "1960": {
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "say": {
+        "h": [
+          "Casa colonica",
+          "Modest rectangular two-level rural house of local stone, clay, pebbles and gypsum, small openings, exposed timber beams and brick-tile roof, pale unpainted earth-and-stone colours.",
+          "B",
+          [45]
+        ],
+        "l": ["Lancia lorry", "Boxy four-wheeled road truck with a flat load bed for sacks and crates.", "B", [46, 47]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#50719a",
+        "x": [["jacket", "#8d7c68"], ["cardigan", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#a99c86"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "stone",
+        "c": "#eed9a0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["awn", "sign", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "t": ["moka", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Donna",
+          "Uncovered, tied-back or loose hair; cotton blouse or knit top, trousers or jeans, light cardigan or jacket in muted colors.",
+          "C",
+          [51, 52]
+        ],
+        "m": [
+          "Uomo",
+          "Short uncovered hair; cotton shirt or T-shirt, straight trousers or jeans with belt, cotton socks, light sweater or jacket in neutral colors; clean-shaven or short beard, leather shoes or trainers.",
+          "C",
+          [51, 53]
+        ],
+        "h": [
+          "Abitazione civile",
+          "Standard home, two-storey rendered masonry, shallow pitched terracotta-tile roof, rectangular windows with shutters; cream or warm-stone walls, modest family scale.",
+          "C",
+          [49, 50]
+        ],
+        "s": [
+          "Caffè Titano",
+          "Ground-floor café front in the old town, on a medieval piazza; pale yellow-gray stone lower wall beneath two plastered storeys and a tiled roof, glazed door and display window, short awning, dark sign and wall lamp.",
+          "C",
+          [21, 48]
+        ],
+        "l": [
+          "Autocarro",
+          "White rigid lorry or tractor with enclosed box or semi-trailer, black tires, palletized loads.",
+          "C",
+          [54, 55]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "write", "h": "pen", "r": "porter"}],
+      "no": ["roaster", "packets"],
+      "th": ["ledger", "scale", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["pen", "sack", "cups", "hoe"],
+      "nm": "Titan Services premises, Falciano",
+      "sg": "Titan Services",
+      "wd": "Titan Services S.p.A",
+      "at": [43.99, 12.507],
+      "say": {
+        "p": [
+          "Titan Services premises, Falciano",
+          "A modest one-storey country storehouse, rendered masonry, pitched terracotta-tile roof, broad timber loading door, two small windows, cream walls, packed-earth yard, olive plot left and low farm buildings right; a rural trading depot rather than a roastery.",
+          "C",
+          [27, 28]
+        ],
+        "x": [0, "1963; San Marino.", [27, 29]]
+      }
+    },
+    "1": {
+      "out": "square",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "r": "official"}, {"g": "point", "h": "scroll"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "no": ["espresso"],
+      "th": ["scroll", "book"],
+      "sky": "day",
+      "snd": ["paper", "pen", "steps"],
+      "nm": "Palazzo Begni, San Marino City",
+      "wd": "Accordo di cooperazione e unione doganale",
+      "say": {
+        "p": [
+          "Palazzo Begni, San Marino City",
+          "Compact rectangular, three-storey stone palace on Contrada Omerelli, simple two-pitch roof, grey irregular masonry, dressed-stone portal and window surrounds; narrow paved street, adjoining town buildings.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Agreement on Cooperation and Customs Union",
+          "A small rectangular paper document, several printed leaves, black type on white paper, held as a thin booklet beside a person; Article 30's entry-into-force clause.",
+          "A",
+          [32]
+        ],
+        "x": [0, "Full agreement entered into force 1 April 2002; signed 16 December 1991.", [33, 34]]
+      }
+    },
+    "2": {
+      "who": [{"g": "serve", "h": "box", "r": "founder"}, {"g": "pour", "r": "partner"}, {"g": "serve"}],
+      "th": ["crate", "chairs"],
+      "sky": "day",
+      "snd": ["water", "type", "machine"],
+      "sg": "Caffe.sm",
+      "at": [43.978, 12.479],
+      "say": {"x": [0, "2012; Caffe.sm, Galazzano.", [35, 36]]}
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "x": ["tab", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "scroll", "r": "grower"}, {"g": "pour", "h": "scoop", "r": "partner"}],
+      "no": ["roaster"],
+      "th": ["scale", "scroll", "sack", "packets"],
+      "sky": "day",
+      "snd": ["pen", "beans", "birds"],
+      "nm": "Agropecuária Santa Ignês, Muzambinho highlands",
+      "wd": "Sammarinese Blend",
+      "o": "BR",
+      "at": [-21.378, -46.526],
+      "say": {
+        "p": [
+          "Agropecuária Santa Ignês, Muzambinho highlands",
+          "Broad one-storey processing shed, pale masonry walls, corrugated pitched roof, wide sliding metal doors, small vents; drying patio left, sacks by the right wall, coffee slopes beyond, concrete yard.",
+          "B",
+          [37, 38]
+        ],
+        "t": [
+          "Coffee bagging scale",
+          "Steel hopper, weighing platform, chute and sack clamps; vibrating feed gate opens and shuts, no drum turns. It fills a knee-high, rectangular 30-kg kraft-paper sack with plastic liner, plain tan-brown, folded top.",
+          "B",
+          [37, 39]
+        ],
+        "x": [0, "2013; Agropecuária Santa Ignês, Muzambinho.", [37, 39]]
+      }
+    },
+    "4": {
+      "in": "office",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "bal", "col", "twr"],
+        "z": "l"
+      },
+      "who": [{"g": "write", "h": "pen", "r": "official"}, {"g": "lift", "r": "official"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"]]},
+      "th": ["ink", "letter", "cups"],
+      "sky": "day",
+      "snd": ["pen", "paper", "machine", "steam"],
+      "nm": "Palazzo Pubblico, San Marino Città",
+      "wd": "LISTINO PREZZI CAFFETTERIA 2022",
+      "at": [43.937, 12.446],
+      "say": {
+        "p": [
+          "Palazzo Pubblico, San Marino Città",
+          "Broad, three visible levels; pale sandstone, crenellated roofline, clock tower left; three pointed portico arches and doorways, tall upper windows around a balcony; Saint Marinus statue right, Liberty statue across the stone-paved square.",
+          "B",
+          [40]
+        ],
+        "w": [
+          "State signatory issues the order",
+          "Dark wool suit, white cotton shirt, charcoal trousers, polished black leather shoes, neat hair, bareheaded; one hand signs with a pen, the other steadies the page.",
+          "B",
+          [41]
+        ],
+        "t": [
+          "Listino Prezzi Caffetteria 2022",
+          "A flat A4 white paper sheet, black type in two bank/table columns, clipped upright at eye level; about half a person’s torso high, with a small white porcelain espresso cup beside it.",
+          "B",
+          [41]
+        ],
+        "x": [0, "San Marino; 2022.", [41, 42]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "bal", "col", "twr"],
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "scroll", "w": 0, "r": "secretary"}, {"g": "write", "h": "pen"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#2f2b30"},
+      "no": ["flag"],
+      "th": ["scroll"],
+      "sky": "day",
+      "snd": ["paper", "pen", "steps"],
+      "nm": "Palazzo Pubblico, San Marino Città",
+      "wd": "DISPOSIZIONI IN MATERIA DI CONSUMO",
+      "at": [43.937, 12.446],
+      "say": {
+        "p": [
+          "Palazzo Pubblico, San Marino Città",
+          "Broad, three visible levels; pale sandstone, crenellated roofline, clock tower left; three pointed portico arches and doorways, tall upper windows around a balcony; Saint Marinus statue right, Liberty statue across the stone-paved square.",
+          "B",
+          [43, 40]
+        ],
+        "w": [
+          "",
+          "Three signatories—the two Captains Regent and the Interior Affairs Secretary—sign the decree; all wear dark wool suits, white cotton shirts, dark ties, trousers, polished black leather shoes, bareheaded with neat hair, pens in hand.",
+          "B",
+          [43]
+        ],
+        "t": [
+          "",
+          "Delibera del Congresso di Stato n.41: a thin A4 sheet of white paper, black type and signatures, hand-sized beside a person; the old café list is the subject.",
+          "B",
+          [43, 44]
+        ],
+        "x": [0, "The 2022 café-price order was separately revoked by Delibera 41, 12 November 2024.", [43, 44]]
+      }
+    }
+  },
+  "f": [
+    [1862, 2011, "flag-of-san-marino-pre-2011", "Flag of San Marino", 0],
+    [2000, 2011, "flag-of-san-marino-pre2011", "Flag of San Marino (pre-standardisation)", 0],
+    [2011, 9999, "flag-of-san-marino", "Flag of San Marino", 0]
+  ],
+  "far": {
+    "BR": {
+      "n": "Brazil",
+      "r": "Americas",
+      "s": "South America",
+      "l": "pt",
+      "la": -12.099,
+      "g": "yes",
+      "f": [
+        [1727, 1816, "flag-of-the-princes-of-brazil", "Flag of the Principality of Brazil", 0],
+        [
+          1816,
+          1820,
+          "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+          "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+          0
+        ],
+        [1853, 1889, "flag-of-brazil-1853-1889", "Flag of the Empire of Brazil", 0],
+        [1889, 1960, "flag-of-brazil-18891960", "Bandeira do Brasil", 0],
+        [1968, 1992, "flag-of-brazil-1968-1992", "National Flag of Brazil (23 stars)", 0],
+        [2000, 2026, "flag-of-brazil", "Bandeira Nacional do Brasil", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#bccbca",
+            "l": "trouser",
+            "d": "#50719a",
+            "f": "boot",
+            "x": [["jacket", "#f6f0e1"], ["cardigan", "#eae0c8"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#dccaa4",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "b": 2,
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "f": 1,
+            "w": "stone",
+            "c": "#dfd0b0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#6b5138",
+            "o": "sash",
+            "z": "m"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#dfa79a",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a7adab",
+            "o": "sash",
+            "d": "#7d9b72",
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "truck", "c": "#c8a04a"},
+          "b": {"k": "freighter"},
+          "t": ["sock", "g", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "Jeans reta, lisa camiseta de algodão or long-sleeved blouse, with a light cardigan or blazer; white sneakers or ankle boots and understated accessories; hair uncovered, without a head covering.",
+              "B",
+              [
+                "https://claudia.abril.com.br/sua-vida/o-estilo-da-mulher-paulistana",
+                "https://goeverycorner.com/what-do-people-wear-in-brazil"
+              ]
+            ],
+            "m": [
+              "",
+              "Jeans reta azul, plain cotton T-shirt or short-sleeved shirt, with a light jacket for cooler hours; casual sneakers. Hair uncovered, without a hat; beard and moustache kept natural or shaved.",
+              "B",
+              [
+                "https://goeverycorner.com/what-do-people-wear-in-brazil",
+                "https://www.itatiaia.com.br/porlucasmachado/looks-urbanos-baratos-que-funcionam-no-dia-a-dia"
+              ]
+            ],
+            "h": [
+              "Casa",
+              "A modest detached house, with rendered masonry walls, a plain pitched tile roof, rectangular windows and a street door; pale walls and a dark red roof.",
+              "B",
+              [
+                "https://prefeitura.sp.gov.br/documents/d/licenciamento/domicilios-e-populacao-por-tipo-de-domicilio_2022-1",
+                "https://biblioteca.ibge.gov.br/visualizacao/periodicos/2/bn_2024_v32_art04.pdf"
+              ]
+            ],
+            "s": [
+              "Culto Café",
+              "A compact, street-level shop with a pink plaster front, gridded windows and green folding doors opening to the pavement; a leafy tree stands at the kerb.",
+              "A",
+              ["https://uni.xyz/journals/culto-cafe-19-square-metres-in-sao-paulo"]
+            ],
+            "l": [
+              "Caminhão de carga",
+              "A road freight lorry with cab, large cargo body and rubber wheels, typically used for moving goods.",
+              "B",
+              [
+                "https://ontl.infrasa.gov.br/wp-content/uploads/2026/06/Panorama_Transporte-rodoviario-de-cargas_Vfinal.pdf",
+                "https://ontl.infrasa.gov.br/wp-content/uploads/2025/05/Infraestrutura-de-Transportes-e-o-Impacto-em-Custos-Logisticos.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Navio cargueiro costeiro, for cabotage.",
+              "B",
+              [
+                "https://ontl.infrasa.gov.br/wp-content/uploads/2026/06/Panorama_Transporte-rodoviario-de-cargas_Vfinal.pdf",
+                "https://ontl.infrasa.gov.br/wp-content/uploads/2025/05/Infraestrutura-de-Transportes-e-o-Impacto-em-Custos-Logisticos.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

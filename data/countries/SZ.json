@@ -1,0 +1,711 @@
+{
+  "iso": "SZ",
+  "name": "Eswatini",
+  "region": "Africa",
+  "sub": "Southern Africa",
+  "grows": "small",
+  "culture": "Eswatini’s coffee culture is still developing, with instant coffee common in smaller towns and espresso-based drinks concentrated in Mbabane, Manzini and tourist areas. Local production has expanded from a small base since 2018, while cafés, farms and hospitality venues carry consumption. Traditional Swazi beverage culture remains centred on fermented drinks such as buganu and umcombotsi, so coffee functions more as a complementary café drink than a national ceremonial beverage.",
+  "cultureSrc": "https://www.love2drinkcoffee.com/coffee-around-the-world/eswatini",
+  "growing": "Eswatini Coffee reports an annual yield of approximately 14–20 tons, with harvest from February to September and about 90% of green coffee exported to South Africa.",
+  "growingSrc": "https://eswatinicoffee.com/products/",
+  "capital": "Mbabane",
+  "lang": "en-GB",
+  "top": 1560,
+  "beans": [
+    {
+      "n": "Arabica SL28",
+      "sp": "Arabica",
+      "where": "Manzini, Lubombo and Hhohho demonstration plots",
+      "note": "Washed processing; main farm at about 880 m; described as distinctive in depth.",
+      "src": "https://eswatinicoffee.com/products/",
+      "shape": "sl"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Robusta",
+      "where": "Eswatini smallholder farms",
+      "note": "Grown to diversify offerings and suit lower-altitude conditions.",
+      "src": "https://eswatinicoffee.com/products/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Ethiopian Arabica",
+      "sp": "Arabica",
+      "where": "Piggs Peak, Hhohho",
+      "note": "One of the first successful crops harvested at Piggs Peak.",
+      "src": "https://www.omwani.com/post/eswatini-swaziland-production-sourcing-guide",
+      "shape": "arabica"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:eswatini-coffee-lubombo-eswatini",
+      "n": "Eswatini Coffee, Lubombo",
+      "x": -0.341,
+      "y": 0.152,
+      "area": "Lubombo region; main farm near Lwandle, Manzini",
+      "alt": "880m",
+      "lo": 880,
+      "hi": 880,
+      "harvest": "February–September",
+      "months": [2, 3, 4, 5, 6, 7, 8, 9],
+      "proc": "Full wash",
+      "vars": "Arabica SL28 and Robusta",
+      "cup": "Clean, balanced; plum, cassis, raspberry, red shiso, green tea",
+      "near": "Manzini",
+      "lat": -26.49884,
+      "lon": 31.38004,
+      "src": "https://www.coffi.com/roasters/ninth-coffee/eswatini-lubombo"
+    },
+    {
+      "id": "region:mabuda-farm-siteki-eswatini",
+      "n": "Mabuda Farm, Siteki",
+      "x": 2.433,
+      "y": 0.4,
+      "area": "Siteki, Lubombo Mountains",
+      "alt": "619m",
+      "lo": 619,
+      "hi": 619,
+      "proc": "Hand-picked, sun-dried, small-batch roasted",
+      "vars": "Arabica",
+      "cup": "Rich, complex artisanal cup",
+      "near": "Siteki",
+      "lat": -26.4525,
+      "lon": 31.94722,
+      "visit": "Booked crop-to-cup tours, Mon–Sat, nursery, fields and Green Shed cupping",
+      "src": "https://www.javawithoutborders.com/eswatini-swaziland-coffee/"
+    },
+    {
+      "id": "region:maceleni-eswatini",
+      "n": "Maceleni",
+      "area": "Maceleni farming community",
+      "near": "Mbabane",
+      "lat": -26.31667,
+      "lon": 31.13333,
+      "src": "https://www.sedco.co.sz/cultivating-excellence-eswatini-coffees-journey-with-sedco-towards-local-processing/",
+      "rough": 1
+    },
+    {
+      "id": "region:ngculwini-demonstration-farm-eswatini",
+      "n": "Ngculwini demonstration farm",
+      "x": -0.341,
+      "y": 0.152,
+      "area": "Ngculwini, Manzini region",
+      "proc": "Wet milling, natural processing, drying, grading, roasting",
+      "vars": "Arabica and Robusta seedlings",
+      "near": "Manzini",
+      "lat": -26.49884,
+      "lon": 31.38004,
+      "visit": "Demonstration farm showing nursery, field, milling, drying and brewing",
+      "src": "https://www.fao.org/africa/news-stories/news-detail/coffee's-potential-in-eswatini--a-catalyst-for-socio-economic-development/en"
+    },
+    {
+      "id": "region:piggs-peak-hhohho-eswatini",
+      "n": "Piggs Peak, Hhohho",
+      "x": -0.998,
+      "y": 3.091,
+      "area": "Piggs Peak, northern Hhohho",
+      "alt": "About 700m",
+      "lo": 700,
+      "hi": 700,
+      "harvest": "From beginning of March",
+      "months": [3],
+      "vars": "Ethiopian Arabica; Kenyan and Ugandan seed trials",
+      "cup": "Slight floral notes with berry undertones",
+      "near": "Piggs Peak",
+      "lat": -25.96082,
+      "lon": 31.24666,
+      "src": "https://www.omwani.com/post/eswatini-swaziland-production-sourcing-guide"
+    },
+    {
+      "id": "region:sigcaweni-eswatini",
+      "n": "Sigcaweni",
+      "area": "Sigcaweni smallholder out-grower farms",
+      "vars": "Arabica",
+      "near": "Mbabane",
+      "lat": -26.31667,
+      "lon": 31.13333,
+      "visit": "FAO-supported smallholder field project",
+      "src": "https://www.fao.org/africa/news-stories/news-detail/coffee's-potential-in-eswatini--a-catalyst-for-socio-economic-development/en",
+      "rough": 1
+    },
+    {
+      "id": "region:thulwane-eswatini",
+      "n": "Thulwane",
+      "area": "Thulwane farming community",
+      "near": "Mbabane",
+      "lat": -26.31667,
+      "lon": 31.13333,
+      "src": "https://www.sedco.co.sz/cultivating-excellence-eswatini-coffees-journey-with-sedco-towards-local-processing/",
+      "rough": 1
+    },
+    {
+      "id": "region:elwandle-chiefdom-eswatini",
+      "n": "eLwandle chiefdom",
+      "x": -0.341,
+      "y": 0.152,
+      "area": "eLwandle chiefdom, Manzini",
+      "proc": "Agroforestry with banana, avocado, papaya, mango",
+      "vars": "Arabica",
+      "near": "Manzini",
+      "lat": -26.49884,
+      "lon": 31.38004,
+      "src": "https://ccardesa.org/eswatini-coffee-revolution"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:sz-a0491c59",
+      "n": "Americano",
+      "ing": "Espresso, hot water, optional milk",
+      "how": "Serve hot black espresso-based coffee with light crema; add milk separately if requested.",
+      "src": "https://swoop.co.sz/mbabane/restaurant/cafe-189"
+    },
+    {
+      "id": "recipe:sz-c6920b86",
+      "n": "Coffee Milkshake",
+      "ing": "Coffee, cream or ice cream, cinnamon and sugar",
+      "how": "Serve coffee as a milkshake-style drink; Sage also lists coffee milkshake at E40.",
+      "src": "https://swoop.co.sz/mbabane/restaurant/sage-coffee-shop-ezulwini"
+    },
+    {
+      "id": "recipe:sz-991bf1aa",
+      "n": "Iced Caramel Macchiato",
+      "ing": "Iced coffee, milk, espresso, caramel drizzle",
+      "how": "Build layered iced milk and espresso in a glass; drizzle caramel on the sides.",
+      "src": "https://swoop.co.sz/mbabane/restaurant/brew-lab"
+    },
+    {
+      "id": "recipe:sz-53e4255e",
+      "n": "Mocha Frappuccino",
+      "ing": "Coffee, chocolate drizzle, whipped cream, chocolate powder",
+      "how": "Blend cold into a frappé; top with chocolate drizzle, cream and cocoa powder.",
+      "src": "https://swoop.co.sz/mbabane/restaurant/brew-lab"
+    },
+    {
+      "id": "recipe:sz-5169a5b7",
+      "n": "Overclock, Debug Latte or Midnight Compile",
+      "ing": "Coffee experience themed for tech customers",
+      "how": "Order as one of MeleCule’s named signature coffee drinks.",
+      "src": "https://melecule.tech/coffe-n-candy"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso brewing equipment",
+      "use": "Produces concentrated espresso for café-style drinks.",
+      "src": "https://eswatinicoffee.com/products/",
+      "std": "Espresso machine",
+      "m": "espresso"
+    },
+    {
+      "n": "Pour-over brewer",
+      "use": "Brews filter-style coffee for a smoother cup.",
+      "src": "https://eswatinicoffee.com/products/",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Coffee capsules",
+      "use": "Deliver a quick single-serve espresso at home or in offices.",
+      "src": "https://eswatinicoffee.com/products/",
+      "std": "Capsule machine",
+      "m": "dripmachine"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:sz-sambane_coffee_shoppe-malkerns",
+      "n": "Sambane Coffee Shoppe",
+      "city": "Malkerns",
+      "kind": "Café in craft market",
+      "t": "street",
+      "why": "Set inside the Swazi Candles craft centre, blending coffee with local arts and market activity.",
+      "order": "Mochaccino, brunch or sandwich",
+      "addr": "Swazi Candles Centre, Malkerns",
+      "x": -1.223,
+      "y": -0.021,
+      "lat": -26.53025,
+      "lon": 31.19978,
+      "prec": "venue",
+      "web": "https://sambanecoffee.com/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-26.530251%2C31.199782",
+      "src": "https://sambanecoffee.com/"
+    },
+    {
+      "id": "venue:sz-sugar_snap_cafe-mbabane",
+      "n": "Sugar Snap Cafe",
+      "city": "Mbabane",
+      "kind": "Garden-centre café",
+      "t": "cafe",
+      "why": "Café set inside a garden centre, known for cake, breakfast and a peaceful family-friendly setting.",
+      "order": "Coffee, tea or homemade cake",
+      "addr": "Carter’s Garden Centre, Mbabane",
+      "x": -1.477,
+      "y": 1.071,
+      "lat": -26.33021,
+      "lon": 31.14818,
+      "prec": "venue",
+      "hours": "Mon-Fri 8am-5pm; Sat 8am-1pm; closed Sunday",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-26.330212%2C31.148182",
+      "src": "https://worldcafemap.com/en/eswatini/mbabane/sugar-snap-cafe"
+    },
+    {
+      "id": "venue:sz-bom_dia_restaurant_bakery_at_mantenga-ezulwini_valley",
+      "n": "Bom Dia Restaurant & Bakery at Mantenga",
+      "city": "Ezulwini Valley",
+      "kind": "Craft-centre restaurant",
+      "t": "cafe",
+      "why": "Eswatini’s oldest craft centre, established in 1975, with Portuguese bakery coffee under a communal tree.",
+      "order": "Portuguese breakfast with Mabuda coffee, fresh sourdough or pastry",
+      "addr": "Cnr Mantenga Drive & Tivakashi Street, Ezulwini Valley",
+      "x": -1.386,
+      "y": 0.69,
+      "lat": -26.4,
+      "lon": 31.16667,
+      "prec": "city",
+      "hours": "Restaurants 7:00-22:00 daily; retail 9:00-17:00 daily",
+      "web": "https://mantengalifestyle.com/",
+      "reach": "Follow signs for Mantenga and look for The Big Tree.",
+      "g": "B",
+      "since": 1975,
+      "map": "https://www.google.com/maps/search/?api=1&query=Bom%20Dia%20Restaurant%20%26%20Bakery%20at%20Mantenga%2C%20Cnr%20Mantenga%20Drive%20%26%20Tivakashi%20Street%2C%20Ezulwini%20Valley%2C%20Eswatini",
+      "src": "https://mantengalifestyle.com/"
+    },
+    {
+      "id": "venue:sz-cafe_360-mbabane",
+      "n": "Cafe 360",
+      "city": "Mbabane",
+      "kind": "Contemporary café",
+      "t": "cafe",
+      "why": "Contemporary Mbabane café noted for specialty coffee, light fare and panoramic views.",
+      "order": "Specialty coffee and afternoon tea",
+      "x": -1.495,
+      "y": 1.096,
+      "lat": -26.32575,
+      "lon": 31.14466,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafe%20360%2C%20Mbabane%2C%20Eswatini",
+      "src": "http://www.outandaboutsa.co.za/sz-eats/?view=town"
+    },
+    {
+      "id": "venue:sz-elements_restaurant-mbabane",
+      "n": "Elements Restaurant",
+      "city": "Mbabane",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "Garden-paving company’s terrace café offering coffee, breakfast and several vegan options in Mbabane.",
+      "order": "Cappuccino, latte, mocha or vegan-friendly food",
+      "addr": "Plot 314 Mbovane St, Mbabane",
+      "x": -1.495,
+      "y": 1.096,
+      "lat": -26.32575,
+      "lon": 31.14466,
+      "prec": "city",
+      "hours": "Mon-Fri 8am-4:30pm; Sat 9am-3pm; closed Sunday",
+      "web": "https://15bq.nen2.com/",
+      "said": "A 2025 visitor said the coffee was nice and there were many vegan options.",
+      "saidSrc": "https://www.happycow.net/reviews/elements-restaurant-hhohho-487318",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Elements%20Restaurant%2C%20Plot%20314%20Mbovane%20St%2C%20Mbabane%2C%20Eswatini",
+      "src": "https://15bq.nen2.com/"
+    },
+    {
+      "id": "venue:sz-guava_gallery_cafe-malkerns",
+      "n": "Guava Gallery & Cafe",
+      "city": "Malkerns",
+      "kind": "Gallery and garden café",
+      "t": "museum",
+      "why": "Art gallery combined with a garden café in the Malkerns Valley.",
+      "order": "Coffee, cake or light lunch",
+      "x": -1.275,
+      "y": -0.03,
+      "lat": -26.53189,
+      "lon": 31.18901,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Guava%20Gallery%20%26%20Cafe%2C%20Malkerns%2C%20Eswatini",
+      "src": "http://www.outandaboutsa.co.za/sz-eats/?view=town"
+    },
+    {
+      "id": "venue:sz-ngwenya_glass_cafe-ngwenya",
+      "n": "Ngwenya Glass Cafe",
+      "city": "Ngwenya",
+      "kind": "Glassworks café",
+      "t": "cafe",
+      "why": "Café attached to the Ngwenya Glass complex near the South African border.",
+      "order": "Coffee and light fare",
+      "x": -2.057,
+      "y": 1.782,
+      "lat": -26.19987,
+      "lon": 31.03039,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ngwenya%20Glass%20Cafe%2C%20Ngwenya%2C%20Eswatini",
+      "src": "http://www.outandaboutsa.co.za/sz-eats/?view=town"
+    },
+    {
+      "id": "venue:sz-the_green_shed_at_mabuda_guest_farm-siteki",
+      "n": "The Green Shed at Mabuda Guest Farm",
+      "city": "Siteki",
+      "kind": "Farm café and roastery",
+      "t": "farm",
+      "why": "Working farm roastery with barista training, rooted in coffee planted at Mabuda in 1959.",
+      "order": "Farm-roasted specialty coffee, hot chocolate or a brownie",
+      "addr": "Mabuda Ave, Siteki, Eswatini",
+      "x": 2.429,
+      "y": 0.394,
+      "lat": -26.45364,
+      "lon": 31.94631,
+      "prec": "city",
+      "hours": "Mon 7:30am-4pm; Tue-Sat 7:30am-8pm; Sun 7:30am-3pm",
+      "web": "https://www.mabuda.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Green%20Shed%20at%20Mabuda%20Guest%20Farm%2C%20Mabuda%20Ave%2C%20Siteki%2C%20Eswatini%2C%20Eswatini",
+      "src": "https://www.mabuda.com/en/coffee-shop"
+    },
+    {
+      "id": "venue:sz-vickery_s_seedlings_coffee_shop_tea_gard-malkerns",
+      "n": "Vickery's Seedlings Coffee Shop & Tea Garden",
+      "city": "Malkerns",
+      "kind": "Nursery coffee shop and tea garden",
+      "t": "cafe",
+      "why": "Coffee and tea served among nursery plantings and garden fountains in the Malkerns Valley.",
+      "order": "Cappuccino, coffee frappé, cake or light lunch",
+      "addr": "Vickery Seedlings, Main Road, Malkerns M204",
+      "x": -1.275,
+      "y": -0.03,
+      "lat": -26.53189,
+      "lon": 31.18901,
+      "prec": "city",
+      "hours": "Mon-Sat 7:30am-4:30pm; Sun 9am-4pm",
+      "web": "https://www.facebook.com/850489358355085/",
+      "reach": "Look for the orange building on Malkerns Main Road, on the right after House on Fire.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Vickery%27s%20Seedlings%20Coffee%20Shop%20%26%20Tea%20Garden%2C%20Vickery%20Seedlings%2C%20Main%20Road%2C%20Malkerns%20M204%2C%20Eswatini",
+      "src": "http://www.findglocal.com/SZ/Malkerns/850489358355085/Vickery-Seedlings-Coffee-Shop-%26-Tea-Garden"
+    },
+    {
+      "id": "venue:sz-edish_cafe-mbabane",
+      "n": "eDish Cafe",
+      "city": "Mbabane",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Unusual capital-city café tucked beside a computer shop, popular for work, coffee and light meals.",
+      "order": "Coffee, Greek salad or omelette",
+      "addr": "Computronics House, Somhlolo Rd, Mbabane H100",
+      "x": -1.495,
+      "y": 1.096,
+      "lat": -26.32575,
+      "lon": 31.14466,
+      "prec": "city",
+      "hours": "Mon-Fri 8am-5pm; closed weekends",
+      "said": "A visitor found the coffee excellent and the café well suited to meetings, with hill views.",
+      "saidSrc": "https://www.tripadvisor.in/Restaurant_Review-g293837-d4469398-Reviews-EDish_Cafe-Mbabane_Hhohho_District.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=eDish%20Cafe%2C%20Computronics%20House%2C%20Somhlolo%20Rd%2C%20Mbabane%20H100%2C%20Eswatini",
+      "src": "https://www.tripadvisor.in/Restaurant_Review-g293837-d4469398-Reviews-EDish_Cafe-Mbabane_Hhohho_District.html"
+    }
+  ],
+  "towns": [
+    ["Manzini", -0.341, 0.152, 110537],
+    ["Mbabane", -1.55, 1.145, 76218],
+    ["Malkerns", -1.261, -0.013, 9724],
+    ["Siteki", 2.433, 0.4, 6152],
+    ["Piggs Peak", -0.998, 3.091, 5750],
+    ["Ezulwini", -1.386, 0.69, 2661],
+    ["Ngwenya", -2.013, 1.629, 842],
+    ["Ezulwini Valley", -1.386, 0.69, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 535.0],
+      ["2015", 953.0],
+      ["2016", 737.0],
+      ["2017", 420.0],
+      ["2018", 484.0],
+      ["2019", 337.0],
+      ["2020", 392.0],
+      ["2021", 412.0],
+      ["2022", 423.0],
+      ["2023", 450.0]
+    ],
+    "per_capita_consumption": [["2019", 0.29], ["2020", 0.35], ["2021", 0.36], ["2022", 0.37]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Clarify the brew",
+      "d": "Outside dedicated cafés, clarify whether “coffee” means instant, filter or espresso-based.",
+      "src": "https://www.javawithoutborders.com/coffee-in-eswatini/"
+    },
+    {
+      "n": "Greet first",
+      "d": "Begin with Sawubona and ask Unjani? before asking for coffee; skipping greetings is considered rude.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Hospitality",
+      "d": "Hosts are expected to be generous, so coffee or refreshments may arrive with visitation.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Right-hand offering",
+      "d": "Take or give an offered drink or food with the right hand.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Sit to drink",
+      "d": "Sit down when eating or drinking in social or family settings; standing is disrespectful.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "South African café influence",
+      "d": "Mbabane and Manzini menus follow familiar South African café patterns: espresso, milk, cakes and breakfast.",
+      "src": "https://www.javawithoutborders.com/coffee-in-eswatini/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Kumnandzi",
+      "d": "It is delicious",
+      "use": "Praise the coffee or food.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Nali likhofi lakho",
+      "d": "Here is your coffee",
+      "use": "Recognise the server handing it over.",
+      "src": "https://mylittlewordland.com/course/314150/siswati-startup-kit"
+    },
+    {
+      "n": "Ngicela",
+      "d": "Please; I request",
+      "use": "Polite opener for an order.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Ngiyabonga",
+      "d": "Thank you",
+      "use": "Thank the barista or host.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Ngiyonatsa likhofi",
+      "d": "I will drink coffee",
+      "use": "State your choice politely.",
+      "src": "https://mylittlewordland.com/course/314150/siswati-startup-kit"
+    },
+    {
+      "n": "Sawubona",
+      "d": "Hello",
+      "use": "Greet before ordering.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "Unatsa likhofi ne lubise na?",
+      "d": "Do you drink coffee with milk?",
+      "use": "Ask about milk before ordering.",
+      "src": "https://mylittlewordland.com/course/314150/siswati-startup-kit"
+    },
+    {
+      "n": "likhofi",
+      "d": "Coffee",
+      "use": "Name the drink when ordering.",
+      "src": "https://files.peacecorps.gov/multimedia/audio/languagelessons/swaziland/SZ_siSwati_language_Lessons.pdf"
+    },
+    {
+      "n": "natsa",
+      "d": "Drink",
+      "use": "Use in drink requests.",
+      "src": "https://mylittlewordland.com/course/314150/siswati-startup-kit"
+    },
+    {
+      "n": "ungitselele lubisi kangcane",
+      "d": "Pour me a little milk",
+      "use": "Request milk with coffee.",
+      "src": "https://mylittlewordland.com/course/314150/siswati-startup-kit"
+    }
+  ],
+  "fests": [
+    {
+      "n": "But 1st Coffee",
+      "d": "All-day coffee social at Bahle Gallery with coffee, pancakes, music and networking.",
+      "when": "July 2025",
+      "m": 7,
+      "city": "Mbabane",
+      "x": -1.55,
+      "y": 1.145,
+      "src": "https://eswatinipositivenews.online/but-1st-coffee-a-cozy-caffeine-fueled-celebration-in-mbabane-this-july/"
+    },
+    {
+      "n": "Mabuda Coffee Festival",
+      "d": "First Mabuda Coffee Festival: farm tours, cupping, talks, food and Latte Art Throwdown.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Siteki",
+      "x": 2.433,
+      "y": 0.4,
+      "src": "https://www.thekingdomofeswatini.com/news-blogs/new-festival-celebrates-eswatinis-vibrant-coffee-culture/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Caffè Latte at Brew Lab",
+      "p": "E150",
+      "y": 2026,
+      "city": "Mbabane",
+      "src": "https://swoop.co.sz/mbabane/restaurant/brew-lab"
+    },
+    {
+      "n": "Cappuccino at Cafe 189",
+      "p": "E30",
+      "y": 2026,
+      "city": "Mbabane",
+      "src": "https://swoop.co.sz/mbabane/restaurant/cafe-189"
+    },
+    {
+      "n": "Latte at Sage Coffee Shop",
+      "p": "E40",
+      "y": 2026,
+      "city": "Ezulwini",
+      "src": "https://swoop.co.sz/mbabane/restaurant/sage-coffee-shop-ezulwini"
+    },
+    {
+      "n": "Mabuda Coffee Festival day pass",
+      "p": "E155 early bird; E175 full",
+      "y": 2026,
+      "city": "Siteki",
+      "src": "https://www.mabuda.com/en/coffee-festival-2026"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Eswatini Coffee",
+      "city": "Manzini",
+      "d": "Buy washed Arabica/Robusta as green, roasted, ground or capsule coffee.",
+      "web": "https://eswatinicoffee.com/products/",
+      "src": "https://eswatinicoffee.com/products/"
+    },
+    {
+      "n": "Mabuda Farm Coffee",
+      "city": "Siteki",
+      "d": "Buy small-batch, locally roasted Arabica from the Green Shed roastery.",
+      "web": "https://www.mabuda.com/en/wholesale-coffee",
+      "src": "https://www.mabuda.com/en/wholesale-coffee"
+    },
+    {
+      "n": "MeleCule Elixirs Coffee Bar",
+      "city": "Mbabane",
+      "d": "Tech-themed café serving signature drinks such as Overclock and Debug Latte.",
+      "web": "https://melecule.tech/coffe-n-candy",
+      "src": "https://melecule.tech/coffe-n-candy"
+    },
+    {
+      "n": "Sambane Coffee Shoppe",
+      "city": "Malkerns",
+      "d": "Heritage café in Swazi Candles Centre; known for coffee, brunch and mochaccino.",
+      "web": "https://sambanecoffee.com/",
+      "src": "https://sambanecoffee.com/"
+    },
+    {
+      "n": "Satis Coffee",
+      "city": "Eswatini",
+      "d": "Premium single-origin African coffee sold to upmarket venues and events.",
+      "src": "https://www.aboutbird.africanofilter.org/post/how-starting-a-keto-diet-led-smamile-ngubeni-to-bring-premium-african-coffee-to-eswatini"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Mabuda coffee planting",
+      "y": "1959",
+      "s": 1959,
+      "d": "Carl Todd planted the first coffee trees at Mabuda.",
+      "src": "https://www.mabuda.com/en/our-coffee-story"
+    },
+    {
+      "n": "First Mabuda coffee trees",
+      "y": "1959",
+      "s": 1959,
+      "d": "Carl Todd planted Mabuda’s first coffee trees in the Lubombo Mountains near Siteki.",
+      "src": "https://www.mabuda.com/en/our-coffee-story"
+    },
+    {
+      "n": "Piggs Peak coffee record",
+      "y": "1961",
+      "s": 1961,
+      "d": "Coffee crops were recorded at Piggs Peak, with Ethiopian-origin seed.",
+      "src": "https://www.omwani.com/post/eswatini-swaziland-production-sourcing-guide"
+    },
+    {
+      "n": "Mabuda orchard expansion",
+      "y": "2010",
+      "s": 2010,
+      "d": "New Arabica orchards were planted at Mabuda, expanding the experimental rows.",
+      "src": "https://www.mabuda.com/en/our-coffee-story"
+    },
+    {
+      "n": "ECA project begins",
+      "y": "2017",
+      "s": 2017,
+      "d": "Patrick Dupont began a 4.5-hectare project in eLwandle chiefdom.",
+      "src": "https://ccardesa.org/eswatini-coffee-revolution"
+    },
+    {
+      "n": "Eswatini Coffee founded",
+      "y": "2018",
+      "s": 2018,
+      "d": "Patrick Du Pont and Eddie Mkhatshwa started Eswatini Coffee in eLwandle, Manzini region.",
+      "src": "https://www.insidebiz.co.sz/eswatini-coffee-is-sowing-seeds-of-hope-and-creating-job-opportunities-for-rural-communities/"
+    },
+    {
+      "n": "Mabuda Farm Coffee launch",
+      "y": "2019",
+      "s": 2019,
+      "d": "Mabuda Farm Coffee launched as a farm-to-cup business.",
+      "src": "https://www.mabuda.com/en/our-coffee-story"
+    },
+    {
+      "n": "Mabuda Farm Coffee launched",
+      "y": "2019",
+      "s": 2019,
+      "d": "Mabuda Farm Coffee became a formal farm-to-cup business.",
+      "src": "https://www.mabuda.com/en/our-coffee-story"
+    },
+    {
+      "n": "First Eswatini Coffee harvest",
+      "y": "2020",
+      "s": 2020,
+      "d": "Eswatini Coffee gathered its first reported harvest, about half a tonne.",
+      "src": "https://www.africa-press.net/eswatini/all-news/eswatini-coffee-sowing-seeds-of-hope-and-creating-jobs"
+    },
+    {
+      "n": "Green Shed roastery opened",
+      "y": "2020",
+      "s": 2020,
+      "d": "Mabuda converted its Green Shed into a full-time roastery and coffee bar.",
+      "src": "https://www.javawithoutborders.com/coffee-in-eswatini/"
+    },
+    {
+      "n": "Eswatini Coffee first tonne",
+      "y": "2021",
+      "s": 2021,
+      "d": "Eswatini Coffee harvested one tonne, doubling its first 2020 harvest.",
+      "src": "https://www.insidebiz.co.sz/eswatini-coffee-is-sowing-seeds-of-hope-and-creating-job-opportunities-for-rural-communities/"
+    }
+  ],
+  "ritual": {"k": "espresso", "recipe": "recipe:sz-a0491c59"}
+}

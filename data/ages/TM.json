@@ -1,0 +1,153 @@
+{
+  "ages": {
+    "1960": {
+      "w": {
+        "g": "gown",
+        "c": "#dbb79c",
+        "p": "embr",
+        "n": "L",
+        "l": "trouser",
+        "d": "#ccd2b3",
+        "h": "kerchief",
+        "e": "#cbbfd0"
+      },
+      "h": {"n": 5, "p": "block", "f": 1, "w": "concrete", "c": "#a9a8a2", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "l": {"k": "van", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Köýnek",
+          "Long, loose dress with embroidered yaka collar over balak trousers; printed cotton or silk in red or dark colours, with embroidered ankle cuffs.",
+          "B",
+          [37, 38]
+        ],
+        "h": [
+          "Köp gatly jaý",
+          "A modest Soviet-era apartment block, several storeys, plain grey concrete or plaster walls, flat roof, repeated rectangular windows and balcony openings; larger than a single-family house.",
+          "B",
+          [36]
+        ],
+        "l": ["Freight lorry", "A heavy Soviet-style box truck, six wheels, blue cab and dull grey body.", "B", [39, 40]],
+        "b": ["", "Caspian cargo ship.", "B", [39, 40]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "gown",
+        "c": "#dbb79c",
+        "p": "embr",
+        "n": "L",
+        "l": "trouser",
+        "d": "#b7c6b0",
+        "h": "kerchief",
+        "e": "#e3cf9f"
+      },
+      "m": {"g": "tunic", "c": "#bccbca", "l": "trouser", "d": "#50719a"},
+      "h": {"n": 5, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f0e2c2",
+        "r": "flat",
+        "o": "sash",
+        "x": ["awn", "tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Köýnek",
+          "An ankle-length, straight-cut dress with embroidered yaka at the collar and cuffs, balak trousers beneath; a married woman wears a silk scarf over her hair.",
+          "A",
+          [37, 44]
+        ],
+        "m": ["Köýnek", "A plain Western-style shirt with jeans, the ordinary urban workday combination.", "B", [45, 46]],
+        "h": [
+          "Kwartira",
+          "A family apartment in a large, pale white-marble, nine-storey block, with rows of windows across the façade.",
+          "A",
+          [42, 43]
+        ],
+        "s": [
+          "HIROO",
+          "Street-level café entrance beneath an orange awning, green plants beside it, warm light at the doorway and illuminated steps; the frontage opens onto the sidewalk.",
+          "A",
+          [41]
+        ],
+        "l": ["Freight lorry", "Road-going cab-over truck with a cargo body and rubber tyres.", "B", [47, 48]],
+        "b": ["", "Caspian Sea roll-on/roll-off ferry.", "B", [47, 48]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "box", "r": "attendant"}, {"g": "serve", "r": "customer"}, {"g": "pour", "h": "box"}],
+      "th": ["packets", "sack"],
+      "sky": "day",
+      "snd": ["steps", "paper", "chairs", "bell"],
+      "say": {"x": [0, "Markow market operations: 1994; Toýly production: 2021.", [27, 28]]}
+    },
+    "1": {
+      "in": "works",
+      "who": [{"g": "serve", "h": "cezve", "r": "barista"}, {"g": "point", "h": "filter"}],
+      "no": ["roaster"],
+      "th": ["cezve", "espresso", "grinder2"],
+      "sky": "day",
+      "snd": ["machine", "grinder", "cups"],
+      "at": [37.936, 58.367],
+      "say": {"x": [0, "A Coffee served in Ashgabat from 2015; later address: Telekechi, A. Niyazov Avenue 157.", [1, 29]]}
+    },
+    "2": {
+      "in": "office",
+      "b": {"n": 1, "p": "court", "w": "stone", "c": "#f7f0e0", "r": "flat", "o": "wide", "z": "s"},
+      "who": [{"g": "point", "h": "filter", "r": "barista"}, {"g": "lift", "h": "cup", "r": "server"}],
+      "no": ["roaster"],
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Joşgun Building, Ashgabat",
+      "sg": "Sha Coffee",
+      "wd": "Şa Kofe; Joşgun",
+      "at": [37.944, 58.377],
+      "say": {
+        "p": [
+          "Joşgun Building, Ashgabat",
+          "Compact square one-storey white-marble block, flat pale roof, glazed central door and broad windows; trees and planted park paths flank a paved forecourt.",
+          "C",
+          [30, 25]
+        ]
+      }
+    },
+    "3": {
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "worker"},
+        {"g": "read", "h": "ledger", "r": "operator"},
+        {"g": "point", "h": "box"}
+      ],
+      "no": ["roaster", "packets"],
+      "th": ["bottle", "sack"],
+      "sky": "day",
+      "snd": ["beans", "machine", "type"],
+      "sg": "NesilCoffee",
+      "wd": "NesilCoffee",
+      "at": [37.849, 58.566],
+      "say": {
+        "t": [
+          "IMA Petroncini coffee roaster",
+          "Person-high steel housing, hopper, horizontal roasting drum turning over a cooling tray; beside it a sealed 1-kg flat-bottom pouch, foil-lined, dark brown and cream. The drum turns.",
+          "C",
+          [32, 33]
+        ],
+        "x": [0, "Brand founded 2017; factory launched October 2024.", [34, 35]]
+      }
+    }
+  },
+  "f": [
+    [1992, 1997, "flag-of-turkmenistan-19921997", "National flag of Turkmenistan", 0],
+    [2000, 2001, "flag-of-turkmenistan-19972001", "Turkmenistan (1997–2001 design)", 0],
+    [2001, 9999, "flag-of-turkmenistan", "Turkmenistan", 0]
+  ]
+}

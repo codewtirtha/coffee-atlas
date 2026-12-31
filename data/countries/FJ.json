@@ -1,0 +1,910 @@
+{
+  "iso": "FJ",
+  "name": "Fiji",
+  "region": "Oceania",
+  "sub": "Melanesia",
+  "grows": "yes",
+  "culture": "Fiji’s traditional drink is yaqona, a pounded kava root infusion shared in ceremonies, not coffee. Coffee drinking expanded rapidly over the past decade, replacing instant coffee with café culture. Flat whites and long blacks are now common everyday orders. Wild Fijian coffee is hand-picked in forested highlands and processed locally, giving the island a distinctive bean-to-cup story.",
+  "cultureSrc": "https://www.baristamagazine.com/exploring-the-wild-harvests-of-fiji-with-bula-coffee/",
+  "growing": "Bula Coffee says 80-100 tonnes of Fijian coffee cherries are harvested annually by more than 2,000 families, as stated in its 2026 coffee origin page.",
+  "growingSrc": "https://bulacoffee.com.fj/blogs/news/fijian-coffee",
+  "capital": "Suva",
+  "lang": "en-GB",
+  "top": 925,
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Navosa highlands, Sigatoka Valley, Vanua Levu",
+      "note": "Wild-grown Bula Coffee Arabica is described as smooth, fruity, and slightly chocolatey.",
+      "src": "https://bulacoffee.com.fj/blogs/news/fijian-coffee",
+      "shape": "arabica"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Nadarivatu, Wainunu, Taveuni",
+      "note": "Rarer wild bean with bigger cherries and a bolder, woodier taste.",
+      "src": "https://bulacoffee.com.fj/blogs/news/fijian-coffee",
+      "shape": "liberica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "note": "Listed among beans suited to Fiji’s climate in a single-origin Fiji feature.",
+      "src": "https://gaiacoffee.com/blogs/news/single-origin-coffee-fiji",
+      "shape": "robusta"
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Viti Levu highlands",
+      "note": "Named as an Arabica variety grown in Fiji; described as clean, sweet and delicate.",
+      "src": "https://keithlyons.org/coffee-origins/fiji",
+      "shape": "typica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "where": "Viti Levu highlands",
+      "note": "Named as an Arabica variety grown in Fiji; cup quality varies by line and conditions.",
+      "src": "https://keithlyons.org/coffee-origins/fiji",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Viti Levu highlands",
+      "note": "Named as an Arabica variety grown in Fiji.",
+      "src": "https://keithlyons.org/coffee-origins/fiji",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catuai",
+      "sp": "Arabica",
+      "where": "Viti Levu",
+      "note": "Listed among common Fiji varieties alongside Typica and Catimor.",
+      "src": "https://www.tastycoffeetales.com/culture/origins/fijian",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Arabica",
+      "where": "Taveuni, Namosi and rural Viti Levu",
+      "note": "Named as an Arabica type in highland Fiji, alongside Liberica and Robusta.",
+      "src": "https://www.linkedin.com/company/coffee-farms-of-fiji",
+      "shape": "geisha"
+    },
+    {
+      "n": "Alabaster",
+      "where": "Abaca Village, Lautoka",
+      "note": "Identified with Arabica at Abaca Village after forest seedlings were replanted for easier harvesting.",
+      "src": "https://fijisun.com.fj/news/nation/arabica-coffee-beans-found-at-abaca-village",
+      "shape": "arabica"
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:abaca-koroyanitu-fiji",
+      "n": "Abaca / Koroyanitu",
+      "x": -3.272,
+      "y": 1.348,
+      "area": "Abaca Village near Lautoka and Koroyanitu National Park.",
+      "alt": "Arabica noted as suited to higher-altitude places",
+      "harvest": "Project plantings were still maturing; a single mature tree was said to take about 60 years to harvest.",
+      "proc": "Village pulping machine; wet and dry processed product is sold locally.",
+      "vars": "Arabica and Alabaster were identified in the forest plants.",
+      "cup": "Arabica is described as the more expensive, quality type",
+      "near": "Lautoka",
+      "lat": -17.61686,
+      "lon": 177.45049,
+      "visit": "The village project aimed to market its coffee to tourists.",
+      "src": "https://fijisun.com.fj/news/nation/arabica-coffee-beans-found-at-abaca-village"
+    },
+    {
+      "id": "region:bukuya-fiji",
+      "n": "Bukuya",
+      "area": "Bukuya highland community.",
+      "vars": "Wild highland coffee.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Community is linked to South Pacific Coffee Company’s farmer network.",
+      "src": "https://www.fijitimes.com.fj/fiji-grown-coffee-call-to-support-local-market-first/",
+      "rough": 1
+    },
+    {
+      "id": "region:keiyasi-fiji",
+      "n": "Keiyasi",
+      "area": "Keiyasi highland community.",
+      "vars": "Wild highland coffee.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Community is linked to South Pacific Coffee Company’s farmer network.",
+      "src": "https://www.fijitimes.com.fj/fiji-grown-coffee-call-to-support-local-market-first/",
+      "rough": 1
+    },
+    {
+      "id": "region:nadarivatu-nadrau-highlands-fiji",
+      "n": "Nadarivatu / Nadrau Highlands",
+      "area": "Nadarivatu and Nadrau villages in the Ba Province highlands.",
+      "alt": "About 800 m where wild coffee was found.",
+      "lo": 800,
+      "hi": 800,
+      "harvest": "Seasonal wild harvest.",
+      "proc": "Wild forest cherry sourcing; planted specialty processing not yet established.",
+      "vars": "Wild forest coffee; Arabica and Liberica are the species being developed in Fiji.",
+      "cup": "Described as unique wild forest organic coffee",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "ON A Coffee Fiji plans a specialty training programme at Nadarivatu High School from early 2026.",
+      "src": "https://www.fijitimes.com.fj/coffee-gold-mines/",
+      "rough": 1
+    },
+    {
+      "id": "region:namosi-fiji",
+      "n": "Namosi",
+      "area": "Namosi highlands.",
+      "proc": "Wild-tree harvesting and processing through Coffee Farms of Fiji.",
+      "vars": "Liberica, Arabica including Geisha, and Robusta are named for highland Fiji.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Coffee Farms of Fiji offers farmer empowerment and seedling programmes",
+      "src": "https://www.linkedin.com/company/coffee-farms-of-fiji",
+      "rough": 1
+    },
+    {
+      "id": "region:nausori-highlands-fiji",
+      "n": "Nausori Highlands",
+      "area": "Nausori Highlands and nearby highland communities.",
+      "alt": "Viti Levu highlands generally listed at 300–1,000 m.",
+      "lo": 300,
+      "hi": 1000,
+      "harvest": "May–September according to an origin guide.",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed, natural and honey methods are listed for Fiji.",
+      "vars": "Typica, Catimor and Catuai are listed as common Fiji varieties.",
+      "cup": "Smooth, well-balanced with tropical fruit, subtle spice and chocolate.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Explore highland coffee farms near Nausori; some offer tours and tastings.",
+      "src": "https://www.tastycoffeetales.com/culture/origins/fijian",
+      "rough": 1
+    },
+    {
+      "id": "region:navosa-highlands-fiji",
+      "n": "Navosa Highlands",
+      "area": "Navosa highlands and surrounding forest edge on Viti Levu.",
+      "harvest": "Annual hand harvest.",
+      "proc": "Natural drying of whole cherries in the sun.",
+      "vars": "Wild Arabica.",
+      "cup": "Smooth, bright-fruit wild Arabica with chocolate and no bitter aftertaste.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "See wild Navosa harvests and processing through Bula Coffee’s agritourism tour.",
+      "src": "https://bulacoffee.com.fj/blogs/news/fijian-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:ra-rakiraki-fiji",
+      "n": "Ra / Rakiraki",
+      "area": "Rakiraki, Wairuku and Ra Province trial farm at Ra High School.",
+      "harvest": "Trial farm newly established",
+      "proc": "Planned specialty post-harvest training, quality control and cupping at the school farm.",
+      "vars": "Arabica and Liberica are the two ONA Coffee Fiji varieties.",
+      "cup": "Positioned as premium specialty coffee",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "The Ra High School trial farm is a hands-on learning hub; Ra Province specialty coffee tours are promoted.",
+      "src": "https://www.fijitimes.com.fj/trial-coffee-farm-for-ra-school/",
+      "rough": 1
+    },
+    {
+      "id": "region:sabeto-valley-sleeping-giant-fiji",
+      "n": "Sabeto Valley / Sleeping Giant",
+      "area": "Sabeto Valley and the Sleeping Giant mountain range.",
+      "harvest": "Wild annual harvest.",
+      "proc": "South Pacific Coffee Company pulps, dries, roasts and packages the coffee.",
+      "vars": "Wild, naturally organic Fijian coffee",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Access is through South Pacific Coffee Company’s farmer agreements and tourism-market supply, not a named public tour.",
+      "src": "https://www.fijitimes.com.fj/fiji-grown-coffee-call-to-support-local-market-first/",
+      "rough": 1
+    },
+    {
+      "id": "region:sigatoka-valley-coral-coast-fiji",
+      "n": "Sigatoka Valley / Coral Coast",
+      "x": -3.169,
+      "y": 0.433,
+      "area": "Sigatoka, Mataqe and villages around the Sigatoka Valley on the Coral Coast.",
+      "harvest": "One hand-pick season per year",
+      "proc": "Cherries are floated, sun-dried whole, turned, hulled and size-graded at the Bula mill.",
+      "vars": "Wild Arabica; more than 40 coffee plant varieties have been found in Fiji.",
+      "cup": "Smooth, fruity wild Arabica with a hint of chocolate and little bitterness.",
+      "near": "Sigatoka",
+      "lat": -18.14307,
+      "lon": 177.50691,
+      "visit": "Join Bula Coffee’s Crop-to-Cup tour at its Sigatoka headquarters, then taste in the café.",
+      "src": "https://www.fijitrade.org/news-publication/insidestory-revival-of-fijis-coffee-industry/"
+    },
+    {
+      "id": "region:taveuni-highlands-fiji",
+      "n": "Taveuni Highlands",
+      "area": "Taveuni Island, especially volcanic highland ranges and research-station nurseries.",
+      "alt": "Historical 1882 report mentioned about 1,000 ft; modern replanting claims 1,000 m mountaintops.",
+      "lo": 1000,
+      "hi": 1000,
+      "harvest": "Seasonal",
+      "proc": "Wild cherry harvesting and processing; seedlings supplied from Taveuni and Nadorulolo research stations.",
+      "vars": "Liberica and Arabica, including Geisha according to Coffee Farms of Fiji.",
+      "cup": "Wild Liberica is described as bolder and woodier; Bula says fruity and rare.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Coffee Farms of Fiji works with Taveuni bearing trees and nurseries",
+      "src": "https://www.linkedin.com/company/coffee-farms-of-fiji",
+      "rough": 1
+    },
+    {
+      "id": "region:vanua-levu-highlands-fiji",
+      "n": "Vanua Levu Highlands",
+      "area": "Vanua Levu highlands and rural village supply areas.",
+      "harvest": "Annual hand harvest.",
+      "proc": "Natural cherry drying; Bula is testing fermented and co-fermented lots.",
+      "vars": "Wild Arabica.",
+      "cup": "Part of Bula’s smooth, fruity wild-Arabica lot.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Visit via Bula Coffee tours; a Vanua Levu processing and learning facility is planned.",
+      "src": "https://bulacoffee.com.fj/blogs/news/fijian-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:viti-levu-highlands-fiji",
+      "n": "Viti Levu Highlands",
+      "area": "Interior volcanic highlands of Viti Levu.",
+      "alt": "300–800 m is given for Viti Levu highland coffee generally.",
+      "lo": 300,
+      "hi": 800,
+      "harvest": "June–September.",
+      "months": [6, 7, 8, 9],
+      "proc": "Washed and natural methods.",
+      "vars": "Typica, Catimor and Caturra are named for Arabica production.",
+      "cup": "Smooth, balanced and mild, with chocolate, nuts and caramel and low acidity.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Limited coffee tours are available in the highlands; harvest season is the best time to visit.",
+      "src": "https://keithlyons.org/coffee-origins/fiji",
+      "rough": 1
+    },
+    {
+      "id": "region:wainunu-fiji",
+      "n": "Wainunu",
+      "area": "Wainunu highlands.",
+      "harvest": "Seasonal.",
+      "vars": "Wild Liberica was reported among highland wild coffee.",
+      "near": "Suva",
+      "lat": -18.13683,
+      "lon": 178.42531,
+      "visit": "Not described as a visitor site.",
+      "src": "https://www.fijitimes.com.fj/coffee-gold-mines/",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:fj-ff1cdb51",
+      "n": "Affogato",
+      "ing": "Espresso and vanilla ice cream.",
+      "how": "Pour hot espresso over vanilla ice cream.",
+      "src": "https://bulaccinocafe.com/menu"
+    },
+    {
+      "id": "recipe:fj-a028a4e5",
+      "n": "Dirty Chai",
+      "ing": "Spiced chai latte and a shot of espresso.",
+      "how": "Prepare a chai latte and add espresso for a coffee-chai hybrid.",
+      "src": "https://bulaccinocafe.com/menu"
+    },
+    {
+      "id": "recipe:fj-e9f695d6",
+      "n": "Fijian French press coffee",
+      "ing": "Coarsely ground Fijian coffee; hot but not boiling water",
+      "how": "Place grounds in a French press, add hot water, steep for about 4 minutes, then press and serve.",
+      "src": "https://gaiacoffee.com/blogs/news/single-origin-coffee-fiji"
+    },
+    {
+      "id": "recipe:fj-2509f96e",
+      "n": "Flat white",
+      "ing": "Espresso; velvety steamed milk; very little foam",
+      "how": "Combine espresso with steamed milk and a thin layer of foam.",
+      "src": "https://fijipocketguide.com/corner-cafe-in-nadi-a-full-fiji-restaurant-review/"
+    },
+    {
+      "id": "recipe:fj-82e1056b",
+      "n": "Mocha",
+      "ing": "Espresso; chocolate syrup or powder; steamed milk; optional whipped cream and chocolate dusting",
+      "how": "Combine espresso with chocolate and steamed milk, then top with whipped cream or dusting.",
+      "src": "https://talanoa.com.au/?p=3688"
+    },
+    {
+      "id": "recipe:fj-a26a50c4",
+      "n": "Niuccino",
+      "ing": "Espresso and coconut milk.",
+      "how": "Prepare espresso and serve it with coconut milk instead of dairy milk.",
+      "src": "https://www.atlas-guide.com/oceania/fiji/nadi"
+    },
+    {
+      "id": "recipe:fj-225fde54",
+      "n": "Wild Fijian black coffee",
+      "ing": "Wild Fijian Arabica coffee beans, water.",
+      "how": "Brew black as filter, plunger or espresso; rest beans about a week after roasting.",
+      "src": "https://bulacoffee.com.fj/blogs/news/fijian-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press",
+      "use": "Named traditional Fijian brewing vessel for steeping coarsely ground coffee.",
+      "src": "https://gaiacoffee.com/blogs/news/single-origin-coffee-fiji",
+      "m": "press"
+    },
+    {
+      "n": "Stovetop brewer",
+      "use": "Listed by Bula Coffee as a home brewing method for Fijian beans.",
+      "src": "https://bulacoffee.com.fj/",
+      "std": "Moka pot",
+      "m": "moka"
+    },
+    {
+      "n": "Pour-over set",
+      "use": "Listed by Bula Coffee as a home brewing method for Fijian beans.",
+      "src": "https://bulacoffee.com.fj/",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    },
+    {
+      "n": "Cold drip set",
+      "use": "Listed by Bula Coffee as a home brewing method for Fijian beans.",
+      "src": "https://bulacoffee.com.fj/",
+      "std": "Cold-drip tower",
+      "m": "colddrip"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:fj-baravi_handicrafts_cafe-vatukarasa",
+      "n": "Baravi Handicrafts & Cafe",
+      "city": "Vatukarasa",
+      "kind": "Village handicrafts café",
+      "t": "cafe",
+      "why": "Riverside village craft shop and café combining souvenirs with long Coral Coast trading hours.",
+      "order": "Latte, cappuccino, pie or lamingtons",
+      "addr": "Queens Road, Vatukarasa",
+      "x": -3.002,
+      "y": 0.369,
+      "lat": -18.18134,
+      "lon": 177.60739,
+      "prec": "venue",
+      "hours": "Daily 6:30am-9:00pm",
+      "web": "https://www.facebook.com/baravihandicraftscafe",
+      "reach": "Along the Queens highway after Vatukarasa village when travelling from Suva to Nadi.",
+      "said": "A June 2026 reviewer praised it as a good highway break with pies and lamingtons worth trying.",
+      "saidSrc": "https://www.tripadvisor.com.sg/Attraction_Review-g294336-d6869212-Reviews-Baravi_Handcrafts_Cafe-Sigatoka_Coral_Coast_Viti_Levu.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-18.181338%2C177.607394",
+      "src": "https://www.tripadvisor.com.sg/Attraction_Review-g294336-d6869212-Reviews-Baravi_Handcrafts_Cafe-Sigatoka_Coral_Coast_Viti_Levu.html"
+    },
+    {
+      "id": "venue:fj-bulaccino_cafe-nadi",
+      "n": "Bulaccino Cafe",
+      "city": "Nadi",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Name blends “Bula” and cappuccino, with beans from Cafe Planet and farm produce.",
+      "order": "Bulaccino blend or cappuccino",
+      "addr": "Shop 3, Concave Road, Namaka",
+      "x": -3.407,
+      "y": 1.075,
+      "lat": -17.77288,
+      "lon": 177.36727,
+      "prec": "venue",
+      "hours": "Daily 7:00am-6:00pm",
+      "web": "https://bulaccinocafe.com/",
+      "reach": "Google Maps driving directions link is provided on the official press page.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.772876%2C177.367269",
+      "src": "https://bulaccinocafe.com/press"
+    },
+    {
+      "id": "venue:fj-cafe_planet-korotogo",
+      "n": "Cafe Planet",
+      "city": "Korotogo",
+      "kind": "Roadside roaster",
+      "t": "roastery",
+      "why": "Owner-operated tropical-garden café that hand-roasts coffee daily on the Coral Coast.",
+      "order": "Long black, iced latte or home-roasted beans",
+      "addr": "Queens Road, between Korotogo Police Post and roundabout",
+      "x": -3.111,
+      "y": 0.384,
+      "lat": -18.17201,
+      "lon": 177.54149,
+      "prec": "venue",
+      "hours": "Wed-Thu 7:30am-5:30pm; Fri 7:30am-5:30pm; Sat 8am-5:30pm",
+      "web": "http://www.cafeplanetfiji.com/",
+      "reach": "Located on Queens Road between Korotogo Police Post and the Korotogo roundabout.",
+      "said": "A January 2026 reviewer said the staff were kind and the long black was the best in the area.",
+      "saidSrc": "https://www.tripadvisor.com.au/Restaurant_Review-g1968270-d14093909-Reviews-Cafe_Planet_Fiji-Korotogo_Sigatoka_Coral_Coast_Viti_Levu.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-18.172011%2C177.541486",
+      "src": "https://www.tripadvisor.com.au/Restaurant_Review-g1968270-d14093909-Reviews-Cafe_Planet_Fiji-Korotogo_Sigatoka_Coral_Coast_Viti_Levu.html"
+    },
+    {
+      "id": "venue:fj-weta_coffee-suva",
+      "n": "WETA COFFEE",
+      "city": "Suva",
+      "kind": "Grab-and-go coffee shop",
+      "t": "cafe",
+      "why": "Quick Suva counter noted for a thick long black and fast service on Victoria Parade.",
+      "order": "Long black or flat white",
+      "addr": "Kadavu House, 414 Victoria Parade",
+      "x": -1.654,
+      "y": 0.444,
+      "lat": -18.14407,
+      "lon": 178.42305,
+      "prec": "address",
+      "hours": "Opens from 6:00am on weekdays",
+      "reach": "At Kadavu House on Victoria Parade, about 893m from Suva centre.",
+      "bus": "Civic Centre (400 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-18.144068%2C178.423054",
+      "src": "https://propercoffee.app/fiji/weta-coffee"
+    },
+    {
+      "id": "venue:fj-the_coffee_hub_nadi-nadi",
+      "n": "The Coffee Hub - Nadi",
+      "city": "Nadi",
+      "kind": "Chain café",
+      "t": "cafe",
+      "why": "High-volume Fijian café with multiple outlets and a broad breakfast menu.",
+      "order": "Espresso, latte or macchiato",
+      "addr": "Lot 1, Nasau, Nadi Back Road",
+      "x": -3.29,
+      "y": 1.123,
+      "lat": -17.74644,
+      "lon": 177.43814,
+      "prec": "address",
+      "hours": "7:00am-9:00pm at Nadi outlet",
+      "web": "https://thecoffeehub.com.fj/",
+      "reach": "Listed as Nadi Back Road outlet in Tourism Fiji directions.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-17.74644%2C177.438145",
+      "src": "https://www.fiji.travel/deals-and-offers/experiences/the-coffee-hub"
+    },
+    {
+      "id": "venue:fj-cuppabula_cafe_tappoo-sigatoka",
+      "n": "Cuppabula Cafe @ Tappoo",
+      "city": "Sigatoka",
+      "kind": "Shopping-centre café",
+      "t": "cafe",
+      "why": "Family-friendly air-conditioned café tucked inside Sigatoka’s main department store.",
+      "order": "Coffee, cheesecake or iced mocha",
+      "addr": "Sigatoka Valley Rd, Tappoo Department Store",
+      "x": -3.133,
+      "y": 0.497,
+      "lat": -18.10698,
+      "lon": 177.52922,
+      "prec": "street",
+      "hours": "Mon-Sat 8:00am-5:00pm; Sun 10:00am-3:00pm",
+      "reach": "Inside the landmark Tappoo Department Store in Sigatoka.",
+      "said": "An April 2026 visitor called it a cool-break gem with excellent coffee and generous cheesecake.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294336-d10027695-Reviews-Cuppabula_Cafe_Tappoo-Sigatoka_Coral_Coast_Viti_Levu.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cuppabula%20Cafe%20%40%20Tappoo%2C%20Sigatoka%20Valley%20Rd%2C%20Tappoo%20Department%20Store%2C%20Fiji",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294336-d10027695-Reviews-Cuppabula_Cafe_Tappoo-Sigatoka_Coral_Coast_Viti_Levu.html"
+    },
+    {
+      "id": "venue:fj-bula_coffee-sigatoka",
+      "n": "Bula Coffee",
+      "city": "Sigatoka",
+      "kind": "Coffee farm and tour venue",
+      "t": "farm",
+      "why": "Processes wild Fijian coffee at a beachfront Coral Coast headquarters with crop-to-cup tours.",
+      "order": "Long black, iced coffee or Crop to Cup tour tasting",
+      "addr": "1873 Sigatoka Mataqe",
+      "x": -3.168,
+      "y": 0.442,
+      "lat": -18.13816,
+      "lon": 177.50778,
+      "prec": "city",
+      "hours": "Mon-Fri 8:00am-4:00pm; closed weekends",
+      "web": "https://bulacoffee.com.fj/",
+      "reach": "Tripadvisor review says follow a small sign down a gravel track to the shore.",
+      "said": "A June 2026 reviewer called the tour informative and said it included coffee and beans to take home.",
+      "saidSrc": "https://www.tripadvisor.co.uk/Attraction_Review-g294336-d27118762-Reviews-Bula_Coffee-Sigatoka_Coral_Coast_Viti_Levu.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bula%20Coffee%2C%201873%20Sigatoka%20Mataqe%2C%20Fiji",
+      "src": "https://www.tripadvisor.co.uk/Attraction_Review-g294336-d27118762-Reviews-Bula_Coffee-Sigatoka_Coral_Coast_Viti_Levu.html"
+    },
+    {
+      "id": "venue:fj-south_pacific_coffee_company_fiji-nadi",
+      "n": "South Pacific Coffee Company Fiji",
+      "city": "Nadi",
+      "kind": "Roastery café",
+      "t": "roastery",
+      "why": "Roasts 100% wild Fijian coffee on site and sells local blends.",
+      "order": "Flat white or 24-hour cold brew",
+      "addr": "Unit 1, WHL Business Warehouse, Nadi Back Rd",
+      "x": -3.323,
+      "y": 1.03,
+      "lat": -17.79927,
+      "lon": 177.41786,
+      "prec": "city",
+      "hours": "Mon-Fri 7:30am-5pm; Sat 8am-5pm; Sun 8am-2pm",
+      "web": "https://spccfiji.com/",
+      "said": "A visitor called it a hidden gem with locally sourced beans, friendly staff, and great cakes.",
+      "saidSrc": "https://wanderlog.com/place/details/3409280/south-pacific-coffee-company-fiji-spccfiji",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=South%20Pacific%20Coffee%20Company%20Fiji%2C%20Unit%201%2C%20WHL%20Business%20Warehouse%2C%20Nadi%20Back%20Rd%2C%20Fiji",
+      "src": "https://spccfiji.com/"
+    },
+    {
+      "id": "venue:fj-roc_cafe-suva",
+      "n": "ROC Cafe",
+      "city": "Suva",
+      "kind": "City café",
+      "t": "cafe",
+      "why": "Long-running central Suva café known as a convenient city-centre coffee stop.",
+      "order": "Cappuccino or strong coffee",
+      "addr": "Corner Loftus Street & Victoria Parade",
+      "x": -1.622,
+      "y": 0.448,
+      "lat": -18.14159,
+      "lon": 178.44217,
+      "prec": "city",
+      "web": "https://www.facebook.com/roccafefiji/",
+      "reach": "At the corner of Loftus Street and Victoria Parade in central Suva.",
+      "said": "A 2023 visitor said annual Fiji trips would not be the same without a visit for coffee and food.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294337-d1156742-Reviews-ROC_Cafe-Suva_Viti_Levu.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=ROC%20Cafe%2C%20Corner%20Loftus%20Street%20%26%20Victoria%20Parade%2C%20Fiji",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294337-d1156742-Reviews-ROC_Cafe-Suva_Viti_Levu.html"
+    },
+    {
+      "id": "venue:fj-retro_cafe-sigatoka",
+      "n": "Retro Cafe",
+      "city": "Sigatoka",
+      "kind": "Highway café",
+      "t": "cafe",
+      "why": "Small highway shop near Cuvu known for early hours, retro vibes and sunset views.",
+      "order": "Coffee, wraps, chips or waffles",
+      "addr": "Shop 3, Cuvu Market, Queens Highway",
+      "x": -3.168,
+      "y": 0.442,
+      "lat": -18.13816,
+      "lon": 177.50778,
+      "prec": "city",
+      "hours": "Mon-Sat 5:00am-10:00pm; Sun 7:00am-8:00pm",
+      "reach": "On the main highway beside Cuvu Police Post, with local buses stopping nearby.",
+      "said": "A 2024 visitor called it a wonderful find with superb coffee and authentic Fijian hospitality.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294336-d24013358-Reviews-Retro_Cafe-Sigatoka_Coral_Coast_Viti_Levu.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Retro%20Cafe%2C%20Shop%203%2C%20Cuvu%20Market%2C%20Queens%20Highway%2C%20Fiji",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294336-d24013358-Reviews-Retro_Cafe-Sigatoka_Coral_Coast_Viti_Levu.html"
+    }
+  ],
+  "towns": [
+    ["Suva", -1.65, 0.456, 77366],
+    ["Nadi", -3.326, 1.024, 42284],
+    ["Lami", -1.677, 0.501, 24639],
+    ["Sigatoka", -3.169, 0.433, 17622],
+    ["Korotogo", -3.111, 0.384, 0],
+    ["Vatukarasa", -3.002, 0.369, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 110.0],
+      ["2015", 117.0],
+      ["2016", 140.0],
+      ["2017", 209.0],
+      ["2018", 206.0],
+      ["2019", 284.0],
+      ["2020", 181.0],
+      ["2021", 198.0],
+      ["2022", 245.0],
+      ["2023", 234.0]
+    ],
+    "per_capita_consumption": [["2019", 0.3], ["2020", 0.17], ["2021", 0.21], ["2022", 0.2]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Bula greeting",
+      "d": "Use Bula as a warm greeting when ordering; it signals respect and friendliness.",
+      "src": "https://www.namalefiji.com/wp-content/uploads/2025/08/NamaleCompass_FijianCulture.pdf"
+    },
+    {
+      "n": "Coconut milk option",
+      "d": "Cafes commonly offer coconut, oat or soy milk as a local or dietary alternative.",
+      "src": "https://www.bulaccino.com/coffee"
+    },
+    {
+      "n": "Kava ceremony awareness",
+      "d": "In village or ceremonial contexts, drink the full kava cup in one go, clap before and after.",
+      "src": "https://www.namalefiji.com/wp-content/uploads/2025/08/NamaleCompass_FijianCulture.pdf"
+    },
+    {
+      "n": "Kerekere please",
+      "d": "Kerekere is the polite way to make a request, including asking for coffee or extras.",
+      "src": "https://www.namalefiji.com/wp-content/uploads/2025/08/NamaleCompass_FijianCulture.pdf"
+    },
+    {
+      "n": "Large drink donut perk",
+      "d": "Large café drinks are often paired with free mini donuts, a local café perk.",
+      "src": "https://bulaccinocafe.com/menu"
+    },
+    {
+      "n": "Specify brewed coffee",
+      "d": "Budget hotels often default to instant coffee, so specify espresso or filter if you want a brewed drink.",
+      "src": "https://www.fijitravel.org/posts/best-coffee-fiji/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Au kerea dua na mequ bilo kofi",
+      "d": "I'd like a coffee, please.",
+      "use": "Useful phrase for ordering coffee politely.",
+      "src": "https://en.wikivoyage.org/wiki/Fijian_phrasebook"
+    },
+    {
+      "n": "Au vinakata e dua na kofi",
+      "d": "I would like a coffee.",
+      "use": "A polite Fijian way to order one coffee.",
+      "src": "https://worldly.academy/words/fijian/ordering"
+    },
+    {
+      "n": "Bula",
+      "d": "Hello, thanks, cheers, or well-wishing greeting.",
+      "use": "Say it when greeting staff or ordering.",
+      "src": "https://www.namalefiji.com/wp-content/uploads/2025/08/NamaleCompass_FijianCulture.pdf"
+    },
+    {
+      "n": "Flat white",
+      "d": "A milky espresso drink closer to a North American latte.",
+      "use": "Order it for a smooth milky coffee.",
+      "src": "https://www.frommers.com/destinations/fiji/in-depth/food--drink/"
+    },
+    {
+      "n": "Kerekere",
+      "d": "Please.",
+      "use": "Add it when ordering or asking for changes.",
+      "src": "https://www.namalefiji.com/wp-content/uploads/2025/08/NamaleCompass_FijianCulture.pdf"
+    },
+    {
+      "n": "Kofi",
+      "d": "Coffee in Fijian.",
+      "use": "Use it when asking for or pointing to coffee.",
+      "src": "https://worldly.academy/words/fijian/ordering"
+    },
+    {
+      "n": "Long black",
+      "d": "Two espresso shots with extra hot water.",
+      "use": "Order it for a strong black coffee without milk.",
+      "src": "https://www.frommers.com/destinations/fiji/in-depth/food--drink/"
+    },
+    {
+      "n": "Sega na suka",
+      "d": "Without, for example no sugar.",
+      "use": "Use it to remove sugar or another ingredient.",
+      "src": "https://worldly.academy/words/fijian/ordering"
+    },
+    {
+      "n": "Short black",
+      "d": "Espresso.",
+      "use": "Order it for a single strong espresso-style shot.",
+      "src": "https://www.frommers.com/destinations/fiji/in-depth/food--drink/"
+    },
+    {
+      "n": "Trimmed flat white",
+      "d": "Flat white made with skim milk.",
+      "use": "Use it when you want a lighter-milk version.",
+      "src": "https://www.frommers.com/destinations/fiji/in-depth/food--drink/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Backroad Bazaar",
+      "d": "SPCC-hosted back-road bazaar at its Nadi Back Road roastery café.",
+      "when": "August",
+      "m": 8,
+      "city": "Nadi",
+      "x": -3.326,
+      "y": 1.024,
+      "src": "https://allevents.in/org/south-pacific-coffee-company-fiji-roastery-cafe/24764036"
+    },
+    {
+      "n": "Fiji Barista Competition",
+      "d": "Fiji Barista Competition heats and finals linked to HOTEC, with SPCC support.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Nadi",
+      "x": -3.326,
+      "y": 1.024,
+      "src": "https://www.fijitraveller.com/eat-and-drink/coffee/"
+    },
+    {
+      "n": "HOTEC Barista Competition",
+      "d": "HOTEC tradeshow included SPCC-sponsored barista competition finals and a free coffee station.",
+      "when": "October 2024",
+      "m": 10,
+      "city": "Nadi/Denarau",
+      "x": -3.326,
+      "y": 1.024,
+      "src": "https://fhta.com.fj/hotec-2024-kicks-off/"
+    },
+    {
+      "n": "SPCC Back Road Bazaar",
+      "d": "SPCC roastery café event on Nadi Back Road, part of its local coffee community presence.",
+      "when": "June",
+      "m": 6,
+      "city": "Nadi",
+      "x": -3.326,
+      "y": 1.024,
+      "src": "https://allevents.in/org/south-pacific-coffee-company-fiji-roastery-cafe/24764036"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Bulaccino coffee",
+      "p": "FJD 6-10",
+      "y": 2025,
+      "city": "Nadi",
+      "src": "https://www.fijitravel.org/posts/best-coffee-fiji/"
+    },
+    {"n": "Bulaccino espresso", "p": "FJD 5.00", "y": 2026, "city": "Nadi", "src": "https://bulaccinocafe.com/menu"},
+    {
+      "n": "Corner Café flat white",
+      "p": "FJD 7.00-8.75",
+      "y": 2026,
+      "city": "Nadi",
+      "src": "https://cornercafefiji.com/coffee-and-drinks"
+    },
+    {
+      "n": "Specialty café coffee",
+      "p": "FJD 7-12",
+      "y": 2025,
+      "city": "Suva",
+      "src": "https://www.fijitravel.org/posts/best-coffee-fiji/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Bula Coffee",
+      "city": "Sigatoka/Nadi",
+      "d": "Buy 1kg or 200g wild Fijian Arabica, roasted to order.",
+      "web": "https://bulacoffee.com.fj/",
+      "src": "https://bulacoffee.com.fj/blogs/news/fijian-coffee"
+    },
+    {
+      "n": "Bulaccino",
+      "city": "Nadi",
+      "d": "Try Café Planet beans and ask about coconut-milk coffee at the café.",
+      "web": "https://www.bulaccino.com/",
+      "src": "https://www.bulaccino.com/coffee"
+    },
+    {
+      "n": "Fiji Coffee",
+      "city": "Lami",
+      "d": "Buy espresso, Takia or flavoured beans in 250g to 1kg packs.",
+      "web": "https://www.lawhillfj.com/fiji-coffee",
+      "src": "https://www.lawhillfj.com/fiji-coffee"
+    },
+    {
+      "n": "Fiji Wild Coffee",
+      "city": "Fiji highlands",
+      "d": "Buy 12oz whole-bean blends of wild Arabica, Liberica or Robusta.",
+      "web": "https://fijiwildcoffee.com/",
+      "src": "https://fijiwildcoffee.com/"
+    },
+    {
+      "n": "South Pacific Coffee Company",
+      "city": "Nadi",
+      "d": "Buy Tropical Fijian Jungle Blend or cold brew from wild organic Fijian coffee.",
+      "web": "https://spccfiji.com/",
+      "src": "https://spccfiji.com/2024/10/15/south-pacific-coffee-company-sponsors-hotec-2024-barista-competition/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee leaf rust reaches Fiji",
+      "y": "1879",
+      "s": 1879,
+      "d": "Coffee leaf rust, Hemileia vastatrix, was detected in Fiji, one of the first outbreaks outside the Indian subcontinent.",
+      "src": "https://web.archive.org/web/20200909141736/https:/www.researchgate.net/publication/4735404_Global_rust_belt_Hemileia_vastatrix_and_the_ecological_integration_of_world_coffee_production_since_1850"
+    },
+    {
+      "n": "Liberian coffee in Taveuni",
+      "y": "1881",
+      "s": 1881,
+      "d": "Liberian coffee plants and berries were reported from Taveuni, showing early coffee experimentation in Fiji.",
+      "src": "https://jimclifford.ca/the_tropical_agriculturist/a/1881-10/p334-liberian-coffee-and-tea-in-fiji.html"
+    },
+    {
+      "n": "Taveuni Liberian seed trial and Arabica sample",
+      "y": "1881",
+      "s": 1881,
+      "d": "A Taveuni estate report described Liberian coffee seeds planted at various altitudes and a strong Arabica parchment sample from Fiji.",
+      "src": "https://jimclifford.ca/the_tropical_agriculturist/a/1881-09/p319-ceylon-liberian-coffee-seed-in-fiji-and-fine-sample-of-fiji.html"
+    },
+    {
+      "n": "Taveuni becomes the main coffee island",
+      "y": "1882",
+      "s": 1882,
+      "d": "Taveuni led Fiji coffee planting, with more coffee planted there than elsewhere in the group; farms at about 1,000 ft were reported.",
+      "src": "https://jimclifford.ca/the_tropical_agriculturist/a/1882-07/p51-news-from-far-flj-coffee-and-hemilelli-vastatrix-tea-cinchon.html"
+    },
+    {
+      "n": "Robusta industry start",
+      "y": "1978",
+      "s": 1978,
+      "d": "A small export-oriented coffee industry began with 200 hectares of robusta planting.",
+      "src": "https://doi.org/10.22004/ag.econ.12930"
+    },
+    {
+      "n": "Bula Coffee founded",
+      "y": "2011",
+      "s": 2011,
+      "d": "Bula Coffee began working with a Sigatoka family to harvest wild coffee beans.",
+      "src": "https://www.usp.ac.fj/wansolwaranews/news/fryett-confident-in-fiji-grown-coffee/"
+    },
+    {
+      "n": "Cyclone Winston setback",
+      "y": "2016",
+      "s": 2016,
+      "d": "Cyclone Winston damaged agriculture, forcing Bula Coffee to import beans from Papua New Guinea.",
+      "src": "https://www.usp.ac.fj/wansolwaranews/news/fryett-confident-in-fiji-grown-coffee/"
+    },
+    {
+      "n": "SPCC established",
+      "y": "2020",
+      "s": 2020,
+      "d": "South Pacific Coffee Company began building a Fijian bean-to-cup coffee business.",
+      "src": "https://www.fijitraveller.com/eat-and-drink/south-pacific-coffee/"
+    },
+    {
+      "n": "Bula Coffee tours opened",
+      "y": "2022",
+      "s": 2022,
+      "d": "Bula Coffee opened a tourism space and coffee tours, making Fijian coffee more visitor-facing.",
+      "src": "https://www.usp.ac.fj/wansolwaranews/news/fryett-confident-in-fiji-grown-coffee/"
+    },
+    {
+      "n": "ONA Coffee Fiji launched",
+      "y": "2025",
+      "s": 2025,
+      "d": "ONA Coffee Fiji launched in Rakiraki with plans for seedlings, processing and farmer partnerships.",
+      "src": "https://www.mcttt.gov.fj/ona-coffee-launch-signals-agricultural-revival/"
+    },
+    {
+      "n": "Ra designated Coffee Province",
+      "y": "2025",
+      "s": 2025,
+      "d": "Ra High School trial farm launched and Ra was designated Fiji’s Coffee Province by the Ministry of Agriculture.",
+      "src": "https://www.fijitimes.com.fj/trial-coffee-farm-for-ra-school/"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:fj-e9f695d6"}
+}

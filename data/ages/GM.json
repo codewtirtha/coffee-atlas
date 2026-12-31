@@ -1,0 +1,362 @@
+{
+  "ages": {
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal", "arc"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "donkey", "c": "#8f8a82", "l": "sack"},
+      "b": {"k": "paddle"},
+      "say": {
+        "h": [
+          "Kirinting",
+          "Modest small house, bamboo-woven walls coated with plaster and whitewash, a thatched roof, low doorway and few small openings.",
+          "B",
+          [44, 45]
+        ],
+        "s": [
+          "Bathurst trading house",
+          "Two storeys; shop at ground level behind a wrought-iron colonnade, with a roofed balcony on the first floor.",
+          "B",
+          [43]
+        ],
+        "l": ["Donkey", "Pack animal carrying sacks across its back.", "B", [46, 47]],
+        "b": ["", "River steamer.", "B", [46, 47]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#d9912f",
+        "p": "print",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#d9912f",
+        "k": 1,
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "sash", "x": ["tab"], "z": "m", "sh": 1},
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Komplet",
+          "Bright printed blouse with a wrapped ankle-length skirt; matching moussor headtie over braided hair, simple sandals and small earrings.",
+          "B",
+          [50, 51]
+        ],
+        "m": [
+          "Everyday shirt and trousers",
+          "A colored T-shirt, lightweight full-length trousers, bare head and sandals.",
+          "B",
+          [52]
+        ],
+        "h": [
+          "Compound house",
+          "A compact rectangular home with cement-block or brick walls, corrugated-metal roof and closed eaves; doors and small windows, often cement-plastered.",
+          "B",
+          [48, 49]
+        ],
+        "s": [
+          "Attaya Café",
+          "Banjul coffee-shop front with potted plants and an outdoor terrace; inside, a counter, display case and handwritten wall menu; coffee served in white cups.",
+          "B",
+          [22]
+        ],
+        "l": ["Curtainside lorry", "A diesel road truck carrying freight.", "B", [53, 54]],
+        "b": ["", "Banjul–Barra vehicle ferry on the River Gambia carries lorries and cargo.", "B", [53, 54]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "crank"}, {"g": "point", "h": "pot"}, {"g": "point", "h": "filter"}],
+      "th": ["mortar", "filter", "cups"],
+      "sky": "day",
+      "snd": ["fire", "beans", "mortar", "sack"],
+      "o": "SN",
+      "at": [14.867, -15.883],
+      "say": {"x": [1, "1902: Mouride coffee brought to Senegal, not Gambia.", [25, 26]]}
+    },
+    "1": {
+      "in": "cafe",
+      "b": {"n": 4, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "delegate"},
+        {"g": "wave", "r": "chair"},
+        {"g": "serve", "h": "cup", "r": "delegate"}
+      ],
+      "no": ["trophy"],
+      "th": ["chairs", "cezve", "letter", "cups"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "voices", "cups"],
+      "nm": "JW Marriott Absheron, Baku",
+      "wd": "Türk kahvesi kültür ve geleneği",
+      "o": "AZ",
+      "at": [40.372, 49.854],
+      "say": {
+        "p": [
+          "JW Marriott Absheron, Baku",
+          "Broad multi-storey hotel with a modern podium and façade about half glazed, alternating glass and pale cast-stone panels; glass doors and windows face Azadliq Square, the boulevard lies beside it, and paving fronts it.",
+          "B",
+          [27, 28]
+        ],
+        "t": [
+          "UNESCO inscription",
+          "For the practice, a small copper or brass long-handled cezve beside porcelain fincan cups and water glasses; each cup palm-sized. The recognized element was living preparation and social tradition.",
+          "B",
+          [29, 30]
+        ],
+        "x": [1, "5 December 2013, Baku, Azerbaijan—not Gambia.", [31, 32]]
+      }
+    },
+    "2": {
+      "in": "office",
+      "who": [{"g": "pour", "h": "cezve"}, {"g": "point", "h": "pot", "w": 1, "r": "guest"}, {"g": "point"}],
+      "pw": {"g": "dress", "c": "#c4452f", "p": "print", "n": "M", "h": "headwrap", "e": "#e3cf9f", "f": "sandal"},
+      "pm": {
+        "g": "boubou",
+        "c": "#bccbca",
+        "p": "embr",
+        "n": "L",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "skull",
+        "e": "#6b2f2f",
+        "r": "crop",
+        "f": "sandal",
+        "x": [["tie", "#4a5a3a"]]
+      },
+      "th": ["sugar", "cezve", "fire", "tray"],
+      "sky": "day",
+      "snd": ["voices", "cups"],
+      "at": [13.441, -16.718],
+      "say": {
+        "w": [
+          "",
+          "One ambassador speaks; Yunus Emre presenters demonstrate; a woman guest describes tasting and cup-reading, an NCAC man speaks, listeners watch.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "Turkish coffee",
+          "Fine grounds and cold water, with optional sugar, simmer slowly in a palm-sized copper cezve, broad at base and narrow at neck, long handle; foamy coffee in small cups on saucers, water glass alongside.",
+          "B",
+          [33, 35]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "l"},
+      "who": [{"g": "pour", "h": "pot"}, {"g": "serve", "h": "pot"}, {"g": "drink", "h": "cup", "r": "judge"}],
+      "pw": {"g": "dress", "c": "#efe4c9", "n": "M", "h": "headwrap", "e": "#e3cf9f", "f": "sandal"},
+      "th": ["pot"],
+      "sky": "day",
+      "snd": ["fire", "steam", "voices", "clap"],
+      "nm": "Gambia Tourism and Hospitality Institute, Kanifing (Serekunda)",
+      "at": [13.457, -16.678],
+      "say": {
+        "p": [
+          "Gambia Tourism and Hospitality Institute, Kanifing (Serekunda)",
+          "Low-rise training campus, pale walls, flat roof, rectangular windows; kitchen wing left, broad exhibition-hall entrance right, paved approach opening to outdoor festival grounds.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Thirty international chefs cook and compete; 350 delegates, students and visitors watch, taste and visit exhibits. Chefs: white double-breasted jackets, aprons, tall toques, dark trousers, closed shoes.",
+          "B",
+          [37, 39]
+        ],
+        "t": [
+          "Heritage Jollof Rice",
+          "Red-orange rice cooks in broad steel pots on waist-high burners; tomato, pepper and onion lie on prep boards; plated jollof with fried plantain and grilled fish. Coffee is outside this Jollof-station frame.",
+          "B",
+          [37, 38]
+        ],
+        "x": [0, "Kanifing South, Serekunda.", [40, 41]]
+      }
+    }
+  },
+  "f": [
+    [1889, 1965, "flag-of-the-gambia-18891965", "Gambia Colony and Protectorate flag", 2.2],
+    [2000, 2026, "flag-of-the-gambia", "Gambian national flag", 0]
+  ],
+  "far": {
+    "SN": {
+      "n": "Senegal",
+      "r": "Africa",
+      "s": "Western Africa",
+      "l": "fr",
+      "la": 15.138,
+      "g": "no",
+      "f": [
+        [1883, 1902, "flag-of-france", "Flag of France", 0],
+        [2000, 9999, "flag-of-senegal", "National flag of Senegal", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {"g": "gown", "c": "#4b6fa0", "n": "L", "f": "bare"},
+          "m": {"g": "tunic", "c": "#dbb79c", "l": "baggy", "d": "#6f6558", "s": "n", "r": "crop", "b": 2, "f": "sandal"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "mudbrick",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "thatch",
+            "t": "#cda45c",
+            "i": 1,
+            "o": "tiny",
+            "x": ["yard"],
+            "z": "s"
+          },
+          "l": {"k": "donkey", "c": "#d0ab74", "l": "sack"},
+          "b": {"k": "barge", "w": 1},
+          "say": {
+            "w": [
+              "",
+              "Long blue-cotton robe, loose and drawn at the waist; a plain mouchoir de tête covers her hair; bare feet and little or no jewellery.",
+              "B",
+              [
+                "https://senado.leg.br/bdsf/bitstream/handle/id/863127/000031568_Women_all_nations_1908_v.2.pdf?isAllowed=y&sequence=2",
+                "http://africultures.com/il-est-temps-que-les-jeunes-se-reconcilient-avec-leur-culture-10955"
+              ]
+            ],
+            "m": [
+              "Mbubb",
+              "A plain, short, sleeveless tunic of bulky handwoven strip cloth over loose trousers; close-cut hair, short beard, bare head and simple sandals.",
+              "B",
+              [
+                "https://www.encyclopedia.com/fashion/encyclopedias-almanacs-transcripts-and-maps/boubou-0",
+                "http://www.soninkara.org/actualite-soninke/style-vestimentaire-soninketenue-traditionnelle-au-senegal-885.html"
+              ]
+            ],
+            "h": [
+              "Keur",
+              "An enclosed family compound of small, single-storey earth rooms around a shared yard, with few small openings and steep thatched roofs; brown banco walls, timber and straw.",
+              "B",
+              [
+                "https://www.goethe.de/resources/files/pdf216/katalog1.pdf",
+                "https://www.theatlantic.com/science/archive/2022/07/senegal-dakar-construction-mud-architecture/661405"
+              ]
+            ],
+            "l": [
+              "Pack donkey",
+              "A small sandy-brown animal with a cloth back-pad and paired sacks.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/journal-of-african-history/article/running-on-empty-fossil-fuels-local-fuels-and-entangled-infrastructures-in-colonial-senegal-18851945/EBBB80B502F15A7CC85B7BA3AA25DCB7"
+              ]
+            ],
+            "b": [
+              "",
+              "Flat-bottomed steamship on the Senegal River.",
+              "B",
+              [
+                "https://www.cambridge.org/core/journals/journal-of-african-history/article/running-on-empty-fossil-fuels-local-fuels-and-entangled-infrastructures-in-colonial-senegal-18851945/EBBB80B502F15A7CC85B7BA3AA25DCB7"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "AZ": {
+      "n": "Azerbaijan",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "az",
+      "la": 40.402,
+      "g": "no",
+      "f": [
+        [1501, 1524, "safavid-flag", "Safavid state flag", 1],
+        [1524, 1576, "flag-of-shah-tahmasp-i", "Flag of Shah Tahmasp I", 0],
+        [1576, 1600, "safavid-flag", "Safavid state flag", 1],
+        [1578, 1600, "flag-of-the-ottoman-empire", "Ottoman Empire flag", 0],
+        [2000, 2026, "flag-of-azerbaijan", "State Flag of the Republic of Azerbaijan", 1]
+      ],
+      "ages": {
+        "2000": {
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "flat",
+            "o": "wide",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "say": {
+            "s": [
+              "Qəhvəxana",
+              "Stone-columned glass shopfront, green sign beside the entrance, tall avenue-facing windows; a contemporary neighbourhood café frontage.",
+              "B",
+              ["https://www.makan.rest/en/venues/sera-coffee-mx4e1v00"]
+            ],
+            "l": [
+              "Yük maşını",
+              "White-cab box lorry with a rectangular cargo body and black road wheels.",
+              "B",
+              [
+                "https://stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf",
+                "https://ereforms.gov.az/en/media/xeberler/azerbaycanin-neqliyyat-sektoru-2021-2025-ci-iller-uzre-kompleks-tehlilin-neticeleri-aciqlanib-2906"
+              ]
+            ],
+            "b": [
+              "Caspian cargo ship",
+              "Long steel hull and low cargo deck.",
+              "B",
+              [
+                "https://stat.gov.az/menu/6/statistical_yearbooks/source/transport_2026.pdf",
+                "https://ereforms.gov.az/en/media/xeberler/azerbaycanin-neqliyyat-sektoru-2021-2025-ci-iller-uzre-kompleks-tehlilin-neticeleri-aciqlanib-2906"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

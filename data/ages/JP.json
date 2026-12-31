@@ -1,0 +1,629 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "kimono", "c": "#36487a", "x": [["sash", "#8a7560"]]},
+      "m": {"g": "kimono", "c": "#6f6558", "r": "topknot", "f": "clog", "x": [["sash", "#5f6672"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": ["Kimono", "Everyday cotton indigo kasuri, a wrapped robe with long sleeves and an obi.", "B", [76]],
+        "m": [
+          "Kimono",
+          "Ordinary Japanese robe and sash with wooden geta; men still commonly retained the chonmage topknot.",
+          "B",
+          [77, 78]
+        ],
+        "h": [
+          "Uchinā yaa",
+          "A nail-free traditional house with a red-tile roof and airy rooms; a himpun screen by the gate, well and barn in the garden.",
+          "B",
+          [75]
+        ],
+        "s": [
+          "Mise",
+          "An Okinawan house with a red-tile roof and airy rooms, with a himpun screen by the gate.",
+          "B",
+          [74, 75]
+        ]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "h": [
+          "民家 (minka)",
+          "One-storey timber house, about 127 m²; broad hipped roof of red Ryukyuan tiles, a veranda beneath the eaves, and sliding glass doors.",
+          "A",
+          [79, 80]
+        ],
+        "l": ["牛車 (gyūsha)", "Brown, unpainted wooden two-wheeled ox cart, sacks tied on.", "B", [81, 82]],
+        "b": ["", "Coastal cargo steamer.", "B", [81, 82]]
+      }
+    },
+    "1960": {
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "r": "crop",
+        "x": [["jacket", "#433f49"], ["tie", "#7a2f2a"]]
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "m": [
+          "Salaryman",
+          "Plain dark two-piece suit, white shirt and conservative tie; short black hair, clean-shaven, bareheaded, black leather lace-up shoes.",
+          "B",
+          [84, 85]
+        ],
+        "s": [
+          "Ginza Tricolore",
+          "Two storeys, a small red-brick facade, revolving entrance door beneath a shallow canopy; compact, European-style shopfront.",
+          "A",
+          [83]
+        ],
+        "l": ["Delivery lorry", "Four-wheel cab-over box truck, commonly white.", "B", [86, 87]],
+        "b": ["Coastal freighter", "Steel-hulled cargo vessel.", "B", [86, 87]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#2d3d5c", "l": "trouser", "d": "#2f2b30", "x": [["jacket", "#2f2b30"], ["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8d8d8a", "x": [["jacket", "#2d3d5c"]]},
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#d58a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["sign"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["filter", "m", "#5a8fb0"],
+      "say": {
+        "w": [
+          "Burauzu and jaketto",
+          "A plain blouse beneath a navy or black jacket, wide straight pressed slacks, practical black shoes and small earrings.",
+          "B",
+          [91, 92]
+        ],
+        "m": [
+          "Shatsu",
+          "A plain light collared shirt, navy jacket, gray straight slacks and black leather shoes.",
+          "B",
+          [93, 94]
+        ],
+        "h": [
+          "Manshon",
+          "A three-to-five-storey apartment block, with reinforced-concrete walls, rows of rectangular windows, a flat roof and gray or off-white exterior.",
+          "B",
+          [89, 90]
+        ],
+        "s": [
+          "Kissaten",
+          "Dark-wood entrance; glass-fronted cup cabinet; “Coffee Only” sign and orange standing board beside the doorway.",
+          "B",
+          [88]
+        ],
+        "l": ["Toraakku", "A white cab-over box truck with six wheels.", "B", [95, 96]],
+        "b": ["Naikō cargo ship", "A steel coastal freighter.", "B", [95, 96]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "serve", "h": "plant"}],
+      "pw": {"g": "dress", "c": "#dccaa4", "n": "L", "h": "straw", "e": "#dcbd7c", "r": "bun", "f": "sandal"},
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal",
+        "x": [["tie", "#7a2f2a"]]
+      },
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Shuri planting grounds, Naha",
+      "at": [26.217, 127.719],
+      "say": {
+        "p": [
+          "Shuri planting grounds, Naha",
+          "Level garden plots among scattered shade trees; the customary farmstead is two low one-storey buildings, rough timber posts, woven bamboo-and-thatch walls, thatched roofs, dark doorways and small openings, with a packed-earth yard.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Planting hands set the imported seedlings into the soil; this is planting, not cherry picking.",
+          "B",
+          [35, 37]
+        ],
+        "t": [
+          "Coffee seedlings",
+          "112 plants in seven varieties; small leafy saplings in separate trial rows, planted with a wooden-handled hoe and carried in shallow bamboo baskets.",
+          "B",
+          [35]
+        ],
+        "x": [0, "Okinawa’s 1875 planting predates the often-cited Chichijima 1878 trial.", [35]]
+      }
+    },
+    "1": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "palm",
+        "c": "#b08a55",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0}, {"g": "hoe", "h": "hoe", "w": 0, "r": "headman"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#7c5a44", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "sex": "m",
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "gulls"],
+      "nm": "Agricultural Bureau Station, Kitafukurozawa, Chichijima",
+      "at": [27.08, 142.2],
+      "say": {
+        "p": [
+          "Agricultural Bureau Station, Kitafukurozawa, Chichijima",
+          "A small office and two official houses beside the planting ground; low timber frames, palm-leaf walls and thatched roofs face a dirt clearing, with young plots and forested hillside beyond.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "Ten farmhands plant the seedlings, one headman organizes them, and Takeda directs the government trial. The men wear rough light shirts, narrow trousers and straw hats, barefoot, carrying hand tools; the crew is male in the account.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Coffee seedlings",
+          "Java-grown planting stock; low leafy young plants in hand-dug rows, with wooden-handled iron hoes and seedlings passed by hand.",
+          "B",
+          [38]
+        ],
+        "x": [0, "Chichijima’s 1878 trial followed Okinawa’s 1875 planting.", [38, 35]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "rake", "r": "companion"}],
+      "th": ["seedling", "hoe", "basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "insects"],
+      "at": [26.649, 127.949],
+      "say": {
+        "t": [
+          "Coffee plants",
+          "Likely Java Arabica saplings, waist-high, loosely spaced beneath shade; short-handled hoe with iron blade and wood handle, handwoven bamboo basket for root balls, carried by people rather than cart or draught animal.",
+          "B",
+          [35, 40]
+        ],
+        "x": [0, "1879 (Meiji 12), Okinawa Prefecture after the Ryukyu Domain ended.", [41, 42]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#6d93b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "sash",
+        "x": ["lamp", "stp"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "serve", "h": "tray", "w": 1, "r": "attendant"},
+        {"g": "read", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point"}
+      ],
+      "no": ["espresso"],
+      "th": ["pot", "tray", "newspaper", "games"],
+      "sky": "dusk",
+      "snd": ["steps", "cups", "paper", "voices"],
+      "nm": "Kahiichakan, Tokyo",
+      "wd": "可否茶館",
+      "at": [35.706, 139.772],
+      "say": {
+        "p": [
+          "Kahiichakan, Tokyo",
+          "A five-by-eight-ken (about 9 by 14.5 m), two-storey wooden Western-style house, blue-painted; glazed entry door, sash windows, pitched dark roof and packed-earth approach.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "A male keeper welcomes guests; a young female attendant serves; several male students sip coffee and read. Men wear dark kimono, haori, hakama, tabi and geta, cropped hair, bareheaded.",
+          "B",
+          [43, 45]
+        ],
+        "t": [
+          "Coffee service",
+          "Squat metal pot with lid, spout and handle, forearm-high; palm-sized glazed cup and saucer; shallow dark wooden tray; newspaper and magazine sheets, cards and go or shogi pieces on tabletops.",
+          "C",
+          [43, 45]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#dfa79a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "walk", "h": "cup", "w": 1, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot", "w": 0, "r": "keeper"}
+      ],
+      "pw": {"g": "kimono", "c": "#433f49", "p": "print", "x": [["apron", "#f6f0e1"]]},
+      "no": ["espresso"],
+      "th": ["tray", "pot"],
+      "sky": "grey",
+      "snd": ["voices", "cups", "type", "steps"],
+      "nm": "Café Printemps, Tokyo",
+      "wd": "カフヱープランタン",
+      "at": [35.669, 139.761],
+      "say": {
+        "p": [
+          "Café Printemps, Tokyo",
+          "A narrow, low brick-fronted former billiard-room shop; street door and glazed shop windows open into a cramped room with white ceiling, pink walls, French prints, mirrored liquor shelf, white-covered tables, bentwood chairs and timber floor.",
+          "B",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "Three figures: a male keeper tends the shelf; a woman server carries a cup; a male guest sits talking. She wears a dark patterned kimono, white frilled apron, tied-up black hair, tabi and low shoes.",
+          "C",
+          [46, 48]
+        ],
+        "t": [
+          "Coffee service",
+          "A small white porcelain cup and saucer, a spoon, and a waist-high silver-plated pot with rounded belly, lid, handle and curved spout; a water glass and menu on the cloth-covered table.",
+          "C",
+          [46, 49]
+        ],
+        "x": [0, "1911; Hiyoshi-cho 20, Ginza 8-chome.", [46, 50]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "hoe", "h": "hoe", "w": 0}],
+      "no": ["rows"],
+      "th": ["seedling", "hoe", "certificate", "seeds"],
+      "sky": "day",
+      "snd": ["birds", "leaves", "hoe", "insects"],
+      "nm": "Matsuyama-goten garden, Shuri, Naha",
+      "at": [26.223, 127.716],
+      "say": {
+        "p": [
+          "Matsuyama-goten garden, Shuri, Naha",
+          "A broad, low timber residence with a red-tile hipped roof, pale plaster walls and veranda; garden beds, tropical trees and bare-earth paths fill the grounds.",
+          "C",
+          [51, 52]
+        ],
+        "t": [
+          "Hawaiian coffee seedling",
+          "A hand-high woody sprout with paired, glossy pointed green leaves; a few flat oval, center-grooved seeds beside it, plus a hand hoe and wooden plant label.",
+          "B",
+          [35, 53]
+        ],
+        "x": [0, "1924; Shuri, Naha, with a later planting at Motobu-Izumi.", [54, 51]]
+      }
+    },
+    "6": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe", "r": "worker"}, {"g": "point"}],
+      "pm": {"g": "kimono", "c": "#dbb79c", "h": "turban", "e": "#e3cf9f", "f": "bare"},
+      "th": ["moka", "seedling", "basket", "hoe", "branch"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "hoe", "paper"],
+      "nm": "Gesashi Coffee Cultivation Farm, Higashi, Okinawa",
+      "wd": "慶佐次珈琲栽培農場",
+      "at": [26.603, 128.145],
+      "say": {
+        "p": [
+          "Gesashi Coffee Cultivation Farm, Higashi, Okinawa",
+          "A forested 20-hectare slope opens into cleared nursery strips. The usual local farmhouse is six metres wide, one storey, timber-framed with bamboo-and-thatch walls, a low thatched roof, sliding doors and small shutters.",
+          "B",
+          [55, 56]
+        ],
+        "w": [
+          "Three staff—Chinen and two attendants—work nursery rows",
+          "One loosens soil, one sets seedlings, one carries water. Plain cotton work kimono, tied sleeves, dark trousers, cloth head-wrap or woven sunhat, short black hair, bare feet; hoes and seedlings in hand.",
+          "B",
+          [55, 57]
+        ],
+        "t": [
+          "Arabica coffee, Moka Long",
+          "Green seedlings, knee-high, in rows roughly 1.5 metres apart; iron-bladed hoes and spade with wooden handles; ripe cherries in shallow woven-bamboo baskets; a two-wheel wooden handcart, iron-rimmed wheels, waist-high beside a person.",
+          "C",
+          [55, 54]
+        ],
+        "x": [
+          0,
+          "Key Coffee chronology dates the Gesashi planting to 1933; 1934 records Shibata’s visit and farm plan.",
+          [58, 55]
+        ]
+      }
+    },
+    "7": {
+      "out": "rail",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "panel",
+        "c": "#f1e2bd",
+        "r": "flat",
+        "o": "wide",
+        "d": "#b0493a",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "w": 0}, {"g": "lift", "w": 0, "r": "buyer"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a6a4a"},
+      "sex": "m",
+      "th": ["bottle", "tins"],
+      "l_l": {"k": "train", "c": "#3a3634", "d": 1},
+      "sky": "day",
+      "snd": ["bell", "steps", "type", "train"],
+      "nm": "Kobe railway-station kiosk, Kobe",
+      "wd": "UCCコーヒーミルク入り",
+      "at": [34.69, 135.196],
+      "say": {
+        "p": [
+          "Kobe railway-station kiosk, Kobe",
+          "A narrow, one-storey booth, about three metres wide, with glass service window, cream panels, red trim and shallow metal canopy; on a paved platform, rails to the right and waiting commuters beyond.",
+          "B",
+          [9, 59]
+        ],
+        "w": [
+          "",
+          "UCC salesmen offer the new cans at station kiosks; commuters buy and drink them. Ordinary Japanese men in white shirts, dark two-piece suits, narrow ties, neatly combed black hair and polished leather shoes.",
+          "C",
+          [60, 59]
+        ],
+        "t": [
+          "UCC Coffee with Milk can",
+          "Hand-sized, 250-gram upright steel cylinder, printed in red, white and brown, with a rolled sealed rim. A separate opener punches two holes in the top; the can then tilts to pour.",
+          "A",
+          [60, 61]
+        ],
+        "x": [0, "April 1969 release; Osaka Expo sales boom followed in 1970.", [60, 9]]
+      }
+    },
+    "8": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "who": [{"g": "walk", "h": "cup", "r": "customer"}, {"g": "serve", "r": "worker"}, {"g": "walk", "w": 1}],
+      "no": ["cups"],
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["cups", "type", "machine", "steps"],
+      "nm": "Doutor Coffee Shop No. 1, Harajuku, Tokyo",
+      "sg": "Doutor Coffee Shop No. 1",
+      "wd": "ドトールコーヒーショップ",
+      "at": [35.67, 139.702],
+      "say": {
+        "p": [
+          "",
+          "Doutor Coffee Shop No. 1, Harajuku, Tokyo: 4 m frontage, 7 m deep; two-storey former sushi shop with the owner’s home above; ordinary pale-plaster shop-house, dark tiled roof, glazed door and window, adjoining storefronts, paved station sidewalk.",
+          "B",
+          [62, 63]
+        ],
+        "t": [
+          "Automatic coffee machine",
+          "Compact boxy metal casing, hopper, switches and short spout, counter-high; white bone-china cup and saucer, loop handle, palm-sized; oblong soft roll with sausage, the German hot dog.",
+          "B",
+          [62, 63]
+        ]
+      }
+    },
+    "9": {
+      "who": [{"g": "plant", "h": "plant"}, {"g": "plant"}, {"g": "walk"}],
+      "th": ["seedling", "basket"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "paper", "birds"]
+    },
+    "10": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [
+        {"g": "walk", "r": "customer"},
+        {
+          "g": "point",
+          "h": "cup",
+          "r": "barista",
+          "s": {"g": "tee", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#dccaa4"]]}
+        },
+        {"g": "point"}
+      ],
+      "pw": {
+        "g": "tee",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "h": "kerchief",
+        "e": "#bccbca",
+        "m": 1,
+        "x": [["apron", "#ccd2b3"]]
+      },
+      "pm": {"g": "tee", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "queue", "x": [["apron", "#dccaa4"]]},
+      "th": ["espresso", "letter"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["market", "voices", "steam", "cups"],
+      "nm": "Ginza Matsuya-dori Starbucks, Tokyo",
+      "sg": "STARBUCKS COFFEE",
+      "wd": "STARBUCKS COFFEE",
+      "at": [35.672, 139.767],
+      "say": {
+        "p": [
+          "Ginza Matsuya-dori Starbucks, Tokyo",
+          "At the Matsuya corner, the two-storey steel-frame shop has pale-pink stucco and broad glass frontage; green-and-terracotta branding faces the street. Its bright, airy two-floor room has a serving counter and open customer space.",
+          "B",
+          [65, 66]
+        ],
+        "w": [
+          "",
+          "About 100 guests queue; the first is a young man, with suited men, scarf-wearing women and backpacked students behind. One barista serves at the counter in a light T-shirt, dark trousers, apron and plain shoes, head uncovered.",
+          "B",
+          [67, 68]
+        ],
+        "t": [
+          "Espresso machine",
+          "Counter-height metal café machine with group head and portafilter; open bins of dark-roasted beans stand nearby. A hand-high tapered paper cup bears the green Siren, with plastic sipping lid and straw.",
+          "B",
+          [69, 70]
+        ],
+        "x": [1, "1996-08-02; Ginza, Tokyo, Japan. The first store was not wholly smoke-free.", [71, 72]]
+      }
+    }
+  },
+  "f": [
+    [1969, 1996, "flag-of-japan-18701999", "Flag of Japan (Hinomaru)", 0],
+    [2000, 9999, "flag-of-japan", "Nisshōki (Hinomaru)", 0]
+  ]
+}

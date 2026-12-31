@@ -1,0 +1,477 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "gown",
+        "c": "#efe4c9",
+        "n": "L",
+        "l": "trouser",
+        "d": "#e3cf9f",
+        "h": "veil",
+        "e": "#b7c6b0",
+        "m": 1,
+        "f": "sandal"
+      },
+      "m": {
+        "g": "gown",
+        "c": "#5f6672",
+        "n": "L",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "court", "w": "mudbrick", "c": "#a9774c", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#c79a5e", "l": "bale"},
+      "b": {"k": "dhow"},
+      "t": ["dallah", "h", "#b8794a"],
+      "say": {
+        "w": [
+          "Darraa",
+          "Loose, ankle-length cotton robe with long sleeves, over ankle-length sirwal; hair covered by a wrapped malfaa, face veil outdoors, simple leather sandals, little visible jewellery.",
+          "B",
+          [0, 50]
+        ],
+        "m": [
+          "Dishdasha",
+          "Loose, ankle-length, collarless cotton robe over white ankle-length trousers; white cotton ghutra over a small cap, held by a black agal, short beard, leather sandals.",
+          "B",
+          [0, 36]
+        ],
+        "h": [
+          "Bayt",
+          "Compact one-storey courtyard house, earth-brown mud-brick walls, flat roof of palm trunks and woven fronds sealed with mud, few small street openings, rooms facing an open courtyard.",
+          "B",
+          [48, 49]
+        ],
+        "s": [
+          "Gahwat Bu Nashi",
+          "A small, open-fronted arisha, low roof of palm fronds and straw, simple earth-toned wood and palm-fibre front, open sides, and a small oil lamp by the entrance.",
+          "B",
+          [47, 23]
+        ],
+        "l": [
+          "Camel",
+          "One-humped, sand-colored desert camel with a pack saddle and paired bundles for long journeys.",
+          "B",
+          [51, 52]
+        ],
+        "b": ["Dhow", "Wooden Gulf sailing boat for coastal and local loads.", "B", [51, 52]]
+      }
+    },
+    "1920": {
+      "w": {"g": "gown", "c": "#2f2b30", "n": "L", "h": "hijab", "e": "#2f2b30", "m": 1, "r": "long", "f": "sandal"},
+      "m": {
+        "g": "gown",
+        "c": "#eae0c8",
+        "n": "L",
+        "l": "trouser",
+        "d": "#b7c6b0",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "court", "f": 1, "w": "mudbrick", "c": "#b0835a", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "donkey", "c": "#93908a", "l": "basket"},
+      "b": {"k": "dhow"},
+      "t": ["dallah", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Daraa",
+          "A loose, long-sleeved cotton robe to the ankles; outdoors, a black abaya and head-wrapped malfaa with a city bushiya veil, hair covered; simple open-backed leather madas slippers, little visible jewellery.",
+          "B",
+          [32, 50]
+        ],
+        "m": [
+          "Dishdasha",
+          "Loose ankle-length light cotton robe, collarless with a short front opening; cotton shirt and ankle trousers beneath, white ghutra over a close cotton cap, black double-cord iqal; short hair, trimmed beard, leather sandals.",
+          "B",
+          [53, 32]
+        ],
+        "h": [
+          "Bayt",
+          "One-storey courtyard house, thick mud-brick walls on sea-rock footings, flat palm-trunk and woven-frond roof under mud, inward-facing rooms and small high street windows; sandy earth and white plaster.",
+          "B",
+          [54, 55]
+        ],
+        "s": [
+          "Gahwa",
+          "A small souq-side shop, mud-brick walls white-plastered, palm-frond arisha roof, open frontage and wooden benches outside; a kerosene lantern within; earth and white.",
+          "B",
+          [23, 31]
+        ],
+        "l": ["Donkey", "A small dun-grey pack animal carrying produce in paired baskets.", "B", [56, 53]],
+        "b": ["Dhow", "A wooden Gulf sailing boat for cargo.", "B", [56, 53]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "gown",
+        "c": "#2f2b30",
+        "n": "L",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "h": "hijab",
+        "e": "#2f2b30",
+        "x": [["cloak", "#2f2b30"]]
+      },
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "keffiyeh", "e": "#f6f0e1", "k": 0, "r": "crop", "f": "sandal"},
+      "h": {"n": 1, "p": "court", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#46403c", "t": "#a5382b"},
+      "b": {"k": "dhow"},
+      "say": {
+        "w": [
+          "Abaya",
+          "Loose black cloak over a western blouse and long skirt or trousers; black shayla loosely framing the head with some hair visible; plain dark shoes and little jewellery.",
+          "B",
+          [0, 59]
+        ],
+        "m": [
+          "Dishdasha",
+          "Loose ankle-length white cotton robe; white ghutra over a close-fitting gahfiya, held by a black double agal; short dark hair, clean-shaven face, and leather sandals.",
+          "B",
+          [60, 61]
+        ],
+        "h": [
+          "Bayt",
+          "A low-rise concrete villa with pale plastered walls, flat roof, street-facing windows and a small balcony; a rectangular family house rather than an inward-facing courtyard home.",
+          "C",
+          [57, 58]
+        ],
+        "s": [
+          "Maqha",
+          "A small single-storey shop or palm-frond arisha, with plain pale walls, a flat roof, open doorway, broad front opening, simple awning and electric lamp.",
+          "B",
+          [23, 5]
+        ],
+        "l": [
+          "Cargo lorry",
+          "Six-wheel commercial truck with a light cab, dark tyres and a covered load bed.",
+          "B",
+          [62, 63]
+        ],
+        "b": ["Wooden dhow", "Broad-hulled Gulf trading vessel carrying market goods.", "B", [62, 63]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#83776a",
+        "h": "hijab",
+        "e": "#eae0c8",
+        "m": 1,
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "s": "s",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 2, "p": "court", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["yard"], "z": "s"},
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "box", "c": "#41658a"},
+      "say": {
+        "w": [
+          "",
+          "Long-sleeved cotton or crepe blouse, loose ankle-length trousers, subdued colors; light hijab or uncovered hair, no face veil; simple flats and small gold earrings.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "",
+          "White cotton sirwāl trousers to the ankle beneath a roomy white dishdāsha, long sleeves and narrow neck opening; white ghutra with black agal, trimmed beard, dark leather sandals.",
+          "B",
+          [0, 67]
+        ],
+        "h": [
+          "فيلا",
+          "A two- or three-storey reinforced-concrete family house, flat roof, pale white or sand-rendered walls, small street windows and larger inward-facing openings behind a boundary wall.",
+          "B",
+          [49, 64]
+        ],
+        "l": [
+          "Semi-trailer lorry",
+          "White tractor cab, black rubber tyres, enclosed box or flatbed for pallet freight.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["Container ship", "High steel hull, dark-blue and rust-red, stacked containers.", "B", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "mudbrick", "c": "#f7f0e0", "r": "flat", "o": "tiny", "z": "s", "sh": 1},
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "pot", "w": 0, "r": "keeper"},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#eae0c8",
+        "n": "L",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "f": "sandal"
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["dallah", "fire", "tray"],
+      "sky": "dawn",
+      "snd": ["cups", "type", "fire", "voices"],
+      "nm": "Bu Nashi coffeehouse, Kuwait City",
+      "sg": "Bu Nashi coffeehouse",
+      "at": [29.376, 47.977],
+      "say": {
+        "p": [
+          "Bu Nashi coffeehouse, Kuwait City",
+          "Narrow, one-storey shop at the merchants’ souq entrance opposite the Great Souk Mosque; white-plastered mud-brick walls, flat palm-beam, mat-and-clay roof, open front, shops beside it, packed-earth lane.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Men only: the ruler comes with his retinue; merchants and townsmen sit, talk and bring disputes. The keeper pours coffee, carrying it to shopkeepers when needed.",
+          "C",
+          [23, 32]
+        ],
+        "t": [
+          "Dallah",
+          "A hand-high, round brass pot with lid and long beaked spout; a charcoal brazier at the corner; tiny pottery cups and a shallow metal tray. The keeper carries the pot by hand; cups are palm-sized.",
+          "B",
+          [33, 0]
+        ],
+        "x": [1, "1780 dates the coffeehouse, not coffee’s first arrival.", [30, 31]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "stall",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#f7f0e0",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "keeper"},
+        {"g": "point", "h": "cup", "w": 0, "r": "patron"},
+        {"g": "point", "w": 0}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#b7c6b0",
+        "n": "L",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "f": "sandal",
+        "x": [["cloak", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["espresso", "cups"],
+      "th": ["dallah", "fire", "tray", "chairs"],
+      "sky": "day",
+      "snd": ["cups", "voices", "chairs", "market"],
+      "nm": "Brazilian Coffeehouse, Kuwait City",
+      "sg": "Brazilian Coffeehouse",
+      "at": [29.376, 47.977],
+      "say": {
+        "p": [
+          "Brazilian Coffeehouse, Kuwait City",
+          "Ground-floor shop in the inner souq, in a row of stalls; narrow, white-plastered mud-brick front, flat palm-beam/mat/clay roof, open doorway and market lane.",
+          "B",
+          [3, 31]
+        ],
+        "w": [
+          "Keeper serves male patrons",
+          "Kuwaiti merchants and notables, British Political Agency and American Hospital employees, and Arab teachers. Local dress: cotton dishdasha, trousers, white ghutra and black agal, leather sandals; notables wear wool bisht.",
+          "B",
+          [30, 31]
+        ],
+        "t": [
+          "Coffee service",
+          "A small brass lidded pot with long beaked spout beside a charcoal brazier; small pottery cups on a shallow metal tray, each palm-sized; the keeper brings Brazilian coffee to the table.",
+          "B",
+          [30, 0]
+        ],
+        "x": [0, "1944 opening; Brazilian beans were newly reaching Kuwait.", [30, 3]]
+      }
+    },
+    "2": {
+      "out": "square",
+      "b": {"n": 1, "p": "rect", "f": 1, "w": "mud", "c": "#f7f0e0", "r": "flat", "o": "tiny", "z": "s", "sh": 1},
+      "who": [
+        {"g": "pour", "h": "pot", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "serve", "w": 0}
+      ],
+      "sex": "m",
+      "th": ["dallah", "tray", "games"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "street"],
+      "nm": "Al-Qibla Popular Coffeehouse, Kuwait City",
+      "at": [29.37, 47.978],
+      "say": {
+        "p": [
+          "Al-Qibla Popular Coffeehouse, Kuwait City",
+          "Near Seif Palace, a one-storey rectangular shop of white-plastered mud brick under a flat timber roof; small openings and a plain doorway, low market shops beside it, sandy ground.",
+          "B",
+          [34, 23]
+        ],
+        "w": [
+          "",
+          "A few male patrons sit and talk; the keeper pours, a hired boy serves when busy. Men wear white cotton trousers, loose white dishdashas, white ghutras under black agals, and leather sandals; hair is covered.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Dallah",
+          "Bulbous brass pot with lid, handle and long curved spout, hand-high; small pottery finjan cups, a shallow metal tray; low-table dominoes and a dama board with dark and light pieces.",
+          "B",
+          [0, 34]
+        ],
+        "x": [0, "1977 seasonal pilot; permanent Al-Qibla café opened 1981.", [34, 37]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 2, "p": "rect", "w": "brick", "c": "#dcc393", "r": "flat", "o": "sash", "z": "l"},
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "serve", "r": "guest"}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["apron", "#4f7f55"]]},
+      "pm": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "r": "queue",
+        "f": "sandal",
+        "x": [["apron", "#4f7f55"]]
+      },
+      "th": ["cups", "bottle", "pot"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Souq Sharq, Kuwait City",
+      "sg": "STARBUCKS COFFEE",
+      "wd": "STARBUCKS COFFEE",
+      "at": [29.389, 47.981],
+      "say": {
+        "p": [
+          "Souq Sharq, Kuwait City",
+          "Two-storey waterfront mall, buff brick-and-stone cladding on concrete, long linked bazaar passages, gateways and wind-tower forms; Starbucks is a shopfront on the retail passage, with counter, café tables and chairs, marina beyond.",
+          "B",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "Several customers sit or queue; a barista takes orders and serves. A man wears white cotton trousers, loose white dishdasha, white ghutra under black agal, leather sandals.",
+          "C",
+          [0, 36]
+        ],
+        "x": [0, "First Kuwait store, 9 February 1999, Souq Sharq.", [40, 41]]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {"n": 4, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "pick", "r": "customer"}, {"g": "serve", "h": "box"}],
+      "th": ["cups", "tins"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "chairs"],
+      "nm": "The Coffee Bean & Tea Leaf café, Salmiya",
+      "sg": "Coffee Bean & Tea Leaf",
+      "wd": "The Coffee Bean & Tea Leaf",
+      "at": [29.333, 48.083],
+      "say": {
+        "p": [
+          "The Coffee Bean & Tea Leaf café, Salmiya",
+          "A street-level retail bay in a modern multi-storey commercial block, with concrete walls, a flat parapet, a glass door and broad display window. Neighboring shop bays line both sides; a paved sidewalk meets the road.",
+          "B",
+          [42, 43]
+        ],
+        "x": [1, "16 December 2004; Salmiya, not Kuwait City.", [44, 45]]
+      }
+    }
+  },
+  "f": [
+    [1746, 1871, "flag-of-kuwait-al-sulami-1746-1871", "Al-Sulami flag", 0],
+    [1940, 1961, "flag-of-kuwait-1940-1961", "Flag of Kuwait", 0],
+    [1977, 1990, "flag-of-kuwait", "State of Kuwait", 1],
+    [1990, 1991, "flag-of-iraq-1963-1991", "Republic of Iraq (three-star flag)", 0],
+    [1990, 1991, "flag-of-iraq-1991-2004", "Republic of Iraq (takbir flag)", 0],
+    [1991, 1999, "flag-of-kuwait", "State of Kuwait", 1],
+    [2000, 2026, "flag-of-kuwait", "State of Kuwait", 1]
+  ]
+}

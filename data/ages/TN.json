@@ -1,0 +1,256 @@
+{
+  "ages": {
+    "0": {
+      "h": {"n": 2, "p": "row", "w": "plaster", "c": "#f6eedc", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "s": {"n": 3, "p": "rect", "w": "plaster", "c": "#e6cfae", "r": "flat", "o": "sash", "x": ["lamp"], "z": "s", "sh": 1},
+      "say": {
+        "h": [
+          "Dar",
+          "Compact, adjoining two- or three-storey masonry house, inward-facing rooms around a courtyard, nearly blank whitewashed street wall, heavy wooden door, few street windows, and a flat roof.",
+          "B",
+          [51, 24]
+        ],
+        "s": [
+          "Wjaq",
+          "A ground-floor souk coffee room, open to the lane, with a broad central bench between columns; plain plastered walls, flat roof, one street doorway, few small openings, and a simple oil lamp inside.",
+          "C",
+          [49, 50]
+        ]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#b0392f",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "kerchief",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#8a5a38"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "b": 1,
+        "x": [["vest", "#5f6672"], ["cloak", "#8a5a38"], ["sash", "#b0392f"]]
+      },
+      "h": {"n": 1, "p": "court", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "s": {"n": 1, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "flat", "o": "shutter", "x": ["lamp"], "z": "s", "sh": 1},
+      "l": {"k": "train", "c": "#46403c"},
+      "b": {"k": "steamer"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Sefseri",
+          "White body wrap over a qoufiya and head scarf; beneath, a red silk blouse, fitted ankle-length trousers and sash; shibrla leather slippers, covered dark hair, gold-thread trim and tassels.",
+          "B",
+          [56, 57]
+        ],
+        "m": [
+          "Jebba",
+          "Loose long linen tunic over pleated sarouel, layered farmla vest and broad silk sash; red wool chachia, leather balgha, burnous outdoors; short hair and moustache.",
+          "B",
+          [58, 59]
+        ],
+        "h": [
+          "Dār ʿarbī",
+          "Compact house, plain pale masonry street wall, flat roof and small entry to a bent passage; rooms face inward around a walled courtyard, with blue-green tile accents.",
+          "B",
+          [54, 55]
+        ],
+        "s": [
+          "Qahwa",
+          "One low storey, pale plastered masonry and flat roof; broad shaded doorway, timber shutters, a small hanging lamp, light walls and dark wood; columns and a broad central bench within.",
+          "B",
+          [52, 53]
+        ],
+        "l": [
+          "Bône-Guelma steam goods train",
+          "Dark iron locomotive and freight wagons on narrow-gauge track.",
+          "B",
+          [60, 61]
+        ],
+        "b": ["", "Coastal cargo ship.", "B", [60, 61]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "dress",
+        "c": "#cbbfd0",
+        "n": "M",
+        "s": "s",
+        "h": "hijab",
+        "e": "#dbb79c",
+        "m": 1,
+        "f": "sneak",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "b": 2, "f": "sneak"},
+      "h": {"n": 1, "p": "row", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "m": "concrete", "o": "sash", "z": "m"},
+      "l": {"k": "artic", "c": "#41658a", "t": "#a5382b"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Everyday city dress",
+          "Short-sleeved top with jeans or trousers; hair loose or tied, sometimes covered by a hijab; flat shoes or trainers, small earrings.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Everyday city dress",
+          "Short-sleeved shirt with jeans or trousers, uncovered head, short hair, clean-shaven or trimmed beard, sneakers or leather shoes.",
+          "B",
+          [67, 66]
+        ],
+        "h": [
+          "Dar",
+          "The common attached dwelling, usually a ground or upper-floor unit; stone, brick and concrete walls, flat slab roof, rectangular windows, pale plaster finish.",
+          "B",
+          [63, 64]
+        ],
+        "l": ["Semi-trailer lorry", "Tractor cab hauling a covered trailer on many wheels.", "A", [68, 69]],
+        "b": ["Container feeder", "Low sea-going hull, bridge aft, deck stacked with freight containers.", "A", [68, 69]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "drink", "h": "cup", "w": 0}, {"g": "pour", "h": "pot", "w": 0}],
+      "pm": {"g": "tunic", "c": "#e6d8b8", "l": "breeches", "d": "#7c5a44", "f": "sandal"},
+      "sex": "m",
+      "th": ["cups", "pot"],
+      "sky": "night",
+      "snd": ["steam", "water", "cups"],
+      "at": [36.785, 10.19],
+      "say": {
+        "w": [
+          "Abou Hassan and his disciples",
+          "He leads the night remembrance; the followers sit around the brew. Hafsid Tunisian men in undyed wool tunics, heavy dark barrakan wraps, simple cloth head-coverings and leather slippers; one holds a cup.",
+          "C",
+          [31, 32]
+        ],
+        "x": [1, "The 1240s date is a legend.", [33, 34]]
+      }
+    },
+    "1": {
+      "who": [{"g": "pour", "h": "cup", "r": "keeper"}, {"g": "drink", "h": "cup", "r": "patron"}, {"g": "point"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "round",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["sash", "#f6f0e1"]]
+      },
+      "no": ["espresso", "packets", "tins"],
+      "th": ["pot", "fire", "chairs", "cups"],
+      "sky": "dusk",
+      "snd": ["voices", "fire", "river", "cups"],
+      "sg": "M'rabet",
+      "at": [36.797, 10.17],
+      "say": {
+        "w": [
+          "Janissary patrons and one Janissary keeper",
+          "Patrons sit and talk; the keeper brews and serves. Felt keçe cap covers the hair; blue broadcloth dolama, linen shirt, loose çakşır trousers, white sash, red stockings and leather ankle boots; patrons hold cups.",
+          "C",
+          [35, 36]
+        ],
+        "t": [
+          "Zazoua",
+          "Small copper coffee pot, broad at base, tapering to its mouth, with a long straight handle and pouring spout beside it; set on a charcoal brazier. Handleless cups are served.",
+          "B",
+          [37, 38]
+        ],
+        "x": [
+          1,
+          "Early 17th century; 1615 dates the separate Bchamquiya café; M’rabet is reported as early 17th century, while 1630 is another published claim.",
+          [39, 40]
+        ]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#efe6d2", "r": "flat", "o": "arch", "x": ["arc"], "z": "m"},
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "servant"},
+        {"g": "plant", "w": 0, "r": "consul"},
+        {"g": "point", "w": 0, "r": "attendant"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#b0392f"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["tray"],
+      "sky": "day",
+      "snd": ["steps", "cups", "water", "voices"],
+      "nm": "Kasbah, Tunis",
+      "at": [36.798, 10.169],
+      "say": {
+        "p": [
+          "Kasbah, Tunis",
+          "The Dey’s reception took place in the fortress audience vestibule. A high enclosed citadel, guarded arched entry and shaded stone audience space opening inward; plain walls and floor, no café counter or street-facing shopfront.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "One foreign consul is received by the Dey; court attendants serve. Tunisian court men wear a fine jebba over shirt and loose trousers, sash, red chechia with white turban, stockings and coloured leather slippers.",
+          "C",
+          [41, 42]
+        ]
+      }
+    },
+    "3": {
+      "in": "palace",
+      "b": {"n": 2, "p": "court", "w": "plaster", "c": "#efe6d2", "r": "flat", "o": "arch", "x": ["arc", "col"], "z": "l"},
+      "who": [
+        {"g": "write", "h": "pen", "r": "clerk"},
+        {"g": "point", "h": "pot", "r": "administrator"},
+        {"g": "lift", "r": "keeper"}
+      ],
+      "th": ["scroll", "ink", "ledger"],
+      "sky": "day",
+      "snd": ["pen", "paper", "steps", "cups"],
+      "nm": "Dar el-Bey, Tunis",
+      "at": [36.798, 10.169],
+      "say": {
+        "p": [
+          "Dar el-Bey, Tunis",
+          "The government palace in the Kasbah, with a plain inward-facing façade, arched entrance and two levels; inside, a shaded stone court, double portico on kadhel columns, tiled walls and carved ceiling.",
+          "B",
+          [44, 45]
+        ],
+        "t": [
+          "Decree of 13 January 1898",
+          "A folded official paper sheet in dark ink, beside an open ruled ledger, dip pen and inkpot; the sheet is hand-sized and the ledger forearm-length. The record requires authorization for opening a café or other drinks outlet.",
+          "C",
+          [46]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1574, 1667, "flag-of-ottoman-tunisia-1685", "Ottoman Eyalet of Tunis flag", 0],
+    [
+      1885,
+      1956,
+      "flag-of-the-beylik-of-tunis-18311881-and-tunisia-18811959",
+      "Flag of the French Protectorate of Tunisia",
+      0
+    ],
+    [2000, 9999, "flag-of-tunisia", "Flag of Tunisia", 0]
+  ]
+}

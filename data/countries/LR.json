@@ -1,0 +1,749 @@
+{
+  "iso": "LR",
+  "name": "Liberia",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "yes",
+  "culture": "Liberia gave its name to Coffea liberica and exported coffee from the 1840s, peaking in the 1980s before civil war collapsed output. Most output is Robusta with little Liberica and Arabica. Today people mostly drink imported instant coffee, though a revival pushes local Liberica. Coffee time is a social afternoon ritual.",
+  "cultureSrc": "https://perfectdailygrind.com/2023/02/how-is-coffee-produced-in-liberia/",
+  "growing": "FAOSTAT: 653 tonnes of green coffee in 2024 (rank 56), down from a 1980 record of 12,742 t. Regions: Bong, Nimba, Lofa, plus Grand Cape Mount, Bomi, Montserrado, River Gee, Margibi.",
+  "growingSrc": "https://beanesis.com/origins/liberia/",
+  "capital": "Monrovia",
+  "lang": "en-GB",
+  "top": 688,
+  "beans": [
+    {
+      "n": "Coffea liberica",
+      "sp": "Coffea liberica",
+      "where": "Lofa, Nimba, Bong",
+      "note": "Indigenous, large cherries, smoky/woody/fruity; the country's namesake species",
+      "src": "https://perfectdailygrind.com/2023/02/how-is-coffee-produced-in-liberia/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Coffea canephora",
+      "where": "Nimba, Bong, Lofa, Grand Cape Mount",
+      "note": "Main commercial crop today in central and northern Liberia",
+      "src": "https://beanesis.com/origins/liberia/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Lofa",
+      "note": "Very little grown, mostly in Lofa County",
+      "src": "https://cgspace.cgiar.org/server/api/core/bitstreams/25b728eb-6170-450a-ac99-1929e11b9a4e/content",
+      "shape": "arabica"
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Lofa (arabica mostly in Lofa County)",
+      "note": "Arabica cultivar listed among Liberia's arabica varieties",
+      "src": "https://keithlyons.org/coffee-origins/liberia",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "note": "Arabica/robusta hybrid cultivar named as grown in Liberia",
+      "src": "https://keithlyons.org/coffee-origins/liberia",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Nimba, Lofa, Bong",
+      "note": "Listed as a main Liberia varietal on an importer origin page",
+      "src": "https://im-co.com/liberia",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Nimba, Lofa, Bong",
+      "note": "Listed among main Liberia varietals on an importer origin page",
+      "src": "https://im-co.com/liberia",
+      "shape": "typica"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:bomi-liberia",
+      "n": "Bomi",
+      "x": -2.452,
+      "y": 0.735,
+      "area": "Northwest",
+      "alt": "hilly, clay soils; Gola National Forest",
+      "proc": "Natural",
+      "vars": "Robusta, liberica, arabica (Seed4Liberia counties)",
+      "near": "Bomi (Tubmanburg)",
+      "lat": 6.87064,
+      "lon": -10.8211,
+      "visit": "Among five counties in revival seedling distribution",
+      "src": "https://iita.org/news-item/seeds4liberia-iita-boosts-coffee-revival-in-liberia-with-massive-seedling-distribution/"
+    },
+    {
+      "id": "region:bong-centre-liberia",
+      "n": "Bong (Centre)",
+      "x": -0.077,
+      "y": 0.953,
+      "area": "Centre, around Gbarnga",
+      "alt": "200-400 m",
+      "lo": 200,
+      "hi": 400,
+      "harvest": "October-January",
+      "months": [1, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Robusta: malt",
+      "near": "Gbarnga",
+      "lat": 6.99543,
+      "lon": -9.47122,
+      "visit": "Farms around Gbarnga; ITC/FUNL training sites",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/liberia.html"
+    },
+    {
+      "id": "region:grand-cape-mount-liberia",
+      "n": "Grand Cape Mount",
+      "x": -3.414,
+      "y": 0.53,
+      "area": "Northwest coast; capital Robertsport",
+      "vars": "Robusta, liberica",
+      "near": "Robertsport",
+      "lat": 6.75329,
+      "lon": -11.3671,
+      "visit": "Listed as a key producing region",
+      "src": "https://greencoffeecollective.com/pages/origin/liberia"
+    },
+    {
+      "id": "region:lofa-north-liberia",
+      "n": "Lofa (North)",
+      "x": -0.562,
+      "y": 3.481,
+      "area": "North, Guinea/Sierra Leone border; towns Voinjama, Foya, Praise",
+      "alt": "300-600 m",
+      "lo": 300,
+      "hi": 600,
+      "harvest": "October-January",
+      "months": [1, 10, 11, 12],
+      "proc": "Natural; some dried cherry milled in Ivory Coast/Guinea",
+      "vars": "Mainly robusta; wild liberica",
+      "cup": "Robusta: strong, cocoa",
+      "near": "Voinjama",
+      "lat": 8.42194,
+      "lon": -9.74778,
+      "visit": "2026 Symbolic Harvest Celebration held in Voinjama; farms reachable during Oct-Feb harvest",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/liberia.html"
+    },
+    {
+      "id": "region:margibi-liberia",
+      "n": "Margibi",
+      "x": -1.631,
+      "y": 0.132,
+      "area": "South-central; near Firestone plantation",
+      "alt": "coastal plain rising to Bong Range",
+      "proc": "Natural",
+      "vars": "Robusta",
+      "near": "Margibi (Kakata)",
+      "lat": 6.53147,
+      "lon": -10.35357,
+      "visit": "Listed as a key producing region",
+      "src": "https://greencoffeecollective.com/pages/origin/liberia"
+    },
+    {
+      "id": "region:montserrado-liberia",
+      "n": "Montserrado",
+      "x": -2.412,
+      "y": -0.276,
+      "area": "Central coast near Monrovia",
+      "alt": "coastal to lowland; Arthington (historic)",
+      "proc": "Natural",
+      "vars": "Robusta, liberica, arabica",
+      "near": "Monrovia",
+      "lat": 6.30054,
+      "lon": -10.7969,
+      "visit": "Seedling distribution county; Arthington was a historic coffee settlement",
+      "src": "https://iita.org/news-item/seeds4liberia-iita-boosts-coffee-revival-in-liberia-with-massive-seedling-distribution/"
+    },
+    {
+      "id": "region:nimba-northeast-liberia",
+      "n": "Nimba (Northeast)",
+      "x": 1.576,
+      "y": 1.498,
+      "area": "Northeast hills around Ganta, Sanniquellie, Yekepa, Karnplay, near Mount Nimba",
+      "alt": "300-600 m (Nimba Mts to ~1,752 m)",
+      "lo": 300,
+      "hi": 600,
+      "harvest": "October-January",
+      "months": [1, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Robusta; some arabica",
+      "cup": "Robusta: earthy, nutty",
+      "near": "Ganta",
+      "lat": 7.30222,
+      "lon": -8.53083,
+      "visit": "Cooperative farms around Ganta; best visited during Oct-Feb harvest",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/liberia.html"
+    },
+    {
+      "id": "region:river-gee-liberia",
+      "n": "River Gee",
+      "x": 2.74,
+      "y": -2.232,
+      "area": "Southeast; Tienpo Mountain, Killepo Range",
+      "alt": "hilly highlands; Fish Town ~206 m",
+      "lo": 206,
+      "hi": 206,
+      "proc": "Natural",
+      "vars": "Robusta",
+      "near": "River Gee (Fish Town)",
+      "lat": 5.19639,
+      "lon": -7.87556,
+      "visit": "Listed as a key producing region",
+      "src": "https://greencoffeecollective.com/pages/origin/liberia"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:lr-03e1279d",
+      "n": "3-in-1 instant coffee",
+      "ing": "Local 3-in-1 instant coffee packet and hot water.",
+      "how": "Mix the packet into hot water for a quick breakfast coffee.",
+      "src": "http://bloggingwithoutmaps.blogspot.com/2013/07/breakfast-in-liberia.html"
+    },
+    {
+      "id": "recipe:lr-f5d3fa55",
+      "n": "Chocolate Cloud Latte",
+      "ing": "Coffee, chocolate, milk.",
+      "how": "Prepared as a specialty cloud latte at Sinkor Palace's Nostalgia Café.",
+      "src": "https://www.sinkorpalace.com/cafemenu?menu=nostalgiacafemenu"
+    },
+    {
+      "id": "recipe:lr-6b60816c",
+      "n": "Everyday French-press or instant coffee",
+      "ing": "Ground coffee, hot water from a charcoal stove, optional Liberica beans.",
+      "how": "Brew in a French press or use instant coffee; the account pairs it with breakfast calla or gaaree.",
+      "src": "http://bloggingwithoutmaps.blogspot.com/2013/07/breakfast-in-liberia.html"
+    },
+    {
+      "id": "recipe:lr-7183ba3f",
+      "n": "Strawberry Cloud Latte",
+      "ing": "Coffee, strawberry, milk.",
+      "how": "Prepared as a specialty cloud latte at Sinkor Palace's Nostalgia Café.",
+      "src": "https://www.sinkorpalace.com/cafemenu?menu=nostalgiacafemenu"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press",
+      "use": "Home brewing of Liberica or instant coffee with charcoal-stove hot water",
+      "src": "http://bloggingwithoutmaps.blogspot.com/2013/07/breakfast-in-liberia.html",
+      "m": "press"
+    },
+    {
+      "n": "Mortar and pestle",
+      "use": "Traditional hulling to remove coffee rind after sun-drying",
+      "src": "https://doi.org/10.25148/etd.fi13101591",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Coffee hulling machine",
+      "use": "Mechanical hulling to clean dried cherries faster than by hand",
+      "src": "https://doi.org/10.25148/etd.fi13101591",
+      "std": "Pulper or huller",
+      "m": "handmill",
+      "l": "pulper"
+    },
+    {
+      "n": "Calabash gourd cup",
+      "use": "Serving vessel for coffee and palm wine at social gatherings",
+      "src": "https://togetherwomenrise.org/customsandcuisine/customs-cuisine-of-liberia/",
+      "std": "Cup, mug or glass",
+      "m": "calabash",
+      "l": "gourdcup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:lr-brisco_natural_coffee_shop-monrovia",
+      "n": "Brisco Natural Coffee Shop",
+      "city": "Monrovia",
+      "kind": "Specialty roaster / café",
+      "t": "roastery",
+      "why": "Roaster dedicated to reviving indigenous Liberica coffee for local consumption.",
+      "order": "Roasted Liberica coffee and coffee-cherry tea",
+      "addr": "Sinkor Old Road",
+      "x": -2.334,
+      "y": -0.311,
+      "lat": 6.28061,
+      "lon": -10.75245,
+      "prec": "venue",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.280613%2C-10.752453",
+      "src": "https://www.liberianobserver.com/farm/entrepreneur-opens-coffee-shop-in-december-to-ensure-local-consumption/article_a89d362e-9bb4-11ef-a2c1-639190a8c291.html"
+    },
+    {
+      "id": "venue:lr-kaldi_s_koffee-monrovia",
+      "n": "Kaldi's Koffee",
+      "city": "Monrovia",
+      "kind": "Café / patisserie",
+      "t": "cafe",
+      "why": "One of Monrovia's few clean, Western-style espresso shops with pastries and teas.",
+      "order": "Chai latte and triple cream mousse",
+      "addr": "15th St, Sinkor",
+      "x": -2.381,
+      "y": -0.291,
+      "lat": 6.29217,
+      "lon": -10.7792,
+      "prec": "venue",
+      "hours": "Mon-Thu & Sun 7 AM-10 PM; Fri-Sat 7 AM-11 PM",
+      "web": "https://facebook.com/265612853591236",
+      "said": "A dependable Monrovia spot for quality, freshly made coffee and good pastries, visited almost daily by a long-term resident.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g293805-d6774520-Reviews-Kaldi_s_Koffee-Monrovia_Montserrado_County.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.292166%2C-10.7792",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g293805-d6774520-Reviews-Kaldi_s_Koffee-Monrovia_Montserrado_County.html"
+    },
+    {
+      "id": "venue:lr-the_royal_cafe-monrovia",
+      "n": "The Royal Cafe",
+      "city": "Monrovia",
+      "kind": "Hotel café",
+      "t": "cafe",
+      "why": "In-hotel café offering donuts and espresso drinks in central Monrovia.",
+      "order": "Cappuccino",
+      "addr": "Royal Grand Hotel, Tubman Blvd",
+      "x": -2.381,
+      "y": -0.291,
+      "lat": 6.29216,
+      "lon": -10.77926,
+      "prec": "address",
+      "web": "https://royalgrandhotel.com",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.292163%2C-10.779262",
+      "src": "https://www.poidata.io/report/coffee-shop/liberia"
+    },
+    {
+      "id": "venue:lr-lacra_coffee_seed_garden_demonstration_s-gbarnga",
+      "n": "LACRA Coffee Seed Garden & Demonstration Site",
+      "city": "Gbarnga",
+      "kind": "Coffee farm / demonstration site",
+      "t": "farm",
+      "why": "25-acre Liberica seed garden and training center in Bong County's coffee belt.",
+      "addr": "Gbarnga",
+      "x": 0.129,
+      "y": 0.978,
+      "lat": 7.0094,
+      "lon": -9.3543,
+      "prec": "street",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=LACRA%20Coffee%20Seed%20Garden%20%26%20Demonstration%20Site%2C%20Gbarnga%2C%20Liberia",
+      "src": "https://laejnet.org/lacra-establishes-stronger-foundation-for-liberias-coffee-sector-embarks-on-25-acre-coffee-seed-garden-project-in-bong-county"
+    },
+    {
+      "id": "venue:lr-central_cafe-monrovia",
+      "n": "Central Cafe",
+      "city": "Monrovia",
+      "kind": "specialty roaster / cafe",
+      "t": "roastery",
+      "why": "House-roasted single-origin beans and barista craft in a cosmopolitan space",
+      "order": "house-roasted single-origin coffee",
+      "addr": "Carey & Warrent street, adjacent Transport ministry, Monrovia",
+      "x": -2.412,
+      "y": -0.276,
+      "lat": 6.30054,
+      "lon": -10.7969,
+      "prec": "city",
+      "hours": "Mon-Fri 07:30-20:30; Sat 07:30-20:00",
+      "web": "https://www.centralcafelb.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Central%20Cafe%2C%20Carey%20%26%20Warrent%20street%2C%20adjacent%20Transport%20ministry%2C%20Monrovia%2C%20Liberia",
+      "src": "https://www.centralcafelb.com/"
+    },
+    {
+      "id": "venue:lr-cestos_estate-tompoe_town",
+      "n": "Cestos Estate",
+      "city": "Tompoe Town",
+      "kind": "Coffee farm estate",
+      "t": "farm",
+      "why": "Rivercess farm growing premium cacao and Liberica coffee in harmony with nature.",
+      "addr": "Tompoe Town",
+      "x": -0.676,
+      "y": -1.195,
+      "lat": 5.7833,
+      "lon": -9.81071,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cestos%20Estate%2C%20Tompoe%20Town%2C%20Liberia",
+      "src": "https://linkedin.com/company/cestos-coffee-liberia"
+    },
+    {
+      "id": "venue:lr-mamba_point_hotel_cafe-monrovia",
+      "n": "Mamba Point Hotel café",
+      "city": "Monrovia",
+      "kind": "Hotel café",
+      "t": "cafe",
+      "why": "Café at a long-standing seafront-district hotel, where a visitor reported good coffee and smoothies",
+      "addr": "10 United Nations Drive, Mamba Point",
+      "x": -2.412,
+      "y": -0.276,
+      "lat": 6.30054,
+      "lon": -10.7969,
+      "prec": "city",
+      "said": "A visitor who held meetings there said the café made really good coffee and the staff were friendly",
+      "saidSrc": "https://www.tripadvisor.com/Hotel_Review-g293805-d480666-Reviews-or350-Mamba_Point_Hotel-Monrovia_Montserrado_County.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Mamba%20Point%20Hotel%20caf%C3%A9%2C%2010%20United%20Nations%20Drive%2C%20Mamba%20Point%2C%20Liberia",
+      "src": "https://www.tripadvisor.com/Hotel_Review-g293805-d480666-Reviews-or350-Mamba_Point_Hotel-Monrovia_Montserrado_County.html"
+    },
+    {
+      "id": "venue:lr-cake_house_liberia-monrovia",
+      "n": "Cake House Liberia",
+      "city": "Monrovia",
+      "kind": "Hotel coffee shop",
+      "t": "cafe",
+      "why": "Small coffee shop on the main floor of the Boulevard Palace Hotel, serving real espresso where instant coffee is common",
+      "order": "Espresso",
+      "addr": "Inside Boulevard Palace Hotel",
+      "x": -2.412,
+      "y": -0.276,
+      "lat": 6.30054,
+      "lon": -10.7969,
+      "prec": "city",
+      "said": "One traveller called it their best espresso since Italy; another preferred Kaldi's, a short walk away",
+      "saidSrc": "https://app.ioverlander.com/places/205269-cake-house-liberia-inside-boulevard-palace-hotel",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cake%20House%20Liberia%2C%20Inside%20Boulevard%20Palace%20Hotel%2C%20Liberia",
+      "src": "https://app.ioverlander.com/places/205269-cake-house-liberia-inside-boulevard-palace-hotel"
+    },
+    {
+      "id": "venue:lr-gusto_coffee_shop-monrovia",
+      "n": "Gusto Coffee Shop",
+      "city": "Monrovia",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Long-standing local café noted for a calm, well-served coffee experience.",
+      "order": "Coffee and drinks",
+      "x": -2.429,
+      "y": -0.241,
+      "lat": 6.32036,
+      "lon": -10.80605,
+      "prec": "city",
+      "hours": "Daily 12 PM - 12 AM",
+      "said": "A serene atmosphere with great service and good coffee and drinks.",
+      "saidSrc": "https://vymaps.com/LR/Gusto-Coffee-Shop-2250124/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Gusto%20Coffee%20Shop%2C%20Monrovia%2C%20Liberia",
+      "src": "https://vymaps.com/LR/Gusto-Coffee-Shop-2250124/"
+    },
+    {
+      "id": "venue:lr-peace_cafe_and_yehbo-monrovia",
+      "n": "Peace Cafe and Yehbo",
+      "city": "Monrovia",
+      "kind": "Café / coworking",
+      "t": "cafe",
+      "why": "Socially mission-driven café selling locally grown Liberian coffee plus a coworking space.",
+      "order": "Liberian-grown espresso drink",
+      "addr": "17th St & Tubman Blvd (Aminata gas station), Sinkor",
+      "x": -2.429,
+      "y": -0.241,
+      "lat": 6.32036,
+      "lon": -10.80605,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Peace%20Cafe%20and%20Yehbo%2C%2017th%20St%20%26%20Tubman%20Blvd%20%28Aminata%20gas%20station%29%2C%20Sinkor%2C%20Liberia",
+      "src": "https://libsearch.biz/listings/locations/montserrado/monrovia/sinkor/peace-cafe/"
+    }
+  ],
+  "towns": [
+    ["Monrovia", -2.412, -0.276, 1542549],
+    ["Gbarnga", -0.077, 0.953, 86031],
+    ["Kakata", -1.631, 0.131, 52247],
+    ["Voinjama", -0.562, 3.481, 23051],
+    ["Tompoe Town", -0.676, -1.195, 6000],
+    ["Lofa County", -0.562, 3.481, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 0.0],
+      ["2015", 0.0],
+      ["2016", 127.0],
+      ["2017", 141.0],
+      ["2018", 142.0],
+      ["2019", 108.0],
+      ["2020", 836.0],
+      ["2021", 1513.0],
+      ["2022", 1932.0],
+      ["2023", 1590.0]
+    ],
+    "per_capita_consumption": [["2019", 0.07], ["2020", 0.06], ["2021", 0.05], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café payment",
+      "d": "Café tipping is usually not expected, unlike full-service restaurants.",
+      "src": "https://thingstodoinliberia.com/food-culture/"
+    },
+    {
+      "n": "Check the currency",
+      "d": "Liberian and US dollars both use “$”, so ask which currency a menu price means.",
+      "src": "https://swap.menu/guides/liberia-food-guide"
+    },
+    {
+      "n": "Coffee as social revival",
+      "d": "Brisco's Monrovia shop is positioned as a gathering place to build local Liberica consumption.",
+      "src": "https://www.liberianobserver.com/business/entrepreneur/entrepreneur-pushes-liberia-s-liberica-coffee-revival/article_2df6a87e-80a1-429d-8984-a58464e7658d.html"
+    },
+    {
+      "n": "Greet first",
+      "d": "Liberian manners require greeting everyone present before sitting or making a request.",
+      "src": "https://www.standardabroad.com/liberia/articles/liberian-english-kolokwa-phrases"
+    },
+    {
+      "n": "Optional tipping",
+      "d": "Tipping is optional; restaurants may warrant about 10%, while cookshops usually accept rounding up.",
+      "src": "https://swap.menu/guides/liberia-food-guide"
+    },
+    {
+      "n": "Right-hand dining",
+      "d": "Use the right hand for eating and wash hands at the communal basin before a meal.",
+      "src": "https://thingstodoinliberia.com/food-culture/"
+    }
+  ],
+  "words": [
+    {
+      "n": "How are you-o? / Not bad-o",
+      "d": "Standard greeting and reply in Liberian English.",
+      "use": "Open a conversation before ordering.",
+      "src": "https://www.standardabroad.com/liberia/articles/liberian-english-kolokwa-phrases"
+    },
+    {
+      "n": "How much for this one?",
+      "d": "Ask the price before ordering and confirm whether it is Liberian or US dollars.",
+      "use": "Use at cookshops, markets and cafés.",
+      "src": "https://swap.menu/guides/liberia-food-guide"
+    },
+    {
+      "n": "I beg you, give me…",
+      "d": "A colloquial way to say “please”.",
+      "use": "Use politely when placing an order.",
+      "src": "https://swap.menu/guides/liberia-food-guide"
+    },
+    {
+      "n": "My friend",
+      "d": "Friendly way to address a seller or server.",
+      "use": "Use when asking for coffee or a recommendation.",
+      "src": "https://www.standardabroad.com/liberia/articles/liberian-english-kolokwa-phrases"
+    },
+    {
+      "n": "Thank you, ya",
+      "d": "Friendly thanks, with the Liberian particle “ya”.",
+      "use": "Use after receiving coffee or help.",
+      "src": "https://swap.menu/guides/liberia-food-guide"
+    },
+    {
+      "n": "Ya hello-o",
+      "d": "Friendly greeting to everyone present before settling in or making a request.",
+      "use": "Use when entering a café, shop or room.",
+      "src": "https://www.standardabroad.com/liberia/articles/liberian-english-kolokwa-phrases"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Global Coffee Day",
+      "d": "LACRA staged a street parade and indoor program at Booker Washington Institute to promote Coffee Liberica.",
+      "when": "October 2025",
+      "m": 10,
+      "city": "Kakata",
+      "x": -1.631,
+      "y": 0.131,
+      "src": "https://allafrica.com/stories/202509300175.html"
+    },
+    {
+      "n": "National Agriculture Fair",
+      "d": "LACRA showcased Liberica coffee at the national agricultural exhibition alongside cocoa and oil palm.",
+      "when": "December 2026",
+      "m": 12,
+      "city": "Voinjama",
+      "x": -0.562,
+      "y": 3.481,
+      "src": "https://gtvonlinenews.com/lacra-targets-new-markets-for-liberian-coffee-cocoa-and-oil-palm-at-national-agriculture-fair/"
+    },
+    {
+      "n": "Symbolic Coffee Harvest Celebration",
+      "d": "More than 100 farmers from five coffee-producing counties joined symbolic harvesting and music.",
+      "when": "December 2026",
+      "m": 12,
+      "city": "Voinjama",
+      "x": -0.562,
+      "y": 3.481,
+      "src": "https://www.liberianobserver.com/business/farmers-celebrate-coffee-revival-as-lofa-hosts-2026-symbolic-harvest-event/article_4b823553-b29f-4890-bdc1-7f3be9164aaf.html"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Duala Market dawn coffee",
+      "p": "5 Liberian dollars",
+      "y": 2026,
+      "city": "Monrovia",
+      "src": "https://thingstodoinliberia.com/food-culture/"
+    },
+    {
+      "n": "Liberica coffee beans, 12 oz/340 g",
+      "p": "18 USD",
+      "y": 2026,
+      "city": "Monrovia",
+      "src": "https://www.madeinliberia.store/product-page/copy-of-liberica-coffee-beans-by-liberia-pure-honey"
+    },
+    {
+      "n": "Nostalgia Café cappuccino, small",
+      "p": "$4",
+      "y": 2026,
+      "city": "Monrovia",
+      "src": "https://www.sinkorpalace.com/cafemenu?menu=nostalgiacafemenu"
+    },
+    {
+      "n": "Regular cappuccino",
+      "p": "$3.00",
+      "y": 2026,
+      "city": "Monrovia",
+      "src": "https://www.numbeo.com/cost-of-living/in/Monrovia-Liberia"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "ARJAY Coffee",
+      "city": "Liberia",
+      "d": "Buy natural-dry, organic Liberica and Robusta coffee from a women-led agribusiness.",
+      "src": "https://www.lenamarshallfoundation.com/post/arjay-coffee-produced-in-liberia-west-africa"
+    },
+    {
+      "n": "Brisco Natural Coffee",
+      "city": "Monrovia",
+      "d": "Buy whole-bean or ground Liberica, minty/lemongrass coffee, eucalyptus tea-tree coffee and instant coffee.",
+      "web": "https://www.instagram.com/brisconaturalcoffee/?hl=en",
+      "src": "https://enjoyliberia.travel/blog/post/bringing-liberia-home-top-west-african-artisanal-s/"
+    },
+    {
+      "n": "Fortüne Coffee",
+      "city": "Lofa County",
+      "d": "Buy Liberian Arabica from Lofa County; the brand also promotes Liberica and Robusta.",
+      "web": "https://myfortunecoffee.com/arabica/",
+      "src": "https://www.lenamarshallfoundation.com/post/arjay-coffee-produced-in-liberia-west-africa"
+    },
+    {
+      "n": "Green Future Agro Inc.",
+      "city": "Liberia",
+      "d": "Sells coffee seedlings and supports farmer dry-milling rather than finished retail roasts.",
+      "src": "https://perfectdailygrind.com/2023/02/how-is-coffee-produced-in-liberia/"
+    },
+    {
+      "n": "Liberia Pure",
+      "city": "Paynesville",
+      "d": "Buy locally roasted Liberica and Robusta coffee from its roasting facility.",
+      "web": "https://www.liberiapure.com/",
+      "src": "https://www.liberiapure.com/products"
+    },
+    {
+      "n": "Liberica Coffee Company",
+      "city": "Liberia",
+      "d": "Works with SMK Agricultural Co-operative on farm rehabilitation and Liberica quality.",
+      "src": "https://perfectdailygrind.com/2023/02/how-is-coffee-produced-in-liberia/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Early cultivation",
+      "y": "1840s",
+      "s": 1840,
+      "d": "Sustained cultivation probably began in the 1840s, with regular exports by the 1860s.",
+      "src": "https://www.africa-press.net/liberia/all-news/liberia-liberian-coffees-golden-years-c-1860-to-c-1880s-lessons-for-today"
+    },
+    {
+      "n": "Early settler cultivation",
+      "y": "1840s",
+      "s": 1840,
+      "d": "Sustained coffee cultivation probably began, with settlers like J. Lewis, S. Benedict and Col. Hicks starting plantings.",
+      "src": "https://beanesis.com/origins/liberia/"
+    },
+    {
+      "n": "Centennial recognition",
+      "y": "1876",
+      "s": 1876,
+      "d": "Liberian coffee received a US Centennial Diploma Award for “Superior Coffee” in Philadelphia.",
+      "src": "https://www.africa-press.net/liberia/all-news/liberia-liberian-coffees-golden-years-c-1860-to-c-1880s-lessons-for-today"
+    },
+    {
+      "n": "Coffea liberica named",
+      "y": "1876",
+      "s": 1876,
+      "d": "Coffea liberica formally named by the Linnean Society of London.",
+      "src": "https://beanesis.com/origins/liberia/"
+    },
+    {
+      "n": "Philadelphia Centennial award",
+      "y": "1876",
+      "s": 1876,
+      "d": "Liberian coffee won a diploma for superior coffee at the Philadelphia Centennial Exhibition.",
+      "src": "https://beanesis.com/origins/liberia/"
+    },
+    {
+      "n": "Scientific naming",
+      "y": "1876",
+      "s": 1876,
+      "d": "The London Linnean Society reported that Liberian coffee was designated Coffea liberica.",
+      "src": "https://www.africa-press.net/liberia/all-news/liberia-liberian-coffees-golden-years-c-1860-to-c-1880s-lessons-for-today"
+    },
+    {
+      "n": "Export peak",
+      "y": "1890s",
+      "s": 1890,
+      "d": "Export peak; roughly 1,800,000-3,000,000 lbs exported by the late 1890s.",
+      "src": "https://scholarworks.iu.edu/journals/index.php/lsj/article/download/4106/3733/0"
+    },
+    {
+      "n": "Golden-age collapse",
+      "y": "1898",
+      "s": 1898,
+      "d": "Coffee prices fell from 25 cents per pound in 1880 to 6 cents by 1898.",
+      "src": "https://www.africa-press.net/liberia/all-news/liberia-liberian-coffees-golden-years-c-1860-to-c-1880s-lessons-for-today"
+    },
+    {
+      "n": "Modern peak then collapse",
+      "y": "1980s",
+      "s": 1980,
+      "d": "Output peaked at ~21,310 ha and ~8,250 tonnes, then collapsed as cocoa replaced coffee.",
+      "src": "https://cgspace.cgiar.org/server/api/core/bitstreams/25b728eb-6170-450a-ac99-1929e11b9a4e/content"
+    },
+    {
+      "n": "Production peak",
+      "y": "1985",
+      "s": 1985,
+      "d": "Liberia produced 209,000 60 kg bags, the sector's recorded peak.",
+      "src": "https://perfectdailygrind.com/2023/02/how-is-coffee-produced-in-liberia/"
+    },
+    {
+      "n": "OCOP application",
+      "y": "2024",
+      "s": 2024,
+      "d": "Liberia selected Coffee Liberica as its flagship product under FAO's One Country One Priority Product initiative.",
+      "src": "https://www.liberianobserver.com/business/entrepreneur/entrepreneur-pushes-liberia-s-liberica-coffee-revival/article_2df6a87e-80a1-429d-8984-a58464e7658d.html"
+    },
+    {
+      "n": "FAO flagship product launch",
+      "y": "2025",
+      "s": 2025,
+      "d": "Liberia launched FAO's One Country One Priority Product with liberica as flagship commodity.",
+      "src": "https://kokucoffee.com/liberia-coffee-origin-guide/"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:lr-6b60816c"}
+}

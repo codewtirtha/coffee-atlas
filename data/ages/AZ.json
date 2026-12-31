@@ -1,0 +1,444 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "blouse", "c": "#ebe0c5", "l": "trouser", "d": "#6f6558", "h": "kerchief", "e": "#f6f0e1", "m": 1},
+      "m": {"g": "shirt", "c": "#ebe0c5", "l": "baggy", "d": "#4b6fa0", "r": "crop", "b": 2, "f": "boot"},
+      "h": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "dome", "i": -1, "o": "tiny", "z": "m"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "dome",
+        "o": "arch",
+        "x": ["arc", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "camel", "c": "#d0ab74", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Köynək",
+          "Plain linen or cotton shirt; ankle-length şalvar, narrow at the ankle and full above; simple long-sleeved outer robe; white çarşab outdoors over a kerchief; flat giva shoes of white linen yarn with layered fabric soles; little ornament.",
+          "B",
+          [52, 53]
+        ],
+        "m": [
+          "Köynək",
+          "Plain linen or cotton shirt; close-cut aba with narrow sleeves, over tapered şalvar, often blue or dark yellow; ordinary white chalma; shaved head, older men with trimmed beard and moustache; soft leather light boots.",
+          "B",
+          [53, 52]
+        ],
+        "h": [
+          "",
+          "Ev: austere Apsheron stone house, thick stone walls, a low domed or vaulted roof, plain openings and no balcony; natural pale grey limestone.",
+          "B",
+          [50, 51]
+        ],
+        "s": [
+          "Karvansaray",
+          "A plain stone lodging and trading front on Baku’s market street, with a broad arched entry, small plain openings, a vaulted roofline, and an oil lamp by the door; pale local stone.",
+          "B",
+          [48, 49]
+        ],
+        "l": ["Camel", "Sandy-coated pack camel with a load saddle and paired bales or sacks.", "B", [54, 55]],
+        "b": ["", "Caspian merchant sailboat, a covered wooden vessel carrying cargo.", "B", [54, 55]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ece1c8",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#b7c6b0",
+        "r": "braid"
+      },
+      "m": {"g": "shirt", "c": "#dbb79c", "l": "baggy", "d": "#5f6672", "b": 2, "f": "boot", "x": [["sash", "#7c5a44"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "camel", "c": "#d0ab74", "l": "bale"},
+      "b": {"k": "sloop"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Koynek",
+          "Pale cotton shirt, loose blue shalvar and long gathered tuman, with a close arxalıq; a kerchief covers braided hair. Soft leather shoes; little or no jewellery for work.",
+          "B",
+          [53, 52]
+        ],
+        "m": [
+          "Koynek",
+          "Cotton shirt, shalvar, close arxalıq and plain, dense-wool chukha; sheepskin papaq, hair covered, moustache and short beard, soft leather boots. Work clothes in subdued cloth colours, with a waist sash.",
+          "B",
+          [53, 57]
+        ],
+        "h": [
+          "Anchinaka",
+          "Small one- or two-room log house, raised on corner stones, steep four-sided reed roof, clay-plastered walls, doorway and tiny unglazed openings, front eyvan; smoke-darkened earth-brown walls.",
+          "B",
+          [56, 50]
+        ],
+        "l": ["Pack camel", "Sandy coat, simple pack saddle and tied bales for long-distance loads.", "C", [58, 59]],
+        "b": ["", "Kirzhim, small Caspian sailboat, or sandali, a rowing boat.", "C", [58, 59]]
+      }
+    },
+    "2000": {
+      "s": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["sign"], "z": "m", "sh": 1},
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "s": [
+          "Qəhvəxana",
+          "Stone-columned glass shopfront, green sign beside the entrance, tall avenue-facing windows; a contemporary neighbourhood café frontage.",
+          "B",
+          [61]
+        ],
+        "l": ["Yük maşını", "White-cab box lorry with a rectangular cargo body and black road wheels.", "B", [62, 63]],
+        "b": ["Caspian cargo ship", "Long steel hull and low cargo deck.", "B", [62, 63]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "market",
+      "b": {"n": 1, "p": "court", "w": "brick", "c": "#ad6246", "r": "dome", "o": "tiny", "z": "s"},
+      "fr": 1,
+      "who": [{"g": "serve", "h": "sack", "w": 0}, {"g": "pour", "h": "scoop", "w": 0, "r": "trader"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "baggy",
+        "d": "#8a7560",
+        "q": "check",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "x": [["sash", "#5f6672"]]
+      },
+      "sex": "m",
+      "th": ["camel", "sack"],
+      "l_l": {"k": "camel", "c": "#c79a5e", "l": "sack"},
+      "sky": "dawn",
+      "snd": ["hooves", "ship", "chairs", "sack"],
+      "nm": "Tabriz Bazaar caravanserai, Tabriz (now Iran)",
+      "o": "IR",
+      "at": [38.081, 46.293],
+      "say": {
+        "p": [
+          "Tabriz Bazaar caravanserai, Tabriz (now Iran)",
+          "Broad, one- or two-storey brick frontage; a recessed vaulted entry, small doors and windows to either side, room rows around an inner court; dusty stone-and-earth paving.",
+          "B",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "Two men: a trader on Ottoman-linked routes brings the coffee; a local bazaar merchant receives and checks it.",
+          "B",
+          [1, 31]
+        ],
+        "x": [0, "16th century; exact arrival year unproved.", [30, 32]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "w2": "plank",
+        "r": "dome",
+        "o": "wide",
+        "x": ["col", "yard"],
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "point", "h": "pot", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "baggy",
+        "d": "#8a7560",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "f": "sandal",
+        "x": [["sash", "#f6f0e1"]]
+      },
+      "sex": "m",
+      "th": ["book", "ink", "lamp"],
+      "sky": "dusk",
+      "snd": ["pen", "paper", "steam"],
+      "nm": "Ali Qapu, Isfahan",
+      "wd": "دستورالملوک",
+      "o": "IR",
+      "at": [32.65, 51.67],
+      "say": {
+        "p": [
+          "Ali Qapu, Isfahan",
+          "Five-storey masonry façade above the Maydan, central vaulted gateway, smaller windows beside it and an open timber-columned talar above; paved square before, royal gardens behind. The scribe in a quiet court room.",
+          "C",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "One male scribe sits cross-legged at a low board, copying the court manual. He wears a cotton shirt, loose trousers, colored silk qabā, waist sash, broad white turban over a cap, leather slippers.",
+          "C",
+          [33, 31]
+        ],
+        "t": [
+          "Dastur al-moluk",
+          "161-page Persian manuscript, hurried nasta'liq, usually 16 lines per page; first page 11 lines plus basmala, single hand, blank colophon space.",
+          "B",
+          [33, 35]
+        ],
+        "x": [1, "1722–26, not the 1600s; Isfahan.", [33]]
+      }
+    },
+    "2": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "dome",
+        "o": "arch",
+        "x": ["arc", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "point", "w": 0, "r": "keeper"}, {"g": "read", "h": "ledger", "w": 0, "r": "guest"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#d9c3c4",
+        "h": "turban",
+        "e": "#8a5a38",
+        "x": [["sash", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["pot", "mortar", "lamp", "pipe", "cups"],
+      "sky": "dusk",
+      "snd": ["type", "steps", "water", "steam"],
+      "nm": "Maydan-e Naqsh-e Jahan coffeehouse row, Isfahan",
+      "o": "IR",
+      "at": [32.652, 51.675],
+      "say": {
+        "p": [
+          "Maydan-e Naqsh-e Jahan coffeehouse row, Isfahan",
+          "A broad, single-storey arcade bay beside the northern bazaar, whitewashed arched openings under a vaulted roof; adjoining bays, central pool, raised carpeted wall alcoves, hanging lamps, and the open square outside.",
+          "B",
+          [36]
+        ],
+        "w": [
+          "",
+          "The keeper closes the shop; guests are gone after the shutdown. If shown at the threshold, he wears a cotton shirt, ankle trousers, short fitted pastel robe, waist sash, wrapped turban and flat leather shoes.",
+          "B",
+          [1, 37]
+        ],
+        "t": [
+          "Jezve",
+          "Safavid metal coffee pot, rounded body and long handle, about hand-high; roasted beans pounded in a mortar and boiled, served black in small porcelain cups; carpet, central water basin and water-pipe.",
+          "C",
+          [1, 36]
+        ],
+        "x": [0, "1722 shutdown: Isfahan; Lankaran tea replacement: late 19th century.", [1, 38]]
+      }
+    },
+    "3": {
+      "who": [{"g": "point", "h": "sack", "r": "docker"}, {"g": "lift"}],
+      "th": ["sack", "crane"],
+      "l_l": {"k": "truck", "c": "#41658a"},
+      "sky": "day",
+      "snd": ["wheels", "ship"],
+      "at": [39.976, 49.444]
+    },
+    "4": {
+      "in": "hall",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#f0e2c2", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "lift", "h": "kettle", "r": "barista"},
+        {"g": "pour", "h": "cup", "r": "competitor"},
+        {"g": "drink", "h": "cup", "r": "visitor"}
+      ],
+      "th": ["pot", "cups"],
+      "sky": "grey",
+      "snd": ["grinder", "steam", "cups", "market"],
+      "nm": "Baku Expo Center, Baku",
+      "sg": "SCA Azerbaijan",
+      "at": [40.44, 50.034],
+      "say": {
+        "p": [
+          "Baku Expo Center, Baku",
+          "A broad, low single-storey complex of three exhibition pavilions; glazed entrance lobby, flat-roofed halls, wide doors, landscaped grounds, and a large paved parking forecourt across the front.",
+          "B",
+          [41, 42]
+        ],
+        "x": [0, "2018: HOREX Caucasus / Azerbaijan Coffee Days, Baku Expo Center.", [42, 43]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {"n": 2, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["bal", "tab"], "z": "s"},
+      "who": [
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "point", "h": "scoop"}
+      ],
+      "th": ["espresso", "tray", "grinder2"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "United Coffee Beans – Center, Baku",
+      "at": [40.37, 49.84],
+      "say": {
+        "p": [
+          "United Coffee Beans – Center, Baku",
+          "Narrow two-storey shopfront on a central historic street, pale sandstone façade, glazed ground-floor door and windows, iron balcony above, flat parapet roof; adjoining fronts close on both sides, paved sidewalk.",
+          "B",
+          [24, 44]
+        ],
+        "t": [
+          "La Marzocco Linea AV",
+          "Broad counter-height stainless-steel espresso machine, squared body, group heads, portafilter, drip tray and steam wand; Mazzer Super Jolly espresso and Baratza Encore filter grinders have upright hoppers and compact bodies; small ceramic cups and clear water glasses sit on a serving tray.",
+          "B",
+          [24]
+        ],
+        "x": [0, "2018: United Coffee Beans – Center, Yusif Mammadaliyev Street 6.", [45, 46]]
+      }
+    }
+  },
+  "f": [
+    [1501, 1524, "safavid-flag", "Safavid state flag", 1],
+    [1524, 1576, "flag-of-shah-tahmasp-i", "Flag of Shah Tahmasp I", 0],
+    [1576, 1600, "safavid-flag", "Safavid state flag", 1],
+    [1578, 1600, "flag-of-the-ottoman-empire", "Ottoman Empire flag", 0],
+    [2000, 2026, "flag-of-azerbaijan", "State Flag of the Republic of Azerbaijan", 1]
+  ],
+  "far": {
+    "IR": {
+      "n": "Iran",
+      "r": "Asia",
+      "s": "Southern Asia",
+      "l": "fa",
+      "la": 32.166,
+      "g": "no",
+      "f": [
+        [
+          1524,
+          1576,
+          "naval-flag-of-persia-according-to-encyclopedia-britannica-1771",
+          "Safavid flag under Shah Tahmasp I, green with sheep and sun",
+          0
+        ],
+        [1576, 1732, "safavid-flag", "Safavid flag after Ismail II, green with lion and sun", 0],
+        [1896, 1907, "early-20th-century-qajar-flag", "Qajar state flag", 1],
+        [2000, 9999, "flag-of-iran", "Flag of the Islamic Republic of Iran", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {
+            "g": "gown",
+            "c": "#2f2b30",
+            "n": "L",
+            "l": "trouser",
+            "d": "#e3cf9f",
+            "h": "veil",
+            "e": "#2f2b30",
+            "r": "braids",
+            "x": [["cloak", "#2f2b30"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#dbb79c",
+            "l": "baggy",
+            "d": "#8a7560",
+            "h": "turban",
+            "e": "#ccd2b3",
+            "b": 2,
+            "x": [["shawl", "#dccaa4"]]
+          },
+          "h": {"n": 1, "p": "court", "w": "mudbrick", "c": "#bf9160", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#9a5238",
+            "r": "dome",
+            "o": "tiny",
+            "x": ["lamp", "noawn"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "camel", "c": "#d0ab74", "l": "bale"},
+          "b": {"k": "row"},
+          "t": ["pot", "h", "#fffaf0"],
+          "say": {
+            "w": [
+              "Pirahan",
+              "Plain cotton shift beneath a fitted, long-sleeved qaba and narrow trousers; for work the skirt is raised. Outside: a chador covers her head and body; hair in braids, flat leather shoes, little visible jewellery.",
+              "B",
+              ["https://www.metmuseum.org/essays/fashion-in-safavid-iran", "http://www.teheran.ir/spip.php?article1773"]
+            ],
+            "m": [
+              "Pīrāhan",
+              "Plain cotton collarless shirt under a short fitted qaba, tied with a narrow shawl; loose shalvar tapering at the ankles, cotton turban over the hair, trimmed beard, and simple leather shoes.",
+              "B",
+              ["https://www.iranicaonline.org/articles/clothing-xxvii", "http://www.teheran.ir/spip.php?article1773"]
+            ],
+            "h": [
+              "Khaneh",
+              "Low courtyard house, thick brown mud-brick walls and flat earthen roof; a plain street wall with a small entrance, little outward glazing, and rooms opening inward onto the courtyard.",
+              "B",
+              [
+                "https://attachments.are.na/47230658/4ba56e04c96be7036134932f23cfbb7d.pdf?1782171639",
+                "https://www.tandfonline.com/doi/full/10.1080/19463138.2012.718278"
+              ]
+            ],
+            "s": [
+              "Qahva-khaneh",
+              "One-storey brick-and-masonry room, vaulted roof, broad bazaar entrance and side alcoves; red-brown brick, glass lamps hanging inside from the roof.",
+              "B",
+              [
+                "https://urbisetorbis.rau.am/uploads/newspaper/archive/files/09_Saroyan_2024_02++aEXLx40nTQXnmEJ1733772452.pdf",
+                "http://libapps.luc.edu/digitalexhibits/s/honr212/page/thomasc2"
+              ]
+            ],
+            "l": [
+              "Dromedary camel",
+              "Sandy-coated pack animal with a woven pack saddle and paired bales.",
+              "B",
+              [
+                "https://www.iranicaonline.org/articles/commerce-vi",
+                "https://dn721704.ca.archive.org/0/items/the-politics-of-trade-in-safavid-iran-silk-for-silver-1600-1730/Matthee%201999%20Politics%20of%20Trade%20in%20Safavid%20Iran_hocr.html"
+              ]
+            ],
+            "b": [
+              "Persian Gulf",
+              "Small local cargo craft ferrying goods between shore and larger ships.",
+              "B",
+              [
+                "https://www.iranicaonline.org/articles/commerce-vi",
+                "https://dn721704.ca.archive.org/0/items/the-politics-of-trade-in-safavid-iran-silk-for-silver-1600-1730/Matthee%201999%20Politics%20of%20Trade%20in%20Safavid%20Iran_hocr.html"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

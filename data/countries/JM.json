@@ -1,0 +1,958 @@
+{
+  "iso": "JM",
+  "name": "Jamaica",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "yes",
+  "culture": "Coffee reached Jamaica in the 1720s–1740s when Governor Sir Nicholas Lawes received seedlings from Martinique. By 1814 the Blue Mountains supplied a third of the world's coffee. Today the protected Jamaica Blue Mountain name covers St Andrew, St Thomas, Portland and St Mary, and about 70–80% of exports go to Japan.",
+  "cultureSrc": "https://jacra.org/divisions/coffee/about-coffee/",
+  "growing": "Jamaica produced 6,521 tonnes of green coffee in 2024 (FAOSTAT), 39th in the world. Growth centers on the Blue Mountains (St Andrew, St Thomas, Portland, St Mary) and High Mountain areas such as Manchester and St Elizabeth.",
+  "growingSrc": "https://husfarm.com/production/coffee/jamaica/",
+  "capital": "Kingston",
+  "lang": "en-GB",
+  "top": 1541,
+  "intro": {"year": "1728", "sort": 1728, "frm": "martinique", "by": "Nicholas Lawes"},
+  "beans": [
+    {
+      "n": "Typica (Arabica Typica)",
+      "sp": "Coffea arabica",
+      "where": "Blue Mountains (St Andrew, St Thomas, Portland)",
+      "note": "Dominant variety, ~70% of yield; fine cup quality, low-yielding",
+      "src": "https://jacra.org/divisions/coffee/about-coffee/",
+      "shape": "typica"
+    },
+    {
+      "n": "Caturra (hybrid)",
+      "sp": "Coffea arabica",
+      "note": "Among the hybrid varieties grown alongside Typica",
+      "src": "https://en.wikipedia.org/wiki/Coffee_production_in_Jamaica",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Geisha (hybrid)",
+      "sp": "Coffea arabica",
+      "note": "Among the hybrid varieties grown alongside Typica",
+      "src": "https://en.wikipedia.org/wiki/Coffee_production_in_Jamaica",
+      "shape": "geisha"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Jamaica",
+      "note": "Cultivated by 1958 alongside Typica; named as a variety grown in Jamaica.",
+      "src": "https://jamaicatradeportal.gov.jm/en-gb/site/display/891",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Hibrido de Timor",
+      "sp": "Arabica",
+      "where": "Jamaica",
+      "note": "T 4387 introduced from CATIE in 1978 for yield, quality and rust-resistance evaluation.",
+      "src": "https://jamaicatradeportal.gov.jm/en-gb/site/display/891",
+      "shape": "arabica"
+    },
+    {
+      "n": "Timor Hybrid",
+      "sp": "Arabica",
+      "where": "St Andrew",
+      "note": "Documented beside Typica on a St Andrew Blue Mountain farm in a 2023 field study.",
+      "src": "https://coffeehq.app/origins/jamaica",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "where": "Clarendon",
+      "note": "Grown on the remaining 5% of a High Mountain estate in Clarendon in a 2023 field study.",
+      "src": "https://coffeehq.app/origins/jamaica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Catuai",
+      "sp": "Arabica",
+      "where": "Jamaica",
+      "note": "Introduced from CATIE in 1978 among hybrids evaluated in Jamaica.",
+      "src": "https://jamaicatradeportal.gov.jm/en-gb/site/display/891",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "T 5159",
+      "sp": "Arabica",
+      "where": "Jamaica",
+      "note": "Numbered hybrid introduced from CATIE in 1978 for evaluation in Jamaica.",
+      "src": "https://jamaicatradeportal.gov.jm/en-gb/site/display/891",
+      "shape": "arabica"
+    },
+    {
+      "n": "T 5175",
+      "sp": "Arabica",
+      "where": "Jamaica",
+      "note": "Numbered hybrid introduced from CATIE in 1978 for evaluation in Jamaica.",
+      "src": "https://jamaicatradeportal.gov.jm/en-gb/site/display/891",
+      "shape": "arabica"
+    },
+    {
+      "n": "Blue Mountain",
+      "sp": "Arabica",
+      "where": "Blue Mountains",
+      "note": "Local Typica selection named for the region; also listed as a variety seen in Jamaica.",
+      "src": "https://thebeanregistry.com/origins/jamaica/",
+      "shape": "typica",
+      "par": [["selected from", "Typica"]]
+    },
+    {
+      "n": "Hybrido de Timor",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea arabica"], ["hybrid of", "Coffea canephora (Robusta)"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:blue-mountain-jamaica",
+      "n": "Blue Mountain",
+      "x": 3.152,
+      "y": -0.313,
+      "area": "St Andrew, St Thomas, Portland, St Mary; Mavis Bank, Irish Town, Hagley Gap, Penlyne",
+      "alt": "900–1,500m (3,000–4,900ft)",
+      "lo": 900,
+      "hi": 1500,
+      "harvest": "June–July",
+      "months": [6, 7],
+      "proc": "Washed",
+      "vars": "Jamaica Blue Mountain (a Typica derivative), Typica",
+      "cup": "Mild, smooth, sweet with gentle acidity",
+      "near": "Mavis Bank",
+      "lat": 18.04706,
+      "lon": -76.57893,
+      "visit": "Tour estates and factories, hike to Blue Mountain Peak, stay in farm guesthouses"
+    },
+    {
+      "id": "region:clifton-mount-estate-jamaica",
+      "n": "Clifton Mount Estate",
+      "area": "Newcastle region, St Andrew",
+      "alt": "4,300 ft average",
+      "proc": "Fully washed or fermented, 100% sun-dried",
+      "vars": "100% Arabica Typica",
+      "cup": "Bright delicate acidity, velvety body, floral, spicy, citric and cocoa notes",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "Guided estate tour from Strawberry Hill with optional historic trail hike",
+      "src": "https://xaymacacoffee.com/pages/about-us",
+      "rough": 1
+    },
+    {
+      "id": "region:clydesdale-jamaica",
+      "n": "Clydesdale",
+      "area": "Clydesdale, Blue Mountain heartland",
+      "alt": "1,000 m average",
+      "lo": 1000,
+      "hi": 1000,
+      "harvest": "November–June",
+      "months": [1, 2, 3, 4, 5, 6, 11, 12],
+      "proc": "Fully washed, sun-dried",
+      "vars": "Arabica Typica",
+      "cup": "Balanced body, aroma and acidity; sweet mellow aftertaste, almond, cinnamon, chocolate",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "Known gateway area; nearby Cinchona Botanical Gardens are reached by hike or 4WD",
+      "src": "https://xaymacacoffee.com/pages/about-us",
+      "rough": 1
+    },
+    {
+      "id": "region:craighton-estate-jamaica",
+      "n": "Craighton Estate",
+      "area": "Irish Town, St Andrew",
+      "alt": "About 3,000 ft",
+      "harvest": "September–April",
+      "months": [1, 2, 3, 4, 9, 10, 11, 12],
+      "proc": "Washed, sun-dried",
+      "vars": "Arabica",
+      "cup": "Smooth, naturally sweet, low bitterness",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "90-minute guided tour, field walk, grading and tasting; book ahead December–April",
+      "src": "https://www.jamaicatours.com/blue-mountain-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:flamstead-estate-jamaica",
+      "n": "Flamstead Estate",
+      "area": "Flamstead, St Andrew",
+      "alt": "Over 3,300 ft",
+      "proc": "Estate wet mill pulps with spring water; dry mill finishes small batches",
+      "vars": "Arabica Typica, peaberry",
+      "cup": "Medium roast: vanilla, honey; dark roast: chocolate, spice, smoke",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "Historic early production site; estate coffee sold through exclusive distributor",
+      "src": "https://bluemountaincoffee.com/product/flamstead-estate/",
+      "rough": 1
+    },
+    {
+      "id": "region:high-mountain-jamaica",
+      "n": "High Mountain",
+      "x": -1.02,
+      "y": -0.344,
+      "area": "Manchester, Clarendon, St Ann uplands",
+      "alt": "460–910 m",
+      "lo": 460,
+      "hi": 910,
+      "harvest": "September–February",
+      "months": [1, 2, 9, 10, 11, 12],
+      "proc": "Washed",
+      "vars": "Arabica",
+      "cup": "Smooth, nutty, cocoa",
+      "near": "Manchester (Mandeville)",
+      "lat": 18.04168,
+      "lon": -77.50714,
+      "visit": "Less tour infrastructure than Blue Mountains; seek local roasters or farm visits",
+      "src": "https://coffeeandresort.com/origins/jamaica/"
+    },
+    {
+      "id": "region:jamaica-high-mountain-supreme-jamaica",
+      "n": "Jamaica High Mountain Supreme",
+      "x": -1.02,
+      "y": -0.344,
+      "area": "Outside Blue Mountain region, including Manchester and St Elizabeth",
+      "alt": "1,500–3,000 ft",
+      "proc": "Washed",
+      "vars": "Arabica",
+      "cup": "Graded separately from Blue Mountain",
+      "near": "Manchester (Mandeville)",
+      "lat": 18.04168,
+      "lon": -77.50714,
+      "visit": "Central island highlands; visit via local coffee businesses rather than main estate circuit",
+      "src": "https://thebeanregistry.com/origins/jamaica/"
+    },
+    {
+      "id": "region:mavis-bank-jamaica",
+      "n": "Mavis Bank",
+      "x": 2.798,
+      "y": -0.39,
+      "area": "Mavis Bank, about 16 km northeast of Kingston",
+      "alt": "900–1,700 m",
+      "lo": 900,
+      "hi": 1700,
+      "harvest": "September–March",
+      "months": [1, 2, 3, 9, 10, 11, 12],
+      "proc": "Large-scale pulping, drying, sorting, roasting",
+      "vars": "Arabica",
+      "cup": "Jablum style: smooth, full-bodied with chocolate, caramel, citrus",
+      "near": "Mavis Bank",
+      "lat": 18.03111,
+      "lon": -76.65792,
+      "visit": "Factory tours show drying patios, hulling, sorting, roasting and cupping",
+      "src": "https://coffeeandresort.com/origins/jamaica/"
+    },
+    {
+      "id": "region:old-tavern-coffee-estate-jamaica",
+      "n": "Old Tavern Coffee Estate",
+      "area": "Near Section, north Blue Mountain slope",
+      "alt": "About 4,000 ft",
+      "harvest": "Cherries may remain about ten months",
+      "months": [5],
+      "proc": "Estate grown, processed, roasted and packed",
+      "vars": "Arabica, peaberry",
+      "cup": "Single-estate Blue Mountain with peaberry option",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "By prior appointment only; family-run tasting of roast profiles",
+      "src": "https://www.jamaicatours.com/blue-mountain-coffee",
+      "rough": 1
+    },
+    {
+      "id": "region:sherwood-forest-estate-jamaica",
+      "n": "Sherwood Forest Estate",
+      "area": "Hagley Gap, St Thomas",
+      "alt": "Up to 5,770 ft at Big Level",
+      "proc": "Hand picking, sun drying, hand sorting, wooden barrels",
+      "vars": "Arabica",
+      "cup": "Jamaica Blue Mountain green and roasted coffee",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "Eco/coffee tour destination with high-altitude fields and historic great house",
+      "src": "https://sherwoodcoffee.com/",
+      "rough": 1
+    },
+    {
+      "id": "region:strawberry-hill-farm-jamaica",
+      "n": "Strawberry Hill Farm",
+      "area": "Strawberry Hill, Port Royal Mountains",
+      "alt": "3,000 ft",
+      "harvest": "Reaping in August; flowering January–April/May",
+      "months": [1, 2, 3, 4, 5, 8],
+      "proc": "Coffee grown under existing shade canopy",
+      "vars": "Arabica numbered hybrids",
+      "cup": "Blue Mountain coffee on site",
+      "near": "Kingston",
+      "lat": 17.99702,
+      "lon": -76.79358,
+      "visit": "Resort farm visit near Irish Town; hotel base for Blue Mountain tours",
+      "src": "https://www.islandoutpost.com/hotels-and-villas/gardens-farm/the-farm/",
+      "rough": 1
+    },
+    {
+      "id": "region:wallenford-farms-jamaica",
+      "n": "Wallenford farms",
+      "x": 3.725,
+      "y": 0.299,
+      "area": "St Andrew and Portland Blue Mountain farms; Tarentum, Clarendon finishing plant",
+      "alt": "Higher than 2,000 ft",
+      "proc": "Washed pulping, then drying, hulling, grading, sorting at Tarentum",
+      "vars": "Arabica Typica dominant",
+      "cup": "Intense aroma, balanced taste, mild flavour and smoothness",
+      "near": "Portland (Port Antonio)",
+      "lat": 18.17615,
+      "lon": -76.4509,
+      "visit": "Major exporter; production sites span Blue Mountain and High Mountain parishes",
+      "src": "https://www.wallenford.com/about.php"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:jm-074bc661",
+      "n": "Blue Mountain cowboy coffee",
+      "ing": "Blue Mountain coffee, coarse grind, hot water.",
+      "how": "Pour hot water over coarse grind in a coffee pot, then pour into a mug.",
+      "src": "https://www.peterjanhaas.com/places/2023/11/20/blue-mountain-cowboy-coffee"
+    },
+    {
+      "id": "recipe:jm-6a0f54bc",
+      "n": "Blueccino",
+      "ing": "Blue Mountain coffee, nutmeg, cinnamon, whipped cream; optional chocolate syrup for the Mochaccino version.",
+      "how": "Serve Café Blue's signature cold coffee mix over ice, add spices and top with whipped cream.",
+      "src": "https://cafeblue.com/wp-content/uploads/2024/08/Cafe-Blue-Menu.pdf"
+    },
+    {
+      "id": "recipe:jm-49b1c3df",
+      "n": "Coffee tea",
+      "ing": "Jamaican coffee, sugar, condensed milk or evaporated milk.",
+      "how": "Brew coffee and serve it as a hot tea-style cup with sweeteners on the side.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "id": "recipe:jm-0c0c3c30",
+      "n": "Jamaican Coffee with Rum",
+      "ing": "Fresh ground coffee 4 tbsp, soft brown sugar 4 tbsp, dark rum 100ml, double cream 4 tbsp (serves 4)",
+      "how": "Brew coffee in a cafetière with boiling water; pour into four glasses, stir in sugar, add rum, float cream over a spoon.",
+      "src": "https://www.carvedculture.com/blogs/articles/jamaican-coffee-recipe"
+    },
+    {
+      "id": "recipe:jm-c407e24f",
+      "n": "Jamaican Cold Coffee",
+      "ing": "1 cup cold brewed coffee, 3/4 oz dark rum, 3/4 oz coffee liqueur, 2 tbsp whipped cream, 1 cup ice",
+      "how": "Blend cold coffee, rum, liqueur and ice until smooth; pour, top with whipped cream and a coffee bean.",
+      "src": "https://bestcoffeebeans.org/jamaican-coffee-recipes-hot-and-cold-variations/"
+    },
+    {
+      "id": "recipe:jm-a9d60a23",
+      "n": "Jamaican Rum Coffee (single)",
+      "ing": "2 tbsp freshly ground Blue Mountain coffee, 3/4 oz dark rum, 3/4 oz coffee liqueur, 2 tbsp whipped cream, 1 coffee bean garnish",
+      "how": "Brew coffee in a cafetière; combine in a heatproof glass with rum and liqueur, stir, top with whipped cream.",
+      "src": "https://bestcoffeebeans.org/jamaican-coffee-recipes-hot-and-cold-variations/"
+    },
+    {
+      "id": "recipe:jm-25a4a883",
+      "n": "Jamaican spiced mocha",
+      "ing": "Strong Blue Mountain coffee, chocolate, condensed milk, sugar, cinnamon, vanilla, whipped cream, nutmeg.",
+      "how": "Heat coffee and chocolate, stir in sugar and spices, add milk and vanilla, then top with cream.",
+      "src": "https://jamaicanrecipes.blogspot.com/2015/11/jamaican-spiced-mocha.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cafetière / French press",
+      "use": "Brews fresh-ground Blue Mountain coffee with boiling water",
+      "src": "https://www.carvedculture.com/blogs/articles/jamaican-coffee-recipe",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Coffee maker",
+      "use": "Brews the base coffee for hot and cold Jamaican drinks",
+      "src": "https://bestcoffeebeans.org/jamaican-coffee-recipes-hot-and-cold-variations/",
+      "std": "Drip coffee machine",
+      "m": "dripmachine"
+    },
+    {
+      "n": "Heat-resistant glass / mug",
+      "use": "Serves the rum coffee and cold coffee drinks",
+      "src": "https://bestcoffeebeans.org/jamaican-coffee-recipes-hot-and-cold-variations/",
+      "std": "Cup, mug or glass",
+      "m": "glass",
+      "l": "handleglass"
+    },
+    {
+      "n": "Stirring spoon",
+      "use": "Stirs sugar, rum and liqueur into the coffee",
+      "src": "https://bestcoffeebeans.org/jamaican-coffee-recipes-hot-and-cold-variations/",
+      "std": "Spoon or ladle",
+      "m": "spoon"
+    },
+    {
+      "n": "Milk frother",
+      "use": "Creates a foam/cream layer on top of the drink",
+      "src": "https://bestcoffeebeans.org/jamaican-coffee-recipes-hot-and-cold-variations/",
+      "m": "whisk",
+      "l": "frother"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:jm-country_traders_coffee_roasters_of_jamai-glebe_farm",
+      "n": "Country Traders / Coffee Roasters of Jamaica",
+      "city": "Glebe Farm, St Andrew",
+      "kind": "specialty roaster",
+      "t": "roastery",
+      "why": "On-site roastery with a beautifully refurbished interior and fair-priced beans",
+      "order": "Freshly roasted Blue Mountain coffee, sampled on-site",
+      "addr": "Unit 3, 69-75 Constant Spring Rd, Glebe Farm, St Andrew",
+      "x": 2.173,
+      "y": -0.431,
+      "lat": 18.02285,
+      "lon": -76.79696,
+      "prec": "venue",
+      "hours": "Mon–Fri 8:30am–4:30pm; Sat–Sun closed",
+      "web": "http://www.countrytraders.com/",
+      "reach": "On Constant Spring Road, Glebe Farm",
+      "said": "Visitors note the aroma of freshly roasted coffee, friendly service and well-roasted beans.",
+      "saidSrc": "https://exa.ai/library/place/lsmz1t7jqgg",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=18.022847%2C-76.796956",
+      "src": "https://caribfinder.com/jamaica/b/25243/country-traders-ltd"
+    },
+    {
+      "id": "venue:jm-danya_s_coffee_barrel-kingston",
+      "n": "Danya's Coffee Barrel",
+      "city": "Kingston",
+      "kind": "waterfront specialty café",
+      "t": "cafe",
+      "why": "Small waterfront specialty café in downtown Kingston with harbor views",
+      "order": "Specialty coffee with ackee sandwiches or pulled pork",
+      "addr": "42 Harbour St, Browns Town, Kingston",
+      "x": 2.215,
+      "y": -0.703,
+      "lat": 17.96526,
+      "lon": -76.7878,
+      "prec": "venue",
+      "hours": "Mon–Thu 7am–3pm; Sat 9am–3pm; closed Fri, Sun",
+      "web": "https://www.instagram.com/danyascoffeebarrel/",
+      "reach": "Downtown among the banks near the waterfront",
+      "said": "Visitors enjoy the cozy harbor-view café, warm service and excellent coffee.",
+      "saidSrc": "https://exa.ai/library/place/j414m96cltn",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.965265%2C-76.787802",
+      "src": "https://www.jamaicaobserver.com/2025/06/05/danyas-coffee-barrel/"
+    },
+    {
+      "id": "venue:jm-eits_cafe-newcastle",
+      "n": "EITS Café",
+      "city": "Newcastle, St Andrew",
+      "kind": "farm-to-table café",
+      "t": "cafe",
+      "why": "Family farm café above the clouds, run by Robyn Fox carrying on her father's venture",
+      "order": "Barrel-roasted chicken and chocolate tea with Blue Mountain coffee",
+      "addr": "17 Mile Post, Newcastle, St Andrew",
+      "x": 2.549,
+      "y": -0.212,
+      "lat": 18.06903,
+      "lon": -76.71318,
+      "prec": "venue",
+      "hours": "Mon and Thu–Sun 9am–6pm; closed Tue–Wed",
+      "reach": "Up the Newcastle Road (B1), about an hour from Kingston",
+      "said": "A farm-to-table spot where you drink coffee overlooking the slopes it grew on.",
+      "saidSrc": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=18.06903%2C-76.713181",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "id": "venue:jm-mavis_bank_coffee_factory_jablum-mavis_bank",
+      "n": "Mavis Bank Coffee Factory (Jablum)",
+      "city": "Mavis Bank, St Andrew",
+      "kind": "coffee factory / processing",
+      "t": "cafe",
+      "why": "The home of the Jablum label, processing Blue Mountain coffee since 1923",
+      "order": "Jablum Blue Mountain coffee",
+      "addr": "28FP+CX2, 6th Street, Mavis Bank, St Andrew",
+      "x": 2.777,
+      "y": -0.426,
+      "lat": 18.02351,
+      "lon": -76.66261,
+      "prec": "venue",
+      "hours": "Mon–Thu 9am–5pm; Fri 9am–9pm; Sat–Sun closed",
+      "web": "https://jablumcoffee.com/",
+      "reach": "A long, precipitous drive from Papine",
+      "said": "Visitors enjoy the tree-to-roast educational tour and the high-quality coffee with hill views.",
+      "saidSrc": "https://exa.ai/library/place/2dfkw56r09n",
+      "g": "A",
+      "since": 1923,
+      "map": "https://www.google.com/maps/search/?api=1&query=18.023512%2C-76.662609",
+      "src": "https://www.lonelyplanet.com/pois/1423943"
+    },
+    {
+      "id": "venue:jm-wallenford_coffee_company-kingston",
+      "n": "Wallenford Coffee Company",
+      "city": "Kingston",
+      "kind": "coffee shop / roaster",
+      "t": "roastery",
+      "why": "Wholesale and retail coffee company with its own estate in Kingston",
+      "order": "Authentic Wallenford Jamaican coffee",
+      "addr": "80 Marcus Garvey Dr, Greenwich Town, Kingston",
+      "x": 2.093,
+      "y": -0.645,
+      "lat": 17.97752,
+      "lon": -76.81487,
+      "prec": "venue",
+      "hours": "Mon–Thu 8:30am–4:30pm; Fri 8:30am–4pm; Sat–Sun closed",
+      "web": "http://www.wallenford.com/",
+      "reach": "Easily accessible from Marcus Garvey Drive",
+      "said": "Visitors find staff courteous and friendly and the coffee high quality, with free coffee in the lobby.",
+      "saidSrc": "https://exa.ai/library/place/l2g7njjhhz0",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=17.977523%2C-76.814871",
+      "src": "https://caribfinder.com/jamaica/b/34196/wallenford-coffee-co-ltd"
+    },
+    {
+      "id": "venue:jm-old_tavern_coffee_estate-green_hills",
+      "n": "Old Tavern Coffee Estate",
+      "city": "Green Hills, Portland",
+      "kind": "coffee farm",
+      "t": "farm",
+      "why": "Family-run farm in eastern Jamaica with sea views and hands-on production tours",
+      "order": "Smooth high-quality estate coffee",
+      "addr": "B1, Green Hills, Portland",
+      "x": 2.547,
+      "y": -0.112,
+      "lat": 18.0901,
+      "lon": -76.7135,
+      "prec": "venue",
+      "hours": "Mon–Fri 8:30am–5pm; Sat 10am–4pm; Sun closed",
+      "reach": "A hike or trek is required to reach the family home on the farm",
+      "said": "Visitors praise the smooth coffee, mountain-and-sea views and knowledgeable staff on educational tours.",
+      "saidSrc": "https://exa.ai/library/place/750v6t94vq5",
+      "caution": "Tripadvisor reports it permanently closed, but a March 2026 guide still describes tours; confirm before going",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=18.090097%2C-76.713504",
+      "src": "https://www.lonelyplanet.com/pois/1423937"
+    },
+    {
+      "id": "venue:jm-deaf_can_coffee-new_kingston",
+      "n": "Deaf Can! Coffee",
+      "city": "New Kingston, St Andrew",
+      "kind": "Deaf-led specialty café",
+      "t": "cafe",
+      "why": "Deaf-led social enterprise training Deaf youth in coffee and Jamaican Sign Language",
+      "order": "Their roasted Blue Mountain beans and espresso drinks",
+      "addr": "7 Barbados Avenue, New Kingston, St Andrew",
+      "x": 2.218,
+      "y": -0.505,
+      "lat": 18.00718,
+      "lon": -76.78688,
+      "prec": "street",
+      "hours": "Mon–Fri 7am–6pm; Sat 8am–5pm",
+      "reach": "In New Kingston on Barbados Avenue",
+      "said": "A self-sustaining Deaf-led business serving hundreds of customers daily across the island.",
+      "saidSrc": "https://www.jamaicaobserver.com/2026/01/19/going-extra-mile/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Deaf%20Can%21%20Coffee%2C%207%20Barbados%20Avenue%2C%20New%20Kingston%2C%20St%20Andrew%2C%20Jamaica",
+      "src": "https://www.jamaicaobserver.com/2026/01/19/going-extra-mile/"
+    },
+    {
+      "id": "venue:jm-craighton_estate-irish_town",
+      "n": "Craighton Estate",
+      "city": "Irish Town, St Andrew",
+      "kind": "historic coffee estate",
+      "t": "farm",
+      "why": "Great house dating to about 1805, owned by Japanese UCC, the most-visited coffee tour farm",
+      "order": "A cup on the veranda after the slope walk",
+      "addr": "Irish Town, St Andrew",
+      "x": 2.491,
+      "y": -0.3,
+      "lat": 18.0504,
+      "lon": -76.72607,
+      "prec": "city",
+      "hours": "Daily 8am–4pm (call ahead)",
+      "reach": "Just above Irish Town on the Newcastle Road",
+      "said": "A walk on the working slope and through the Georgian great house explains the price.",
+      "saidSrc": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Craighton%20Estate%2C%20Irish%20Town%2C%20St%20Andrew%2C%20Jamaica",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "id": "venue:jm-middleton_cafe_bar-gordon_town",
+      "n": "Middleton Café Bar",
+      "city": "Gordon Town, St Andrew",
+      "kind": "old-time roadside café",
+      "t": "heritage",
+      "why": "Wooden zinc-roof roadside café run by Paul Miller making coffee the old way",
+      "order": "Traditionally pounded coffee with plantain burgers",
+      "addr": "Middleton district, off Gordon Town, St Andrew",
+      "x": 2.523,
+      "y": -0.366,
+      "lat": 18.03645,
+      "lon": -76.71895,
+      "prec": "city",
+      "reach": "About 45 minutes from Papine, off Gordon Town",
+      "said": "Beans are parched and pounded in a wooden mortar the traditional way.",
+      "saidSrc": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Middleton%20Caf%C3%A9%20Bar%2C%20Middleton%20district%2C%20off%20Gordon%20Town%2C%20St%20Andrew%2C%20Jamaica",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "id": "venue:jm-cafe_blue_irish_town-irish_town",
+      "n": "Café Blue, Irish Town",
+      "city": "Irish Town, St Andrew",
+      "kind": "mountain café",
+      "t": "cafe",
+      "why": "Original mountain café on the B1 with an outdoor deck, mountain views and hummingbirds",
+      "order": "Blueccino or Misty Blue (Blue Mountain coffee with a rum shot)",
+      "addr": "Irish Town, B1, St Andrew",
+      "x": 2.491,
+      "y": -0.3,
+      "lat": 18.0504,
+      "lon": -76.72607,
+      "prec": "city",
+      "hours": "Mon–Thu 8:30am–5:30pm; Sun 7am–6pm",
+      "web": "http://www.jamaicacafeblue.com",
+      "reach": "About twenty minutes up the B1 from Papine; roadside parking",
+      "said": "Visitors say the Blue Mountain coffee is well-balanced with subtle, smooth acidity.",
+      "saidSrc": "https://wanderlog.com/place/details/815643/caf%C3%A9-blue--irish-town",
+      "caution": "Sources give conflicting hours",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Blue%2C%20Irish%20Town%2C%20Irish%20Town%2C%20B1%2C%20St%20Andrew%2C%20Jamaica",
+      "src": "https://wanderlog.com/place/details/815643/caf%C3%A9-blue--irish-town"
+    }
+  ],
+  "towns": [
+    ["Kingston", 2.188, -0.553, 937700],
+    ["New Kingston", 2.235, -0.503, 583958],
+    ["Montego Bay", -2.864, 1.691, 82867],
+    ["Constant Spring", 2.187, -0.299, 12830],
+    ["Mavis Bank", 2.798, -0.39, 1821],
+    ["Gordon Town", 2.528, -0.369, 1088],
+    ["Glebe Farm", 2.173, -0.431, 0],
+    ["Green Hills", 2.547, -0.112, 0],
+    ["Irish Town", 2.491, -0.3, 0],
+    ["Newcastle", 2.549, -0.212, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1052.0],
+      ["2015", 1205.0],
+      ["2016", 1285.0],
+      ["2017", 1469.0],
+      ["2018", 1323.0],
+      ["2019", 1356.0],
+      ["2020", 852.0],
+      ["2021", 1246.0],
+      ["2022", 1698.0],
+      ["2023", 1826.0]
+    ],
+    "per_capita_consumption": [["2019", 0.2], ["2020", 0.2], ["2021", 0.15], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Ask blend share",
+      "d": "A blend may contain only 30% Blue Mountain beans, so ask whether the bag is 100% certified.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Check label",
+      "d": "Before buying, check the label for 100% Jamaica Blue Mountain and the official certification mark.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Hill etiquette",
+      "d": "Mountain cafés are often weekend, family-run places; go early, leave before dark and confirm hours.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Offer coffee",
+      "d": "Coffee is a hospitality gesture; guests are offered a cup, often with pastry, fruit or rum cake.",
+      "src": "https://xaymacacoffee.com/blogs/coffeetalk/the-cultural-ritual-of-coffee-in-jamaica-a-daily-tradition"
+    },
+    {
+      "n": "Slow brew",
+      "d": "In homes and stalls, coffee prompts unhurried conversation rather than a quick transaction.",
+      "src": "https://xaymacacoffee.com/blogs/coffeetalk/the-cultural-ritual-of-coffee-in-jamaica-a-daily-tradition"
+    }
+  ],
+  "words": [
+    {
+      "n": "A how much?",
+      "d": "How much is this?",
+      "use": "Ask the price before ordering at a counter.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "n": "Blue Mountain coffee",
+      "d": "World-famous Jamaican coffee from the certified Blue Mountain region.",
+      "use": "Order or buy the premium certified coffee.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "n": "Mi waan",
+      "d": "I want.",
+      "use": "Say “Mi waan coffee” to order simply.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "n": "Taste dis likkle",
+      "d": "Try a little of this.",
+      "use": "Invite someone to sample a coffee or blend.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "n": "Yuh brew di coffee",
+      "d": "You brew the coffee.",
+      "use": "Ask someone to prepare the coffee.",
+      "src": "https://xaymacacoffee.com/blogs/coffeetalk/coffee-and-conversation-the-perfect-brew-especially-jamaican-style"
+    },
+    {
+      "n": "Yuh waan likkle sugar inna dat?",
+      "d": "Would you like a little sugar in it?",
+      "use": "A friendly way to offer or ask for sugar.",
+      "src": "https://xaymacacoffee.com/blogs/coffeetalk/coffee-and-conversation-the-perfect-brew-especially-jamaican-style"
+    },
+    {
+      "n": "Yuh want sinting fi drink?",
+      "d": "Would you like something to drink?",
+      "use": "Offer a drink, including coffee, in casual speech.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "n": "caffee",
+      "d": "Jamaican pronunciation of coffee.",
+      "use": "Use it when asking for a cup at a stall or home.",
+      "src": "https://en.wikivoyage.org/wiki/Jamaican_Patois_phrasebook"
+    },
+    {
+      "n": "coffee tea",
+      "d": "Coffee, especially as a hot drink.",
+      "use": "Say “Mi want coffee tea” to order a cup of coffee.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    },
+    {
+      "n": "tea",
+      "d": "Any hot drink, including coffee and cocoa.",
+      "use": "Ask for “a cup a tea” when meaning a hot drink.",
+      "src": "https://jamaicacommerce.com/patois-dictionary/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "JFDF x Coffee Festival",
+      "d": "Coffee festival ran alongside Meet Street and the Market, with over 80 vendors and a barista title.",
+      "when": "March 2026",
+      "m": 3,
+      "city": "Kingston",
+      "x": 2.188,
+      "y": -0.553,
+      "src": "https://www.jamaicaobserver.com/2026/03/12/jfdf-2026-meet-street-market-x-jamaica-blue-mountain-coffee-festival/"
+    },
+    {
+      "n": "Jamaica Blue Mountain Coffee Day",
+      "d": "Celebrates the 1967 Japan shipment at Guava Ridge under a climate-resilience theme.",
+      "when": "January 2026",
+      "m": 1,
+      "city": "St. Andrew",
+      "src": "https://www.jamaicaobserver.com/2026/01/08/coffee-farmers-bat-climate-resilient-industry-blue-mountain-coffee-day/"
+    },
+    {
+      "n": "Jamaica Blue Mountain Coffee Festival",
+      "d": "Eighth festival moved to Hope Gardens, with 60+ vendors and a barista competition won by Café Blue.",
+      "when": "March 2025",
+      "m": 3,
+      "city": "Kingston",
+      "x": 2.188,
+      "y": -0.553,
+      "src": "https://jis.gov.jm/jamaica-blue-mountain-coffee-festival-kicks-off/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "12 oz café latte at Half Moon Baker's Café",
+      "p": "US$7",
+      "y": 2026,
+      "city": "Montego Bay",
+      "src": "https://wehfinyam.com/blog/coffee-shops-montego-bay/"
+    },
+    {
+      "n": "Café Blue 100% Blue Mountain bags",
+      "p": "US$39.95–74",
+      "y": 2026,
+      "city": "Irish Town",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Coffee Roasters Jamaican Blue Mountain ground coffee, 454 g",
+      "p": "J$5,199",
+      "y": 2026,
+      "city": "Kingston",
+      "src": "https://www.pricesmart.com/en-jm/product/coffee-roasters-ground-coffee-454-g-217803/217803"
+    },
+    {
+      "n": "Deaf Can! roasted beans",
+      "p": "J$2,850",
+      "y": 2026,
+      "city": "New Kingston",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Blue / Coffee Traders",
+      "city": "Kingston",
+      "d": "Buy farm-to-roastery 100% Blue Mountain bags and try Blueccino.",
+      "web": "https://cafeblue.com/",
+      "src": "https://www.day9.coffee/roasters/cafe-blue-jamaica"
+    },
+    {
+      "n": "Coffee Roasters of Jamaica / Country Traders",
+      "city": "Kingston",
+      "d": "Buy 100% Jamaica Blue Mountain roasted beans or ground coffee.",
+      "web": "https://countrytraders.com/about-us/",
+      "src": "https://countrytraders.com/about-us/"
+    },
+    {
+      "n": "Coffee Solutions / Ridgelyne",
+      "city": "Kingston",
+      "d": "Buy Ridgelyne Blue Mountain beans, blend or green beans.",
+      "web": "https://coffeesolute.com/products/",
+      "src": "https://coffeesolute.com/products/"
+    },
+    {
+      "n": "Deaf Can! Coffee",
+      "city": "Kingston",
+      "d": "Buy roasted beans from a Deaf-led social-enterprise café.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Island Coffees",
+      "city": "New Kingston",
+      "d": "Buy pour-over Blue Mountain coffee from Devon House and waterfront cafés.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Mavis Bank Coffee Factory / Jablum",
+      "city": "St. Andrew",
+      "d": "Buy Jablum Blue Mountain coffee and visit the factory.",
+      "web": "https://jablumcoffee.com/recipe-book/",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Old Tavern Coffee Estate",
+      "city": "Hardwar Gap",
+      "d": "Buy medium, dark or peaberry Blue Mountain roast from the estate.",
+      "web": "https://www.moonjamaica.com/listing/old-tavern-coffee-estate",
+      "src": "https://www.moonjamaica.com/listing/old-tavern-coffee-estate"
+    },
+    {
+      "n": "Wallenford Coffee Company",
+      "city": "Constant Spring",
+      "d": "Buy whole-bean or ground Blue Mountain, including peaberry.",
+      "web": "https://www.wallenfordcoffee.com",
+      "src": "https://howjamaica.com/buy-jamaican-blue-mountain-coffee-online-in-jamaica-2026-the-ultimate-guide"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduced",
+      "y": "1728",
+      "s": 1728,
+      "d": "Governor Sir Nicholas Lawes brought coffee seedlings to Jamaica from the Caribbean.",
+      "src": "https://en.wikipedia.org/wiki/Jamaican_Blue_Mountain_Coffee"
+    },
+    {
+      "n": "Coffee introduced at Temple Hall",
+      "y": "1728",
+      "s": 1728,
+      "d": "Governor Sir Nicholas Lawes planted coffee seedlings from Martinique at Temple Hall in St Andrew.",
+      "src": "https://past.jamaica-gleaner.com/article/commentary/20240501/elizabeth-morgan-jamaicas-production-and-export-coffee-potential-and?qt-article_image_video=0"
+    },
+    {
+      "n": "Peak export year",
+      "y": "1814",
+      "s": 1814,
+      "d": "Jamaica reached its early export peak, with over 34,000,000 lb of coffee exported.",
+      "src": "https://past.jamaica-gleaner.com/article/commentary/20240501/elizabeth-morgan-jamaicas-production-and-export-coffee-potential-and?qt-article_image_video=0"
+    },
+    {
+      "n": "Coffee Industry Regulation Act",
+      "y": "1948",
+      "s": 1948,
+      "d": "The Coffee Industry Regulation Act was dated, laying the legal basis for later quality control.",
+      "src": "https://coffeehq.app/origins/jamaica"
+    },
+    {
+      "n": "Coffee Industry Board established",
+      "y": "1950",
+      "s": 1950,
+      "d": "The central Coffee Industry Board was created to regulate growing, processing and export quality.",
+      "src": "https://perfectdailygrind.com/2022/10/exploring-the-evolution-of-jamaicas-coffee-industry/"
+    },
+    {
+      "n": "First direct JBM barrels to Japan",
+      "y": "1953",
+      "s": 1953,
+      "d": "Mavis Bank exported its first three barrels of coffee directly to Japan.",
+      "src": "https://perfectdailygrind.com/2022/10/exploring-the-evolution-of-jamaicas-coffee-industry/"
+    },
+    {
+      "n": "Mavis Bank founded",
+      "y": "1953",
+      "s": 1953,
+      "d": "Keble Munn founded Mavis Bank Coffee Factory, later associated with the Jablum label.",
+      "src": "https://www.jamaicaobserver.com/2026/01/08/coffee-farmers-bat-climate-resilient-industry-blue-mountain-coffee-day/"
+    },
+    {
+      "n": "First major Japan shipment",
+      "y": "1967",
+      "s": 1967,
+      "d": "Sixty percent of that year's harvest shipped from Kingston's port to Japan, marking the Japan trade.",
+      "src": "https://en.wikipedia.org/wiki/Jamaican_Blue_Mountain_Coffee"
+    },
+    {
+      "n": "Record Japan shipment",
+      "y": "1967",
+      "s": 1967,
+      "d": "The largest direct shipment to date, 1,400 bags, was dispatched on January 9.",
+      "src": "https://past.jamaica-gleaner.com/article/commentary/20240501/elizabeth-morgan-jamaicas-production-and-export-coffee-potential-and?qt-article_image_video=0"
+    },
+    {
+      "n": "JACRA takes over",
+      "y": "2018",
+      "s": 2018,
+      "d": "JACRA replaced the Coffee Industry Board and now oversees licensing and the Blue Mountain mark.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    },
+    {
+      "n": "Coffee Day recognised",
+      "y": "2019",
+      "s": 2019,
+      "d": "Japan recognised the first Jamaican Blue Mountain Coffee Day on January 9.",
+      "src": "https://en.wikipedia.org/wiki/Jamaican_Blue_Mountain_Coffee"
+    },
+    {
+      "n": "Hurricane Melissa damage",
+      "y": "2025",
+      "s": 2025,
+      "d": "Hurricane Melissa destroyed about 40% of the mature Blue Mountain crop.",
+      "src": "https://jamaicansi.com/explore.html?section=recommendations&topic=cafes"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:jm-074bc661"}
+}

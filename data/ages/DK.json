@@ -1,0 +1,520 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#ebe0c5",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "x": [["jacket", "#8a6a4a"], ["apron", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "round",
+        "e": "#3b3a40",
+        "b": 2,
+        "x": [["jacket", "#8a6a4a"], ["vest", "#5f6672"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "brick",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "row",
+        "w": "tin",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#80593c", "n": 4},
+      "b": {"k": "galleon"},
+      "say": {
+        "w": [
+          "",
+          "Særk beneath a plain wool skirt, linen blouse and short wool jacket, with an apron; linen cap over tucked hair, wool stockings and leather shoes, little or no jewellery.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "",
+          "Linen shirt, wool doublet or short jacket and knee breeches, wool stockings, leather shoes; a plain cap or broad-brimmed felt hat, short hair and a modest beard.",
+          "B",
+          [55]
+        ],
+        "h": [
+          "Bindingsværkshus",
+          "Narrow one- or two-storey timber frame with brick-filled, often limewashed panels, small wood-framed doors and windows, steep red-tile roof; occasional rear thatch.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Kro",
+          "A narrow two-storey timber-and-brick inn, pale limewashed panels between dark beams, steep red-tiled roof, street door and small wood-framed windows; a small iron wall lantern.",
+          "B",
+          [51, 52]
+        ],
+        "l": ["Bondevogn", "An un-sprung, four-wheeled wooden farm cart drawn by a horse, plain brown wood.", "C", [56, 57]],
+        "b": ["Koffardiskib", "Round-sterned, broad-bellied cargo fluyt, dark timber hull.", "C", [56, 57]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "skirt",
+        "d": "#2f4568",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#dccaa4",
+        "f": "clog",
+        "x": [["vest", "#8a6a4a"], ["shawl", "#e3cf9f"], ["apron", "#efe4c9"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "p": "stripe",
+        "l": "breeches",
+        "d": "#4b6fa0",
+        "q": "print",
+        "h": "round",
+        "e": "#f6f0e1",
+        "f": "clog",
+        "x": [["jacket", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["chi", "yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eed9a0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "d": "#f3ead6",
+        "x": ["chi"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Bondekone",
+          "Linen særk under a dark-blue wool skirt and bodice or trøje, with apron and shawl; hair covered by a cap, wool stockings and wooden clogs; coarse homespun working clothes.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Bonde",
+          "White vadmel jacket, blue-and-white striped undershirt, vadmel or leather knee breeches, multicoloured blue-red-white cap, blue or white stockings and wooden clogs; plain rural working dress.",
+          "B",
+          [54, 62]
+        ],
+        "h": [
+          "Baghus",
+          "Compact courtyard dwelling in a crowded Copenhagen block; a modest flat could be one room with a little kitchen and open chimney, beneath a pitched roof, with small regular windows and plain plaster.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Kaffehus",
+          "Three storeys over a cellar, pale-yellow plastered frontage, white-trimmed regular windows, street door, red tiled pitched roof with dormers and chimney; compact Copenhagen frontage.",
+          "B",
+          [58, 59]
+        ],
+        "l": [
+          "Bondevogn",
+          "Unsprung horse-drawn farm wagon with four heavy disc wheels for crops and firewood.",
+          "B",
+          [64, 65]
+        ],
+        "b": ["", "Small sailing vessel serving Danish ports.", "B", [64, 65]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#433f49", "l": "skirt", "d": "#7c5a44", "n": "M", "r": "bun"},
+      "m": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "h": "cap",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["jacket", "#8a7560"]]
+      },
+      "h": {
+        "n": 5,
+        "p": "block",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "s"
+      },
+      "t": ["kettle", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Kjole",
+          "A wool or cotton day dress with a fitted waist and mid-calf skirt, under a dark poplin coat buttoned high; blouse, softly waved pinned hair, no hat indoors, low leather shoes, small brooch.",
+          "B",
+          [41]
+        ],
+        "m": [
+          "Arbejdstøj",
+          "A cotton work shirt under dark denim overalls, straight sturdy trousers and a hard-wearing jacket; flat cloth cap, short combed hair, clean-shaven face, heavy black leather lace-up shoes.",
+          "B",
+          [68, 66]
+        ],
+        "h": [
+          "Etagelejlighed",
+          "A cramped two-room flat for a working family in a multi-storey block; exposed red or yellow brick, simple rectangular windows, and a pitched roof tiled or covered in eternit.",
+          "B",
+          [66, 67]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "long",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "",
+          "Bareheaded, loose hair; a plain cotton T-shirt beneath a light jacket, straight blue jeans and white low sneakers; small gold hoop earrings.",
+          "B",
+          [75, 76]
+        ],
+        "h": [
+          "Parcelhus",
+          "Detached one-storey family house, usually red or yellow brick, low-pitched gable roof, broad garden-facing windows, sheltered-side entrance and a private garden.",
+          "B",
+          [73, 74]
+        ],
+        "s": [
+          "Coffee Collective",
+          "Ground-floor café in Pasteurs Tårn, with six-metre floor-to-ceiling glass windows, raw concrete walls, Douglas-fir furnishings and a tiled counter; pale, wood-toned and grey street frontage.",
+          "A",
+          [71, 72]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "home",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "brick",
+        "c": "#9a5238",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "point", "h": "scroll", "w": 0}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#433f49",
+        "h": "round",
+        "e": "#2f2b30",
+        "r": "long",
+        "x": [["vest", "#433f49"], ["cloak", "#2f2b30"]]
+      },
+      "sex": "m",
+      "th": ["book", "ink", "lamp"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "chairs"],
+      "nm": "Anatomy House, Copenhagen",
+      "wd": "den giver Madlyst og gjør aarvaagen",
+      "at": [55.676, 12.568],
+      "say": {
+        "p": [
+          "Anatomy House, Copenhagen",
+          "A compact, three-bay, two-storey university wing in red-brown brick, steep red-tile roof, central plank door and small leaded windows; Vor Frue Church across the lane, university court to one side, paving underfoot.",
+          "C",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One man, Bartholin, sits writing: long natural hair beneath a black scholar's cap; white linen ruff, black cloak over dark doublet, breeches, wool stockings and leather shoes; a quill in his right hand.",
+          "B",
+          [28, 30]
+        ],
+        "t": [
+          "Thomas Bartholin's letter",
+          "A goose quill and penknife, dark ink in a small ceramic inkwell, oak writing board, and one tallow candle in an iron holder beside the writer.",
+          "C",
+          [28, 31]
+        ],
+        "x": [1, "1665, first mention rather than proven arrival.", [28, 1]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "point", "h": "ledger", "w": 0, "r": "clerk"}, {"g": "walk", "w": 0}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "round",
+        "e": "#3b3a40",
+        "x": [["frock", "#7d5636"], ["vest", "#433f49"]]
+      },
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["ledger", "sack"],
+      "l_l": {"k": "handcart"},
+      "sky": "grey",
+      "wx": ["wind"],
+      "snd": ["pen", "ship", "chairs", "gulls"],
+      "nm": "Øresund Toll Chamber, Helsingør",
+      "at": [56.036, 12.614],
+      "say": {
+        "p": [
+          "Øresund Toll Chamber, Helsingør",
+          "At Strandgade's east end, a compact, two-storey, three-bay masonry house with steep red-tile gable, small leaded windows and plank door; the quay and Sound lie beyond, close town fronts behind, packed sand and cobbles underfoot.",
+          "C",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Three men: the shipmaster declares the parcel, a toll clerk writes, one porter carries it. Master in dark wool doublet, linen shirt, breeches, stockings, felt hat, leather shoes; clerk in black gown, white linen collar and cap.",
+          "C",
+          [34, 35]
+        ],
+        "t": [
+          "Six-pound coffee lot",
+          "One small, tied hemp-cloth sack, about 3 kg and forearm-long, unmarked; a wooden handcart with iron-rimmed wheels stands by.",
+          "C",
+          [34, 36]
+        ],
+        "x": [1, "17 March 1681, not the sometimes-repeated 1682; destination Copenhagen, toll at Helsingør.", [34, 37]]
+      }
+    },
+    "2": {
+      "who": [{"g": "point", "h": "scroll", "w": 0, "r": "priest"}, {"g": "point", "r": "keeper"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "felt",
+        "e": "#6b5a45",
+        "x": [["frock", "#d9c8a2"], ["vest", "#ebe0c5"]]
+      },
+      "no": ["espresso"],
+      "th": ["scroll", "crate", "stamp", "sign", "pot", "handmill"],
+      "sky": "grey",
+      "snd": ["paper", "chairs", "bell"],
+      "at": [55.682, 12.571],
+      "say": {
+        "w": [
+          "",
+          "One priest reads from the pulpit; parishioners—a man and a woman—listen. Priest: black gown, white pleated collar, dark hair, open book.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "1783 ordinance",
+          "Black-printed paper leaf in old Danish type, held open; royal wording and Christian R. signature under signet seal.",
+          "B",
+          [38, 1]
+        ],
+        "x": [0, "Christian VII’s order, 12 March 1783, Copenhagen.", [38, 40]]
+      }
+    },
+    "3": {
+      "who": [{"g": "point", "w": 1}, {"g": "serve", "h": "box", "r": "grocer"}, {"g": "point", "h": "pot", "w": 0}],
+      "pw": {
+        "g": "blouse",
+        "c": "#433f49",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "M",
+        "h": "kerchief",
+        "e": "#dbb79c",
+        "r": "bun"
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#b7c6b0",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "cap",
+        "e": "#8a5a38",
+        "x": [["frock", "#433f49"]]
+      },
+      "no": ["espresso"],
+      "th": ["letter", "tins", "pot", "cups", "lamp"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["chairs", "bell", "grinder", "beans"],
+      "wd": "Hele landet dufter i dag af kaffe",
+      "at": [55.679, 12.571],
+      "say": {
+        "w": [
+          "",
+          "A short queue waits; a woman steps to the counter as a man holds place. Woman: dark poplin coat over blouse and skirt, stockings, leather shoes, scarf over pinned hair, card in hand.",
+          "B",
+          [41, 42]
+        ],
+        "t": [
+          "Coffee ration card",
+          "Palm-sized cream paper sheet, rows of perforated coupons, beside an opened cylindrical metal tin; Rich’s mixed with real beans in a small enamel pot and cup; empty tins under counter, simple electric pendant lamp above.",
+          "B",
+          [43, 1]
+        ],
+        "x": [0, "Denmark: coffee rationing ended 1 October 1952.", [44, 42]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "founder"}, {"g": "point", "h": "scoop", "r": "founder"}],
+      "th": ["sack", "bottle"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["fire", "steam", "machine", "wheels"],
+      "nm": "Coffee Collective’s Kastrup roastery, Kastrup",
+      "sg": "Coffee Collective",
+      "say": {
+        "p": [
+          "Coffee Collective’s Kastrup roastery, Kastrup",
+          "A low, single-storey industrial shed, broad plain metal frontage, one wide garage door, a few high windows and shallow sheet-metal roof; grey walls, bare service yards on either side, concrete loading apron.",
+          "B",
+          [45, 46]
+        ]
+      }
+    },
+    "5": {
+      "who": [
+        {"g": "serve", "h": "filter", "r": "barista"},
+        {"g": "lift", "h": "cup", "r": "visitor"},
+        {"g": "pour", "h": "cup", "r": "competitor"}
+      ],
+      "th": ["scale", "espresso", "grinder2", "bottle", "branch"],
+      "sky": "day",
+      "wx": ["rain"],
+      "snd": ["grinder", "steam", "market", "voices"],
+      "wd": "World of Coffee Copenhagen",
+      "at": [55.638, 12.579],
+      "say": {
+        "t": [
+          "Acaia Brew Bar",
+          "Counter-height black-and-white display table with scales, Orbit grinder and Orion bean dosers; Origami cone brewers pour filter coffee into cups while a Slim Jim espresso machine pulls shots; nearby BUNN slush dispenser pours vivid red-and-yellow fruit drinks; flat cardboard tree signs.",
+          "A",
+          [47, 48]
+        ],
+        "x": [0, "2024, Bella Center Copenhagen.", [49, 50]]
+      }
+    }
+  },
+  "f": [
+    [1625, 9999, "flag-of-denmark", "Dannebrog, Danish royal/state flag", 1],
+    [1625, 9999, "flag-of-denmark-state", "Dannebrog, state flag", 1],
+    [1635, 1681, "flag-of-denmark", "Dannebrog, rectangular merchant flag", 4],
+    [1854, 9999, "flag-of-denmark", "Dannebrog, national flag", 0],
+    [2000, 9999, "flag-of-denmark", "Dannebrog (national flag)", 0],
+    [2000, 9999, "flag-of-denmark-state", "Dannebrog (state flag)", 1]
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "iso": "LC",
+  "name": "Saint Lucia",
+  "region": "Americas",
+  "sub": "Caribbean",
+  "grows": "yes",
+  "culture": "Coffee reached Saint Lucia from Martinique in the 1700s, when French immigrant farmers established plantations. By 1775, about 11,500 acres grew coffee, and with Martinique the islands supplied half of Europe's arabica. Sugar cane later replaced coffee, leaving small highland farms and a revived specialty scene.",
+  "cultureSrc": "https://www.leverriercoffee.com/coffee-history",
+  "growing": "Government agricultural data reported less than 25 coffee acres islandwide and local purchases of 17.73 kg of fresh coffee beans in 2013, with yield under one metric tonne per acre.",
+  "growingSrc": "https://faolex.fao.org/docs/pdf/stl239215.pdf",
+  "capital": "Castries",
+  "lang": "en-GB",
+  "top": 647,
+  "intro": {"year": "1734", "sort": 1734, "frm": "martinique"},
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Soufrière, Migny and Micoud areas",
+      "note": "Grown on small highland and rainforest farms; heritage trees are described as dating to the 1700s.",
+      "src": "https://www.leverriercoffee.com/coffee-history",
+      "shape": "arabica"
+    },
+    {
+      "n": "Typica lineage",
+      "sp": "Coffea arabica",
+      "where": "Saint Lucia",
+      "note": "Traditional Caribbean arabica lineage introduced through Martinique in the 18th century.",
+      "src": "https://varieties.worldcoffeeresearch.org/arabica-2/history-of-arabica",
+      "shape": "typica"
+    },
+    {
+      "n": "SL-28",
+      "sp": "Arabica",
+      "where": "Migny, Soufrière district",
+      "note": "Performed well in the farm’s high-humidity conditions despite being developed for drier places such as Kenya.",
+      "src": "https://linkedin.com/company/le-verrier-coffee-roasters",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:anse-ger-micoud-saint-lucia",
+      "n": "Anse Ger / Micoud",
+      "x": 1.533,
+      "y": -2.834,
+      "area": "Anse Ger, Micoud, east coast",
+      "harvest": "Hand-picked at peak ripeness; processed within 24 hours",
+      "proc": "Wet method, washed and sun-dried using natural methods",
+      "vars": "Arabica",
+      "cup": "Smoky, fruity, smooth and non-bitter",
+      "near": "Anse Ger",
+      "lat": 13.79775,
+      "lon": -60.9164,
+      "visit": "NobleTree offers coffee and cocoa tours, shop and tastings by appointment",
+      "src": "https://nobletreecoffecocoa.com/learn-more-about-us"
+    },
+    {
+      "id": "region:balenbouche-estate-saint-lucia",
+      "n": "Balenbouche Estate",
+      "x": -1.633,
+      "y": -3.447,
+      "area": "Between Choiseul and Vieux Fort, south of the island",
+      "vars": "Historically coffee, then sugar and rum",
+      "near": "Choiseul",
+      "lat": 13.77273,
+      "lon": -61.04931,
+      "visit": "Self-guided visit for US$10 per person; guided if booked ahead",
+      "src": "https://www.heatheronhertravels.com/st-lucia-botanical-gardens/"
+    },
+    {
+      "id": "region:historic-soufriere-coffee-belt-saint-lucia",
+      "n": "Historic Soufrière coffee belt",
+      "x": -1.806,
+      "y": -1.401,
+      "area": "Zenon, Rabot and Ravine Clair, Soufrière",
+      "near": "Soufrière",
+      "lat": 13.85616,
+      "lon": -61.0566,
+      "visit": "Recognised as the main historic coffee-growing area around Soufrière",
+      "src": "https://writeups24.com/news/saint-lucia-dy-pm-hillarie-attends-tourism-product-and-economic-development-program"
+    },
+    {
+      "id": "region:migny-fond-st-jacques-saint-lucia",
+      "n": "Migny / Fond St. Jacques",
+      "x": -1.806,
+      "y": -1.401,
+      "area": "Migny, northeast of Edmund Forest Reserve, Soufrière district",
+      "alt": "1,950 ft average",
+      "proc": "State-of-the-art farm processing; organic principles",
+      "vars": "Arabica",
+      "near": "Soufrière",
+      "lat": 13.85616,
+      "lon": -61.0566,
+      "visit": "Farm opens weekdays 11:00–16:00 and Saturday 11:00–14:00",
+      "src": "https://www.leverriercoffee.com/"
+    },
+    {
+      "id": "region:morne-coubaril-estate-saint-lucia",
+      "n": "Morne Coubaril Estate",
+      "x": -1.806,
+      "y": -1.401,
+      "area": "Morne Coubaril, close to Soufrière",
+      "vars": "Coffee grown with cocoa and copra",
+      "near": "Soufrière",
+      "lat": 13.85616,
+      "lon": -61.0566,
+      "visit": "Historical estate tour, zipwire and culinary experiences",
+      "src": "https://www.heatheronhertravels.com/st-lucia-botanical-gardens/"
+    },
+    {
+      "id": "region:qualibou-caldera-slopes-saint-lucia",
+      "n": "Qualibou Caldera slopes",
+      "area": "Slopes around the Qualibou Caldera",
+      "alt": "200–900 m",
+      "lo": 200,
+      "hi": 900,
+      "harvest": "Hand-picked ripe cherries; timing adjusted by slope and microclimate",
+      "proc": "Shade-grown, small-farm, hand-harvested and sun-dried",
+      "vars": "Arabica",
+      "cup": "Often floral and bright with citrus undertones",
+      "near": "Castries",
+      "lat": 13.9957,
+      "lon": -61.00614,
+      "visit": "Explore small family farms and micro-lot slopes around the caldera",
+      "src": "https://homebaristaguide.com/blog/why-st-lucias-coffee-is-a-niche-product-of-volcanic-slopes/",
+      "rough": 1
+    },
+    {
+      "id": "region:region-6-soufriere-basin-saint-lucia",
+      "n": "Region 6 Soufrière basin",
+      "x": -1.806,
+      "y": -1.401,
+      "area": "Soufrière basin including Sulphur Springs, Ravine Claire, Zenon and Diamond",
+      "near": "Soufrière",
+      "lat": 13.85616,
+      "lon": -61.0566,
+      "visit": "Agricultural region office at Tredu covers the Soufrière basin",
+      "src": "https://moaslu.govt.lc/region-6-sourfriere/"
+    },
+    {
+      "id": "region:south-western-smallholder-coffee-saint-lucia",
+      "n": "South-western smallholder coffee",
+      "area": "South-western part of the island, often within cocoa plantations",
+      "proc": "Small farmholder systems, commonly shade agro-forestry",
+      "vars": "Old trees, many over 50 years",
+      "near": "Castries",
+      "lat": 13.9957,
+      "lon": -61.00614,
+      "visit": "Seek local farmers and markets rather than a single estate",
+      "src": "https://faolex.fao.org/docs/pdf/stl239215.pdf",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:lc-9a502892",
+      "n": "Cocoa Tea",
+      "ing": "Grated cocoa stick, water, nutmeg, cinnamon and milk; sugar optional.",
+      "how": "Boil grated cocoa with spices for five minutes, add milk, strain and sweeten.",
+      "src": "https://www.thedailymeal.com/discovering-st-lucian-cocoa-tea/"
+    },
+    {
+      "id": "recipe:lc-321d3512",
+      "n": "Lucian Coffee",
+      "ing": "1.5 oz spiced rum, 1 oz coffee liqueur, 1/3 oz simple syrup, 3/4 oz espresso.",
+      "how": "Shake hard with ice, fine strain into a chilled coupe and garnish with three coffee beans.",
+      "src": "https://www.chairmansreserverum.com/cocktails/"
+    },
+    {
+      "id": "recipe:lc-c58a1f6d",
+      "n": "Spiced Coffee",
+      "ing": "1 oz Chairman's Spiced Rum, 1 oz Ti Tasse, 4 oz fresh hot coffee, whipped cream, 2–3 dashes cinnamon",
+      "how": "Mix rum, liqueur and hot coffee; top with whipped cream and cinnamon.",
+      "src": "https://otmslu.wixsite.com/onthemenu/spiced-coffee"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press",
+      "use": "Brews local mountain coffee at home and cafés.",
+      "src": "https://www.hotelchocolat.com/uk/blog/coffee/inspired-by-nature-coffee.html",
+      "m": "press"
+    },
+    {
+      "n": "Coalpot",
+      "use": "Traditional clay stove used for roasting coffee.",
+      "src": "http://interpretingceramics.com/issue010/articles/05.htm",
+      "std": "Charcoal brazier",
+      "m": "brazier"
+    },
+    {
+      "n": "Kawaf",
+      "use": "Creole carafe for serving drinks.",
+      "src": "http://interpretingceramics.com/issue010/articles/05.htm",
+      "m": "server"
+    },
+    {
+      "n": "Kettle",
+      "use": "Heating water for coffee or cocoa drinks.",
+      "src": "http://interpretingceramics.com/issue010/articles/05.htm",
+      "m": "kettle"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:lc-cafe_en_ville-laborie",
+      "n": "Café en Ville",
+      "city": "Laborie",
+      "kind": "Village café",
+      "t": "cafe",
+      "why": "Quiet southern café popular for daytime coffee and local breakfast.",
+      "order": "Breakfast coffee, pancakes or fresh juice",
+      "addr": "Church Street, Laborie LC11101",
+      "x": -0.364,
+      "y": -3.96,
+      "lat": 13.75184,
+      "lon": -60.99604,
+      "prec": "venue",
+      "hours": "Monday 8:00 am–4:00 pm; Friday–Saturday 8:00 am–7:30 pm; Tuesday–Thursday per listing; closed Sunday",
+      "reach": "Next to the church on the main road",
+      "bus": "Kennedy Highway Bus Stop (210 m)",
+      "said": "A clean, friendly church-side café with reliable coffee and varied breakfast plates.",
+      "saidSrc": "https://www.tripadvisor.ca/Restaurant_Review-g1163086-d25236059-Reviews-Cafe_En_Ville-Laborie_Laborie_Quarter_St_Lucia.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.751836%2C-60.996044",
+      "src": "https://www.tripadvisor.ca/Restaurant_Review-g1163086-d25236059-Reviews-Cafe_En_Ville-Laborie_Laborie_Quarter_St_Lucia.html"
+    },
+    {
+      "id": "venue:lc-rituals_coffee_shop-gros_islet",
+      "n": "Rituals Coffee Shop",
+      "city": "Gros Islet",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Busy marina café serving local cocoa tea and international espresso drinks.",
+      "order": "Americano, cocoa tea or Saint Lucian breakfast",
+      "addr": "Beausejour Rd",
+      "x": 0.63,
+      "y": 3.84,
+      "lat": 14.06984,
+      "lon": -60.95427,
+      "prec": "venue",
+      "web": "http://www.ritualscoffeehouse.com/",
+      "reach": "Baywalk Mall, Rodney Bay",
+      "bus": "Baywalk Mall Bus Stop (220 m)",
+      "said": "A cool Rodney Bay stop with dependable coffee, patio seating and a full lunch menu.",
+      "saidSrc": "https://www.postcard.inc/places/rituals-coffee-shop-rodney-bay-rodney-bay-4XKu5BFx0Qt",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=14.069837%2C-60.954266",
+      "src": "https://www.postcard.inc/places/rituals-coffee-shop-rodney-bay-rodney-bay-4XKu5BFx0Qt"
+    },
+    {
+      "id": "venue:lc-cafe_ole-gros_islet",
+      "n": "Café Ole",
+      "city": "Gros Islet",
+      "kind": "Waterside café",
+      "t": "cafe",
+      "why": "European-style marina café known for fresh coffee and waterfront views.",
+      "order": "Cappuccino, fresh pastry or fruit parfait",
+      "addr": "IGY Rodney Bay Marina",
+      "x": 0.764,
+      "y": 3.982,
+      "lat": 14.07563,
+      "lon": -60.94866,
+      "prec": "venue",
+      "hours": "Monday–Saturday 7:00 am–8:00 pm; Sundays and holidays 8:00 am–8:00 pm",
+      "web": "https://cafeolestlucia.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=14.075633%2C-60.948661",
+      "src": "https://cafeolestlucia.com/about/"
+    },
+    {
+      "id": "venue:lc-morne_coubaril_estate-soufriere",
+      "n": "Morne Coubaril Estate",
+      "city": "Soufrière",
+      "kind": "Historic plantation tour",
+      "t": "farm",
+      "why": "18th-century estate where coffee, cocoa and cane traditions are demonstrated.",
+      "order": "Historical estate tour with cocoa and coffee-house stop",
+      "addr": "Morne Coubaril Estate",
+      "x": -1.808,
+      "y": -1.634,
+      "lat": 13.84667,
+      "lon": -61.05669,
+      "prec": "venue",
+      "hours": "Tours every 30 minutes from 9:00 am to 3:00 pm",
+      "web": "https://mornecoubarilestate.com/",
+      "reach": "Above Soufrière; advance booking recommended",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.846669%2C-61.056685",
+      "src": "https://mornecoubarilestate.com/product/historical-estate-tour"
+    },
+    {
+      "id": "venue:lc-noble_tree_coffee_cocoa-micoud",
+      "n": "Noble Tree Coffee & Cocoa",
+      "city": "Micoud",
+      "kind": "Coffee and cocoa estate",
+      "t": "farm",
+      "why": "East-coast coffee museum, live roasting and 18th-century arabica heritage.",
+      "order": "Flat white, heritage coffee sampler or crop-to-cup tour",
+      "addr": "Anse Ger Desruisseaux Road, La Courville",
+      "x": 1.559,
+      "y": -2.833,
+      "lat": 13.79777,
+      "lon": -60.91533,
+      "prec": "address",
+      "hours": "10:00 am–3:00 pm; appointment only",
+      "web": "https://nobletreecoffecocoa.com/",
+      "reach": "10 minutes from the main airport; one scenic hour from cruise ports",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.797771%2C-60.915325",
+      "src": "https://nobletreecoffecocoa.com/"
+    },
+    {
+      "id": "venue:lc-rabot_estate_project_chocolat-soufriere",
+      "n": "Rabot Estate — Project Chocolat",
+      "city": "Soufrière",
+      "kind": "Working cacao and coffee estate",
+      "t": "farm",
+      "why": "Piton-view estate combining bookable coffee making with chocolate production.",
+      "order": "Coffee crop-to-cup combo or cacao-bar coffee",
+      "addr": "Hotel Road, Rabot",
+      "x": -1.658,
+      "y": -1.98,
+      "lat": 13.83257,
+      "lon": -61.05037,
+      "prec": "street",
+      "hours": "Daily 8:00 am–5:00 pm",
+      "web": "https://saintlucia.hotelchocolat.com/project-chocolat",
+      "reach": "On the far southwest coast near Soufrière; transport excluded from sessions",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Rabot%20Estate%20%E2%80%94%20Project%20Chocolat%2C%20Hotel%20Road%2C%20Rabot%2C%20Saint%20Lucia",
+      "src": "https://stluciachocolatetours.com/guides/rabot-estate-visit-what-the-day-looks-like/"
+    },
+    {
+      "id": "venue:lc-balenbouche_estate_heritage_site-laborie",
+      "n": "Balenbouche Estate Heritage Site",
+      "city": "Laborie",
+      "kind": "Heritage estate",
+      "t": "farm",
+      "why": "Family-run heritage site with historic coffee and sugar-estate remains.",
+      "order": "French-pressed coffee on the plantation-house veranda",
+      "x": -0.575,
+      "y": -3.033,
+      "lat": 13.78964,
+      "lon": -61.00488,
+      "prec": "city",
+      "hours": "8:00 am–6:00 pm, seven days",
+      "web": "http://www.balenbouche.com/",
+      "said": "Guests praised the authentic estate, warm hosts and memorable plantation breakfast.",
+      "saidSrc": "https://www.tripadvisor.ca/Attraction_Review-g2069260-d15042419-Reviews-Balenbouche_Estate_Heritage_Site-Sapphire_Laborie_Quarter_St_Lucia.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Balenbouche%20Estate%20Heritage%20Site%2C%20Laborie%2C%20Saint%20Lucia",
+      "src": "https://www.tripadvisor.ca/Attraction_Review-g2069260-d15042419-Reviews-Balenbouche_Estate_Heritage_Site-Sapphire_Laborie_Quarter_St_Lucia.html"
+    },
+    {
+      "id": "venue:lc-le_verrier_coffee-migny",
+      "n": "Le Verrier Coffee",
+      "city": "Migny",
+      "kind": "Specialty coffee farm",
+      "t": "farm",
+      "why": "Rainforest farm near Edmund Forest Reserve reviving a 1765 coffee site.",
+      "order": "Farm-grown arabica tasting",
+      "addr": "Edmund Forest Reserve Rd., Km 4",
+      "x": -0.921,
+      "y": -1.82,
+      "lat": 13.83907,
+      "lon": -61.01945,
+      "prec": "city",
+      "hours": "Weekdays 11:00 am–4:00 pm; Saturday 11:00 am–2:00 pm; closed Sunday",
+      "web": "https://www.leverriercoffee.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Verrier%20Coffee%2C%20Edmund%20Forest%20Reserve%20Rd.%2C%20Km%204%2C%20Saint%20Lucia",
+      "src": "https://www.leverriercoffee.com/community"
+    },
+    {
+      "id": "venue:lc-espresso_delight_758-castries",
+      "n": "Espresso Delight 758",
+      "city": "Castries",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Capital coffee shop with seasonal espresso and blended drinks.",
+      "order": "Pumpkin spice latte, frappe or espresso",
+      "addr": "Castries",
+      "x": -0.225,
+      "y": 2.363,
+      "lat": 14.0096,
+      "lon": -60.99024,
+      "prec": "city",
+      "web": "https://www.facebook.com/232916186566444/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Espresso%20Delight%20758%2C%20Castries%2C%20Saint%20Lucia",
+      "src": "https://www.foodyas.com/LC/Castries/232916186566444/Espresso-Delight-758"
+    },
+    {
+      "id": "venue:lc-jarday-la_tourney",
+      "n": "Jarday",
+      "city": "La Tourney",
+      "kind": "Coffee shop and ice-cream café",
+      "t": "cafe",
+      "why": "Cozy mall café pairing local coffee with in-house ice cream.",
+      "order": "Local coffee blend and seasonal ice cream",
+      "addr": "Gablewoods Mall, La Tourney",
+      "x": 0.576,
+      "y": -4.304,
+      "lat": 13.7378,
+      "lon": -60.95659,
+      "prec": "city",
+      "hours": "Monday–Saturday 7:30 am–7:30 pm; Sunday 9:00 am–4:00 pm",
+      "web": "https://www.instagram.com/jardayslu",
+      "reach": "Inside Gablewoods Mall",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Jarday%2C%20Gablewoods%20Mall%2C%20La%20Tourney%2C%20Saint%20Lucia",
+      "src": "https://evendo.com/locations/saint-lucia/laborie/shop/jarday"
+    }
+  ],
+  "towns": [
+    ["Gros Islet", 0.732, 3.763, 25210],
+    ["Castries", -0.604, 2.022, 20000],
+    ["Laborie", -0.061, -4.005, 6701],
+    ["Micoud", 1.924, -2.369, 3406],
+    ["Soufrière", -1.806, -1.401, 2918],
+    ["Anse Ger", 1.533, -2.834, 1471],
+    ["La Tourney", 0.576, -4.304, 0],
+    ["Migny", -0.921, -1.82, 0],
+    ["Rodney Bay", 0.732, 3.763, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.82], ["2020", 0.42], ["2021", 0.0], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Rainy-season preference",
+      "d": "Cocoa-based hot drinks are especially popular in the fall rainy season and are sweetened to taste.",
+      "src": "https://www.thedailymeal.com/discovering-st-lucian-cocoa-tea/"
+    },
+    {
+      "n": "Regional variation",
+      "d": "Family and regional recipes vary, with extra spices or accompaniments such as dasheen, breadfruit or sweet potatoes.",
+      "src": "https://www.thedailymeal.com/discovering-st-lucian-cocoa-tea/"
+    },
+    {
+      "n": "Saturday market ritual",
+      "d": "Soufrière’s big market runs Saturday mornings near the Fisheries Complex; hot spiced drinks and bakes are shared while shopping.",
+      "src": "https://www.travelandleisure.com/trip-ideas/island-vacations/st-lucia-where-to-eat"
+    }
+  ],
+  "words": [
+    {
+      "n": "Mwen vlé tak kafé, souplé",
+      "d": "I want some coffee, please.",
+      "use": "A polite request for coffee in Kwéyòl.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "gwiyé kafé",
+      "d": "To parch or roast.",
+      "use": "Describes roasting or parching coffee before grinding.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "kafé",
+      "d": "Coffee.",
+      "use": "Use it when asking for or naming a coffee drink.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "lèt konsèv",
+      "d": "Condensed milk.",
+      "use": "Request the sweet condensed milk often used with coffee or cocoa drinks.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "méwité sik",
+      "d": "To need or lack; this coffee needs sugar.",
+      "use": "A natural way to say the coffee needs sugar.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "pilon",
+      "d": "A mortar used for grinding coffee.",
+      "use": "Names traditional grinding equipment.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "pilé kafé",
+      "d": "To grind or pound.",
+      "use": "Refers to grinding coffee beans.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    },
+    {
+      "n": "sik",
+      "d": "Sugar.",
+      "use": "Ask for or point to sugar when sweetening coffee.",
+      "src": "https://www.saintluciancreole.org/dictionary/KweyolDictionary.pdf"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Matcha and Coffee: Discovery Day",
+      "d": "Free coffee event with live barista demonstrations, tastings and creator talks at Orbtronics Innovation Hub.",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Rodney Bay, Gros Islet",
+      "x": 0.732,
+      "y": 3.763,
+      "src": "https://luma.com/3d1pksr4"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino in mid-range area",
+      "p": "EC$10",
+      "y": 2026,
+      "city": "Castries",
+      "src": "https://www.mylifeelsewhere.com/cost-of-living/castries-c3789"
+    },
+    {
+      "n": "Ground coffee per 250 g",
+      "p": "EC$17.89",
+      "y": 2026,
+      "city": "Saint Lucia",
+      "src": "https://www.numbeo.com/grocery-prices/country_result.jsp?country=Saint+Lucia"
+    },
+    {
+      "n": "NobleTree 150 g medium or dark roast",
+      "p": "US$16",
+      "y": 2026,
+      "city": "Anse Ger, Micoud",
+      "src": "https://nobletreecoffecocoa.com/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Boutik Kafé",
+      "city": "Gros Islet",
+      "d": "Buy small-batch roasted packaged coffee and brewing equipment; Saturday pop-up at JQ Rodney Bay Mall.",
+      "web": "https://www.boutikkafe.com/",
+      "src": "https://www.foodyas.com/LC/Gros-Islet/325902197580297/Boutik-Kaf%C3%A9"
+    },
+    {
+      "n": "Le Verrier Coffee",
+      "city": "Migny, Soufrière",
+      "d": "Buy pure arabica “Saint Lucia Medium Roast,” a specialty-coffee line from the farm.",
+      "web": "https://www.leverriercoffee.com/",
+      "src": "https://www.leverriercoffee.com/"
+    },
+    {
+      "n": "NobleTree Coffee & Cocoa",
+      "city": "Anse Ger, Micoud",
+      "d": "Buy 100% Saint Lucian medium or dark roast, Heritage Blend and coffee-chocolate souvenirs.",
+      "web": "https://nobletreecoffecocoa.com/",
+      "src": "https://nobletreecoffecocoa.com/"
+    },
+    {
+      "n": "Taste of Saint Lucia Coffee",
+      "city": "Pointe Seraphine",
+      "d": "Buy whole bean, ground coffee, local blends and roasted varieties under the national Taste mark.",
+      "web": "https://tasteofsaintlucia.com/",
+      "src": "https://tasteofsaintlucia.com/?portfolio=780-99"
+    }
+  ],
+  "history": [
+    {
+      "n": "Early plantations established",
+      "y": "1734",
+      "s": 1734,
+      "d": "Immigrant farmers from Martinique introduced coffee plants; various plantations were already established.",
+      "src": "https://www.leverriercoffee.com/coffee-history"
+    },
+    {
+      "n": "Plantations by 1734",
+      "y": "1734",
+      "s": 1734,
+      "d": "Coffee plantations were established on the island after Martiniquan immigrant farmers introduced coffee plants.",
+      "src": "https://www.leverriercoffee.com/coffee-history"
+    },
+    {
+      "n": "Le Verrier land first farmed",
+      "y": "1765",
+      "s": 1765,
+      "d": "Pierre Cartier and his wife Françoise farmed coffee on the land now used by Le Verrier.",
+      "src": "https://www.leverriercoffee.com/"
+    },
+    {
+      "n": "Peak colonial production",
+      "y": "1775",
+      "s": 1775,
+      "d": "About 11,500 acres held coffee trees; Saint Lucia and Martinique supplied half of Europe’s arabica consumption.",
+      "src": "https://www.leverriercoffee.com/coffee-history"
+    },
+    {
+      "n": "Peak production",
+      "y": "1775",
+      "s": 1775,
+      "d": "Saint Lucia and Martinique produced about half the arabica coffee consumed in Europe.",
+      "src": "https://www.leverriercoffee.com/coffee-history"
+    },
+    {
+      "n": "Coffee abandoned",
+      "y": "1834",
+      "s": 1834,
+      "d": "Plantations largely switched to sugar cane, ending most commercial coffee cultivation.",
+      "src": "https://www.leverriercoffee.com/coffee-history"
+    },
+    {
+      "n": "Viking Traders restarts coffee",
+      "y": "1979",
+      "s": 1979,
+      "d": "Viking Traders began growing local coffee plants and processing and roasting them traditionally on site.",
+      "src": "https://bunaa.de/en/st-lucia-2/"
+    },
+    {
+      "n": "Modern commercial restart",
+      "y": "2022",
+      "s": 2022,
+      "d": "Olmedo Villa’s venture recommenced commercial coffee production in Migny, with about 13,000 plants planned by 2024.",
+      "src": "https://writeups24.com/news/saint-lucia-dy-pm-hillarie-attends-tourism-product-and-economic-development-program"
+    },
+    {
+      "n": "Renewed production",
+      "y": "2022",
+      "s": 2022,
+      "d": "Commercial production was recommenced at Migny, Soufrière, with the “La Verrier” brand planned.",
+      "src": "https://writeups24.com/news/saint-lucia-dy-pm-hillarie-attends-tourism-product-and-economic-development-program"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:lc-c58a1f6d"}
+}

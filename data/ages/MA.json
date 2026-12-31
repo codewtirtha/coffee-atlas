@@ -1,0 +1,296 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "boubou", "c": "#f6f0e1", "n": "L", "h": "veil", "e": "#f4ecda", "f": "sandal", "x": [["cloak", "#f4ecda"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "s": "s",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal",
+        "x": [["cloak", "#5f6672"]]
+      },
+      "h": {"n": 1, "p": "row", "f": 1, "w": "mud", "c": "#b0835a", "r": "flat", "o": "tiny", "x": ["tab"], "z": "s"},
+      "l": {"k": "camel", "c": "#80593c", "l": "bale"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Haik",
+          "A broad, coarse white wrap wound over head and body, folded across the brow and cheeks to veil most of the face; hair covered, bare lower legs, red leather mashaiat slippers; little visible jewellery.",
+          "B",
+          [46, 47]
+        ],
+        "m": [
+          "Jellab",
+          "A practical hooded, sack-shaped wool cloak with short sleeves, often dark or striped in the north; white turban, cropped hair and beard, loose trousers beneath, yellow leather slippers worn with heels folded down.",
+          "B",
+          [46, 48]
+        ],
+        "h": [
+          "Dar",
+          "Compact, adjoining town house, inward-facing around an open patio; plain earth or masonry walls, flat roof, a narrow street door and few outer windows, in pale limewash.",
+          "B",
+          [44, 45]
+        ],
+        "l": ["Camel", "A light-brown dromedary with a pack saddle and bundled goods for long hauls.", "B", [49, 50]],
+        "b": ["Barcasse", "A locally built wooden, oar-driven cargo boat.", "B", [49, 50]]
+      }
+    },
+    "1920": {
+      "w": {"g": "boubou", "c": "#dccaa4", "n": "L", "h": "veil", "e": "#2f2b30", "f": "sandal", "x": [["cloak", "#2f2b30"]]},
+      "m": {"g": "gown", "c": "#dbb79c", "n": "L", "l": "baggy", "d": "#f6f0e1", "s": "s", "b": 2, "f": "sandal"},
+      "h": {"n": 1, "p": "court", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Haik",
+          "A large wool or cotton wrap over head and body; beneath, a light-colored caftan with a sheer embroidered farajia; black leather babouches; hair and jewelry covered.",
+          "B",
+          [53, 54]
+        ],
+        "m": [
+          "Jellaba",
+          "Loose, ankle-length wool robe with hood, short sleeves and side slits, over a white cotton tchamir and baggy seroual; simple taguia, short hair, trimmed beard, leather working slippers.",
+          "B",
+          [48, 53]
+        ],
+        "h": [
+          "Dar",
+          "Compact 8×8 m white house, about three metres high, with two rooms around a small courtyard and few small openings set high on the street wall; flat roof.",
+          "B",
+          [51, 52]
+        ],
+        "l": ["Lorry", "Motor road-freight truck on rubber wheels, carrying goods.", "B", [55, 56]],
+        "b": ["", "Cargo ship at Casablanca port.", "B", [55, 56]]
+      }
+    },
+    "1960": {
+      "w": {"g": "gown", "c": "#eae0c8", "n": "L", "h": "veil", "e": "#dccaa4", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#8a7560", "r": "crop", "x": [["jacket", "#6f6558"]]},
+      "h": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "flat",
+        "o": "sash",
+        "x": ["ver", "tab"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Jellaba",
+          "Light, colorful, loose ankle-length robe of lighter cloth, hood over the hair; plain blouse and skirt beneath, leather babouches, little jewelry.",
+          "B",
+          [59, 60]
+        ],
+        "m": [
+          "Suit",
+          "Tailored blazer and trousers of durable cloth over a plain shirt; short uncovered hair, clean-shaven face, leather lace-up shoes.",
+          "B",
+          [61]
+        ],
+        "h": [
+          "Dar",
+          "Compact two-room attached dwelling, plastered masonry walls, street door and windows, a loggia and roof terrace; whitewashed, modest low-rise block.",
+          "B",
+          [57, 58]
+        ],
+        "l": ["Camion", "Small road-freight truck under 5.5-ton capacity, often heavily loaded.", "B", [62, 63]],
+        "b": ["", "Merchant cargo ship serving Casablanca port.", "B", [62, 63]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#ece1c8", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "b": 2},
+      "h": {"n": 1, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f7f0e0",
+        "r": "flat",
+        "o": "wide",
+        "x": ["awn", "tab"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["espresso", "c", "#5a8fb0"],
+      "say": {
+        "w": [
+          "Everyday city outfit",
+          "Blue denim jeans, a pale short-sleeved cotton top, uncovered hair tied back, flat sneakers and small earrings.",
+          "B",
+          [67, 68]
+        ],
+        "m": [
+          "Everyday city outfit",
+          "Straight blue jeans, a light cotton button shirt, short dark hair, neat stubble, bare head and dark lace-up shoes.",
+          "B",
+          [69, 70]
+        ],
+        "h": [
+          "Maison marocaine moderne",
+          "A compact one- or two-storey concrete house, pale cream plaster walls, flat roof and rectangular street-facing windows, with a plain painted façade.",
+          "B",
+          [65, 66]
+        ],
+        "s": ["Café", "A street-level shopfront with a broad glass façade and door.", "A", [64]],
+        "l": ["Camion", "White cab-over box lorry on black tires, carrying palletized goods.", "A", [71, 72]],
+        "b": ["Container ship", "Steel vessel with a dark hull and stacked multicoloured containers.", "A", [71, 72]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "works",
+      "b": {"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "shutter", "z": "s", "sh": 1},
+      "who": [{"g": "lift", "w": 0}],
+      "sex": "m",
+      "th": ["mortar", "sieve", "packets", "cups"],
+      "sky": "day",
+      "snd": ["sack", "market", "wheels", "voices"],
+      "nm": "Mawqaf coffee workshop, Tlemcen, Algeria",
+      "o": "DZ",
+      "at": [34.878, -1.315],
+      "say": {
+        "p": [
+          "Mawqaf coffee workshop, Tlemcen, Algeria",
+          "A narrow one-storey bay on the medina’s busiest lane, pale limewashed masonry and a flat terrace roof behind adjoining roofs; timber door, shuttered opening, dim grinding hall, shops close on both sides, caravansary beside it, stone paving.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "Worker",
+          "Hammou, 17, pounds roasted beans and sifts them. He wears a pale cotton or linen djellaba, loose linen trousers, red wool chechia and leather babouches; hair tucked under the cap; he grips the pestle, with sieve beside him.",
+          "B",
+          [31, 33]
+        ],
+        "x": [1, "Tlemcen, Algeria (not Morocco).", [31, 34]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {"n": 1, "p": "row", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "shutter", "z": "s", "sh": 1},
+      "who": [{"g": "lift", "w": 1}, {"g": "serve", "h": "tray", "w": 1}, {"g": "pour", "h": "scroll", "w": 1}],
+      "sex": "w",
+      "th": ["mortar", "tray", "packets"],
+      "sky": "day",
+      "snd": ["sack", "beans", "street", "voices"],
+      "nm": "Mawqaf coffee workshop, Tlemcen, Algeria",
+      "o": "DZ",
+      "at": [34.878, -1.315],
+      "say": {
+        "p": [
+          "Mawqaf coffee workshop, Tlemcen, Algeria",
+          "The same narrow one-storey medina shop, pale limewashed walls beneath a flat terrace roof; timber door and shuttered opening lead into the dim hall, shops press close on both sides, the caravansary beside it, stone lane underfoot.",
+          "B",
+          [31, 35]
+        ],
+        "w": [
+          "Five workers",
+          "Djelloul, 17, measures and blends coffees; four Beni Ournid women grind them by hand. The women wear plain cotton gandouras, loose trousers, white cotton haiks drawn back for work and leather slippers.",
+          "B",
+          [35, 33]
+        ],
+        "x": [1, "Tlemcen, Algeria (not Morocco).", [35, 34]]
+      }
+    },
+    "2": {
+      "who": [{"g": "wave", "w": 0}, {"g": "serve", "h": "box"}],
+      "no": ["packets"],
+      "th": ["bottle", "tray"],
+      "sky": "dawn",
+      "snd": ["fire", "steam", "machine", "wheels"],
+      "at": [34.681, -1.909],
+      "say": {"x": [1, "1956; first factory in Oujda, not Casablanca.", [36, 37]]}
+    },
+    "3": {
+      "in": "hall",
+      "who": [{"g": "serve", "h": "scroll"}, {"g": "stamp", "h": "stamp"}],
+      "no": ["cups", "trophy"],
+      "th": ["letter"],
+      "sky": "day",
+      "snd": ["pen", "paper", "sack"],
+      "say": {"x": [1, "1976; collective roasters’ letter, not a prize ceremony.", [38]]}
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "serve", "h": "box", "r": "operator"}, {"g": "stamp", "h": "stamp"}],
+      "no": ["roaster"],
+      "th": ["packets", "stamp", "siphon"],
+      "sky": "day",
+      "snd": ["machine", "steam", "type"],
+      "at": [33.573, -7.59],
+      "say": {"x": [0, "1979; Casablanca, Morocco.", [37, 34]]}
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "stone",
+        "c": "#f7f0e0",
+        "r": "flat",
+        "o": "arch",
+        "x": ["arc", "orn", "stp"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "r": "host"}, {"g": "drink", "h": "cup", "r": "barista"}],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Musée Mohammed VI d’Art Moderne et Contemporain, Rabat",
+      "at": [34.015, -6.833],
+      "say": {
+        "p": [
+          "Musée Mohammed VI d’Art Moderne et Contemporain, Rabat",
+          "Broad two-storey frontage, white walls, flat roofline under a blue cornice, stacked double arcades and tall horseshoe entrance; landscaping on both sides, steps and a pale-stone forecourt.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "2024; Rabat, Morocco.", [41, 40]]
+      }
+    }
+  },
+  "f": [
+    [1860, 1912, "flag-of-morocco-16661915", "Alaouite Sultanate flag", 0],
+    [1907, 1912, "flag-of-france", "French flag", 0],
+    [1909, 1912, "flag-of-spain-17851873-18751931", "Spanish flag", 0],
+    [1912, 1912, "flag-of-spanish-morocco-1912-1937", "Merchant flag of Morocco under the Spanish protectorate", 4],
+    [1915, 9999, "flag-of-morocco", "Moroccan national flag", 0],
+    [1919, 1956, "merchant-flag-of-french-morocco", "Merchant flag of the French protectorate in Morocco", 4],
+    [1937, 1956, "merchant-flag-of-spanish-morocco", "Merchant flag of Spanish Morocco", 4],
+    [1953, 1957, "flag-of-the-tangier-international-zone", "Merchant flag of the Tangier International Zone", 4],
+    [2000, 9999, "flag-of-morocco", "Moroccan national flag", 0]
+  ],
+  "far": {
+    "DZ": {
+      "n": "Algeria",
+      "r": "Africa",
+      "s": "Northern Africa",
+      "l": "ar",
+      "la": 27.397,
+      "g": "trial",
+      "f": [
+        [1830, 1962, "flag-of-france", "French tricolour", 0],
+        [1832, 1840, "flag-of-the-emirate-of-mascara", "Emirate of Abdelkader", 0],
+        [1962, 1962, "flag-of-france", "French flag", 0],
+        [1962, 1992, "flag-of-algeria", "Algerian national flag", 0],
+        [2000, 9999, "flag-of-algeria", "Flag of Algeria", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

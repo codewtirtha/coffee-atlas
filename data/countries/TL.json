@@ -1,0 +1,891 @@
+{
+  "iso": "TL",
+  "name": "Timor-Leste",
+  "region": "Asia",
+  "sub": "South-Eastern Asia",
+  "grows": "yes",
+  "culture": "Coffee was introduced under Portuguese rule in 1815 and overtook sandalwood as the colony's main export. It is central to household and ceremonial life; a freshly brewed cup is the first thing offered to a guest. The island's Híbrido de Timor, a natural arabica–robusta cross, became a global source of rust resistance. A specialty café scene has grown in Dili since independence.",
+  "cultureSrc": "https://www.timorcoffee.org/discover",
+  "growing": "2025 production rose 72% to 8,200 tonnes (MDF estimate); growing regions concentrated in Ermera (~45%), Ainaro, Aileu, Liquiçá, Manufahi and Bobonaro.",
+  "growingSrc": "https://marketdevelopmentfacility.org/wp-content/uploads/Insights-from-Timor-Lestes-2025-coffee-season-3.pdf",
+  "capital": "Dili",
+  "lang": "pt-PT",
+  "top": 2107,
+  "intro": {"year": "1815", "sort": 1815},
+  "beans": [
+    {
+      "n": "Híbrido de Timor (Timor Hybrid)",
+      "sp": "Arabica–Robusta cross",
+      "where": "Ermera and highlands",
+      "note": "Natural arabica–robusta cross; heavy body, low acidity, cocoa-forward; global rust-resistance source",
+      "src": "https://www.timorcoffee.org/discover",
+      "shape": "robusta"
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Shaded smallholder plots",
+      "note": "Old Portuguese-era heirloom; cleaner, floral, tea-like at elevation",
+      "src": "https://www.timorcoffee.org/discover",
+      "shape": "typica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Robusta–Arabica hybrid",
+      "where": "Mid-elevation slopes",
+      "note": "Renovation variety for yield and disease resistance; straightforward, sweet",
+      "src": "https://www.timorcoffee.org/discover",
+      "shape": "robusta",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Sarchimor",
+      "sp": "Coffea arabica hybrid",
+      "where": "Aileu, Manufahi, Ainaro, Liquiçá, Maubessi",
+      "note": "Rust-resistant hybrid planted via Quinta Portugal nurseries and found in DNA samples.",
+      "src": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Variety-Intelligence-and-Seed-Sector-Study-Timor-Leste-WCR.pdf",
+      "shape": "arabica",
+      "par": [["hybrid of", "Hybrido de Timor"], ["hybrid of", "Villa Sarchi"]]
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Ermera",
+      "note": "Legacy Portuguese-era Arabica variety in Ermera agroforestry gardens.",
+      "src": "https://doi.org/10.62321/issn.1000-1298.2025.9.4",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "National, lower elevations",
+      "note": "About 10% of 2016 production estimated; grown at lower elevations.",
+      "src": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Variety-Intelligence-and-Seed-Sector-Study-Timor-Leste-WCR.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Liberica",
+      "sp": "Coffea liberica",
+      "where": "Historical Timor-Leste",
+      "note": "Historical production, almost residual by 1975 and no longer in statistics.",
+      "src": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Variety-Intelligence-and-Seed-Sector-Study-Timor-Leste-WCR.pdf",
+      "shape": "liberica"
+    },
+    {
+      "n": "Hybrido de Timor",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea arabica"], ["hybrid of", "Coffea canephora (Robusta)"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:aileu-timor-leste",
+      "n": "Aileu",
+      "x": -0.29,
+      "y": 0.765,
+      "area": "Highlands between Dili and Maubisse; Quinta Portugal and Leopoldinho Mendoco",
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Shade smallholder processing; washed capacity noted nationally",
+      "vars": "Arabica; Sarchimor and Typica-Bourbon samples recorded",
+      "cup": "Quieter district; day-trip option close to Dili.",
+      "near": "Dili",
+      "lat": -8.55861,
+      "lon": 125.57361,
+      "visit": "Day trip from Dili; smaller farms give a closer look.",
+      "src": "https://stays.oftimor.com/why/coffee/"
+    },
+    {
+      "id": "region:ainaro-timor-leste",
+      "n": "Ainaro",
+      "x": -0.48,
+      "y": -0.507,
+      "area": "South-central highlands around Mt Ramelau; Missão and Ainaro town",
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Smallholder washing; specialty lot separation",
+      "vars": "Arabica; Sarchimor/Catimor mix recorded at Missão",
+      "cup": "Some of the most sought-after specialty lots.",
+      "near": "Ainaro",
+      "lat": -8.99241,
+      "lon": 125.50816,
+      "visit": "Producers such as Knua Hakmatek and Cocamau work on traceability.",
+      "src": "https://rezerva.tl/guide/coffee"
+    },
+    {
+      "id": "region:atsabe-timor-leste",
+      "n": "Atsabe",
+      "x": -0.799,
+      "y": -0.31,
+      "area": "Atsabe administrative post, Ermera municipality",
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Traditional smallholder washing",
+      "vars": "Older shade Arabica stands",
+      "cup": "Shade-grown trees, some decades old.",
+      "near": "Atsabe",
+      "lat": -8.925,
+      "lon": 125.39806,
+      "visit": "Road between Letefoho and Atsabe passes Bandeira Waterfall.",
+      "src": "https://rezerva.tl/guide/coffee"
+    },
+    {
+      "id": "region:ermera-timor-leste",
+      "n": "Ermera",
+      "x": -0.689,
+      "y": 0.28,
+      "area": "Gleno, Hatulia, Letefoho, Atsabe, Railaco",
+      "alt": "900–1,800 m",
+      "lo": 900,
+      "hi": 1800,
+      "harvest": "June–September",
+      "months": [6, 7, 8, 9],
+      "proc": "Fully washed, natural and honey",
+      "vars": "Híbrido de Timor, Typica, Catimor",
+      "cup": "Stone fruit and chocolate; washed-process mills well established.",
+      "near": "Gleno",
+      "lat": -8.72389,
+      "lon": 125.43611,
+      "visit": "Cooperative walks, wet mills and tastings near Gleno; arrange in advance.",
+      "src": "https://www.timorcoffee.org/discover"
+    },
+    {
+      "id": "region:hatulia-timor-leste",
+      "n": "Hatulia",
+      "x": -0.689,
+      "y": 0.28,
+      "area": "Hatulia administrative post, Ermera municipality",
+      "alt": "800–1,250 m",
+      "lo": 800,
+      "hi": 1250,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Traditional fermentation and drying; improved CCT methods nearby",
+      "vars": "Typica and Bourbon legacy Arabica",
+      "cup": "Low-yield older trees; agroforestry with banana and shade trees.",
+      "near": "Ermera (Gleno)",
+      "lat": -8.72389,
+      "lon": 125.43611,
+      "src": "https://doi.org/10.62321/issn.1000-1298.2025.9.4"
+    },
+    {
+      "id": "region:letefoho-timor-leste",
+      "n": "Letefoho",
+      "x": -0.689,
+      "y": 0.28,
+      "area": "Letefoho town, Ermera municipality",
+      "alt": "1,500 m",
+      "lo": 1500,
+      "hi": 1500,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed; cooperative drying patios",
+      "vars": "Arabica smallholder lots",
+      "cup": "Brighter, citric, clean body from smallholder direct-trade lots.",
+      "near": "Ermera (Gleno)",
+      "lat": -8.72389,
+      "lon": 125.43611,
+      "visit": "Cooperative café, homestay and two-day loop via Aileu and Maubisse.",
+      "src": "https://stays.oftimor.com/why/coffee/"
+    },
+    {
+      "id": "region:liquica-timor-leste",
+      "n": "Liquiçá",
+      "x": -0.962,
+      "y": 0.68,
+      "area": "Fazenda Algarve and Pahata, Liquiçá municipality",
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Smallholder washing",
+      "vars": "Sarchimor, Typica-Bourbon and Robusta-gene samples",
+      "cup": "Mixed older Arabica and introduced rust-resistant genetics.",
+      "near": "Likisá",
+      "lat": -8.5875,
+      "lon": 125.34194,
+      "src": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Variety-Intelligence-and-Seed-Sector-Study-Timor-Leste-WCR.pdf"
+    },
+    {
+      "id": "region:manufahi-timor-leste",
+      "n": "Manufahi",
+      "x": -0.08,
+      "y": -0.546,
+      "area": "Julio Barros area, Manufahi municipality",
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Smallholder washing",
+      "vars": "Sarchimor/Catimor mix",
+      "cup": "Catimor/Sarchimor mixtures recorded in DNA sampling.",
+      "near": "Manufahi (Same)",
+      "lat": -9.00581,
+      "lon": 125.64617,
+      "src": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Variety-Intelligence-and-Seed-Sector-Study-Timor-Leste-WCR.pdf"
+    },
+    {
+      "id": "region:maubessi-timor-leste",
+      "n": "Maubessi",
+      "area": "Maubessi / Parcic / Cocamau area",
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Smallholder washing",
+      "vars": "Sarchimor and Typica-Bourbon samples",
+      "cup": "Smallholder Arabica with Sarchimor and Typica-Bourbon genetics.",
+      "near": "Dili",
+      "lat": -8.55861,
+      "lon": 125.57361,
+      "src": "https://library.sweetmarias.com/wp-content/uploads/2020/08/Variety-Intelligence-and-Seed-Sector-Study-Timor-Leste-WCR.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:maubisse-timor-leste",
+      "n": "Maubisse",
+      "x": -0.48,
+      "y": -0.507,
+      "area": "Maubisse ridge, Ainaro municipality",
+      "alt": "1,400–1,800 m",
+      "lo": 1400,
+      "hi": 1800,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed at established mills",
+      "vars": "Arabica; Hibrido de Timor noted regionally",
+      "cup": "Stone fruit body with milk-chocolate finish.",
+      "near": "Ainaro",
+      "lat": -8.99241,
+      "lon": 125.50816,
+      "visit": "Pousada de Maubisse pours single-origin; CCT farms reachable from town.",
+      "src": "https://stays.oftimor.com/why/coffee/"
+    },
+    {
+      "id": "region:railaco-timor-leste",
+      "n": "Railaco",
+      "x": -0.689,
+      "y": 0.28,
+      "area": "Railaco administrative post, Ermera municipality",
+      "alt": "800–1,250 m",
+      "lo": 800,
+      "hi": 1250,
+      "harvest": "May–September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Traditional smallholder processing",
+      "vars": "Typica and Bourbon legacy Arabica",
+      "cup": "Older low-yield Arabica in mixed agroforestry gardens.",
+      "near": "Ermera (Gleno)",
+      "lat": -8.72389,
+      "lon": 125.43611,
+      "src": "https://doi.org/10.62321/issn.1000-1298.2025.9.4"
+    },
+    {
+      "id": "region:viqueque-timor-leste",
+      "n": "Viqueque",
+      "x": 2.002,
+      "y": -0.113,
+      "area": "Mundo Perdido, Viqueque municipality",
+      "alt": "High-altitude plateau",
+      "proc": "Traditional organic by default; small washed stations being introduced",
+      "vars": "Old heirloom Arabica Typica and locally adapted varieties",
+      "cup": "Bright citric or malic acidity, floral, stone fruit, tea-like clarity.",
+      "near": "Viqueque",
+      "lat": -8.8575,
+      "lon": 126.36472,
+      "visit": "Remote; many farms reached on foot or motorcycle, hyper-local micro-lots.",
+      "src": "https://news.caffelleria.com/blog/articles/details/Viqueque-Mzg4"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:tl-e1610b2b",
+      "n": "Café Aileu manual brew (barista Zeviano Freitas)",
+      "ing": "15g coffee, 230g water",
+      "how": "Manual brew: boil water 2–2.5 min, pour over ground coffee controlling contact time to avoid burning/acidicity",
+      "src": "https://jtm.com.mo/actual/zeviano-freitas-barista-ensina-os-clientes-fazer-cafe/"
+    },
+    {
+      "id": "recipe:tl-ab27d2c9",
+      "n": "Cinnamon coffee drip",
+      "ing": "13g roasted Atsabe arabica coffee, 2g roasted cinnamon.",
+      "how": "Grind, mix with cinnamon, pack 15g in a drip bag and brew with hot water.",
+      "src": "https://doi.org/10.51703/bm.v5i0.117"
+    },
+    {
+      "id": "recipe:tl-2c55e3dd",
+      "n": "Herbal ginger coffee drip",
+      "ing": "13g roasted Atsabe arabica coffee, 2g roasted ginger.",
+      "how": "Grind, mix with ginger, pack 15g in a drip bag and brew with hot water.",
+      "src": "https://doi.org/10.51703/bm.v5i0.117"
+    },
+    {
+      "id": "recipe:tl-88e67a53",
+      "n": "Kafé Timor (traditional home brew)",
+      "ing": "Coffee 3 tbsp (medium-fine grind), water 400ml, sugar to taste (serves 2)",
+      "how": "Boil water, off heat add ground coffee and stir, warm low 1–2 min, rest 3 min for grounds to settle, pour clear coffee and add sugar",
+      "src": "https://roru-recipes.com/en/recipes/tl-010.html"
+    },
+    {
+      "id": "recipe:tl-01048560",
+      "n": "Mocafé",
+      "ing": "Strong Timorese coffee, unsweetened chocolate, sugar.",
+      "how": "Reduce coffee to thick syrup, melt in chocolate and sugar; serve warm or over crushed ice.",
+      "src": "https://culturegate.org/country/one/area/id/170/post/food"
+    },
+    {
+      "id": "recipe:tl-83f7871a",
+      "n": "Timor 2in1 coffee",
+      "ing": "8.3g coffee, 6.7g sugar.",
+      "how": "Mix as a 15g instant sachet; dissolve in hot water.",
+      "src": "https://doi.org/10.51703/bm.v5i0.117"
+    },
+    {
+      "id": "recipe:tl-744c7649",
+      "n": "Timor 3in1 coffee",
+      "ing": "6g coffee, 5g sugar, 4g milk powder.",
+      "how": "Mix as a 15g instant sachet; dissolve in hot water.",
+      "src": "https://doi.org/10.51703/bm.v5i0.117"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Cloth/sock filter",
+      "use": "Reusable sock-shaped cotton filter for pour-over village brewing",
+      "src": "https://rezerva.tl/guide/coffee",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "kopisock"
+    },
+    {
+      "n": "Mortar and pestle",
+      "use": "Grinds roasted beans by hand",
+      "src": "https://www.parcic.org/activity/staff/column/timor_eat_16679.html",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Wok (Chinese frying pan)",
+      "use": "Roasts beans over an open fire",
+      "src": "https://www.parcic.org/activity/staff/column/timor_eat_16679.html",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "kazan"
+    },
+    {
+      "n": "Tin/shot glass cup",
+      "use": "Serves the strong, sweetened coffee",
+      "src": "https://roru-recipes.com/en/recipes/tl-010.html",
+      "std": "Cup, mug or glass",
+      "m": "mug",
+      "l": "metalcup"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:tl-agora_food_studio-dili",
+      "n": "Agora Food Studio",
+      "city": "Dili",
+      "kind": "Café/gastronomy studio",
+      "t": "cafe",
+      "why": "Experimental gastronomic incubator housing the country's certified best barista",
+      "order": "Flat white or cold brew; chocolate tart",
+      "addr": "Av. de Portugal, LELI English School, 3rd floor",
+      "x": -0.331,
+      "y": 0.79,
+      "lat": -8.55009,
+      "lon": 125.55968,
+      "prec": "venue",
+      "hours": "Tue–Sat 08:00–18:00",
+      "said": "Tucked off Av. de Portugal, popular and welcoming with consistently delicious flat whites",
+      "saidSrc": "https://www.travelinspired.co.nz/travel-articles/dili-coffee-hangouts-timor-leste/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.550092%2C125.559679",
+      "src": "https://www.travelinspired.co.nz/travel-articles/dili-coffee-hangouts-timor-leste/"
+    },
+    {
+      "id": "venue:tl-black_box_cafe-dili",
+      "n": "Black Box Café",
+      "city": "Dili",
+      "kind": "Café/late-night venue",
+      "t": "cafe",
+      "why": "By day a hidden café above a late-night club in Farol",
+      "order": "Flat white",
+      "addr": "R. Gov. José Celestino da Silva, behind Motael Church, Farol",
+      "x": -0.307,
+      "y": 0.786,
+      "lat": -8.55159,
+      "lon": 125.56791,
+      "prec": "venue",
+      "hours": "Daily 08:00–00:00",
+      "reach": "Up a flight of black iron steps, 2nd floor",
+      "bus": "Dragon Star Dock (450 m)",
+      "said": "Quiet, laid-back black-box space on a balcony, ideal for a flat white and a book",
+      "saidSrc": "https://www.travelinspired.co.nz/travel-articles/dili-coffee-hangouts-timor-leste/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.55159%2C125.567908",
+      "src": "https://www.travelinspired.co.nz/travel-articles/dili-coffee-hangouts-timor-leste/"
+    },
+    {
+      "id": "venue:tl-dili_vanilli-aileu",
+      "n": "Dili Vanilli",
+      "city": "Aileu",
+      "kind": "Organic coffee/vanilla farm and café",
+      "t": "farm",
+      "why": "Farm-to-cup coffee and vanilla in the Aileu highlands with farmstay",
+      "order": "Vanilla-infused coffee",
+      "addr": "Avenida Francisco Xavier do Amaral, Hularema, Seloi Malere",
+      "x": -0.316,
+      "y": 0.299,
+      "lat": -8.71764,
+      "lon": 125.56457,
+      "prec": "venue",
+      "web": "https://dilivanilli.com/",
+      "reach": "Good sealed road from Dili, ~1.5–2h via Taibessi bus station",
+      "said": "Working vanilla farm in the cool Aileu highlands with on-site shop and farm tours",
+      "saidSrc": "https://exploringtimor.com/aileu/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.717644%2C125.564574",
+      "src": "https://dilivanilli.com/"
+    },
+    {
+      "id": "venue:tl-kafe_atsabe_fomento-dili",
+      "n": "Kafé Atsabe (Fomento)",
+      "city": "Dili",
+      "kind": "Neighbourhood café (owner's own farm)",
+      "t": "farm",
+      "why": "Serves coffee from the owner's own Atsabe farm with rooftop seating",
+      "order": "Single-origin Atsabe coffee",
+      "addr": "Rua Fomento II, Comoro",
+      "x": -0.38,
+      "y": 0.774,
+      "lat": -8.55552,
+      "lon": 125.54253,
+      "prec": "address",
+      "hours": "Mon–Sat 07:00–23:30; Sun 12:30–23:30",
+      "said": "Three-storey neighbourhood café serving single-origin coffee from the owner's own farm",
+      "saidSrc": "https://www.easttimorguide.com/food/timor-coffee/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.555525%2C125.542527",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "id": "venue:tl-loja_cafe_aroma_timor-dili",
+      "n": "loja&cafe Aroma Timor",
+      "city": "Dili",
+      "kind": "Café and local-products shop",
+      "t": "cafe",
+      "why": "Sells hybrid local beans under the Bean Connect name and rare pour-over",
+      "order": "Espresso or pour-over; buy Bean Connect beans",
+      "addr": "Rua D Fernando No. 21, Colmera",
+      "x": -0.283,
+      "y": 0.769,
+      "lat": -8.55707,
+      "lon": 125.57599,
+      "prec": "street",
+      "hours": "Mon–Sat 07:30–20:00; Sun closed",
+      "web": "http://www.facebook.com/AromaTimor",
+      "reach": "Inside PATEO, next to Mike's Chicken",
+      "said": "Best coffee in Dili—thick, smooth, creamy espresso and homemade pumpkin cake",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g297517-d26349718-Reviews-Loja_cafe_Aroma_Timor-Dili_Dili_District.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=loja%26cafe%20Aroma%20Timor%2C%20Rua%20D%20Fernando%20No.%2021%2C%20Colmera%2C%20Timor-Leste",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g297517-d26349718-Reviews-Loja_cafe_Aroma_Timor-Dili_Dili_District.html"
+    },
+    {
+      "id": "venue:tl-fatima_cafe-dili",
+      "n": "Fatima Café",
+      "city": "Dili",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Local owner lets you choose beans (Maubere, Beliu, Letefoho) with sea views upstairs",
+      "order": "Macchiato, iced strawberry latte",
+      "addr": "R. José Maria Marques (next to Boneca de Atauro)",
+      "x": -0.268,
+      "y": 0.781,
+      "lat": -8.55326,
+      "lon": 125.58147,
+      "prec": "venue",
+      "hours": "Daily 07:00–19:00",
+      "said": "Best café in Dili—cozy, sea-facing, with friendly owner Fatima",
+      "saidSrc": "https://coool.cafe/cafe/fatima-cafe-dili",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.553261%2C125.581466",
+      "src": "https://coool.cafe/cafe/fatima-cafe-dili"
+    },
+    {
+      "id": "venue:tl-letefoho_specialty_coffee_roaster-dili",
+      "n": "Letefoho Specialty Coffee Roaster",
+      "city": "Dili",
+      "kind": "Specialty roastery/café",
+      "t": "roastery",
+      "why": "Dili's only dedicated specialty roaster, roasting single-origin Letefoho highlands beans on site",
+      "order": "Pour-over or espresso",
+      "addr": "Avenida de Portugal, Marconi",
+      "x": -0.355,
+      "y": 0.803,
+      "lat": -8.54573,
+      "lon": 125.55116,
+      "prec": "street",
+      "hours": "Daily 07:00–19:00",
+      "said": "Renovated, stylish café with world-class Timorese coffee and a relaxed upstairs vibe",
+      "saidSrc": "https://worldcoffeemap.com/reviews/dili/letefoho-specialty-coffee-roaster",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Letefoho%20Specialty%20Coffee%20Roaster%2C%20Avenida%20de%20Portugal%2C%20Marconi%2C%20Timor-Leste",
+      "src": "https://worldcoffeemap.com/reviews/dili/letefoho-specialty-coffee-roaster"
+    },
+    {
+      "id": "venue:tl-heyday_coffee-dili",
+      "n": "Heyday Coffee",
+      "city": "Dili",
+      "kind": "Specialty roaster/café",
+      "t": "roastery",
+      "why": "Boutique roaster near Dili's markets",
+      "order": "Carefully brewed Timorese coffee",
+      "addr": "Central Dili near local markets",
+      "x": -0.276,
+      "y": 0.779,
+      "lat": -8.55368,
+      "lon": 125.57841,
+      "prec": "city",
+      "hours": "Daily 07:00–21:00",
+      "said": "Small specialty roaster and café known for carefully brewed Timorese coffee",
+      "saidSrc": "https://www.easttimorguide.com/food/timor-coffee/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Heyday%20Coffee%2C%20Central%20Dili%20near%20local%20markets%2C%20Timor-Leste",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "id": "venue:tl-letefoho_coffee_tour_cafe_brisa_serena-ermera",
+      "n": "Letefoho Coffee Tour (Cafe Brisa Serena)",
+      "city": "Ermera",
+      "kind": "Coffee farm tour",
+      "t": "farm",
+      "why": "Farm-to-cup experience in Ermera's highest-quality growing area",
+      "order": "Hand-brewed coffee at community house",
+      "addr": "Letefoho, Ermera (from Dili)",
+      "x": -0.842,
+      "y": 0.007,
+      "lat": -8.81711,
+      "lon": 125.38303,
+      "prec": "city",
+      "hours": "Day trip and overnight packages",
+      "web": "https://cafeletefoho.com/",
+      "reach": "2.5h from Dili, Railaco to Letefoho; 4WD/tour operator",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Letefoho%20Coffee%20Tour%20%28Cafe%20Brisa%20Serena%29%2C%20Letefoho%2C%20Ermera%20%28from%20Dili%29%2C%20Timor-Leste",
+      "src": "https://cafeletefoho.com/letefoho-coffee-tour/"
+    },
+    {
+      "id": "venue:tl-rolls_n_bowls-dili",
+      "n": "Rolls n Bowls",
+      "city": "Dili",
+      "kind": "Café/restaurant with rooftop",
+      "t": "cafe",
+      "why": "Modern Asian-fusion venue with a rooftop coffee spot",
+      "order": "Flat white",
+      "addr": "Ave. Gov. Alves Aldeia, Colmera",
+      "x": -0.276,
+      "y": 0.779,
+      "lat": -8.55368,
+      "lon": 125.57841,
+      "prec": "city",
+      "hours": "Mon–Thu 07:30–22:00; Fri 07:30–23:00; Sat–Sun 10:00–23:00",
+      "said": "Slick, modern outfit with a rooftop and excellent flat white",
+      "saidSrc": "https://www.travelinspired.co.nz/travel-articles/dili-coffee-hangouts-timor-leste/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Rolls%20n%20Bowls%2C%20Ave.%20Gov.%20Alves%20Aldeia%2C%20Colmera%2C%20Timor-Leste",
+      "src": "https://www.travelinspired.co.nz/travel-articles/dili-coffee-hangouts-timor-leste/"
+    }
+  ],
+  "towns": [
+    ["Dili", -0.29, 0.765, 150000],
+    ["Aileu", -0.311, 0.268, 17356],
+    ["Atsabe", -0.799, -0.31, 16304],
+    ["Maubara", -1.356, 0.608, 16300],
+    ["Ermera", -0.689, 0.28, 0],
+    ["Maubisse", -0.311, 0.268, 0]
+  ],
+  "num": {
+    "exports": [
+      ["2014", 6664.0],
+      ["2015", 4061.0],
+      ["2016", 4071.0],
+      ["2017", 5177.0],
+      ["2018", 7720.0],
+      ["2019", 7032.0],
+      ["2020", 1461.0],
+      ["2021", 6978.0],
+      ["2022", 6229.0],
+      ["2023", 5528.0]
+    ],
+    "per_capita_consumption": [["2019", 0.02], ["2020", 0.02], ["2021", 0.01], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Accept offered coffee",
+      "d": "Take at least a sip when offered; refusing can read as rejection.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Host drinks first",
+      "d": "Wait for the host to take the first sip before you drink.",
+      "src": "https://www.palmscheme.gov.au/sites/default/files/2022-04/PALM%20scheme%20country%20fact%20sheet%20-%20Timor-Leste.pdf"
+    },
+    {
+      "n": "Regional language variation",
+      "d": "Dili uses Portuguese-heavy Tetum Prasa; southern Tetum Terik may use different words.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Right-hand etiquette",
+      "d": "Hand over money or food with the right hand or both hands.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Small talk first",
+      "d": "Greet and chat before asking for coffee; rushing is disrespectful.",
+      "src": "https://exploringtimor.com/plan-your-journey-to-timor-leste/"
+    },
+    {
+      "n": "Strong sweet default",
+      "d": "Local coffee is preferred strong, black, hot and sweet; specialty cafés in Dili differ.",
+      "src": "https://exploringtimor.com/plan-your-journey-to-timor-leste/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Diak ka lae?",
+      "d": "How are you?",
+      "use": "Open the greeting before ordering.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Gostu tebes",
+      "d": "Delicious / very tasty.",
+      "use": "Praise the coffee politely.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Kafé",
+      "d": "Coffee; the everyday word in Tetum.",
+      "use": "Order coffee simply by saying this.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Kafé ida, favór ida",
+      "d": "One coffee, please.",
+      "use": "Polite basic order.",
+      "src": "https://wildtimorcoffee.com/blogs/news/crash-course-in-tetum-with-channing-tatum-ordering-a-coffee"
+    },
+    {
+      "n": "Konta, favór ida",
+      "d": "The bill, please.",
+      "use": "Ask to pay.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "Obrigadu / Obrigada",
+      "d": "Thank you; obrigadu for men, obrigada for women.",
+      "use": "Close the interaction.",
+      "src": "https://33travels.com/useful-phrases-for-tourists-in-timor-leste/"
+    },
+    {
+      "n": "lae masin-midar",
+      "d": "No sugar.",
+      "use": "Skip sugar in drinks.",
+      "src": "https://exploringtimor.com/plan-your-journey-to-timor-leste/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "2017 Timor Coffee Festival",
+      "d": "National festival promoting organic coffee, with producers from Aileu, Ainaro, Ermera, Liquiçá and Same.",
+      "when": "October 2017",
+      "m": 10,
+      "city": "Maubisse",
+      "x": -0.311,
+      "y": 0.268,
+      "src": "https://timor-leste.gov.tl/?lang=en&p=18997"
+    },
+    {
+      "n": "Aileu Coffee Festival",
+      "d": "Two-day festival at Quinta Portugal with first National Brewing Competition; winner Zevanio Freitas.",
+      "when": "2022",
+      "city": "Aileu",
+      "x": -0.311,
+      "y": 0.268,
+      "src": "https://www.kafetimor.org/aileu-coffee-festival-2022/"
+    },
+    {
+      "n": "Festival Kafe Timor",
+      "d": "Inaugural weeklong festival and cupping competition by ACTL; 62 samples judged.",
+      "when": "December 2016",
+      "m": 12,
+      "city": "Dili",
+      "x": -0.29,
+      "y": 0.765,
+      "src": "https://dailycoffeenews.com/2016/12/12/smallholders-and-heirloom-varieties-win-at-first-timor-leste-quality-competition/"
+    },
+    {
+      "n": "Melbourne International Coffee Expo",
+      "d": "ACT showcased Timorese coffee to international buyers with MDF support.",
+      "when": "2022",
+      "city": "Melbourne",
+      "src": "https://marketdevelopmentfacility.org/wp-content/uploads/MDF-Systemic-Change-TL.pdf"
+    }
+  ],
+  "prices": [
+    {
+      "n": "250g retail coffee bag",
+      "p": "USD 5-15",
+      "y": 2026,
+      "city": "Dili",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "n": "Espresso at Fatima café",
+      "p": "USD 1.50",
+      "y": 2026,
+      "city": "Dili",
+      "src": "https://standartmag.com/blogs/library/east-timor"
+    },
+    {
+      "n": "Local brewed coffee cup at Motael garden stall",
+      "p": "USD 0.25",
+      "y": 2025,
+      "city": "Dili",
+      "src": "https://www.diligenteonline.com/noticias/economia/preco-do-cafe-sobe-em-timor-leste-e-no-mercado-internacional-devido-a-quebra-na-producao/"
+    },
+    {"n": "Specialty coffee cup", "p": "USD 1-3", "y": 2026, "city": "Dili", "src": "https://rezerva.tl/guide/coffee"}
+  ],
+  "roasters": [
+    {
+      "n": "Aroma Timor",
+      "city": "Dili",
+      "d": "Café and shop for tasting Timorese coffee and buying beans to take home.",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "n": "Café Organiku Atsabe",
+      "city": "Atsabe",
+      "d": "Ameta's Atsabe specialty operation; buy or drink improved-process highland coffee.",
+      "src": "https://standartmag.com/blogs/library/east-timor"
+    },
+    {
+      "n": "Dili Vanilli",
+      "city": "Aileu",
+      "d": "Prize-winning Aileu microlot, roasted whole or ground with vanilla/cinnamon.",
+      "web": "https://dilivanilli.com/",
+      "src": "https://dilivanilli.com/product/dili-vanillis-single-origin-microlot-coffee/"
+    },
+    {
+      "n": "Heyday Coffee",
+      "city": "Dili",
+      "d": "Small specialty roaster and café known for carefully brewed Timorese coffee.",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "n": "Kafé Atsabe",
+      "city": "Dili",
+      "d": "Single-origin coffee from the owner's Atsabe farm; try its highland brew.",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "n": "Letefoho Specialty Coffee Roaster",
+      "city": "Dili",
+      "d": "Buy Letefoho microlot beans, medium roast, hand-drip bags and cascara tea.",
+      "web": "https://cafeletefoho.com/",
+      "src": "https://cafeletefoho.com/shop/"
+    },
+    {
+      "n": "Orijem Timor",
+      "city": "Timor-Leste",
+      "d": "Specialty green lots: Regional Wash and 5D Anaerobic Natural for roasters.",
+      "web": "https://orijemtimor.coffee/",
+      "src": "https://orijemtimor.coffee/"
+    },
+    {
+      "n": "Peace Coffee",
+      "city": "Dili",
+      "d": "Local espresso-machine coffee with air-conditioned seating; good first specialty stop.",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Coffee introduction",
+      "y": "1800s",
+      "s": 1800,
+      "d": "Portuguese introduced coffee; it became a major colonial cash crop.",
+      "src": "https://www.easttimorguide.com/food/timor-coffee/"
+    },
+    {
+      "n": "1815 introduction",
+      "y": "1815",
+      "s": 1815,
+      "d": "Coffee likely introduced to Portuguese Timor from Dutch-controlled Maubara, beginning early nineteenth-century cultivation.",
+      "src": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/6958713a-f772-40ae-bc2f-24a8f320252f/content"
+    },
+    {
+      "n": "Castro coffee push",
+      "y": "1860",
+      "s": 1860,
+      "d": "Governor Afonso de Castro promoted forced coffee cultivation; exports rose from 22 tons in 1860 to 145 tons by 1865.",
+      "src": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/6958713a-f772-40ae-bc2f-24a8f320252f/content"
+    },
+    {
+      "n": "SAPT founded",
+      "y": "1899",
+      "s": 1899,
+      "d": "Sociedade Agrícola Pátria e Trabalho was founded in Ermera highlands as a large coffee plantation estate.",
+      "src": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/6958713a-f772-40ae-bc2f-24a8f320252f/content"
+    },
+    {
+      "n": "Timor Hybrid discovered",
+      "y": "1940s",
+      "s": 1940,
+      "d": "Natural arabica-robusta cross found in Timor plantations; later key to rust-resistant varieties.",
+      "src": "https://rezerva.tl/guide/coffee"
+    },
+    {
+      "n": "Denok monopoly",
+      "y": "1975",
+      "s": 1975,
+      "d": "Indonesian invasion led to military-linked company Denok controlling plantations and coffee sales.",
+      "src": "https://www.greenplantation.com/coffee-atlas/ermera"
+    },
+    {
+      "n": "CCT established",
+      "y": "1994",
+      "s": 1994,
+      "d": "NCBA entered the trade and helped establish Cooperativa Café Timor, breaking the monopoly.",
+      "src": "https://www.greenplantation.com/coffee-atlas/ermera"
+    },
+    {
+      "n": "ACT founded",
+      "y": "2016",
+      "s": 2016,
+      "d": "Timor-Leste Coffee Association formed to coordinate farmers, exporters, baristas and buyers.",
+      "src": "https://marketdevelopmentfacility.org/wp-content/uploads/MDF-Systemic-Change-TL.pdf"
+    },
+    {
+      "n": "National cupping lab",
+      "y": "2017",
+      "s": 2017,
+      "d": "ACT established the country's first national cupping laboratory with MDF support.",
+      "src": "https://marketdevelopmentfacility.org/wp-content/uploads/MDF-Systemic-Change-TL.pdf"
+    },
+    {
+      "n": "Specialty strategy",
+      "y": "2018",
+      "s": 2018,
+      "d": "Specialty coffee first named an objective in the National Coffee Sector Development Strategy.",
+      "src": "https://marketdevelopmentfacility.org/wp-content/uploads/MDF-Systemic-Change-TL.pdf"
+    },
+    {
+      "n": "Q Venue certification",
+      "y": "2022",
+      "s": 2022,
+      "d": "ACT's cupping lab earned Q Venue certification for Q Grader training.",
+      "src": "https://marketdevelopmentfacility.org/wp-content/uploads/MDF-Systemic-Change-TL.pdf"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:tl-88e67a53"}
+}

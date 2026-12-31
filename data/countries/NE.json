@@ -1,0 +1,409 @@
+{
+  "iso": "NE",
+  "name": "Niger",
+  "region": "Africa",
+  "sub": "Western Africa",
+  "grows": "no",
+  "culture": "Niger's coffee life is urban and ritual-driven rather than plantation-based. Green tea (ataya) dominates, but coffee is brewed strong and sweet, spiced with ginger, and instant Nescafé is ubiquitous in homes and maquis. A three-cup serving custom and right-hand pouring reflect hospitality, and French colonial terms are common in cafés.",
+  "cultureSrc": "https://www.love2drinkcoffee.com/coffee-around-the-world/niger",
+  "growing": "Niger is not a coffee-producing country: FAO (via Our World in Data) records no green-coffee production for Niger. The only sourced figure is trade: 24,000 kg of green coffee exported in 2021 (World Bank WITS).",
+  "growingSrc": "https://wits.worldbank.org/trade/comtrade/en/country/NER/year/2021/tradeflow/Exports/partner/ALL/product/090111",
+  "capital": "Niamey",
+  "lang": "fr-FR",
+  "top": 1224,
+  "recipes": [
+    {
+      "id": "recipe:ne-cbb4d2ba",
+      "n": "Nigerien roasted spiced coffee",
+      "ing": "Green coffee beans, water, ginger, cloves, cinnamon",
+      "how": "Roast beans over open fire, crush in mortar, boil powder with water over charcoal, strain through cloth, serve in small cups",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Mortar and pestle",
+      "use": "Crush roasted coffee beans before brewing",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/",
+      "m": "mortar",
+      "l": "pilon"
+    },
+    {
+      "n": "Cloth filter / sieve",
+      "use": "Strain boiled coffee before serving in small cups",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "colador"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ne-koleram-zinder",
+      "n": "Koleram",
+      "city": "Zinder",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "One of Zinder's top-rated coffee shops with the most reviews in the city",
+      "order": "Espresso or local brew",
+      "addr": "RX7J+Q7J, Zinder",
+      "x": 0.598,
+      "y": -2.258,
+      "lat": 13.81446,
+      "lon": 8.98064,
+      "prec": "venue",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.814462%2C8.980641",
+      "src": "https://worldcafemap.com/en/niger/zinder"
+    },
+    {
+      "id": "venue:ne-lami_cafe-niamey",
+      "n": "Lami Café",
+      "city": "Niamey",
+      "kind": "Modern café",
+      "t": "cafe",
+      "why": "Neat outdoor space and barista service; a rare calm hangout in central Niamey",
+      "order": "Hot or cold coffee with a sandwich",
+      "addr": "Niamey, Plateau",
+      "x": -3.345,
+      "y": -2.379,
+      "lat": 13.52916,
+      "lon": 2.09587,
+      "prec": "venue",
+      "hours": "Mon–Wed 7AM–12AM; Fri 7AM–1AM; Sat 9AM–1AM; Sun 9AM–12AM",
+      "web": "https://lamicafe.com",
+      "said": "A cozy, roomy outdoor spot, one of the few places in Niamey to escape the busy streets and work in comfort.",
+      "saidSrc": "https://wanderboat.ai/restaurants/niger/niamey/lami-caf%C3%A9/QOz8nbEoSy2oucwHLTx6Ww",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.529157%2C2.09587",
+      "src": "https://wanderboat.ai/restaurants/niger/niamey/lami-caf%C3%A9/QOz8nbEoSy2oucwHLTx6Ww"
+    },
+    {
+      "id": "venue:ne-planete_du_cafe-niamey",
+      "n": "Planete du Café",
+      "city": "Niamey",
+      "kind": "Specialty coffee shop / roaster",
+      "t": "roastery",
+      "why": "Young local entrepreneur's specialty shop selling Delta espresso, capsules, beans and machines",
+      "order": "Cappuccino or Delta-brand espresso",
+      "addr": "G3PG+7XH, Goudel",
+      "x": -3.355,
+      "y": -2.374,
+      "lat": 13.53569,
+      "lon": 2.07748,
+      "prec": "venue",
+      "hours": "Mon–Fri 8AM–10PM; Sat 10AM–10PM; Sun 5–10PM",
+      "bus": "CNOU (210 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.535687%2C2.077484",
+      "src": "https://www.lesahel.org/m-fode-made-mahamadou-promoteur-de-planete-des-cafes-niger-une-jeune-entreprise-pour-satisfaire-les-amateurs-du-cafe/"
+    },
+    {
+      "id": "venue:ne-comptoir_du_cafe-niamey",
+      "n": "Comptoir du café",
+      "city": "Niamey",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Relaxed, carefully decorated café considered one of Niamey's best for coffee lovers",
+      "order": "Attentively prepared coffee with fresh pastry",
+      "addr": "G459+GCF, Gamkalé",
+      "x": -3.332,
+      "y": -2.391,
+      "lat": 13.50881,
+      "lon": 2.11855,
+      "prec": "venue",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.508812%2C2.118547",
+      "src": "https://exa.ai/library/place/3pmc3j4lq7q"
+    },
+    {
+      "id": "venue:ne-restaurant_dadin_kowa_chez_malam-zinder",
+      "n": "Restaurant Dadin kowa chez Malam",
+      "city": "Zinder",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "5.0-rated Zinder coffee shop open nearly around the clock in the Bandé Haoussa district",
+      "order": "Local coffee all day",
+      "addr": "5VHP+2W, Bandé Haoussa",
+      "x": 0.547,
+      "y": -2.633,
+      "lat": 13.17751,
+      "lon": 8.88727,
+      "prec": "venue",
+      "hours": "Daily 6AM–12AM",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.177512%2C8.88727",
+      "src": "https://exa.ai/library/place/d6ltk7r8lyh"
+    },
+    {
+      "id": "venue:ne-salon_de_the_touaregue-niamey",
+      "n": "Salon de thé Touarègue",
+      "city": "Niamey",
+      "kind": "Tea/coffee ceremony venue",
+      "t": "heritage",
+      "why": "5.0-rated venue for the three-round Sahelian tea-and-coffee hospitality ritual",
+      "order": "Traditional Touareg-style tea/coffee",
+      "addr": "G485+62F, Deizeibon",
+      "x": -3.339,
+      "y": -2.387,
+      "lat": 13.51556,
+      "lon": 2.10755,
+      "prec": "venue",
+      "hours": "Daily 10AM–10PM",
+      "bus": "Sotruni Arrêt AFD (150 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.515563%2C2.107547",
+      "src": "https://exa.ai/library/place/m5wg6h4dmtk"
+    },
+    {
+      "id": "venue:ne-wara_cafe-niamey",
+      "n": "wara café",
+      "city": "Niamey",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Rated the best in the city, offering an authentic Niger experience on Independence Boulevard",
+      "order": "Signature local-style coffee",
+      "addr": "G42P+Q8P, Bd de l'Indépendance, Poudrière",
+      "x": -3.323,
+      "y": -2.395,
+      "lat": 13.50196,
+      "lon": 2.13583,
+      "prec": "venue",
+      "rail": "Gare Voyageurs de Niamey (390 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=13.501962%2C2.135828",
+      "src": "https://exa.ai/library/place/l29mxjnpw90"
+    },
+    {
+      "id": "venue:ne-restaurant_ba_ni_et_fils-zinder",
+      "n": "Restaurant Ba-ni et fils",
+      "city": "Zinder",
+      "kind": "Restaurant / coffee shop",
+      "t": "cafe",
+      "why": "Long-standing family eatery on Zinder's hospital street serving coffee and food",
+      "order": "Coffee with a meal",
+      "addr": "Rue de l'hôpital 12, Zinder",
+      "x": 0.603,
+      "y": -2.263,
+      "lat": 13.80634,
+      "lon": 8.98917,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Ba-ni%20et%20fils%2C%20Rue%20de%20l%27h%C3%B4pital%2012%2C%20Zinder%2C%20Niger",
+      "src": "https://worldcafemap.com/en/niger/zinder"
+    },
+    {
+      "id": "venue:ne-restaurant_la_caravane-niamey",
+      "n": "Restaurant La Caravane",
+      "city": "Niamey",
+      "kind": "Tuareg restaurant / ceremony venue",
+      "t": "heritage",
+      "why": "Sandy courtyard reproducing caravan camp aesthetics with a full-protocol Tuareg tea ceremony",
+      "order": "The 40-minute Tuareg three-glass tea ceremony",
+      "addr": "Quartier Terminus",
+      "x": -3.337,
+      "y": -2.381,
+      "lat": 13.52483,
+      "lon": 2.10982,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Restaurant%20La%20Caravane%2C%20Quartier%20Terminus%2C%20Niger",
+      "src": "https://restaurantsforkings.com/city/niamey/restaurant-la-caravane"
+    },
+    {
+      "id": "venue:ne-l_escalier-zinder",
+      "n": "L'Escalier",
+      "city": "Zinder",
+      "kind": "Live-music bar-café",
+      "t": "cafe",
+      "why": "Zinder bar animated by a former Super Haské member, with weekend traditional music",
+      "order": "Coffee with traditional live music",
+      "addr": "Toudoun' Jamous, Zinder",
+      "x": 0.603,
+      "y": -2.263,
+      "lat": 13.80634,
+      "lon": 8.98917,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=L%27Escalier%2C%20Toudoun%27%20Jamous%2C%20Zinder%2C%20Niger",
+      "src": "https://www.petitfute.co.uk/v53255-zinder/c1169-s-amuser-sortir/c182-bar-cafe/290301-l-escalier.html"
+    }
+  ],
+  "towns": [["Niamey", -3.337, -2.388, 1323691], ["Zinder", 0.603, -2.262, 318874]],
+  "num": {
+    "imports": [
+      ["2014", 1441.0],
+      ["2015", 1495.0],
+      ["2016", 704.0],
+      ["2017", 680.0],
+      ["2018", 990.0],
+      ["2019", 1031.0],
+      ["2020", 1267.0],
+      ["2021", 1588.0],
+      ["2022", 1405.0],
+      ["2023", 447.0]
+    ],
+    "imports_from_india": [["2023-24", 2052.0]],
+    "per_capita_consumption": [["2019", 0.04], ["2020", 0.05], ["2021", 0.06], ["2022", 0.05]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Fixed-stall espresso",
+      "d": "Espresso is mainly found in real cafés or fixed stands, often from imported capsules, making it far pricier than street coffee.",
+      "src": "https://niger-diary.de/essen-und-trinken/cafe-nigerien/"
+    },
+    {
+      "n": "Right-hand pour",
+      "d": "Serving with the right hand shows respect; a little coffee is poured out and back into the pot to mix it before serving.",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/"
+    },
+    {
+      "n": "Street-coffee cooling",
+      "d": "Roadside Nescafé is drunk heavily sweetened and cooled by repeated pouring or stirring before it is served.",
+      "src": "https://niger-diary.de/essen-und-trinken/cafe-nigerien/"
+    },
+    {
+      "n": "Three small cups",
+      "d": "Traditional service uses small cups and a three-cup sequence: “sahara” for the guest of honour, “mosque” for guests, then “tasse de l’amitié”.",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Ina so in sha kofi",
+      "d": "Hausa phrase meaning “I want to drink coffee”.",
+      "use": "Use casually in Hausa-speaking settings.",
+      "src": "https://www.goethe-verlag.com/book2/FR/FRHA/FRHA031.HTM"
+    },
+    {
+      "n": "Tare da sukari, don Allah",
+      "d": "Hausa phrase meaning “with sugar, please”.",
+      "use": "Add when ordering a sweet coffee or drink.",
+      "src": "https://www.goethe-verlag.com/book2/FR/FRHA/FRHA031.HTM"
+    },
+    {
+      "n": "Un café au lait",
+      "d": "Coffee with hot milk; Hausa “kofi mai madara” means coffee with milk.",
+      "use": "Use for a milder milky coffee in French or Hausa.",
+      "src": "https://www.goethe-verlag.com/book2/FR/FRHA/FRHA031.HTM"
+    }
+  ],
+  "fests": [
+    {
+      "n": "NICATFEST",
+      "d": "First international coffee-and-tea festival, with tastings, exhibitions, competitions and B2B meetings at Palais du 29 Juillet.",
+      "when": "April 2026",
+      "m": 4,
+      "city": "Niamey",
+      "x": -3.337,
+      "y": -2.388,
+      "src": "https://www.lesahel.org/organisation-de-la-premiere-edition-du-nicatfest-la-date-du-9-avril-retenue-pour-la-tenue-de-levenement/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "150 espresso capsules",
+      "p": "30,000 FCFA",
+      "y": 2026,
+      "city": "Niamey",
+      "src": "https://marketniger.com/annonce/93-150-capsules-cafe-espresso"
+    },
+    {
+      "n": "Box of café",
+      "p": "650 FCFA",
+      "y": 2022,
+      "city": "Niamey",
+      "src": "https://www.nigermarches.com/tendance-du-marche/"
+    },
+    {
+      "n": "Capsule espresso",
+      "p": "1,000 FCFA",
+      "y": 2021,
+      "city": "Niamey",
+      "src": "https://niger-diary.de/essen-und-trinken/cafe-nigerien/"
+    },
+    {
+      "n": "Street Nescafé cup",
+      "p": "50 FCFA",
+      "y": 2021,
+      "city": "Niamey",
+      "src": "https://niger-diary.de/essen-und-trinken/cafe-nigerien/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café ACE BREW",
+      "city": "Niamey",
+      "d": "Energy-focused therapeutic coffee sold in Bobiel; listed at 1,000 FCFA.",
+      "src": "https://marketniger.com/annonce/1229-cafe-ace-brew"
+    },
+    {
+      "n": "Café Niger / NIGER INTERNATIONAL",
+      "city": "Bamako",
+      "d": "Premium 100% robusta brand for West Africa; buy selected roasted robusta for distribution or gifting.",
+      "web": "https://nigerinternational.com",
+      "src": "https://nigerinternational.com/about"
+    },
+    {
+      "n": "Mira coffee",
+      "city": "Niamey",
+      "d": "Local “therapeutic” coffee sold around Koira Kano; listed at 1,000 FCFA.",
+      "src": "https://marketniger.com/annonce/1103-mira-coffee"
+    },
+    {
+      "n": "Planète des Cafés Niger",
+      "city": "Niamey",
+      "d": "Koira Kano coffee shop; buy espresso capsules, ground coffee, beans and soluble coffee.",
+      "src": "https://www.lesahel.org/m-fode-made-mahamadou-promoteur-de-planete-des-cafes-niger-une-jeune-entreprise-pour-satisfaire-les-amateurs-du-cafe/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Colonial introduction",
+      "y": "early 1900s",
+      "s": 1900,
+      "d": "French colonial administration introduced coffee and first plantations were set up in the south.",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/"
+    },
+    {
+      "n": "Rehabilitation programme",
+      "y": "1960s",
+      "s": 1960,
+      "d": "Government launched a rehabilitation programme distributing coffee seedlings to farmers.",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/"
+    },
+    {
+      "n": "Planète des Cafés founded",
+      "y": "2017",
+      "s": 2017,
+      "d": "Planète des Cafés Niger opened in Koira Kano, selling machines, capsules, ground, bean and soluble coffee.",
+      "src": "https://www.lesahel.org/m-fode-made-mahamadou-promoteur-de-planete-des-cafes-niger-une-jeune-entreprise-pour-satisfaire-les-amateurs-du-cafe/"
+    },
+    {
+      "n": "Import structure",
+      "y": "2024",
+      "s": 2024,
+      "d": "Recorded green-coffee imports were only about 6,021 kg, while soluble preparations reached about 1.34 million kg.",
+      "src": "https://www.javawithoutborders.com/coffee-in-niger/"
+    },
+    {
+      "n": "NICATFEST announced",
+      "y": "2026",
+      "s": 2026,
+      "d": "First NICATFEST coffee-and-tea festival was announced for Niamey.",
+      "src": "https://www.lesahel.org/organisation-de-la-premiere-edition-du-nicatfest-la-date-du-9-avril-retenue-pour-la-tenue-de-levenement/"
+    },
+    {
+      "n": "Wartime halt",
+      "y": "World War II",
+      "d": "Coffee production stopped and plantations were abandoned.",
+      "src": "https://chefreader.com/can-you-tell-me-about-nigerien-coffee-traditions/"
+    }
+  ],
+  "ritual": {"k": "sock", "recipe": "recipe:ne-cbb4d2ba"}
+}

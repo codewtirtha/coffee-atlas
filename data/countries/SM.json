@@ -1,0 +1,558 @@
+{
+  "iso": "SM",
+  "name": "San Marino",
+  "region": "Europe",
+  "sub": "Southern Europe",
+  "grows": "no",
+  "culture": "San Marino follows Italian espresso culture: short, strong coffee is a daily social ritual in bars and cafés, especially in the historic centre. Specialty coffee now appears alongside traditional bars, with cappuccino usually ordered before midday.",
+  "cultureSrc": "https://spinyourdestination.com/guides/san-marino/wine-drinks/",
+  "growing": "San Marino does not grow coffee; no national production figure is available.",
+  "growingSrc": "https://user.iiasa.ac.at/~marek/fbook/04/print/sm.html",
+  "capital": "San Marino",
+  "lang": "it-IT",
+  "top": 667,
+  "recipes": [
+    {
+      "id": "recipe:sm-acddcacc",
+      "n": "Affogato",
+      "ing": "Ice cream and espresso",
+      "how": "Drown ice cream in espresso as a coffee dessert.",
+      "src": "https://wanderlog.com/place/details/2702100/euphoria"
+    },
+    {
+      "id": "recipe:sm-595096dc",
+      "n": "Caffè ammantecato (Sicily)",
+      "ing": "Espresso brewed in a moka using almond milk instead of water, cinnamon stick.",
+      "how": "Brew the moka with almond milk and a piece of cinnamon, dust with cinnamon and serve hot.",
+      "src": "https://www.mokabar.it/caffe/ricette-regionali-drink-caffe/"
+    },
+    {
+      "id": "recipe:sm-1b223188",
+      "n": "Caffè calabrese",
+      "ing": "Cognac or brandy, cane sugar, crushed licorice root, espresso.",
+      "how": "Warm the liqueur with sugar, add licorice crushed in a mortar, then pour espresso on top and drink hot.",
+      "src": "https://www.mokabar.it/caffe/ricette-regionali-drink-caffe/"
+    },
+    {
+      "id": "recipe:sm-660b28d7",
+      "n": "Caffè leccese (Puglia)",
+      "ing": "Espresso, almond milk, ice; no sugar.",
+      "how": "Pour almond milk into a cold glass, add large ice cubes, then pour hot espresso over the ice; serve iced (shaken or steamed version).",
+      "src": "https://www.mokabar.it/caffe/ricette-regionali-drink-caffe/"
+    },
+    {
+      "id": "recipe:sm-194bf072",
+      "n": "Cappuccino",
+      "ing": "Espresso and steamed milk foam",
+      "how": "Combine espresso with velvety steamed milk foam; traditionally ordered before about 11:00.",
+      "src": "https://travelfoodguide.com/country/san-marino"
+    },
+    {
+      "id": "recipe:sm-972eba26",
+      "n": "Espresso",
+      "ing": "Finely ground roasted coffee",
+      "how": "Brew a short, concentrated shot in an espresso machine and serve in a small cup.",
+      "src": "https://travelfoodguide.com/country/san-marino"
+    },
+    {
+      "id": "recipe:sm-fb3dda55",
+      "n": "Macchiato",
+      "ing": "Espresso and a small amount of steamed milk",
+      "how": "Add a touch of milk to espresso for a stronger intermediate drink.",
+      "src": "https://spinyourdestination.com/guides/san-marino/wine-drinks/"
+    },
+    {
+      "id": "recipe:sm-b3331cd7",
+      "n": "Moretta fanese (Marche)",
+      "ing": "Equal parts rum, anise liqueur and brandy, sugar, lemon zest, hot espresso.",
+      "how": "Warm the spirits with sugar and zest (never boiling), then pour boiling espresso slowly down the glass wall to form three layers.",
+      "src": "https://www.turismopesaro.com/dove-mangiare/moretta-fanese/"
+    },
+    {
+      "id": "recipe:sm-aacdfb90",
+      "n": "Ponce alla livornese (Tuscany)",
+      "ing": "Long espresso, cane sugar, rum (rumme), lemon peel.",
+      "how": "Boil sugar and rum in a thick glass, fill with ristretto espresso, add lemon peel and drink very hot.",
+      "src": "https://www.mokabar.it/caffe/ricette-regionali-drink-caffe/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Brews short espresso drinks in bars and cafés.",
+      "src": "https://www.javawithoutborders.com/coffee-in-san-marino/",
+      "m": "espresso"
+    },
+    {
+      "n": "V60 pour-over",
+      "use": "Used for specialty filter coffee at SEM Share Eat Meet.",
+      "src": "https://discoverkava.com/location/sem-share-eat-meet",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "Small espresso cup",
+      "use": "Serves concentrated espresso for quick drinking at the counter.",
+      "src": "https://travelfoodguide.com/country/san-marino",
+      "std": "Demitasse / espresso cup",
+      "m": "demitasse"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:sm-bar_centrale-san_marino_citta",
+      "n": "Bar Centrale",
+      "city": "San Marino Città",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Central-square café convenient for breakfast and quick espresso stops.",
+      "order": "Coffee, breakfast pastry, or brunch",
+      "addr": "Piazzetta Giuseppe Garibaldi, 1, 47890 San Marino",
+      "x": 0.539,
+      "y": -0.152,
+      "lat": 43.93565,
+      "lon": 12.44721,
+      "prec": "venue",
+      "hours": "Daily 8:00–20:00",
+      "web": "https://www.facebook.com/barcentraleSM",
+      "bus": "Porta del Paese (60 m)",
+      "said": "Reviewers call the coffee magnificent, though service and billing can be inconsistent.",
+      "saidSrc": "https://exa.ai/library/place/y4yyrj6vgzk",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.935647%2C12.447212",
+      "src": "https://restaurantguru.com/Bar-Centrale-Citta-di-San-Marino"
+    },
+    {
+      "id": "venue:sm-cacao_cafe_di_santolini_andrea-domagnano",
+      "n": "Cacao Cafe' di Santolini Andrea",
+      "city": "Domagnano",
+      "kind": "Café and bar",
+      "t": "cafe",
+      "why": "Domagnano café combining coffee, bistro food, and cocktail-bar atmosphere.",
+      "order": "High-quality coffee or a cocktail after breakfast",
+      "addr": "Via XXV Marzo, 12/B, 47895 San Marino",
+      "x": 1.713,
+      "y": 1.042,
+      "lat": 43.94875,
+      "lon": 12.46512,
+      "prec": "venue",
+      "hours": "Mon–Sat 6:00–21:00; Sun 6:30–12:30",
+      "web": "https://facebook.com/782892995135563",
+      "bus": "Domagnano - Via Ottava Gualdaria (80 m)",
+      "said": "Guests note a cozy, beautiful setting with friendly service and good coffee.",
+      "saidSrc": "https://exa.ai/library/place/dskhwnmrnvn",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.948752%2C12.465117",
+      "src": "https://restaurantguru.com/Cacao-Cafe-di-Santolini-Andrea-Domagnano"
+    },
+    {
+      "id": "venue:sm-caffetteria_gelateria_janice-san_marino_citta",
+      "n": "Caffetteria Gelateria Janice",
+      "city": "San Marino Città",
+      "kind": "Caffetteria and gelateria",
+      "t": "cafe",
+      "why": "Quiet family-friendly café-gelateria pairing coffee with a wide gelato menu.",
+      "order": "Coffee, chocolate drink, or gelato",
+      "addr": "Via G. Giacomini, 122, 47890 San Marino",
+      "x": 0.508,
+      "y": -0.327,
+      "lat": 43.93373,
+      "lon": 12.44673,
+      "prec": "venue",
+      "hours": "Mon–Thu 7:00–23:00; Fri 7:00–24:00; Sat 7:00–1:00; Sun 8:00–23:00",
+      "web": "https://facebook.com/351345328638719",
+      "bus": "Piazzale Calcigni (150 m)",
+      "said": "Guests praise creamy gelato, quality coffee, fair prices, and a family-friendly calm.",
+      "saidSrc": "https://exa.ai/library/place/rsms3fcp595",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.93373%2C12.446734",
+      "src": "https://restaurantguru.com/Caffetteria-Gelateria-Janice-Citta-di-San-Marino"
+    },
+    {
+      "id": "venue:sm-caffe_titano-san_marino_citta",
+      "n": "Caffè Titano",
+      "city": "San Marino Città",
+      "kind": "Historic old-town café",
+      "t": "heritage",
+      "why": "Central medieval-square café with in-house pastries and among the republic’s longest hours.",
+      "order": "Espresso, cappuccino, or a specialty coffee",
+      "addr": "Piazzetta del Titano, 4, 47890 San Marino Città",
+      "x": 0.506,
+      "y": -0.113,
+      "lat": 43.93607,
+      "lon": 12.44672,
+      "prec": "venue",
+      "hours": "Daily 6:00–23:30",
+      "web": "https://www.ghsmgroup.sm/it/caffe-titano/",
+      "bus": "Porta del Paese (60 m)",
+      "said": "Visitors praise the pleasant old-town coffee atmosphere, though service accuracy can vary.",
+      "saidSrc": "https://exa.ai/library/place/s9zc0zj5ml2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.936071%2C12.446717",
+      "src": "https://www.ghsmgroup.sm/en/caffe-titano"
+    },
+    {
+      "id": "venue:sm-caffe_forcellini_2_0-borgo_maggiore",
+      "n": "Caffé Forcellini 2.0",
+      "city": "Borgo Maggiore",
+      "kind": "Neighbourhood bar",
+      "t": "cafe",
+      "why": "Early-opening local bar in Borgo Maggiore outside the old-town centre.",
+      "order": "Espresso or a latte",
+      "addr": "Via Ventotto Luglio, 8, 47893 San Marino",
+      "x": 0.644,
+      "y": 0.138,
+      "lat": 43.93883,
+      "lon": 12.44882,
+      "prec": "venue",
+      "hours": "Mon–Sat 5:30–23:00; Sun 7:00–23:00",
+      "web": "https://facebook.com/105351961733288",
+      "bus": "Borgo Maggiore (30 m)",
+      "said": "Visitors describe it as a pleasant, friendly café with affordable espresso.",
+      "saidSrc": "https://exa.ai/library/place/d2zs2hzgl2j",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.938829%2C12.448817",
+      "src": "https://restaurantguru.com/Caffe-Forcellini-San-Marino"
+    },
+    {
+      "id": "venue:sm-doda_caffe-san_marino_citta",
+      "n": "DoDà Caffe",
+      "city": "San Marino Città",
+      "kind": "Family-run bar café",
+      "t": "cafe",
+      "why": "Terrace café near the old town that stays open through mid-afternoon gaps.",
+      "order": "Coffee, fresh orange juice, or limoncello spritz",
+      "addr": "Salita Alla Rocca, 35, 47890 San Marino",
+      "x": 0.598,
+      "y": -0.164,
+      "lat": 43.93551,
+      "lon": 12.44811,
+      "prec": "venue",
+      "hours": "Mon–Fri 8:00–19:00; Sat–Sun 8:00–21:00",
+      "web": "https://www.facebook.com/profile.php?id=61561615911719",
+      "bus": "Porta del Paese (100 m)",
+      "said": "Visitors appreciate the friendly family service, terrace, and sunset view.",
+      "saidSrc": "https://exa.ai/library/place/71dl1gfntwy",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.935512%2C12.448112",
+      "src": "https://restaurantguru.it/DoDa-Caffe-Citta-di-San-Marino"
+    },
+    {
+      "id": "venue:sm-il_chiosco_di_peppi_coffee_friends-san_marino_citta",
+      "n": "Il Chiosco di Peppi Coffee & Friends",
+      "city": "San Marino Città",
+      "kind": "Bar café",
+      "t": "cafe",
+      "why": "Cozy kiosk-style café near Cava Antica with creative hot chocolates.",
+      "order": "Coffee or one of its varied hot chocolates",
+      "addr": "Piazzale Cava Antica, 10, 47890 San Marino",
+      "x": 0.675,
+      "y": -0.259,
+      "lat": 43.93447,
+      "lon": 12.44929,
+      "prec": "venue",
+      "hours": "Daily 8:30–21:30",
+      "web": "https://www.tripadvisor.it/Restaurant_Review-g187809-d33040058-Reviews-Il_Chiosco_Di_Peppi_Coffee_Friends-City_of_San_Marino.html",
+      "bus": "Porta del Paese (200 m)",
+      "said": "Visitors like the cozy décor, music, friendly service, and high-quality drinks.",
+      "saidSrc": "https://exa.ai/library/place/sgw5zt87dd2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.934471%2C12.449288",
+      "src": "https://restaurantguru.com/Il-Chiosco-di-Peppi-Coffee-and-Friends-Citta-di-San-Marino"
+    },
+    {
+      "id": "venue:sm-magikaffe_group_srl-san_marino",
+      "n": "MaGiKaffe Group Srl",
+      "city": "San Marino",
+      "kind": "Coffee roaster",
+      "t": "roastery",
+      "why": "One of San Marino’s identifiable local coffee roasters rather than just a café.",
+      "order": "Ask for the house-roasted espresso blend",
+      "addr": "Strada Del Lavoro, 71, 47892 San Marino",
+      "x": -1.618,
+      "y": 0.068,
+      "lat": 43.93806,
+      "lon": 12.41433,
+      "prec": "venue",
+      "hours": "Mon–Fri 8:30–17:00; closed weekends",
+      "web": "http://www.magikaffe.com/",
+      "said": "A small local roaster with a perfect rating from few recent reviews.",
+      "saidSrc": "https://exa.ai/library/place/mwwm284mbx8",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.938059%2C12.414335",
+      "src": "https://magikaffe.com/contatti/"
+    },
+    {
+      "id": "venue:sm-sem_share_eat_meet-dogana",
+      "n": "SEM Share Eat Meet",
+      "city": "Dogana",
+      "kind": "Specialty café",
+      "t": "cafe",
+      "why": "Curated specialty-coffee café noted specifically for its V60 brew.",
+      "order": "V60 pour-over or espresso",
+      "addr": "104 Via Cesare Cantù, Dogana",
+      "x": 2.81,
+      "y": 3.776,
+      "lat": 43.97877,
+      "lon": 12.48187,
+      "prec": "address",
+      "hours": "Mon–Fri 7:00–15:00; Sat 7:00–14:00; closed Sun",
+      "web": "https://instagram.com/semcaffe",
+      "bus": "Galazzano (280 m)",
+      "said": "Kava users highlight it as a strong specialty-coffee stop in Dogana.",
+      "saidSrc": "https://discoverkava.com/location/sem-share-eat-meet",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.978767%2C12.481866",
+      "src": "https://discoverkava.com/location/sem-share-eat-meet"
+    },
+    {
+      "id": "venue:sm-euphoria-san_marino_citta",
+      "n": "Euphoria",
+      "city": "San Marino Città",
+      "kind": "Themed bar café",
+      "t": "cafe",
+      "why": "Unusual eccentric décor and a signature coffee-and-ice-cream affogato.",
+      "order": "Affogato or Bomb coffee",
+      "addr": "Contrada Santa Croce, 21, 47890 Città di San Marino",
+      "x": 0.56,
+      "y": -0.149,
+      "lat": 43.93568,
+      "lon": 12.44753,
+      "prec": "venue",
+      "hours": "Daily 9:00–19:00",
+      "web": "http://instagram.com/euphoriabar.rsm/",
+      "bus": "Porta del Paese (80 m)",
+      "said": "Guests call the affogato a must-try in a cute, eccentric, cat-themed space.",
+      "saidSrc": "https://wanderlog.com/place/details/2702100/euphoria",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=43.935684%2C12.447526",
+      "src": "https://wanderlog.com/place/details/2702100/euphoria"
+    }
+  ],
+  "towns": [
+    ["Dogana", 3.377, 3.92, 7000],
+    ["Borgo Maggiore", 0.55, 0.42, 6424],
+    ["San Marino", 0.485, -0.059, 4500],
+    ["Domagnano", 1.92, 1.12, 3161],
+    ["Acquaviva", -1.344, 0.785, 1530],
+    ["Galazzano", 0.55, 0.42, 0]
+  ],
+  "customs": [
+    {
+      "n": "Cappuccino is a morning drink",
+      "d": "Milky drinks belong to breakfast; after lunch locals switch back to espresso or macchiato, and a post-meal cup is routine.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "No tipping expected",
+      "d": "A small coin left on the counter is appreciated but nobody expects a tip; 'grazie' is enough.",
+      "src": "https://www.italy2love.com/coffee-in-italy/"
+    },
+    {
+      "n": "Order in one word",
+      "d": "A simple 'un caffè' gets an espresso; saying 'latte' alone would bring a glass of plain milk.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Pay at the cassa first",
+      "d": "In busier bars pay first at the register (la cassa), take the receipt (scontrino) to the barista; small bars let you pay on the way out.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Stand at the counter (al banco)",
+      "d": "Espresso is drunk quickly standing at the counter; that is the cheap, everyday format in San Marino bars.",
+      "src": "https://www.javawithoutborders.com/coffee-in-san-marino/"
+    },
+    {
+      "n": "Table costs more",
+      "d": "Table service costs more than the counter; two price columns (banco/tavolo) are normal, biggest gaps in tourist squares.",
+      "src": "https://www.italy2love.com/coffee-in-italy/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Caffè corretto",
+      "d": "Espresso 'corrected' with a splash of grappa or sambuca.",
+      "use": "A local's pick on a cold morning.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Caffè shakerato",
+      "d": "Espresso shaken with ice and sugar, served cold in a stemmed glass.",
+      "use": "The standard iced coffee ask.",
+      "src": "https://www.italy2love.com/coffee-in-italy/"
+    },
+    {
+      "n": "La cassa",
+      "d": "The till/cash register.",
+      "use": "Where you pay first in busy bars before ordering.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Lo scontrino",
+      "d": "The printed receipt.",
+      "use": "Hand it to the barista after paying at the cassa.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Ristretto",
+      "d": "A shorter, more concentrated espresso.",
+      "use": "Stronger, smaller shot.",
+      "src": "https://www.italy2love.com/coffee-in-italy/"
+    },
+    {
+      "n": "Un caffè",
+      "d": "An espresso; the default meaning of 'a coffee' in Italian bars.",
+      "use": "The standard one-word order, any time of day.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Un caffè doppio",
+      "d": "A double espresso.",
+      "use": "When one shot won't do.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Un caffè lungo",
+      "d": "Espresso pulled with more water: larger and milder.",
+      "use": "For a softer, bigger cup.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    },
+    {
+      "n": "Un deca",
+      "d": "Decaf espresso.",
+      "use": "Local shorthand for decaffeinato.",
+      "src": "https://www.bridge-italy.com/ways-to-get-there/language/bar"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Espresso Italiano Champion final",
+      "d": "Final of the IEI barista competition: 14 baristas serve four espressos and four cappuccinos in 11 minutes each.",
+      "when": "June",
+      "m": 6,
+      "city": "Faenza",
+      "src": "https://www.jonescaffe.it/al-via-la-finale-dellespresso-italiano-champion-2026/"
+    },
+    {
+      "n": "Rimini Coffee Festival",
+      "d": "Public coffee festival at the Rimini fair with Italian barista, latte art and cup-tasting championships.",
+      "when": "May",
+      "m": 5,
+      "city": "Rimini",
+      "src": "https://www.comunicaffe.it/maggio-prima-edizione-rimini-coffee-festival/"
+    },
+    {
+      "n": "SIGEP World (Campionati Italiani Caffè)",
+      "d": "International foodservice fair with a Coffee Arena hosting Italian barista, latte art, roasting and cup-tasters finals with SCA Italy.",
+      "when": "January",
+      "m": 1,
+      "city": "Rimini",
+      "src": "https://www.sigep.it/it/eventi/campionati-caffe"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "2.20 EUR",
+      "y": 2026,
+      "city": "Città di San Marino",
+      "src": "https://quifinanza.it/lifestyle/travel-economy/quanto-costa-fare-colazione-in-europa-caffe-brioche/1007039/"
+    },
+    {
+      "n": "Espresso",
+      "p": "1.50 EUR",
+      "y": 2026,
+      "city": "Città di San Marino",
+      "src": "https://quifinanza.it/lifestyle/travel-economy/quanto-costa-fare-colazione-in-europa-caffe-brioche/1007039/"
+    },
+    {
+      "n": "Espresso at the counter (state list)",
+      "p": "1.20 EUR",
+      "y": 2024,
+      "city": "San Marino",
+      "src": "https://sanmarinortv.sm/news/attualita-c4/caffe-al-bar-anche-san-marino-verso-la-liberalizzazione-del-prezzo-ma-per-ora-e-tutto-come-prima-a265515"
+    },
+    {
+      "n": "Espresso at the table (state list)",
+      "p": "1.70 EUR",
+      "y": 2024,
+      "city": "San Marino",
+      "src": "https://sanmarinortv.sm/news/attualita-c4/caffe-al-bar-anche-san-marino-verso-la-liberalizzazione-del-prezzo-ma-per-ora-e-tutto-come-prima-a265515"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Caffe.sm",
+      "city": "Galazzano / Borgo Maggiore, San Marino",
+      "d": "Portioned-coffee supplier (since 2012) delivering bar-quality espresso pods to homes and businesses within 48 hours.",
+      "web": "https://caffe.sm",
+      "src": "https://caffe.sm/chi-siamo/"
+    },
+    {
+      "n": "Caffè Pascucci",
+      "city": "San Marino (HQ Monte Cerignone, Marche)",
+      "d": "Heritage roaster (founded 1883) with shops in San Marino; over 60% of sales exported, strong HORECA line.",
+      "src": "https://www.sanmarinortv.sm/news/attualita-c4/luca-montersino-e-mario-pascucci-svelano-la-ricetta-dell-imprenditoria-di-successo-a252021"
+    },
+    {
+      "n": "Magikaffè",
+      "city": "Acquaviva (Gualdicciolo), San Marino",
+      "d": "The republic's roaster (20+ years): Arabica-Robusta espresso blends, capsules/pods and private-label coffee for bars and restaurants.",
+      "web": "http://www.magikaffe.com/",
+      "src": "https://www.javawithoutborders.com/coffee-in-san-marino/"
+    },
+    {
+      "n": "Titan Services S.p.A.",
+      "city": "Falciano, San Marino",
+      "d": "Since 1963: distributes raw, soluble and freeze-dried coffee (Brazil, Cameroon, India, Vietnam, Uganda) to Italian and Sammarinese roasters.",
+      "web": "https://www.titanservices.sm",
+      "src": "https://www.titanservices.sm/downloads/titanservices_brochure.pdf"
+    }
+  ],
+  "history": [
+    {
+      "n": "Titan Services founded",
+      "y": "1963",
+      "s": 1963,
+      "d": "Titan Services S.p.A. founded in San Marino as a cocoa, chocolate and coffee trading house, Falciano.",
+      "src": "https://www.titanservices.sm/downloads/titanservices_brochure.pdf"
+    },
+    {
+      "n": "EU customs union in force",
+      "y": "2002",
+      "s": 2002,
+      "d": "EU-San Marino cooperation and customs-union agreement enters into force, letting freely-circulating EU goods (incl. coffee) move without classic import entries.",
+      "src": "https://www.javawithoutborders.com/coffee-in-san-marino/"
+    },
+    {
+      "n": "Caffe.sm founded",
+      "y": "2012",
+      "s": 2012,
+      "d": "Simone Lizzambri and Daniele Rossi start the San Marino portioned-coffee business in Galazzano and Borgo Maggiore.",
+      "src": "https://caffe.sm/chi-siamo/"
+    },
+    {
+      "n": "Sammarinese Blend deal",
+      "y": "2013",
+      "s": 2013,
+      "d": "Brazilian growers of Muzambinho sign an agreement to enter the European market via San Marino under the 'Sammarinese Blend' brand.",
+      "src": "https://www.libertas.sm/san-marino-il-caffe-primo-esempio-di-rilancio-dell-economia-del-titano-san-marino-oggi-72301/"
+    },
+    {
+      "n": "State-fixed coffee prices",
+      "y": "2022",
+      "s": 2022,
+      "d": "State price list set espresso at 1.20 euro at the counter, 1.70 at the table, across the whole republic; last price-commission update was 2022.",
+      "src": "https://sanmarinortv.sm/news/attualita-c4/caffe-al-bar-anche-san-marino-verso-la-liberalizzazione-del-prezzo-ma-per-ora-e-tutto-come-prima-a265515"
+    },
+    {
+      "n": "Coffee price liberalisation",
+      "y": "2024",
+      "s": 2024,
+      "d": "Price Commission abolished by decree; the listino caffetteria with state-imposed coffee prices is scrapped after ~30 years.",
+      "src": "https://sanmarinortv.sm/news/attualita-c4/caffe-al-bar-anche-san-marino-verso-la-liberalizzazione-del-prezzo-ma-per-ora-e-tutto-come-prima-a265515"
+    }
+  ],
+  "ritual": {"k": "espresso", "recipe": "recipe:sm-972eba26"}
+}

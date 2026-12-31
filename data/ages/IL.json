@@ -1,0 +1,285 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "gown", "c": "#ccd2b3", "n": "L", "h": "kerchief", "e": "#cbbfd0", "x": [["apron", "#efe4c9"]]},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "l": "baggy", "d": "#433f49", "h": "fez", "e": "#a5382b", "b": 1},
+      "h": {"n": 2, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "shutter", "x": ["orn"], "z": "s"},
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "shutter",
+        "a": "#a5382b",
+        "x": ["awn", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Thobe",
+          "A loose ankle-length cotton dress, light-colored with restrained dark embroidery; a short coat and work apron, headscarf over tucked hair, simple leather shoes, little or no jewellery.",
+          "B",
+          [53, 54]
+        ],
+        "m": [
+          "Thob",
+          "White cotton shirt beneath a long, narrow-sleeved cotton qumbaz, belted over loose dark sirwal; red tarbush, short dark hair and moustache, plain brown leather shoes.",
+          "B",
+          [55, 56]
+        ],
+        "h": [
+          "Bayt",
+          "A compact two-storey Jaffa house of pale local stone, flat roof, small rectangular door and windows, dark wood shutters and little exterior ornament.",
+          "B",
+          [51, 52]
+        ],
+        "s": [
+          "Café Lifshitz",
+          "A modest two-storey Jaffa stone frontage, flat roof, pale masonry, dark wooden door, shuttered windows, a striped cloth awning and a hanging oil lamp; arranged in European style.",
+          "B",
+          [50, 51]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#dbb79c", "l": "trouser", "d": "#8a7560", "h": "straw", "e": "#dcbd7c", "f": "sandal"},
+      "m": {
+        "g": "tunic",
+        "c": "#efe4c9",
+        "p": "embr",
+        "l": "trouser",
+        "d": "#7c5a44",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal"
+      },
+      "h": {"n": 3, "p": "block", "f": 1, "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Halutzah",
+          "Work trousers; a peak cap or broad-brimmed straw hat; some women cut their hair short; heavy brown or black work shoes in winter, or plain two-striped sandals in summer.",
+          "B",
+          [59]
+        ],
+        "m": [
+          "Halutz",
+          "Russian-style rubashka, an asymmetrically collared embroidered shirt in varied shades; a peak cap or broad-brimmed straw hat; heavy brown or black work shoes in winter, or plain two-striped sandals in summer.",
+          "B",
+          [59]
+        ],
+        "h": [
+          "Bayit",
+          "A three-storey apartment house, concrete-block walls under white plaster, flat roof, long horizontal windows, and projecting balconies.",
+          "B",
+          [57, 58]
+        ],
+        "l": ["Masait", "Heavy motor lorry carrying merchandise on improved roads.", "B", [60, 61]],
+        "b": ["", "Mediterranean steamship serving Haifa and Jaffa.", "B", [60, 61]]
+      }
+    },
+    "1960": {
+      "w": {"g": "tee", "c": "#ccd2b3", "l": "trouser", "d": "#50719a", "s": "s", "f": "boot", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+      "h": {"n": 4, "p": "block", "w": "panel", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "A woman: חולצת טריקו (ḥulẓat trikó), a simple T-shirt, with high-waisted jeans; hair held by a scrunchie, no head covering, hoop earrings, and sturdy lace-up boots.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "",
+          "A man: חולצת טריקו (ḥulẓat trikó), a T-shirt, and jeans; short hair, bareheaded, clean-shaven, plain leather shoes, no jewellery.",
+          "B",
+          [66, 59]
+        ],
+        "h": [
+          "Binyan dira",
+          "A low apartment block, up to four storeys, prefab concrete faced with pale Jerusalem stone, with rectangular windows and balconies under a flat roof.",
+          "B",
+          [62, 63]
+        ],
+        "l": ["Road-haulage lorry", "A cab-over cargo truck with six wheels and a plain white body.", "B", [67, 68]],
+        "b": ["", "Cargo ship.", "B", [67, 68]]
+      }
+    },
+    "2000": {
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#8a6a4a", "s": "s", "b": 2, "f": "sneak"},
+      "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#d0a040",
+        "r": "flat",
+        "o": "shutter",
+        "d": "#7d9b72",
+        "x": ["bal", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": [null, "g", "#fffaf0"],
+      "say": {
+        "m": [
+          "גבר",
+          "Bareheaded, short hair and light stubble; a plain cotton חולצת טי, blue ג׳ינס and everyday sneakers.",
+          "B",
+          [74, 75]
+        ],
+        "h": [
+          "דירה",
+          "A compact dira in a multi-storey, pale-plastered apartment block, with rectangular windows, an attached balcony and flat roof.",
+          "B",
+          [72, 73]
+        ],
+        "s": [
+          "בית קפה",
+          "קפה בלונדי occupies the ground floor beneath a mustard-yellow façade, with ornate white balconies, sage-green shutters and pavement seating on Shenkin Street.",
+          "A",
+          [70, 71]
+        ],
+        "l": ["משאית", "White-cab articulated heavy lorry, black multi-axle tires and a long box trailer.", "B", [76]],
+        "b": ["ספינת מכולות", "Steel cargo ship serving Mediterranean ports.", "B", [76]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "who": [
+        {"g": "serve", "h": "tray", "r": "keeper"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "read", "h": "ledger"}
+      ],
+      "th": ["tray", "newspaper"],
+      "sky": "dusk",
+      "snd": ["cups", "chairs", "voices", "steps"],
+      "at": [32.055, 34.768],
+      "say": {"x": [1, "1905; Jaffa, Neve Shalom—not Tel Aviv. Tel Aviv was not yet a city (founded 1909).", [34, 35]]}
+    },
+    "1": {
+      "in": "works",
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "worker"},
+        {"g": "point", "h": "pot", "r": "roaster"},
+        {"g": "point", "h": "scoop", "r": "packer"}
+      ],
+      "no": ["flag"],
+      "th": ["roaster", "bottle", "packets", "sack"],
+      "sky": "day",
+      "snd": ["beans", "machine", "wheels", "paper"],
+      "at": [32.066, 34.768],
+      "say": {"x": [1, "1933; Tel Aviv, Mandatory Palestine—not Israel.", [36]]}
+    },
+    "2": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "hoe", "h": "blade", "r": "keeper"}
+      ],
+      "pw": {"g": "dress", "c": "#ccd2b3", "n": "M", "r": "curl"},
+      "pm": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#8a5a38", "x": [["jacket", "#8a7560"], ["apron", "#b7c6b0"]]},
+      "no": ["espresso"],
+      "th": ["filter", "tray", "pot", "bottle", "cake", "case"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["cups", "type", "voices", "street"],
+      "nm": "Kapulski confectionery, Tel Aviv",
+      "at": [32.081, 34.781],
+      "say": {
+        "p": [
+          "Kapulski confectionery, Tel Aviv",
+          "Inside: a cake-and-coffee counter, little tables, bentwood chairs, pendant lamps, tiled floor.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "The keeper works behind the counter; a uniformed waiter serves; guests sit with coffee and cake. Women wear silk day dresses, stockings and heeled shoes, waved hair; men wear shirts, jackets, trousers and leather shoes, hats set aside.",
+          "B",
+          [39, 40]
+        ],
+        "t": [
+          "Filter-coffee set",
+          "Rounded white porcelain pot with lid, short spout and loop handle; palm-size cups on saucers; little milk pitcher. Metal tray; cake slices in a glass case; small tables and chairs.",
+          "B",
+          [3, 34]
+        ],
+        "x": [
+          1,
+          "Kapulski, not Kaponitski; 1934 Tel Aviv and 1934 Lithuania origin accounts conflict. Italian electric machines reached Israeli cafés only in the late 1950s.",
+          [38, 37]
+        ]
+      }
+    },
+    "3": {
+      "who": [{"g": "point"}, {"g": "point", "r": "laborer"}, {"g": "write", "h": "pen"}],
+      "th": ["tins"],
+      "sky": "day",
+      "snd": ["hammer", "wind", "birds"],
+      "at": [32.965, 35.496],
+      "say": {
+        "t": [
+          "Elite spray-drying line (operating from 1958, not at the 1956 foundation)",
+          "Pipes feed concentrated coffee from a steel vessel to a tall cylindrical tower; an atomizer sprays it into hot air, powder drops to a conical hopper. Silver metal, ducts, valves, gauge and service ladder; tower taller than workers.",
+          "B",
+          [41, 42]
+        ],
+        "x": [1, "1956 foundation, not factory opening; production began 1958.", [43]]
+      }
+    },
+    "4": {
+      "in": "works",
+      "who": [
+        {"g": "pour", "h": "scoop", "r": "operator"},
+        {"g": "point", "h": "pot", "r": "roaster"},
+        {"g": "stamp", "h": "box", "r": "packer"}
+      ],
+      "th": ["roaster", "bottle", "sack", "packets"],
+      "sky": "day",
+      "snd": ["beans", "machine", "grinder", "paper"],
+      "wd": "עלית קפה טורקי, 100% קפה טהור",
+      "at": [31.955, 34.891],
+      "say": {"x": [0, "Turkish coffee marketed in 1961; Lod roast-and-ground plant acquired in 1963.", [44, 11]]}
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 4, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "z": "s", "sh": 1},
+      "who": [{"g": "point", "h": "filter", "r": "barista"}, {"g": "walk", "h": "cup", "r": "guest"}],
+      "th": ["espresso"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Aroma Espresso Bar, Jerusalem",
+      "sg": "Aroma Espresso Bar",
+      "at": [31.78, 35.218],
+      "say": {
+        "p": [
+          "Aroma Espresso Bar, Jerusalem",
+          "Narrow ground-floor shop at 18 Hillel in a multistorey Mandate-era business block, pale Jerusalem-stone frontage, flat roofline, broad glazed shop window and street door; neighboring shops line the paved street.",
+          "C",
+          [45, 46]
+        ],
+        "x": [0, "1994, 18 Hillel Street, Jerusalem.", [46, 47]]
+      }
+    }
+  },
+  "f": [
+    [1844, 1922, "flag-of-the-ottoman-empire-18441922", "Ottoman Empire flag", 0],
+    [1933, 1948, "flag-of-the-united-kingdom-1-2", "Union Jack (British Mandate)", 0],
+    [1948, 1956, "flag-of-israel", "Flag of Israel", 0],
+    [1961, 1994, "flag-of-israel", "Flag of Israel", 0],
+    [2000, 2026, "flag-of-israel", "Israeli national flag", 0]
+  ]
+}

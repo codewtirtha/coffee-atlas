@@ -1,0 +1,270 @@
+{
+  "ages": {
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#e0a86a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "d": "#b0493a",
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#dfa79a",
+        "w2": "plank",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "d": "#b0493a",
+        "x": ["sign"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "h": [
+          "Wooden house",
+          "Modest timber walls, corrugated sheet-metal roof, front door and louvred windows with shutters; painted in bright colours.",
+          "B",
+          [41, 42]
+        ],
+        "s": [
+          "Shop",
+          "Two storeys; masonry lower walls, timber upper floor, hipped roof, street door, louvred windows and shutters; pink and red paint, hand-lettered sign.",
+          "B",
+          [39, 40]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "dress", "c": "#ccd2b3", "n": "K", "s": "s", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#dbb79c", "l": "shorts", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "louvre",
+        "d": "#b0493a",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["ver", "bal"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Everyday dress",
+          "Loose cotton blouse or T-shirt with a light skirt or knee-length shorts, in white or bright tropical colors; uncovered head, hair tied back, flat sandals, small earrings.",
+          "B",
+          [45, 16]
+        ],
+        "m": [
+          "",
+          "Everyday wear: short-sleeved cotton T-shirt or polo, loose knee-length shorts in light colors; bareheaded, close-cropped hair, clean-shaven, simple flat sandals.",
+          "B",
+          [45, 16]
+        ],
+        "h": [
+          "West Indian house",
+          "Compact concrete-block-and-timber home, light-painted walls, shallow hipped sheet-metal roof, louvered windows and door, and a small raised veranda.",
+          "B",
+          [44, 23]
+        ],
+        "s": [
+          "Hemingway’s Caribbean Cafe",
+          "Two-storey timber West Indian house, pale-painted walls, hipped roof, shuttered windows and a broad wraparound street veranda with an upper balcony; entrance opens beneath it.",
+          "B",
+          [43, 23]
+        ],
+        "l": ["Delivery lorry", "Medium two-axle white box truck, cab and enclosed cargo body.", "C", [46, 30]],
+        "b": ["Container ship", "Large steel vessel carrying stacked freight containers.", "C", [46, 30]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "home",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "pour", "h": "tray", "r": "worker"}],
+      "th": ["roaster", "bottle", "sack", "packets"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["fire", "steam", "machine", "wheels"],
+      "nm": "Carib Bean Coffee Roasters, Liberta, Antigua",
+      "wd": "Carib Bean Coffee Roasters",
+      "at": [17.032, -61.788],
+      "say": {
+        "p": [
+          "Carib Bean Coffee Roasters, Liberta, Antigua",
+          "A narrow, one-storey Caribbean cottage on the hillside; timber weatherboards over a low masonry base, hipped metal roof, shaded veranda, louvred windows and timber door, with a sloping green plot toward Falmouth Harbour.",
+          "B",
+          [20, 23]
+        ],
+        "t": [
+          "Small gas-fired batch drum roaster",
+          "Waist-high steel cylinder on a frame, hopper above, cooling tray below; the drum turns and beans tumble. Hand-filled coffee: palm-high rectangular foil-lined paper pouch, brown outside, heat-sealed top.",
+          "C",
+          [24, 25]
+        ]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "hip",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "pour", "h": "scoop", "r": "worker"}],
+      "th": ["roaster", "bottle", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["machine", "fire", "steam", "beans"],
+      "nm": "Carib Bean Coffee Roasters, Liberta, Antigua",
+      "wd": "Hurricane Brew",
+      "at": [17.032, -61.788],
+      "say": {
+        "p": [
+          "Carib Bean Coffee Roasters, Liberta, Antigua",
+          "A narrow, one-storey Caribbean cottage on the hillside; timber weatherboards over a low masonry base, hipped metal roof, shaded veranda, louvred windows and timber door, with a sloping green plot toward Falmouth Harbour.",
+          "B",
+          [20, 23]
+        ],
+        "t": [
+          "Small gas-fired batch drum roaster",
+          "Waist-high steel cylinder on a frame, hopper above, cooling tray below; the drum turns and beans tumble. Hurricane Brew: palm-high rectangular foil-lined paper pouch, brown outside, heat-sealed top.",
+          "C",
+          [24, 25]
+        ],
+        "x": [0, "Hurricane Georges; 21 September 1998.", [28, 29]]
+      }
+    },
+    "2": {
+      "who": [{"g": "pick", "h": "cup", "r": "barista"}, {"g": "lift", "r": "customer"}],
+      "th": ["cups", "pot"],
+      "sky": "day",
+      "snd": ["machine", "steam", "cups", "street"],
+      "sg": "Cafe Go Go"
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "pm": {
+        "g": "tunic",
+        "c": "#dbb79c",
+        "p": "check",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["vest", "#5f6672"]]
+      },
+      "th": ["sack", "ledger", "crane"],
+      "l_l": {"k": "truck", "c": "#567f4d"},
+      "sky": "day",
+      "snd": ["machine", "sack", "gulls"],
+      "nm": "Deep Water Harbour cargo terminal, St. John's",
+      "at": [17.117, -61.85],
+      "say": {
+        "p": [
+          "",
+          "Deep Water Harbour cargo terminal, St. John's: broad quay, container yard and low freight warehouse; a wide industrial front with pale metal-clad walls, shallow sheet roof, loading doors and high windows, a paved hardstand meeting the pier, containers stacked alongside.",
+          "C",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Porters shift sacks; clerks check manifests; traders supervise receipt. A cotton work shirt under a fluorescent vest, hard hat, gloves, dark trousers and safety boots; a clerk carries papers or a tablet.",
+          "C",
+          [32]
+        ],
+        "t": [
+          "Peruvian green coffee",
+          "A body-length, sagging 60-kg sack of coarse woven jute, sewn at the mouth, beside a pallet and hand truck; container vessel at quay, cranes and stacked metal boxes many times a person's height.",
+          "C",
+          [33, 34]
+        ]
+      }
+    },
+    "4": {
+      "who": [{"g": "pour", "h": "scoop", "r": "roaster"}, {"g": "lift"}, {"g": "serve", "h": "box", "r": "packer"}],
+      "th": ["roaster", "sack", "packets"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["machine", "beans", "steam", "sack"],
+      "at": [17.03, -61.788],
+      "say": {
+        "t": [
+          "Sivetz fluid-bed roaster (“Bean Machine”)",
+          "Tall upright metal roasting chamber and base; hot air lifts and tumbles the beans, with no rotating drum.",
+          "C",
+          [36, 37]
+        ],
+        "x": [1, "2024; Horsford Hill, Liberta, not St. John’s.", [36, 38]]
+      }
+    }
+  },
+  "f": [
+    [1967, 9999, "flag-of-antigua-and-barbuda", "Flag of Antigua and Barbuda", 0],
+    [2000, 2026, "flag-of-antigua-and-barbuda", "Flag of Antigua and Barbuda", 0]
+  ]
+}

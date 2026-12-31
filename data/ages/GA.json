@@ -1,0 +1,652 @@
+{
+  "ages": {
+    "1850": {
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "sarong",
+        "d": "#cbbfd0",
+        "n": "L",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "m": [
+          "Tángá",
+          "Plain waist-cloth, often calico, worn with a European shirt tucked in; a cap or straw hat and bare feet.",
+          "B",
+          [51]
+        ],
+        "h": [
+          "Case",
+          "Low rectangular family dwelling; bark or bamboo walls on a light frame, sloping leaf-thatched roof, a door and few dark openings; unpainted brown wood, tan earth and green-brown thatch.",
+          "B",
+          [49, 50]
+        ],
+        "l": ["Kru porter", "A coastal load-carrier moving merchandise between ship and shore.", "B", [52]],
+        "b": ["Pirogue", "Long, one-piece dugout, flat-bottomed with straight sides and pointed ends.", "B", [52]]
+      }
+    },
+    "1920": {
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "say": {
+        "h": [
+          "Case",
+          "Low, rectangular family dwelling with stake-and-raffia or bark walls, a two-pitched palm-thatch roof, earth-brown surfaces, and a narrow doorway.",
+          "B",
+          [32, 53]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "wrapskirt",
+        "d": "#c4452f",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#c4452f",
+        "k": 1,
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "hip",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Brightly printed cotton wrapper skirt with a short blouse; a matching cloth headscarf, braided or tied-back hair, flat sandals and small earrings.",
+          "B",
+          [55, 56]
+        ],
+        "h": [
+          "Case fang",
+          "Low, one-storey family dwelling, four rooms in a row; durable earth or masonry walls, steep four-sided roof with broad eaves, timber door and small windows, ochre or pale walls.",
+          "B",
+          [54, 50]
+        ],
+        "l": [
+          "Camion de marchandises",
+          "Two-axle road lorry with enclosed cab, open cargo bed and black rubber wheels, commonly painted light-colored.",
+          "B",
+          [57, 58]
+        ],
+        "b": ["Bateau de cabotage", "Small coastal freight boat.", "B", [57, 58]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#345f9c",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#e3cf9f", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "l": {"k": "artic", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "A light short-sleeved blouse with a brightly printed cotton pagne wrapped as a long skirt; braided hair, small earrings and flat sandals.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "",
+          "A lightweight short-sleeved T-shirt or polo with dark trousers or jeans; bareheaded, short hair, clean-shaven, and simple sandals.",
+          "B",
+          [63, 64]
+        ],
+        "h": [
+          "Maison en planches",
+          "A low rectangular family house of sawn boards or plywood, simple windows and a door, beneath a broad-eaved corrugated-metal roof; wood brown, roofing dull silver.",
+          "B",
+          [59, 60]
+        ],
+        "l": [
+          "Camion de marchandises",
+          "A road lorry with cab, cargo trailer and black rubber tyres, often a pale cab.",
+          "B",
+          [65, 66]
+        ],
+        "b": ["", "Coastal cargo vessel and small freight boats on the Ogooué.", "B", [65, 66]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "hoe", "h": "hoe", "r": "worker"}, {"g": "pour", "h": "basket"}],
+      "th": ["hoe", "basket", "branch"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Sibangue Coffee Plantation, Libreville",
+      "at": [0.53, 9.45],
+      "say": {
+        "p": [
+          "Sibangue Coffee Plantation, Libreville",
+          "On cleared forest ground, coffee and cacao stand among tall trees. A small, one-storey timber-and-woven-palm farmhouse, steep leaf-thatch roof, one dark door, few open windows; bare-earth yard, trees at either side.",
+          "C",
+          [21, 22]
+        ],
+        "t": [
+          "Coffee trees",
+          "Early Gabon-estuary estates used Liberica; leafy, head-high plants in loose rows, with red cherries. Short-handled hoes, pruning knives, woven baskets for carrying.",
+          "B",
+          [22, 23]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "plant", "r": "botanist"}, {"g": "point", "h": "lens"}],
+      "th": ["branch", "specimen"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["leaves", "birds", "insects", "voices"],
+      "o": "CG",
+      "at": [-4.472, 11.705],
+      "say": {
+        "t": [
+          "Kouilou coffee, later Coffea canephora",
+          "A 4–8 m branched small tree, paired broad elliptical leaves, white flowers and round red berries at maturity; a hand lens, notebook, paper plant press and collecting knife.",
+          "B",
+          [25, 26]
+        ],
+        "x": [0, "Kouilou-Niari is in today’s Republic of the Congo, outside Gabon.", [25, 24]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "x": ["col", "ver"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "w": 0}, {"g": "point", "h": "scroll", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#8a7560", "h": "felt", "e": "#8a5a38", "r": "crop"},
+      "sex": "m",
+      "th": ["branch", "specimen"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "Sainte-Marie mission garden, Libreville",
+      "at": [0.416, 9.467],
+      "say": {
+        "p": [
+          "Sainte-Marie mission garden, Libreville",
+          "A single-storey, 10-m-wide chapel, pale limewashed laterite walls, shallow tile roof, four-column porch, timber doors and narrow shutters; mango, bamboo and coconut flank low beds and bare-earth paths.",
+          "B",
+          [22, 27]
+        ],
+        "w": [
+          "",
+          "One man, Father Théophile Klaine, tends the seedlings; Le Roy collected the wild seed earlier and Pierre worked in France, so neither appears.",
+          "C",
+          [27, 28]
+        ],
+        "t": [
+          "Coffea canephora",
+          "Evergreen shrub-tree, 4–8 m tall, with a narrow woody profile, opposite large elliptic pointed leaves and clusters of ripe red fruits, taller than a person.",
+          "C",
+          [22, 26]
+        ],
+        "x": [0, "1897: Coffea canephora Pierre ex A.Froehner; 1895 is specimen-era.", [29, 27]]
+      }
+    },
+    "3": {
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point", "h": "sack"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "felt",
+        "e": "#8a5a38",
+        "r": "crop",
+        "f": "bare"
+      },
+      "th": ["sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze", "wind"],
+      "snd": ["surf", "gulls", "water", "sack"],
+      "at": [0.416, 9.467],
+      "say": {
+        "w": [
+          "",
+          "Trading clerks tally the load as porters carry sacks from shore to launch. The carriers in plain cotton waist-wraps and bare feet; the clerk wears a light cotton shirt and trousers, brimmed hat and leather shoes, holding a ledger.",
+          "C",
+          [30, 31]
+        ],
+        "x": [
+          1,
+          "1910: Gabon exports via Libreville roadstead. The Port-Môle and deep-water Owendo facilities came later.",
+          [30]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "pick", "h": "basket", "r": "picker"}, {"g": "point", "h": "pot"}],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#7c5a44", "r": "crop", "f": "bare"},
+      "no": ["packets", "tins"],
+      "th": ["basket", "branch", "drying"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "birds", "insects"],
+      "nm": "Woleu-Ntem village coffee plot, Oyem reference",
+      "at": [1.599, 11.579],
+      "say": {
+        "p": [
+          "Woleu-Ntem village coffee plot, Oyem reference",
+          "A low, narrow, one-storey bark-walled hut with a steep leaf-thatch roof and dark doorway stands behind the bushes. Forest edges flank the red-earth clearing and footpath.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Village growers hand-pick beside their homes. A woman wears a plain dark cotton wrapper; a man a loose cotton shirt and trousers. Both are bareheaded, short-haired and barefoot; one holds a woven basket, the other a machete.",
+          "C",
+          [32, 33]
+        ],
+        "t": [
+          "Coffee shrub",
+          "Woody stems, glossy oval green leaves and clusters of ripe red cherries; growers pick by hand into woven baskets.",
+          "B",
+          [34, 35]
+        ],
+        "x": [0, "Coffee and cacao were introduced after WWI; the documented 1925 revival concerned cocoa.", [33, 32]]
+      }
+    },
+    "6": {
+      "who": [{"g": "lift", "h": "plant", "r": "technician"}, {"g": "pour", "h": "plant", "r": "worker"}],
+      "th": ["seedling", "tins"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["water", "beans", "birds", "insects"],
+      "wd": "Centre de Bouturage de Caféier",
+      "at": [-0.655, 13.675],
+      "say": {
+        "t": [
+          "Coffee clone (Coffea canephora, Robusta)",
+          "A young green stem with paired glossy oval leaves, rooted in a black nursery sleeve; steel secateurs lie beside it.",
+          "B",
+          [36, 37]
+        ],
+        "x": [0, "CBC created 1981; SONADECI had begun one industrial coffee plantation by 1984.", [36, 38]]
+      }
+    },
+    "7": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "wide",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "walk", "h": "medal", "w": 0},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "lift", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"], ["tie", "#2f3d5c"]]},
+      "sex": "m",
+      "th": ["medal", "crate", "cups", "trophy"],
+      "sky": "day",
+      "snd": ["clap", "market", "voices", "cups"],
+      "nm": "Parc des expositions Paris Nord Villepinte, Villepinte",
+      "o": "FR",
+      "at": [48.971, 2.518],
+      "say": {
+        "p": [
+          "Parc des expositions Paris Nord Villepinte, Villepinte",
+          "Hall 8 at the Open Tasting Bar; a vast, single-level exhibition shed with a broad metal-and-glass entrance, high clear-span roof and multiple doors, other halls beyond and paved approach.",
+          "C",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "Coffee producers and roasters mingle nearby. He wears a dark business suit, white shirt, tie and black leather shoes, short hair, no headwear, holding the award.",
+          "C",
+          [41, 42]
+        ],
+        "x": [1, "23 October 2018, not 24 October.", [39, 43]]
+      }
+    },
+    "8": {
+      "in": "cafe",
+      "b": {"n": 7, "p": "block", "w": "glass", "c": "#9fb6b8", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "fr": 1,
+      "who": [
+        {"g": "lift", "w": 0, "r": "director"},
+        {"g": "lift", "h": "cup", "w": 0, "r": "minister"},
+        {"g": "point", "w": 0}
+      ],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44", "r": "afro"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a6a4a", "r": "crop"},
+      "sex": "m",
+      "th": ["cups", "pot", "certificate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["clap", "cups", "machine", "steam"],
+      "nm": "Radisson Blu Okoume Palace Hotel, Libreville",
+      "sg": "Café Alanga",
+      "wd": "Café du Gabon",
+      "at": [0.408, 9.44],
+      "say": {
+        "p": [
+          "Radisson Blu Okoume Palace Hotel, Libreville",
+          "Eight-storey beachfront hotel, broad modern glass-and-concrete frontage, repeated windows, flat roof and recessed entrance; roadway forecourt in front, Atlantic shore beside it. Its large modular ballroom held the launch.",
+          "C",
+          [44, 45]
+        ],
+        "w": [
+          "",
+          "Three named men lead: CAISTAB director Luther Steeven Abouna Yangui presents; Agriculture Minister Biendi Maganga Moussavou listens. Dark suits, white shirts, ties, polished shoes, short hair; the presenter holds a product pack.",
+          "C",
+          [44]
+        ],
+        "x": [1, "6 May 2019, not the planned January launch.", [46, 47]]
+      }
+    }
+  },
+  "f": [
+    [1879, 1910, "flag-of-france-1794-1815", "French tricolour", 0],
+    [1910, 1958, "flag-of-france-1794-1815", "French tricolour", 0],
+    [1960, 9999, "flag-of-gabon", "Flag of Gabon", 0],
+    [2000, 9999, "flag-of-gabon", "Flag of Gabon", 0]
+  ],
+  "far": {
+    "CG": {
+      "n": "Congo (Republic)",
+      "r": "Africa",
+      "s": "Middle Africa",
+      "l": "fr",
+      "la": 0.142,
+      "g": "yes",
+      "f": [
+        [1830, 1958, "flag-of-france-17941815-18301958", "French Tricolour", 0],
+        [1960, 1969, "flag-of-the-republic-of-the-congo", "Republic of the Congo diagonal tricolour", 0],
+        [2000, 2026, "flag-of-the-republic-of-the-congo", "Flag of the Republic of the Congo", 0]
+      ],
+      "ages": {
+        "1850": {
+          "h": {
+            "n": 1,
+            "p": "row",
+            "w": "palm",
+            "c": "#b08a55",
+            "r": "gable",
+            "m": "thatch",
+            "t": "#cda45c",
+            "i": 1,
+            "o": "tiny",
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#ad6246",
+            "r": "gable",
+            "m": "thatch",
+            "t": "#cda45c",
+            "o": "sash",
+            "x": ["ver", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "porter", "l": "back"},
+          "b": {"k": "canoe"},
+          "say": {
+            "h": [
+              "Case",
+              "A narrow, low family dwelling about 8 by 2.5 metres, with palm-leaf walls and a steep two-slope palm roof, one narrow doorway, no windows, and a smoke-darkened interior.",
+              "B",
+              [
+                "http://bmol.lencoispaulista.sp.gov.br/xmlui/bitstream/handle/1/337/Sur%20le%20Haut-Congo%20%5b1888%5d.pdf?isAllowed=y&sequence=1"
+              ]
+            ],
+            "s": [
+              "Factorerie",
+              "A low trading house with brick walls and a thatched roof, a veranda, framed openings with curtains, and a small sales hatch; a palm-oil wick lamp by the entrance.",
+              "B",
+              [
+                "https://www.adiac-congo.com/content/evocation-1884-de-chavannes-implante-brazzaville2-120016",
+                "http://historiensducongo.unblog.fr/histoire-contemporaine"
+              ]
+            ],
+            "l": [
+              "Loango porter",
+              "A man carrying a roughly 30-kilogram parcel along a footpath.",
+              "B",
+              [
+                "https://www.numdam.org/article/JSFS_1892__33__275_0.pdf",
+                "https://archivesdiplomatiques.diplomatie.gouv.fr/media/01552e95-20ee-4aff-8a7e-76d553b82cb3.pdf"
+              ]
+            ],
+            "b": [
+              "Pirogue",
+              "Long wooden dugout, about 12 metres, cargo amidships, poled at the bow and paddled aft.",
+              "B",
+              [
+                "https://www.numdam.org/article/JSFS_1892__33__275_0.pdf",
+                "https://archivesdiplomatiques.diplomatie.gouv.fr/media/01552e95-20ee-4aff-8a7e-76d553b82cb3.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "s": "s", "x": [["ear", "#d9a93c"]]},
+          "m": {
+            "g": "tee",
+            "c": "#433f49",
+            "l": "trouser",
+            "d": "#433f49",
+            "s": "s",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#8d8d8a"]]
+          },
+          "h": {
+            "n": 6,
+            "p": "block",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "mansard",
+            "m": "tin",
+            "t": "#9aa3a3",
+            "o": "wide",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#4a4548",
+            "r": "flat",
+            "o": "sash",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "",
+              "Bareheaded, hair tucked behind the ears; an oat-gray fine knit over a cotton top, straight dark jeans, black leather loafers and small gold hoop earrings.",
+              "B",
+              [
+                "https://www.workingal.com/articles/parisian-street-style-real-outfit-formulas",
+                "https://www.sewmamasew.com/15-paris-street-style-2026-fall-ideas"
+              ]
+            ],
+            "m": [
+              "",
+              "Bareheaded, short hair and clean-shaven; a gray wool or canvas overshirt over a plain tee, straight dark trousers and low white leather sneakers.",
+              "B",
+              [
+                "https://www.obviousmag.com/european-mens-fashion-tips-for-a-quintessential-look",
+                "https://dmarge.com/style/how-to-dress-like-parisian"
+              ]
+            ],
+            "h": [
+              "Appartement haussmannien",
+              "Flats in a six-storey block, pale limestone walls, tall aligned windows, wrought-iron balconies and a gray zinc mansard roof.",
+              "B",
+              [
+                "http://www.parlezmoideparis.com/actualites/architecture-haussmannienne",
+                "https://www.explorano.com/blog/en/haussmannian-buildings"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront in black, with tall clear windows onto plants, a round sign beside the door, pendant lights inside and three benches on the pavement.",
+              "A",
+              ["https://coffeespots.com/cities/paris"]
+            ],
+            "l": [
+              "Poids lourd",
+              "White cab pulling a gray box semitrailer on black wheels.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ],
+            "b": [
+              "Cargo ship",
+              "Long steel hull with stacked colored containers.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

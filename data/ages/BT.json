@@ -1,0 +1,357 @@
+{
+  "ages": {
+    "1960": {
+      "m": {"g": "deel", "c": "#e3cf9f"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "row"},
+      "t": ["pot", "w", "#b8794a"],
+      "say": {
+        "m": [
+          "Gho",
+          "Knee-length wrapped robe, gathered into a front pouch by a woven kera belt, over a white cotton shirt; ordinary socks and leather shoes.",
+          "B",
+          [46, 47]
+        ],
+        "h": [
+          "Bachim",
+          "A small raised timber house on posts, with woven-bamboo walls, a broad porch and a steep gable thatch roof of wild plants and banana leaves; brown wood, pale straw.",
+          "B",
+          [45]
+        ],
+        "l": ["Mule", "Pack animal on Bhutan’s footpaths and mule tracks.", "B", [48, 49]],
+        "b": ["Pan", "Narrow bamboo river craft for crossing the Drangmechhu.", "B", [48, 49]]
+      }
+    },
+    "2000": {
+      "w": {"g": "kira", "c": "#ccd2b3", "p": "stripe", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "deel", "c": "#e3cf9f", "p": "check", "r": "crop"},
+      "h": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f0e2c2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "lamp", "noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da", "t": "#a5382b"},
+      "t": ["espresso", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Kira",
+          "A working-day half-kira skirt in striped cotton, with long-sleeved wonju and short contrasting tego; woven kera, koma pins, dark hair tied back, bareheaded, simple earrings, flat shoes.",
+          "B",
+          [56, 57]
+        ],
+        "m": [
+          "Gho",
+          "A knee-length checked cotton robe drawn up at the waist over a white long-sleeved tego, broad turned-back cuffs, woven kera and front pouch; bareheaded, short dark hair, clean-shaven, knee socks and dark shoes.",
+          "B",
+          [58, 59]
+        ],
+        "h": [
+          "Yue chim",
+          "Usually two or three storeys, thick flat-stone walls under earth-brown mud plaster, small lower openings, timber-framed upper windows and a steep thatch roof; dark timber.",
+          "B",
+          [54, 55]
+        ],
+        "s": [
+          "Ambient Cafe",
+          "Street-facing unit in a multi-business building, patterned columns marking the entrance, broad glazed windows and door, no awning or shutters, a lit electric sign.",
+          "B",
+          [52, 53]
+        ],
+        "l": [
+          "Six-wheel freight lorry",
+          "White cab, six black tyres, high covered cargo bed with painted panels.",
+          "C",
+          [60, 61]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "fr": 1,
+      "who": [{"g": "lift", "h": "box", "r": "officer"}, {"g": "plant", "h": "plant", "w": 1, "r": "farmer"}],
+      "th": ["packets", "sack", "seeds", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "snd": ["hooves", "steps", "birds", "leaves"],
+      "at": [26.867, 90.983],
+      "say": {
+        "w": [
+          "",
+          "One agricultural officer (Dasho) carries Colombian seeds; one local woman farmer receives them for planting. He wears a dark-striped knee-length gho, white cotton tego, belt, calf-high socks and sandals, short hair, bareheaded.",
+          "C",
+          [27, 28]
+        ],
+        "x": [1, "1987, Panbang, not the separate 2003 Samtse distribution. PYC began in 2019.", [27, 29]]
+      }
+    },
+    "1": {
+      "who": [{"g": "plant", "h": "plant", "w": 1, "r": "farmer"}, {"g": "plant", "w": 1}, {"g": "point", "w": 1}],
+      "sex": "w",
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "at": [27.063, 88.885],
+      "say": {
+        "w": [
+          "",
+          "One woman farmer, Mena Kumari Sarki, receives and tends ten coffee saplings in her backyard. She wears a patterned woven kira, short jacket, kera belt and brooches, hair tied back, bareheaded, sandals; she carries one seedling.",
+          "C",
+          [30, 28]
+        ],
+        "x": [0, "2003 Pemaling; Bhutan’s first introduction was 1987 Panbang.", [30, 27]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "pour", "r": "trainer"}],
+      "th": ["seedling", "tins"],
+      "sky": "day",
+      "snd": ["water", "beans", "birds", "voices"],
+      "at": [27.0, 88.9],
+      "say": {"x": [1, "Sipsu, under Samtse District, not Samtse town.", [31, 32]]}
+    },
+    "3": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "plant", "r": "partner"}, {"g": "point"}],
+      "th": ["seedling"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["rain"],
+      "snd": ["rain", "birds", "hoe", "sack"],
+      "at": [27.0, 88.9],
+      "say": {
+        "x": [
+          0,
+          "2011 State report names Samphel Norbu Private Ltd; 2012 trade study credits Samden Group for 300 acres.",
+          [33, 34]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "who": [{"g": "pick", "h": "cup", "r": "barista"}, {"g": "lift", "r": "guest"}],
+      "th": ["cups", "barrel", "bottle"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Mountain Cafe, Paro",
+      "sg": "Mountain Cafe",
+      "at": [27.43, 89.415],
+      "say": {
+        "p": [
+          "Mountain Cafe, Paro",
+          "Two-storey street shop with painted timber shopfront and windows above pale heavy walls, a pitched layered roof and street-level entrance; similar shopfronts line the paved market street.",
+          "B",
+          [2, 35]
+        ],
+        "x": [0, "2016: Mountain Cafe began in Paro; 2018 refers to the Bhutan Mountain Coffee enterprise.", [2, 36]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "weigh", "h": "sack", "r": "packer"}],
+      "no": ["roaster"],
+      "th": ["bottle", "scale", "packets", "sack"],
+      "sky": "day",
+      "snd": ["machine", "beans", "grinder", "paper"],
+      "nm": "Bhutan Mountain Coffee roasting unit, Paro",
+      "sg": "Bhutan Mountain Coffee",
+      "at": [27.43, 89.415],
+      "say": {
+        "p": [
+          "Bhutan Mountain Coffee roasting unit, Paro",
+          "Two-storey wood-panelled café-roastery on a painted timber shop row, with pale heavy walls, timber windows and a pitched roof; shops flank the paved street. Inside: the Probat roaster stands behind glass in a bright wooden room.",
+          "B",
+          [36, 37]
+        ],
+        "t": [
+          "Probat drum roaster",
+          "Waist-high black-and-gold metal body, top hopper, horizontal rotating drum, sample trier, exhaust and side cooling tray; a hand-high rectangular brown paper pouch with gusseted sides and sealed top.",
+          "C",
+          [36, 37]
+        ],
+        "x": [0, "2018: enterprise established; Mountain Cafe started in 2016.", [36, 2]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "pick", "h": "branch", "r": "grower"},
+        {"g": "pour", "h": "branch", "r": "buyer"},
+        {"g": "lift", "h": "sack", "r": "driver"}
+      ],
+      "no": ["crane"],
+      "th": ["branch", "basket", "scale", "sack"],
+      "l_l": {"k": "pickup", "c": "#a5382b"},
+      "sky": "day",
+      "snd": ["leaves", "paper", "beans", "type"],
+      "nm": "Pemaling Gewog coffee plots, Samtse",
+      "at": [26.899, 89.1],
+      "say": {
+        "p": [
+          "Pemaling Gewog coffee plots, Samtse",
+          "The farm-gate handover beside a one-storey rural dwelling, about six metres wide, timber-and-plaster walls, corrugated-metal gable roof, plain door and two windows; coffee shrubs at either side, packed earth underfoot, wooded slope beyond.",
+          "C",
+          [30]
+        ],
+        "w": [
+          "Two roles",
+          "A Samtse grower picks and sells cherries; a Mountain Café buyer weighs and pays. Woman in ankle-length striped cotton kira, white wonju, dark tego, woven kera and flat shoes.",
+          "C",
+          [30, 38]
+        ],
+        "t": [
+          "Coffee cherries",
+          "Glossy red-orange fruit, some green; a shallow woven basket at knee height beside a hanging scale, then a woven produce sack, waist-high when full, by a small road pickup.",
+          "C",
+          [30, 21]
+        ],
+        "x": [0, "2021; Pemaling Gewog, Samtse; Mountain Cafe and Roastery.", [30, 39]]
+      }
+    },
+    "7": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [
+        {"g": "serve", "h": "scroll", "r": "grower"},
+        {"g": "point", "r": "officer"},
+        {"g": "write", "h": "pen", "r": "buyer"}
+      ],
+      "th": ["map"],
+      "sky": "day",
+      "snd": ["chairs", "paper", "pen"],
+      "nm": "Zhemgang Town meeting hall, Zhemgang",
+      "at": [27.213, 90.655],
+      "say": {
+        "p": [
+          "Zhemgang Town meeting hall, Zhemgang",
+          "A plain one-storey district meeting building, about ten metres across, pale concrete walls, shallow corrugated roof, central double door and square windows; white dzong uphill at left, forested ridge at right, paved forecourt.",
+          "C",
+          [40, 41]
+        ],
+        "x": [0, "26 December 2024; Zhemgang, Bhutan.", [40, 42]]
+      }
+    },
+    "8": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "mud",
+        "c": "#9a8770",
+        "r": "front",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "plant", "r": "farmer"}, {"g": "plant"}],
+      "no": ["sack"],
+      "th": ["seedling", "hoe"],
+      "l_l": {"k": "pickup", "c": "#efe9da"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "steps", "hoe", "birds"],
+      "nm": "Gazawung coffee plot, Choekhorling, Pemagatshel",
+      "say": {
+        "p": [
+          "Gazawung coffee plot, Choekhorling, Pemagatshel",
+          "A narrow two-storey stone-and-mud farmhouse, gray-brown walls, timber door and small windows, dark shingle gable roof; terraced fields left, wooded slope right, packed earth in front.",
+          "B",
+          [1, 43]
+        ],
+        "w": [
+          "",
+          "A group of smallholder farmers receive free saplings and plant; voluntary, not forced. Women wear colorful checked cotton kira and short jacket, tied-back hair, bareheaded, sandals.",
+          "C",
+          [1, 44]
+        ],
+        "t": [
+          "Coffee saplings",
+          "Short Coffea plants, about 30 cm tall in black nursery bags, ready for hillside rows; a hand hoe opens holes, and a small white road pickup carries stock, steel bed, rubber tires, waist-high beside a person.",
+          "B",
+          [1, 44]
+        ]
+      }
+    }
+  },
+  "f": [[1969, 9999, "flag-of-bhutan", "Flag of Bhutan", 0], [2000, 9999, "flag-of-bhutan", "Flag of Bhutan", 0]]
+}

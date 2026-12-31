@@ -1,0 +1,580 @@
+{
+  "iso": "RU",
+  "name": "Russia",
+  "region": "Europe",
+  "sub": "Eastern Europe",
+  "grows": "trial",
+  "culture": "Coffee reached Russia in the 17th century and was promoted by Peter I after he met it in the Netherlands. The first St. Petersburg coffee house appeared in the 18th century, while coffee became broadly popular only in the 19th century. Russians later developed a distinctive samovar-coffeepot ceremony alongside Turkish-style brewing. Today coffee outdrinks tea nationally, with strong specialty scenes in St. Petersburg, Kazan and other cities.",
+  "cultureSrc": "https://food.ru/articles/19191-vyrashchivayut-li-v-rossii-kofe",
+  "growing": "Russia does not commercially grow coffee; only tiny experimental plantings exist, including about 20 trees in Krasnodar Krai and a greenhouse arabica tree in the Jewish Autonomous Oblast. It processed about 157,000 tonnes of coffee products in 2025 from imported green beans.",
+  "growingSrc": "https://food.ru/articles/19191-vyrashchivayut-li-v-rossii-kofe",
+  "capital": "Moscow",
+  "lang": "ru-RU",
+  "top": 2237,
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Jewish Autonomous Oblast",
+      "note": "Grown experimentally in a greenhouse; 2022 harvest yielded about 500 g cherries and about 100 g roasted coffee",
+      "src": "https://food.ru/articles/19191-vyrashchivayut-li-v-rossii-kofe",
+      "shape": "arabica"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ru-49c94a4d",
+      "n": "Coffee by the Mezen method",
+      "ing": "3 L water, 3 tbsp ground coffee, 1 tsp cloves, 1/2 tsp cinnamon, pinch salt, 5 sugar cubes",
+      "how": "Boil, add ingredients, repeat boiling three times, pour a cup back three times, rest one hour, then boil before serving.",
+      "src": "https://whoopee.ru/trands/60925-kofe-po-mezenski-kak-v-samovare-varili-napitok-s-gvozdikoj-i-zhenili-ego-trizhdy"
+    },
+    {
+      "id": "recipe:ru-edd5a33c",
+      "n": "Latte with halva",
+      "ing": "Espresso, milk, craft halva paste",
+      "how": "Combine espresso and steamed milk, then stir in the halva paste.",
+      "src": "https://skuratovcoffee.ru/omsk/menu"
+    },
+    {
+      "id": "recipe:ru-bc28efbb",
+      "n": "Mahachkalino",
+      "ing": "Espresso, sherbet, urbech, honey, cream",
+      "how": "Blend the Dagestani ingredients around espresso into a rich signature cup.",
+      "src": "https://expertsouth.ru/articles/kofeyni-vmesto-barov-kak-makhachkala-stala-kofeynoy-stolitsey-severnogo-kavkaza/"
+    },
+    {
+      "id": "recipe:ru-c1db1c00",
+      "n": "Nitro coffee",
+      "ing": "Cold-brewed seasonal Ethiopian coffee, nitrogen",
+      "how": "Cold brew the coffee, then charge it with nitrogen for a stout-like head and velvety body.",
+      "src": "https://skuratovcoffee.ru/omsk/menu"
+    },
+    {
+      "id": "recipe:ru-f612cae6",
+      "n": "Oriental / Turkish coffee",
+      "ing": "1 coffee spoon fine coffee powder, water, 1 tsp sugar",
+      "how": "Bring to boil in a small jezva and serve with milk, cream, spices or liqueur as desired.",
+      "src": "https://bunaa.de/en/russia/"
+    },
+    {
+      "id": "recipe:ru-cc54ecb8",
+      "n": "Raf",
+      "ing": "320 ml frothy double espresso, 2 tsp sugar, cream",
+      "how": "Combine espresso, sugar and cream; flavor variants such as vanilla or citrus are common.",
+      "src": "https://bunaa.de/en/russia/"
+    },
+    {
+      "id": "recipe:ru-54cbe380",
+      "n": "Skuratov espresso",
+      "ing": "Brazil Marre Blu beans, prepared water",
+      "how": "Pull a double espresso charge and add specially prepared water for a longer black coffee.",
+      "src": "https://skuratovcoffee.ru/omsk/menu"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Jezva / Turkish coffee pot",
+      "use": "Small pot for brewing fine-ground Oriental coffee with water and sugar",
+      "src": "https://bunaa.de/en/russia/",
+      "std": "Cezve / ibrik",
+      "m": "cezve"
+    },
+    {
+      "n": "Samovar-coffeepot",
+      "use": "Traditional Russian tabletop brewer and server with charcoal or spirit heating",
+      "src": "https://www.tulasamovar.ru/advices/universalnoe/kak-prigotovit-kofe-v-samovare/",
+      "std": "Samovar",
+      "m": "samovar"
+    },
+    {
+      "n": "Tinned copper coffee pot",
+      "use": "Historic European-style pot for brewing and filtering coffee for several cups",
+      "src": "https://molohovetc.ru/en/sections/liv-ii-dining-and-tea-equipment/",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "copperpot"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ru-bol_she_kofe-saint_petersburg",
+      "n": "Bol'she Kofe",
+      "city": "Saint Petersburg",
+      "kind": "Historic grotto coffee shop",
+      "t": "heritage",
+      "why": "Early specialty pioneer housed in a Tsarist-era stone grotto by a park pond",
+      "order": "Espresso, filter coffee or syrnik",
+      "addr": "Alexander Park, 3G",
+      "x": -3.547,
+      "y": 0.542,
+      "lat": 59.92685,
+      "lon": 30.38453,
+      "prec": "venue",
+      "web": "https://bolshecoffee.ru/",
+      "reach": "A few minutes from Gorkovskaya metro",
+      "rail": "улица Александра Невского (110 m)",
+      "bus": "Херсонская улица (160 m)",
+      "said": "A visitor called it a fairytale grotto spot with good coffee and pleasant terrace seating.",
+      "saidSrc": "https://2gis.ru/spb/collection/74f15d32-4120-41b4-95e2-eb49acb095e2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=59.926854%2C30.384533",
+      "src": "https://2gis.ru/spb/collection/74f15d32-4120-41b4-95e2-eb49acb095e2"
+    },
+    {
+      "id": "venue:ru-botanica-kazan",
+      "n": "Botanica",
+      "city": "Kazan",
+      "kind": "Specialty coffee and bakery",
+      "t": "cafe",
+      "why": "Historic brick-vault café with in-house roasting, botanical interior and strong breakfast menu",
+      "order": "Filter coffee and house-made banoffee or mochi",
+      "addr": "Zhukovskogo Street, 6",
+      "x": -3.085,
+      "y": -0.87,
+      "lat": 55.79517,
+      "lon": 49.12966,
+      "prec": "venue",
+      "hours": "Open until 9:00 PM",
+      "web": "http://botanicabakery.ru/",
+      "reach": "1.12 km from Tukay Square; 193 m from Gogol Street",
+      "rail": "Gabdulla Tukay Square (1100 m)",
+      "bus": "Gogol street (130 m)",
+      "said": "A guest loved the brick vaults, greenhouse plants, excellent filter coffee and superb desserts.",
+      "saidSrc": "https://maps.yango.com/org/botanica/126853027915/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=55.79517%2C49.129656",
+      "src": "https://2gis.ru/kazan/collection/b682634e-acbb-4884-a9bf-109a582a64bf"
+    },
+    {
+      "id": "venue:ru-coffee_3-saint_petersburg",
+      "n": "Coffee 3",
+      "city": "Saint Petersburg",
+      "kind": "Roastery and loft coffee shop",
+      "t": "roastery",
+      "why": "Three-level former printing-plant loft with own roastery, cuppings and industrial views",
+      "order": "Chemex, bumbler or cherry pie",
+      "addr": "Karpovka River Embankment, 5AK",
+      "x": -3.545,
+      "y": 0.549,
+      "lat": 59.96984,
+      "lon": 30.31675,
+      "prec": "venue",
+      "web": "https://t.me/coffee3spb",
+      "reach": "Inside the Lenpoligraphmash creative cluster",
+      "rail": "Большой проспект П.С. (260 m)",
+      "bus": "улица Профессора Попова (180 m)",
+      "said": "A guest described it as a cozy industrial loft with good coffee and space for long work sessions.",
+      "saidSrc": "https://2gis.ru/spb/collection/74f15d32-4120-41b4-95e2-eb49acb095e2",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=59.969841%2C30.316745",
+      "src": "https://2gis.ru/spb/collection/74f15d32-4120-41b4-95e2-eb49acb095e2"
+    },
+    {
+      "id": "venue:ru-peski-kazan",
+      "n": "Peski",
+      "city": "Kazan",
+      "kind": "Vegan sand-coffee café",
+      "t": "cafe",
+      "why": "Strictly vegan café brewing coffee in Turkish pots on heated sand in a vintage interior",
+      "order": "Turkish-style coffee brewed on sand",
+      "addr": "Profsyuznaya Street, 22",
+      "x": -3.086,
+      "y": -0.87,
+      "lat": 55.79116,
+      "lon": 49.11623,
+      "prec": "venue",
+      "rail": "Kremlyovskaya (730 m)",
+      "bus": "Hop-on Hop-Off Астрономическая обсерватория (улица Баумана) (140 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=55.791165%2C49.116231",
+      "src": "https://2gis.ru/kazan/collection/b682634e-acbb-4884-a9bf-109a582a64bf"
+    },
+    {
+      "id": "venue:ru-skuratov_coffee-kazan",
+      "n": "Skuratov Coffee",
+      "city": "Kazan",
+      "kind": "Specialty roaster-cafe",
+      "t": "roastery",
+      "why": "Cult Kazan specialty chain with fresh roasts and a relaxed work-friendly atmosphere",
+      "order": "Americano or fresh-roast Colombia filter",
+      "addr": "Dzerzhinskogo Street, 11A",
+      "x": -3.086,
+      "y": -0.874,
+      "lat": 55.76888,
+      "lon": 49.14897,
+      "prec": "venue",
+      "hours": "Open until 11:05 PM",
+      "web": "https://skuratovcoffee.ru/",
+      "reach": "720 m from Kremlyovskaya; 274 m from KAI",
+      "rail": "Sukonnaya sloboda (990 m)",
+      "bus": "Ипподромная улица (180 m)",
+      "said": "A visitor praised the cozy vibe, fresh in-house roast and friendly baristas who carefully remake drinks.",
+      "saidSrc": "https://yandex.com/maps/org/skuratov_coffee/42369023182/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=55.768876%2C49.148974",
+      "src": "https://yandex.com/maps/org/skuratov_coffee/42369023182/"
+    },
+    {
+      "id": "venue:ru-tasty_coffee-izhevsk",
+      "n": "Tasty Coffee",
+      "city": "Izhevsk",
+      "kind": "Specialty roaster-cafe",
+      "t": "roastery",
+      "why": "Café from one of Russia's largest specialty roasters, with alternative brews and farm milk",
+      "order": "House-roast espresso, filter coffee or author coffee twist",
+      "addr": "Likhvintseva Street, 50",
+      "x": -2.759,
+      "y": -0.951,
+      "lat": 56.852,
+      "lon": 53.21569,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30 AM-9:30 PM; Sat-Sun 8:30 AM-9:30 PM",
+      "web": "http://tastycoffee.ru/",
+      "rail": "Центральный универмаг (750 m)",
+      "bus": "Центральная площадь (210 m)",
+      "said": "A visitor found the breakfast good, WiFi and work ambience strong, though bread was undercooked.",
+      "saidSrc": "https://restaurantguru.com/Tasty-Coffee-Izhevsk",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=56.851999%2C53.215695",
+      "src": "https://restaurantguru.com/Tasty-Coffee-Izhevsk"
+    },
+    {
+      "id": "venue:ru-marsianin-kaliningrad",
+      "n": "Marsianin",
+      "city": "Kaliningrad",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Specialty café near parks and the historic Lower Pond, known for authored single-origin blends",
+      "order": "Colombia Fausto or Ethiopia Baby Buke filter",
+      "addr": "Proletarskaya Street, 7",
+      "x": -4.473,
+      "y": 0.851,
+      "lat": 54.70011,
+      "lon": 20.51739,
+      "prec": "venue",
+      "rail": "Набережная Ветеранов (40 m)",
+      "bus": "набережная Ветеранов (30 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=54.700106%2C20.517393",
+      "src": "http://www.sp.buro247.ru/impressions/food/17-apr-2024-specialty-coffee-spots-in-russia.html"
+    },
+    {
+      "id": "venue:ru-solaris_lab-saint_petersburg",
+      "n": "Solaris Lab",
+      "city": "Saint Petersburg",
+      "kind": "Rooftop coffee studio",
+      "t": "roastery",
+      "why": "Unusual roof café in a 19th-century brewery with panoramic St Petersburg views",
+      "order": "Kedron espresso with cedar milk or spice raf",
+      "addr": "Kurlandskaya Street, 49",
+      "x": -3.553,
+      "y": 0.548,
+      "lat": 59.91148,
+      "lon": 30.2679,
+      "prec": "venue",
+      "hours": "Winter: Mon–Thu 15:00–23:00; Sat–Sun 13:00–23:00.",
+      "web": "http://solarislab.ru/",
+      "reach": "Enter near the former Kalinkinsky brewery and climb to the roof level",
+      "rail": "Лифляндская улица (310 m)",
+      "bus": "улица Степана Разина (170 m)",
+      "said": "A visitor loved the dome, panoramic cathedral view and good cold coffee, despite crowds.",
+      "saidSrc": "https://www.otzovik.com/review_6721154.html",
+      "caution": "May have closed; not confirmed",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=59.911478%2C30.267901",
+      "src": "https://experience.tripster.ru/journal/articles/kofejni-sankt-peterburga/"
+    },
+    {
+      "id": "venue:ru-cafe_de_salut-tyumen",
+      "n": "Cafe de Salut",
+      "city": "Tyumen",
+      "kind": "Coffee and patisserie café",
+      "t": "cafe",
+      "why": "Bright Tyumen café with in-house pastries, pet-friendly service and Submarine-roasted beans",
+      "order": "All-day breakfast, tiramisu raf or almond-lemon latte",
+      "addr": "Pervomayskaya Street, 1A, block 3",
+      "x": -1.957,
+      "y": -1.389,
+      "lat": 57.15711,
+      "lon": 65.54233,
+      "prec": "venue",
+      "hours": "Mon-Fri 8 AM-8 PM; Sat-Sun 9 AM-9 PM",
+      "web": "http://salutcoffee.ru/",
+      "bus": "Институт наук о Земле (190 m)",
+      "said": "Visitors praise the stylish minimalist space, excellent breakfasts and unusual cheesecakes.",
+      "saidSrc": "https://wanderlog.com/place/details/3037959/cafe-de-salut",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=57.157105%2C65.542325",
+      "src": "https://wanderlog.com/place/details/3037959/cafe-de-salut"
+    },
+    {
+      "id": "venue:ru-priboy-rostov_on_don",
+      "n": "Priboy",
+      "city": "Rostov-on-Don",
+      "kind": "Vinyl coffee shop",
+      "t": "cafe",
+      "why": "Rostov's first vinyl coffee shop with a surf-skater mood and dog-friendly seating",
+      "order": "Pumpkin latte, coffee punch or pistachio cappuccino",
+      "addr": "Kirovsky Prospekt, 53",
+      "x": -4.417,
+      "y": -1.15,
+      "lat": 47.21034,
+      "lon": 39.71518,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Priboy%2C%20Kirovsky%20Prospekt%2C%2053%2C%20Russia",
+      "src": "http://www.sp.buro247.ru/impressions/food/17-apr-2024-specialty-coffee-spots-in-russia.html"
+    }
+  ],
+  "towns": [
+    ["Moscow", -3.698, -0.233, 10381222],
+    ["Saint Petersburg", -3.549, 0.547, 5351935],
+    ["Kazan", -3.086, -0.87, 1243500],
+    ["Omsk", -1.506, -1.881, 1172070],
+    ["Rostov-on-Don", -4.416, -1.149, 1130305],
+    ["Tyumen", -1.958, -1.389, 768358],
+    ["Izhevsk", -2.76, -0.95, 648213],
+    ["Makhachkala", -4.247, -2.116, 596356],
+    ["Tula", -3.855, -0.371, 482873],
+    ["Kaliningrad", -4.472, 0.852, 475056],
+    ["Yessentuki", -4.497, -1.68, 81015]
+  ],
+  "customs": [
+    {
+      "n": "Cappuccino etiquette",
+      "d": "Baristas increasingly treat cappuccino as a balanced drink to sip, rather than separating or eating the foam.",
+      "src": "https://poetti.ru/academy/offline/blog/stories/kak-skripach-osnoval-set-kofeen-pravilnyy-kofe/"
+    },
+    {
+      "n": "Caucasus sweet-coffee habit",
+      "d": "Local Caucasus habit can mean strong ibrik coffee with several spoonfuls of sugar; specialty cafés may not put sugar out proactively.",
+      "src": "https://poetti.ru/academy/offline/blog/stories/kak-skripach-osnoval-set-kofeen-pravilnyy-kofe/"
+    },
+    {
+      "n": "Coffee over tea",
+      "d": "Since 2019 coffee has led over tea in popularity, and third-wave cafés encourage asking about origin and brewing method.",
+      "src": "https://t-j.ru/cup-of-coffee-stat/"
+    },
+    {
+      "n": "Dagestan café socialising",
+      "d": "In alcohol-restricting Dagestan, cafés are everyday meeting places; the person who invites usually pays.",
+      "src": "https://expertsouth.ru/articles/kofeyni-vmesto-barov-kak-makhachkala-stala-kofeynoy-stolitsey-severnogo-kavkaza/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Chto posovetuyesh? (Что посоветуешь?)",
+      "d": "What do you recommend?",
+      "use": "Ask the barista for a pick.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "Mozhno…? (Можно…?)",
+      "d": "May I have…?",
+      "use": "Polite way to start an order.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "amerikano (американо)",
+      "d": "Americano.",
+      "use": "Order a long black espresso drink.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "flet uayt (флэт уайт)",
+      "d": "Flat white.",
+      "use": "Order a stronger milk coffee.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "kapuchino (капучино)",
+      "d": "Cappuccino.",
+      "use": "Order the most common milk coffee.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "pozhaluysta (пожалуйста)",
+      "d": "Please.",
+      "use": "Softens any request.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "s molokom (с молоком)",
+      "d": "With milk.",
+      "use": "Ask for a milky version.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "s ovsyanym molokom (с овсяным молоком)",
+      "d": "With oat milk.",
+      "use": "Substitute plant milk.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "s soboy (с собой)",
+      "d": "To go.",
+      "use": "Ask for a takeaway cup.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    },
+    {
+      "n": "zdes (здесь)",
+      "d": "For here.",
+      "use": "Answer where you will drink.",
+      "src": "https://kotokin.com/learn/russian/order-coffee"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Flow Fest",
+      "d": "Open-air Northwest festival at Sevkaabel Port with roasters, barista and barman championships, music.",
+      "when": "August",
+      "m": 8,
+      "city": "Saint Petersburg",
+      "x": -3.549,
+      "y": 0.547,
+      "src": "https://flowfest-coffee.ru/"
+    },
+    {
+      "n": "Izhevsk Coffee Festival",
+      "d": "City coffee weekend at Otkryty Sad with market, captings and national championship qualifiers.",
+      "when": "June",
+      "m": 6,
+      "city": "Izhevsk",
+      "x": -2.76,
+      "y": -0.95,
+      "src": "https://shop.tastycoffee.ru/all-about-izh-coffee-fest"
+    },
+    {
+      "n": "Moscow Coffee Festival",
+      "d": "Citywide festival at Hlebozavod with Russian roasters, masterclasses, market and Russian Coffee Cup qualifiers.",
+      "when": "May",
+      "m": 5,
+      "city": "Moscow",
+      "x": -3.698,
+      "y": -0.233,
+      "src": "https://moscowcoffeefestival.com/"
+    },
+    {
+      "n": "Ogonyok",
+      "d": "Four-day coffee, tea and gift festival with Russian Coffee Cup, barista and cup-tasting championships.",
+      "when": "December",
+      "m": 12,
+      "city": "Saint Petersburg",
+      "x": -3.549,
+      "y": 0.547,
+      "src": "https://ogonek-fest.ru/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Average cappuccino, 350 ml",
+      "p": "239 ₽",
+      "y": 2026,
+      "city": "Moscow",
+      "src": "https://t-j.ru/cup-of-coffee-stat/"
+    },
+    {
+      "n": "Average cappuccino, 350 ml",
+      "p": "219 ₽",
+      "y": 2026,
+      "city": "Saint Petersburg",
+      "src": "https://t-j.ru/cup-of-coffee-stat/"
+    },
+    {
+      "n": "Espresso",
+      "p": "90–150 ₽",
+      "y": 2024,
+      "city": "Makhachkala",
+      "src": "https://expertsouth.ru/articles/kofeyni-vmesto-barov-kak-makhachkala-stala-kofeynoy-stolitsey-severnogo-kavkaza/"
+    },
+    {
+      "n": "Specialty cappuccino at opening",
+      "p": "120 ₽",
+      "y": 2014,
+      "city": "Essentuki",
+      "src": "https://poetti.ru/academy/offline/blog/stories/kak-skripach-osnoval-set-kofeen-pravilnyy-kofe/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "1930 Coffee Co",
+      "city": "Makhachkala",
+      "d": "Try house-roasted beans and Dagestani specialty drinks.",
+      "src": "https://expertsouth.ru/articles/kofeyni-vmesto-barov-kak-makhachkala-stala-kofeynoy-stolitsey-severnogo-kavkaza/"
+    },
+    {
+      "n": "BËRNIN coffee roasters",
+      "city": "Tula",
+      "d": "Buy limited single-origin beans and drip packs in matchbox packaging.",
+      "web": "https://shop-bernin.ru/",
+      "src": "https://shop-bernin.ru/"
+    },
+    {
+      "n": "Cheboko",
+      "city": "Rostov-on-Don",
+      "d": "Buy Specialty espresso blends, filter single origins and rare Yankee Sierra lots.",
+      "web": "https://cheboko.com/",
+      "src": "https://cheboko.com/"
+    },
+    {
+      "n": "Shokoladnitsa",
+      "city": "Moscow",
+      "d": "Heritage chain since 1964; buy fresh-roasted beans and ready coffee products.",
+      "web": "https://shoko.ru/",
+      "src": "https://shoko.ru/about/"
+    },
+    {
+      "n": "Skuratov Coffee",
+      "city": "Omsk and Moscow",
+      "d": "Buy Brazil Marre Blu espresso beans, micro-lots and drip packs; try nitro coffee.",
+      "web": "https://skuratovcoffee.ru/",
+      "src": "https://skuratovcoffee.ru/omsk/menu"
+    }
+  ],
+  "history": [
+    {
+      "n": "First written Russian coffee recipe",
+      "y": "1665",
+      "s": 1665,
+      "d": "Court physician Samuel Collins prescribed Tsar Alexei Mikhailovich a coffee remedy.",
+      "src": "https://folkways.today/coffee-russia-ussr-communism/"
+    },
+    {
+      "n": "First St. Petersburg coffeehouse",
+      "y": "1720",
+      "s": 1720,
+      "d": "Four Frigates opened in Peter and Paul Fortress, St. Petersburg; some sources date it 1740.",
+      "src": "https://folkways.today/coffee-russia-ussr-communism/"
+    },
+    {
+      "n": "First Soviet espresso machine",
+      "y": "1963",
+      "s": 1963,
+      "d": "First Omnia espresso machine installed at the Eliseevsky Grocer on Malaya Sadovaya.",
+      "src": "https://folkways.today/coffee-russia-ussr-communism/"
+    },
+    {
+      "n": "Shokoladnitsa café founded",
+      "y": "1964",
+      "s": 1964,
+      "d": "Legacy café near Oktyabrskaya metro opened, serving hot chocolate and chocolate blini.",
+      "src": "https://shoko.ru/about/"
+    },
+    {
+      "n": "Shokoladnitsa opens",
+      "y": "1965",
+      "s": 1965,
+      "d": "Shokoladnitsa opened in Moscow as the USSR's first modern European-style coffeehouse.",
+      "src": "https://folkways.today/coffee-russia-ussr-communism/"
+    },
+    {
+      "n": "Soviet instant coffee production",
+      "y": "1972",
+      "s": 1972,
+      "d": "Dnepropetrovsk began the USSR's first domestic instant-coffee production.",
+      "src": "https://folkways.today/coffee-russia-ussr-communism/"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:ru-f612cae6"}
+}

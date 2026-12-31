@@ -1,0 +1,642 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "L",
+        "h": "veil",
+        "e": "#dccaa4",
+        "r": "braid",
+        "x": [["shawl", "#cbbfd0"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "",
+          "Camisa and plain cotton huipil or blouse, simple enagua or skirt, rebozo over head and shoulders, hair in a braid, bare feet or leather huaraches; little jewelry.",
+          "B",
+          [62, 63]
+        ],
+        "h": [
+          "Jacal",
+          "A low, single-room dwelling with cane-and-wood walls, a pitched thatch roof, one plain doorway and few small openings; brown cane, timber and earth tones.",
+          "B",
+          [61]
+        ],
+        "s": [
+          "Pulpería El Caballo Blanco",
+          "A modest shop beneath the covered Portal de la Parroquia; one low storey, limewashed masonry, clay-tile roof, timber door, shuttered window and an oil lamp.",
+          "C",
+          [59, 60]
+        ],
+        "l": ["Mule train", "Sturdy brown or gray pack mules, loads secured with leather aparejos and rope.", "B", [64, 65]],
+        "b": ["", "Small wooden sailing boat, such as a balandra or goleta.", "B", [64, 65]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "kameez",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "L",
+        "r": "braids",
+        "f": "bare",
+        "x": [["shawl", "#efe4c9"], ["sash", "#8a6a4a"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "x": [["cloak", "#f6f0e1"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Huipil",
+          "Loose white cotton tunic with red stitching, over a wraparound enagua secured by a woven sash; rebozo over the shoulders, center-parted hair in braids, bare feet, little ornament.",
+          "B",
+          [68, 69]
+        ],
+        "m": [
+          "Camisa and calzón",
+          "Loose white manta cotton shirt and straight trousers, with a palm sombrero and leather huaraches; short dark hair, usually clean-shaven.",
+          "B",
+          [70, 56]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Modest, single-storey earthen walls beneath a pitched roof of clay tiles, with a plain door and small windows; unpainted brown walls.",
+          "B",
+          [67]
+        ],
+        "s": [
+          "Puesto de mercado",
+          "Open-air sellers occupied the plaza; a simple low stall with goods displayed toward the street, rather than a dedicated coffee-house façade.",
+          "B",
+          [66]
+        ],
+        "l": ["Mule", "A sturdy brown pack animal with a leather pack saddle and bundled sacks.", "B", [71, 72]],
+        "b": ["", "Pacific coastal cargo vessel from Puerto Ángel.", "B", [71, 72]]
+      }
+    },
+    "2000": {
+      "w": {"g": "jumper", "c": "#dc9aa0", "l": "skirt", "d": "#dc9aa0", "n": "K", "f": "boot"},
+      "m": {"g": "shirt", "c": "#dbb79c", "p": "check", "l": "trouser", "d": "#50719a", "q": "check"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "sash",
+        "z": "l"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "a": "#6d93b0",
+        "x": ["awn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "freighter"},
+      "t": ["kettle", "m", "#9c4a30"],
+      "say": {
+        "w": [
+          "Falda de telar",
+          "A backstrap-woven skirt, pink sweater and plastic boots for muddy paths; a working coffee grower’s outfit.",
+          "A",
+          [75]
+        ],
+        "m": [
+          "Camisa a cuadros",
+          "Buttoned plaid shirt with jeans and sturdy work shoes, a practical everyday coffee-country outfit.",
+          "B",
+          [76, 77]
+        ],
+        "h": [
+          "Casa de block",
+          "About 56 m², plastered solid-block walls, metal-sheet roof, four ventilating windows and an entrance door.",
+          "A",
+          [74]
+        ],
+        "s": [
+          "Café Avellaneda",
+          "Compact street-level front, white-tiled wall, blue name awning, open serving bar and warm glowing bulbs.",
+          "A",
+          [73]
+        ],
+        "l": ["Camión de carga", "Multi-axle road-freight truck, the leading goods carrier.", "A", [78, 79]],
+        "b": ["Buque de carga", "Seagoing commercial cargo ship.", "A", [78, 79]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "q": 1,
+      "who": [
+        {"g": "lift", "h": "plant", "w": 0, "r": "stevedore"},
+        {"g": "point", "w": 0, "r": "boatman"},
+        {"g": "walk", "w": 0, "r": "muleteer"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare",
+        "x": [["sash", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["crate"],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["surf", "water", "ship", "chairs"],
+      "at": [19.201, -96.138],
+      "say": {
+        "w": [
+          "",
+          "Boatmen ferry a plant chest; enslaved Black stevedores unload it at San Juan de Ulúa; muleteers take cargo inland.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "Navío mercante",
+          "Broad wooden hull, high stern, square canvas sails and bowsprit; a shallow lancha transfers a soil-filled wooden plant chest, roots moss-wrapped, under a hoop-frame canvas cover, about 1.2 by 0.6 by 0.6 metres.",
+          "C",
+          [33, 35]
+        ],
+        "x": [1, "1740 entry date disputed; Córdoba cultivation is dated about 1795–96.", [36, 35]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0}, {"g": "pour", "w": 0}, {"g": "walk", "w": 0}],
+      "pw": {"g": "blouse", "c": "#e3cf9f", "l": "skirt", "d": "#5f6672", "n": "L", "h": "straw", "e": "#dcbd7c"},
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["cloak", "#ece1c8"]]
+      },
+      "sex": "m",
+      "th": ["shrub", "hoe", "mule", "basket"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["river", "water", "hoe", "birds"],
+      "nm": "Tecosolco, Coatepec",
+      "wd": "que le hicieran una casita a cada mata",
+      "at": [19.452, -96.961],
+      "say": {
+        "p": [
+          "Tecosolco, Coatepec",
+          "Humid sloping ground beside a permanent stream; prepared holes front a one-storey, roughly 20-metre farmhouse with whitewashed stone-and-lime walls, timber porch and door, three windows, and pitched red-tile roof; stream left, planting ground right.",
+          "C",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Presbyter José Santiago Contreras directs planting; the mozos set plants and water them every other day. Men wear pale cotton manta shirts, loose calzones, woven-palm hats, short dark hair, and huaraches.",
+          "C",
+          [37, 39]
+        ],
+        "t": [
+          "Arabica",
+          "6,000 young, knee-high plants from Cuba, set in manure-filled holes near the stream, about 1.5 metres apart; each watered in a one-vara circle. A wood-handled iron hoe, earthen jar, and pack mule with panniers.",
+          "B",
+          [37, 40]
+        ],
+        "x": [0, "1808 planting at Tecosolco; Zimpizahua expansion followed.", [37, 40]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "h": "plant", "r": "worker"},
+        {"g": "hoe", "h": "hoe", "r": "worker"},
+        {"g": "plant", "h": "plant", "r": "planter"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["cloak", "#f6f0e1"]]
+      },
+      "th": ["seedling", "basket", "hoe", "branch", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "hoe", "paper"],
+      "nm": "Hacienda Guadalupe, Amatlán de los Reyes",
+      "at": [18.85, -96.915],
+      "say": {
+        "p": [
+          "Hacienda Guadalupe, Amatlán de los Reyes",
+          "A low, broad, one-storey adobe house with limewashed walls, red-tile roof, timber doors and small shuttered windows; an earth court fronts it, banana shade to the left and coffee rows on damp sloping ground to the right.",
+          "C",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "Both wear white cotton-manta shirts and calzón trousers, palm hats, dark hair, huaraches; one carries a wooden dibble, the other a seedling basket.",
+          "B",
+          [43, 44]
+        ],
+        "t": [
+          "Coffea arabica",
+          "Young, knee-high bushes in rows about 1.66 m apart, with banana shade; wooden coa and machete for planting and clearing; cherries go into a woven basket on harvest days, carried by a mule with a wooden pack saddle.",
+          "C",
+          [41, 45]
+        ],
+        "x": [1, "Date disputed; Hacienda Guadalupe, Amatlán, not Córdoba town.", [41, 46]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "plant", "w": 0, "r": "gardener"},
+        {"g": "serve", "w": 0, "r": "planter"},
+        {"g": "plant", "w": 0, "r": "gardener"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["cloak", "#8a7560"]]
+      },
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["seedling"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["birds", "hoe", "leaves", "steps"],
+      "nm": "Hacienda La Parota, Nuevo Urecho, Michoacán",
+      "say": {
+        "p": [
+          "Hacienda La Parota, Nuevo Urecho, Michoacán",
+          "A low, one-storey adobe farmhouse on stone footings, timber door and small openings beneath a pitched roof; packed-earth yard, older crop trees to the left and a small coffee bed to the right on warm, wooded ground.",
+          "C",
+          [43, 47]
+        ],
+        "w": [
+          "",
+          "Two men: the planter brings small Mocha coffee plants by hand; a local gardener sets them in a bed. They are not enslaved. Both wear cotton-manta shirts and calzón trousers, woven jorongos, palm hats, dark hair and leather huaraches.",
+          "B",
+          [43, 48]
+        ],
+        "t": [
+          "Coffea arabica seedlings",
+          "Small living plants with green leaves and roots held in soil, carried by hand from Mocha. A plain wooden dibble opens planting holes.",
+          "C",
+          [43, 47]
+        ]
+      }
+    },
+    "4": {
+      "who": [{"g": "lift", "h": "basket"}, {"g": "plant", "w": 0}],
+      "th": ["basket", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hooves", "leaves", "birds", "hoe"],
+      "o": "GT",
+      "at": [14.924, -92.19]
+    },
+    "5": {
+      "who": [{"g": "serve"}, {"g": "point", "w": 0, "r": "brother"}, {"g": "write", "h": "pen"}],
+      "th": ["seeds", "drying"],
+      "sky": "day",
+      "snd": ["sack", "birds", "leaves", "steps"],
+      "wd": "LA PROVIDENCIA",
+      "at": [15.926, -96.42]
+    },
+    "6": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [
+        {
+          "g": "plant",
+          "h": "plant",
+          "r": "partner",
+          "s": {
+            "g": "shirt",
+            "c": "#f6f0e1",
+            "l": "baggy",
+            "d": "#5f6672",
+            "h": "felt",
+            "e": "#6b5a45",
+            "f": "sandal",
+            "x": [["cloak", "#f6f0e1"]]
+          }
+        },
+        {"g": "lift", "h": "scroll"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "baggy",
+        "d": "#5f6672",
+        "h": "felt",
+        "e": "#6b5a45",
+        "f": "sandal",
+        "x": [["cloak", "#f6f0e1"]]
+      },
+      "th": ["mule", "tent", "seedling", "basket", "scroll", "crate"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "snd": ["birds", "voices", "leaves", "steps"],
+      "nm": "La Providencia, Pluma Hidalgo",
+      "at": [15.926, -96.419],
+      "say": {
+        "p": [
+          "La Providencia, Pluma Hidalgo",
+          "The nursery: raised earth seedbeds on a cleared, sloping hillside, local leafy shade above them, coffee rows and forest left and right, dark rain-fed soil underfoot.",
+          "B",
+          [53, 54]
+        ],
+        "w": [
+          "",
+          "Seven Miahuatlán shareholders established the finca; neighboring Indigenous residents opposed the land incursion.",
+          "B",
+          [55, 56]
+        ],
+        "t": [
+          "Recua de mulas",
+          "Single-file pack animals, brown-gray, waist-high beside a person, with rope headstalls and woven panniers on the steep dirt trail; seeds are grown in raised earth almácigas under local foliage.",
+          "C",
+          [57, 53]
+        ],
+        "x": [0, "Oaxaca coffee cultivation by 1854; La Providencia 1874; town decree 1 December 1880.", [58, 55]]
+      }
+    }
+  },
+  "f": [
+    [1740, 1821, "flag-of-cross-of-burgundy", "Cross of Burgundy (Spanish Monarchy)", 0],
+    [1821, 1823, "flag-of-mexico-1821-1823", "Flag of the First Mexican Empire", 0],
+    [1823, 1824, "flag-of-mexico-1823-1864-1867-1893", "Mexican Republic flag", 0],
+    [
+      1824,
+      1835,
+      "bandera-de-la-primera-republica-federal-de-los-estados-unidos-mexicano",
+      "Flag of the First Federal Republic of the United Mexican States",
+      0
+    ],
+    [1835, 1846, "bandera-de-la-republica-central-mexicana", "Flag of the Centralist Republic of Mexico", 0],
+    [2000, 9999, "flag-of-mexico", "National Flag of Mexico", 0]
+  ],
+  "far": {
+    "GT": {
+      "n": "Guatemala",
+      "r": "Americas",
+      "s": "Central America",
+      "l": "es",
+      "la": 14.982,
+      "g": "yes",
+      "f": [
+        [1743, 1821, "flag-of-new-spain", "Flag of New Spain", 0],
+        [1821, 1823, "first-flag-of-the-mexican-empire", "First Mexican Empire", 0],
+        [1823, 1824, "flag-of-the-united-provinces-of-central-america", "United Provinces of Central America", 0],
+        [1824, 1838, "flag-of-the-federal-republic-of-central-america", "Federal Republic of Central America", 0],
+        [1825, 1838, "flag-of-guatemala-1825-1838", "Guatemala within the federation", 0],
+        [1838, 1842, "flag-of-guatemala-1838-1843", "Guatemala", 0],
+        [1854, 1858, "flag-of-guatemala-1851-1858", "Flag of Guatemala", 0],
+        [1858, 1871, "state-flag-of-guatemala-1858-1871", "State Flag of Guatemala", 1],
+        [1871, 1874, "flag-of-guatemala-1871-1968", "Flag of Guatemala", 0],
+        [1871, 1968, "flag-of-guatemala-1871-1968", "Flag of Guatemala", 0],
+        [1871, 1968, "bandera-6-republica-de-guatemala-17-agosto-1871-civil", "Civil flag of Guatemala", 1],
+        [2000, 9999, "flag-of-guatemala", "Guatemalan national flag", 0],
+        [2008, 2012, "bandera-de-los-pueblos-guatemala-circle", "Peoples’ Flag", 0],
+        [2024, 9999, "bandera-de-los-pueblos-guatemala-circle", "Peoples’ Flag", 0]
+      ],
+      "ages": {
+        "1700": {
+          "w": {
+            "g": "blouse",
+            "c": "#bccbca",
+            "l": "wrapskirt",
+            "d": "#433f49",
+            "n": "L",
+            "r": "braid",
+            "x": [["shawl", "#dbb79c"], ["sash", "#8a7560"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#dccaa4",
+            "l": "baggy",
+            "d": "#7c5a44",
+            "h": "straw",
+            "e": "#dcbd7c",
+            "x": [["sash", "#433f49"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "row",
+            "w": "mud",
+            "c": "#b0835a",
+            "r": "gable",
+            "m": "thatch",
+            "t": "#b98f50",
+            "o": "tiny",
+            "x": ["yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "stall",
+            "w": "plaster",
+            "c": "#ecd9b4",
+            "u": "stone",
+            "r": "shed",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "arch",
+            "x": ["ver", "arc", "lamp"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "mule", "c": "#7a4a2e", "l": "basket"},
+          "b": {"k": "canoe"},
+          "say": {
+            "w": [
+              "Huipil",
+              "Straight woven-cotton blouse; dark cotton corte wrapped at the waist and secured by a faja, with a perraje over the shoulders; braided hair under a folded tzute, leather caites, small earrings.",
+              "B",
+              [
+                "https://www.prensalibre.com/vida/escenario/tejidos-ancestrales-mayas-la-herencia-textil-que-ha-pervivido-a-traves-del-tiempo",
+                "https://ixchelm.squarespace.com/collection"
+              ]
+            ],
+            "m": [
+              "Camisa",
+              "Coarse woven-cotton shirt and loose trousers, with a dark wool capixay to the knee and a woven sash; palm-straw hat, leather caites, short hair and little or no beard.",
+              "B",
+              [
+                "https://www.prensalibre.com/vida/escenario/tejidos-ancestrales-mayas-la-herencia-textil-que-ha-pervivido-a-traves-del-tiempo",
+                "https://247prensadigital.com/tiempo-libre/la-moda-retrato-de-cada-epoca"
+              ]
+            ],
+            "h": [
+              "Casa de adobe",
+              "A small, single-storey earth-walled dwelling under a thatched roof, with a narrow door and few small openings; ochre-brown walls and a straw-brown roof.",
+              "B",
+              ["https://revistas.udelar.edu.uy/OJS/index.php/msiacot/article/download/1315/1188"]
+            ],
+            "s": [
+              "Portal de las Panaderas",
+              "An open market arcade beneath a Spanish-tile roof, timber columns on stone bases; shallow stalls face the street, with no glazed shopfront, and a small oil lamp.",
+              "B",
+              ["https://www.guatemala.com/aprende/cultura-guatemalteca/patrimonios/portal-panaderas-antigua-guatemala"]
+            ],
+            "l": [
+              "Mule",
+              "Sturdy bay pack mule with a leather pack saddle and tied bundles in panniers; arrieros led mule trains over rough trails.",
+              "B",
+              [
+                "http://colmich.repositorioinstitucional.mx/jspui/bitstream/1016/1251/1/Gonz%c3%a1lez%20GaleottiFranciscoRodolfo2020Tesis.pdf",
+                "http://biblioteca.usac.edu.gt/tesis/14/14_0375.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Wooden piragua or bote on rivers and coastal waters.",
+              "B",
+              [
+                "http://colmich.repositorioinstitucional.mx/jspui/bitstream/1016/1251/1/Gonz%c3%a1lez%20GaleottiFranciscoRodolfo2020Tesis.pdf",
+                "http://biblioteca.usac.edu.gt/tesis/14/14_0375.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

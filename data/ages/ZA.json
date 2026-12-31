@@ -1,0 +1,534 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccaa4",
+        "l": "skirt",
+        "d": "#b83a5a",
+        "q": "print",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#e3cf9f",
+        "x": [["apron", "#e3cf9f"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#4b6fa0",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "crop",
+        "f": "bare",
+        "x": [["frock", "#8a7560"], ["vest", "#4b6fa0"]]
+      },
+      "h": {"n": 1, "p": "row", "f": 1, "w": "brick", "c": "#f6eedc", "r": "flat", "o": "shutter", "d": "#7d9b72", "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#f6eedc",
+        "r": "flat",
+        "o": "shutter",
+        "d": "#7d9b72",
+        "x": ["ver", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#8a6547", "n": 4},
+      "b": {"k": "schooner"},
+      "t": ["kettle", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Rok",
+          "A self-made cotton-print gown with an apron; a close, thick cap tied beneath the chin covers the hair; stockings and plain shoes. Little jewellery for work.",
+          "B",
+          [47, 50]
+        ],
+        "m": [
+          "Werksklere",
+          "Coarse-cloth coat and waistcoat over a blue calico shirt, breeches, coarse wool stockings, cotton neckerchief, broad-brimmed palmiet hat and low-heeled leather veldschoens.",
+          "B",
+          [47]
+        ],
+        "h": [
+          "Kaapse huis",
+          "Low, narrow, whitewashed brick dwelling with a flat roof and parapet; central timber door, small flanking windows with shutters, green-painted woodwork, one storey.",
+          "B",
+          [49, 48]
+        ],
+        "s": [
+          "Herberg (taphuis)",
+          "Low, whitewashed brick front beneath a flat roof and parapet; timber door, small divided windows with shutters, raised stoep, green-painted woodwork and a candle lantern.",
+          "B",
+          [47, 48]
+        ],
+        "l": [
+          "Kaapse ossewa",
+          "Four-wheeled timber freight wagon drawn by oxen, carrying provisions and produce.",
+          "B",
+          [51, 52]
+        ],
+        "b": ["", "Sailing ships anchored in Table Bay.", "B", [51, 52]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#2f7d74",
+        "p": "print",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#f6f0e1",
+        "r": "bun",
+        "x": [["vest", "#d2b03a"], ["apron", "#f6f0e1"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#433f49",
+        "p": "check",
+        "l": "trouser",
+        "d": "#433f49",
+        "q": "check",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "b": 2,
+        "x": [["frock", "#433f49"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "sash",
+        "x": ["chi"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "shutter",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#b98f66", "n": 4},
+      "b": {"k": "schooner"},
+      "t": ["pot", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Kappie",
+          "White quilted cotton sunbonnet tied under the chin over pinned hair; printed-calico bodice and long full skirt with work apron, white stockings, black shoes, little jewellery.",
+          "B",
+          [59, 60]
+        ],
+        "m": [
+          "Hemp",
+          "Checked cotton shirt, worn corduroy trousers and patched dark overcoat; broad felt hat, short hair, close beard and sturdy leather shoes.",
+          "B",
+          [61, 62]
+        ],
+        "h": [
+          "Cape cottage",
+          "Narrow, one-storey two-bay house with whitewashed walls, small timber door and windows, large projecting end chimney, steep thatched roof, pale walls and dark-painted woodwork.",
+          "B",
+          [57, 58]
+        ],
+        "s": [
+          "Winkel",
+          "One-storey plastered masonry front under a shallow corrugated-iron roof and parapet; central door between small-paned display windows, removable wooden shutters, occasional canvas awning and oil wall-lamp; pale walls, dark-painted woodwork.",
+          "B",
+          [55, 56]
+        ],
+        "l": [
+          "Ox-wagon",
+          "Long timber freight wagon on four large wooden wheels, drawn by a 14–16-ox team and loaded with goods.",
+          "B",
+          [63, 64]
+        ],
+        "b": ["", "Coastal wooden sailing cargo vessel.", "B", [63, 64]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#ccd2b3", "l": "skirt", "d": "#6f6558", "n": "K", "x": [["jacket", "#8a6a4a"]]},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "turf",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "van", "c": "#46403c"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "Blouse, shoulder-padded jacket and knee-length skirt; woven cloth, often solid or patterned, with pantyhose and closed low heels. Teased, voluminous hair, costume jewellery, no usual headwear.",
+          "B",
+          [67]
+        ],
+        "h": [
+          "Highveld house",
+          "Small single-storey rectangular dwelling, sun-dried clay or turf-block walls set in clay mortar, small door and windows, corrugated-iron roof; earth-brown walls, dull silver roof.",
+          "B",
+          [66]
+        ],
+        "l": [
+          "Road lorry",
+          "Rigid two-axle, six-wheel cargo truck with enclosed box body, pale cab and dark tires.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["", "Coastal freight ship.", "B", [68, 69]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#f6f0e1", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "tee", "c": "#f6f0e1", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["noawn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#a5382b"},
+      "b": {"k": "box"},
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Everyday outfit",
+          "White cotton T-shirt or blouse, straight blue denim jeans, uncovered head with dark hair tied back, flat clean sneakers and small earrings.",
+          "A",
+          [74, 75]
+        ],
+        "m": [
+          "Everyday outfit",
+          "White cotton T-shirt, blue denim jeans, uncovered head, short dark hair and clean low-cut sneakers; a plain, comfortable city-casual working-day look.",
+          "A",
+          [76, 74]
+        ],
+        "h": [
+          "Rondavel",
+          "Modest circular brick-and-cement dwelling, zinc-sheet roof, a single door and small windows; plain earth-coloured or pale-plastered walls, beside newer rectangular homes.",
+          "B",
+          [72, 73]
+        ],
+        "s": [
+          "Origin Coffee",
+          "Multi-level red-brick warehouse front, black flag above the entrance, street-facing café doorway and benches on the pavement; broad industrial openings, no awning or exterior lamp shown.",
+          "A",
+          [70, 71]
+        ],
+        "l": [
+          "Articulated truck",
+          "Diesel tractor cab with black wheels pulling a tri-axle curtainsider trailer.",
+          "A",
+          [77, 78]
+        ],
+        "b": ["Container ship", "Steel ocean-going vessel carrying stacked containers at Cape Town harbour.", "A", [77, 78]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "palace",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "plaster",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["bal", "yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "read", "h": "lens", "w": 0}, {"g": "walk", "h": "pen", "w": 0}],
+      "pm": {"g": "gown", "c": "#2f2b30", "n": "L", "r": "crop", "x": [["cloak", "#f6f0e1"]]},
+      "sex": "m",
+      "th": ["specimen", "branch", "book", "ink"],
+      "sky": "day",
+      "snd": ["pen", "paper", "steps"],
+      "nm": "Palace of Necessities, Lisbon",
+      "wd": "FLORA COCHINCHINENSIS",
+      "o": "PT",
+      "at": [38.707, -9.171],
+      "say": {
+        "p": [
+          "Palace of Necessities, Lisbon",
+          "A broad five-storey convent-palace, cream plaster and red-tile roofs; its three-part front has 24 ground-floor and 24 balcony windows, a projecting chapel and a fountain before it, with garden grounds to either side.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "One",
+          "João de Loureiro, Portuguese priest-botanist, sorts a Mozambique herbarium sheet and writes its description. Bareheaded indoors, holding a quill and folio.",
+          "C",
+          [32, 33]
+        ],
+        "t": [
+          "Coffea racemosa",
+          "A specimen twig from a deciduous shrub, elliptical wavy-edged leaves, white-pink flowers about 2 cm across and round purple-black fruit; beside it, a dried herbarium sheet, open Latin quarto, quill and inkwell.",
+          "C",
+          [34, 35]
+        ],
+        "x": [0, "Description published in Lisbon in 1790 from Mozambique material.", [36, 35]]
+      }
+    },
+    "1": {
+      "who": [{"g": "lift", "h": "box", "r": "carrier"}, {"g": "walk", "h": "box", "r": "sailor"}],
+      "th": ["crate"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["surf", "water", "ship", "chairs"],
+      "at": [-29.869, 31.062],
+      "say": {
+        "x": [
+          0,
+          "Coffee already grown at Umzinto by 1848–49 and near Durban by 1851; 1854 is the Bourbon-linked planting date.",
+          [37, 38]
+        ]
+      }
+    },
+    "3": {
+      "who": [{"g": "lift", "h": "branch", "r": "manager"}, {"g": "point", "h": "branch", "r": "picker"}, {"g": "point"}],
+      "th": ["basket"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "chairs", "steps"]
+    },
+    "4": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "point", "h": "branch", "r": "picker"}],
+      "th": ["seedling", "basket", "branch"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["leaves", "paper", "chairs", "hoe"]
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "pour", "h": "kettle", "r": "worker"}, {"g": "point"}],
+      "th": ["seedling", "tins"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "leaves", "paper"],
+      "nm": "Grenshoek Tea Estate, Tzaneen",
+      "at": [-23.767, 30.067],
+      "say": {
+        "p": [
+          "Grenshoek Tea Estate, Tzaneen",
+          "Green coffee rows cross a rolling Magoebaskloof slope, with tea on adjoining ground and tall shade trees at the field edge; beside them, a low, cream-washed brick store has one storey, a corrugated roof, timber door and small windows, on reddish soil.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "1963, Grenshoek near Tzaneen, Limpopo, South Africa.", [39, 41]]
+      }
+    },
+    "7": {
+      "in": "office",
+      "who": [{"g": "serve", "h": "scroll", "r": "clerk"}, {"g": "write", "h": "pen"}, {"g": "read", "h": "ledger"}],
+      "th": ["letter"],
+      "sky": "day",
+      "snd": ["paper", "steps", "pen", "type"],
+      "wd": "Agricultural Survey",
+      "at": [-25.748, 28.229],
+      "say": {"x": [0, "1988, Pretoria, South Africa.", [42, 39]]}
+    },
+    "8": {
+      "out": "farm",
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "pour"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#4b6fa0",
+        "r": "crop",
+        "f": "boot",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["hoe", "sack", "machine", "wheels"],
+      "nm": "Allesbeste’s Magoebaskloof coffee terraces, Tzaneen",
+      "at": [-23.852, 30.024],
+      "say": {
+        "p": [
+          "Allesbeste’s Magoebaskloof coffee terraces, Tzaneen",
+          "Steep south-east-facing mountainside, cut into level planting benches; young Arabica rows among existing avocado orchards, on well-drained Oakleaf soil with decomposed-wood mulch.",
+          "B",
+          [43, 44]
+        ],
+        "w": [
+          "Planting crew",
+          "Workers open holes, set seedlings and firm earth. Cotton collared overall jackets and trousers in faded blue; caps cover hair, with work boots, gloves, spades and nursery bags.",
+          "B",
+          [43, 45]
+        ],
+        "x": [0, "2016; small plots in Modjadjiskloof and Magoebaskloof.", [43, 46]]
+      }
+    }
+  },
+  "f": [
+    [1652, 1795, "flag-of-the-dutch-east-india-company", "Dutch East India Company (VOC) flag", 3],
+    [1854, 1875, "flag-of-the-united-kingdom", "British Union Flag (Union Jack)", 0],
+    [1857, 1902, "flag-of-the-orange-free-state", "Orange Free State flag", 1],
+    [1960, 1982, "flag-of-south-africa-19281994-dark-colors", "Flag of South Africa", 0],
+    [1982, 1988, "flag-of-south-africa-19281994-bright-colors", "Flag of South Africa", 0],
+    [2000, 9999, "flag-of-south-africa", "National flag of South Africa", 0]
+  ],
+  "far": {
+    "PT": {
+      "n": "Portugal",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "pt",
+      "la": 39.607,
+      "g": "small",
+      "f": [
+        [1727, 1816, "flag-of-portugal-1707-1816", "Royal flag of Portugal", 1],
+        [
+          1816,
+          1826,
+          "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+          "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+          0
+        ],
+        [1826, 1834, "flag-of-portugal-1826-1834", "Portuguese royal flag (Miguelist use)", 1],
+        [1830, 1910, "flag-of-portugal-18301910", "National flag of the Kingdom of Portugal", 0],
+        [1911, 9999, "flag-of-portugal-official", "National flag of Portugal", 0],
+        [2000, 9999, "flag-of-portugal", "National Flag of Portugal", 0]
+      ],
+      "ages": {
+        "1700": {
+          "m": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#433f49", "h": "tricorn", "e": "#433f49", "r": "crop"},
+          "h": {
+            "n": 3,
+            "p": "rect",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 4,
+            "p": "rect",
+            "f": 1,
+            "w": "stone",
+            "c": "#ecd9b4",
+            "r": "flat",
+            "o": "arch",
+            "x": ["arc", "sign", "lamp", "noawn"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "mule", "c": "#80593c", "l": "basket"},
+          "b": {"k": "row"},
+          "say": {
+            "m": [
+              "",
+              "Working man: linen camisa, plain dark wool colete and jaqueta, close-fitting knee-length calções, wool stockings and leather shoes; a dark capa and broad-brimmed or cocked hat, short natural hair, usually clean-shaven.",
+              "B",
+              [
+                "https://ccmuseus.azores.gov.pt/index.php/Detail/objects/92929",
+                "https://artsandculture.google.com/story/luxury-and-splendour-in-the-18th-century-coats-national-museum-of-costume-in-portugal/TgXBc8okVZvJIA?hl=en"
+              ]
+            ],
+            "h": [
+              "Prédio pombalino",
+              "A three- or four-storey urban dwelling, pale masonry façade, tiled pitched roof, regular upper windows and balconies with plain stone frames, iron rails, and a larger shop opening below.",
+              "B",
+              [
+                "http://www.scielo.pt/pdf/cam/vser2n1/vser2n1a08.pdf",
+                "https://fenix.tecnico.ulisboa.pt/downloadFile/1126295043836036/extended%20abstract.pdf"
+              ]
+            ],
+            "s": [
+              "Casa da Neve",
+              "One ground-floor shop beneath the northeast arcade, in a multi-storey stone-fronted square; several doors and windows with curved stone lintels, an oil lamp, and a painted sign.",
+              "B",
+              [
+                "https://martinhodaarcada.pt/acerca.html",
+                "https://www.trienaldelisboa.com/ohl/en/espaco/martinho-da-arcada"
+              ]
+            ],
+            "l": [
+              "Mule",
+              "Sturdy brown or grey pack animal with panniers or bundled loads across a simple saddle.",
+              "B",
+              [
+                "https://ler.letras.up.pt/uploads/ficheiros/artigo1851.PDF",
+                "https://geo.lisboa.pt/atividades-e-difusao/investigacao/detalhe/o-barqueiro"
+              ]
+            ],
+            "b": [
+              "",
+              "Tejo cargo barca, a low wooden river boat carrying goods between the banks and Lisbon.",
+              "B",
+              [
+                "https://ler.letras.up.pt/uploads/ficheiros/artigo1851.PDF",
+                "https://geo.lisboa.pt/atividades-e-difusao/investigacao/detalhe/o-barqueiro"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

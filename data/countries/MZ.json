@@ -1,0 +1,959 @@
+{
+  "iso": "MZ",
+  "name": "Mozambique",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "yes",
+  "culture": "Mozambique was historically tea-focused; Portuguese introduced coffee, while Ibo islanders grew native Coffea zanguebariae from the 17th century. Civil war collapsed estates, and post-2015 shade-arabica projects in Gorongosa and Chimanimani revived production.",
+  "cultureSrc": "https://standartmag.com/blogs/magazine/mozambique-gorongosa-coffee",
+  "growing": "FAOSTAT green coffee production: 804 t in 2024; main areas include Manica, Sofala/Gorongosa, Cabo Delgado and Chimanimani.",
+  "growingSrc": "https://beanesis.com/origins/mozambique/",
+  "capital": "Maputo",
+  "lang": "pt-PT",
+  "top": 1400,
+  "beans": [
+    {
+      "n": "Coffea arabica",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa, Chimanimani, Manica",
+      "note": "Shade-grown in Gorongosa and Chimanimani conservation-agroforestry projects.",
+      "src": "https://beanesis.com/origins/mozambique/",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {
+      "n": "Coffea canephora (robusta)",
+      "sp": "Coffea canephora",
+      "where": "Mozambique",
+      "note": "Historically important and still named among current Mozambican varieties.",
+      "src": "https://aimnews.org/2025/06/13/mozambique-forecasts-production-of-about-90-tonnes-of-coffee/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea zanguebariae",
+      "sp": "Coffea zanguebariae",
+      "where": "Ibo and Quirimba Islands, Cabo Delgado",
+      "note": "Native Ibo/Quirimba sea-level coffee; 1906 Lisbon gold medal; menthol, sandalwood, honey and licorice notes.",
+      "src": "https://www.ibocoffee.org/o-nosso-cafe",
+      "shape": "wild"
+    },
+    {
+      "n": "Coffea racemosa",
+      "sp": "Coffea racemosa",
+      "where": "Inhambane",
+      "note": "Native southern wild coffee, traditionally associated with Inhambane province.",
+      "src": "https://beanesis.com/origins/mozambique/",
+      "shape": "wild"
+    },
+    {
+      "n": "Coffea lugustroides",
+      "sp": "Coffea lugustroides",
+      "where": "Eastern Mozambique",
+      "note": "Wild coffee species historically found in eastern coastal areas.",
+      "src": "https://standartmag.com/blogs/magazine/mozambique-gorongosa-coffee",
+      "shape": "arabica"
+    },
+    {
+      "n": "Coffea salvatrix",
+      "sp": "Coffea salvatrix",
+      "where": "Eastern Mozambique",
+      "note": "Wild coffee species mentioned among eastern Mozambique’s native taxa.",
+      "src": "https://standartmag.com/blogs/magazine/mozambique-gorongosa-coffee",
+      "shape": "arabica"
+    },
+    {
+      "n": "Costa Rica 95",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Catimor group; main Gorongosa cultivar, ~2,222 plants/ha under native shade",
+      "src": "https://repositorio.ulisboa.pt/server/api/core/bitstreams/e0e86a05-c72d-4449-b50f-159b72452b1c/content",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Catuaí Vermelho IAC 44",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Medium-late maturing, high productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "bourbon",
+      "par": [["form of", "Catuai"]]
+    },
+    {
+      "n": "Catuaí Vermelho IAC 81",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Medium maturing, high productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "bourbon",
+      "par": [["form of", "Catuai"]]
+    },
+    {
+      "n": "Catuaí Amarelo IAC 39",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Late maturing, high productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "bourbon",
+      "par": [["form of", "Catuai"]]
+    },
+    {
+      "n": "Catucaí Amarelo 2SL",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Medium maturing, high productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "arabica",
+      "par": [["form of", "Catucaí"]]
+    },
+    {
+      "n": "Catucaí Vermelho 19/8",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Precocious, high/medium productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "arabica",
+      "par": [["form of", "Catucaí"]]
+    },
+    {
+      "n": "Catucaí 785-15",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Precocious, high productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "arabica"
+    },
+    {
+      "n": "Acauã",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Late maturing, high productivity; Gorongosa trial plot",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "arabica",
+      "par": [["hybrid of", "Mundo Novo"], ["hybrid of", "Sarchimor"]]
+    },
+    {
+      "n": "Catimor 128",
+      "sp": "Coffea arabica",
+      "where": "Gorongosa",
+      "note": "Gorongosa trial plot; unregistered with Brazil's MAPA",
+      "src": "https://www.mdpi.com/2073-4395/13/4/1162",
+      "shape": "arabica",
+      "par": [["form of", "Catimor"]]
+    },
+    {
+      "n": "Red Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Namaacha",
+      "note": "Main variety at Namaacha Green Farm, 700-800 m",
+      "src": "https://www.passenger-coffee.de/en/mozambique-coffee-rare-origin/",
+      "shape": "bourbon",
+      "par": [["form of", "Bourbon"]]
+    },
+    {
+      "n": "Yellow Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Namaacha",
+      "note": "Smaller plantings at Namaacha Green Farm",
+      "src": "https://www.passenger-coffee.de/en/mozambique-coffee-rare-origin/",
+      "shape": "bourbon",
+      "par": [["form of", "Bourbon"]]
+    },
+    {
+      "n": "SL28",
+      "sp": "Coffea arabica",
+      "where": "Chimanimani",
+      "note": "Named as grown in the Chimanimani mountains",
+      "src": "https://xliiicoffee.com/en/journal/mozambique-coffee-regions/",
+      "shape": "sl"
+    },
+    {
+      "n": "Catuai",
+      "sp": "Coffea arabica",
+      "where": "Manica",
+      "note": "Listed among main varieties for Manica/Niassa/Zambézia lots",
+      "src": "https://im-co.com/mozambique",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Coffea arabica",
+      "where": "Niassa / Zambézia",
+      "note": "Listed among main varieties for northern-province lots",
+      "src": "https://im-co.com/mozambique",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {"n": "Coffea ligustroides", "shape": "arabica"},
+    {"n": "Catucaí 785/15", "shape": "arabica", "par": [["form of", "Catucaí"]]},
+    {
+      "n": "SL-28",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:cheringoma-mozambique",
+      "n": "Cheringoma",
+      "area": "Cheringoma district, southeastern Mozambique",
+      "alt": "Lowland, <600 m; suitability linked to forest cover",
+      "lo": 600,
+      "vars": "Arabica (projected suitable areas)",
+      "near": "Maputo",
+      "lat": -25.96222,
+      "lon": 32.45889,
+      "visit": "District in the southeast; only low-to-medium suitability modelled outside the Gorongosa buffer",
+      "src": "https://doi.org/10.1016/j.agee.2022.108341",
+      "rough": 1
+    },
+    {
+      "id": "region:chimanimani-mozambique",
+      "n": "Chimanimani",
+      "x": -1.018,
+      "y": -0.22,
+      "area": "Chimanimani National Park buffer zone, Manica province, Zimbabwe border; Mount Tsetsera",
+      "alt": "Mountain range, ~1,200-1,800 m",
+      "lo": 1200,
+      "hi": 1800,
+      "harvest": "June 2024 harvest dated; first Agrotur harvest ~550 kg (2021)",
+      "months": [6],
+      "proc": "Hand-picked, sun-dried; experimental 72 h spontaneous fermentation on washed arabica",
+      "vars": "Five arabica varieties imported from Brazil and Zimbabwe (Agrotur); SL28, Bourbon per regional notes",
+      "cup": "Full-bodied, floral, fruity, complex acidity; 72-h washed fermentation trial in June 2024",
+      "near": "Manica (Chimoio)",
+      "lat": -19.11639,
+      "lon": 33.48333,
+      "visit": "Reach via Chimoio, Manica; Agrotur/Chimanimani Coffee project with 1,600+ farmers across 400 ha",
+      "src": "https://xliiicoffee.com/en/journal/mozambique-coffee-regions/"
+    },
+    {
+      "id": "region:gorongosa-mozambique",
+      "n": "Gorongosa",
+      "x": -0.727,
+      "y": 0.014,
+      "area": "Gorongosa National Park, Sofala: Canda, Tambarara, Sandundjira zones; drying at Mapombwe, Vila Gorongosa",
+      "alt": "650-935 m trial plots; plantations mostly above 700 m",
+      "lo": 650,
+      "hi": 935,
+      "harvest": "April-September",
+      "months": [4, 5, 6, 7, 8, 9],
+      "proc": "Washed (~90%), naturals, honey and anaerobic trials; three wet mills, dry mill at Mapombwe",
+      "vars": "Costa Rica 95 (Catimor group); trial plots with Catuaí/Catucaí group cultivars",
+      "cup": "Q-grader scores in the low 80s; walnut, toast, Meyer lemon notes",
+      "near": "Gorongosa",
+      "lat": -18.67556,
+      "lon": 34.07278,
+      "visit": "Gorongosa Safaris Mount Gorongosa coffee excursion (~$200, 8 h) with farmer visits, mill tour and tasting; stay at Muzimu Lodge; base at Vila Gorongosa from Beira (~4 h) or Chimoio (~2.5 h)",
+      "src": "https://www.pxlroasters.com/en/pays-mozambique.html"
+    },
+    {
+      "id": "region:ibo-island-quirimbas-mozambique",
+      "n": "Ibo Island (Quirimbas)",
+      "x": 2.552,
+      "y": 2.977,
+      "area": "Ibo Island, Quirimbas Archipelago, Cabo Delgado province",
+      "alt": "Coastal, near sea level (10-350 m band for the species)",
+      "harvest": "March-April, after flowering December-January",
+      "months": [1, 3, 4, 12],
+      "proc": "Family-garden cultivation, sun-dried; producers' association; UNIDO/Italian-cooperation support",
+      "vars": "Coffea zanguebariae (indigenous, ~200 years cultivated)",
+      "cup": "Delicate; panel notes of grass, licorice, jasmine, eucalyptus, dark chocolate; ~1% caffeine",
+      "near": "Cabo Delgado (Pemba)",
+      "lat": -12.97395,
+      "lon": 40.51775,
+      "visit": "Island in the Quirimbas off the Cabo Delgado coast; Ibo Coffee Route project; reach via Pemba",
+      "src": "https://www.pxlroasters.com/en/pays-mozambique.html"
+    },
+    {
+      "id": "region:inhambane-mozambique",
+      "n": "Inhambane",
+      "x": -0.073,
+      "y": -2.707,
+      "area": "Farms within 80 km of Inhambane town",
+      "alt": "10-500 m (species range); Inhambane province",
+      "lo": 10,
+      "hi": 500,
+      "proc": "Small-scale local cultivation, historically sun-dried",
+      "vars": "Coffea racemosa (indigenous); cultivation reported back to early 20th century",
+      "cup": "Historic 'Inhambane coffee'",
+      "near": "Inhambane",
+      "lat": -23.865,
+      "lon": 35.38333,
+      "visit": "Inhambane province on the central-east coast; heritage 'coffee of Inhambane'",
+      "src": "https://www.pxlroasters.com/en/pays-mozambique.html"
+    },
+    {
+      "id": "region:manica-province-mozambique",
+      "n": "Manica (province)",
+      "x": -1.018,
+      "y": -0.22,
+      "area": "Manica province broadly, incl. around Chimanimani National Park",
+      "alt": "800-1,400 m",
+      "lo": 800,
+      "hi": 1400,
+      "proc": "Primarily washed, naturals increasingly popular",
+      "vars": "Catuai, Bourbon, Caturra",
+      "cup": "Soft, sweet; medium body, gentle acidity; cocoa, nuts, caramel, citrus zest",
+      "near": "Manica (Chimoio)",
+      "lat": -19.11639,
+      "lon": 33.48333,
+      "visit": "Via Chimoio; government names Manica a main coffee zone",
+      "src": "https://im-co.com/mozambique"
+    },
+    {
+      "id": "region:namaacha-mozambique",
+      "n": "Namaacha",
+      "x": -1.663,
+      "y": -3.831,
+      "area": "Namaacha, west of Maputo, near the Eswatini and South Africa borders",
+      "alt": "700-800 m",
+      "lo": 700,
+      "hi": 800,
+      "proc": "Dry processing; naturals on raised beds",
+      "vars": "Red Bourbon (main), Yellow Bourbon, local selections",
+      "cup": "Juicy fruit notes, elegant sweetness, smooth structure",
+      "near": "Namaacha",
+      "lat": -25.97502,
+      "lon": 32.01897,
+      "visit": "Family-run Namaacha Green Farm (brothers Polyphile & Muhire); access via Maputo",
+      "src": "https://www.passenger-coffee.de/en/mozambique-coffee-rare-origin/"
+    },
+    {
+      "id": "region:namuli-mozambique",
+      "n": "Namúli",
+      "x": 0.676,
+      "y": 0.433,
+      "area": "Mount Namúli, Zambézia province",
+      "alt": "Mount Namúli, interior Zambézia",
+      "proc": "Agroforestry with native honey-producing trees as shade, in collaboration with beekeepers",
+      "vars": "Arabica (Café Namúli brand)",
+      "near": "Zambezia (Quelimane)",
+      "lat": -17.87861,
+      "lon": 36.88833,
+      "visit": "Forest communities on Mount Namúli; reach via Zambézia interior",
+      "src": "https://mundhaagro.com/artigo/producao-de-cafe-em-mocambique-regioes-e-oportunidades"
+    },
+    {
+      "id": "region:niassa-mozambique",
+      "n": "Niassa",
+      "x": -0.151,
+      "y": 2.832,
+      "area": "Niassa province: Lichinga plateau, Muenda and Sanga districts",
+      "alt": "800-1,200 m highlands",
+      "lo": 800,
+      "hi": 1200,
+      "proc": "Small plantations; primarily washed",
+      "vars": "Arabica, mainly Catimor and Caturra; older Portuguese-era varieties in northern provinces",
+      "cup": "Mild, balanced, nutty arabica",
+      "near": "Lichinga",
+      "lat": -13.31278,
+      "lon": 35.24056,
+      "visit": "Lichinga, the provincial capital, is the gateway; AMOCAFÉ cites the plateau as traditionally linked to arabica",
+      "src": "https://www.pxlroasters.com/en/pays-mozambique.html"
+    },
+    {
+      "id": "region:tete-tsangano-angonia-mozambique",
+      "n": "Tete (Tsangano, Angónia)",
+      "x": -0.983,
+      "y": 1.335,
+      "area": "Tete province: Tsangano and Angónia districts",
+      "alt": "Highland interior",
+      "vars": "Arabica, small plantations",
+      "near": "Tete",
+      "lat": -16.15639,
+      "lon": 33.58667,
+      "visit": "Tsangano and Angónia districts along the Zambezi corridor",
+      "src": "https://hdl.handle.net/10362/143359"
+    },
+    {
+      "id": "region:vumba-mussapa-manica-mozambique",
+      "n": "Vumba / Mussapa (Manica)",
+      "x": -1.018,
+      "y": -0.22,
+      "area": "Mussapa mountains and Vumba range, Manica province",
+      "alt": "Mussapa mountains, highland Manica",
+      "proc": "Agroforestry, consorted with native forest species, fruit trees and food crops",
+      "vars": "Seven varieties from Malawi, Brazil and Zimbabwe distributed by Café de Manica",
+      "cup": "Café Vumba has scored 80+ points in international competitions",
+      "near": "Manica (Chimoio)",
+      "lat": -19.11639,
+      "lon": 33.48333,
+      "visit": "Café de Manica works with 2,300+ farmers; first export lot to the Netherlands in 2022; access via Chimoio",
+      "src": "https://mundhaagro.com/artigo/producao-de-cafe-em-mocambique-regioes-e-oportunidades"
+    },
+    {
+      "id": "region:zambezia-gurue-alto-molocue-mozambique",
+      "n": "Zambézia (Gurue / Alto Molocué)",
+      "x": 0.73,
+      "y": 1.699,
+      "area": "Zambézia: Gurué",
+      "alt": "800-1,200 m (Zambézia, Niassa, Nampula)",
+      "lo": 800,
+      "hi": 1200,
+      "vars": "Arabica",
+      "near": "Gurúè",
+      "lat": -15.46694,
+      "lon": 36.97778,
+      "visit": "Gurue and Alto Molocué districts along the central coast",
+      "src": "https://hdl.handle.net/10362/143359"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:mz-17ff4cf0",
+      "n": "Banheira",
+      "ing": "Espresso diluted with extra hot water",
+      "how": "Pull espresso, add hot water and serve in a large cup.",
+      "src": "https://pt.wikipedia.org/wiki/Abatanado"
+    },
+    {
+      "id": "recipe:mz-75b2bf2e",
+      "n": "Café Makua",
+      "ing": "Double espresso, coconut milk, chocolate syrup, whipped cream and toasted coconut",
+      "how": "Serve as a specialty hot drink, associated with Mossuril on Mozambique Island.",
+      "src": "https://mindtrip.ai/restaurant/mossuril-nampula/rickshaws-pousada-e-cafe/re-BIKAjZhk"
+    },
+    {
+      "id": "recipe:mz-0e1dd75e",
+      "n": "Café cheio",
+      "ing": "Espresso plus hot water",
+      "how": "Top a short espresso with hot water for a milder long coffee.",
+      "src": "https://nendeni.com/blog/mozambique-coffee-tea-cashew-wine-drinks"
+    },
+    {
+      "id": "recipe:mz-dd89100d",
+      "n": "Café com leite",
+      "ing": "Strong coffee and hot milk",
+      "how": "Prepare strong coffee and serve it with hot milk, often at breakfast.",
+      "src": "https://nendeni.com/blog/mozambique-coffee-tea-cashew-wine-drinks"
+    },
+    {
+      "id": "recipe:mz-91410855",
+      "n": "Café curto",
+      "ing": "Strong short espresso",
+      "how": "Serve a concentrated, short shot without dilution.",
+      "src": "https://nendeni.com/blog/mozambique-coffee-tea-cashew-wine-drinks"
+    },
+    {
+      "id": "recipe:mz-8589680e",
+      "n": "Café do Ibo",
+      "ing": "Café do Ibo roasted beans, hot water",
+      "how": "Brew by filter, espresso, capsule or French press as recommended by the producer.",
+      "src": "https://www.ibocoffee.org/o-nosso-cafe"
+    },
+    {
+      "id": "recipe:mz-a7141794",
+      "n": "Galão",
+      "ing": "Espresso and steamed milk in a glass",
+      "how": "Build a Portuguese-style milk coffee, similar to a latte, in a tall glass.",
+      "src": "https://nendeni.com/blog/mozambique-coffee-tea-cashew-wine-drinks"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Kettle with charcoal stove",
+      "use": "Street vendors heat boiling water for instant coffee and tea in Maputo markets.",
+      "src": "https://clubofmozambique.com/news/rosas-cup-of-tea-the-one-with-charcoals-attached-to-wires-in-the-streets-of-maputo-photos/",
+      "std": "Kettle",
+      "m": "kettle"
+    },
+    {
+      "n": "Thermos/flask",
+      "use": "Market vendors keep hot water for serving coffee to passers-by.",
+      "src": "https://clubofmozambique.com/news/rosas-cup-of-tea-the-one-with-charcoals-attached-to-wires-in-the-streets-of-maputo-photos/",
+      "m": "thermos"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Specialty cafés prepare macchiato, cortado, flat white and other espresso drinks.",
+      "src": "https://mz.africabz.com/maputo/ritual-speciality-coffee-503040",
+      "m": "espresso"
+    },
+    {
+      "n": "French press",
+      "use": "Recommended vessel for brewing Café do Ibo at home.",
+      "src": "https://www.ibocoffee.org/o-nosso-cafe",
+      "m": "press"
+    },
+    {
+      "n": "Pour-over filter",
+      "use": "Recommended filter-brewing option for Café do Ibo.",
+      "src": "https://www.ibocoffee.org/o-nosso-cafe",
+      "std": "Pour-over dripper",
+      "m": "v60"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mz-bica_maputo-maputo",
+      "n": "BICA Maputo",
+      "city": "Maputo",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Named after the Portuguese word for espresso, with a relaxed terrace and strong brunch menu.",
+      "order": "Coffee frappé, dirty chai or cheese-and-bacon toast; card only.",
+      "addr": "657 Av. Julius Nyerere, Maputo 1000",
+      "x": -1.391,
+      "y": -3.825,
+      "lat": -25.97428,
+      "lon": 32.59369,
+      "prec": "venue",
+      "hours": "Daily; review mentions opening around 06:00 and closing around 18:00",
+      "web": "https://instagram.com/bicamaputo",
+      "bus": "Onp (30 m)",
+      "said": "A trendy, dog-friendly café with outdoor seating, alternative milks and excellent coffee, but cash is not accepted.",
+      "saidSrc": "https://www.postcard.inc/places/bica-maputo-maputo-VopSeienNAB",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.974285%2C32.593691",
+      "src": "https://www.postcard.inc/places/bica-maputo-maputo-VopSeienNAB"
+    },
+    {
+      "id": "venue:mz-cafe_zambezi-tete",
+      "n": "Cafe Zambezi",
+      "city": "Tete",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "A rare well-rated coffee destination far from the capital, on the Zambezi-side interior.",
+      "order": "Zambezi breakfast, house-produced coffee or chocolate cake.",
+      "addr": "Tete, Mozambique",
+      "x": -0.971,
+      "y": 1.345,
+      "lat": -16.1382,
+      "lon": 33.61122,
+      "prec": "venue",
+      "hours": "Daily 07:00–21:00",
+      "web": "https://www.facebook.com/profile.php?id=100069929152041",
+      "said": "A cozy, home-like café with good coffee, fresh bread and friendly service in central Tete.",
+      "saidSrc": "https://exa.ai/library/place/g7750zs0300",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-16.138196%2C33.611215",
+      "src": "https://www.myguidemozambique.com/restaurants/cafe-zambezi"
+    },
+    {
+      "id": "venue:mz-chez_fred-maputo",
+      "n": "Chez Fred",
+      "city": "Maputo",
+      "kind": "French patisserie café",
+      "t": "cafe",
+      "why": "Fin-de-siècle French décor makes it Maputo’s most atmospheric pastry-and-coffee institution.",
+      "order": "Cappuccino, brioche perdue or La Cappuccino cake.",
+      "addr": "Avenida Julius Nyerere, 914, R/C, Esquerdo, Maputo 1100",
+      "x": -1.391,
+      "y": -3.824,
+      "lat": -25.97185,
+      "lon": 32.59332,
+      "prec": "venue",
+      "hours": "Mon–Fri 07:00–19:00; Sat 08:00–14:00; Sun 08:00–14:00",
+      "web": "https://www.instagram.com/chezfredcafe/?hl=en",
+      "bus": "Esquina (140 m)",
+      "said": "A chic, vintage French café where the cappuccino and La Opera cake are unforgettable, though prices lean high.",
+      "saidSrc": "https://www.tripadvisor.com.sg/Restaurant_Review-g293819-d10516684-Reviews-Chez_Fred-Maputo_Maputo_Province.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.971853%2C32.59332",
+      "src": "https://www.tripadvisor.com.sg/Restaurant_Review-g293819-d10516684-Reviews-Chez_Fred-Maputo_Maputo_Province.html"
+    },
+    {
+      "id": "venue:mz-kilimanjaro_cafe_vilanculos-vilanculos",
+      "n": "Kilimanjaro Cafe Vilanculos",
+      "city": "Vilanculos",
+      "kind": "Community café and brunch spot",
+      "t": "cafe",
+      "why": "Long-running island-tourism coffee hub serving Vilanculos locals and visitors since 2012.",
+      "order": "Espresso, milkshake or eggs Benedict.",
+      "addr": "Avenida Eduardo Mondlane Luxus Building, Vilanculos 1304",
+      "x": -0.105,
+      "y": -1.72,
+      "lat": -21.98497,
+      "lon": 35.31865,
+      "prec": "venue",
+      "hours": "Mon 08:30–17:00; Tue–Fri 08:00–17:00; Sat 08:00–14:30; Sun closed",
+      "web": "https://kilimanjarocafe.com/",
+      "said": "A central Vilanculos brunch reference with friendly service, good espresso and excellent milkshakes.",
+      "saidSrc": "https://www.tripadvisor.co.uk/Restaurant_Review-g479219-d7363123-Reviews-Kilimanjaro_Cafe-Vilanculos_Inhambane_Province.html",
+      "g": "A",
+      "since": 2012,
+      "map": "https://www.google.com/maps/search/?api=1&query=-21.984968%2C35.318646",
+      "src": "https://www.tripadvisor.co.uk/Restaurant_Review-g479219-d7363123-Reviews-Kilimanjaro_Cafe-Vilanculos_Inhambane_Province.html"
+    },
+    {
+      "id": "venue:mz-cafe_do_ibo_ibo_coffee_route-ibo_island",
+      "n": "Café do Ibo / Ibo Coffee Route",
+      "city": "Ibo Island",
+      "kind": "Heritage coffee producer and tasting site",
+      "t": "heritage",
+      "why": "Home of sea-level Coffea zanguebariae, a 1906 Lisbon gold-medal coffee tied to Quirimbas heritage.",
+      "order": "Café do Ibo, filtered, espresso or French press; buy 250 g roasted pack.",
+      "addr": "Forte St António, Praça St. António, Ilha do Ibo, Distrito do Ibo, Cabo Delgado",
+      "x": 2.596,
+      "y": 3.306,
+      "lat": -12.34496,
+      "lon": 40.58953,
+      "prec": "venue",
+      "web": "https://www.ibocoffee.org/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-12.344963%2C40.589529",
+      "src": "https://www.ibocoffee.org/o-nosso-cafe"
+    },
+    {
+      "id": "venue:mz-jen_s_place-tofo",
+      "n": "Jen's place",
+      "city": "Tofo",
+      "kind": "Beachfront coffee shop",
+      "t": "cafe",
+      "why": "Relaxed Indian Ocean setting on Tofo’s beach, well rated for coffee and homemade food.",
+      "order": "Coffee, smoothie or passionfruit cheesecake.",
+      "addr": "Tofo Beach, Mozambique",
+      "x": 0.005,
+      "y": -2.7,
+      "lat": -23.85314,
+      "lon": 35.54498,
+      "prec": "venue",
+      "hours": "Mon 12:00–17:00; Tue 10:00–17:00; Wed 12:00–17:00; Thu 10:00–17:00; Fri 12:00–17:00; Sat 09:30–17:00; Sun closed",
+      "bus": "Kape Kape Tours Collection Point (200 m)",
+      "said": "A cozy waterfront coffee spot with friendly owner, homemade vegan brownies and ocean views.",
+      "saidSrc": "https://exa.ai/library/place/1xblfx0tyw2",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-23.853144%2C35.544983",
+      "src": "https://spinach.guide/venues/jen-s-cafe-238757/"
+    },
+    {
+      "id": "venue:mz-ritual_speciality_coffee-maputo",
+      "n": "Ritual Speciality Coffee",
+      "city": "Maputo",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "One of Maputo’s best-rated small specialty cafés, known for precise espresso preparation.",
+      "order": "Flat white or cortado; owner hopes to add Mozambican coffees.",
+      "addr": "R. José Mateus, Polana Cimento A",
+      "x": -1.392,
+      "y": -3.827,
+      "lat": -25.97748,
+      "lon": 32.59233,
+      "prec": "venue",
+      "hours": "Mon–Fri 07:00–16:00; Sat 08:00–15:00; Sun 08:00–14:00",
+      "web": "https://linktr.ee/ritualspecialtycoffee",
+      "bus": "Esquina 24 de Julho (340 m)",
+      "said": "A quiet, minimalist café where careful baristas make excellent macchiato and cortado, with welcoming service.",
+      "saidSrc": "https://mz.africabz.com/maputo/ritual-speciality-coffee-503040",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.977481%2C32.592325",
+      "src": "https://mz.africabz.com/maputo/ritual-speciality-coffee-503040"
+    },
+    {
+      "id": "venue:mz-pastelaria_bico_dourado-maputo",
+      "n": "Pastelaria Bico Dourado",
+      "city": "Maputo",
+      "kind": "Traditional café",
+      "t": "heritage",
+      "why": "A smaller central-Maputo pastelaria reflecting the city’s everyday Portuguese-style coffee habit.",
+      "order": "Coffee with pastry; a classic Maputo café stop.",
+      "addr": "2HHG+FPM, Central C, Maputo",
+      "x": -1.399,
+      "y": -3.824,
+      "lat": -25.97129,
+      "lon": 32.5768,
+      "prec": "venue",
+      "hours": "Mon–Fri 7am–6pm; Sat–Sun 8am–7pm",
+      "bus": "Escola Industrial (330 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-25.971291%2C32.576804",
+      "src": "https://exa.ai/library/place/xdztfxvsgt7"
+    },
+    {
+      "id": "venue:mz-bean_coffee_shop-maputo",
+      "n": "Bean Coffee Shop",
+      "city": "Maputo",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Shaker HS’s contemporary coffee concept, grinding a Brazil–Uganda 100% arabica blend on demand.",
+      "order": "Flat white, matcha latte, Bean cold brew or espresso mojito.",
+      "x": -1.404,
+      "y": -3.821,
+      "lat": -25.96621,
+      "lon": 32.56745,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bean%20Coffee%20Shop%2C%20Maputo%2C%20Mozambique",
+      "src": "https://xonguila.co.mz/en/artigo/bean-coffee-shop"
+    },
+    {
+      "id": "venue:mz-gorongosa_coffee_project-gorongosa",
+      "n": "Gorongosa Coffee Project",
+      "city": "Gorongosa",
+      "kind": "Coffee farm and conservation tour",
+      "t": "farm",
+      "why": "Shade-arabica agroforestry on Mount Gorongosa restores rainforest while involving local farmers.",
+      "order": "Mountain coffee tasting with local farmers; pair with waterfall hike and picnic.",
+      "addr": "Mount Gorongosa Coffee Project, Gorongosa National Park, Sofala",
+      "x": -0.672,
+      "y": 0.031,
+      "lat": -18.64442,
+      "lon": 34.18444,
+      "prec": "city",
+      "hours": "Activities run 1 March–15 December; full-day coffee excursion is 8 hours",
+      "web": "https://gorongosa.org/",
+      "reach": "Book through Gorongosa activities centre; excursion includes drive up Mount Gorongosa.",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Gorongosa%20Coffee%20Project%2C%20Mount%20Gorongosa%20Coffee%20Project%2C%20Gorongosa%20National%20Park%2C%20Sofala%2C%20Mozambique",
+      "src": "https://gorongosa.org/2024-activities/"
+    }
+  ],
+  "towns": [
+    ["Tete", -0.983, 1.335, 357000],
+    ["Vilankulo", -0.106, -1.728, 43183],
+    ["Gorongosa", -0.727, 0.014, 21792],
+    ["Ibo Island", 2.596, 3.306, 0],
+    ["Manica", -1.018, -0.22, 0],
+    ["Maputo", -1.455, -3.82, 0],
+    ["Tofo", 0.005, -2.7, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 650.0],
+      ["2015", 498.0],
+      ["2016", 776.0],
+      ["2017", 565.0],
+      ["2018", 387.0],
+      ["2019", 403.0],
+      ["2020", 325.0],
+      ["2021", 408.0],
+      ["2022", 551.0],
+      ["2023", 951.0]
+    ],
+    "per_capita_consumption": [["2019", 0.01], ["2020", 0.01], ["2021", 0.01], ["2022", 0.02]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Courtesy before business",
+      "d": "In Maputo, greet and ask how someone is before ordering or asking for anything.",
+      "src": "https://loquala.com/portuguese/mozambique/"
+    },
+    {
+      "n": "Discretionary tipping",
+      "d": "Tipping is discretionary in restaurants; about 10% is customary for good service without a service charge.",
+      "src": "https://www.worldtravelguide.net/guides/africa/mozambique/food-and-drink/"
+    },
+    {
+      "n": "Share the round",
+      "d": "Drinking is communal: rounds are shared and the person buying is respected.",
+      "src": "https://nendeni.com/blog/mozambique-coffee-tea-cashew-wine-drinks"
+    },
+    {
+      "n": "Stay for tea",
+      "d": "Visitors are expected to remain for tea and a snack; leaving immediately can offend the host.",
+      "src": "https://guide.culturecrossing.net/mozambique.html"
+    }
+  ],
+  "words": [
+    {
+      "n": "A conta, se faz favor",
+      "d": "The bill, please",
+      "use": "Ask to pay after drinking.",
+      "src": "https://www.bbc.com/languages/portuguese/talk/cafe/"
+    },
+    {
+      "n": "Banheira",
+      "d": "A large, longer coffee",
+      "use": "Mozambican name for an abatanado-style long espresso.",
+      "src": "https://pt.wikipedia.org/wiki/Abatanado"
+    },
+    {
+      "n": "Queria um café",
+      "d": "I'd like a coffee",
+      "use": "Polite way to order a coffee at a counter or table.",
+      "src": "https://www.bbc.com/languages/portuguese/talk/cafe/"
+    },
+    {
+      "n": "Se faz favor",
+      "d": "Please",
+      "use": "Polite suffix when ordering.",
+      "src": "https://www.bbc.com/languages/portuguese/talk/cafe/"
+    },
+    {
+      "n": "Uma meia de leite",
+      "d": "Half coffee, half milk",
+      "use": "Order a medium milky coffee.",
+      "src": "https://www.bbc.com/languages/portuguese/talk/cafe/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "1st Maputo Coffee Festival",
+      "d": "First national festival with lectures, demos, exhibition fair and Mozambican coffee tastings.",
+      "when": "June 2024",
+      "m": 6,
+      "city": "Maputo",
+      "x": -1.455,
+      "y": -3.82,
+      "src": "https://www.agricultura.gov.mz/mader-realiza-primeiro-festival-de-cafe-de-maputo/"
+    },
+    {
+      "n": "Expo Café Moçambique 2025",
+      "d": "MAAP and AMOCAFÉ fair celebrating 50 years of independence, from cultivation to tasting.",
+      "when": "June 2025",
+      "m": 6,
+      "city": "Maputo",
+      "x": -1.455,
+      "y": -3.82,
+      "src": "https://mznews.co.mz/en/governo-e-parceiros-promovem-expo-cafe/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café Expresso Delta Diamante",
+      "p": "100 MZN",
+      "y": 2026,
+      "city": "Maputo",
+      "src": "https://restaurantecostadosol.co.mz/"
+    },
+    {
+      "n": "Café Latte / Galão",
+      "p": "220 MZN",
+      "y": 2026,
+      "city": "Maputo",
+      "src": "https://restaurantecostadosol.co.mz/"
+    },
+    {
+      "n": "Cappuccino",
+      "p": "143 MZN",
+      "y": 2026,
+      "city": "Maputo",
+      "src": "https://hikersbay.com/prices/mozambique/maputo?lang=en"
+    },
+    {
+      "n": "Espresso",
+      "p": "100 MZN",
+      "y": 2026,
+      "city": "Maputo",
+      "src": "https://hikersbay.com/prices/mozambique/maputo?lang=en"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Niassa",
+      "city": "Maputo",
+      "d": "Buy 100% arabica from Niassa as expresso or medium roast, 250 g to 1 kg.",
+      "web": "https://goodtrade.co.mz/produtos/produtos-alimentares/cafe-niassa/",
+      "src": "https://goodtrade.co.mz/produtos/produtos-alimentares/cafe-niassa/"
+    },
+    {
+      "n": "Café Sol",
+      "city": "Maputo",
+      "d": "Maputo roaster since 2007; now roasts national Manica coffee for retail and restaurants.",
+      "web": "http://www.cafesol.co/",
+      "src": "https://pretoebranco.co.mz/eng/news/international-coffee-day"
+    },
+    {
+      "n": "Café Vumba",
+      "city": "Manica",
+      "d": "Buy agroforestry arabica from northern Manica, produced with a women-in-coffee programme.",
+      "web": "https://cafevumba.com/",
+      "src": "https://cafevumba.com/"
+    },
+    {
+      "n": "Café do Ibo",
+      "city": "Ibo Island",
+      "d": "Buy roasted 250 g packs of heritage Ibo coffee for filter, espresso or French press.",
+      "web": "https://www.ibocoffee.org/",
+      "src": "https://www.ibocoffee.org/en/o-nosso-cafe"
+    },
+    {
+      "n": "El Barista Coffee Roasters",
+      "city": "Maputo",
+      "d": "Buy Manica Coffee, Café Vumba or Microlote Mossurize, roasted locally.",
+      "web": "https://elbarista.cafe/",
+      "src": "https://elbarista.cafe/"
+    },
+    {
+      "n": "Produtos da Gorongosa",
+      "city": "Vila Gorongosa",
+      "d": "Buy roasted beans or ground coffee in 250 g, 500 g and 1 kg bags.",
+      "web": "https://gorongosa.org/produtos-da-gorongosa/",
+      "src": "https://gorongosa.org/produtos-da-gorongosa/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Royal decree to boost Ibo coffee production",
+      "y": "1800",
+      "s": 1800,
+      "d": "Portuguese colonial provision orders ~150 kg of the island's best coffee sent yearly to the colony capital, with every farmer planting trees proportionate to their land.",
+      "src": "https://www.ibo-rotadocafe.org/en/the-coffee/in-the-island/coffee-ibo-island/"
+    },
+    {
+      "n": "Ibo coffee gold medal",
+      "y": "1906",
+      "s": 1906,
+      "d": "Ibo coffee received a Gold Medal Diploma in Lisbon for its distinctive flavour and aroma.",
+      "src": "https://www.ibo-rotadocafe.org/en/the-coffee/in-the-island/coffee-ibo-island/"
+    },
+    {
+      "n": "Lisbon Gold Medal for Ibo coffee",
+      "y": "1906",
+      "s": 1906,
+      "d": "Ibo coffee (Quirimbas archipelago) wins a Gold Medal Diploma at the Lisbon International Fair for its unique flavour and aroma.",
+      "src": "https://www.ibo-rotadocafe.org/en/the-coffee/in-the-island/coffee-ibo-island/"
+    },
+    {
+      "n": "End of Portuguese administration",
+      "y": "1975",
+      "s": 1975,
+      "d": "Portuguese left after independence; coffee production entered a prolonged difficult phase.",
+      "src": "https://perfectdailygrind.com/2021/07/mozambique-a-new-frontier-for-coffee-production/"
+    },
+    {
+      "n": "Post-war production low",
+      "y": "late 1980s",
+      "s": 1980,
+      "d": "After the civil war, annual output had fallen to about 1,000 metric tonnes.",
+      "src": "https://freshcup.com/how-mozambique-used-coffee-to-reclaim-the-deforested-gorongosa-national-park/"
+    },
+    {
+      "n": "Gorongosa Project agreement signed",
+      "y": "2008",
+      "s": 2008,
+      "d": "Gorongosa Project–Carr Foundation partnership formalised as a 20-year conservation agreement between the Mozambican government and the Carr Foundation.",
+      "src": "https://www.omwani.com/post/mozambique-coffee-production-and-sourcing-guide"
+    },
+    {
+      "n": "Gorongosa coffee project starts",
+      "y": "2014",
+      "s": 2014,
+      "d": "Gorongosa Coffee Project began planting shade-grown arabica as a reforestation crop.",
+      "src": "https://freshcup.com/how-mozambique-used-coffee-to-reclaim-the-deforested-gorongosa-national-park/"
+    },
+    {
+      "n": "First Gorongosa arabica harvest",
+      "y": "2018",
+      "s": 2018,
+      "d": "First harvest on Mount Gorongosa fills only a few bags; pilot completed with Norway/GEF support.",
+      "src": "https://gorongosa.org/the-coffee-project-in-gorongosa-with-socio-economic-benefits/"
+    },
+    {
+      "n": "First Gorongosa harvest",
+      "y": "2018",
+      "s": 2018,
+      "d": "The project harvested its first crop on Mount Gorongosa.",
+      "src": "https://freshcup.com/how-mozambique-used-coffee-to-reclaim-the-deforested-gorongosa-national-park/"
+    },
+    {
+      "n": "ICO membership",
+      "y": "2023",
+      "s": 2023,
+      "d": "Mozambique joined the International Coffee Organization, gaining a formal sector platform.",
+      "src": "https://maputo.aics.gov.it/en/news/il-caffe-del-mozambico-protagonista-delle-pagine-della-rivista-coffee-magazine-anche-grazie-al-supporto-aics/"
+    },
+    {
+      "n": "Mozambique becomes ICO member",
+      "y": "2023",
+      "s": 2023,
+      "d": "Mozambique joins the International Coffee Organization; six brands cited incl. Nossa Gorongosa, Café Chimanimani, Café Niassa, Café Vumba, Café de Manica, Café de Ibo.",
+      "src": "https://www.pxlroasters.com/en/pays-mozambique.html"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:mz-8589680e"}
+}

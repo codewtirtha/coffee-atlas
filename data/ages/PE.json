@@ -1,0 +1,625 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#ebe0c5",
+        "n": "L",
+        "h": "veil",
+        "e": "#eae0c8",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a5a38",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "r": "long",
+        "x": [["frock", "#8a7560"], ["vest", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Saya",
+          "Linen shift, dimity under-petticoat, short velvet or wool overskirt and loose jacket; a light veil or baize manto, hair covered, white stockings, narrow leather shoes with bright buckles; little jewellery for work.",
+          "A",
+          [66]
+        ],
+        "m": [
+          "Traje",
+          "Linen camisa, wool waistcoat and short coat, knee breeches, stockings and leather shoes; a felt tricorne, hair tied back, usually clean-shaven. Brown, blue or undyed cloth; Lima men dressed in the Spanish manner.",
+          "C",
+          [66, 39]
+        ],
+        "h": [
+          "Casa",
+          "A modest one-storey adobe house on lime foundations, its interior whitewashed with lime or gypsum; a simple tiled roof, timber door and small shuttered windows.",
+          "B",
+          [65]
+        ],
+        "l": ["Mula baya", "A pack mule with a leather-and-woven-fiber aparejo and paired sacks of goods.", "B", [67]],
+        "b": ["", "A coastal sailing ship serving Callao.", "B", [67]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "kameez",
+        "c": "#dccaa4",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "L",
+        "f": "bare",
+        "x": [["shawl", "#e3cf9f"], ["sash", "#7c5a44"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "reed",
+        "c": "#cfae6c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Cuzma",
+          "Loose cotton tunic, moss-dyed and reaching the ankles, held at the waist by a narrow girdle; coarse baize rebozo over it, uncovered hair, bare feet, no jewellery.",
+          "B",
+          [68]
+        ],
+        "h": [
+          "Choza",
+          "Small detached, oblong hut; reed and tree-stem walls tied with vines, a sloping palm-leaf roof, one open entry and no windows; unpainted brown wood and green-brown thatch.",
+          "A",
+          [47]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "jumper", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "polo",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "m"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "launch"},
+      "t": ["dripmachine", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Blusa",
+          "Plain cotton short-sleeved top, straight blue jeans, light knit sweater, bare head, dark hair tied back, small earrings, low sneakers.",
+          "A",
+          [72, 73]
+        ],
+        "m": [
+          "Polo",
+          "Short-sleeved cotton polo, dark straight jeans, lightweight jacket, uncovered head, short dark hair, clean-shaven, lace-up sneakers.",
+          "A",
+          [74, 75]
+        ],
+        "h": [
+          "Casa rural",
+          "Two-storey adobe house, thick earth walls, timber roof frame of guayaquil bamboo and maguey, timber balcony, ochre-brown.",
+          "A",
+          [70, 71]
+        ],
+        "s": [
+          "Cafetería",
+          "Street-level front of exposed red brick, broad timber-framed doorway, high glass windows; compact room, small tables and pendant bulbs, brick-red and brown.",
+          "A",
+          [69]
+        ],
+        "l": ["Camión de carga", "Six-wheeled freight truck carrying tied coffee sacks.", "A", [76, 77]],
+        "b": ["Lancha motorizada", "Long river cargo boat carrying goods.", "A", [76, 77]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "h": "plant", "r": "planter"}, {"g": "plant", "r": "companion"}],
+      "th": ["seedling", "basket", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "insects"],
+      "at": [-9.771, -76.088],
+      "say": {
+        "x": [
+          1,
+          "Mid-18th century, not a proven 1750; Chinchao, Huánuco. Chinchao was not a district before 1857.",
+          [35, 36]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "walk", "r": "companion"}],
+      "th": ["seedling", "basket", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "insects"],
+      "at": [-9.771, -76.088],
+      "say": {
+        "x": [
+          1,
+          "Mid-18th century, not a proven 1750; Chinchao, Huánuco. Chinchao was not a district before 1857.",
+          [35, 36]
+        ]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "keeper"},
+        {"g": "point", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "patron"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#6f6558",
+        "h": "felt",
+        "e": "#6b5a45",
+        "r": "long",
+        "x": [["vest", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "th": ["kettle", "tray"],
+      "sky": "grey",
+      "snd": ["cups", "voices", "steps", "wheels"],
+      "nm": "El Café de Santo Domingo, Lima",
+      "sg": "El Café de Santo Domingo",
+      "at": [-12.044, -77.03],
+      "say": {
+        "p": [
+          "El Café de Santo Domingo, Lima",
+          "A narrow ground-floor shop in an attached two-storey adobe house, plastered pale ochre beneath a tile roof; timber doorway, barred windows and enclosed wood balcony above; attached houses flank it.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Several male patrons sit; a keeper tends the counter; one server carries cups. They wear Spanish-cut wool or silk coats, waistcoats, linen shirts, knee breeches, stockings, buckled shoes and brimmed hats; hair tied back.",
+          "B",
+          [37, 39]
+        ],
+        "t": [
+          "Coffee pot",
+          "A small, round-bellied glazed-earthenware pot with short neck, spout, loop handle and lid; little glazed cups and saucers, a hand-sized water glass, wooden tray and plain table.",
+          "C",
+          [37, 40]
+        ],
+        "x": [
+          1,
+          "1771; Francisco Serio; Santo Domingo Street, Lima. Billiard room belongs to Serio’s later Café de Bodegones.",
+          [37, 41]
+        ]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "who": [
+        {"g": "point", "h": "branch", "w": 0, "r": "worker"},
+        {"g": "lift", "h": "basket", "w": 0, "r": "porter"},
+        {"g": "hoe", "h": "hoe", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "f": "sandal",
+        "x": [["poncho", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["basket", "hoe", "branch", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c", "l": "basket"},
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "insects", "birds"],
+      "nm": "Vitoc and Monobamba haciendas, Chanchamayo",
+      "at": [-11.05, -75.33],
+      "say": {
+        "p": [
+          "Vitoc and Monobamba haciendas, Chanchamayo",
+          "Scattered mixed clearings on wooded slopes, coffee among cane, coca and fruit; a low one-storey timber-and-palm-thatch house beside a bare yard, few openings, forest trees at the margins, rough footpath.",
+          "C",
+          [42]
+        ],
+        "w": [
+          "A few male hands from the Sierra, scarce on the estates",
+          "One hoes weeds, another gathers cherries into a basket, a third tends seedlings. They wear coarse shirts, knee-open breeches, wool ponchos, felt hats and rawhide sandals.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "Arabica coffee",
+          "Loosely spaced, mixed-plot shrubs about waist to shoulder high, glossy leaves and red cherries; a hoe and machete, woven carrying basket, and pack mule for the rough track.",
+          "C",
+          [42, 44]
+        ],
+        "x": [0, "1850: some Vitoc and Monobamba estates; major consolidation came later.", [42, 45]]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "point", "h": "basket", "w": 0, "r": "picker"}, {"g": "pour", "h": "branch", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "breeches",
+        "d": "#7d5636",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "sandal",
+        "x": [["poncho", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["basket", "branch", "mule"],
+      "l_l": {"k": "horsecart", "c": "#7a4a2e", "l": "basket"},
+      "sky": "day",
+      "snd": ["leaves", "steam", "beans", "steps"],
+      "nm": "Hacienda cafetalera de Vitoc, Chanchamayo",
+      "at": [-11.21, -75.343],
+      "say": {
+        "p": [
+          "Hacienda cafetalera de Vitoc, Chanchamayo",
+          "On rising ground, a modest one-storey reed-and-loam house has a straw or palm roof, earth-brown walls, a dark timber doorway and small high openings; coffee and plantains flank it, a storehouse stands beside it, and a trodden-earth yard opens toward forest.",
+          "B",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "Several Indigenous day laborers plant, weed and hand-pick; debt advances could bind them to field work. Men wear tall straw hats over dark hair, coarse shirts, brown knee-breeches, wool ponchos and rawhide sandals.",
+          "B",
+          [47, 48]
+        ],
+        "t": [
+          "Coffee shrubs (Coffea arabica, probably local Typica)",
+          "7–8 feet tall, dark-green small leaves, white blossoms, green/red/purple cherries; irregularly around the house beneath broad-leaf plantains. Hand-pick into woven baskets, sun-dry, soak, sun-dry again; one pack mule, no cart.",
+          "B",
+          [48, 47]
+        ],
+        "x": [0, "C.1850 coffee is attested at haciendas in Vitoc and Monobamba; Perené colony established 1891.", [46, 49]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "sack", "w": 0, "r": "porter"},
+        {"g": "weigh", "w": 0, "r": "clerk"},
+        {"g": "serve", "h": "sack", "w": 0, "r": "crew"}
+      ],
+      "pm": {"g": "shirt", "c": "#bccbca", "l": "trouser", "d": "#8a5a38", "h": "straw", "e": "#dcbd7c"},
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["crate", "sack", "scale"],
+      "l_b": {"k": "box"},
+      "l_l": {"k": "train", "c": "#46403c", "l": "container"},
+      "sky": "day",
+      "snd": ["wheels", "beans", "sack", "gulls"],
+      "nm": "Muelle y Dársena del Callao, Callao",
+      "at": [-12.052, -77.139],
+      "say": {
+        "p": [
+          "Muelle y Dársena del Callao, Callao",
+          "A 250-by-205-metre basin behind a 183-metre breakwater; 25-metre-wide masonry walls carry long, low warehouses with broad timber doors and high small windows, tiled roofs; an iron-pile bridge reaches shore, rails and ships flank the grey quay.",
+          "B",
+          [50, 51]
+        ],
+        "w": [
+          "",
+          "Several male porters carry coffee sacks toward a customs examiner; a clerk checks the cargo. They wear brimmed straw hats, cotton shirts, dark vests, coarse trousers and leather shoes; short dark hair, shoulders bent beneath the loads.",
+          "B",
+          [51, 52]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Coarse burlap, chest-high, stitched mouths and simple lot marks; a wooden handcart and rail wagon carry them to dockside platform scales and a steamship with dark iron hull, masts and funnel.",
+          "B",
+          [50, 52]
+        ],
+        "x": [
+          0,
+          "Chanchamayo coffee reached Lima in 1886; first overseas exports are dated 1887, to Germany and England.",
+          [53, 54]
+        ]
+      }
+    },
+    "6": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [
+        {"g": "drink", "h": "cup", "r": "judge"},
+        {"g": "lift", "h": "medal"},
+        {"g": "point", "h": "pot", "r": "visitor"}
+      ],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#6f6558", "x": [["jacket", "#433f49"]]},
+      "th": ["cups", "medal", "crate"],
+      "sky": "grey",
+      "snd": ["cups", "voices", "steps", "paper"],
+      "nm": "Parc des Expositions de la Porte de Versailles, Paris",
+      "o": "FR",
+      "at": [48.832, 2.287],
+      "say": {
+        "p": [
+          "Parc des Expositions de la Porte de Versailles, Paris",
+          "Its 1937 gateway, two 30-metre towers, 32 ticket windows and paired 7-metre metal gates with bas-reliefs; a broad entrance plaza leads to the exhibition halls.",
+          "B",
+          [55, 56]
+        ],
+        "w": [
+          "",
+          "Blind-tasting judges from wine, gastronomy and coffee assess samples; Peruvian exhibitors present coffee and visitors browse.",
+          "C",
+          [55, 56]
+        ],
+        "x": [0, "2004; Paris competition, Villa Rica (Pasco) coffee.", [55, 57]]
+      }
+    },
+    "7": {
+      "who": [{"g": "point", "h": "phone"}, {"g": "point", "h": "pot"}, {"g": "serve", "h": "cup"}],
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#7c5a44", "s": "s", "x": [["apron", "#433f49"]]},
+      "th": ["computer", "espresso"],
+      "sky": "grey",
+      "snd": ["type", "grinder", "steam"],
+      "sg": "Artebar",
+      "say": {
+        "w": [
+          "",
+          "Seventeen baristas organize ARTEBAR online, with Giovanna Villegas as founder; baristas, not factory workers, in plain cotton shirts, dark waist aprons and trousers, closed shoes, short or tied-back hair; one sits at a laptop with a cup.",
+          "C",
+          [58, 35]
+        ]
+      }
+    },
+    "8": {
+      "in": "hall",
+      "who": [{"g": "walk", "h": "medal"}, {"g": "point", "h": "pot"}, {"g": "serve", "h": "cup", "r": "judge"}],
+      "th": ["trophy", "cups", "microphone", "siphon", "sack"],
+      "sky": "grey",
+      "snd": ["clap", "voices", "chairs", "cups"],
+      "at": [-12.084, -77.052],
+      "say": {
+        "t": [
+          "Cup of Excellence award",
+          "Hand-height cup-shaped metallic trophy, bowl, short stem and round base. La Flor coffee: green beans in a brown rectangular 30-kg export box holding two sealed 15-kg vacuum bags; small white tasting cups sit nearby.",
+          "C",
+          [59, 60]
+        ],
+        "x": [0, "2017 ceremony: Lima; Finca La Flor: Huabal, Jaén, Cajamarca.", [61, 62]]
+      }
+    }
+  },
+  "f": [
+    [1542, 1785, "flag-of-cross-of-burgundy", "Flag of the Viceroyalty of Peru (Cross of Burgundy)", 1],
+    [1825, 1884, "flag-of-peru-18251884", "Fourth Peruvian flag, red-white-red vertical bands with coat of arms", 0],
+    [1884, 1950, "flag-of-peru-1825-1950", "Peruvian flag with revised coat of arms", 0],
+    [2000, 2026, "flag-of-peru", "National Flag", 0],
+    [2000, 2024, "flag-of-peru-state", "State Flag (Pabellón Nacional)", 1],
+    [2025, 2026, "flag-of-peru-state-2025", "State Flag (Pabellón Nacional)", 1]
+  ],
+  "far": {
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "s": "s", "x": [["ear", "#d9a93c"]]},
+          "m": {
+            "g": "tee",
+            "c": "#433f49",
+            "l": "trouser",
+            "d": "#433f49",
+            "s": "s",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#8d8d8a"]]
+          },
+          "h": {
+            "n": 6,
+            "p": "block",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "mansard",
+            "m": "tin",
+            "t": "#9aa3a3",
+            "o": "wide",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#4a4548",
+            "r": "flat",
+            "o": "sash",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "",
+              "Bareheaded, hair tucked behind the ears; an oat-gray fine knit over a cotton top, straight dark jeans, black leather loafers and small gold hoop earrings.",
+              "B",
+              [
+                "https://www.workingal.com/articles/parisian-street-style-real-outfit-formulas",
+                "https://www.sewmamasew.com/15-paris-street-style-2026-fall-ideas"
+              ]
+            ],
+            "m": [
+              "",
+              "Bareheaded, short hair and clean-shaven; a gray wool or canvas overshirt over a plain tee, straight dark trousers and low white leather sneakers.",
+              "B",
+              [
+                "https://www.obviousmag.com/european-mens-fashion-tips-for-a-quintessential-look",
+                "https://dmarge.com/style/how-to-dress-like-parisian"
+              ]
+            ],
+            "h": [
+              "Appartement haussmannien",
+              "Flats in a six-storey block, pale limestone walls, tall aligned windows, wrought-iron balconies and a gray zinc mansard roof.",
+              "B",
+              [
+                "http://www.parlezmoideparis.com/actualites/architecture-haussmannienne",
+                "https://www.explorano.com/blog/en/haussmannian-buildings"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront in black, with tall clear windows onto plants, a round sign beside the door, pendant lights inside and three benches on the pavement.",
+              "A",
+              ["https://coffeespots.com/cities/paris"]
+            ],
+            "l": [
+              "Poids lourd",
+              "White cab pulling a gray box semitrailer on black wheels.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ],
+            "b": [
+              "Cargo ship",
+              "Long steel hull with stacked colored containers.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

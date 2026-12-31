@@ -1,0 +1,707 @@
+{
+  "iso": "FM",
+  "name": "Micronesia",
+  "region": "Oceania",
+  "sub": "Micronesia",
+  "grows": "small",
+  "culture": "Coffee is a minor, largely imported drink in Micronesia, with small backyard and farm cultivation mainly on Pohnpei. The traditional ceremonial beverage is sakau (kava), pounded on basalt and wrapped in hibiscus bark. Most Micronesians take instant or brewed coffee at breakfast, and cafés in Kolonia serve lattes, frappes and iced tea with simple syrup.",
+  "cultureSrc": "https://www.javawithoutborders.com/micronesia-coffee/",
+  "growing": "Coffee is grown only on a small scale in Pohnpei (also reportedly backyard plots on Yap). The Pohnpei Buzz pilot project planted 350 Japanese-era coffee trees; by March 2014 it had sold 147 bags of whole beans (about $2,940). No national production tonnage figure is published.",
+  "growingSrc": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf",
+  "capital": "Palikir",
+  "lang": "en-GB",
+  "top": 690,
+  "beans": [
+    {
+      "n": "Coffea arabica (Arabica)",
+      "sp": "Coffea arabica",
+      "where": "Pohnpei",
+      "note": "Listed among plants introduced to Pohnpei and found in local agroforests; Pohnpei Buzz uses Japanese-era island trees.",
+      "src": "https://www.fs.usda.gov/psw/publications/documents/psw_gtr140/psw_gtr140_raynor.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Coffea canephora",
+      "where": "Pohnpei",
+      "note": "Robusta seedlings were requested to be planted on the US embassy grounds in Kolonia.",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea liberica",
+      "sp": "Coffea liberica",
+      "where": "Pohnpei, U Municipality, Nanwelin Rohi",
+      "note": "Pohnpeian names are marasau and wahnrose pwetepwet; recorded as a white-flowered shrub in 2003.",
+      "src": "http://www.hear.org/vouchers/pier/ptbg0000046142.htm",
+      "shape": "liberica"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:kosrae-keplawan-naturalized-coffee-micronesia",
+      "n": "Kosrae Keplawan naturalized coffee",
+      "x": -3.274,
+      "y": -0.94,
+      "area": "Malem Municipality, Keplawan area",
+      "alt": "85 m at the recorded Keplawan site.",
+      "lo": 85,
+      "hi": 85,
+      "vars": "Abundantly naturalized Arabica near an old Japanese agricultural area.",
+      "near": "Malem Municipality (Malem)",
+      "lat": 5.28599,
+      "lon": 163.02609,
+      "visit": "Explore Kosrae’s interior forest trails around Keplawan",
+      "src": "https://ntbg.org/database/herbarium/detail/PTBG1000069403"
+    },
+    {
+      "id": "region:pohnpei-lowland-and-hill-farms-micronesia",
+      "n": "Pohnpei lowland and hill farms",
+      "x": 1.429,
+      "y": 2.427,
+      "area": "Kolonia, Palikir and western Pohnpei farms",
+      "alt": "Pohnpei’s volcanic highlands reach 791 m.",
+      "lo": 791,
+      "hi": 791,
+      "harvest": "Year-round fruiting is expected; harvests were reported in March and September.",
+      "months": [3, 9],
+      "proc": "Harvested beans are dried; early Pohnpei Buzz lots were small-batch roasted.",
+      "vars": "Japanese-era seed stock; Robusta seedlings were also planted at the U.S. Embassy.",
+      "cup": "Described as bold, robust and beautiful, partly reflecting Pohnpei’s wet volcanic environment.",
+      "near": "Kolonia",
+      "lat": 6.964,
+      "lon": 158.2062,
+      "visit": "Taste local Pohnpei coffee at Kolonia’s Sei Pepper Shop or Laira’s Coffee Shop and ask locals about farm visits.",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf"
+    },
+    {
+      "id": "region:u-municipality-coffee-locality-micronesia",
+      "n": "U Municipality coffee locality",
+      "area": "U Municipality, Nanwelin Rohi",
+      "vars": "Coffea liberica, locally called marasau and wahnrose pwetepwet.",
+      "near": "Palikir",
+      "lat": 6.92477,
+      "lon": 158.16109,
+      "visit": "A field locality rather than a tour stop; visit by arranging local transport and permission in U Municipality.",
+      "src": "http://www.hear.org/vouchers/pier/ptbg0000046142.htm",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:fm-8fec0b00",
+      "n": "Americano",
+      "ing": "Espresso and hot water.",
+      "how": "Prepare as an espresso drink, with all espresso drinks using two shots.",
+      "src": "https://www.cliffrainbow.com/pics/menu.pdf"
+    },
+    {
+      "id": "recipe:fm-44569b07",
+      "n": "Café latte",
+      "ing": "Espresso and steamed milk.",
+      "how": "Prepare as a café latte, using two espresso shots.",
+      "src": "https://www.cliffrainbow.com/pics/menu.pdf"
+    },
+    {
+      "id": "recipe:fm-a9562ffc",
+      "n": "Drip / brewed coffee",
+      "ing": "Ground coffee beans, hot water, filter; optional sugar and milk/creamer",
+      "how": "Brew grounds with hot water through a filter; serve black with sugar/creamer on the side.",
+      "src": "https://www.javawithoutborders.com/micronesia-coffee/"
+    },
+    {
+      "id": "recipe:fm-809ef3e4",
+      "n": "Espresso ice-cream coffee",
+      "ing": "Two shots of hot espresso and vanilla ice cream.",
+      "how": "Top the vanilla ice cream with the two hot espresso shots.",
+      "src": "https://www.cliffrainbow.com/pics/menu.pdf"
+    },
+    {
+      "id": "recipe:fm-f17ea52e",
+      "n": "Fresh brewed coffee",
+      "ing": "Freshly brewed coffee, served hot or over ice.",
+      "how": "Order as brewed coffee rather than espresso; the menu lists hot or iced service.",
+      "src": "https://www.cliffrainbow.com/pics/menu.pdf"
+    },
+    {
+      "id": "recipe:fm-abaaacf9",
+      "n": "Iced tea (common companion)",
+      "ing": "Fresh black tea, ice, simple syrup on the side",
+      "how": "Brew black tea, serve over plenty of ice, add simple syrup to taste.",
+      "src": "https://www.taste2travel.com/postcard-pohnpei/"
+    },
+    {
+      "id": "recipe:fm-509c4892",
+      "n": "Instant coffee",
+      "ing": "Instant coffee granules, hot water",
+      "how": "Stir instant coffee into hot water; the most ubiquitous form across FSM homes and small shops.",
+      "src": "https://www.javawithoutborders.com/micronesia-coffee/"
+    },
+    {
+      "id": "recipe:fm-91efdd79",
+      "n": "Taro Yogi frappe",
+      "ing": "Espresso, steamed milk and taro-flavored yogi topping.",
+      "how": "Serve as a blended or milk-based frappe at Town’s Diner.",
+      "src": "https://www.pohnpei-adventure.com/eating-drinking/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Espresso machine",
+      "use": "Making espresso drinks; the Level 5 Hotel café had Chuuk's only espresso machine.",
+      "src": "https://www.taste2travel.com/postcard-chuuk/",
+      "m": "espresso"
+    },
+    {
+      "n": "Basalt stone (pounding stone)",
+      "use": "Pounding sakau/kava root for the traditional ceremonial drink.",
+      "src": "https://fsmemb.or.jp/wp-content/uploads/2026/05/FSM_guide_E_2023-0830.pdf",
+      "std": "Grinding stone (metate)",
+      "m": "metate"
+    },
+    {
+      "n": "Hibiscus bark wrapping",
+      "use": "Straining/wrapping pounded sakau root before squeezing out the drink.",
+      "src": "https://fsmemb.or.jp/wp-content/uploads/2026/05/FSM_guide_E_2023-0830.pdf",
+      "m": "sack"
+    },
+    {
+      "n": "Filter drip brewer",
+      "use": "Brewing ground coffee with hot water for home and café drip coffee.",
+      "src": "https://www.javawithoutborders.com/micronesia-coffee/",
+      "std": "Drip coffee machine",
+      "m": "dripmachine"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:fm-deja_brew_coffee_pastry-kolonia",
+      "n": "Deja Brew - Coffee & Pastry",
+      "city": "Kolonia, Pohnpei",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Local favourite for espresso and custom cakes, considered top coffee on the island.",
+      "order": "Frappucino or espresso",
+      "addr": "X654+9P4, near 7 Stars Store",
+      "x": 1.442,
+      "y": 2.31,
+      "lat": 6.95839,
+      "lon": 158.20683,
+      "prec": "venue",
+      "hours": "Mon-Sat 7:00-6:00 (per guide); 7:30-6:30, Sun closed",
+      "said": "Best coffee shop in the Pacific Region; the Frappucinos are amazing, a must-go in Pohnpei.",
+      "saidSrc": "https://vymaps.com/FM/Deja-Brew--Coffee-Pastry-3467/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.958387%2C158.206828",
+      "src": "https://www.pohnpei-adventure.com/?p=587"
+    },
+    {
+      "id": "venue:fm-one_world_plaza_cafe_restaurant-kolonia",
+      "n": "One World Plaza Cafe & Restaurant",
+      "city": "Kolonia, Pohnpei",
+      "kind": "cafe/restaurant",
+      "t": "cafe",
+      "why": "Harbourside café with sushi/teppanyaki, coffee, frappes, mochas, free Wi-Fi and A/C.",
+      "order": "Mocha, frappe or coffee",
+      "addr": "Kapwerosou Street, 96941",
+      "x": 1.6,
+      "y": 2.465,
+      "lat": 6.96581,
+      "lon": 158.21444,
+      "prec": "venue",
+      "hours": "Mon-Sat 8am-3pm, 5-8pm; Sun 9am-2pm",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=6.965813%2C158.214438",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g680757-d26885289-Reviews-One_World_Plaza_Cafe_Restaurant-Kolonia_Pohnpei.html"
+    },
+    {
+      "id": "venue:fm-colonia_s_best_coffee-colonia",
+      "n": "Colonia's Best Coffee",
+      "city": "Colonia, Yap",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "The only dedicated coffee shop on Yap, a small functional takeout spot for pre-dive coffee.",
+      "order": "Signature local coffee blend with a fresh pastry",
+      "addr": "Main Street, Colonia, Yap 96943 (G48F+C8G)",
+      "x": -2.469,
+      "y": -3.124,
+      "lat": 9.51606,
+      "lon": 138.12333,
+      "prec": "venue",
+      "hours": "Weekdays 8am-4:30pm",
+      "caution": "Only automatic directory listings found for this shop; no independent review or local mention seen",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=9.516063%2C138.123328",
+      "src": "https://novovibe.com/en/micronesia/colonia/breakfast-and-brunch/colonia-s-best-coffee"
+    },
+    {
+      "id": "venue:fm-bully_s_restaurant-tofol",
+      "n": "Bully's Restaurant",
+      "city": "Tofol, Kosrae",
+      "kind": "restaurant/cafe",
+      "t": "cafe",
+      "why": "Hidden inside a mangrove swamp with a chef who worked in a Honolulu Japanese restaurant; one of Kosrae's only two restaurants.",
+      "order": "A meal with coffee from the island's limited restaurants",
+      "x": -3.538,
+      "y": -0.329,
+      "lat": 5.32602,
+      "lon": 163.00872,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Bully%27s%20Restaurant%2C%20Tofol%2C%20Kosrae%2C%20Micronesia",
+      "src": "https://www.taste2travel.com/central-pacific-island-hopping/"
+    },
+    {
+      "id": "venue:fm-chill_inside_town_s_diner-kolonia",
+      "n": "Chill (inside Town's Diner)",
+      "city": "Kolonia, Pohnpei",
+      "kind": "In-house café",
+      "t": "cafe",
+      "why": "The diner's own café counter, serving lattes, frappés, smoothies and bubble tea",
+      "order": "Taro Yogi frappe, latte, or boba tea",
+      "addr": "Inside Town's Diner",
+      "x": 1.429,
+      "y": 2.427,
+      "lat": 6.964,
+      "lon": 158.2062,
+      "prec": "city",
+      "hours": "9 am–9 pm daily (guide posted 2021)",
+      "caution": "Latest dated sign that it is open is from 2021",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Chill%20%28inside%20Town%27s%20Diner%29%2C%20Inside%20Town%27s%20Diner%2C%20Micronesia",
+      "src": "https://www.pohnpei-adventure.com/?p=587"
+    },
+    {
+      "id": "venue:fm-kosrae_nautilus_resort_restaurant-tofol",
+      "n": "Kosrae Nautilus Resort restaurant",
+      "city": "Tofol, Kosrae",
+      "kind": "Hotel restaurant",
+      "t": "cafe",
+      "why": "Resort restaurant where a visitor reported that local Kosraeans gathered for morning coffee",
+      "x": -3.552,
+      "y": -0.348,
+      "lat": 5.32479,
+      "lon": 163.00781,
+      "prec": "city",
+      "said": "A guest who stayed in 2012 spent several mornings over coffee here with a local friend.",
+      "saidSrc": "https://www.tripadvisor.com/ShowUserReviews-g27167553-d312206-r148742925-Kosrae_Nautilus_Resort-Tofol_Kosrae.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kosrae%20Nautilus%20Resort%20restaurant%2C%20Tofol%2C%20Kosrae%2C%20Micronesia",
+      "src": "https://www.tripadvisor.com/ShowUserReviews-g27167553-d312206-r148742925-Kosrae_Nautilus_Resort-Tofol_Kosrae.html"
+    },
+    {
+      "id": "venue:fm-level_5_hotel_cafe_restaurant-weno",
+      "n": "Level 5 Hotel Café & Restaurant",
+      "city": "Weno, Chuuk",
+      "kind": "hotel cafe",
+      "t": "cafe",
+      "why": "Sister to a Honolulu café and had the island's only espresso machine; considered Chuuk's best coffee.",
+      "order": "Espresso-based coffee (island's only espresso machine)",
+      "addr": "Across from Chuuk airport",
+      "x": 0.92,
+      "y": -3.737,
+      "lat": 7.4401,
+      "lon": 151.85696,
+      "prec": "city",
+      "reach": "Two-minute walk from the airport; hotel shuttle available",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Level%205%20Hotel%20Caf%C3%A9%20%26%20Restaurant%2C%20Across%20from%20Chuuk%20airport%2C%20Micronesia",
+      "src": "https://www.tripadvisor.com/Hotel_Review-g311328-d6416465-Reviews-L5_Hotel-Chuuk.html"
+    },
+    {
+      "id": "venue:fm-oceanview_restaurant-kolonia",
+      "n": "Oceanview Restaurant",
+      "city": "Kolonia, Pohnpei",
+      "kind": "Hotel restaurant",
+      "t": "cafe",
+      "why": "Waterfront hotel dining room with a lagoon-view terrace and repeat-visitor breakfast coffee.",
+      "order": "Breakfast plate with non-stop coffee",
+      "addr": "Oceanview Hotel, Kolonia, Pohnpei",
+      "x": 1.429,
+      "y": 2.427,
+      "lat": 6.964,
+      "lon": 158.2062,
+      "prec": "city",
+      "said": "A 2019 reviewer praised the bay view and said breakfast included non-stop coffee.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g680757-d3261873-Reviews-Oceanview_Restaurant-Kolonia_Pohnpei.html",
+      "caution": "The breakfast coffee mention dates from 2019",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Oceanview%20Restaurant%2C%20Oceanview%20Hotel%2C%20Kolonia%2C%20Pohnpei%2C%20Micronesia",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g680757-d3261873-Reviews-Oceanview_Restaurant-Kolonia_Pohnpei.html"
+    },
+    {
+      "id": "venue:fm-sei_pepper_shop-kolonia",
+      "n": "Sei Pepper Shop",
+      "city": "Kolonia, Pohnpei",
+      "kind": "historic cafe",
+      "t": "heritage",
+      "why": "Japanese-owned café serving organic local Pohnpei coffee and meeting place for the Japanese community.",
+      "order": "Local Pohnpei coffee with a fiery Pohnpei Pepper Donut",
+      "addr": "Kolonia main street, short walk from 7-Stars Inn",
+      "x": 1.49,
+      "y": 2.434,
+      "lat": 6.96434,
+      "lon": 158.20913,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sei%20Pepper%20Shop%2C%20Kolonia%20main%20street%2C%20short%20walk%20from%207-Stars%20Inn%2C%20Micronesia",
+      "src": "https://www.taste2travel.com/postcard-pohnpei/"
+    },
+    {
+      "id": "venue:fm-the_mnuw_restaurant_nautical_bar-colonia",
+      "n": "The Mnuw Restaurant & Nautical Bar",
+      "city": "Colonia, Yap",
+      "kind": "Hotel restaurant on a moored schooner",
+      "t": "cafe",
+      "why": "Meals and coffee aboard an Indonesian phinisi schooner moored in front of Manta Ray Bay Resort",
+      "addr": "Manta Ray Bay Resort, 1 Main Street",
+      "x": -2.485,
+      "y": -3.12,
+      "lat": 9.51638,
+      "lon": 138.12167,
+      "prec": "city",
+      "said": "A February 2024 diner said the coffee was good.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g311333-d3246052-Reviews-The_Mnuw_Restaurant_Nautical_Bar-Colonia_Yap.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=The%20Mnuw%20Restaurant%20%26%20Nautical%20Bar%2C%20Manta%20Ray%20Bay%20Resort%2C%201%20Main%20Street%2C%20Micronesia",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g311333-d3246052-Reviews-The_Mnuw_Restaurant_Nautical_Bar-Colonia_Yap.html"
+    },
+    {
+      "id": "venue:fm-truk_stop_hotel_hard_wreck_cafe-weno",
+      "n": "Truk Stop Hotel (Hard Wreck Café)",
+      "city": "Weno, Chuuk",
+      "kind": "Hotel restaurant and café",
+      "t": "cafe",
+      "why": "Waterfront hotel where breakfasts come with coffee; visitors also mention an in-house bakery",
+      "order": "Fresh brewed coffee with banana pancakes or French toast",
+      "addr": "1993 Weno Blvd",
+      "x": 0.842,
+      "y": -3.705,
+      "lat": 7.44648,
+      "lon": 151.84135,
+      "prec": "city",
+      "hours": "Breakfast 6AM–11AM; lunch 11AM–4PM; dinner 4PM–9PM",
+      "web": "https://trukstop.com/index.php/facilities/hard-wreck-cafe",
+      "said": "A 2019 guest said the in-house bakery was quite good.",
+      "saidSrc": "https://www.tripadvisor.com/Hotel_Feature-g311328-d603941-zft9161-Truk_Stop_Hotel.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Truk%20Stop%20Hotel%20%28Hard%20Wreck%20Caf%C3%A9%29%2C%201993%20Weno%20Blvd%2C%20Micronesia",
+      "src": "https://www.tripadvisor.com/Hotel_Review-g311328-d603941-Reviews-Truk_Stop_Hotel-Chuuk.html"
+    },
+    {
+      "id": "venue:fm-cafe_ole-kolonia",
+      "n": "Café Ole",
+      "city": "Kolonia, Pohnpei",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Long-running small Kolonia café listed in the national tourism directory.",
+      "addr": "Kolonia, Pohnpei 96941",
+      "x": 1.429,
+      "y": 2.427,
+      "lat": 6.964,
+      "lon": 158.2062,
+      "prec": "city",
+      "hours": "7AM–3PM daily",
+      "caution": "Official directory page could not be re-opened; no dated sign or coffee detail confirmed",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Ole%2C%20Kolonia%2C%20Pohnpei%2096941%2C%20Micronesia",
+      "src": "https://visit-micronesia.fm/directory/cafe-ole/"
+    },
+    {
+      "id": "venue:fm-jhuns_bakery-colonia",
+      "n": "Jhun’s Bakery",
+      "city": "Colonia, Yap",
+      "kind": "Bakery-café",
+      "t": "cafe",
+      "why": "Traditional Colonia bakery with cozy seating and local coffee alongside traditional pastries.",
+      "order": "Local specialty pastry with local coffee",
+      "addr": "G486+6FX, Colonia, Yap",
+      "x": -2.485,
+      "y": -3.12,
+      "lat": 9.51638,
+      "lon": 138.12167,
+      "prec": "city",
+      "hours": "7AM–5PM Monday–Friday",
+      "caution": "Only an automatic directory listing supports the coffee; no dated sign",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Jhun%E2%80%99s%20Bakery%2C%20G486%2B6FX%2C%20Colonia%2C%20Yap%2C%20Micronesia",
+      "src": "https://evendo.com/locations/micronesia/yap-islands/shop/jhun-s-bakery"
+    },
+    {
+      "id": "venue:fm-lairas_coffee_shop-kolonia",
+      "n": "Laira’s Coffee Shop",
+      "city": "Kolonia, Pohnpei",
+      "kind": "Hotel coffee shop",
+      "t": "cafe",
+      "why": "Hotel-complex shop reported as a point of sale for locally roasted Pohnpei Buzz coffee.",
+      "order": "Pohnpei Buzz Coffee, $3 a cup or $2 take-out",
+      "addr": "Ocean View East Hotel Complex",
+      "x": 1.429,
+      "y": 2.427,
+      "lat": 6.964,
+      "lon": 158.2062,
+      "prec": "city",
+      "caution": "Latest dated sign that it is open is from 2014; Only sign is a 2014 newspaper article; may no longer exist",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Laira%E2%80%99s%20Coffee%20Shop%2C%20Ocean%20View%20East%20Hotel%20Complex%2C%20Micronesia",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf"
+    }
+  ],
+  "towns": [
+    ["Weno", 0.842, -3.705, 13856],
+    ["Tofol", -3.552, -0.348, 9686],
+    ["Colonia", -2.485, -3.12, 7371],
+    ["Kolonia", 1.429, 2.427, 6074]
+  ],
+  "customs": [
+    {
+      "n": "Cash-first payment",
+      "d": "US dollars are used and small cafés usually need cash, so carry local notes for coffee and pastries.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "Coffee inside food stops",
+      "d": "Coffee is often part of a diner, bakery or hotel menu rather than a standalone specialty ritual.",
+      "src": "https://www.javawithoutborders.com/micronesia-coffee/"
+    },
+    {
+      "n": "Local greeting",
+      "d": "A short state-local greeting—Pohnpeian, Chuukese, Yapese or Kosraean—is appreciated when ordering.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "Name the drink",
+      "d": "Ask for the exact drink name because menus are English-based and local terms are not always assumed.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "No routine tipping",
+      "d": "Tipping is not expected in local eateries; around 10% is appreciated only in visitor-facing hotel restaurants.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "Sunday restraint",
+      "d": "Sunday is a church day across the states and especially quiet on Kosrae; keep café visits low-key.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    }
+  ],
+  "words": [
+    {
+      "n": "Kalahngan",
+      "d": "Thank you in Pohnpeian.",
+      "use": "Say after being served coffee.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "Kaselehlie",
+      "d": "Hello in Pohnpeian.",
+      "use": "Friendly counter greeting on Pohnpei.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "Mogethin",
+      "d": "Hello in Yapese.",
+      "use": "Casual greeting in Yap.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "Ran annim",
+      "d": "Good morning or hello in Chuukese.",
+      "use": "Morning greeting in Chuuk.",
+      "src": "https://swap.menu/guides/micronesia-food-guide"
+    },
+    {
+      "n": "frappe",
+      "d": "Blended coffee drink.",
+      "use": "Order a coffee frappe at Chill or One World Plaza.",
+      "src": "https://www.pohnpei-adventure.com/eating-drinking/"
+    },
+    {
+      "n": "fresh brewed coffee",
+      "d": "Coffee brewed fresh and served hot or iced.",
+      "use": "Ask for a simple brewed coffee rather than an espresso drink.",
+      "src": "https://www.cliffrainbow.com/pics/menu.pdf"
+    },
+    {
+      "n": "kautoke",
+      "d": "To drink.",
+      "use": "Useful verb when saying you want a beverage.",
+      "src": "https://www2.hawaii.edu/~rehg/pnp-k.htm"
+    },
+    {
+      "n": "koahpi",
+      "d": "Coffee.",
+      "use": "Pohnpeian word for coffee when asking what a drink is.",
+      "src": "https://www2.hawaii.edu/~rehg/pnp-k.htm"
+    },
+    {
+      "n": "latte",
+      "d": "Espresso with steamed milk.",
+      "use": "Order at Kolonia cafés such as Town’s Diner and One World Plaza.",
+      "src": "https://www.pohnpei-adventure.com/eating-drinking/"
+    },
+    {
+      "n": "local Pohnpei coffee",
+      "d": "Locally grown Pohnpei coffee.",
+      "use": "Ask for the island’s organic, bold, robust coffee at a café.",
+      "src": "https://www.taste2travel.com/postcard-pohnpei/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café latte or cappuccino at Cliff Rainbow",
+      "p": "$4.75",
+      "y": 2015,
+      "city": "Kolonia",
+      "src": "https://www.cliffrainbow.com/pics/menu.pdf"
+    },
+    {
+      "n": "Pohnpei Buzz coffee at Laira’s",
+      "p": "$3 in store; $2 take-out",
+      "y": 2014,
+      "city": "Kolonia",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf"
+    },
+    {
+      "n": "Pohnpei Buzz whole-bean bag",
+      "p": "$20",
+      "y": 2014,
+      "city": "Kolonia",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf"
+    },
+    {
+      "n": "Pohnpei Coffee whole beans, medium roast",
+      "p": "$31.50",
+      "y": 2026,
+      "city": "Kolonia",
+      "src": "https://myjadesa.com/products/pohnpei-coffee"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "ABC Bakery",
+      "city": "Kolonia",
+      "d": "Bakery and coffee shop listed in the FSM tourism directory.",
+      "src": "https://visit-micronesia.fm/directory-shop/"
+    },
+    {
+      "n": "Deja Brew",
+      "city": "Kolonia",
+      "d": "Bakery and coffee shop next to 7 Stars Store; good for espresso drinks and custom cakes.",
+      "src": "https://visit-micronesia.fm/directory-shop/shop-detail/deja-brew/"
+    },
+    {
+      "n": "One World Plaza",
+      "city": "Kolonia",
+      "d": "Waterfront restaurant and coffee shop serving lattes, frappes, smoothies and pastries.",
+      "src": "https://www.pohnpei-adventure.com/eating-drinking/"
+    },
+    {
+      "n": "Pohnpei Buzz",
+      "city": "Kolonia",
+      "d": "Locally grown and roasted Pohnpei whole beans; buy the packaged bags or hotel cups.",
+      "web": "https://pohnpeicoffee.wordpress.com/",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf"
+    },
+    {
+      "n": "Pohnpei Coffee",
+      "city": "Kolonia",
+      "d": "100% natural whole beans, locally grown and medium roasted; check stock before travelling.",
+      "web": "https://myjadesa.com/products/pohnpei-coffee",
+      "src": "https://myjadesa.com/products/pohnpei-coffee"
+    },
+    {
+      "n": "Sei Pepper Shop",
+      "city": "Kolonia",
+      "d": "Japanese-owned café serving organic local Pohnpei coffee with a bold, robust flavour.",
+      "src": "https://www.taste2travel.com/postcard-pohnpei/"
+    },
+    {
+      "n": "Town’s Diner / Chill",
+      "city": "Kolonia",
+      "d": "Diner café known for frappes, lattes, smoothies and the Taro Yogi frappe.",
+      "src": "https://www.pohnpei-adventure.com/eating-drinking/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Spanish-period coffee introduction",
+      "y": "1886",
+      "s": 1886,
+      "d": "Coffee was among economic plants introduced to Pohnpei during the Spanish administrative period.",
+      "src": "https://www.academia.edu/24179005/History_of_plant_introductions_to_Pohnpei_Micronesia_and_the_role_of_the_Pohnpei_agriculture_station"
+    },
+    {
+      "n": "Hahl coffee introduction",
+      "y": "1901",
+      "s": 1901,
+      "d": "District Administrator Albert Hahl is credited with introducing coffee to Pohnpei under German administration.",
+      "src": "https://www.academia.edu/24179005/History_of_plant_introductions_to_Pohnpei_Micronesia_and_the_role_of_the_Pohnpei_agriculture_station"
+    },
+    {
+      "n": "German experimental coffee plantings",
+      "y": "1905",
+      "s": 1905,
+      "d": "Experimental coffee plantings were expanded at the Pohnpei agriculture station and elsewhere on the island.",
+      "src": "https://www.academia.edu/24179005/History_of_plant_introductions_to_Pohnpei_Micronesia_and_the_role_of_the_Pohnpei_agriculture_station"
+    },
+    {
+      "n": "Japanese-era FSM coffee introduction",
+      "y": "1920",
+      "s": 1920,
+      "d": "Japanese administration introduced coffee to the FSM around this time; production later stopped after the Japanese occupation.",
+      "src": "http://pacifictradeinvest.org.cn/media/2689/investment-guide-fsm-en.pdf"
+    },
+    {
+      "n": "Japanese-era introduction",
+      "y": "1920",
+      "s": 1920,
+      "d": "Coffee was introduced to FSM during the Japanese administration, according to a government-linked investment guide.",
+      "src": "http://pacifictradeinvest.org.cn/media/2689/investment-guide-fsm-en.pdf"
+    },
+    {
+      "n": "Farmers association",
+      "y": "2009",
+      "s": 2009,
+      "d": "Pohnpei farmers led by Wilbur Walter and Angelo Arnold revived coffee farming under the Pohnpei Coffee Farmers Association.",
+      "src": "http://pacifictradeinvest.org.cn/media/2689/investment-guide-fsm-en.pdf"
+    },
+    {
+      "n": "Pohnpei Coffee Farmers Association",
+      "y": "2009",
+      "s": 2009,
+      "d": "Pohnpei farmers, including Wilbur Walter and Angelo Arnold, reformed coffee farming under the Pohnpei Coffee Farmers Association.",
+      "src": "http://pacifictradeinvest.org.cn/media/2689/investment-guide-fsm-en.pdf"
+    },
+    {
+      "n": "Pohnpei Buzz pilot",
+      "y": "2013",
+      "s": 2013,
+      "d": "Wilbur and Magdalena Walter launched the Pohnpei Buzz pilot after planting 350 coffee trees.",
+      "src": "https://kpress.fm/issues/KPress-Vol13-Iss19-26Aug13-WEB.pdf"
+    },
+    {
+      "n": "Pohnpei Buzz pilot project",
+      "y": "2013",
+      "s": 2013,
+      "d": "The Walter farm’s 350 Japanese-era seed trees began fruiting, with the first official harvest expected the following month.",
+      "src": "https://pohnpeicoffee.wordpress.com/"
+    },
+    {
+      "n": "First commercial sales",
+      "y": "2014",
+      "s": 2014,
+      "d": "The project sold 147 bags of whole beans and began selling cups at Laira’s Coffee Shop.",
+      "src": "https://kpress.fm/issues/KPress-Vol14-Iss12-05May14-WEB.pdf"
+    },
+    {
+      "n": "State food-security priority",
+      "y": "2025",
+      "s": 2025,
+      "d": "Pohnpei’s food-security policy identifies organic shade-grown coffee as a potential high-value niche crop.",
+      "src": "https://www.javawithoutborders.com/micronesia-coffee/"
+    }
+  ],
+  "ritual": {"k": "pour", "recipe": "recipe:fm-f17ea52e"}
+}

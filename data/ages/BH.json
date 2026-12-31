@@ -1,0 +1,334 @@
+{
+  "ages": {
+    "1960": {
+      "w": {"g": "gown", "c": "#2f2b30", "n": "L", "l": "trouser", "d": "#2f2b30", "h": "hijab", "e": "#2f2b30"},
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#f1e2bd",
+        "r": "flat",
+        "m": "concrete",
+        "o": "wide",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Abaya",
+          "Loose black outer coat, the newer roomy balto for work, over a blouse and trousers; a black shayla covers the hair, with flat shoes and little visible jewellery.",
+          "B",
+          [48, 49]
+        ],
+        "m": [
+          "Thobe",
+          "Loose ankle-length white robe over undershirt and sirwal; white ghutra over a small skullcap, held by a black agal; short hair, usually clean-shaven, and leather na’al sandals.",
+          "C",
+          [50, 46]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "gown",
+        "c": "#2f2b30",
+        "n": "L",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "h": "hijab",
+        "e": "#2f2b30",
+        "m": 1,
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "gown",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "baggy",
+        "d": "#f6f0e1",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 0,
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "rect", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "sash", "z": "l"},
+      "s": {
+        "n": 1,
+        "p": "row",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "sash",
+        "a": "#f3ead6",
+        "x": ["awn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["espresso", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Abaya",
+          "Loose, ankle-length black outer gown with long sleeves over a pale blouse and loose trousers; black shayla over covered hair, uncovered face, flat dark sandals and small gold earrings.",
+          "C",
+          [54, 55]
+        ],
+        "m": [
+          "Thobe",
+          "Loose, ankle-length white cotton robe over an undershirt and sirwal; white ghutra over a skullcap, held by a black agal; hair covered, short neat beard, dark leather sandals.",
+          "C",
+          [54, 56]
+        ],
+        "h": [
+          "Villa",
+          "Detached, medium-sized family home of about 247 m²; clean white or grey walls, broad unframed windows and a simple flat roof.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Café Haji",
+          "Narrow ground-level café wedged between neighboring buildings; a white canvas awning shades the simple frontage, with tables and benches outside along the souq passage.",
+          "A",
+          [51]
+        ],
+        "l": ["Box lorry", "Medium white cab-over truck with an enclosed rectangular body and six wheels.", "B", [57, 58]],
+        "b": ["Container ship", "Steel cargo vessel calling at Khalifa Bin Salman Port.", "B", [57, 58]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "sack", "r": "operator"}, {"g": "point", "h": "scoop", "r": "operator"}],
+      "th": ["sack", "bottle", "roaster"],
+      "sky": "day",
+      "snd": ["sack", "paper", "fire", "steam"],
+      "sg": "New York Coffee",
+      "at": [26.223, 50.587],
+      "say": {"x": [0, "1999; first shop in Manama.", [29, 30]]}
+    },
+    "1": {
+      "who": [{"g": "pour", "h": "scoop", "r": "barista"}, {"g": "rake", "h": "scoop", "r": "operator"}],
+      "th": ["bottle", "roaster"],
+      "sky": "day",
+      "snd": ["fire", "machine", "grinder"],
+      "sg": "Black 22",
+      "at": [26.13, 50.555],
+      "say": {"x": [0, "2016; Black 22 began in Riffa.", [31, 32]]}
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "lift", "h": "sack", "r": "worker"}],
+      "th": ["roaster", "bottle", "sack", "tray"],
+      "sky": "dawn",
+      "snd": ["fire", "steam", "machine", "beans"],
+      "nm": "The Roastery, Janabiyah",
+      "sg": "The Roastery",
+      "at": [26.173, 50.483],
+      "say": {
+        "p": [
+          "The Roastery, Janabiyah",
+          "A broad, low industrial-commercial unit: plain light concrete walls, shallow metal roof, one roller door beside a glazed personnel entrance, high narrow windows, paved forecourt and neighboring shop units.",
+          "C",
+          [29, 33]
+        ],
+        "t": [
+          "The Roastery",
+          "A typical small-batch gas-fired drum roaster, waist-high steel cabinet, horizontal drum turning over a burner, hopper above and round cooling tray with stirrer below; a hand-sized sage-green stand-up foil bag with sealed top and valve.",
+          "C",
+          [34, 29]
+        ],
+        "x": [0, "The Roastery opened in 2018; now based at District 2, Janabiyah.", [29, 35]]
+      }
+    },
+    "3": {
+      "who": [{"g": "serve", "h": "scroll", "r": "delegate"}, {"g": "point", "h": "pot", "r": "chair"}],
+      "pw": {"g": "dress", "c": "#cbbfd0", "n": "M"},
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#8a7560"},
+      "no": ["trophy"],
+      "th": ["scroll", "chairs", "computer"],
+      "sky": "day",
+      "snd": ["paper", "clap"],
+      "wd": "Arabic coffee, a symbol of generosity",
+      "o": "PY",
+      "at": [-25.261, -57.515],
+      "say": {
+        "w": [
+          "About 1,000 delegates and guests overall",
+          "The committee chair presides, State representatives deliberate, others observe. Formal business dress: men in dark suits, collared shirts, ties and polished shoes; women in trouser suits or formal dresses, low shoes, badges and papers.",
+          "C",
+          [36, 37]
+        ],
+        "t": [
+          "",
+          "UNESCO decision 19.COM 7.b.55: a white printed resolution sheet with dense black text, held at hand size.",
+          "C",
+          [38]
+        ],
+        "x": [
+          1,
+          "2024 extended the 2015 inscription to Jordan; Bahrain was not a nominating State; meeting in Paraguay.",
+          [38, 39]
+        ]
+      }
+    },
+    "4": {
+      "in": "office",
+      "who": [{"g": "lift", "h": "kettle", "r": "barista"}, {"g": "walk", "r": "visitor"}, {"g": "serve", "h": "cup"}],
+      "th": ["letter", "espresso", "grinder2", "dallah", "cake"],
+      "sky": "dusk",
+      "snd": ["grinder", "steam", "market", "voices"],
+      "at": [26.027, 50.5],
+      "say": {
+        "w": [
+          "",
+          "Across the festival were 54 latte-art contestants and more than 300 workshop learners; baristas poured, judges assessed, visitors tasted.",
+          "B",
+          [40, 41]
+        ],
+        "t": [
+          "V60 brew bar",
+          "Waist-high counter; cone dripper and paper filter over a glass server; counter-high stainless espresso machine with group heads and steam wand, grinder with hopper.",
+          "B",
+          [42, 41]
+        ],
+        "x": [1, "2025; Hall 3, Exhibition World Bahrain, Sakhir—not central Manama.", [43, 41]]
+      }
+    }
+  },
+  "f": [
+    [1972, 2002, "flag-of-bahrain-19722002", "Flag of Bahrain", 0],
+    [2000, 2002, "flag-of-bahrain-19722002", "Flag of Bahrain", 0],
+    [2002, 9999, "flag-of-bahrain", "Flag of Bahrain", 0]
+  ],
+  "far": {
+    "PY": {
+      "n": "Paraguay",
+      "r": "Americas",
+      "s": "South America",
+      "l": "es",
+      "la": -21.675,
+      "g": "yes",
+      "f": [
+        [1842, 1954, "flag-of-paraguay-1842-1954", "Flag of the Republic of Paraguay (obverse and reverse)", 0],
+        [1960, 1969, "flag-of-paraguay-1957-1970", "Flag of Paraguay", 0],
+        [1970, 1974, "flag-of-paraguay-1970-2013", "Flag of Paraguay", 0],
+        [2000, 2013, "flag-of-paraguay-19902013", "Paraguayan national flag, former version", 0],
+        [2013, 9999, "flag-of-paraguay", "Flag of the Republic of Paraguay", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#50719a", "s": "s", "f": "sandal"},
+          "m": {"g": "polo", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#9a5238",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["ver", "yard"],
+            "z": "s"
+          },
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "brick",
+            "c": "#ad6246",
+            "r": "gable",
+            "m": "tin",
+            "t": "#a7adab",
+            "o": "wide",
+            "x": ["ver"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da"},
+          "b": {"k": "barge"},
+          "say": {
+            "w": [
+              "Mujer",
+              "Fitted remera or light blouse, straight jeans or light trousers, sandals or sneakers; everyday city dress is casual, with shorts uncommon.",
+              "B",
+              [
+                "https://peacecorps.gov/paraguay/packing-guidance",
+                "https://journeywoman.com/solo-travel-advice/culture-etiquette/what-to-wear/what-to-wear-in-paraguay"
+              ]
+            ],
+            "m": [
+              "Hombre",
+              "Light collared button-up shirt or short-sleeved polo, straight casual trousers or jeans, and sneakers; a breathable long-sleeved shirt is common for sun.",
+              "B",
+              [
+                "https://peacecorps.gov/paraguay/packing-guidance",
+                "https://fashiongtonpost.com/paraguay-traditional-clothing"
+              ]
+            ],
+            "h": [
+              "Casa con galería",
+              "A compact, single-storey 60–80 m² family home, with red-brown brick walls, a pitched clay-tile roof, door and window openings, and a shaded open gallery beside a backyard.",
+              "B",
+              [
+                "https://www.tekoharq.com/2026/01/modelos-de-casas-en-paraguay-tipos-estilos-y-ejemplos.html",
+                "https://publications.iadb.org/publications/spanish/document/Cadena-de-valor-de-la-vivienda-en-Paraguay.pdf"
+              ]
+            ],
+            "s": [
+              "Café Consulado",
+              "Small café at the rear of a commercial gallery; an open passage has tables, a glass window, an exposed brick wall and displayed art; the entrance is inside, not directly on the street.",
+              "B",
+              ["https://asuguide.com.py/categoria/cafes", "https://asuguide.com.py/lugares/consulado-cafe"]
+            ],
+            "l": [
+              "Camión semirremolque",
+              "Road tractor hauling a box or curtain-sided trailer on multiple axles.",
+              "B",
+              [
+                "https://www.transred.com.py/?lang=en",
+                "https://www.mic.gov.py/wp-content/uploads/2023/12/PNL_PY-Producto-4-publicable-e290921-2_compressed-1.pdf"
+              ]
+            ],
+            "b": [
+              "",
+              "Convoy of barcazas pushed by a remolcador on the Paraguay–Paraná waterway.",
+              "B",
+              [
+                "https://www.transred.com.py/?lang=en",
+                "https://www.mic.gov.py/wp-content/uploads/2023/12/PNL_PY-Producto-4-publicable-e290921-2_compressed-1.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

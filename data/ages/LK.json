@@ -1,0 +1,524 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "wrap", "c": "#e3cf9f", "s": "n"},
+      "m": {"g": "bare", "c": "#efe4c9", "l": "sarong", "d": "#e3cf9f", "n": "L", "s": "n", "h": "turban", "e": "#b7c6b0"},
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "f": 1,
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "ox", "c": "#b98f66", "l": "sack"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Hala",
+          "A long, single-width cloth wrapped at the waist and drawn over the left shoulder; head uncovered; a simple unstitched working drape without a jacket.",
+          "A",
+          [62]
+        ],
+        "m": [
+          "Topetty",
+          "A long cloth of two widths wrapped from the loins to the ankles; a handkerchief wound turban-like around the head, leaving the crown exposed; otherwise bare upper body.",
+          "A",
+          [62]
+        ],
+        "h": [
+          "Mati geya",
+          "Small, single-storey clay house on a low terrace, mud walls sometimes washed pale with clay, thatched palm roof, narrow doorways and tiny dark, unglazed openings.",
+          "A",
+          [62]
+        ],
+        "s": [
+          "Boutique",
+          "One-storey open-front stall, mud walls and floor, dried palm-frond roof; the broad front opens by day and closes with wooden planks; earth-brown plaster, tan thatch, dark timber.",
+          "B",
+          [60, 61]
+        ],
+        "l": [
+          "Tavalam",
+          "Pack bullocks bearing coffee or supply sacks, bells sounding as drivers walk beside them.",
+          "B",
+          [63, 64]
+        ],
+        "b": ["", "A river boat carried goods along the Kelani toward Colombo.", "B", [63, 64]]
+      }
+    },
+    "1850": {
+      "w": {"g": "wrap", "c": "#dbb79c", "s": "n", "f": "bare"},
+      "m": {"g": "bare", "c": "#433f49", "l": "trouser", "d": "#8a6a4a", "s": "n", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e8c9b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["awn", "bay", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#b98f66", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Selei",
+          "Rough, plain hard-cotton cloth wrapped at the waist and over the torso, its end tucked around the waist, usually without a jacket; hair tied back, bare feet, little jewellery.",
+          "B",
+          [68, 69]
+        ],
+        "m": [
+          "Sarama",
+          "A plain dark cotton wrap knotted at the waist for fieldwork, with a simple shirt or bare upper body; short dark hair, usually clean-shaven, and bare feet.",
+          "B",
+          [70, 68]
+        ],
+        "h": [
+          "Mati geya",
+          "A small, single-storey wattle-and-daub house, pale clay walls on a pole frame, a thick palm-thatch roof, one enclosed room and simple door and window openings.",
+          "B",
+          [66, 67]
+        ],
+        "s": [
+          "Kade",
+          "A low, pastel-painted shopfront with a tiled overhanging roof, broad wooden door and shuttered windows, a small awning and hanging oil lamp.",
+          "B",
+          [65]
+        ],
+        "l": ["Bullock cart", "Timber body, two large iron-rimmed wheels, coffee sacks drawn by cattle.", "B", [48, 71]],
+        "b": ["", "Steamship at Colombo harbour.", "B", [48, 71]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#5f6672", "n": "L", "f": "bare", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#bccbca", "l": "sarong", "d": "#2f4568", "q": "check", "n": "L", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "lattice",
+        "z": "l",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Redda hatte",
+          "Plain cotton redda wrapped as an ankle-length skirt, with a short fitted white cotton hatte blouse; hair tied in a back knot, small earrings and bangles, bare feet.",
+          "B",
+          [75, 42]
+        ],
+        "m": [
+          "Sarong",
+          "Narrow ankle-length checked wrap, commonly dark blue or black, tucked up for work; plain cotton shirt; bareheaded, short combed hair and simple sandals.",
+          "B",
+          [70, 42]
+        ],
+        "h": [
+          "Mati geya",
+          "Small, one-room timber-frame house with woven wattle and mud-plastered walls, an earth-brown finish, a front verandah, simple doorway and pale straw or cadjan thatch roof.",
+          "A",
+          [66, 74]
+        ],
+        "s": [
+          "Nupe Market",
+          "T-shaped market hall, open on all sides, with a steep peti-ulu red-clay-tile roof, exposed timber frame, whitewashed columns, lattice-edged eaves and a grand gabled entrance.",
+          "B",
+          [72, 73]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "sari", "c": "#eae0c8", "u": "#345f9c", "r": "bun", "f": "sandal", "x": [["beads", "#c8952f"]]},
+      "m": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+      "l": {"k": "tarp", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["filter", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Sari",
+          "A light cotton six-yard cloth pleated over a petticoat and fitted blouse, its end over the shoulder; hair in a bun, small gold chain, bangles and flat sandals.",
+          "A",
+          [78, 79]
+        ],
+        "m": [
+          "Trousers and shirt",
+          "A short-sleeved collared cotton shirt with dark straight trousers; short black hair, clean-shaven, bareheaded, in black sandals.",
+          "B",
+          [80]
+        ],
+        "h": [
+          "",
+          "Gē: a one- or two-room rural home of brick and cement, under clay tiles or corrugated metal; plain openings and pale-painted walls.",
+          "A",
+          [67]
+        ],
+        "s": [
+          "Kopi kade",
+          "Commons Coffee House occupies a century-old Colombo home; a domestic street front with doorway and windows, warmly lit at night.",
+          "B",
+          [76, 77]
+        ],
+        "l": [
+          "Lorry",
+          "A white cab-over freight truck with a box body, black wheels and sacks tied beneath a tarpaulin.",
+          "C",
+          [81, 82]
+        ],
+        "b": ["", "Container ship.", "C", [81, 82]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "plant", "h": "plant", "r": "gardener"}, {"g": "point", "h": "plant"}],
+      "no": ["pulper", "rows"],
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "paper", "hoe"],
+      "at": [7.53, 80.585],
+      "say": {"x": [0, "1740; Highwalton Estate, Matale.", [31, 32]]}
+    },
+    "1": {
+      "who": [{"g": "plant"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "breeches",
+        "d": "#6f6558",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "x": [["frock", "#433f49"], ["vest", "#ece1c8"]]
+      },
+      "th": ["basket", "branch"],
+      "l_l": {"k": "oxcart", "c": "#b98f66"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "leaves", "beans", "wheels"],
+      "say": {
+        "w": [
+          "",
+          "One VOC overseer checks plots; two Sinhalese cultivators plant or pick. Overseer wears dark wool coat, pale waistcoat, linen shirt, breeches, stockings, shoes, tricorn.",
+          "C",
+          [33, 34]
+        ]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "serve", "h": "plant"}, {"g": "point"}],
+      "th": ["seedling", "hoe"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "river"],
+      "nm": "Gangarooa Estate, Gannoruwa near Kandy",
+      "at": [7.282, 80.593],
+      "say": {
+        "p": [
+          "Gangarooa Estate, Gannoruwa near Kandy",
+          "At about 1,600 feet, coffee rows occupy a cleared, sloping hill; a one-storey, 12-by-6-foot log hut has brown mud-daubed walls, a tan thatched roof, plain doorway and unglazed openings; jack-tree clumps edge the dark-earth clearing.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "Coffee Arabica",
+          "Short green seedlings or native stumps in six-foot rows; steel-faced mamoty hoe, spade-bar and coconut-shell scoop for planting. An elephant ploughs river flats.",
+          "B",
+          [37, 36]
+        ],
+        "x": [0, "Barnes promoted cultivation in 1824; Gangarooa planting is also dated 1825, near Peradeniya.", [38, 39]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "serve", "h": "plant"}, {"g": "point"}],
+      "th": ["seedling", "hoe"],
+      "sky": "dawn",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "river"],
+      "nm": "Gangarooa Estate, Gannoruwa near Kandy",
+      "at": [7.282, 80.593],
+      "say": {
+        "p": [
+          "Gangarooa Estate, Gannoruwa near Kandy",
+          "At about 1,600 feet, coffee rows occupy a cleared, sloping hill; a one-storey, 12-by-6-foot log hut has brown mud-daubed walls, a tan thatched roof, plain doorway and unglazed openings; jack-tree clumps edge the dark-earth clearing.",
+          "B",
+          [39, 35]
+        ],
+        "t": [
+          "Coffee Arabica",
+          "Short green seedlings or native stumps in six-foot rows; steel-faced mamoty hoe, spade-bar and coconut-shell scoop for planting. An elephant ploughs river flats.",
+          "B",
+          [37, 36]
+        ],
+        "x": [1, "1825; Barnes's Gangarooa (Gannoruwa) estate beside Peradeniya, not Kandy town.", [39, 35]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {"n": 1, "p": "court", "w": "stone", "c": "#b0493a", "r": "dome", "o": "sash", "x": ["yard"], "z": "l"},
+      "fr": 1,
+      "who": [{"g": "lift", "r": "porter"}, {"g": "point", "h": "ledger", "r": "clerk"}, {"g": "point"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#6f6558",
+        "h": "tophat",
+        "e": "#8a5a38",
+        "m": 1,
+        "x": [["vest", "#6f6558"], ["neck", "#bccbca"]]
+      },
+      "no": ["crane"],
+      "th": ["barrel", "ledger", "scale"],
+      "l_l": {"k": "oxcart", "c": "#8a6547"},
+      "sky": "dawn",
+      "snd": ["bell", "wheels", "chairs", "surf"],
+      "nm": "North Pakhuis, Colombo",
+      "at": [6.951, 79.848],
+      "say": {
+        "p": [
+          "North Pakhuis, Colombo",
+          "A broad single-storey block of rust-red laterite and pale limestone, thick-walled, with twin barrel-vaulted roof and central Water Gate opening to the jetty; sparse high windows, warehouse ranges to either side, Fort behind, bare landing at the open roadstead.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Two porters shoulder casks; a clerk tallies them and a European trader signals the barque. The porters wear plain cotton waistcloths, bare torsos, uncovered heads, short hair and bare feet.",
+          "C",
+          [42, 43]
+        ],
+        "t": [
+          "Ceylon coffee cask",
+          "Brown timber staves, bulging barrel, dark iron hoops, about waist-high, 6–7 cwt; a timber bullock cart with large wheels and yoke; hand balance for weighing, no crane; Tindall’s 400–500-ton sailing barque, tall masts and square sails, anchored offshore.",
+          "B",
+          [44, 45]
+        ],
+        "x": [0, "1838 Colombo, Ceylon.", [45, 38]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "cup", "w": 0, "r": "grower"},
+        {"g": "point", "h": "pot", "w": 0, "r": "worker"},
+        {"g": "point", "h": "branch", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "tophat",
+        "e": "#8a5a38",
+        "m": 1,
+        "x": [["frock", "#8a7560"], ["vest", "#8a6a4a"]]
+      },
+      "sex": "m",
+      "no": ["tins"],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "water", "leaves", "paper"],
+      "nm": "Galloola Estate bungalow, Madulsima",
+      "at": [7.043, 81.154],
+      "say": {
+        "p": [
+          "Galloola Estate bungalow, Madulsima",
+          "A plain low single-storey stone-and-timber house with pale walls, steep red-tile roof, deep verandah and shuttered windows; green coffee rows climb the slope before and beside it, with only a few plants first affected.",
+          "C",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "Two men: an estate superintendent examines a leaf while a Tamil worker points to the bush. The superintendent wears a light shirt, single-breasted coat, waistcoat, trousers, top hat and leather shoes.",
+          "C",
+          [42, 48]
+        ],
+        "t": [
+          "Hemileia vastatrix",
+          "Small pale-yellow flecks first, then orange powdery spore patches beneath coffee leaves; spores land on wet leaves and grow inside.",
+          "B",
+          [49, 50]
+        ],
+        "x": [1, "1869, Galloola field in Madulsima. Tea came later.", [49, 46]]
+      }
+    },
+    "7": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "branch"}, {"g": "rake", "r": "worker"}, {"g": "point"}],
+      "nm": "Drayton Estate, Dimbula",
+      "say": {
+        "p": [
+          "Drayton Estate, Dimbula",
+          "A low, single-storey brick pulping shed with zinc roof, broad loading door and high vents; green coffee rows climb the cleared slope, with brown leafless gaps and exposed soil.",
+          "B",
+          [51, 52]
+        ],
+        "t": [
+          "Hemileia vastatrix",
+          "Small round yellow leaf spots darken at center; orange-red powdery spore patches form beneath and travel in wind, infecting wet leaves. Leaves brown, shrivel and fall.",
+          "B",
+          [53, 54]
+        ],
+        "x": [1, "Morris led the 1879 campaign; Ward arrived in 1880. Ward belongs to 1880, not 1879.", [51, 54]]
+      }
+    },
+    "9": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "point"}],
+      "th": ["roaster", "scale", "bottle", "chairs", "tray", "packets"],
+      "nm": "Harischandra Mills, Matara",
+      "at": [5.954, 80.541],
+      "say": {
+        "p": [
+          "Harischandra Mills, Matara",
+          "On its compact 20-perch site, a narrow one-storey red-brick mill hall with zinc roof, wide timber loading doors and high vents; a low store to the left, packed-earth loading yard to the right.",
+          "C",
+          [55, 56]
+        ],
+        "t": [
+          "Harischandra’s electric coffee roaster",
+          "Small round dark-metal casing on a waist-high stand; an inner drum turns beneath a hopper, motor and catch tray. Palm-sized plain brown-paper packets, folded and hand-filled, take the ground coffee.",
+          "C",
+          [57, 55]
+        ],
+        "x": [0, "Harischandra coffee entered its line in 1958; Anna Nadarajah bought his first grinder in 1959.", [55, 58]]
+      }
+    }
+  },
+  "f": [
+    [1740, 1796, "flag-of-the-dutch-east-india-company", "Dutch East India Company", 3],
+    [1796, 1801, "flag-of-great-britain-17071800", "Kingdom of Great Britain", 0],
+    [1801, 1838, "flag-of-the-united-kingdom-1-2", "United Kingdom", 0],
+    [1869, 1875, "flag-of-the-united-kingdom", "Union Flag", 0],
+    [1875, 1900, "flag-of-ceylon-18751948", "Colonial flag of Ceylon", 2.2],
+    [1951, 1972, "flag-of-ceylon-1951-1972", "Flag of the Dominion of Ceylon", 0],
+    [2000, 9999, "flag-of-sri-lanka", "Lion Flag of Sri Lanka", 0]
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "blouse", "c": "#dccaa4", "l": "wrapskirt", "d": "#f6f0e1", "n": "L", "f": "bare"},
+      "m": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#5f6672", "r": "crop", "b": 2, "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "donkey", "c": "#857465", "l": "basket"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Panu",
+          "One cotton wrap from waist to feet, another across the torso and shoulder; indigo-and-white cloth, a pano head-cover, bare feet, no jewellery.",
+          "B",
+          [28, 51]
+        ],
+        "m": [
+          "Homem",
+          "A faded, ragged camisa and loose plain trousers, with a panu shoulder-wrap; bareheaded, short hair, a short beard, bare feet.",
+          "B",
+          [32, 51]
+        ],
+        "h": [
+          "Casa tradicional",
+          "Small rectangular, one-storey, about 30–70 m²; thick rough basalt-and-lime walls, lime-white, beneath a steep thatch roof; a plain wooden door and tiny window.",
+          "B",
+          [49, 50]
+        ],
+        "l": ["Burro", "Small grey-brown donkey with a simple cloth pad and paired woven baskets.", "B", [52, 53]],
+        "b": ["Barco à vela", "Low wooden coastal sailing boat.", "B", [52, 53]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "wrapskirt",
+        "d": "#f6f0e1",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "r": "bun"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#6b5138",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "donkey", "c": "#857465", "l": "sack"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Saia and blouse",
+          "A loose light cotton blouse with a long dark skirt; a patterned blue-and-white pano d’obra at the waist or shoulder, a plain lenço over pinned hair, and simple shoes.",
+          "B",
+          [57, 58]
+        ],
+        "h": [
+          "Casa térrea",
+          "A small rectangular one-storey home, thick dark volcanic-stone walls, usually whitewashed or plastered, with a pitched thatch or clay-tile roof and plain door and windows.",
+          "B",
+          [55, 56]
+        ],
+        "s": [
+          "Mercado da Praia",
+          "A low, open-sided market pavilion, with a roof over stone counters and adjoining stalls; pale stone beneath a simple tiled cover, without a glazed shopfront.",
+          "A",
+          [54]
+        ],
+        "l": ["Burro", "A small gray-brown donkey with a simple pack saddle and paired baskets or sacks.", "B", [52, 59]],
+        "b": ["Coastal steamship", "A low, dark-hulled cargo steamer.", "B", [52, 59]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#dbb79c", "l": "wrapskirt", "d": "#cbbfd0", "n": "L"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "lava",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "donkey", "c": "#8f8a82", "l": "sack"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Pano and saia",
+          "Plain cotton blouse and long skirt, with a black-and-white pano tied at the waist or over the hair; simple shoes.",
+          "B",
+          [60, 32]
+        ],
+        "h": [
+          "Casa tradicional",
+          "Small one-storey rectangle, rough basalt-stone walls white against exposed stone, one door and one or two windows with timber lintels, a pitched thatch roof; about 7 × 3 m.",
+          "B",
+          [50, 49]
+        ],
+        "l": ["Burro", "A pack donkey with sacks slung across its back.", "B", [52, 61]],
+        "b": ["", "Small cargo boat.", "B", [52, 61]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "K",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#8a7560", "s": "s", "r": "crop", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "m": "concrete",
+        "o": "wide",
+        "x": ["tab"],
+        "z": "l"
+      },
+      "s": {"n": 3, "p": "rect", "w": "panel", "c": "#e3bd62", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "t": ["espresso", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Saia e blusa",
+          "A loose cotton skirt and short-sleeved blouse in light or bright colours; head uncovered, dark hair tied back, flat sandals and small earrings.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Camisa",
+          "A light cotton short-sleeved shirt, pale or muted, with loose trousers and sandals; bareheaded, short hair, usually clean-shaven or with a close beard.",
+          "B",
+          [65, 66]
+        ],
+        "h": [
+          "Moradia",
+          "Modest detached, usually low house; cement-block walls plastered and pale-painted, flat reinforced-concrete roof terrace, rectangular wood or aluminium door and window openings.",
+          "B",
+          [63, 64]
+        ],
+        "s": [
+          "Café Sofia",
+          "Plateau café with a small shaded terrace overlooking the square; yellow interior walls and local-art panels, with a simple street-level entrance.",
+          "B",
+          [62]
+        ],
+        "l": [
+          "Camião de distribuição",
+          "A rigid delivery lorry with cab, cargo body, black tyres and light paint.",
+          "B",
+          [67, 68]
+        ],
+        "b": ["Ferry de carga", "A steel inter-island cargo ferry.", "B", [67, 68]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "hoe", "h": "hoe"}, {"g": "point", "h": "branch", "r": "picker"}],
+      "th": ["hoe", "branch", "basket", "mule"],
+      "l_l": {"k": "horsecart", "c": "#7a4a2e", "l": "basket"},
+      "sky": "dawn",
+      "snd": ["river", "water", "leaves", "birds"],
+      "nm": "Regadio, Santiago Island",
+      "at": [15.08, -23.62],
+      "say": {
+        "p": [
+          "Regadio, Santiago Island",
+          "Coffee grows beneath large shade trees, with narrow irrigation furrows cut through the plot. A low, circular, one-room funco in front: rough stone walls, conical thatch, one low doorway, no windows, and a bare-earth apron.",
+          "B",
+          [25, 26]
+        ],
+        "w": [
+          "",
+          "Enslaved rural fieldworkers tend the furrows and hand-pick ripe fruit. A woman wears two local cotton wraps, one ankle-length and one over her shoulders; a man wears worn plain cloth.",
+          "B",
+          [27, 28]
+        ],
+        "t": [
+          "",
+          "Arabica coffee shrubs, about seven feet tall, carry ripe fruit on spreading branches beneath large shade trees; furrows channel water.",
+          "B",
+          [25, 29]
+        ],
+        "x": [1, "1754 Santiago sighting; 1790 marks cultivation’s expansion, not first presence.", [25, 30]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["drying", "rows"],
+      "th": ["seedling", "mule", "hoe", "basket"],
+      "l_l": {"k": "donkey", "c": "#8f8a82", "l": "basket"},
+      "sky": "day",
+      "snd": ["hoe", "water", "river", "birds"],
+      "nm": "Fazenda Real, Ribeira Brava, São Nicolau",
+      "at": [16.62, -24.3],
+      "say": {
+        "p": [
+          "Fazenda Real, Ribeira Brava, São Nicolau",
+          "A small watered trial beside the Royal Farm store and kitchen; a low, single-storey stone building, plain thatched roof, simple door, two small windows, and packed-earth yard.",
+          "B",
+          [31, 26]
+        ],
+        "w": [
+          "One Royal Treasury steward begins the trial",
+          "Antonio Leite. A plain linen shirt, waistcoat, knee breeches, stockings, leather shoes, and broad-brimmed hat; he opens a planting hole. The record identifies him as steward, not an enslaved worker.",
+          "C",
+          [31, 32]
+        ],
+        "t": [
+          "Coffee (Arabica)",
+          "A few young seedlings from West Indian seed in a small watered bed, loosely spaced; a short iron hoe opens planting holes, a woven palm-fibre basket carries seed, and a pack donkey bears loads.",
+          "B",
+          [31, 27]
+        ],
+        "x": [0, "1790: São Nicolau trial by Antonio Leite; coffee was already present on Santiago.", [31, 30]]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "lava",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "box", "w": 0, "r": "captain"}, {"g": "plant", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "tricorn",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "x": [["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["packets", "seeds"],
+      "l_b": {"k": "schooner"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["surf", "water", "wind", "hoe"],
+      "nm": "Porto da Preguiça, Preguiça (São Nicolau)",
+      "at": [16.562, -24.281],
+      "say": {
+        "p": [
+          "Porto da Preguiça, Preguiça (São Nicolau)",
+          "A small open bay beneath volcanic slopes; one-storey whitewashed customs store, red-tile roof, single door and two shuttered windows; rocky landing, boat below, path rising behind.",
+          "C",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "Two men: a ship captain brings a tied seed packet; Royal Fazenda officer António Leite receives it and sows.",
+          "C",
+          [35, 31]
+        ],
+        "t": [
+          "Portuguese merchant brig",
+          "Low wooden hull with raised stern, two masts bearing square canvas sails and a projecting bowsprit, tar-dark below the waterline; a few West Indian seeds travel in a tied linen pouch, smaller than one hand.",
+          "C",
+          [35, 36]
+        ],
+        "x": [0, "1790, António Leite, São Nicolau; five plants grew from West Indian seeds.", [27, 31]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "lattice",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "medal", "r": "delegate"}, {"g": "point", "h": "pot"}, {"g": "point", "r": "visitor"}],
+      "pw": {"g": "dress", "c": "#b7c6b0", "n": "M", "h": "felt", "e": "#4a3b2f"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#5f6672", "h": "felt", "e": "#4a3b2f"},
+      "th": ["medal", "crate", "tins"],
+      "sky": "day",
+      "snd": ["voices", "steps", "cups", "type"],
+      "nm": "Palácio das Colónias (Palácio de Cristal), Porto",
+      "o": "PT",
+      "at": [41.147, -8.626],
+      "say": {
+        "p": [
+          "Palácio das Colónias (Palácio de Cristal), Porto",
+          "70-metre-wide former iron-and-glass hall, screened by a pale temporary Art Deco façade; central entrance, repeated windows, “1415” and “1934” on the wings; exhibition pavilions and planted gardens to either side, paths underfoot.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Nineteen Cape Verde participants stand behind the coffee display; a delegate shows the sample to jurors, with visitors watching.",
+          "C",
+          [39, 40]
+        ],
+        "t": [
+          "Gold medal",
+          "A small circular gold-toned metal disc, palm-sized; Monte Queimado coffee appears as green beans in a small glass sample jar on a wooden counter.",
+          "C",
+          [24, 41]
+        ]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "who": [{"g": "drink", "h": "cup"}, {"g": "write", "h": "pen", "r": "cupper"}],
+      "th": ["cups"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["cups", "water", "paper"],
+      "nm": "Mosteiros coffee-growing slopes, Fogo",
+      "at": [15.035, -24.328],
+      "say": {
+        "p": [
+          "Mosteiros coffee-growing slopes, Fogo",
+          "Arabica shrubs on a steep volcanic hillside, dark lapilli and low stone field divisions, scattered banana and papaya, Pico do Fogo above, rough stony tracks below.",
+          "B",
+          [24, 43]
+        ],
+        "x": [1, "Fogo Coffee Fest began in 2013, not 2007.", [1, 44]]
+      }
+    },
+    "7": {
+      "who": [{"g": "serve", "h": "branch", "r": "grower"}, {"g": "pour", "h": "branch", "r": "worker"}],
+      "th": ["scale", "sack", "branch"],
+      "sky": "day",
+      "snd": ["sack", "beans", "machine"],
+      "sg": "Fogo Coffee Spirit",
+      "at": [15.035, -24.328],
+      "say": {"x": [1, "Fogo Coffee Fest began in 2013, not 2011.", [1, 44]]}
+    },
+    "8": {
+      "out": "square",
+      "b": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "plant", "h": "plant"}, {"g": "pour", "h": "pot", "r": "server"}, {"g": "rake", "h": "pot"}],
+      "th": ["seedling", "pot", "bottle", "cups"],
+      "sky": "day",
+      "snd": ["cups", "market", "voices", "music"],
+      "nm": "Praça Azambuja, Igreja (Mosteiros)",
+      "wd": "1º FESTIVAL DO CAFÉ DO FOGO",
+      "at": [15.034, -24.325],
+      "say": {
+        "p": [
+          "Praça Azambuja, Igreja (Mosteiros)",
+          "Open paved square; the former health-centre museum faces it, a compact late-1950s, single-storey public block with pale masonry walls, flat roof, plain front door and simple windows.",
+          "B",
+          [45, 46]
+        ],
+        "t": [
+          "Cafeeiros",
+          "Three small leafy coffee saplings planted by the municipal presidents; pale green stems and leaves above dark soil, under half a person high; hot dark coffee poured from a small metal pot into palm-sized cups.",
+          "B",
+          [45, 47]
+        ],
+        "x": [0, "Official museum opening: 18 May 2021; 2014 was a symbolic presentation.", [45, 48]]
+      }
+    }
+  },
+  "f": [
+    [1750, 1816, "variant-of-the-flag-of-portugal-1750-1816", "Portuguese royal flag", 1],
+    [1900, 1910, "flag-of-portugal-18301910", "Flag of Portugal (1830–1910)", 0],
+    [1911, 1975, "flag-of-portugal", "Portuguese national flag", 0],
+    [2000, 9999, "flag-of-cape-verde-10-17", "National flag of Cabo Verde", 0]
+  ],
+  "far": {
+    "PT": {
+      "n": "Portugal",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "pt",
+      "la": 39.607,
+      "g": "small",
+      "f": [
+        [1727, 1816, "flag-of-portugal-1707-1816", "Royal flag of Portugal", 1],
+        [
+          1816,
+          1826,
+          "flag-of-the-united-kingdom-of-portugal-brazil-and-the-algarves-1815-18",
+          "Flag of the United Kingdom of Portugal, Brazil and the Algarves",
+          0
+        ],
+        [1826, 1834, "flag-of-portugal-1826-1834", "Portuguese royal flag (Miguelist use)", 1],
+        [1830, 1910, "flag-of-portugal-18301910", "National flag of the Kingdom of Portugal", 0],
+        [1911, 9999, "flag-of-portugal-official", "National flag of Portugal", 0],
+        [2000, 9999, "flag-of-portugal", "National Flag of Portugal", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

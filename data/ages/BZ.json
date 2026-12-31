@@ -1,0 +1,437 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "gown", "c": "#f6f0e1", "n": "K", "s": "n", "x": [["beads", "#c8952f"], ["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558", "h": "straw", "e": "#dcbd7c", "f": "bare"},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "shutter",
+        "x": ["ver", "stilt"],
+        "z": "m"
+      },
+      "l": {"k": "mule", "c": "#80593c"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "",
+          "Belize woman: loose white gown, short skirt, low neck, sleeveless, stiffly starched with scarlet embroidered edges; crimson or yellow reboza, large hoop earrings and layered gold-bead or silver-coin necklaces.",
+          "A",
+          [40]
+        ],
+        "m": [
+          "",
+          "Belize man: thin white-cotton shirt and drawers, broad straw hat, slippers on bare feet without hose.",
+          "A",
+          [40]
+        ],
+        "h": [
+          "Belize City colonial house",
+          "Raised timber frame, clapboard walls, veranda and shuttered windows, corrugated-zinc roof; one or two storeys, painted.",
+          "B",
+          [38, 39]
+        ],
+        "l": [
+          "Mule",
+          "Small brown pack mule with pack saddle, carrying timber or produce over forest tracks.",
+          "B",
+          [41, 42]
+        ],
+        "b": ["", "River and coastal trading boat carrying goods.", "B", [41, 42]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "s": "s", "f": "sandal"},
+      "m": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#b9a472", "s": "s", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "barge"},
+      "say": {
+        "w": ["Blouse and trousers", "A light blouse or knit top with cotton or khaki long or capri trousers.", "B", [45]],
+        "m": ["Work clothes", "Cotton or khaki long trousers, a collared or knit shirt, and sandals.", "B", [45]],
+        "h": [
+          "Cement house",
+          "Small, one-storey, rectangular cement or concrete walls, corrugated sheet-metal roof, simple door and window openings, cement-gray exterior.",
+          "B",
+          [43, 44]
+        ],
+        "l": ["Lorry", "Rubber-tired road truck for domestic freight.", "A", [46]],
+        "b": ["", "Covered barge for coastal cargo.", "A", [46]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "polo", "c": "#e3cf9f", "l": "trouser", "d": "#b9a472", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "wide",
+        "x": ["sign", "lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#46403c"},
+      "b": {"k": "barge"},
+      "t": ["kettle", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "No head covering; dark hair tied back, a short-sleeved cotton knit top and cotton trousers in light or muted colours, simple sandals, small everyday earrings.",
+          "B",
+          [51, 52]
+        ],
+        "m": [
+          "",
+          "Bareheaded, short dark hair, clean-shaven; a short-sleeved cotton polo or knit shirt with khaki or cotton trousers, finished with practical sandals.",
+          "B",
+          [51, 53]
+        ],
+        "h": [
+          "House",
+          "A compact, one-storey two-bedroom home of concrete block, light-painted walls, a corrugated zinc roof, one front door and windows on each face.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Café",
+          "A low, single-storey concrete shopfront, light-painted walls, shallow corrugated-metal roof, one front door and broad windows; a simple sign and small electric lamp above the entrance, no projecting awning.",
+          "C",
+          [47, 48]
+        ],
+        "l": [
+          "Used freight truck",
+          "Two-axle flatbed lorry with a plain light-coloured cab and dark rubber wheels.",
+          "B",
+          [54, 55]
+        ],
+        "b": ["", "Small coastal freight barge or working boat.", "B", [54, 55]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "branch", "r": "visitor"}, {"g": "point", "w": 0, "r": "manager"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "curl",
+        "f": "boot"
+      },
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#eae0c8", "h": "straw", "e": "#dcbd7c", "f": "boot"},
+      "th": ["crate", "branch", "seedling", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "birds", "voices"],
+      "nm": "San Filipe Coffee Estate, Cayo",
+      "at": [17.159, -89.07],
+      "say": {
+        "p": [
+          "San Filipe Coffee Estate, Cayo",
+          "A narrow, one-storey, three-room house with grey stone walls, cement floor, thatched roof, plain timber door and shuttered windows; banana shade, coffee rows and cleared ground with paths to either side.",
+          "B",
+          [21]
+        ],
+        "w": [
+          "",
+          "Three men: the estate manager leads; two visitors inspect the planted rows. Typical tropical workwear: broad-brimmed straw hats, loose white cotton shirts, light trousers and leather boots; short hair, hands free.",
+          "C",
+          [22]
+        ],
+        "t": [
+          "Coffee trees",
+          "About 30,000 planted shrubs, one to two years old, low-branched with paired green leaves; the oldest already carry a first berry crop. Bananas shade the rows; maize grows between them, while roads and 18-foot intervals divide blocks.",
+          "A",
+          [22]
+        ],
+        "x": [0, "1882; British Honduras (now Belize).", [22, 23]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [{"g": "rake", "h": "scoop", "r": "assistant"}, {"g": "point", "h": "lens", "r": "official"}],
+      "th": ["packets", "pulper", "certificate", "drying"],
+      "sky": "day",
+      "snd": ["beans", "type", "paper", "steps"],
+      "nm": "Jodrell Laboratory, Royal Gardens, Kew, Richmond",
+      "wd": "SAMPLES OF COFFEE forwarded by the GOVERNMENT",
+      "o": "GB",
+      "at": [51.479, -0.297],
+      "say": {
+        "p": [
+          "Jodrell Laboratory, Royal Gardens, Kew, Richmond",
+          "A narrow, single-storey brick range with pitched roof, timber door and sash windows; a gravel path and beds in front, Order Beds to one side, support greenhouses and potting sheds to the other.",
+          "B",
+          [24, 25]
+        ],
+        "t": [
+          "San Filipe coffee samples",
+          "Round pea-berry beans, Moca pea-berry, ordinary flat beans and parchment coffee; grey or mottled, faded beans beside parchment. Small lots on shallow drying trays and examine with a hand lens.",
+          "A",
+          [21]
+        ],
+        "x": [0, "1892; Royal Gardens, Kew, Surrey.", [21, 26]]
+      }
+    },
+    "2": {
+      "who": [{"g": "plant", "h": "plant"}, {"g": "hoe", "h": "hoe", "w": 0}],
+      "th": ["seedling", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "insects", "voices"],
+      "at": [17.567, -89.05],
+      "say": {"x": [0, "1988; Gallon Jug Estate, Belize.", [27, 28]]}
+    },
+    "3": {
+      "who": [{"g": "point", "h": "branch", "r": "picker"}, {"g": "pour", "h": "basket"}],
+      "th": ["basket", "sack", "branch"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "beans", "birds"]
+    },
+    "5": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "plant", "h": "plant"}],
+      "pw": {"g": "tee", "c": "#cbbfd0", "l": "trouser", "d": "#433f49", "s": "s", "f": "sandal"},
+      "pm": {"g": "tee", "c": "#e3cf9f", "l": "shorts", "d": "#7c5a44", "s": "s", "f": "sandal"},
+      "no": ["rows"],
+      "th": ["seedling"],
+      "sky": "night",
+      "snd": ["birds", "insects", "hoe", "leaves"],
+      "nm": "Mesh family backyard farm, San Antonio, Cayo District",
+      "at": [17.099, -89.029],
+      "say": {
+        "p": [
+          "Mesh family backyard farm, San Antonio, Cayo District",
+          "Gently uneven garden, not plantation rows; three small seedlings among widely spaced fruit trees, tall shade canopy above bananas and low crops. A small zinc-roofed shelter sits among trees; earthy ground.",
+          "B",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "James Mesh and family plant and tend the three seedlings; family work, not enslaved or forced. A woman and man in plain cotton T-shirts, faded blue and white, dark work trousers or shorts, rubber sandals; tied-back hair, bare heads.",
+          "B",
+          [29, 31]
+        ],
+        "x": [0, "2005 planting at San Antonio, Cayo; later market launch was 2021.", [29, 32]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "branch", "r": "worker"}, {"g": "crank", "r": "roaster"}],
+      "pw": {"g": "tee", "c": "#cbbfd0", "l": "trouser", "d": "#433f49", "s": "s", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#7c5a44", "s": "s"},
+      "no": ["roaster"],
+      "th": ["bottle", "barrel", "basket", "fire", "branch", "grinder2"],
+      "sky": "day",
+      "snd": ["beans", "paper", "machine", "fire"],
+      "nm": "Oxmul Coffee farm, San Antonio, Cayo District",
+      "sg": "Oxmul Coffee",
+      "wd": "Oxmul Coffee",
+      "at": [17.099, -89.029],
+      "say": {
+        "p": [
+          "Oxmul Coffee farm, San Antonio, Cayo District",
+          "Family processing beneath a small zinc-sheet roof, open to the garden; fruit trees and shade coffee bushes stand around it, with bare earth underfoot.",
+          "B",
+          [30, 29]
+        ],
+        "w": [
+          "",
+          "Mesh family members hand-harvest, sort and dry cherries, roast, grind and pack; family labor, not forced. A woman in a cotton T-shirt, tied-back hair, dark trousers and sandals at the stone grinder.",
+          "B",
+          [32, 29]
+        ],
+        "t": [
+          "Hand-turned roasting drum",
+          "A repurposed gas cylinder, metal barrel on a spindle, crank turning above an open fire; beside it a stone metate and hand stone. A small biodegradable paper coffee pouch, brown, folded shut.",
+          "B",
+          [29, 16]
+        ],
+        "x": [0, "Market launch in 2021; distinct from the 2005 planting.", [32, 29]]
+      }
+    },
+    "7": {
+      "in": "office",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "wide",
+        "x": ["arc", "col", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "point"}],
+      "th": ["book", "computer"],
+      "sky": "day",
+      "snd": ["type", "machine", "street"],
+      "nm": "Palazzo della FAO, Rome",
+      "wd": "Coffee, green; Area harvested; Belize; 2024",
+      "o": "IT",
+      "at": [41.891, 12.493],
+      "say": {
+        "p": [
+          "Palazzo della FAO, Rome",
+          "A broad rationalist complex; the five-level entrance wing has pale travertine walls and a projecting red-marble portico, with a flat roof, regularly spaced windows and glazed doors.",
+          "B",
+          [33, 34]
+        ],
+        "t": [
+          "FAOSTAT QCL record",
+          "An unbound digital table on a monitor, Latin text and numerals in a plain grid; Coffee, green, Belize, 2024, Area harvested, 76 ha. A desk, keyboard and mouse.",
+          "B",
+          [35, 36]
+        ],
+        "x": [1, "FAO record office: Rome, not Belmopan.", [36, 35]]
+      }
+    }
+  },
+  "f": [
+    [1870, 1919, "flag-of-british-honduras-18701919", "British Honduras Blue Ensign", 3],
+    [1870, 1919, "civil-ensign-of-british-honduras-18701919", "British Honduras Red Ensign (civil ensign)", 4],
+    [1981, 2019, "flag-of-belize-19812019", "National flag of Belize", 0],
+    [2000, 2019, "flag-of-belize-19812019", "Belize national flag, pre-standardization", 0],
+    [2019, 9999, "flag-of-belize", "Belize national flag, standardized", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {}
+    },
+    "IT": {
+      "n": "Italy",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "it",
+      "la": 44.732,
+      "g": "trial",
+      "f": [
+        [697, 1797, "flag-of-the-republic-of-venice", "Republic of Venice", 0],
+        [1160, 1805, "flag-of-lucca", "Republic of Lucca", 0],
+        [1177, 1797, "flag-of-the-republic-of-venice", "Banner of Saint Mark", 1],
+        [1545, 1731, "flag-of-the-duchy-of-parma", "Duchy of Parma and Piacenza", 0],
+        [1569, 1737, "flag-of-the-grand-duchy-of-tuscany-medici-period", "Grand Duchy of Tuscany (Medici)", 0],
+        [1861, 1946, "flag-of-italy-18611946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [1861, 1946, "flag-of-italy-1861-1946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [
+          1861,
+          1946,
+          "flag-of-italy-1861-1946-crowned",
+          "Kingdom of Italy state flag, tricolour with crowned Savoy shield",
+          1
+        ],
+        [1925, 1946, "flag-of-italy-18611946", "Kingdom of Italy state flag with crowned Savoy arms", 1],
+        [2000, 9999, "flag-of-italy", "Italian Tricolour", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "ages": {
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "M",
+        "f": "bare",
+        "x": [["apron", "#bccbca"], ["beads", "#d2b03a"]]
+      },
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#5f6672", "r": "crop", "f": "bare"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "paddle"},
+      "say": {
+        "w": [
+          "",
+          "Mandari woman: cloth breast-cover over a metal-disk, fringed goatskin apron; two bead waist strings and bead necklaces.",
+          "B",
+          [47]
+        ],
+        "m": ["", "Southern man: short collared shirt opening down the front, with trousers.", "B", [48]],
+        "s": [
+          "Juba Hotel",
+          "A 1930s town inn with a brick-built street front and a simple doorway and windows.",
+          "B",
+          [45, 46]
+        ],
+        "l": ["Porter", "A person on foot carrying a bundle of goods.", "B", [49, 50]],
+        "b": ["", "Nile stern-wheel steamer with a barge.", "B", [49, 50]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#2f2b30", "n": "K", "s": "s"},
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#8a6a4a", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "barge", "c": "#efe9da"},
+      "say": {
+        "w": [
+          "",
+          "Everyday wear: short-sleeved white blouse and modest black skirt; dark hair carefully arranged.",
+          "A",
+          [53]
+        ],
+        "m": [
+          "Workwear",
+          "Lightweight shirt and long trousers, often neatly pressed in Juba; shoes or sandals.",
+          "B",
+          [54, 55]
+        ],
+        "h": [
+          "Tukul",
+          "Small round mud-plastered walls beneath a high conical grass-thatch roof; earth-brown walls, straw-colored roof.",
+          "A",
+          [51, 52]
+        ],
+        "l": ["Road lorry", "Heavy goods truck carrying freight on the mostly unpaved road network.", "A", [56, 57]],
+        "b": ["White Nile barge", "Long, flat cargo vessel pushed along the river.", "A", [56, 57]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m"
+      },
+      "who": [{"g": "pick", "h": "branch"}, {"g": "walk", "h": "pot"}],
+      "no": ["rows"],
+      "th": ["letter", "tent", "branch"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["leaves", "paper", "birds", "steps"],
+      "nm": "Boma Plateau forest, Boma",
+      "at": [6.182, 34.392],
+      "say": {
+        "p": [
+          "Boma Plateau forest, Boma",
+          "Steep, densely wooded slopes under tall evergreen canopy, with lianas and thick undergrowth; scattered wild coffee grows beneath the canopy.",
+          "B",
+          [29]
+        ],
+        "x": [1, "Chevalier’s first record: 1929; Haggar plantation dates concern Equatoria, not Boma.", [29, 30]]
+      }
+    },
+    "1": {
+      "who": [{"g": "hoe", "h": "hoe", "r": "grower"}, {"g": "pick", "h": "branch", "r": "picker"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "wrapskirt",
+        "d": "#dccaa4",
+        "n": "L",
+        "f": "bare",
+        "x": [["vest", "#7c5a44"], ["apron", "#a8744a"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#ccd2b3",
+        "l": "sarong",
+        "d": "#a8744a",
+        "n": "L",
+        "r": "crop",
+        "f": "bare",
+        "x": [["vest", "#5f6672"]]
+      },
+      "th": ["hoe", "basket", "branch"],
+      "sky": "dawn",
+      "wx": ["wind", "wet"],
+      "snd": ["hoe", "leaves", "birds", "beans"],
+      "say": {
+        "w": [
+          "Two local contract growers",
+          "A man hoes weeds while a woman hand-picks cherries. Barefoot; he wears barkcloth with a waistcoat-like top, she a barkcloth apron over a waist wrap; uncovered hair, each carrying a shallow woven basket.",
+          "B",
+          [2, 31]
+        ],
+        "x": [1, "1932 in Haggar family history; another history dates farm and plantations to 1936.", [2, 32]]
+      }
+    },
+    "2": {
+      "who": [{"g": "lift", "h": "branch"}, {"g": "plant"}],
+      "th": ["branch", "seeds", "packets"],
+      "sky": "day",
+      "snd": ["steps", "birds", "insects", "pen"],
+      "at": [6.182, 34.392],
+      "say": {"x": [0, "1941; Anglo-Egyptian Sudan, now South Sudan.", [33, 30]]}
+    },
+    "3": {
+      "who": [{"g": "point", "h": "branch"}, {"g": "read", "h": "ledger", "r": "partner"}, {"g": "point"}],
+      "th": ["seedling", "sack"],
+      "sky": "day",
+      "snd": ["steps", "leaves", "paper", "birds"],
+      "at": [6.182, 34.392],
+      "say": {
+        "t": [
+          "Coffea arabica",
+          "Mature trees with nearby seedlings and opposite green leaves; leaf samples go into plastic bags with silica gel. Palm-sized Garmin eTrex Vista NCx and Holux M-241 GPS units, numbered aluminum tags and orange tree tape.",
+          "A",
+          [34, 35]
+        ],
+        "x": [1, "2012; Boma Plateau, South Sudan, not Ethiopia.", [34, 30]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["sign"], "z": "l"},
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "read", "h": "scroll", "r": "clerk"}, {"g": "point"}],
+      "th": ["sack", "scale", "letter"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["sack", "beans", "machine"],
+      "nm": "Juba International Airport, Juba",
+      "at": [4.87, 31.601],
+      "say": {
+        "p": [
+          "Juba International Airport, Juba",
+          "A low-slung terminal stood beside an unfinished glass-and-concrete block; the single asphalt runway and apron faced it. Cargo came off in a designated apron area and went to the on-site customs warehouse.",
+          "B",
+          [6, 36]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Rough jute, rounded rectangular loads with stitched mouths, about waist-high; a floor scale and hand trolley. A cargo aircraft has one long fuselage, wings, tail and engines; sacks are small beside a person.",
+          "C",
+          [6, 36]
+        ],
+        "x": [1, "2013 airfreight; 2015 was the French product launch, not a separate first export.", [6, 7]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["pulper", "sack", "scale", "computer"],
+      "l_l": {"k": "tarp", "c": "#567f4d"},
+      "sky": "day",
+      "snd": ["beans", "paper", "sack", "machine"],
+      "nm": "Yei cooperative wet mill, Yei",
+      "wd": "SULUJA ti SOUTH SUDAN",
+      "at": [4.094, 30.676],
+      "say": {
+        "p": [
+          "Yei cooperative wet mill, Yei",
+          "A low single-storey block shed with corrugated metal roof, broad doorway and high vents; an earth yard and drying space front it, with a road leading toward Uganda.",
+          "C",
+          [6, 37]
+        ],
+        "t": [
+          "Parchment-coffee sacks",
+          "Coarse jute, bulging rectangular bags stitched shut, near waist-high; a floor scale and hand trolley. A covered road lorry carries the load from Yei toward Uganda for hulling and screening.",
+          "C",
+          [6, 37]
+        ],
+        "x": [0, "Beans airfreighted in 2013; 2015 was the consumer launch.", [7, 6]]
+      }
+    },
+    "6": {
+      "in": "cafe",
+      "b": {
+        "n": 7,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "mansard",
+        "m": "slate",
+        "t": "#6d7480",
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "serve"}, {"g": "lift", "h": "cup", "r": "member"}, {"g": "lift", "h": "tool"}],
+      "th": ["tank", "tray", "roaster"],
+      "sky": "day",
+      "snd": ["paper", "type", "machine", "steam"],
+      "nm": "Nespresso Champs-Élysées flagship boutique, Paris",
+      "wd": "SULUJA ti SOUTH SUDAN",
+      "o": "FR",
+      "at": [48.872, 2.298],
+      "say": {
+        "p": [
+          "Nespresso Champs-Élysées flagship boutique, Paris",
+          "Broad early-1900s commercial frontage, seven storeys, pale stone walls, upper sash windows and slate mansard roof; glazed ground-floor shop windows and central doors, neighboring shops on both sides, gray stone pavement.",
+          "C",
+          [38, 39]
+        ],
+        "t": [
+          "SULUJA ti SOUTH SUDAN OriginalLine capsule",
+          "Small tapered metal cup with foil lid, printed sleeve; beside it a 12 × 23 × 32 cm yellow plastic Inissia, clear 0.7-L tank, outlet, drip tray, lever, two buttons, capsule bin.",
+          "B",
+          [40, 41]
+        ],
+        "x": [0, "Paris announcement; France-only Club release, 2015.", [40, 42]]
+      }
+    },
+    "7": {
+      "in": "lab",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "serve", "h": "branch", "r": "technician"},
+        {"g": "point"},
+        {"g": "read", "h": "ledger", "r": "researcher"}
+      ],
+      "th": ["branch", "tray", "microscope", "certificate", "computer"],
+      "sky": "day",
+      "snd": ["type", "machine", "grinder", "water"],
+      "nm": "ADNiD (Qualtech) DNA laboratory, Montferrier-sur-Lez",
+      "o": "FR",
+      "at": [43.684, 3.875],
+      "say": {
+        "p": [
+          "ADNiD (Qualtech) DNA laboratory, Montferrier-sur-Lez",
+          "Broad, low one-storey campus block, light rendered walls, flat roof, dark-framed windows, glass entrance; clipped planting on one side, parking on the other, level asphalt forecourt.",
+          "C",
+          [29, 43]
+        ],
+        "t": [
+          "Boma Plateau Coffea arabica leaf",
+          "Glossy dark-green oval leaf from a branching shrub, with paired red berries; silica-dried fragments in labeled plastic tubes beside a benchtop EnSpire spectrofluorimeter, PCR thermocycler and ABI 3130XL capillary analyzer, gray housings and computer screen.",
+          "B",
+          [29, 44]
+        ],
+        "x": [0, "2021 paper; field collection Upper Boma, 9–12 April 2012.", [29, 43]]
+      }
+    }
+  },
+  "f": [
+    [1929, 1941, "flag-of-the-united-kingdom", "British flag", 0],
+    [2000, 2011, "flag-of-sudan", "Flag of Sudan", 0],
+    [2005, 2011, "flag-of-south-sudan-20112023-upright-star", "Flag of Southern Sudan", 0],
+    [2011, 2023, "flag-of-south-sudan-20112023-upright-star", "Flag of South Sudan", 0],
+    [2023, 9999, "flag-of-south-sudan", "Flag of South Sudan", 0]
+  ],
+  "far": {
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "s": "s", "x": [["ear", "#d9a93c"]]},
+          "m": {
+            "g": "tee",
+            "c": "#433f49",
+            "l": "trouser",
+            "d": "#433f49",
+            "s": "s",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#8d8d8a"]]
+          },
+          "h": {
+            "n": 6,
+            "p": "block",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "mansard",
+            "m": "tin",
+            "t": "#9aa3a3",
+            "o": "wide",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#4a4548",
+            "r": "flat",
+            "o": "sash",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "",
+              "Bareheaded, hair tucked behind the ears; an oat-gray fine knit over a cotton top, straight dark jeans, black leather loafers and small gold hoop earrings.",
+              "B",
+              [
+                "https://www.workingal.com/articles/parisian-street-style-real-outfit-formulas",
+                "https://www.sewmamasew.com/15-paris-street-style-2026-fall-ideas"
+              ]
+            ],
+            "m": [
+              "",
+              "Bareheaded, short hair and clean-shaven; a gray wool or canvas overshirt over a plain tee, straight dark trousers and low white leather sneakers.",
+              "B",
+              [
+                "https://www.obviousmag.com/european-mens-fashion-tips-for-a-quintessential-look",
+                "https://dmarge.com/style/how-to-dress-like-parisian"
+              ]
+            ],
+            "h": [
+              "Appartement haussmannien",
+              "Flats in a six-storey block, pale limestone walls, tall aligned windows, wrought-iron balconies and a gray zinc mansard roof.",
+              "B",
+              [
+                "http://www.parlezmoideparis.com/actualites/architecture-haussmannienne",
+                "https://www.explorano.com/blog/en/haussmannian-buildings"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront in black, with tall clear windows onto plants, a round sign beside the door, pendant lights inside and three benches on the pavement.",
+              "A",
+              ["https://coffeespots.com/cities/paris"]
+            ],
+            "l": [
+              "Poids lourd",
+              "White cab pulling a gray box semitrailer on black wheels.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ],
+            "b": [
+              "Cargo ship",
+              "Long steel hull with stacked colored containers.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

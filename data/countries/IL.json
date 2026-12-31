@@ -1,0 +1,610 @@
+{
+  "iso": "IL",
+  "name": "Israel",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "no",
+  "culture": "Israeli coffee culture blends Ottoman botz, European café traditions, Elite instant coffee and modern specialty roasting. German and Austrian immigrants shaped Tel Aviv's early café scene, while Mizrachi communities kept cardamom-scented black coffee alive. Cafe hafuch, the milk-first espresso drink, became a national signature, and third-wave roasteries now dominate urban coffee culture.",
+  "cultureSrc": "https://www.myjewishlearning.com/the-nosher/the-history-of-coffee-culture-in-israel/",
+  "growing": "Israel does not commercially produce coffee; in 2024 it imported 27,258,200 kg of coffee, valued at $194,257,000. A small experimental farm in Ganei Tal grows coffee varieties, but no national production figure was found.",
+  "growingSrc": "https://wits.worldbank.org/trade/comtrade/en/country/ISR/year/2024/tradeflow/Imports/partner/ALL/product/0901",
+  "capital": "Tel Aviv",
+  "lang": "he-IL",
+  "top": 1787,
+  "recipes": [
+    {
+      "id": "recipe:il-60e44f85",
+      "n": "Americano",
+      "ing": "Espresso, hot water",
+      "how": "Pull a shot of espresso and dilute with hot water for a larger black coffee without grounds.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    },
+    {
+      "id": "recipe:il-1d6196f0",
+      "n": "Cafe Hafuch",
+      "ing": "1 shot hot espresso; 250 ml milk",
+      "how": "Steam milk, pour it into the cup first, gently pour espresso over it, then add milk foam.",
+      "src": "https://family-friends-food.com/cafe-hafuch-israeli-upside-coffee/"
+    },
+    {
+      "id": "recipe:il-ca0110dc",
+      "n": "Cafe Kar (iced latte)",
+      "ing": "1 shot espresso, 8 oz cold milk, optional sugar",
+      "how": "Steam the milk, pour it into a warm mug first, add the espresso slowly down the side, then spoon frothed milk on top.",
+      "src": "https://momentmag.com/recipe-cafe-hafuch/"
+    },
+    {
+      "id": "recipe:il-bec550f0",
+      "n": "Cafe im Hel / cardamom black coffee",
+      "ing": "About 80 ml cold water per cup; 1 heaped tsp very finely ground dark coffee per cup; ground cardamom to taste; optional sugar",
+      "how": "Combine in a finjan, heat over low flame until it foams, remove from heat, pour into small cups and let grounds settle.",
+      "src": "https://coffeeco.co.il/drinks/arabic-coffee"
+    },
+    {
+      "id": "recipe:il-72bfbc46",
+      "n": "Frozen Mocha Coffee",
+      "ing": "Cold brew coffee frozen into ice cubes, milk, honey or chocolate spread",
+      "how": "Blend frozen coffee cubes with milk and sweetener until just combined; serve immediately.",
+      "src": "https://www.hadassahmagazine.org/2019/07/16/frozen-coffee-limonana-drinks-summer/"
+    },
+    {
+      "id": "recipe:il-4e4a541b",
+      "n": "Ice Cafe (barad)",
+      "ing": "Espresso (or strong instant coffee), cold milk, sugar, ice",
+      "how": "Blend espresso, cold milk, sugar and a full glass of ice until slushy; serve in a tall glass with a straw.",
+      "src": "https://alchol-list.co.il/stories/icecafe.en.html"
+    },
+    {
+      "id": "recipe:il-30ab916d",
+      "n": "Israeli Botz / Turkish-style cardamom coffee",
+      "ing": "1.5 cups water; 4 heaping tsp finely ground coffee; 4 cardamom pods; optional 4 tsp sugar",
+      "how": "Place water in finjan, add coffee and sugar, heat while watching, lift off heat as foam rises, repeat, then pour into small cups.",
+      "src": "https://www.cookitsimply.com/recipes/israeli-style-coffee/"
+    },
+    {
+      "id": "recipe:il-a3cca655",
+      "n": "Nes al Chalav",
+      "ing": "Instant coffee, hot milk",
+      "how": "Heat milk and top with a teaspoon of instant (nes) coffee stirred in.",
+      "src": "https://www.myjewishlearning.com/the-nosher/how-to-order-coffee-like-an-israeli/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Finjan",
+      "use": "Small pot for boiling and serving unfiltered botz or cardamom coffee",
+      "src": "https://coffeeco.co.il/drinks/arabic-coffee",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Small handleless cup",
+      "use": "Serves qahwa and botz in tiny traditional portions",
+      "src": "https://coffeeco.co.il/drinks/arabic-coffee",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    },
+    {
+      "n": "Dallah / coffee pot",
+      "use": "Brews and decants lighter-roasted Arabic qahwa",
+      "src": "https://coffeeco.co.il/drinks/arabic-coffee",
+      "std": "Dallah",
+      "m": "dallah"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Pulls espresso for hafuch, cortados and specialty milk drinks",
+      "src": "https://www.timesofisrael.com/israeli-baristas-hunt-down-the-best-beans-for-their-customers/",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:il-mataim_coffee_farm-ganei_tal",
+      "n": "Mataim Coffee Farm",
+      "city": "Ganei Tal",
+      "kind": "Coffee farm café",
+      "t": "farm",
+      "why": "Family farm growing coffee inside its orchards, with a roastery and seed-to-cup tour.",
+      "order": "Farm-roasted espresso or filter coffee",
+      "addr": "Moshav Ganei Tal",
+      "x": -0.565,
+      "y": 0.821,
+      "lat": 31.78723,
+      "lon": 34.78683,
+      "prec": "venue",
+      "hours": "Sun-Thu 08:30-15:30, Fri 08:00-14:00, Sat closed",
+      "web": "https://coffeefarm.co.il",
+      "reach": "Train station Kiryat Malachi-Yoav is 5.6 km away; on-site parking available",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.787234%2C34.786833",
+      "src": "https://www.israel.com/he/businesses/ganei-tal/cafes/mataim-coffee-farm"
+    },
+    {
+      "id": "venue:il-talek-haifa",
+      "n": "Talek",
+      "city": "Haifa",
+      "kind": "Market roastery café",
+      "t": "roastery",
+      "why": "Talpiot Market roastery with a second-floor balcony overlooking the market.",
+      "order": "On-site roasted single origin or blend",
+      "addr": "Sirkin St 21, Haifa",
+      "x": -0.122,
+      "y": 3.302,
+      "lat": 32.80979,
+      "lon": 35.00057,
+      "prec": "venue",
+      "hours": "Mon-Thu and Sun 08:00-19:00, Fri 08:00-16:00, Sat 09:00-16:00",
+      "web": "http://www.talekcafe.co.il/",
+      "rail": "HaNevi'im (600 m)",
+      "bus": "Talpiyot Market/Yehiel (110 m)",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.809793%2C35.000566",
+      "src": "https://www.israel.com/businesses/haifa/cafes/talek"
+    },
+    {
+      "id": "venue:il-ada_hanina_cafe-tel_aviv",
+      "n": "Ada Hanina Cafe",
+      "city": "Tel Aviv",
+      "kind": "Micro-roastery café",
+      "t": "roastery",
+      "why": "On-site micro-roastery near Jaffa Flea Market with vinyl, live music and cupping events.",
+      "order": "House blend espresso or filter",
+      "addr": "Rabi Khanina St 9, Tel Aviv-Yafo",
+      "x": -0.627,
+      "y": 1.464,
+      "lat": 32.0523,
+      "lon": 34.75571,
+      "prec": "venue",
+      "hours": "Mon-Thu 07:30-19:00, Fri 07:30-18:00, Sat 08:30-19:00, Sun 07:30-19:00",
+      "rail": "Bloomfield Stadium (380 m)",
+      "bus": "Flea Market/Yefet (170 m)",
+      "said": "Visitors praise the artistic Jaffa vibe, laptop-friendly upstairs space and serious coffee blends.",
+      "saidSrc": "https://wanderlog.com/place/details/3410133/ada-hanina-cafe",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.052304%2C34.755706",
+      "src": "https://worldcoffeemap.com/reviews/tel-aviv/ada-hanina-cafe"
+    },
+    {
+      "id": "venue:il-roasters-jerusalem",
+      "n": "Roasters",
+      "city": "Jerusalem",
+      "kind": "Market roastery café",
+      "t": "roastery",
+      "why": "Original branch sits inside Mahane Yehuda Market, with an academy branch at Bezalel.",
+      "order": "Cold brew in summer, cortado in winter",
+      "addr": "20 HaAfarsek Street, Mahane Yehuda Market",
+      "x": 0.318,
+      "y": 0.803,
+      "lat": 31.78025,
+      "lon": 35.21478,
+      "prec": "venue",
+      "web": "https://www.roastersjlm.com/",
+      "rail": "Jaffa – Center (440 m)",
+      "bus": "Shmuel HaNagid/Betsalel (0 m)",
+      "said": "A visitor enjoyed the house blend ground for French press and its market setting.",
+      "saidSrc": "https://debbestfood.com/the-best-speciality-coffee-in-jerusalem/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=31.780246%2C35.214784",
+      "src": "https://debbestfood.com/the-best-speciality-coffee-in-jerusalem/"
+    },
+    {
+      "id": "venue:il-waycup_coffee-tel_aviv",
+      "n": "WayCup Coffee",
+      "city": "Tel Aviv",
+      "kind": "Micro-roastery bar",
+      "t": "roastery",
+      "why": "Micro-roastery that supplies many Tel Aviv cafés, with a second bar at Yohanan HaSandlar 23.",
+      "order": "Single-origin filter or espresso",
+      "addr": "Mikve Israel St 17, Tel Aviv-Yafo",
+      "x": -0.59,
+      "y": 1.508,
+      "lat": 32.07045,
+      "lon": 34.77354,
+      "prec": "venue",
+      "hours": "Mon-Thu 07:00-20:00, Fri 07:00-15:00, Sat closed, Sun 07:00-20:00",
+      "rail": "Allenby (870 m)",
+      "bus": "Sheinkin Garden/Johanan HaSandlar (120 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.070449%2C34.773539",
+      "src": "https://worldcoffeemap.com/reviews/tel-aviv/waycup-coffee"
+    },
+    {
+      "id": "venue:il-nomena_roasters-tel_aviv",
+      "n": "Nomena Roasters",
+      "city": "Tel Aviv",
+      "kind": "Light-roast roastery",
+      "t": "roastery",
+      "why": "Working specialty roaster in a beautiful restored Allenby Street building with serious filter coffee.",
+      "order": "Batch brew Ethiopian natural or washed Colombian espresso",
+      "addr": "Allenby St 54, Tel Aviv-Yafo",
+      "x": -0.588,
+      "y": 1.49,
+      "lat": 32.06271,
+      "lon": 34.77488,
+      "prec": "address",
+      "hours": "Sun-Thu 07:30-18:00, Fri 07:30-16:00, Sat closed",
+      "web": "https://nomenaroasters.com/",
+      "rail": "Allenby (0 m)",
+      "bus": "Allenby LRT Station/Yavne (60 m)",
+      "said": "A visitor praised the beautiful shop, outdoor seating and excellent light-roast single origins.",
+      "saidSrc": "https://wanderlog.com/place/details/9597802/nomena-roasters-%D7%A0%D7%95%D7%9E%D7%A0%D7%94",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=32.062705%2C34.77488",
+      "src": "https://wanderlog.com/place/details/9597802/nomena-roasters-%D7%A0%D7%95%D7%9E%D7%A0%D7%94"
+    },
+    {
+      "id": "venue:il-roasters_beer_sheva-beer_sheva",
+      "n": "Roasters Beer Sheva",
+      "city": "Beer Sheva",
+      "kind": "City-center roastery café",
+      "t": "roastery",
+      "why": "Major southern-Israel stop near the performing arts district from a national roastery chain.",
+      "order": "Roasters house coffee",
+      "addr": "12 Yaakov Cohen St, Beer Sheva",
+      "x": -0.556,
+      "y": -0.494,
+      "lat": 31.24574,
+      "lon": 34.79252,
+      "prec": "city",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Roasters%20Beer%20Sheva%2C%2012%20Yaakov%20Cohen%20St%2C%20Beer%20Sheva%2C%20Israel",
+      "src": "https://theworldcoffeeguide.com/en/cities/more-israel"
+    },
+    {
+      "id": "venue:il-sybaris_specialty_coffee-jerusalem",
+      "n": "Sybaris Specialty Coffee",
+      "city": "Jerusalem",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Tiny Rehavia café behind a bus stop, roasting direct-trade beans from known farmers.",
+      "order": "Cold brew or cinnamon bun",
+      "addr": "Azza St 13, Jerusalem",
+      "x": 0.341,
+      "y": 0.8,
+      "lat": 31.77885,
+      "lon": 35.22579,
+      "prec": "city",
+      "web": "https://www.sybariscoffee.com/",
+      "said": "A visitor called it the best coffee in town, with pastries a level above the rest.",
+      "saidSrc": "https://wanderlog.com/place/details/5146293/sybaris-specialty-coffee",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Sybaris%20Specialty%20Coffee%2C%20Azza%20St%2013%2C%20Jerusalem%2C%20Israel",
+      "src": "https://debbestfood.com/the-best-speciality-coffee-in-jerusalem/"
+    },
+    {
+      "id": "venue:il-desert_sea_coffee-eilat",
+      "n": "Desert & Sea Coffee",
+      "city": "Eilat",
+      "kind": "Coffee shop and equipment store",
+      "t": "cafe",
+      "why": "Eilat coffee counter pairing single-origin beans, brew gear and a small café.",
+      "order": "Balanced espresso or flat white",
+      "addr": "Anafa 1, Mor Center, Eilat",
+      "x": -0.245,
+      "y": -4.599,
+      "lat": 29.55444,
+      "lon": 34.94442,
+      "prec": "street",
+      "web": "https://www.desertandsea.co.il/",
+      "reach": "Back parking area beside Tamar residences in Mor Center",
+      "bus": "Mor Center/Yotam Road (110 m)",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Desert%20%26%20Sea%20Coffee%2C%20Anafa%201%2C%20Mor%20Center%2C%20Eilat%2C%20Israel",
+      "src": "https://www.desertandsea.co.il/"
+    },
+    {
+      "id": "venue:il-naot_farm_cafe-negev",
+      "n": "Naot Farm Café",
+      "city": "Negev",
+      "kind": "Farm café in restored railcar",
+      "t": "farm",
+      "why": "Café set in a restored railway carriage overlooking the farm and desert.",
+      "order": "Full-flavored coffee with farm cheese or pastry",
+      "x": -0.301,
+      "y": -2.304,
+      "lat": 30.5,
+      "lon": 34.91667,
+      "prec": "city",
+      "hours": "Daily 09:00-17:00",
+      "web": "https://www.naotfarm.co.il/en/the-cafe/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Naot%20Farm%20Caf%C3%A9%2C%20Negev%2C%20Israel",
+      "src": "https://www.naotfarm.co.il/en/the-cafe/"
+    }
+  ],
+  "towns": [
+    ["Jerusalem", 0.322, 0.776, 971800],
+    ["Tel Aviv", -0.576, 1.534, 432892],
+    ["Haifa", -0.125, 3.31, 285316],
+    ["H̱olon", -0.579, 1.362, 196282],
+    ["Beersheba", -0.559, -0.479, 186600],
+    ["Eilat", -0.237, -4.591, 52299],
+    ["Safed", 0.887, 3.68, 36094],
+    ["Rahat", -0.629, -0.13, 19586],
+    ["Ganei Tal", -0.565, 0.821, 0],
+    ["Negev", -0.301, -2.304, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 35506.0],
+      ["2015", 37224.0],
+      ["2016", 35928.0],
+      ["2017", 41071.0],
+      ["2018", 44031.0],
+      ["2019", 51371.0],
+      ["2020", 48379.0],
+      ["2021", 58137.0],
+      ["2022", 57077.0],
+      ["2023", 41320.0]
+    ],
+    "imports_from_india": [["2023-24", 2661.0]],
+    "per_capita_consumption": [["2019", 5.58], ["2020", 5.19], ["2021", 6.13], ["2022", 5.93]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Al kaf kafe",
+      "d": "'Al kaf kafe' (over a coffee) signals a dedicated, unhurried conversation from catchups to negotiations.",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    },
+    {
+      "n": "Ask for the check",
+      "d": "Staff won't bring the bill automatically; say 'heshbon bevakasha' (check please) when ready.",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    },
+    {
+      "n": "Ask for water",
+      "d": "Water isn't brought automatically; ask 'efshar mayim?' since some places charge for bottled water.",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    },
+    {
+      "n": "Gas-station espresso",
+      "d": "Regional habit: gas stations (Paz, Sonol, Delek) serve genuine espresso; a hafuch costs 10-12 shekels. Negev Bedouins drink bitter unsweetened coffee.",
+      "src": "https://www.asif.org/en/a-new-world-for-black-coffee-from-coffee-starter-to-masterchef/"
+    },
+    {
+      "n": "Sit for hours",
+      "d": "Order one drink and linger for hours; no one rushes you or hovers with the bill.",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    },
+    {
+      "n": "Table sharing",
+      "d": "In small crowded cafés strangers ask 'efshar lashevet?' to share your table; it's normal Israeli efficiency.",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Efshar...? (אפשר)",
+      "d": "'Can I have...?' / 'is it possible?' - the polite way to place an order.",
+      "use": "Start an order, e.g. 'efshar kafe hafuch katan, bevakasha?'.",
+      "src": "https://maarivenglish.com/order-at-israeli-cafe/"
+    },
+    {
+      "n": "Espresso arokh (ארוך)",
+      "d": "Long espresso / lungo: one dose extracted with more water, less concentrated.",
+      "use": "Order for a milder, longer single shot; do not use it for a double.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    },
+    {
+      "n": "Espresso kaful (כפול)",
+      "d": "Double espresso, two doses in one cup; also menu variants 'dopio/dopiona'.",
+      "use": "Order when you want two espresso doses, not a longer extraction.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    },
+    {
+      "n": "Heshbon bevakasha",
+      "d": "'Check, please' - to ask for the bill.",
+      "use": "Say when ready to pay, since the bill isn't brought automatically.",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    },
+    {
+      "n": "Ice kafe (אייס קפה)",
+      "d": "Sweet blended frozen coffee slush (like a Frappuccino), not coffee over ice.",
+      "use": "Order the frozen blended summer drink; distinct from kafe kar.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    },
+    {
+      "n": "Kafe kar (קפה קר)",
+      "d": "Cold milk coffee over ice, close to an iced latte (espresso, cold milk, ice).",
+      "use": "Order for iced coffee over ice cubes, not a blended slush.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    },
+    {
+      "n": "Kafe shachor (קפה שחור)",
+      "d": "Fine-ground, unfiltered Turkish-style black coffee with sediment; not drip coffee.",
+      "use": "Order for strong black coffee; avoid if you want American drip-style.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    },
+    {
+      "n": "Katan / Gadol / Ragil",
+      "d": "Small / large / regular cup sizes; replaces Starbucks Tall-Grande-Venti.",
+      "use": "Specify cup size when ordering any drink.",
+      "src": "https://zalman-israelguide.com/zman-cafe-%D7%96%D7%9E%D7%9F-%D7%A7%D7%A4%D7%94/"
+    },
+    {
+      "n": "Lakachat / Lashevet",
+      "d": "'To take' (to go) vs 'to sit' (for here).",
+      "use": "State whether you want a takeaway cup or to be served at a table.",
+      "src": "https://zalman-israelguide.com/zman-cafe-%D7%96%D7%9E%D7%9F-%D7%A7%D7%A4%D7%94/"
+    },
+    {
+      "n": "Nes (נס)",
+      "d": "Instant/soluble coffee, from Nescafe; also 'kafe names'.",
+      "use": "Order for a regular milky instant coffee rather than espresso.",
+      "src": "https://www.itsbaba.com/israeli-coffee-guide"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Chagigah Shel Cafe (Coffee Celebration)",
+      "d": "Annual festival at Dizengoff Center: 20+ roaster stands, unlimited tastings, filter and cupping workshops.",
+      "when": "April",
+      "m": 4,
+      "city": "Tel Aviv",
+      "x": -0.576,
+      "y": 1.534,
+      "src": "https://www.shotim.co.il/coffee/dizengoff-coffee-fest-2026/"
+    },
+    {
+      "n": "HaKafe HaTov (Best Coffee) Contest",
+      "d": "Shotim magazine's annual blind cupping of 142 coffees from 27 roasters; judging at Gan Ha'ir mall.",
+      "when": "July",
+      "m": 7,
+      "city": "Tel Aviv",
+      "x": -0.576,
+      "y": 1.534,
+      "src": "https://www.shotim.co.il/coffee/tgcc2026-results/"
+    },
+    {
+      "n": "Rahat Bedouin Coffee Festival",
+      "d": "First coffee festival in Israel's largest Bedouin city, held in four traditional tents during Sukkot.",
+      "when": "October",
+      "m": 10,
+      "city": "Rahat",
+      "x": -0.629,
+      "y": -0.13,
+      "src": "https://www.i24news.tv/en/news/israel/society/1663690131-israel-s-first-ever-coffee-festival-in-rahat-during-sukkot"
+    },
+    {
+      "n": "Tel Aviv Coffee Week",
+      "d": "Tel Aviv Coffee Week: espresso and cupping workshops, latte-art contest, culminating in the 'Kafe Yisraeli' exhibition at Gan Ha'ir.",
+      "when": "July",
+      "m": 7,
+      "city": "Tel Aviv",
+      "x": -0.576,
+      "y": 1.534,
+      "src": "https://www.winesisrael.com/69489/%D7%A9%D7%91%D7%95%D7%A2-%D7%94%D7%A7%D7%A4%D7%94-%D7%A9%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%99%D7%95%D7%A6%D7%90-%D7%9C%D7%93%D7%A8%D7%9A/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cafe hafuch",
+      "p": "10-12 shekels",
+      "y": 2026,
+      "city": "Israel (gas stations)",
+      "src": "https://www.masaisrael.org/israel-coffee-culture/"
+    },
+    {
+      "n": "Latte",
+      "p": "20 shekels",
+      "y": 2022,
+      "city": "Tel Aviv (specialty cafes)",
+      "src": "https://timeout.co.il/%D7%9E%D7%97%D7%99%D7%A8-%D7%94%D7%A7%D7%A4%D7%94/"
+    },
+    {
+      "n": "Small cappuccino",
+      "p": "12 shekels",
+      "y": 2024,
+      "city": "Israel (Aroma chain, nationwide)",
+      "src": "https://www.calcalist.co.il/shopping/article/by2arah4a"
+    },
+    {
+      "n": "Standard cappuccino",
+      "p": "13 shekels",
+      "y": 2025,
+      "city": "Tel Aviv (Aroma, after 2025 increase)",
+      "src": "https://www.vesty.co.il/main/article/rkudej7pke"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Cafelix Coffee Roasters",
+      "city": "Tel Aviv (Jaffa)",
+      "d": "Direct-trade roaster; seasonal blend plus single origins from Colombia, El Salvador, Ethiopia.",
+      "src": "https://opencoffeehub.com/roasteries/e4adf530-b9ef-4ca7-8f6a-78e584ac2157"
+    },
+    {
+      "n": "Coffee Organization (C.O.S.)",
+      "city": "Tel Aviv",
+      "d": "Roasting in Tel Aviv ~3 decades; buy the 'LaVite' organic coffee, light or dark roast.",
+      "web": "https://coffeeorg.co/en",
+      "src": "https://coffeeorg.co/en"
+    },
+    {
+      "n": "Elijah's Coffee",
+      "city": "Jerusalem (Nahlaot)",
+      "d": "Award-winning specialty roaster since 2018; buy the Uganda Naginzole competition-winning lots, from 59 shekels/250g.",
+      "src": "https://specialitycoffeeonline.com/roastery/elijahs-coffee/"
+    },
+    {
+      "n": "Emily Rose",
+      "city": "Tel Aviv",
+      "d": "Roasting weekly since 2007; buy light-roast Ethiopia Yirgacheffe or the Ben's Morning espresso blend.",
+      "web": "https://emilyrose.co.il/",
+      "src": "https://emilyrose.co.il/"
+    },
+    {
+      "n": "Landwer",
+      "city": "Holon (roastery); Tel Aviv (cafes)",
+      "d": "Heritage brand since 1933; buy the flagship Supremo, Classic or Ristretto espresso blends and black-coffee beans.",
+      "web": "https://www.landwer.co.il/",
+      "src": "https://www.landwer.co.il/"
+    },
+    {
+      "n": "Le Nectar",
+      "city": "Tel Aviv-Yafo",
+      "d": "Five single origins roasted in-studio; buy 500g bags of Kenya AA, Colombia or Brazil peaberry.",
+      "web": "https://lenectar.co.il/en",
+      "src": "https://lenectar.co.il/en"
+    },
+    {
+      "n": "Mae Cafe",
+      "city": "Tel Aviv",
+      "d": "Family roaster with an exclusive Costa Rican coffee partner; signature Costa Rican coffees.",
+      "src": "http://roasterroute.com/israel/"
+    },
+    {
+      "n": "Nahat (Nachat)",
+      "city": "Tel Aviv",
+      "d": "Micro-roaster since 2015; two house blends plus rotating single origins for filter.",
+      "src": "https://tampcoffee.app/roasters/nahat/"
+    }
+  ],
+  "history": [
+    {
+      "n": "First Hebrew cafe, Tel Aviv",
+      "y": "1905",
+      "s": 1905,
+      "d": "First Hebrew-owned coffeehouse, 'Cafe Lipshitz' (later Levanon), opened in Tel Aviv's Neve Shalom neighborhood.",
+      "src": "https://timeout.co.il/%D7%91%D7%AA%D7%99-%D7%A7%D7%A4%D7%94-%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94-%D7%A2%D7%95%D7%92%D7%AA-%D7%94%D7%A2%D7%99%D7%A8/"
+    },
+    {
+      "n": "Landwer first roasting house",
+      "y": "1933",
+      "s": 1933,
+      "d": "Moshe Landwer opens Israel's first coffee roasting house on Allenby Street, Tel Aviv, after immigrating from Berlin.",
+      "src": "https://www.landwer.co.il/our-stroy/"
+    },
+    {
+      "n": "Kaponitski cafe chain",
+      "y": "1934",
+      "s": 1934,
+      "d": "New immigrant Akiva Kaponitski opens his first cafe on Allenby Street; by 1945 it was a four-branch chain.",
+      "src": "http://www.academics.co.il/Articles/Article60742.aspx"
+    },
+    {
+      "n": "Elite instant coffee factory, Safed",
+      "y": "1956",
+      "s": 1956,
+      "d": "Elite company opens a factory in Safed producing instant coffee, which became a national staple.",
+      "src": "https://www.myjewishlearning.com/the-nosher/the-history-of-coffee-culture-in-israel/"
+    },
+    {
+      "n": "Elite Turkish coffee launch",
+      "y": "1961",
+      "s": 1961,
+      "d": "Elite begins marketing Turkish-style ('mud') coffee, which became Israel's most popular coffee drink.",
+      "src": "https://www.asif.org/en/a-new-world-for-black-coffee-from-coffee-starter-to-masterchef/"
+    },
+    {
+      "n": "First Aroma Espresso Bar, Jerusalem",
+      "y": "1994",
+      "s": 1994,
+      "d": "First Aroma Espresso Bar opens on Hillel Street, Jerusalem, launching the coffeehouse-chain era.",
+      "src": "https://www.ynet.co.il/food/article/yokra13895177"
+    }
+  ],
+  "ritual": {"k": "glass", "recipe": "recipe:il-30ab916d"}
+}

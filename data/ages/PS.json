@@ -1,0 +1,421 @@
+{
+  "ages": {
+    "0": {
+      "w": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "veil", "e": "#dccaa4", "f": "sandal"},
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "turban",
+        "e": "#bccbca",
+        "b": 2,
+        "f": "sandal",
+        "x": [["cloak", "#433f49"]]
+      },
+      "h": {"n": 1, "p": "court", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["awn", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Thob",
+          "A loose, ankle-length linen or cotton gown, plain white or blue, with a simple head-veil covering her hair; flat leather slippers and little ornament.",
+          "B",
+          [56, 57]
+        ],
+        "m": [
+          "Qamis",
+          "A plain linen or cotton shirt under a dark loose wool cloak, roomy sirwal trousers, cloth turban, hair covered, a short beard and simple leather slippers.",
+          "B",
+          [56, 31]
+        ],
+        "h": [
+          "Bayt",
+          "A small, single-storey one-room limestone dwelling, pale stone walls plastered inside, flat timber-beamed earth roof, low doorway and tiny ventilation openings, among courtyard houses.",
+          "B",
+          [55, 28]
+        ],
+        "s": [
+          "Maqha",
+          "One ground-floor room adapted from a stone shop, pale plastered masonry, flat roof, open street doorway, little glazing, a plain cloth shade and an oil lamp.",
+          "B",
+          [54, 36]
+        ]
+      }
+    },
+    "1850": {
+      "w": {"g": "gown", "c": "#36487a", "n": "L", "h": "kerchief", "e": "#eae0c8", "f": "sandal"},
+      "m": {
+        "g": "gown",
+        "c": "#8a6a4a",
+        "p": "stripe",
+        "n": "M",
+        "l": "baggy",
+        "d": "#efe4c9",
+        "h": "turban",
+        "e": "#7d5636"
+      },
+      "h": {"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "dome", "o": "sash", "x": ["yard"], "z": "s"},
+      "l": {"k": "donkey", "c": "#857465", "l": "basket"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "",
+          "Ramallah woman: loose ankle-length dark indigo thobe of woven cloth, long sleeves with restrained burgundy tatreez; light headscarf over covered hair, plain leather slippers, little jewellery.",
+          "B",
+          [60, 57]
+        ],
+        "m": [
+          "Qumbaz",
+          "A striped calf-length coat over a plain shirt and loose sirwal, held by a belt; dark wool abayeh over the shoulders, wrapped headcloth, and simple brown leather shoes.",
+          "A",
+          [61, 62]
+        ],
+        "h": [
+          "Hosh",
+          "A low, attached limestone house around an inward courtyard; thick pale-grey stone walls, few small outer openings, and a vaulted stone roof.",
+          "B",
+          [58, 59]
+        ],
+        "l": ["Donkey", "Grey-brown pack animal with rope-tied panniers carrying goods on hill tracks.", "B", [63, 64]],
+        "b": ["", "Coastal steamship.", "B", [63, 64]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "gown",
+        "c": "#433f49",
+        "n": "L",
+        "h": "veil",
+        "e": "#dbb79c",
+        "f": "sandal",
+        "x": [["sash", "#b0392f"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "gown", "c": "#cbbfd0", "n": "L", "l": "baggy", "d": "#433f49", "h": "fez", "e": "#a5382b", "b": 2},
+      "h": {"n": 1, "p": "court", "w": "stone", "c": "#cdbb98", "r": "dome", "o": "sash", "x": ["yard"], "z": "s"},
+      "s": {"n": 1, "p": "rect", "w": "plaster", "c": "#f7f0e0", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "t": ["dallah", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Thobe",
+          "Long dark-indigo cotton dress with restrained dark-red cross-stitch and V-shaped chest panel; square silk embroidered veil over tucked hair, red waist girdle, plain leather slippers, small silver earrings.",
+          "B",
+          [67, 68]
+        ],
+        "m": [
+          "Qamis",
+          "White long shirt, dark cotton sirwal gathered at the waist, plain cotton qumbaz coat, red tarbush; short hair, trimmed beard, brown leather shoes.",
+          "B",
+          [61, 69]
+        ],
+        "h": [
+          "Hosh",
+          "Small one- or two-storey limestone dwelling around a shared courtyard; one-room units, thick pale stone walls, few deep openings, cross-vault or domed roof.",
+          "B",
+          [65, 66]
+        ],
+        "s": [
+          "Maqha",
+          "Second-floor coffee room, white walls, turquoise-blue windows, glass entrance door and a plain street frontage.",
+          "B",
+          [22]
+        ],
+        "l": ["Palestine Railways goods train", "Coal-fired steam locomotive hauling steel freight wagons.", "B", [70, 71]],
+        "b": ["Cargo steamer", "Iron-hulled ship serving Jaffa or Haifa.", "B", [70, 71]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#50719a", "l": "trouser", "d": "#50719a", "h": "hijab", "e": "#b7c6b0"},
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#5f6672",
+        "h": "keffiyeh",
+        "e": "#f6f0e1",
+        "k": 1,
+        "r": "crop"
+      },
+      "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["bal"], "z": "l"},
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "x": ["bal"], "z": "m", "sh": 1},
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "t": ["dallah", "h", "#5a8fb0"],
+      "say": {
+        "w": [
+          "Blūza",
+          "A loose long-sleeved top with jeans or plain ankle-length bantalon; a hijab often covers the hair, with simple flat walking shoes and little visible jewellery.",
+          "B",
+          [56, 75]
+        ],
+        "m": [
+          "Qamīṣ",
+          "A Western-style shirt with full-length trousers and everyday shoes; short hair and a close beard or clean-shaven face; older men may wear a black-and-white keffiyeh.",
+          "B",
+          [56, 75]
+        ],
+        "h": [
+          "Bayt",
+          "Multi-storey reinforced-concrete home, with broad window openings and balconies; façades mix pale stone cladding and light plaster with gray concrete.",
+          "B",
+          [73, 74]
+        ],
+        "s": [
+          "Maqha (Succariya)",
+          "Café on an upper street floor, behind a glass door, with white walls, turquoise-blue windows and an old balcony facing the street.",
+          "A",
+          [22]
+        ],
+        "l": [
+          "Six-wheel freight lorry",
+          "Diesel road truck with a cab and cargo bed, commonly white or gray.",
+          "B",
+          [76, 77]
+        ],
+        "b": [
+          "Mediterranean",
+          "Cargo vessels reach neighboring ports, with goods then trucked into Palestine.",
+          "B",
+          [76, 77]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "office",
+      "b": {"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "arch", "z": "s"},
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "point", "h": "pot", "w": 0, "r": "clerk"}],
+      "pm": {
+        "g": "gown",
+        "c": "#8a5a38",
+        "n": "L",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "x": [["sash", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["ledger", "ink", "lamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "voices", "steps"],
+      "nm": "Jerusalem Sharia Court, Jerusalem",
+      "at": [31.778, 35.23],
+      "say": {
+        "p": [
+          "Jerusalem Sharia Court, Jerusalem",
+          "A compact chamber by the Haram’s Chain Gate, set in a close stone lane; a narrow, single-storey limestone frontage, flat terrace roof, one arched door and small shuttered window, close-set walls and worn paving.",
+          "C",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "One male court clerk sits cross-legged, writing the Arabic register with a reed pen; a white turban covers his hair. He wears a cotton shirt, dark wool sirwal, ankle-length cotton qumbaz, cloth sash and leather shoes.",
+          "C",
+          [30, 31]
+        ],
+        "t": [
+          "Jerusalem Sharia Court register",
+          "Beside it, a reed pen, inkpot, low wooden writing board and small oil lamp.",
+          "C",
+          [30, 32]
+        ],
+        "x": [
+          1,
+          "Jerusalem coffeehouses are evidenced by the early 1560s; 1578 is the reported date for the Qaramy site, not the city’s first.",
+          [33, 34]
+        ]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#f0e2c2", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+      "who": [{"g": "serve", "h": "tray", "w": 0, "r": "waiter"}, {"g": "read", "h": "ledger", "w": 0, "r": "guest"}],
+      "pm": {"g": "gown", "c": "#8a6a4a", "n": "L", "l": "baggy", "d": "#efe4c9", "h": "fez", "e": "#a5382b"},
+      "sex": "m",
+      "th": ["tray", "newspaper", "radio", "games", "pot", "pipe"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "paper", "music"],
+      "nm": "Vagabond (Mukhtar’s) Café and Jawhariyyeh Café, Jerusalem",
+      "at": [31.777, 35.23],
+      "say": {
+        "p": [
+          "Vagabond (Mukhtar’s) Café and Jawhariyyeh Café, Jerusalem",
+          "The first began above Credit Lyonnais outside Jaffa Gate, later moving inside beside the Imperial Hotel; the second occupied four joined ground-floor shops with six street doors and two office floors above.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Three male partners keep Jawhariyyeh; one waiter carries a tray; several male guests sit and talk, while Vagabond’s literary circle reads and debates.",
+          "B",
+          [35, 37]
+        ],
+        "t": [
+          "Jawhariyyeh serving tray",
+          "Shallow and round, with arak glasses among small matching mezze plates and a glass of iced water; small coffee cups and pot, wooden tables, newspaper, backgammon, water pipe and gramophone.",
+          "B",
+          [35, 38]
+        ],
+        "x": [0, "Both opened in 1918; Mukhtar’s Café was later named Vagabond by Sakakini’s circle.", [36, 35]]
+      }
+    },
+    "2": {
+      "in": "office",
+      "b": {"n": 2, "p": "rect", "f": 1, "w": "stone", "c": "#f1e2bd", "r": "flat", "o": "shutter", "z": "l"},
+      "who": [{"g": "lift", "h": "scroll", "r": "printer"}, {"g": "stamp", "h": "tool", "r": "printer"}],
+      "th": ["scroll", "ledger", "newspaper", "presswork", "ink", "bottle"],
+      "sky": "day",
+      "snd": ["press", "type", "paper", "street"],
+      "nm": "Falastin press, Jaffa",
+      "wd": "فرمان السعاليك",
+      "at": [32.049, 34.758],
+      "say": {
+        "p": ["Falastin press, Jaffa", "Cream walls, neighboring shops close on both sides, uneven stone paving.", "C", [36]],
+        "t": [
+          "Manifesto of the Vagabonds",
+          "Eighteen Arabic articles and an appendix, right-to-left in compact columns on an unbound newspaper sheet, one period size 46 × 30 cm; black type, metal sorts, composing stick, wooden press, glass ink bottle, dip pen and plain desk.",
+          "C",
+          [36, 39]
+        ],
+        "x": [0, "1925; Sakakini dated it Jerusalem, 7 July; Falastin publication in Jaffa.", [36]]
+      }
+    },
+    "3": {
+      "in": "office",
+      "who": [{"g": "wave"}, {"g": "shake"}, {"g": "read", "h": "ledger", "r": "singer"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#5f6672", "h": "fez", "e": "#a5382b"},
+      "th": ["sign", "drum", "chairs", "lamp"],
+      "sky": "night",
+      "snd": ["voices", "music", "clap", "chairs"],
+      "at": [32.049, 34.758],
+      "say": {
+        "w": [
+          "Five onstage",
+          "Umm Kulthum sings; her brother stands beside her; three men play oud, qanun and violin. She wears a dark full-length dress and necklace, bare head, swept-back hair, dark shoes.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Jerusalem concert poster",
+          "Rectangular Arabic handbill with an oval portrait and large lettering, about forearm-wide; oud, rounded wooden body and short neck; qanun, flat trapezoid soundboard; violin and bow, small wooden body; music stand, chairs and simple stage lamps.",
+          "C",
+          [41, 42]
+        ],
+        "x": [
+          1,
+          "1931: Haifa 5–6 October and Jerusalem 8–9 October; Jaffa stage is less firmly established, with one account naming the Brothers’ School.",
+          [42, 43]
+        ]
+      }
+    },
+    "4": {
+      "in": "cafe",
+      "b": {
+        "n": 4,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "i": -1,
+        "o": "arch",
+        "x": ["orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [{"g": "point", "h": "mic", "w": 0}, {"g": "serve", "h": "tool", "w": 0, "r": "engineer"}, {"g": "point", "w": 0}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "skirt", "d": "#8a6a4a", "n": "M", "r": "curl"},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#5f6672", "h": "fez", "e": "#a5382b", "r": "crop"},
+      "sex": "m",
+      "th": ["microphone", "ink", "lamp"],
+      "sky": "dusk",
+      "snd": ["type", "machine"],
+      "nm": "Palace Hotel, Jerusalem",
+      "sg": "Palace Hotel",
+      "at": [31.778, 35.222],
+      "say": {
+        "p": [
+          "Palace Hotel, Jerusalem",
+          "Narrow-fronted, four-storey block in warm local limestone; carved neo-Ottoman/Moorish façade, arched windows, rounded entrance and low flat roofline; Mamilla cemetery beside it, King David Hotel farther along Agron Street, paving at the threshold.",
+          "B",
+          [44, 45]
+        ],
+        "w": [
+          "",
+          "Two men: the announcer sits upright, leaning toward the microphone; the engineer watches the mixer. Both wear dark suits, white shirts, ties, red tarbushes and leather shoes; short hair, neat posture; the announcer holds a script sheet.",
+          "B",
+          [46, 47]
+        ],
+        "t": [
+          "Palestine Broadcasting Service studio microphone",
+          "Dark metal grille on an upright stand, cable to a black mixing desk with knobs and levers; amplifier racks rise beside the engineer. A ruled programme sheet and fountain pen lie on a wooden desk beneath a shaded lamp.",
+          "B",
+          [47, 48]
+        ],
+        "x": [1, "30 March 1936; Jerusalem studios, Ramallah transmitter. Television was not yet perfected.", [47, 44]]
+      }
+    },
+    "5": {
+      "out": "square",
+      "b": {"n": 1, "p": "row", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "read", "h": "ledger", "w": 1}, {"g": "serve", "h": "box", "w": 0}],
+      "pw": {"g": "gown", "c": "#433f49", "p": "embr", "n": "L", "h": "kerchief", "e": "#ece1c8"},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "fez",
+        "e": "#a5382b",
+        "x": [["jacket", "#433f49"]]
+      },
+      "th": ["book", "seedling", "ink", "tins", "lamp", "cups"],
+      "sky": "grey",
+      "snd": ["paper", "cups", "street"],
+      "nm": "Qatamon Arab coffeehouse, Jerusalem",
+      "at": [31.766, 35.209],
+      "say": {
+        "p": [
+          "Qatamon Arab coffeehouse, Jerusalem",
+          "A low, narrow-fronted pale-limestone shop, shut timber door, dark square window and flat roof; stone houses close on either side, rough paved ground; the doorway is closed and the interior unlit.",
+          "C",
+          [49, 50]
+        ],
+        "w": [
+          "Two Palestinian neighbors wait with a coupon booklet",
+          "A woman in a dark embroidered thobe, pale headscarf and leather shoes; a man in a white shirt, dark jacket and trousers, tarbush and leather shoes, holding an empty tin; her hair is covered, his short hair mostly beneath his cap.",
+          "B",
+          [49, 51]
+        ],
+        "t": [
+          "Qatamon ration coupon",
+          "Pocket-sized cream booklet with numbered tear-off slips and ink marks; roasted-chicory drink in a small ceramic cup; palm-high empty tin; glass-chimney paraffin lamp with a metal base.",
+          "B",
+          [49, 52]
+        ],
+        "x": [0, "1948; Qatamon, Jerusalem.", [49, 53]]
+      }
+    }
+  },
+  "f": [
+    [1917, 1948, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1925, 1948, "flag-of-the-united-kingdom", "Union Jack of the British Mandate", 0],
+    [1948, 1948, "flag-of-hejaz-1917", "Flag of the All-Palestine Government", 0],
+    [2000, 9999, "flag-of-palestine", "State of Palestine flag", 1]
+  ]
+}

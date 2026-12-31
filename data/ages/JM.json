@@ -1,0 +1,554 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#dccaa4",
+        "f": "bare"
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "baggy",
+        "d": "#e6d8b8",
+        "h": "round",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "",
+          "Osnaburg work shift and pull-skirt, plain coarse cloth, tie-head wrapped over her hair, bare feet.",
+          "B",
+          [58, 59]
+        ],
+        "m": [
+          "",
+          "Coarse cap over short hair, osnaburg shirt and loose trousers, plain undyed cloth, bare feet; clean-shaven.",
+          "B",
+          [59]
+        ],
+        "h": [
+          "Cottage",
+          "Small timber-and-earth walls, thatched roof, simple door and small window openings; natural brown thatch and earth, unpainted wood.",
+          "B",
+          [57]
+        ]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#8a3f78",
+        "p": "print",
+        "l": "skirt",
+        "d": "#2f7d74",
+        "q": "print",
+        "n": "K",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "r": "bun"
+      },
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "baggy", "d": "#8a7560", "s": "s", "h": "straw", "e": "#dcbd7c", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "Cotton blouse and full knee-length printed skirt, bright-coloured; hair neatly pinned beneath an outdoor straw hat, simple low shoes and silver bangles.",
+          "B",
+          [61, 62]
+        ],
+        "m": [
+          "",
+          "Plain short-sleeved cotton shirt, loose trousers rolled to the calves for field work, rope belt, broad-brimmed straw hat, short hair, clean-shaven face and simple shoes.",
+          "B",
+          [63, 64]
+        ],
+        "h": [
+          "Board house",
+          "Small, raised one-storey timber house with plank walls, a pitched corrugated-zinc roof, louvred windows and a shaded veranda; painted pale or bright colours.",
+          "B",
+          [57, 60]
+        ],
+        "l": [
+          "Lorry",
+          "Small two-axle road truck, metal cab, open cargo bed, black rubber tyres and dark paint.",
+          "B",
+          [65, 47]
+        ],
+        "b": ["", "Cargo ship.", "B", [65, 47]]
+      }
+    },
+    "1960": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "louvre",
+        "x": ["ver", "stilt"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "h": [
+          "Board house",
+          "Small, one-storey timber dwelling raised on blocks, pitched corrugated-zinc roof, shaded verandah, louvred windows and a door; pale boards with a bright door.",
+          "B",
+          [57, 66]
+        ],
+        "l": ["Road lorry", "Two-axle open-bed goods truck, painted cab and black tyres.", "B", [65, 67]],
+        "b": ["Sea-going cargo freighter", "High-sided ship with a dark hull.", "B", [65, 67]]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#eae0c8", "l": "skirt", "d": "#eae0c8", "n": "K", "s": "s", "f": "sandal"},
+      "m": {"g": "tee", "c": "#50719a", "l": "trouser", "d": "#50719a", "s": "s", "f": "sneak"},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "concrete",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+      "l": {"k": "van", "c": "#41658a"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Blouse and skirt",
+          "Light cotton short-sleeved blouse with a knee-length or longer skirt, often bright or patterned; flat sandals.",
+          "B",
+          [71, 72]
+        ],
+        "m": ["T-shirt and jeans", "Short-sleeved graphic tee, denim jeans or cargo trousers, clean sneakers.", "B", [71]],
+        "h": [
+          "Concrete-block house",
+          "Usually one or two storeys, reinforced or partly reinforced block walls, concrete-slab or zinc-sheet roof, often a verandah.",
+          "A",
+          [70]
+        ],
+        "s": [
+          "Café Dolce",
+          "Ground-floor café in a walk-through commercial space; glass entrance door carries its hours notice, with tables and counter visible inside.",
+          "A",
+          [68, 69]
+        ],
+        "l": ["Medium box truck", "Four wheels, enclosed body, carrying packaged goods or produce.", "A", [73, 74]],
+        "b": ["", "Container ship at the commercial port.", "A", [73, 74]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "q": 1,
+      "who": [{"g": "serve", "h": "plant", "w": 0}, {"g": "plant", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#ece1c8",
+        "h": "tricorn",
+        "e": "#2f2b30",
+        "r": "long",
+        "x": [["frock", "#433f49"], ["vest", "#8a7560"]]
+      },
+      "sex": "m",
+      "th": ["crate", "pot", "seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Temple Hall estate garden, Liguanea, St Andrew, Jamaica",
+      "at": [18.107, -76.82],
+      "say": {
+        "p": [
+          "Temple Hall estate garden, Liguanea, St Andrew, Jamaica",
+          "Broad hillside clearing before a low, one-storey wattle-and-daub house, pitched thatch roof, timber door, small shuttered windows, brown walls; coffee beds and scrub flank it, with a packed-earth path.",
+          "C",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "One planter, Sir Nicholas Lawes, sets coffee seedlings in his estate garden; enslaved labor underpinned Jamaica’s plantation economy.",
+          "C",
+          [36, 38]
+        ],
+        "x": [
+          1,
+          "1728; former Governor Sir Nicholas Lawes; Temple Hall, St Andrew. Lawes was not governor in 1728.",
+          [36, 39]
+        ]
+      }
+    },
+    "2": {
+      "in": "home",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "hip",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "lattice",
+        "x": ["stp", "yard"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "lift", "h": "scroll", "w": 0, "r": "clerk"},
+        {"g": "wave", "w": 0, "r": "member"},
+        {"g": "point", "w": 0, "r": "clerk"}
+      ],
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49"},
+      "sex": "m",
+      "th": ["scroll", "ink", "ledger"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "voices", "pen"],
+      "nm": "Headquarters House, Kingston",
+      "wd": "THE COFFEE INDUSTRY REGULATION ACT",
+      "at": [17.974, -76.791],
+      "say": {
+        "p": [
+          "Headquarters House, Kingston",
+          "Broad, two-storey Georgian frontage of red Flemish-bond brick, limestone quoins and timber fretwork, with a low hipped roof and attic dormers; central doorway above street steps, tall windows; metal-and-concrete fence at the pavement, neighboring Kingston buildings close on both sides.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Several male legislators review the bill; a clerk lays it out and reads, then members vote. They wear pale shirts, ties, dark double-breasted suits, trousers and polished leather shoes; short, combed hair, bare heads.",
+          "B",
+          [40, 42]
+        ],
+        "t": [
+          "Coffee Industry Regulation Act",
+          "A folded, multi-page legal pamphlet, cream paper with a black printed title and narrow text columns, stitched at the spine; roughly a clerk’s hand-and-forearm length, beside an inkstand and ledger.",
+          "B",
+          [43, 40]
+        ],
+        "x": [1, "9 December 1948; Jamaica Law 43 of 1948. Gordon House opened only in 1960.", [43, 40]]
+      }
+    },
+    "3": {
+      "in": "office",
+      "b": {"n": 2, "p": "row", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "lift", "h": "scroll", "r": "member"}, {"g": "point", "h": "pot", "w": 0}],
+      "th": ["scroll", "crate"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["paper", "steps", "wheels"],
+      "nm": "Coffee Industry Board office, Kingston",
+      "wd": "Coffee Industry Board",
+      "at": [17.971, -76.794],
+      "say": {
+        "p": [
+          "Coffee Industry Board office, Kingston",
+          "Narrow two-storey ferro-concrete frontage, pale plaster walls, flat parapet roof, central timber door and tall sash windows; adjoining shops left and right, paved street underfoot.",
+          "B",
+          [44, 45]
+        ],
+        "t": [
+          "Coffee Industry Regulation Act",
+          "Slim rectangular printed statute, dark cloth cover, cream paper leaves, black title; about forearm-length beside its reader.",
+          "B",
+          [46]
+        ],
+        "x": [1, "Jamaica was not yet independent.", [46, 44]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "point", "w": 0}],
+      "pw": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "M",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "curl",
+        "x": [["jacket", "#433f49"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "q": "check",
+        "h": "visor",
+        "e": "#efe4c9",
+        "x": [["jacket", "#433f49"], ["tie", "#7a2f2a"]]
+      },
+      "sex": "m",
+      "th": ["barrel", "letter"],
+      "l_b": {"k": "steamer"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["chairs", "cups", "gulls", "water"],
+      "nm": "Kingston Harbour wharf, Kingston",
+      "at": [17.971, -76.794],
+      "say": {
+        "p": [
+          "Kingston Harbour wharf, Kingston",
+          "Broad timber finger pier and low one-storey transit shed, weathered brown boards, shallow corrugated roof, large loading doors and small windows; handcarts landward, ship seaward, timber planking underfoot.",
+          "B",
+          [47, 48]
+        ],
+        "w": [
+          "",
+          "One male Mavis Bank export supervisor checks the barrel tally. Dark tropical suit, white cotton shirt, dark tie, brimmed felt hat, short hair, black leather shoes; holds a paper manifest.",
+          "B",
+          [47, 49]
+        ],
+        "t": [
+          "Three Jamaica Blue Mountain coffee barrels",
+          "Staved wooden casks with bulging sides, flat heads and dark metal hoops; natural brown, about knee-high beside an adult, green beans inside; timber wharf and conventional cargo steamer.",
+          "B",
+          [47, 2]
+        ],
+        "x": [0, "March 1953: Mavis Bank sent its first three green-coffee barrels to Tokyo.", [47, 10]]
+      }
+    },
+    "5": {
+      "who": [{"g": "pour", "h": "branch", "r": "worker"}, {"g": "rake", "h": "tray"}, {"g": "point"}],
+      "no": ["packets", "tins"],
+      "th": ["branch", "barrel", "tray", "book", "certificate"],
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["machine", "beans", "chairs"],
+      "sg": "Mavis Bank",
+      "at": [18.024, -76.663],
+      "say": {
+        "t": [
+          "Mavis Bank disk-type aqua pulper",
+          "Waist-high iron-framed hopper feeding an enclosed rotating disc; beside it, three tapered wooden export barrels, hoop-bound and brown, about waist-high, filled with green beans.",
+          "B",
+          [47, 50]
+        ],
+        "x": [
+          1,
+          "Founded in 1923; Jablum launched in 1982. 1953 was not the founding: three green-coffee barrels went to Tokyo.",
+          [47, 51]
+        ]
+      }
+    },
+    "7": {
+      "in": "office",
+      "who": [{"g": "serve", "h": "ledger", "r": "clerk"}, {"g": "write", "h": "pen", "r": "colleague"}],
+      "th": ["ledger"],
+      "sky": "day",
+      "snd": ["paper", "steps", "pen", "street"],
+      "at": [17.978, -76.812],
+      "say": {"x": [0, "JACRA succeeded the Coffee Industry Board from 1 January 2018.", [44, 52]]}
+    },
+    "8": {
+      "in": "office",
+      "who": [{"g": "wave"}, {"g": "drink", "h": "cup", "w": 0, "r": "guest"}, {"g": "serve", "h": "pot", "r": "host"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#5f6672"},
+      "th": ["cake", "cups"],
+      "sky": "day",
+      "snd": ["voices", "cups"],
+      "o": "JP",
+      "at": [35.654, 139.73],
+      "say": {
+        "w": [
+          "",
+          "Four speakers—Ueshima, Ambassador Ricardo Allicock, Norman Grant and Jason Sharp—take turns speaking; the ambassador’s wife stands with him as guests listen.",
+          "B",
+          [53]
+        ],
+        "t": [
+          "Commemorative back panel",
+          "Upright, person-height flat display behind the hosts; freshly brewed Blue Mountain coffee is poured into small cups, with banana cake and bread pudding on plates; Bob Marley reggae plays.",
+          "B",
+          [53]
+        ],
+        "x": [0, "1967 was the first large shipment; direct shipment began in 1953.", [53, 54]]
+      }
+    },
+    "9": {
+      "who": [{"g": "lift", "h": "branch", "r": "farmer"}, {"g": "plant"}, {"g": "point"}],
+      "th": ["branch"],
+      "sky": "storm",
+      "wx": ["wet"],
+      "snd": ["steps", "leaves", "steam", "chairs"],
+      "at": [18.128, -76.715],
+      "say": {
+        "x": [
+          0,
+          "40% of harvest-ready crop ravaged; official estimate: 40% of trees damaged, 40–45% production loss.",
+          [55, 56]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1728, 1800, "union-flag-1606-kings-colors", "Flag of Great Britain", 0],
+    [1801, 1814, "flag-of-the-united-kingdom-1-2", "Flag of the United Kingdom", 0],
+    [1906, 1957, "flag-of-jamaica-19061957", "Colonial flag of Jamaica", 2.2],
+    [1906, 1957, "civil-ensign-of-jamaica-19061957", "Civil ensign of Jamaica", 4],
+    [1962, 9999, "flag-of-jamaica", "Jamaican national flag", 0],
+    [2000, 9999, "flag-of-jamaica", "Jamaican national flag", 0]
+  ],
+  "far": {
+    "JP": {
+      "n": "Japan",
+      "r": "Asia",
+      "s": "Eastern Asia",
+      "l": "ja",
+      "la": 36.143,
+      "g": "yes",
+      "f": [
+        [1969, 1996, "flag-of-japan-18701999", "Flag of Japan (Hinomaru)", 0],
+        [2000, 9999, "flag-of-japan", "Nisshōki (Hinomaru)", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#2f2b30",
+            "x": [["jacket", "#2f2b30"], ["ear", "#d9a93c"]]
+          },
+          "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#8d8d8a", "x": [["jacket", "#2d3d5c"]]},
+          "h": {"n": 5, "p": "block", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "l"},
+          "s": {
+            "n": 1,
+            "p": "rect",
+            "w": "plank",
+            "c": "#d58a4c",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "van", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "t": ["filter", "m", "#5a8fb0"],
+          "say": {
+            "w": [
+              "Burauzu and jaketto",
+              "A plain blouse beneath a navy or black jacket, wide straight pressed slacks, practical black shoes and small earrings.",
+              "B",
+              [
+                "https://baila.hpplus.jp/fashion/matome/86016",
+                "https://japaneseworkwear.com/blogs/blog/japanese-womens-fashion"
+              ]
+            ],
+            "m": [
+              "Shatsu",
+              "A plain light collared shirt, navy jacket, gray straight slacks and black leather shoes.",
+              "B",
+              [
+                "https://japaneseworkwear.com/blogs/blog/what-do-japanese-men-wear",
+                "https://domebra.com/office-casual-basic"
+              ]
+            ],
+            "h": [
+              "Manshon",
+              "A three-to-five-storey apartment block, with reinforced-concrete walls, rows of rectangular windows, a flat roof and gray or off-white exterior.",
+              "B",
+              [
+                "https://www.toukei.metro.tokyo.lg.jp/jyutaku/2023/jt23tf0004.pdf",
+                "https://www.toukei.metro.tokyo.lg.jp/jyutaku/2023/jt23tgaiyou.pdf"
+              ]
+            ],
+            "s": [
+              "Kissaten",
+              "Dark-wood entrance; glass-fronted cup cabinet; “Coffee Only” sign and orange standing board beside the doorway.",
+              "B",
+              ["https://www.oqua.com/maps?category=tea-coffee&city=tokyo&country=jp"]
+            ],
+            "l": [
+              "Toraakku",
+              "A white cab-over box truck with six wheels.",
+              "B",
+              [
+                "https://jta.or.jp/wp-content/themes/jta_theme/pdf/yusosangyo2026.pdf",
+                "http://www.jpmac.or.jp/img/relation/pdf/2026_11.pdf"
+              ]
+            ],
+            "b": [
+              "Naikō cargo ship",
+              "A steel coastal freighter.",
+              "B",
+              [
+                "https://jta.or.jp/wp-content/themes/jta_theme/pdf/yusosangyo2026.pdf",
+                "http://www.jpmac.or.jp/img/relation/pdf/2026_11.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

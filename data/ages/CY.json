@@ -1,0 +1,341 @@
+{
+  "ages": {
+    "0": {
+      "h": {
+        "n": 2,
+        "p": "court",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "t": ["kettle", "h", "#5a8fb0"],
+      "say": {
+        "h": [
+          "",
+          "Ev: compact two-storey house, timber frame with stone or adobe infill, lime-plastered pale walls, pitched wooden roof, few small windows and a courtyard door.",
+          "B",
+          [46, 47]
+        ]
+      }
+    },
+    "1920": {
+      "w": {"g": "dress", "c": "#bccbca", "p": "stripe", "n": "K", "h": "kerchief", "e": "#cbbfd0", "f": "boot"},
+      "m": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#8d8d8a", "f": "boot"},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#e3bd62",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "freighter"},
+      "t": ["cezve", "h", "#9c4a30"],
+      "say": {
+        "w": [
+          "Yemeni",
+          "A fine-lace, tasselled scarf over the back of the head, black hair exposed; striped dress buttoned to the waist, vertical stripes above and diagonal on the skirt, lace-edged collar; mid-shin leather boots with tassels.",
+          "A",
+          [51]
+        ],
+        "m": [
+          "Gölgelik",
+          "White sun-cloth over the head; white gömlek, grey cotton sakko, farmer’s trousers, leather knee boots tied with goat-hair cord, and a buckled leather belt.",
+          "A",
+          [51]
+        ],
+        "h": [
+          "Spiti",
+          "A modest two-storey Nicosia house of yellow stone and white, with a gabled roof, balcony, and small street openings; built with stone, concrete, wood and metal.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Kafeneio",
+          "A single-room coffee house with a shaded veranda or built-up pavement and a tree or vine canopy; a low, plain front with timber door and shuttered windows, earth-toned walls and tiled roof.",
+          "B",
+          [37, 42]
+        ],
+        "l": ["Cyprus Government Railway", "Narrow-gauge freight train with locomotive and goods wagons.", "B", [52, 53]],
+        "b": ["", "Cargo ship.", "B", [52, 53]]
+      }
+    },
+    "2000": {
+      "w": {"g": "tee", "c": "#eae0c8", "l": "trouser", "d": "#8a6a4a", "s": "s", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "polo", "c": "#cbbfd0", "l": "shorts", "d": "#8a6a4a", "s": "s", "r": "crop", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#f7f0e0",
+        "r": "flat",
+        "m": "concrete",
+        "o": "wide",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "sash",
+        "x": ["sign", "tab", "lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Roucha",
+          "Cotton T-shirt or light blouse, straight cotton trousers or a plain midi skirt, flat sandals or trainers; uncovered head, loose or tied-back hair, small earrings and little jewellery.",
+          "C",
+          [59, 60]
+        ],
+        "m": [
+          "Roucha",
+          "Light cotton or linen short-sleeved shirt or polo, straight cotton trousers or knee-length shorts, belt, low trainers or leather sandals; bareheaded, short hair, clean-shaven or a close beard.",
+          "C",
+          [61, 62]
+        ],
+        "h": [
+          "Spiti",
+          "Detached one- or two-storey home, rendered masonry in white or cream, flat concrete roof, rectangular aluminum-framed windows, low garden wall and gate.",
+          "C",
+          [57, 58]
+        ],
+        "s": [
+          "Kafeneio",
+          "One-storey old-town café front in pale stone or plaster; broad timber doorway, tall street windows, small sign, potted plants, pavement tables and simple electric wall lamps.",
+          "C",
+          [55, 56]
+        ],
+        "l": [
+          "Lorry",
+          "Rigid two-axle box truck, white cab and body, black tyres, carrying palletized goods.",
+          "C",
+          [63, 64]
+        ],
+        "b": ["", "Ro-ro cargo ship or container vessel.", "C", [63, 64]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "office",
+      "who": [{"g": "write", "h": "pen", "r": "clerk"}, {"g": "serve", "h": "coin", "r": "buyer"}],
+      "th": ["ledger", "ink", "money", "lamp", "cups"],
+      "sky": "day",
+      "snd": ["pen", "paper", "market", "voices"],
+      "at": [35.173, 33.354],
+      "say": {
+        "t": [
+          "",
+          "Cyprus Court Register No. 1: open 42×16-cm folio of white water-patterned paper, Ottoman Turkish hand, compact entries; thick coated-card covers and marbled endpapers.",
+          "B",
+          [27, 28]
+        ],
+        "x": [1, "29 Dhu’l-Hijja 1002 / July 1594: an operating coffeehouse is attested, not its first arrival.", [27, 28]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "who": [
+        {"g": "pour", "h": "tray", "r": "server"},
+        {"g": "drink", "h": "cup", "r": "guest"},
+        {"g": "point", "h": "pot", "r": "keeper"}
+      ],
+      "th": ["fire", "tray", "pot"],
+      "sky": "dusk",
+      "wx": ["wind"],
+      "snd": ["steam", "cups", "steps", "hoe"],
+      "at": [35.125, 33.941],
+      "say": {"x": [0, "1010 AH / 1601 CE; the coffeehouse is in Famagusta’s walled city.", [29, 28]]}
+    },
+    "2": {
+      "in": "home",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0}, {"g": "point", "h": "pot", "w": 0}, {"g": "point", "h": "ledger", "w": 0}],
+      "pm": {
+        "g": "gown",
+        "c": "#433f49",
+        "n": "L",
+        "l": "baggy",
+        "d": "#8a5a38",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "b": 2,
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["ledger", "ink", "lamp"],
+      "sky": "day",
+      "snd": ["pen", "paper", "steps"],
+      "nm": "Nicosia Kadi’s House, Nicosia",
+      "at": [35.173, 33.354],
+      "say": {
+        "p": [
+          "Nicosia Kadi’s House, Nicosia",
+          "A narrow two-storey courtyard house, pale limestone below and plastered adobe above; timber door, small shuttered windows, sloping tiled roof with broad eaves; plain house fronts flank it, uneven stone paving underfoot.",
+          "C",
+          [27, 30]
+        ],
+        "w": [
+          "",
+          "One male kadi-scribe sits upright at a low board, writing; wrapped white cotton turban, pale cotton shirt, dark wool caftan, loose trousers, leather slippers, short beard, reed pen in hand.",
+          "B",
+          [31, 32]
+        ],
+        "t": [
+          "The Nicosia sicil register",
+          "Narrow 15 × 45 cm paper codex, stiff board cover; reed pen, small inkpot, low wooden board and little oil lamp; forearm-length beside the writer.",
+          "B",
+          [33, 34]
+        ],
+        "x": [0, "January 1634 Nicosia record.", [28, 35]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 3,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "worker"}, {"g": "point"}, {"g": "serve", "h": "box"}],
+      "pw": {"g": "blouse", "c": "#ece1c8", "l": "skirt", "d": "#433f49", "n": "M", "r": "bun", "x": [["apron", "#bccbca"]]},
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["apron", "#b7c6b0"]]},
+      "th": ["roaster", "bottle", "fire", "packets", "bike", "basket"],
+      "l_l": {"k": "bike"},
+      "sky": "day",
+      "snd": ["beans", "type", "grinder", "bell"],
+      "nm": "Laikon’s first workshop, 48 Chrysochoou Street, Nicosia",
+      "sg": "Laikon",
+      "at": [35.173, 33.354],
+      "say": {
+        "p": [
+          "Laikon’s first workshop, 48 Chrysochoou Street, Nicosia",
+          "One narrow ground-floor shopfront, pale stone-and-plaster wall, wide timber door and small high window, low sloping roof; similar fronts flank it, rough stone street; inside, one deep workroom opens to daylight.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "Six staff—three men, three women, one Turkish Cypriot: one man cranks the roaster, one mills, one cycles deliveries; women sort, weigh and wrap.",
+          "B",
+          [36, 38]
+        ],
+        "t": [
+          "Second-hand manual drum roaster",
+          "Squat sheet-iron cylinder on a low square brazier, hand crank turning the drum; used stone mill with a turning upper stone; plain, unprinted brown-paper packets, palm-sized.",
+          "C",
+          [39, 40]
+        ],
+        "x": [0, "1948 workshop, 48 Chrysochoou Street, Nicosia.", [36, 39]]
+      }
+    },
+    "4": {
+      "who": [{"g": "drink", "h": "cup", "w": 1}, {"g": "point", "w": 1}],
+      "th": ["cezve", "fire", "tray", "radio"],
+      "sky": "day",
+      "snd": ["voices", "cups"],
+      "say": {
+        "t": [
+          "Briki",
+          "Small long-handled metal coffee pot beside a charcoal brazier; tiny coffee cups and glasses from a cupboard, carried on a tray, with a water glass. Knitting yarn and needles; a television occupies the room.",
+          "B",
+          [41, 42]
+        ]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "who": [
+        {"g": "serve", "h": "cup", "r": "barista"},
+        {"g": "serve", "r": "barista"},
+        {"g": "drink", "h": "cup", "r": "customer"}
+      ],
+      "th": ["espresso", "tray"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "wd": "Brew Lab",
+      "at": [35.167, 33.358],
+      "say": {
+        "t": [
+          "La Marzocco Strada",
+          "Counter-height metal espresso machine with group head and steam wand; hand-brew coffee gear beside it. A small ceramic cup holds the flat white; a cup tray and coffee beans.",
+          "B",
+          [43]
+        ],
+        "x": [0, "2013, Stasikratous 3, Nicosia.", [43, 44]]
+      }
+    }
+  },
+  "f": [
+    [1594, 1634, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire flag", 0],
+    [1922, 1960, "flag-of-cyprus-19221960", "British Cyprus Blue Ensign", 3],
+    [1922, 1960, "civil-ensign-of-cyprus-19221960", "Civil Ensign of Cyprus", 4],
+    [2000, 9999, "flag-of-cyprus", "Flag of Cyprus", 0],
+    [
+      2000,
+      9999,
+      "flag-of-the-turkish-republic-of-northern-cyprus",
+      "Flag of the Turkish Republic of Northern Cyprus",
+      0
+    ],
+    [2000, 9999, "flag-of-turkey", "Flag of Turkey", 0],
+    [2000, 9999, "flag-of-the-united-kingdom", "Flag of the United Kingdom (Akrotiri and Dhekelia)", 0],
+    [2000, 9999, "flag-of-the-united-nations", "Flag of the United Nations (buffer zone)", 0],
+    [2004, 9999, "flag-of-europe", "Flag of the European Union", 0]
+  ]
+}

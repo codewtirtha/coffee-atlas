@@ -1,0 +1,693 @@
+{
+  "iso": "WS",
+  "name": "Samoa",
+  "region": "Oceania",
+  "sub": "Polynesia",
+  "grows": "yes",
+  "culture": "Coffee reached Samoa through German-era introductions and became commercially important from the 1930s. Robusta was planted first, with arabica later, after cyclones reduced older plantings. Today small family farms roast locally, and Apia cafés serve kofe alongside koko and modern espresso drinks.",
+  "cultureSrc": "https://pacificislandliving.com/drink-up/",
+  "growing": "FAOSTAT estimates 12 tonnes of green coffee for 2024, from about 39 hectares, with robusta as the older crop and some arabica.",
+  "growingSrc": "https://beanesis.com/origins/samoa/",
+  "capital": "Apia",
+  "lang": "en-GB",
+  "top": 1742,
+  "intro": {"year": "1932", "sort": 1932, "frm": "sri-lanka", "by": "F. Yahnke"},
+  "beans": [
+    {
+      "n": "Robusta",
+      "sp": "Coffea canephora",
+      "where": "Samoa",
+      "note": "Older Samoan coffee crop; planted widely because it grows readily in lower areas.",
+      "src": "https://beanesis.com/origins/samoa/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Samoa",
+      "note": "Arrived later and is now grown by small family producers, though production has dwindled.",
+      "src": "https://www.samoaobserver.ws/category/samoa/86524",
+      "shape": "arabica"
+    },
+    {
+      "n": "Liberian / Liberica",
+      "sp": "Coffea liberica",
+      "where": "Upolu and Savai'i; WSTEC estates",
+      "note": "Named in 1934 as grown in Samoa; WSTEC's 318 of 333 coffee acres were described as Liberica in 1980.",
+      "src": "https://www.pacificislandsmonthly.com/articles/1934-09-21-nla.obj-311547727/055-samoa-is-becoming.html",
+      "shape": "liberica"
+    },
+    {
+      "n": "Mocca",
+      "where": "Upolu and Savai'i",
+      "note": "Listed among bean varieties grown at various places in Upolu and Savai'i in 1934.",
+      "src": "https://www.pacificislandsmonthly.com/articles/1934-09-21-nla.obj-311547727/055-samoa-is-becoming.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "Arabian",
+      "where": "Upolu and Savai'i",
+      "note": "Listed among bean varieties grown at various places in Upolu and Savai'i in 1934.",
+      "src": "https://www.pacificislandsmonthly.com/articles/1934-09-21-nla.obj-311547727/055-samoa-is-becoming.html",
+      "shape": "arabica"
+    },
+    {"n": "Coffea liberica", "shape": "liberica"},
+    {"n": "Mokka", "shape": "mokka", "par": [["mutation of", "Bourbon"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:aleisa-betham-plantation-samoa",
+      "n": "Aleisa / Betham Plantation",
+      "x": 2.342,
+      "y": -0.527,
+      "area": "Aleisa West, near Apia, Tuamasaga",
+      "alt": "300–900 m on Upolu's inland hills",
+      "lo": 300,
+      "hi": 900,
+      "harvest": "Annual harvest of red cherries; each tree is picked about three to four times.",
+      "proc": "Natural/dry processing, then on-site roasting and grinding.",
+      "vars": "Robusta is the main crop; Arabica is also grown or being introduced.",
+      "cup": "Smooth, rich and slightly sweet; regional notes include mild tropical fruit and cocoa.",
+      "near": "Apia",
+      "lat": -13.83333,
+      "lon": -171.76666,
+      "visit": "Visit Aleisa Coffee on Alafa'alava Road, Aleisa West, to tour the farm, see processing and buy beans.",
+      "src": "https://ownerowner-coffee.com/blog/samoa-upolu/"
+    },
+    {
+      "id": "region:fasitovuta-samoa",
+      "n": "Fasitovuta",
+      "x": 2.342,
+      "y": -0.527,
+      "area": "Fasitovuta, near Apia",
+      "proc": "Dried beans were exported; sun-drying is the local smallholder method.",
+      "vars": "Robusta was planted there from Ceylon seeds in 1932.",
+      "near": "Apia",
+      "lat": -13.83333,
+      "lon": -171.76666,
+      "visit": "No visitor access stated; the source records a 46-acre export farm near Apia.",
+      "src": "https://www.pacificislandsmonthly.com/articles/1959-02-01-nla.obj-331248277/028-his-samoan-coffee-coes.html"
+    },
+    {
+      "id": "region:historical-upolu-savaii-plantations-samoa",
+      "n": "Historical Upolu–Savai'i plantations",
+      "area": "Upolu and Savai'i plantations",
+      "vars": "Arabian, Mocca, Liberian and Robusta were reported as grown at various places.",
+      "near": "Apia",
+      "lat": -13.83333,
+      "lon": -171.76666,
+      "src": "https://www.pacificislandsmonthly.com/articles/1934-09-21-nla.obj-311547727/055-samoa-is-becoming.html",
+      "rough": 1
+    },
+    {
+      "id": "region:tuanaimato-wstec-estate-samoa",
+      "n": "Tuana'imato WSTEC estate",
+      "area": "Tuana'imato estate, Upolu",
+      "proc": "Coffee huller and tower dryer were planned at the estate cocoa factory.",
+      "vars": "Liberica was the main WSTEC coffee variety, with most WSTEC coffee described as poor quality.",
+      "near": "Apia",
+      "lat": -13.83333,
+      "lon": -171.76666,
+      "src": "https://documents1.worldbank.org/curated/en/211421468107941785/pdf/3787000Western00Development0Project.pdf",
+      "rough": 1
+    },
+    {
+      "id": "region:upolu-kofe-samoa-smallholders-samoa",
+      "n": "Upolu Kofe Samoa smallholders",
+      "x": 2.342,
+      "y": -0.527,
+      "area": "Apia outskirts to inland Upolu hills",
+      "alt": "300–900 m",
+      "lo": 300,
+      "hi": 900,
+      "proc": "Organic smallholder production, natural/dry processing.",
+      "vars": "Organic Arabica for smallholders; Robusta remains traditional.",
+      "cup": "Mild tropical fruit, cocoa, gentle sweetness and light body.",
+      "near": "Apia",
+      "lat": -13.83333,
+      "lon": -171.76666,
+      "visit": "No specific public tour stated; the programme involves smallholder families supported by WIBDI.",
+      "src": "https://ownerowner-coffee.com/blog/samoa-upolu/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ws-169e6736",
+      "n": "Aleisa plantation coffee",
+      "ing": "Betham Plantation coffee beans, water or steamed milk, ice for iced versions.",
+      "how": "Pull fresh espresso or slow-steep cold brew; serve black, with milk, over ice or blended.",
+      "src": "https://aleisa-coffee-samoa.yoursite.page/"
+    },
+    {
+      "id": "recipe:ws-7c792229",
+      "n": "Coconut-oil coffee",
+      "ing": "Coffee, virgin coconut oil, cinnamon and ginger powder.",
+      "how": "Blend all together with a hand-held blender; coconut milk can replace oil for a latte-like drink.",
+      "src": "https://www.samoaherbs.com/post/how-i-reduce-the-danger-of-carbohydrates"
+    },
+    {
+      "id": "recipe:ws-8ca49dbd",
+      "n": "Coffee Roaster Samoa house coffee",
+      "ing": "Medium-to-dark roasted coffee blend.",
+      "how": "Brew as espresso or filter coffee; the roast is aimed at smooth, full-bodied cups.",
+      "src": "https://www.coffeeroastersamoa.net/product-page/coffee-beans"
+    },
+    {
+      "id": "recipe:ws-350802d9",
+      "n": "Kofe Haus homegrown coffee",
+      "ing": "Locally grown and roasted coffee beans.",
+      "how": "Roasted on site by the family and served as a café cup; beans can also be bought packaged.",
+      "src": "https://www.samoaobserver.ws/category/samoa/29736"
+    },
+    {
+      "id": "recipe:ws-d745ffba",
+      "n": "Koko Samoa",
+      "ing": "2 cups water, 4 tbsp grated koko Samoa, 4 tbsp sugar",
+      "how": "Boil water, add grated koko, simmer 10–15 minutes, sweeten, swirl so cocoa nibs share, and serve hot.",
+      "src": "https://ultimatehotchocolate.com/2022/09/02/all-about-koko-samoa-samoas-national-hot-chocolate/"
+    },
+    {
+      "id": "recipe:ws-a8da495b",
+      "n": "Koko Samoa coffee",
+      "ing": "Koko Samoa, espresso and fresh coconut cream.",
+      "how": "Combine koko Samoa with espresso and fresh coconut cream, as in the Nourish Brew served by Nourish Cafe in Apia.",
+      "src": "https://www.thecoconet.tv/coco-cookbook/pacific-recipes-and-food-tips/samoa-food-tips-upolu-1/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Drum roaster",
+      "use": "Traditional fire-heated roasting of coffee beans.",
+      "src": "https://www.samoaobserver.ws/category/samoa/86524",
+      "m": "drum"
+    },
+    {
+      "n": "Air roaster",
+      "use": "Faster, controlled roasting for finer ground coffee.",
+      "src": "https://www.samoaobserver.ws/category/samoa/86524",
+      "std": "Drum roaster",
+      "m": "drum"
+    },
+    {
+      "n": "Mug or cup",
+      "use": "Serving hot coffee individually or socially.",
+      "src": "https://sagedatum.com/blogs/languages/what-is-coffee-in-samoan",
+      "std": "Cup, mug or glass",
+      "m": "mug"
+    },
+    {
+      "n": "Espresso machine",
+      "use": "Pulling fresh espresso and milk-based café drinks.",
+      "src": "https://aleisa-coffee-samoa.yoursite.page/",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ws-aleisa_coffee-apia",
+      "n": "Aleisa Coffee",
+      "city": "Apia",
+      "kind": "Farm roastery",
+      "t": "farm",
+      "why": "Single-origin plantation coffee where Betham-family beans are grown, roasted, and served on site.",
+      "order": "Espresso, flat white, or cold brew",
+      "addr": "Alafa'alava Road, Aleisa West",
+      "x": 1.584,
+      "y": -0.73,
+      "lat": -13.86239,
+      "lon": -171.87795,
+      "prec": "venue",
+      "hours": "Mon–Sat 8am–4pm; Sun closed",
+      "web": "http://aleisa-coffee.com/",
+      "said": "Visitors liked seeing coffee grown and processed on-site, with smooth rich brews and a friendly family.",
+      "saidSrc": "https://aleisa-coffee-samoa.yoursite.page/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.862395%2C-171.877955",
+      "src": "https://aleisa-coffee-samoa.yoursite.page/"
+    },
+    {
+      "id": "venue:ws-barefoot_bar_restaurant-fagamalo",
+      "n": "Barefoot Bar & Restaurant",
+      "city": "Fagamalo",
+      "kind": "Resort restaurant",
+      "t": "cafe",
+      "why": "Beachfront Savai'i resort venue serving Betham Plantation coffee with sunset views.",
+      "order": "Samoan-grown Aleisa coffee and a local-ingredient meal",
+      "addr": "Main Coast Road, Fagamalo village",
+      "x": -1.683,
+      "y": 2.22,
+      "lat": -13.44133,
+      "lon": -172.3578,
+      "prec": "venue",
+      "hours": "Resort dining hours; check before visiting",
+      "reach": "Along the main road on Savai'i's northeast coast.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.441328%2C-172.357797",
+      "src": "https://samoapocketguide.com/the-best-places-to-eat-on-savaii-best-restaurants-on-savaii"
+    },
+    {
+      "id": "venue:ws-nourish_cafe-apia",
+      "n": "Nourish Cafe",
+      "city": "Apia",
+      "kind": "Healthy café",
+      "t": "cafe",
+      "why": "Air-conditioned, wheelchair-friendly café with a creative local-ingredient menu and shaded patio.",
+      "order": "Barista coffee, smoothie, or raspberry cheesecake waffles",
+      "addr": "Convent Street",
+      "x": 2.347,
+      "y": -0.526,
+      "lat": -13.83313,
+      "lon": -171.76588,
+      "prec": "venue",
+      "hours": "Mon–Fri 7:30am–3pm; Sat 8am–2pm",
+      "reach": "Behind the Australian High Commission and Immaculate Conception Cathedral.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.833129%2C-171.76588",
+      "src": "https://samoapocketguide.com/best-cafes-in-samoa"
+    },
+    {
+      "id": "venue:ws-cafe_10-apia",
+      "n": "Cafe 10",
+      "city": "Apia",
+      "kind": "Garden-centre café",
+      "t": "cafe",
+      "why": "Hidden garden-centre setting with comfort breakfasts and specialty coffee at fair prices.",
+      "order": "Specialty coffee, eggs Benedict, or tropical salad",
+      "addr": "Lotopa Road",
+      "x": 2.23,
+      "y": -0.561,
+      "lat": -13.83815,
+      "lon": -171.78301,
+      "prec": "address",
+      "hours": "Mon–Fri 7:30am–3pm; Sat 7:30am–1pm",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.838146%2C-171.783014",
+      "src": "https://samoapocketguide.com/best-cafes-in-samoa"
+    },
+    {
+      "id": "venue:ws-forest_cafe-apia",
+      "n": "Forest Cafe",
+      "city": "Apia",
+      "kind": "Highland forest café",
+      "t": "cafe",
+      "why": "Remote 4WD-only forest setting beside a stream, with a secret-waterfall walk nearby.",
+      "order": "Hot coffee, pancake, lasagna, or Samoan souvlaki",
+      "addr": "Cross Island Road, opposite the Baha'i Temple",
+      "x": 2.371,
+      "y": -0.529,
+      "lat": -13.83362,
+      "lon": -171.7624,
+      "prec": "address",
+      "hours": "Wed–Fri 8am–2pm; Sat 8am–4pm; Sun 8am–4pm",
+      "reach": "About 9 km south of Apia on a steep 4WD highland road.",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.833623%2C-171.762396",
+      "src": "https://samoapocketguide.com/best-cafes-in-samoa"
+    },
+    {
+      "id": "venue:ws-pacifica_brew_cafe-apia",
+      "n": "Pacifica Brew Cafe",
+      "city": "Apia",
+      "kind": "Brunch café",
+      "t": "cafe",
+      "why": "Popular Sunday brunch spot with sparkling espresso and a relaxed remote-work atmosphere.",
+      "order": "Tonic Espresso, Moroccan shakshuka, or fruit smoothie",
+      "addr": "Vaitele Street",
+      "x": 2.229,
+      "y": -0.553,
+      "lat": -13.83696,
+      "lon": -171.78322,
+      "prec": "address",
+      "hours": "Tue–Sat 7am–3pm; Sun 7am–5pm; closed Mondays",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.836962%2C-171.783216",
+      "src": "https://samoapocketguide.com/best-cafes-in-samoa"
+    },
+    {
+      "id": "venue:ws-cr2_tamalagi-apia",
+      "n": "CR2 Tamalagi",
+      "city": "Apia",
+      "kind": "Waterfront coffee shop",
+      "t": "cafe",
+      "why": "Harbour-side sister café with a loyal local following and specialty drinks made from scratch.",
+      "order": "Iced long black, iced latte, or specialty black coffee",
+      "addr": "PAM Building, Shop 2, Falealili Street, Tamaligi",
+      "x": 2.374,
+      "y": -0.536,
+      "lat": -13.83461,
+      "lon": -171.76188,
+      "prec": "venue",
+      "hours": "Mon–Fri 6am–1:30pm; Sun 6am–1:30pm; Sat closed",
+      "web": "http://www.coffeeroastersamoa.net/",
+      "reach": "About a 10-minute walk from the cruise terminal or town centre.",
+      "said": "A cruise-day visitor called it the best coffee in Apia, strong, smooth, and close to the terminal.",
+      "saidSrc": "https://wanderlog.com/fr/place/details/16315402/cr2-tamalagi",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.834612%2C-171.761877",
+      "src": "https://wanderlog.com/fr/place/details/16315402/cr2-tamalagi"
+    },
+    {
+      "id": "venue:ws-coffee_roaster_samoa-apia",
+      "n": "Coffee Roaster Samoa",
+      "city": "Apia",
+      "kind": "Specialty roaster-café",
+      "t": "roastery",
+      "why": "Island-roasting café known for bold smooth coffee and vintage airline-seat seating.",
+      "order": "Bill Moore, flat white, or cappuccino",
+      "addr": "IPA Complex, Lalovaea Street",
+      "x": 2.331,
+      "y": -0.549,
+      "lat": -13.83649,
+      "lon": -171.76824,
+      "prec": "venue",
+      "hours": "Mon–Fri 6am–2:30pm; Sat 6am–1:30pm; Sun closed",
+      "web": "http://coffeeroastersamoa.net/",
+      "said": "A self-described coffee snob found excellent espresso, friendly staff, and a relaxed upstairs lounge.",
+      "saidSrc": "https://wanderlog.com/place/details/3199426/coffee-roaster-samoa",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-13.836494%2C-171.768236",
+      "src": "https://wanderlog.com/place/details/3199426/coffee-roaster-samoa"
+    },
+    {
+      "id": "venue:ws-milani_caffe_cakes-apia",
+      "n": "Milani Caffe & Cakes",
+      "city": "Apia",
+      "kind": "Italian-inspired café",
+      "t": "cafe",
+      "why": "Central Apia café pairing Italian-style coffee with an unusually large cake and pastry selection.",
+      "order": "Italian coffee, carrot cake, or pork belly boa bun",
+      "addr": "Corner of Convent Street and the Mall",
+      "x": 2.366,
+      "y": -0.536,
+      "lat": -13.83452,
+      "lon": -171.76309,
+      "prec": "city",
+      "hours": "Mon–Fri 7:30am–2pm; Sat 7:30am–1pm",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Milani%20Caffe%20%26%20Cakes%2C%20Corner%20of%20Convent%20Street%20and%20the%20Mall%2C%20Samoa",
+      "src": "https://samoapocketguide.com/best-cafes-in-samoa"
+    },
+    {
+      "id": "venue:ws-pacific_jewell_garden_cafe-apia",
+      "n": "Pacific Jewell Garden Cafe",
+      "city": "Apia",
+      "kind": "Garden café and gift shop",
+      "t": "cafe",
+      "why": "Tropical garden café beside a gift gallery, with a goldfish-pond setting unique in Apia.",
+      "order": "Coffee, fresh organic juice, bagel, or peppered-tuna salad",
+      "addr": "Levili Boulevard",
+      "x": 2.366,
+      "y": -0.536,
+      "lat": -13.83452,
+      "lon": -171.76309,
+      "prec": "city",
+      "hours": "Mon–Fri 7:30am–4:30pm; Sat 7:30am–2pm; Sun closed",
+      "web": "https://www.pacificjewellsamoa.com/garden-cafe",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Pacific%20Jewell%20Garden%20Cafe%2C%20Levili%20Boulevard%2C%20Samoa",
+      "src": "https://www.samoa.travel/plan-book/activities/pacific-jewell-garden-cafe"
+    }
+  ],
+  "towns": [
+    ["Apia", 2.342, -0.527, 40407],
+    ["Vaitele", 2.074, -0.499, 7972],
+    ["Aleisa", 2.342, -0.527, 0],
+    ["Fagamalo", -1.683, 2.22, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 706.0],
+      ["2015", 844.0],
+      ["2016", 990.0],
+      ["2017", 854.0],
+      ["2018", 1209.0],
+      ["2019", 814.0],
+      ["2020", 0.0],
+      ["2021", 729.0],
+      ["2022", 774.0],
+      ["2023", 911.0]
+    ],
+    "per_capita_consumption": [["2019", 4.13], ["2020", 0.0], ["2021", 3.62], ["2022", 3.84]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Cash first",
+      "d": "Carry tālā for markets and village spots; cards work mainly in Apia hotels and larger restaurants.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "Early hours",
+      "d": "Lunch begins around noon and many local places finish serving by early evening.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "No tipping",
+      "d": "Cafés and restaurants do not expect cash tips; a gift or staff-fund contribution fits better.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "Respect sā",
+      "d": "When the bell or conch marks sā, stop and stay quiet until it ends.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "Sunday closure",
+      "d": "Most cafés, shops and market stalls close for church, family and to'ona'i.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "Try Samoan",
+      "d": "Using kofe, fa'amolemole or fa'afetai is welcomed, even in English-speaking Apia.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    }
+  ],
+  "words": [
+    {
+      "n": "E aunoa ma...",
+      "d": "Without...",
+      "use": "Customise a drink, for example without milk or sugar.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "E fia le tala?",
+      "d": "How much is it?",
+      "use": "Ask the price at a counter or café.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "Fa'afetai tele lava",
+      "d": "Thank you very much.",
+      "use": "Thank staff after service.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "Fa'amolemole",
+      "d": "Please.",
+      "use": "Add politeness to any order.",
+      "src": "https://swap.menu/guides/samoa-food-guide"
+    },
+    {
+      "n": "I le kata",
+      "d": "By card.",
+      "use": "Choose card payment where available.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "I le tupe",
+      "d": "In cash.",
+      "use": "Choose cash payment, common outside Apia.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "Kofe",
+      "d": "Coffee.",
+      "use": "Say it when ordering a coffee drink.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "Le pili, fa'amolemole",
+      "d": "The bill, please.",
+      "use": "Ask for the bill when paying.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "Lenei",
+      "d": "This one.",
+      "use": "Point to a menu item or coffee packet.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    },
+    {
+      "n": "Ou te mana'o i...",
+      "d": "I would like...",
+      "use": "Start a polite drink order.",
+      "src": "https://worldly.academy/words/samoan/ordering"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Pacific Agri-Innovate Competition",
+      "d": "Agriculture and coffee-business pitch competition; Aleisa Coffee won the Samoa round.",
+      "when": "October",
+      "m": 10,
+      "city": "Apia",
+      "x": 2.342,
+      "y": -0.527,
+      "src": "https://pacificagri-innovate.org/2024/11/19/pacific-agri-innovate-competition-2024-samoa/"
+    },
+    {
+      "n": "Teuila Festival Barista Competition",
+      "d": "Technical College baristas compete making espresso, cappuccino and mocha during Teuila Festival.",
+      "when": "September",
+      "m": 9,
+      "city": "Apia",
+      "x": 2.342,
+      "y": -0.527,
+      "src": "https://www.coplare.de/reisetagebuch/samoa-30-08-14-09-13/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "1kg locally roasted coffee at Kofe Haus",
+      "p": "WST $80",
+      "y": 2017,
+      "city": "Vaitele",
+      "src": "https://www.samoaobserver.ws/category/samoa/29736"
+    },
+    {
+      "n": "CCK Cafe Roast Island Gold coffee",
+      "p": "WST $75 per kg; $37.50 per 500g",
+      "y": 2026,
+      "city": "Vaitele",
+      "src": "https://www.grocery10.com/WS/Vaitele/110177747938616/CCK-Samoa%27s-Coffee"
+    },
+    {
+      "n": "Coffee Roaster Samoa beans",
+      "p": "WST $170",
+      "y": 2026,
+      "city": "Apia",
+      "src": "https://www.coffeeroastersamoa.net/product-page/coffee-beans"
+    },
+    {
+      "n": "Cup of coffee at Kofe Haus",
+      "p": "WST $7",
+      "y": 2017,
+      "city": "Vaitele",
+      "src": "https://www.samoaobserver.ws/category/samoa/29736"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Aleisa Coffee",
+      "city": "Aleisa, Apia",
+      "d": "Buy single-origin Betham Plantation beans and try farm-pulled espresso or cold brew.",
+      "src": "https://aleisa-coffee-samoa.yoursite.page/"
+    },
+    {
+      "n": "CCK Samoa Coffee",
+      "city": "Vaitele",
+      "d": "Buy Island Gold Arabica beans or ground coffee from the CCK Coffee Factory.",
+      "web": "https://www.facebook.com/110177747938616/",
+      "src": "https://www.grocery10.com/WS/Vaitele/110177747938616/CCK-Samoa%27s-Coffee"
+    },
+    {
+      "n": "CCK Trading",
+      "city": "Apia",
+      "d": "Buy CCK Samoa Coffee, a traditional island-roast blend marketed as a heritage staple.",
+      "src": "https://www.panipopo.co.nz/products/cck-samoa-coffee"
+    },
+    {
+      "n": "Coffee Roaster Samoa",
+      "city": "Apia",
+      "d": "Buy medium-to-dark roasted beans for espresso or filter; visit the Apia café.",
+      "web": "https://www.coffeeroastersamoa.net/product-page/coffee-beans",
+      "src": "https://www.coffeeroastersamoa.net/product-page/coffee-beans"
+    },
+    {
+      "n": "Kofe Haus",
+      "city": "Vaitele",
+      "d": "Buy a 1kg pack of locally grown, locally roasted coffee and drink a café cup.",
+      "src": "https://www.samoaobserver.ws/category/samoa/29736"
+    }
+  ],
+  "history": [
+    {
+      "n": "First recorded coffee opening",
+      "y": "1882",
+      "s": 1882,
+      "d": "A Ceylon-trained planter opened land for coffee in German Samoa, reporting that coffee planting had not yet started.",
+      "src": "https://jimclifford.ca/the_tropical_agriculturist/a/1882-02/p660-coffee-in-samoa.html"
+    },
+    {
+      "n": "Coffee foundation laid",
+      "y": "1930s",
+      "s": 1930,
+      "d": "Coffee planting in Samoa was established, initially using robusta, according to the article's Bunaa account.",
+      "src": "https://www.samoaobserver.ws/category/samoa/86524"
+    },
+    {
+      "n": "Robusta revival at Fasitovuta",
+      "y": "1932",
+      "s": 1932,
+      "d": "F. Yahnke of Fasitovuta imported disease-resistant Robusta seeds from Ceylon to restart planting after rust and leaf disease.",
+      "src": "https://pacificislandsmonthly.com/articles/1932-10-19-nla.obj-311008548/061-samoa.html"
+    },
+    {
+      "n": "Local coffee in demand",
+      "y": "1934",
+      "s": 1934,
+      "d": "A Pacific Islands Monthly report described local coffee from Upolu and Savai'i, priced 3d–1/- per lb.",
+      "src": "https://www.pacificislandsmonthly.com/articles/1934-09-21-nla.obj-311547727/055-samoa-is-becoming.html"
+    },
+    {
+      "n": "Commercial export and WSTEC first ton",
+      "y": "1959",
+      "s": 1959,
+      "d": "A 46-acre holding near Apia exported dried beans to Australia, and WSTEC produced its first experimental ton.",
+      "src": "https://www.pacificislandsmonthly.com/articles/1959-02-01-nla.obj-331248277/028-his-samoan-coffee-coes.html"
+    },
+    {
+      "n": "CCK roasting begins",
+      "y": "1987",
+      "s": 1987,
+      "d": "CCK Trading began roasting fresh coffee daily in Vaitele.",
+      "src": "https://www.grocery10.com/WS/Vaitele/110177747938616/CCK-Samoa%27s-Coffee"
+    },
+    {
+      "n": "C1 Espresso–WIBDI partnership",
+      "y": "2009",
+      "s": 2009,
+      "d": "WIBDI partnered with C1 Espresso to train families in planting, processing and packaging organic coffee.",
+      "src": "https://www.womeninbusiness.ws/coffee.html"
+    },
+    {
+      "n": "Arabica planting programme",
+      "y": "2011",
+      "s": 2011,
+      "d": "A large Arabica planting programme began with more than 300 families.",
+      "src": "https://www.womeninbusiness.ws/coffee.html"
+    },
+    {
+      "n": "Cyclone damage",
+      "y": "2012",
+      "s": 2012,
+      "d": "Cyclone devastated plantations after the 2009 tsunami had already caused setbacks.",
+      "src": "https://bunaa.de/en/samoa-2/"
+    },
+    {
+      "n": "Coffee Roaster Samoa opens",
+      "y": "2018",
+      "s": 2018,
+      "d": "Phillip Moore opened Coffee Roaster Samoa after returning from New Zealand.",
+      "src": "https://www.coffeeroastersamoa.net/about-4"
+    },
+    {
+      "n": "Aleisa Coffee premium relaunch",
+      "y": "2023",
+      "s": 2023,
+      "d": "Aleisa Coffee began being marketed as a premium Samoan brand after family takeover.",
+      "src": "https://www.samoaobserver.ws/category/columns/104003"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:ws-a8da495b"}
+}

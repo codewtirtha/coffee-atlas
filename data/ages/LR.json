@@ -1,0 +1,640 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "wrap",
+        "c": "#f6f0e1",
+        "p": "stripe",
+        "s": "n",
+        "h": "headwrap",
+        "e": "#f6f0e1",
+        "f": "bare",
+        "x": [["beads", "#4b6fa0"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "m": 1,
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "shutter",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Country-cloth wrapper",
+          "Coarse white cotton with indigo-blue stripes, wrapped below the knees with a loose end crossed over the bosom; matching three-cornered headcloth, hair covered, blue beads.",
+          "B",
+          [55, 56]
+        ],
+        "m": [
+          "",
+          "A long, loose cotton shirt over a cotton cloth wrapped at the loins; usually bareheaded, legs uncovered, with a simple grass-fibre hat only sometimes.",
+          "B",
+          [57]
+        ],
+        "h": [
+          "Hut",
+          "A small round or rectangular dwelling, about 7–8 feet high, mud-daubed walls, steep conical thatch roof, earth-brown walls and a low doorway.",
+          "B",
+          [53, 54]
+        ],
+        "s": [
+          "Store",
+          "A large stone shop or warehouse, one or two storeys, painted front, Venetian-blind shutters, a plain doorway and a wooden-shingle roof.",
+          "B",
+          [51, 52]
+        ],
+        "l": [
+          "Porter",
+          "A person walking with a load balanced on the head or carried on the back along footpaths.",
+          "B",
+          [58, 59]
+        ],
+        "b": ["Dugout canoe", "A narrow wooden boat paddled along the coast and rivers.", "B", [58, 59]]
+      }
+    },
+    "1850": {
+      "w": {"g": "blouse", "c": "#cbbfd0", "l": "wrapskirt", "d": "#4b6fa0", "q": "print", "n": "L", "f": "bare"},
+      "m": {
+        "g": "shirt",
+        "c": "#e3cf9f",
+        "l": "sarong",
+        "d": "#efe4c9",
+        "n": "L",
+        "h": "felt",
+        "e": "#6b5a45",
+        "m": 1,
+        "r": "crop",
+        "f": "bare"
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#b98f50",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Cotton wrapper",
+          "One self-made or imported strip, printed or blue, wrapped at the waist to below the knees; upper body bare.",
+          "A",
+          [63]
+        ],
+        "m": [
+          "Waistcloth",
+          "A cotton cloth or handkerchief loosely fastened around the loins; sometimes a hat woven from grass or plant fibres.",
+          "A",
+          [57]
+        ],
+        "h": [
+          "Village house",
+          "A low round or rectangular timber-and-earth dwelling, steep thatched roof, small doorway and few openings; brown walls and straw roof.",
+          "B",
+          [62, 53]
+        ],
+        "s": [
+          "Store",
+          "A low rectangular trading house with a shaded front veranda, gabled roof, doorway and shuttered windows; timber and brick walls.",
+          "B",
+          [60, 61]
+        ],
+        "l": [
+          "Kinja porter",
+          "A person on foot carrying goods in a long, narrow basket strapped to the shoulders.",
+          "B",
+          [46]
+        ],
+        "b": ["", "Dugout canoe.", "B", [46]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#cbbfd0",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#cbbfd0",
+        "k": 1,
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#eae0c8", "q": "print", "s": "s", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Lappa",
+          "Long wrap skirt tied at the waist, loose matching buppa blouse, vivid printed or tie-dyed cloth, matching headscarf over the hair, dyed leather sandals.",
+          "B",
+          [66, 67]
+        ],
+        "m": [
+          "Via",
+          "Loose round-neck shirt with short or long trousers, in light plain or printed cloth; ordinary, unornamented working clothes.",
+          "B",
+          [66, 68]
+        ],
+        "h": [
+          "Mud house",
+          "Modest, one-storey rectangular bush-pole frame, earth walls, thatch of grass or palm leaves, a door and small window openings; red-brown earth and straw tones.",
+          "B",
+          [64, 65]
+        ],
+        "l": ["Three-to-five-ton light truck", "Cab-and-cargo-bed lorry on rubber tyres.", "B", [69, 70]],
+        "b": ["", "Ocean-going cargo ship.", "B", [69, 70]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#d2b03a",
+        "k": 1,
+        "r": "braid",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Lappa",
+          "Bright printed cotton wrapper tied ankle-length, loose short-sleeved buppa blouse, matching head-tie over braided hair; flat rubber sandals, small earrings.",
+          "B",
+          [73, 74]
+        ],
+        "h": [
+          "Wood-board house",
+          "Compact one-storey rectangle, vertical timber-board walls, pitched zinc-sheet roof, plain door and small windows; weathered brown boards beneath dull silver roofing.",
+          "B",
+          [71, 72]
+        ],
+        "l": [
+          "Cargo truck",
+          "Medium rigid lorry, two axles and six black tires, white cab with blue metal body, carrying sacks.",
+          "B",
+          [75, 76]
+        ],
+        "b": ["Container ship", "Steel-hulled vessel carrying containers.", "B", [75, 76]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "pick", "h": "branch", "w": 0, "r": "picker"},
+        {"g": "pour", "h": "basket", "w": 0, "r": "picker"},
+        {"g": "read", "h": "branch", "w": 0, "r": "planter"}
+      ],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#433f49", "h": "straw", "e": "#dcbd7c", "r": "crop"},
+      "sex": "m",
+      "th": ["basket", "branch"],
+      "sky": "night",
+      "wx": ["mist"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Hicks’s Garden, Monrovia",
+      "at": [6.3, -10.797],
+      "say": {
+        "p": [
+          "Hicks’s Garden, Monrovia",
+          "A small clearing on gently rising ground, coffee rows and fruit trees; front-on, a 24-foot-wide, one-and-a-half-storey brick-and-stone house, steep shingle roof, central door, two shuttered windows, low veranda, bare-earth yard.",
+          "C",
+          [26, 27]
+        ],
+        "w": [
+          "",
+          "Three men: a settler planter inspects a row while two hired pickers gather ripe cherries. They wear rolled-sleeve cotton shirts, dark trousers, broad straw hats and plain leather shoes; each picker holds a shallow basket.",
+          "C",
+          [28, 29]
+        ],
+        "x": [1, "Early-1840s cultivation, not coffee’s arrival.", [28, 30]]
+      }
+    },
+    "1": {
+      "in": "hall",
+      "b": {"n": 8, "p": "block", "w": "plank", "c": "#6b4830", "r": "flat", "o": "arch", "z": "l", "x": ["twr"]},
+      "who": [
+        {"g": "serve", "h": "scoop", "w": 0, "r": "attendant"},
+        {"g": "point", "h": "pot", "w": 0},
+        {"g": "lift", "h": "box", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "tophat",
+        "e": "#4a3b2f",
+        "x": [["frock", "#433f49"], ["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["cups", "trophy"],
+      "th": ["certificate", "medal", "pulper", "crate"],
+      "sky": "day",
+      "snd": ["steps", "voices", "beans", "ship"],
+      "nm": "Agricultural Hall, Philadelphia",
+      "o": "US",
+      "at": [39.978, -75.211],
+      "say": {
+        "p": [
+          "Agricultural Hall, Philadelphia",
+          "An 820-foot timber-and-glass Gothic nave with a 100-foot front, pointed trusses, dark-brown exterior, green roof, central tower and steeple, tall glazed windows and broad entrances; Belmont Avenue beside it, ground rising toward Belmont Mansion and falling to Belmont Valley.",
+          "A",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Ten Liberian boys, students preparing to teach, stood on duty at the display. The men wear dark wool frock coats, waistcoats, white shirts, ties, trousers, leather shoes and top hats; boys wear plain school jackets and trousers.",
+          "C",
+          [33, 34]
+        ],
+        "t": [
+          "Centennial diploma and bronze medal",
+          "A flat paper certificate beside a palm-sized round bronze disk; unhulled beans lie on the display table beside the working coffee huller. The coffee was exhibited, not served.",
+          "B",
+          [35, 36]
+        ],
+        "x": [1, "1876, Philadelphia Centennial Exhibition, not Liberia.", [33, 35]]
+      }
+    },
+    "2": {
+      "in": "home",
+      "b": {
+        "n": 3,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "arch",
+        "x": ["yard", "orn"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "scroll", "w": 0}, {"g": "point", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a5a38", "x": [["frock", "#433f49"], ["vest", "#6f6558"]]},
+      "sex": "m",
+      "th": ["book", "branch"],
+      "sky": "grey",
+      "snd": ["paper", "chairs", "voices"],
+      "nm": "Linnean Society rooms, Burlington House, London",
+      "wd": "On the African Species of Coffea",
+      "o": "GB",
+      "at": [51.509, -0.139],
+      "say": {
+        "p": [
+          "Linnean Society rooms, Burlington House, London",
+          "Broad, three-storey pale-stone Neo-Palladian frontage, central arch, regular windows and low roof behind a parapet; Society rooms occupied courtyard wings; hard-paved court, iron railings at Piccadilly.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Two men: W.P. Hiern reads the Coffea paper; George Bentham chairs. Both wear dark wool frock coats, waistcoats, white shirts, dark ties and trousers, leather shoes; bareheaded indoors, short hair.",
+          "C",
+          [39, 40]
+        ],
+        "t": ["Coffea liberica", "A flat cream journal page bears black botanical lines beside a person.", "B", [41, 42]],
+        "x": [1, "Bull’s name dates to 1874; Hiern’s Linnean account appeared December 1876.", [42, 39]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "arch",
+        "x": ["arc", "col", "ver"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "no": ["crane"],
+      "th": ["sack", "scale", "ledger"],
+      "l_b": {"k": "steamer"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["surf", "ship", "sack", "pen"],
+      "nm": "A.C.S. Warehouse, Monrovia",
+      "at": [6.301, -10.797],
+      "say": {
+        "p": [
+          "",
+          "A.C.S. Warehouse, Monrovia: a long, one-storey whitewashed brick-and-stone store, low pitched roof, arched entrance, broad veranda on colonial pillars and shuttered windows; waterfront buildings stand close on both sides; sandy, unpaved Water Street.",
+          "B",
+          [43, 44]
+        ],
+        "t": [
+          "Liberian coffee",
+          "Coarse jute sacks, roughly waist-high, stitched at the neck; a wooden platform scale with iron beam and weights; porters carry sacks into a surfboat for transfer to a steamship anchored offshore.",
+          "C",
+          [45, 28]
+        ],
+        "x": [1, "Monrovia coffee fell from 18¢/lb in 1892 to 6¢ in 1898, not the stated 1880 comparison.", [30, 46]]
+      }
+    },
+    "7": {
+      "out": "square",
+      "b": {"n": 3, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "serve", "r": "officer"}, {"g": "write", "h": "pen"}],
+      "no": ["roaster"],
+      "th": ["ink", "letter"],
+      "sky": "day",
+      "snd": ["paper", "pen", "street"],
+      "nm": "Ellen Johnson Sirleaf Ministerial Complex, Monrovia",
+      "at": [6.301, -10.797],
+      "say": {
+        "p": [
+          "Ellen Johnson Sirleaf Ministerial Complex, Monrovia",
+          "A broad, three-storey pale concrete ministry block, flat roof, central glazed doors and shaded rectangular windows; paved Tubman Boulevard approach, planted grounds to either side.",
+          "C",
+          [47]
+        ],
+        "x": [0, "2024 application; Coffee Liberica selected, launch followed in 2025.", [48, 49]]
+      }
+    },
+    "8": {
+      "out": "street",
+      "b": {"n": 3, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "l"},
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "minister"}, {"g": "plant", "w": 0, "r": "chief"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a5a38", "s": "s", "r": "crop"},
+      "sex": "m",
+      "th": ["seedling"],
+      "sky": "day",
+      "snd": ["hoe", "beans", "birds", "voices"],
+      "nm": "Ellen Johnson Sirleaf Ministerial Complex, Monrovia",
+      "at": [6.301, -10.797],
+      "say": {
+        "p": [
+          "Ellen Johnson Sirleaf Ministerial Complex, Monrovia",
+          "Broad, three-storey pale concrete offices, flat roof, rows of shaded windows and central doors; paved approach meets planted grounds, with the symbolic tree planted in open soil.",
+          "C",
+          [50, 47]
+        ],
+        "w": [
+          "",
+          "Two principal men: the FAO Director-General speaks; the Agriculture Minister responds and joins the symbolic planting. Dark cotton-blend business suits, white shirts, ties, trousers, polished leather shoes; short uncovered hair.",
+          "C",
+          [49, 50]
+        ],
+        "x": [0, "11 December 2025; Coffea Liberica; Monrovia.", [49, 50]]
+      }
+    }
+  },
+  "f": [
+    [1827, 1847, "flag-of-liberia-18271847", "Flag of the Colony of Liberia", 2.2],
+    [1837, 1845, "flag-of-the-united-states-18371845", "Flag of the United States", 0],
+    [1847, 9999, "flag-of-liberia", "Flag of Liberia", 0],
+    [1876, 1898, "flag-of-liberia", "Flag of Liberia", 0],
+    [2000, 9999, "flag-of-liberia", "Flag of Liberia", 0]
+  ],
+  "far": {
+    "US": {
+      "n": "United States",
+      "r": "Americas",
+      "s": "Northern America",
+      "l": "en",
+      "la": 39.538,
+      "g": "yes",
+      "f": [
+        [1825, 1836, "flag-of-the-united-states-1822-1836", "24-star flag of the United States", 0],
+        [1836, 1836, "flag-of-the-united-states-1836-1837", "25-star flag of the United States", 0],
+        [1850, 1851, "flag-of-the-united-states-18481851", "30-star United States flag", 0],
+        [1851, 1858, "flag-of-the-united-states-18511858", "31-star United States flag", 0],
+        [1858, 1859, "flag-of-the-united-states-18581859", "32-star United States flag", 0],
+        [1859, 1861, "flag-of-the-united-states-18591861", "33-star United States flag", 0],
+        [1861, 1863, "flag-of-the-united-states-18611863", "34-star United States flag", 0],
+        [1863, 1865, "flag-of-the-united-states-18631865", "35-star United States flag", 0],
+        [1865, 1867, "flag-of-the-united-states-18651867", "36-star United States flag", 0],
+        [1867, 1877, "flag-of-the-united-states-18671877", "37-star United States flag", 0],
+        [1877, 1890, "flag-of-the-united-states-18771890", "38-star United States flag", 0],
+        [1890, 1891, "flag-of-the-united-states-18901891", "43-star United States flag", 0],
+        [1891, 1896, "flag-of-the-united-states-18911896", "44-star United States flag", 0],
+        [1896, 1908, "flag-of-the-united-states-18961908", "45-star United States flag", 0],
+        [1898, 1959, "flag-of-hawaii", "Hawaiian territorial flag", 0],
+        [1908, 1911, "flag-of-the-united-states-19081912", "46-star United States flag", 0],
+        [1912, 1959, "flag-of-the-united-states-1912-1959", "United States 48-star flag", 0],
+        [1960, 9999, "flag-of-the-united-states-ddd-f-416e-specifications", "50-star United States flag", 0],
+        [2000, 2026, "flag-of-the-united-states", "Flag of the United States", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {"g": "dress", "c": "#f6f0e1", "n": "L", "h": "straw", "e": "#dcbd7c", "x": [["jacket", "#8a6a4a"]]},
+          "m": {
+            "g": "shirt",
+            "c": "#50719a",
+            "l": "trouser",
+            "d": "#50719a",
+            "h": "cap",
+            "e": "#4a3b2f",
+            "m": 1,
+            "b": 2,
+            "f": "boot",
+            "x": [["frock", "#8a6a4a"], ["vest", "#6f6558"], ["braces", "#50719a"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plank",
+            "c": "#a87a4c",
+            "r": "gable",
+            "m": "wood",
+            "t": "#8a6242",
+            "o": "sash",
+            "x": ["ver"],
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "stone",
+            "c": "#f7f0e0",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["sign", "lamp"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+          "b": {"k": "steamer"},
+          "say": {
+            "w": [
+              "Working-day dress",
+              "A white cotton shirtwaist, high-necked with long sleeves, tucked into a plain long brown or gray wool or linen skirt, with petticoats and a practical fitted jacket; a wide-brimmed straw hat.",
+              "B",
+              [
+                "https://www.jobcarrmuseum.org/blog/what-would-tacoma-wear-fashion-in-the-1890s",
+                "https://asufidmmuseum.asu.edu/learn/articles/1890s-shirtwaist"
+              ]
+            ],
+            "m": [
+              "",
+              "Working man: a durable cotton or flannel shirt, wool or denim trousers held by suspenders, and a simple vest, with a short sack coat if needed; peaked cloth cap, short side-parted hair, moustache or beard, and dark leather ankle boots.",
+              "B",
+              [
+                "https://oureverydaylife.com/mens-fashion-in-the-1890s-12485051.html",
+                "https://rebeccashedd.com/2021/09/17/the-writers-guide-to-1890s-mens-fashion"
+              ]
+            ],
+            "h": [
+              "Worker's cottage",
+              "A small, one- or two-story wood-frame home, clapboard or shingle siding, shingle roof, porch and stair, simple rectangular body, sash windows and street-facing door; modest compared with the city's larger houses.",
+              "B",
+              [
+                "http://pier70sf.org/dogpatch/dp_hist_arch.htm",
+                "https://www.sfheritage.org/wp-content/uploads/2022/07/Haight-Street-Walking-Tour_final-copy.pdf"
+              ]
+            ],
+            "s": [
+              "Café Zinkand",
+              "A ground-floor café in the Spreckels building, separate street entrances, polished white California-marble vestibules, heavy beveled plate-glass doors with sign lettering, and massive hammered wrought-iron electric lanterns on Market Street.",
+              "A",
+              ["https://www.loc.gov/resource/sn85066387/1895-09-01/ed-1?sp=6"]
+            ],
+            "l": [
+              "Horse-drawn freight wagon",
+              "A sturdy harness horse pulling a four-wheeled wooden wagon with iron-rimmed wheels and sacks or crates.",
+              "B",
+              [
+                "https://energyhistory.yale.edu/animal-power",
+                "https://www.nps.gov/articles/the-state-belt-railroad-1890-1993.htm"
+              ]
+            ],
+            "b": [
+              "Steamship",
+              "A coastal vessel carrying freight through San Francisco Bay.",
+              "B",
+              [
+                "https://energyhistory.yale.edu/animal-power",
+                "https://www.nps.gov/articles/the-state-belt-railroad-1890-1993.htm"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

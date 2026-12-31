@@ -1,0 +1,993 @@
+{
+  "iso": "MM",
+  "name": "Myanmar",
+  "region": "Asia",
+  "sub": "South-Eastern Asia",
+  "grows": "yes",
+  "culture": "Coffee arrived in 1885 via missionaries, later reached Shan highlands in the 1930s. Decades of isolation kept output small and neighbor-trade oriented, while tea shops remained central to daily drinking. Since 2015, quality upgrades and specialty exports have boosted Arabica from Shan and Mandalay highlands, with urban cafes now blending traditional sweet coffee and modern espresso culture.",
+  "cultureSrc": "https://www.sucafina.com/apac/origins/myanmar",
+  "growing": "Myanmar produces over 9,000 tonnes of coffee annually, including over 7,000 tonnes Arabica and over 2,000 tonnes Robusta, according to the Myanmar Coffee Association in 2023. Main areas are Shan State, Mandalay Region/Pyin Oo Lwin, Kayin State and Chin State.",
+  "growingSrc": "https://english.news.cn/asiapacific/20230714/a54b3775afd04aefad85813cff318556/c.html",
+  "capital": "Nay Pyi Taw",
+  "lang": "my-MM",
+  "top": 4253,
+  "beans": [
+    {
+      "n": "S-795",
+      "sp": "Arabica",
+      "where": "Northern and Southern Shan State, Mandalay",
+      "note": "Long-established Arabica selection with excellent cupping quality.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica",
+      "where": "Highland Arabica areas",
+      "note": "Rust-resistant Arabica–Robusta hybrid group widely recommended.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Catuai",
+      "sp": "Arabica",
+      "where": "Shan State and Mandalay",
+      "note": "High-yielding, semi-dwarf Arabica common with smallholders.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Caturra Red & Yellow",
+      "sp": "Arabica",
+      "where": "Highland Arabica areas",
+      "note": "Bourbon-mutant Arabica introduced in the 1950s.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "bourbon"
+    },
+    {
+      "n": "Blue Mountain",
+      "sp": "Arabica",
+      "where": "Highland estates",
+      "note": "Tall, open Arabica suited to higher, colder situations.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "typica",
+      "par": [["selected from", "Typica"]]
+    },
+    {
+      "n": "SL34",
+      "sp": "Arabica",
+      "where": "Shan and Mandalay highlands",
+      "note": "Kenyan French Mission selection with large bean and good cup quality.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "sl"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Highland estates",
+      "note": "Compact, hardy Arabica with very good cup quality.",
+      "src": "https://www.sucafina.com/apac/origins/myanmar",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Highland Arabica areas",
+      "note": "Older upright Arabica type still listed among common varieties.",
+      "src": "https://www.sucafina.com/apac/origins/myanmar",
+      "shape": "typica"
+    },
+    {
+      "n": "Robusta",
+      "sp": "Robusta",
+      "where": "Kayin, Bago, Ayeyarwady",
+      "note": "Lowland species dominant in Kayin State and other southern areas.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "robusta"
+    },
+    {
+      "n": "SL-28",
+      "sp": "Arabica",
+      "where": "Ywangan and Pyin Oo Lwin",
+      "note": "Kenyan Bourbon selection introduced in 2004; drought-tolerant, large bean, good cup.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf",
+      "shape": "sl",
+      "par": [["selected from", "Bourbon"], ["selected from", "Tanganyika Drought Resistant"]]
+    },
+    {
+      "n": "SL-6",
+      "sp": "Arabica",
+      "where": "CRIETC Pyin Oo Lwin trials",
+      "note": "Kenyan selection introduced in 2004; reported resistance to Race II rust.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "K-7",
+      "sp": "Arabica",
+      "where": "CRIETC Pyin Oo Lwin trials",
+      "note": "Kenyan French Mission selection introduced in 2004; good yield and cup quality.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf",
+      "shape": "arabica"
+    },
+    {
+      "n": "T-5175",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Costa Rican Catimor line listed among Myanmar Arabica varieties.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "T-8667",
+      "sp": "Arabica",
+      "where": "Pyin Oo Lwin",
+      "note": "Costa Rican Catimor line; Green Land and Pyin Oo Lwin coffees show chocolate, smooth buttery body.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "H-528",
+      "sp": "Arabica",
+      "where": "Pyin Oo Lwin and highland trials",
+      "note": "Catimor selection preferred at CRIETC for high elevation plantings.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf",
+      "shape": "arabica",
+      "par": [["selected from", "Catimor"]]
+    },
+    {
+      "n": "C-1669",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Catimor cross with Villa Sarchi, listed as grown in Myanmar.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica",
+      "par": [["hybrid of", "Catimor"], ["hybrid of", "Villa Sarchi"]]
+    },
+    {
+      "n": "LC-1662",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Catimor selection listed among Myanmar Arabica varieties.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "P-86",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Colombian Catimor selection listed as grown in Myanmar.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "P-88",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Colombian Catimor selection listed as grown in Myanmar.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "P-90",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Colombian Catimor selection listed as grown in Myanmar.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica"
+    },
+    {
+      "n": "H-306",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Catimor back-cross with SL-28, listed among Myanmar varieties.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica",
+      "par": [["hybrid of", "Catimor"], ["hybrid of", "SL-28"]]
+    },
+    {
+      "n": "H-420",
+      "sp": "Arabica",
+      "where": "Myanmar highlands",
+      "note": "Catimor back-cross with Mundo Novo, listed among Myanmar varieties.",
+      "src": "https://www.coffee.org.mm/index.php/en/origin",
+      "shape": "arabica",
+      "par": [["hybrid of", "Catimor"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Arabica",
+      "where": "Pyin Oo Lwin and Shan State",
+      "note": "Planted from Don Pache Estate, Panama, at Pyin Oo Lwin and Shan State; also at Green Land.",
+      "src": "https://sitharcoffee.com/about",
+      "shape": "geisha"
+    },
+    {
+      "n": "SL-27",
+      "sp": "Arabica",
+      "where": "Pyin Oo Lwin",
+      "note": "Grown at Sithar Coffee Farm in Pyin Oo Lwin alongside SL-34 and S-795.",
+      "src": "https://sitharcoffee.com/about",
+      "shape": "arabica"
+    },
+    {"n": "K7", "shape": "arabica", "par": [["selected from", "French Mission"]]},
+    {"n": "LC 1662", "shape": "arabica", "par": [["selected from", "Catimor"]]},
+    {"n": "P 86", "shape": "arabica", "par": [["selected from", "Catimor"]]},
+    {"n": "P 88", "shape": "arabica", "par": [["selected from", "Catimor"]]},
+    {"n": "P 90", "shape": "arabica", "par": [["selected from", "Catimor"]]},
+    {"n": "Red Caturra", "shape": "bourbon", "par": [["form of", "Caturra"]]},
+    {"n": "S795", "shape": "arabica", "par": [["hybrid of", "Kent"], ["hybrid of", "S288"]]},
+    {"n": "SL-34", "shape": "sl", "par": [["selected from", "Bourbon"], ["selected from", "French Mission"]]},
+    {"n": "T 5175", "shape": "arabica"},
+    {"n": "T 8667", "shape": "arabica", "par": [["selected from", "Catimor"]]},
+    {"n": "Yellow Caturra", "shape": "bourbon", "par": [["form of", "Caturra"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:chin-hills-myanmar",
+      "n": "Chin Hills",
+      "x": -1.489,
+      "y": 1.854,
+      "area": "Western Chin Hills near the Indian border; named areas include Min Tut, Kanpetlet, Matupe, Tetain and Phalang.",
+      "alt": "1,200–1,800 m",
+      "lo": 1200,
+      "hi": 1800,
+      "harvest": "November–March",
+      "months": [1, 2, 3, 11, 12],
+      "proc": "Mainly washed.",
+      "vars": "Arabica smallholdings; specific cultivar lists are not detailed.",
+      "cup": "Light, fruity Arabica from remote small plantings.",
+      "near": "Chin (Hakha)",
+      "lat": 22.65,
+      "lon": 93.61667,
+      "visit": "Remote; visit with local guides or coffee-sector contacts.",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/myanmar.html"
+    },
+    {
+      "id": "region:hopong-myanmar",
+      "n": "Hopong",
+      "x": 0.183,
+      "y": 0.857,
+      "area": "Hopong Township, Pa-O Self-Administered Zone, near Taunggyi; communities include Ho Hwayt, Bant Sawk, Long Hay and Nawng Sam Hpu.",
+      "alt": "1,158–1,737 m",
+      "lo": 1158,
+      "hi": 1737,
+      "harvest": "December–March",
+      "months": [1, 2, 3, 12],
+      "proc": "Washed and dry natural at Indigo Mountain and the 2025 cooperative plant.",
+      "vars": "Catuai and Caturra in the Three Khuns group.",
+      "cup": "Star fruit, golden raisin, walnut, biscuit, caramel and citrus in specialty lots.",
+      "near": "Taunggyi",
+      "lat": 20.78919,
+      "lon": 97.03776,
+      "visit": "Cooperative and processor visits are possible via trade contacts; conflict and road access can disrupt travel.",
+      "src": "https://phdcoffee.com/tk-origin"
+    },
+    {
+      "id": "region:kayin-thandaunggyi-myanmar",
+      "n": "Kayin / Thandaunggyi",
+      "x": 0.489,
+      "y": -1.203,
+      "area": "Thandaunggyi Township, Kayin State; sub-townships include Leik Tho, Baw Ga Li and Thandaung.",
+      "alt": "100–600 m",
+      "lo": 100,
+      "hi": 600,
+      "harvest": "October–January",
+      "months": [1, 10, 11, 12],
+      "proc": "Farmers process Robusta naturally; small Arabica quantities are also produced.",
+      "vars": "Mainly Robusta, with small Arabica quantities in nearby villages.",
+      "cup": "Full-bodied, cocoa-like and earthy Robusta, with some small Arabica lots.",
+      "near": "Kayin (Hpa-an)",
+      "lat": 16.88953,
+      "lon": 97.63482,
+      "visit": "Visit via Kayin coffee buyers or farmer groups; the area is on the Thai-border side of the country.",
+      "src": "https://www.kbzmountain.com/coffeeregions"
+    },
+    {
+      "id": "region:mogok-green-land-estate-myanmar",
+      "n": "Mogok / Green Land Estate",
+      "x": -0.103,
+      "y": 1.515,
+      "area": "Thetkan Village on the road between Pyin Oo Lwin and Mogok, near the Mandalay–Northern Shan border.",
+      "alt": "1,127–1,158 m",
+      "lo": 1127,
+      "hi": 1158,
+      "harvest": "December–March",
+      "months": [1, 2, 3, 12],
+      "proc": "Washed with 48-hour fermentation and concrete-patio drying; naturals dry up to 30 days on raised tables.",
+      "vars": "Catimor, SL-34, Caturra, Catuai, Bourbon and Geisha.",
+      "cup": "Award-winning estate coffee; washed lots are bright with cola and plum, naturals are fruit-forward.",
+      "near": "Pyin Oo Lwin",
+      "lat": 22.03501,
+      "lon": 96.45683,
+      "visit": "The 400–450-acre estate is a named producer that hosts buyer and farmer visits.",
+      "src": "https://www.glc.coffee/about/"
+    },
+    {
+      "id": "region:naung-cho-myanmar",
+      "n": "Naung Cho",
+      "x": 0.183,
+      "y": 0.857,
+      "area": "Naung Cho Township, Northern Shan State; site of the historic Chaungwe plantation.",
+      "alt": "Highland area above 1,000 m",
+      "lo": 1000,
+      "harvest": "December–March",
+      "months": [1, 2, 3, 12],
+      "proc": "Washed and natural processing across state-farm and private holdings.",
+      "vars": "S-795 and other highland Arabica plantings.",
+      "cup": "Older Arabica plantings; commercial and specialty samples appear in MCA clusters.",
+      "near": "Shan (Taunggyi)",
+      "lat": 20.78919,
+      "lon": 97.03776,
+      "visit": "Access is more restricted than Pyin Oo Lwin; coordinate through MCA or estate contacts.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf"
+    },
+    {
+      "id": "region:pinlaung-myanmar",
+      "n": "Pinlaung",
+      "x": 0.183,
+      "y": 0.857,
+      "area": "Pinlaung Township, southern Shan State; Behind the Leaf works with 13 Pa-O communities.",
+      "alt": "1,000–1,500 m",
+      "lo": 1000,
+      "hi": 1500,
+      "harvest": "December–March",
+      "months": [1, 2, 3, 12],
+      "proc": "Washed or natural; Behind the Leaf has wet and dry mills",
+      "vars": "Catuai, Caturra and Catimor.",
+      "cup": "Caramel and citrus",
+      "near": "Shan (Taunggyi)",
+      "lat": 20.78919,
+      "lon": 97.03776,
+      "visit": "Arrange visits through the local processor; the area is near Taunggyi and the Pa-O zone.",
+      "src": "https://winrock.org/wp-content/uploads/2019/05/VCRD-Coffee-Value-Chain-20190529.pdf"
+    },
+    {
+      "id": "region:pyin-oo-lwin-myanmar",
+      "n": "Pyin Oo Lwin",
+      "x": -0.103,
+      "y": 1.515,
+      "area": "Pyin Oo Lwin, Mandalay Region; estate cluster near the former British hill station and national research centre.",
+      "alt": "1,000–1,200 m",
+      "lo": 1000,
+      "hi": 1200,
+      "harvest": "December–March",
+      "months": [1, 2, 3, 12],
+      "proc": "Mainly washed at estates and MCG; naturals and honeys also made.",
+      "vars": "S-795, Catuai, Caturra, SL-28, SL-34, T-8667 and Geisha trials.",
+      "cup": "Smooth, chocolate and fruit; washed estate coffees show bright acidity, cola and plum.",
+      "near": "Pyin Oo Lwin",
+      "lat": 22.03501,
+      "lon": 96.45683,
+      "visit": "Visit MCG and estates such as Green Land; the town is a practical base above Mandalay.",
+      "src": "https://kaffeefindr.ch/en/know/producing-countries/myanmar.html"
+    },
+    {
+      "id": "region:ywangan-myanmar",
+      "n": "Ywangan",
+      "x": 0.183,
+      "y": 0.857,
+      "area": "Ywangan Township, Taunggyi District, Danu Self-Administered Zone; villages include Myin Twin, Da La Pin and Paw Saw.",
+      "alt": "1,005–1,601 m",
+      "lo": 1005,
+      "hi": 1601,
+      "harvest": "December–March",
+      "months": [1, 2, 3, 12],
+      "proc": "Sun-dried naturals on raised beds, plus washed and honey at Amayar and Shwe Taung Thu.",
+      "vars": "Catuai dominates, with S-795, Caturra and some Catimor.",
+      "cup": "Clean, sparkling naturals with berries, tropical fruit, honey and chocolate; washed lots are smoother.",
+      "near": "Taunggyi",
+      "lat": 20.78919,
+      "lon": 97.03776,
+      "visit": "One-day coffee tours run from Nyaung Shwe at Inle Lake to Ywangan; check security advice first.",
+      "src": "https://winrock.org/wp-content/uploads/2019/05/VCRD-Coffee-Value-Chain-20190529.pdf"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:mm-fc64872b",
+      "n": "Coconut Americano",
+      "ing": "Fresh coconut water, double-shot espresso and lemon juice.",
+      "how": "Serve iced as a coconut americano.",
+      "src": "https://www.foodpanda.com.mm/restaurant/g34j/la-fika-coffee-g34j"
+    },
+    {
+      "id": "recipe:mm-91420f97",
+      "n": "Iced Lemon Honey Coffee",
+      "ing": "Espresso, fresh lemon and honey.",
+      "how": "Make an espresso-based cold drink with lemon and honey.",
+      "src": "https://www.foodpanda.com.mm/en/restaurant/jd34/coffee-lab-mict-park"
+    },
+    {
+      "id": "recipe:mm-8447eb27",
+      "n": "Khafe Ye / phin black coffee",
+      "ing": "10–12 g finely ground dark-roasted Robusta or Arabica, 150–200 ml near-boiling water, condensed milk or sugar to taste",
+      "how": "Pack fine grounds in a phin over a warm cup, press, bloom 30 seconds, then slowly drip for 3–4 minutes. Serve with sweetener; sip the thick foam first.",
+      "src": "https://allthingsburmese.com/burmese-coffee-recipe-authentic-traditional-brew-guide"
+    },
+    {
+      "id": "recipe:mm-88bdfe17",
+      "n": "Rangoon Latte",
+      "ing": "Espresso, steamed milk, condensed milk and evaporated milk.",
+      "how": "Prepare as an espresso-based coffee and combine the milks for a signature Yangon-style latte.",
+      "src": "https://www.foodpanda.com.mm/en/restaurant/jd34/coffee-lab-mict-park"
+    },
+    {
+      "id": "recipe:mm-d59bb7f4",
+      "n": "Spanish Latte",
+      "ing": "Double-shot espresso, condensed milk and steamed milk.",
+      "how": "Combine espresso with both milks for a sweet, creamy latte.",
+      "src": "https://www.foodpanda.com.mm/restaurant/g34j/la-fika-coffee-g34j"
+    },
+    {
+      "id": "recipe:mm-187b2c62",
+      "n": "Ywangan-style V60 specialty brew",
+      "ing": "16 g medium-ground natural Catuaí, 250 ml water at 95°C",
+      "how": "Bloom 60 g for 45 seconds in a V60, pour to 160 g at 0:45, finish at 250 g by 1:30, swirl, total 2:30–3:00.",
+      "src": "https://pullandpourcoffee.com/brew-guide/myanmar-ga-naing-yar-little-buffalo-coffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Phin / metal filter cone",
+      "use": "Sits over the cup, packs fine grounds and drips strong coffee with thick foam.",
+      "src": "https://allthingsburmese.com/burmese-coffee-recipe-authentic-traditional-brew-guide",
+      "std": "Vietnamese phin",
+      "m": "phin"
+    },
+    {
+      "n": "Metal press disk",
+      "use": "Compacts the grounds in the phin to slow and control the drip.",
+      "src": "https://allthingsburmese.com/burmese-coffee-recipe-authentic-traditional-brew-guide",
+      "m": "portafilter"
+    },
+    {
+      "n": "Fabric sock filter",
+      "use": "Roadside khafe saing style brews dark-roasted coffee through a cloth filter.",
+      "src": "https://magnifyplusresearch.com/whats-in-myanmars-cup-a-field-note-on-beverage-habits-in-2026/",
+      "std": "Cloth filter (coffee sock)",
+      "m": "sock",
+      "l": "kopisock"
+    },
+    {
+      "n": "V60 dripper",
+      "use": "Used for watched hand-drip specialty service at cafes such as Cafe May Myo.",
+      "src": "https://wanderlog.com/place/details/2851909/cafe-may-myo",
+      "std": "Hario V60",
+      "m": "v60"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:mm-goffee_coffee-mandalay",
+      "n": "GOFFEE-COFFEE",
+      "city": "Mandalay",
+      "kind": "Specialty roaster cafe",
+      "t": "roastery",
+      "why": "Described as Mandalay's first self-roasted specialty coffee provider, working directly with Myanmar farmers.",
+      "order": "Drip coffee or mocha",
+      "addr": "No 6, 39th St, 78th–79th St",
+      "x": -0.285,
+      "y": 1.478,
+      "lat": 21.96308,
+      "lon": 96.08563,
+      "prec": "venue",
+      "hours": "Daily 9:00 AM–6:00 PM",
+      "reach": "Street parking noted on listing",
+      "rail": "Shan Su Station (1330 m)",
+      "said": "A couple enjoyed the bright courtyard and found the drip coffee especially flavorful, with friendly staff recommending nearby food.",
+      "saidSrc": "https://www.tripadvisor.com.sg/Restaurant_Review-g295408-d11907998-Reviews-GOFFEE_COFFEE-Mandalay_Mandalay_Region.html",
+      "caution": "Latest evidence is from 2020",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=21.963077%2C96.085635",
+      "src": "https://www.tripadvisor.com.sg/Restaurant_Review-g295408-d11907998-Reviews-GOFFEE_COFFEE-Mandalay_Mandalay_Region.html"
+    },
+    {
+      "id": "venue:mm-hakha_town_coffee_restaurant-hakha",
+      "n": "Hakha Town Coffee Restaurant",
+      "city": "Hakha",
+      "kind": "Chin State cafe",
+      "t": "cafe",
+      "why": "Well-signed Chin State cafe with a terrace for watching town life.",
+      "order": "Hot or cold mocha",
+      "addr": "Hakha Main Road",
+      "x": -1.493,
+      "y": 1.85,
+      "lat": 22.64248,
+      "lon": 93.60842,
+      "prec": "venue",
+      "hours": "8:00 am - 8:00 pm",
+      "web": "https://www.facebook.com/hakhatowncoffeerestaurant/",
+      "reach": "Access is by stairs to the side",
+      "said": "A solo visitor praised the real Chin State coffee, service and small balcony view over the street.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g15671205-d15291801-Reviews-Hakha_Town_Coffee_Restaurant-Hakha_Chin_State.html",
+      "caution": "Latest evidence is from 2019",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.64248%2C93.60842",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g15671205-d15291801-Reviews-Hakha_Town_Coffee_Restaurant-Hakha_Chin_State.html"
+    },
+    {
+      "id": "venue:mm-origin_coffee_roastery-yangon",
+      "n": "Origin Coffee & Roastery",
+      "city": "Yangon",
+      "kind": "Roastery cafe",
+      "t": "roastery",
+      "why": "In-store roastery serves 100% Arabica single-origin coffee sourced from Shan State.",
+      "order": "Burmese latte or single-origin americano",
+      "addr": "Shop 19, The Central Boulevard, corner of Kabar Aye Pagoda Road and Kanbe Road",
+      "x": -0.259,
+      "y": -1.233,
+      "lat": 16.83369,
+      "lon": 96.15543,
+      "prec": "venue",
+      "hours": "Sun 8 AM–10 PM; Mon 9 AM–10 PM; Tue–Sat 8 AM–10 PM",
+      "web": "http://www.facebook.com/originmyanmar/",
+      "bus": "Lann Ni (20 m)",
+      "said": "A visitor found it a comfortable brunch spot with friendly service and a very good noodle dish alongside the coffee.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294191-d20257340-Reviews-Origin_Coffee_Roastery-Yangon_Rangoon_Yangon_Region.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=16.833693%2C96.155426",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294191-d20257340-Reviews-Origin_Coffee_Roastery-Yangon_Rangoon_Yangon_Region.html"
+    },
+    {
+      "id": "venue:mm-pink_headed_duck_cafe-indawgyi",
+      "n": "Pink Headed Duck Café",
+      "city": "Yangon",
+      "kind": "Lakeside community cafe",
+      "t": "cafe",
+      "why": "Open-air lakeside teak-house cafe in Kachin using reclaimed timber, local textiles and community profit sharing.",
+      "order": "Sawbwa Coffee with homemade pie",
+      "addr": "61A Yawmingyi Street, Dagon Township, Yangon",
+      "x": -0.181,
+      "y": 3.131,
+      "lat": 25.09372,
+      "lon": 96.29041,
+      "prec": "venue",
+      "hours": "Daily 7:00 AM–7:00 PM",
+      "web": "https://www.facebook.com/pinkheadedduckcafe/",
+      "reach": "Reach Indawgyi from Yangon or Mandalay by bus or train, or fly to Myitkyina then take about a four-hour car ride.",
+      "caution": "Latest evidence is from 2020",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=25.093724%2C96.290413",
+      "src": "https://www.myanmarmix.com/en/articles/eating-homemade-pie-helps-the-local-community-at-this-lakeside-cafe"
+    },
+    {
+      "id": "venue:mm-bless_bear_coffee-mandalay",
+      "n": "Bless Bear Coffee",
+      "city": "Mandalay",
+      "kind": "Roastery cafe",
+      "t": "roastery",
+      "why": "Cozy roastery cafe near Mandalay University of Foreign Language with in-house roasting and regional blends.",
+      "order": "Specialty flat white or vanilla latte",
+      "addr": "X46G+JPG",
+      "x": -0.265,
+      "y": 1.477,
+      "lat": 21.96156,
+      "lon": 96.12683,
+      "prec": "venue",
+      "hours": "Mon–Sat 9 AM–5 PM; Sunday closed",
+      "rail": "Yin Pyan Station (1350 m)",
+      "said": "Reviewers praised the Korean-style interior, in-house hand-drip roasting and the owner's knowledge of Myanmar coffee blends.",
+      "saidSrc": "https://wanderlog.com/place/details/1507523/bless-bear-coffee",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=21.961562%2C96.126828",
+      "src": "https://wanderlog.com/place/details/1507523/bless-bear-coffee"
+    },
+    {
+      "id": "venue:mm-cafe_may_myo-pyin_oo_lwin",
+      "n": "Cafe' May Myo",
+      "city": "Pyin Oo Lwin",
+      "kind": "Hill-station specialty cafe",
+      "t": "cafe",
+      "why": "Quaint Pyin Oo Lwin cafe known for local roasting and visible V60 brewing.",
+      "order": "Signature hand-drip V60 coffee",
+      "addr": "Near Hotel Hnin Si Khaing, 6th Street",
+      "x": -0.099,
+      "y": 1.512,
+      "lat": 22.02892,
+      "lon": 96.46582,
+      "prec": "venue",
+      "hours": "Daily 8:30-18:30",
+      "web": "http://facebook.com/cafemaymyo",
+      "reach": "Near Hotel Hnin Si Khaing",
+      "rail": "Pyin Oo Lwin Station (870 m)",
+      "bus": "maymyo (140 m)",
+      "said": "Visitors praised the locally roasted V60 coffee, friendly owners and the chance to watch brewing in a cozy hilltown setting.",
+      "saidSrc": "https://wanderlog.com/place/details/2851909/cafe-may-myo",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=22.028916%2C96.465823",
+      "src": "https://wanderlog.com/place/details/2851909/cafe-may-myo"
+    },
+    {
+      "id": "venue:mm-the_little_mushroom_coffee-mandalay",
+      "n": "The Little Mushroom Coffee",
+      "city": "Mandalay",
+      "kind": "Cozy cafe",
+      "t": "cafe",
+      "why": "Wooden, book-lined cafe with charming decorations and a relaxed brunch atmosphere.",
+      "order": "Cappuccino with garlic bread",
+      "addr": "61 corner, 35th St",
+      "x": -0.272,
+      "y": 1.48,
+      "lat": 21.96725,
+      "lon": 96.1138,
+      "prec": "venue",
+      "hours": "Daily 8:00 AM–5:30 PM",
+      "rail": "Yin Pyan Station (410 m)",
+      "said": "Guests liked the aromatic cappuccino, crispy garlic bread, board games and relaxed outdoor seating.",
+      "saidSrc": "https://wanderlog.com/place/details/1507519/the-little-mushroom-coffee",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=21.967247%2C96.113799",
+      "src": "https://wanderlog.com/place/details/1507519/the-little-mushroom-coffee"
+    },
+    {
+      "id": "venue:mm-brew_hustle_specialty_coffee-mandalay",
+      "n": "Brew Hustle Specialty Coffee",
+      "city": "Mandalay",
+      "kind": "Specialty coffee bar",
+      "t": "cafe",
+      "why": "Training hub and community space focused on brewing science, cupping and professional coffee education.",
+      "order": "Manual brew or specialty espresso",
+      "addr": "103 x 65 Conner",
+      "x": -0.28,
+      "y": 1.493,
+      "lat": 21.99149,
+      "lon": 96.09695,
+      "prec": "city",
+      "hours": "Daily 8:00 AM–6:00 PM",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Brew%20Hustle%20Specialty%20Coffee%2C%20103%20x%2065%20Conner%2C%20Myanmar",
+      "src": "https://coffeecouple.coffee/cafes"
+    },
+    {
+      "id": "venue:mm-coffee_couple_specialty_coffee-pyin_oo_lwin",
+      "n": "Coffee Couple Specialty Coffee",
+      "city": "Pyin Oo Lwin",
+      "kind": "Specialty cafe and academy",
+      "t": "cafe",
+      "why": "Flagship combines roasting, cupping, quality control, barista education and farm-to-cup coffee experiences.",
+      "order": "Specialty espresso or brewed coffee",
+      "x": -0.099,
+      "y": 1.514,
+      "lat": 22.03314,
+      "lon": 96.46673,
+      "prec": "city",
+      "hours": "Daily 7:00 AM–5:00 PM",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Coffee%20Couple%20Specialty%20Coffee%2C%20Pyin%20Oo%20Lwin%2C%20Myanmar",
+      "src": "https://coffeecouple.coffee/cafes"
+    },
+    {
+      "id": "venue:mm-hornbill_chin_coffee_mindat-mindat",
+      "n": "Hornbill Chin Coffee Mindat",
+      "city": "Mindat",
+      "kind": "Chin coffee cafe",
+      "t": "cafe",
+      "why": "Locally owned Chin State cafe serving authentic local coffee and souvenir beans.",
+      "order": "Local coffee and snacks",
+      "addr": "Main Road, A Nauh Ward, Mindat township",
+      "x": -1.409,
+      "y": 1.096,
+      "lat": 21.219,
+      "lon": 93.80808,
+      "prec": "city",
+      "hours": "10:00 AM–8:00 PM",
+      "said": "The listed review highlight notes friendly staff and owner.",
+      "saidSrc": "https://www.mylocalpassion.com/restaurants/hornbill-chin-coffee-mindat",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Hornbill%20Chin%20Coffee%20Mindat%2C%20Main%20Road%2C%20A%20Nauh%20Ward%2C%20Mindat%20township%2C%20Myanmar",
+      "src": "https://www.mylocalpassion.com/restaurants/hornbill-chin-coffee-mindat"
+    }
+  ],
+  "towns": [
+    ["Mandalay", -0.286, 1.484, 1208099],
+    ["Myeik", 0.999, -3.549, 173298],
+    ["Taunggyi", 0.183, 0.857, 160115],
+    ["Pyin Oo Lwin", -0.103, 1.515, 117303],
+    ["Hakha", -1.492, 1.851, 24926],
+    ["Mindat", -1.409, 1.096, 0],
+    ["Yangon", -0.181, 3.131, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 23404.0],
+      ["2015", 35774.0],
+      ["2016", 32780.0],
+      ["2017", 23461.0],
+      ["2018", 21723.0],
+      ["2019", 18489.0],
+      ["2020", 13344.0],
+      ["2021", 16733.0],
+      ["2022", 17684.0],
+      ["2023", 21232.0]
+    ],
+    "per_capita_consumption": [["2019", 0.25], ["2020", 0.16], ["2021", 0.19], ["2022", 0.22]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Eat-and-count billing",
+      "d": "Only the snacks actually eaten are billed; staff count empty plates rather than taking a full menu order.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "Free green tea",
+      "d": "A thermos of plain green tea arrives free and acts as a palate cleanser before the main order.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "Kettle refills",
+      "d": "Tables are set with small cups and a kettle; hot water refills are expected rather than a new paid drink.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "Sweetness code",
+      "d": "Coffee is often sweet and milky by default; ask for less sugar or no sugar if you want it stronger.",
+      "src": "https://magnifyplusresearch.com/whats-in-myanmars-cup-a-field-note-on-beverage-habits-in-2026/"
+    },
+    {
+      "n": "Teashop socialising",
+      "d": "Teashops are neighbourhood social spaces where people sit low, chat for hours and share snacks.",
+      "src": "https://www.irrawaddy.com/features/coffee-culture-grows-in-rangoon.html"
+    },
+    {
+      "n": "Waiter call",
+      "d": "Call staff with a lip-kissing sound or “nyi lay”; it is the normal teashop way to get service.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    }
+  ],
+  "words": [
+    {
+      "n": "a cho shaw pay ba",
+      "d": "Less sweet, please.",
+      "use": "Reduce sweetness in coffee or tea.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "kaw-pi / kaw-PHI",
+      "d": "Coffee.",
+      "use": "Basic word for coffee at tea shops and cafés.",
+      "src": "https://worldly.academy/words/burmese/ordering"
+    },
+    {
+      "n": "kawfi mi / Coffee me",
+      "d": "Black coffee.",
+      "use": "Order plain or black coffee.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "lo chin ba deh",
+      "d": "I would like…",
+      "use": "Polite way to state a coffee order.",
+      "src": "https://worldly.academy/words/burmese/ordering"
+    },
+    {
+      "n": "ma pa ne",
+      "d": "Without…",
+      "use": "Exclude an ingredient, e.g. tha gya ma pa ne.",
+      "src": "https://worldly.academy/words/burmese/ordering"
+    },
+    {
+      "n": "nyi lay",
+      "d": "Little brother.",
+      "use": "Call a young teashop waiter.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "pay ba",
+      "d": "Please give me.",
+      "use": "Counter ordering formula, e.g. coffee one cup pay ba.",
+      "src": "https://worldly.academy/words/burmese/ordering"
+    },
+    {
+      "n": "ta khwet pay ba",
+      "d": "One cup, please.",
+      "use": "Order a single cup of a drink.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "tha gya ma hte ne",
+      "d": "No sugar, please.",
+      "use": "Ask for coffee without sugar.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    },
+    {
+      "n": "yay nway gyan",
+      "d": "Plain green tea.",
+      "use": "The free green tea placed on tables.",
+      "src": "https://koilingua.com/en/burmese-phrasebook/tea-shop-lahpet-yay-hsaing-burmese-phrasebook"
+    }
+  ],
+  "fests": [
+    {
+      "n": "2026 Myanmar Coffee Festival",
+      "d": "Myanmar Coffee Festival and National Barista Championship with cupping, panels and finals.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "Yangon",
+      "x": -0.259,
+      "y": -1.248,
+      "src": "https://www.coffeeyo.com/en/myanmars-best-coffee-and-baristas-gather-at-2026-yangon-coffee-festival/"
+    },
+    {
+      "n": "Coffee Mania Festival Myanmar × PCA",
+      "d": "MCA and Gusto event with roasting, mixology, latte art and brewing competitions.",
+      "when": "February 2026",
+      "m": 2,
+      "city": "Yangon",
+      "x": -0.259,
+      "y": -1.248,
+      "src": "https://elevenmyanmar.com/news/yangon-hosts-coffee-mania-festival-myanmar-x-pca-coffee-competition-2026"
+    },
+    {
+      "n": "Myanmar Coffee Festival 2026",
+      "d": "MCA festival with national cupping awards, cherry contest, tastings and Shan coffee booths.",
+      "when": "November 2026",
+      "m": 11,
+      "city": "Taunggyi",
+      "x": 0.183,
+      "y": 0.857,
+      "src": "https://myanmarbusinessjournal.com/articles/taunggyi-coffee-festival-cupping-cherry-lots"
+    },
+    {
+      "n": "PCA Coffee Competition",
+      "d": "Professional Coffee Athletics competition at Kan Thar Yar Centre, sponsored by Sitha Coffee.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Yangon",
+      "x": -0.259,
+      "y": -1.248,
+      "src": "https://moi.gov.mm/moi%3aeng/index.php/news/21948"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Americano at Coffee Club, upper limit quoted by a customer",
+      "p": "up to US$2",
+      "y": 2022,
+      "city": "Yangon",
+      "src": "https://www.coffeetalk.com/daily-dose/from-origin/01-2022/91422/"
+    },
+    {
+      "n": "Cappuccino at a normal coffee shop",
+      "p": "12,000–15,000 kyat",
+      "y": 2026,
+      "city": "Yangon",
+      "src": "https://magnifyplusresearch.com/whats-in-myanmars-cup-a-field-note-on-beverage-habits-in-2026/"
+    },
+    {
+      "n": "Specialty third-wave latte",
+      "p": "3,500–5,500 kyat",
+      "y": 2026,
+      "city": "Yangon",
+      "src": "https://yangonwave.com/yangon-coffee-shop-prices-guide/"
+    },
+    {
+      "n": "Traditional teashop coffee or coffee mix",
+      "p": "500–1,000 kyat",
+      "y": 2026,
+      "city": "Yangon",
+      "src": "https://yangonwave.com/yangon-coffee-shop-prices-guide/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Genius Coffee",
+      "city": "Yangon / Ywar Ngan",
+      "d": "Buy 100% Arabica ground coffee or Blue Pond whole-bean specialty coffee.",
+      "web": "https://www.geniuscoffee.info/",
+      "src": "https://www.geniuscoffee.info/product.html"
+    },
+    {
+      "n": "Mandalay Coffee Group",
+      "city": "Pyin Oo Lwin",
+      "d": "Buy washed or natural Ywangan, Pyin Oo Lwin and Mogok Arabica green coffees.",
+      "web": "https://mcg.coffee/",
+      "src": "https://mcg.coffee/green-coffees/"
+    },
+    {
+      "n": "Sawbwa Coffee",
+      "city": "Yangon",
+      "d": "Buy light-medium Shan Artisan Selection beans or ground coffee for espresso and filter.",
+      "web": "https://www.sawbwacoffee.com/",
+      "src": "https://www.sawbwacoffee.com/products/artisan-selection"
+    },
+    {
+      "n": "Shan Terra Coffee",
+      "city": "Pyin Oo Lwin / Shan State",
+      "d": "Buy washed, honey or natural Hopong, Ywa Ngan and Pyin Oo Lwin lots.",
+      "web": "https://www.shanterracoffee.com/",
+      "src": "https://www.shanterracoffee.com/"
+    },
+    {
+      "n": "Sithar Coffee",
+      "city": "Pyin Oo Lwin / Yangon",
+      "d": "Buy Pyin Oo Lwin specialty single-origin green beans or the Luigi Lupi espresso blend.",
+      "web": "https://www.sitharcoffee.com/",
+      "src": "https://www.sitharcoffee.com/products"
+    }
+  ],
+  "history": [
+    {
+      "n": "First plantings",
+      "y": "1885",
+      "s": 1885,
+      "d": "Missionary-led coffee growing began at Myeik and Dawei, with Karen-area Robusta also established.",
+      "src": "https://www.coffee.org.mm/index.php/en/who-we-are/about-myanmar"
+    },
+    {
+      "n": "First trial plantings",
+      "y": "1885",
+      "s": 1885,
+      "d": "Forest-service trial gardens opened at Myeik and Dawei on the Tenasserim coast; coffee leaf rust soon closed them.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf"
+    },
+    {
+      "n": "Arabica introduction",
+      "y": "1930",
+      "s": 1930,
+      "d": "Catholic missionaries introduced Arabica to southern and northern Shan State and Pyin Oo Lwin.",
+      "src": "https://www.coffee.org.mm/index.php/en/who-we-are/about-myanmar"
+    },
+    {
+      "n": "Arabica reaches the highlands",
+      "y": "1930",
+      "s": 1930,
+      "d": "Roman Catholic missionaries introduced Arabica to Southern Shan, Northern Shan and Pyin Oo Lwin.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf"
+    },
+    {
+      "n": "Chaungwe plantation",
+      "y": "1930–1934",
+      "s": 1930,
+      "d": "Chaungwe plantation was established in Naung Cho township, Northern Shan State.",
+      "src": "https://www.coffee.org.mm/index.php/en/who-we-are/about-myanmar"
+    },
+    {
+      "n": "First tonnage report",
+      "y": "1935/36",
+      "s": 1935,
+      "d": "National production reached 268 tons, with 175 tons exported and 108 tons roasted ground.",
+      "src": "https://www.coffee.org.mm/index.php/en/who-we-are/about-myanmar"
+    },
+    {
+      "n": "State farm era",
+      "y": "1968–1994",
+      "s": 1968,
+      "d": "Ministry of Industry 1 managed state farms including Chaungwe and Pwe Daung.",
+      "src": "https://www.coffee.org.mm/index.php/en/who-we-are/about-myanmar"
+    },
+    {
+      "n": "UN drug-replacement project",
+      "y": "1987",
+      "s": 1987,
+      "d": "UNDCP supported coffee as a poppy-replacement crop in Southern and Northern Shan States.",
+      "src": "https://www.fao.org/4/ae938e/ae938e.pdf"
+    },
+    {
+      "n": "Expansion strategy",
+      "y": "1998",
+      "s": 1998,
+      "d": "Government strategy targeted extending Arabica cultivation toward 100,000 acres.",
+      "src": "https://www.coffee.org.mm/index.php/en/who-we-are/about-myanmar"
+    },
+    {
+      "n": "Myanmar Coffee Association founded",
+      "y": "2014",
+      "s": 2014,
+      "d": "Mandalay Coffee Group members founded the Myanmar Coffee Association in Pyin Oo Lwin.",
+      "src": "https://www.pxlroasters.com/en/pays-myanmar.html"
+    },
+    {
+      "n": "First specialty export",
+      "y": "2016",
+      "s": 2016,
+      "d": "Atlas Coffee Importers bought the first major specialty export, about 30–36 tonnes, from MCG and Ywangan villages.",
+      "src": "https://www.pxlroasters.com/en/pays-myanmar.html"
+    }
+  ],
+  "ritual": {"k": "phin", "recipe": "recipe:mm-8447eb27"}
+}

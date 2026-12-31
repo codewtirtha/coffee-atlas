@@ -1,0 +1,717 @@
+{
+  "iso": "ER",
+  "name": "Eritrea",
+  "region": "Africa",
+  "sub": "Eastern Africa",
+  "grows": "small",
+  "culture": "Eritrea’s buna ceremony is a slow, hour-long hospitality ritual: green beans are washed, roasted, hand-ground, boiled in a clay jebena with ginger, and drunk in three rounds—awel, kalay, bereka—amid frankincense and popcorn.",
+  "cultureSrc": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+  "growing": "Eritrea’s Ministry of Agriculture 2022 report recorded 52 hectares of coffee producing 3 tons, mainly in highland and escarpment areas such as the Green Belt, Semenawi Bahri and Debubawi Bahri.",
+  "growingSrc": "https://faolex.fao.org/docs/pdf/eri243394.pdf",
+  "capital": "Asmara",
+  "lang": "en-GB",
+  "top": 2377,
+  "intro": {"year": "late 1800s", "sort": 1890, "frm": "yemen", "by": "Italian settlers"},
+  "beans": [
+    {
+      "n": "Arabica",
+      "sp": "Coffea arabica",
+      "where": "Ghinda, between Asmara and Massawa",
+      "note": "Grown mainly in Ghinda’s misty eastern-escarpment Green Belt under shade trees; harvest October–January.",
+      "src": "https://plizio.com/en/eritrea/er-sk/ghinda-coffee-plantations/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Ennaria",
+      "sp": "Arabica",
+      "where": "Eastern slopes of Eritrea",
+      "note": "Judged the most suitable race cultivated in Italian-era Eritrea; also listed as Eritrean export coffee.",
+      "src": "https://www.treccani.it/enciclopedia/caffe_%28Enciclopedia-Italiana%29/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Moka",
+      "sp": "Arabica",
+      "where": "Eastern slopes of Eritrea",
+      "note": "Named among Eritrean coffee races during the colonial cultivation period.",
+      "src": "https://www.treccani.it/enciclopedia/caffe_%28Enciclopedia-Italiana%29/",
+      "shape": "mokka"
+    },
+    {
+      "n": "Harrar Zeghiè",
+      "sp": "Arabica",
+      "where": "Eastern slopes of Eritrea",
+      "note": "Named as a cultivated race in Eritrea and listed among Eritrean export samples.",
+      "src": "https://www.treccani.it/enciclopedia/caffe_%28Enciclopedia-Italiana%29/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Long Berry",
+      "sp": "Arabica",
+      "where": "Eastern slopes of Eritrea",
+      "note": "Named among the coffee races cultivated in Eritrea.",
+      "src": "https://www.treccani.it/enciclopedia/caffe_%28Enciclopedia-Italiana%29/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Al-Harari",
+      "where": "Eritrea generally",
+      "note": "Described as one of the best varieties of Eritrean coffee in a cultural overview.",
+      "src": "https://shabait.com/2010/11/05/the-art-of-eritrean-coffee/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Al-Luqmati",
+      "where": "Eritrea generally",
+      "note": "Described as one of the best varieties of Eritrean coffee in a cultural overview.",
+      "src": "https://shabait.com/2010/11/05/the-art-of-eritrean-coffee/",
+      "shape": "arabica"
+    },
+    {"n": "Mokka", "shape": "mokka", "par": [["mutation of", "Bourbon"]]}
+  ],
+  "regions": [
+    {
+      "id": "region:debub-highlands-eritrea",
+      "n": "Debub highlands",
+      "x": -1.158,
+      "y": -0.373,
+      "area": "Mendefera, Dekemhare, Adi Keyh and Senafe highlands.",
+      "alt": "1,500–3,000 m central highlands.",
+      "lo": 1500,
+      "hi": 3000,
+      "harvest": "Western-lowland coffee harvest reported to finish by February.",
+      "months": [2],
+      "near": "Mendefera",
+      "lat": 14.88722,
+      "lon": 38.81528,
+      "visit": "Use Mendefera or Adi Keyh as bases; travel permits outside Asmara are required.",
+      "src": "https://www.habeshabiz.com/blog/seasons-of-eritrea-complete-climate-weather-guide"
+    },
+    {
+      "id": "region:eastern-slopes-including-keren-eritrea",
+      "n": "Eastern slopes, including Keren",
+      "x": -1.584,
+      "y": 0.723,
+      "area": "Eastern-slope strip between the highland plateau and Red Sea plains; irrigated plants near Keren.",
+      "alt": "1,100–1,800 m on the eastern slopes.",
+      "lo": 1100,
+      "hi": 1800,
+      "harvest": "Cherries mature December–January.",
+      "months": [1, 12],
+      "proc": "No irrigation or shading needed on the eastern slopes; Keren plants were irrigated.",
+      "vars": "Ennaria, Moka, Harrar Zeghiè and Long Berry.",
+      "near": "Keren",
+      "lat": 15.77792,
+      "lon": 38.45107,
+      "visit": "Keren is a permitted overland destination from Asmara; coffee plots are not tour-specific.",
+      "src": "https://www.treccani.it/enciclopedia/caffe_%28Enciclopedia-Italiana%29/"
+    },
+    {
+      "id": "region:ghinda-green-belt-eritrea",
+      "n": "Ghinda Green Belt",
+      "x": -1.018,
+      "y": 0.18,
+      "area": "Ghinda and Nefasit on the eastern escarpment between Asmara and Massawa.",
+      "alt": "About 900 m at Ghinda.",
+      "lo": 900,
+      "hi": 900,
+      "harvest": "October to January.",
+      "months": [1, 10, 11, 12],
+      "proc": "Small family production for local markets",
+      "vars": "Arabica only; no cultivar named.",
+      "near": "Asmara",
+      "lat": 15.33805,
+      "lon": 38.93184,
+      "visit": "View terraced plots from the Ghinda–Nefasit road; farmers may show plantations.",
+      "src": "https://plizio.com/en/eritrea/er-sk/ghinda-coffee-plantations/"
+    },
+    {
+      "id": "region:gura-and-godofelassi-highlands-eritrea",
+      "n": "Gura and Godofelassi highlands",
+      "area": "Gura and Godofelassi highlands.",
+      "alt": "Suitable highland terrain",
+      "vars": "Arabica introduced from Yemen.",
+      "near": "Asmara",
+      "lat": 15.33805,
+      "lon": 38.93184,
+      "visit": "Historic early settlement-farming area; no modern tour details given.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition",
+      "rough": 1
+    },
+    {
+      "id": "region:halhal-molobso-anseba-eritrea",
+      "n": "Halhal–Molobso, Anseba",
+      "x": -1.584,
+      "y": 0.723,
+      "area": "Halhal sub-zone and Molobso, about 47 km from Keren in Anseba.",
+      "near": "Keren",
+      "lat": 15.77792,
+      "lon": 38.45107,
+      "visit": "Reach by road from Keren; pilot plots and farmer plantings are the focus.",
+      "src": "https://shabait.com/2013/01/18/halhal-promising-development-in-coffee-cultivation/"
+    },
+    {
+      "id": "region:merara-filfil-fagena-experimental-area-eritrea",
+      "n": "Merara–Filfil–Fagena experimental area",
+      "area": "Filfil, Merara and Fagena on the eastern slopes.",
+      "near": "Asmara",
+      "lat": 15.33805,
+      "lon": 38.93184,
+      "visit": "Historic Italian experimental-station area; access not described.",
+      "src": "https://www.maitacli.it/eritrean/eritrea-nostra/366-eritrea-nostra-del-regime-dei-suoli-1889-1949",
+      "rough": 1
+    },
+    {
+      "id": "region:red-sea-and-gash-barka-coffee-farms-eritrea",
+      "n": "Red Sea and Gash-Barka coffee farms",
+      "x": -2.608,
+      "y": -0.094,
+      "area": "Semenawi Bahri and Debubawi Bahri rain-fed; Ali Gedr under Gash River irrigation.",
+      "proc": "Rain-fed in the two Red Sea regions; Gash River irrigation at Ali Gedr.",
+      "near": "Gash Barka (Barentu)",
+      "lat": 15.10582,
+      "lon": 37.59067,
+      "visit": "Remote agricultural areas; no tourist visit details stated.",
+      "src": "https://doi.org/10.4314/ajfand.v8i2.19190"
+    },
+    {
+      "id": "region:sub-humid-escarpment-green-belt-eritrea",
+      "n": "Sub-humid escarpment green belt",
+      "area": "Eastern escarpment and northern highlands, the “green belt.”",
+      "alt": "600–2,600 m across the sub-humid escarpment.",
+      "lo": 600,
+      "hi": 2600,
+      "vars": "Coffee is a principal perennial crop of this zone.",
+      "near": "Asmara",
+      "lat": 15.33805,
+      "lon": 38.93184,
+      "visit": "Explore small plantations via guided tours from Asmara or along the Massawa road.",
+      "src": "https://fic.tufts.edu/wp-content/uploads/Woodford-Eritrea-Report.pdf",
+      "rough": 1
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:er-bee566c9",
+      "n": "Asmara macchiato",
+      "ing": "Espresso and a spoonful of dense milk foam",
+      "how": "Pull espresso in Italian-style café service and serve macchiato in a small glass.",
+      "src": "https://www.journeycities.com/destinations/asmara/macchiato-cafes-and-massawa-steam-railway"
+    },
+    {
+      "id": "recipe:er-485450b4",
+      "n": "Buna / Eritrean coffee ceremony",
+      "ing": "150 g green Arabica beans, 1.2 L cold water, about 2 tsp sugar per cup, optional 4 cardamom pods, ginger or rue",
+      "how": "Wash beans, roast damp beans 12–18 minutes in menkeshkesh, pound coarse, boil in jebena, lift before overflow, settle, and pour three rounds from height.",
+      "src": "https://bakukitchen.com/eritrean-coffee-ceremony/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Jebena",
+      "use": "Single-spout clay pot for boiling and settling coffee",
+      "src": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+      "m": "jebena",
+      "l": "jebenaneck"
+    },
+    {
+      "n": "Menkeshkesh",
+      "use": "Long-handled pan for roasting green beans over coals",
+      "src": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "menkeshkesh"
+    },
+    {
+      "n": "Meshrefet",
+      "use": "Woven basket for cooling roasted beans and sharing aroma",
+      "src": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+      "std": "Strainer or sieve",
+      "m": "basket"
+    },
+    {
+      "n": "Megudi bun",
+      "use": "Mortar and pestle for hand-grinding roasted beans",
+      "src": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+      "std": "Coffee pot (open pot)",
+      "m": "mortar"
+    },
+    {
+      "n": "Fernielo",
+      "use": "Charcoal brazier supporting the jebena",
+      "src": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+      "m": "brazier"
+    },
+    {
+      "n": "Finjal",
+      "use": "Small handleless cups for serving coffee",
+      "src": "https://shabait.com/2026/08/31/karora-to-rahayta-inside-the-eritrean-coffee-ceremony/",
+      "std": "Finjan (small handleless cup)",
+      "m": "finjan"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:er-asmara_sweet_cafe-asmara",
+      "n": "Asmara Sweet Cafe",
+      "city": "Asmara",
+      "kind": "dessert café",
+      "t": "cafe",
+      "why": "Popular sweet café known for macchiato, cakes and pastry.",
+      "order": "Macchiato and cake",
+      "addr": "8WPQ+GG7",
+      "x": -1.01,
+      "y": 0.178,
+      "lat": 15.33623,
+      "lon": 38.93875,
+      "prec": "venue",
+      "hours": "Most days 08:00–22:00; Fri/Sun 08:00–13:00",
+      "web": "https://facebook.com/168688973546751",
+      "rail": "Asmara (1170 m)",
+      "said": "The 2026 profile records a 4.6 rating from 60 reviews, reflecting a popular local café.",
+      "saidSrc": "https://exa.ai/library/place/rxtjgnttszn",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.336225%2C38.938752",
+      "src": "https://dotryvisit.com/asmara/p/asmara-sweet-cafe-2j81"
+    },
+    {
+      "id": "venue:er-bar_impero-asmara",
+      "n": "Bar Impero",
+      "city": "Asmara",
+      "kind": "historic bar",
+      "t": "heritage",
+      "why": "Vintage café attached to iconic 1937 Cinema Impero on Harnet Avenue.",
+      "order": "Cappuccino and samosas",
+      "addr": "8WPR+P35, Harnet Ave",
+      "x": -1.008,
+      "y": 0.178,
+      "lat": 15.33668,
+      "lon": 38.94005,
+      "prec": "venue",
+      "rail": "Asmara (1030 m)",
+      "bus": "ባሕቲ መስከረም (560 m)",
+      "said": "A traveler found the interior lovely, the cappuccino among the city’s best, and it a fun place to meet locals.",
+      "saidSrc": "https://clumsygirltravels.com/things-to-do-in-asmara/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.336677%2C38.94005",
+      "src": "https://clumsygirltravels.com/things-to-do-in-asmara/"
+    },
+    {
+      "id": "venue:er-bar_pasticceria_vittoria-asmara",
+      "n": "Bar Pasticceria Vittoria",
+      "city": "Asmara",
+      "kind": "historic espresso bar",
+      "t": "heritage",
+      "why": "Century-old espresso bar known for serious coffee and fresh pastries.",
+      "order": "Macchiato, cappuccino, fresh cake",
+      "addr": "Adi Hawesha St",
+      "x": -1.015,
+      "y": 0.178,
+      "lat": 15.33669,
+      "lon": 38.93434,
+      "prec": "venue",
+      "web": "https://facebook.com/bpvittoria",
+      "said": "A reviewer called it Asmara’s best café, praising the small space, pastries and coffee with milk.",
+      "saidSrc": "https://www.postcard.inc/places/bar-pasticceria-vittoria-asmara-kbge50xgP5f",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.336689%2C38.934339",
+      "src": "https://www.postcard.inc/places/bar-pasticceria-vittoria-asmara-kbge50xgP5f"
+    },
+    {
+      "id": "venue:er-cinema_roma_cafe-asmara",
+      "n": "Cinema Roma Cafe",
+      "city": "Asmara",
+      "kind": "historic cinema café",
+      "t": "heritage",
+      "why": "Restored 1937 Art Deco cinema palace with a popular lobby café.",
+      "order": "Macchiato or espresso",
+      "addr": "Cinema Roma, Sematat Ave",
+      "x": -1.018,
+      "y": 0.174,
+      "lat": 15.33339,
+      "lon": 38.93185,
+      "prec": "venue",
+      "hours": "Mon–Sat 07:00–22:00; Sun 09:00–20:00",
+      "said": "A visitor called the restored 1937 cinema and ground-floor café brilliant, with an unforgettable espresso.",
+      "saidSrc": "https://www.tripadvisor.ca/Attraction_Review-g293789-d9798573-Reviews-Cinema_Roma-Asmara_Maekel_Region.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.333392%2C38.931846",
+      "src": "https://www.tripadvisor.ie/Attraction_Review-g293789-d9798573-Reviews-Cinema_Roma-Asmara_Maekel_Region.html"
+    },
+    {
+      "id": "venue:er-dave_cafe-asmara",
+      "n": "Dave Cafè",
+      "city": "Asmara",
+      "kind": "modern coffee shop",
+      "t": "cafe",
+      "why": "Modern Asmara coffee shop credited with introducing iced coffee to Eritrea.",
+      "order": "Iced coffee, cake or warm drink",
+      "addr": "8WMM+JJ7, Bihat St",
+      "x": -1.015,
+      "y": 0.175,
+      "lat": 15.33409,
+      "lon": 38.93397,
+      "prec": "venue",
+      "hours": "Mon–Sat 09:00–20:30; closed Sunday",
+      "web": "https://davecafe.happyhabesha.com/",
+      "said": "The verified listing says it opened in 2019 and pioneered iced coffee and iced tea in Eritrea.",
+      "saidSrc": "https://business.happyhabesha.com/listing/dave-cafe/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.334094%2C38.933974",
+      "src": "https://business.happyhabesha.com/listing/dave-cafe/"
+    },
+    {
+      "id": "venue:er-pasticceria_moderna-asmara",
+      "n": "Pasticceria Moderna",
+      "city": "Asmara",
+      "kind": "café and pastry shop",
+      "t": "cafe",
+      "why": "Central Harnet Avenue café noted for coffee, ristretto, juices and pastries.",
+      "order": "Ristretto, juice or pastry",
+      "addr": "8WPQ+JX7, Harnet Ave",
+      "x": -1.008,
+      "y": 0.178,
+      "lat": 15.33654,
+      "lon": 38.93992,
+      "prec": "venue",
+      "hours": "Daily 08:00–22:00",
+      "rail": "Asmara (1040 m)",
+      "bus": "ባሕቲ መስከረም (570 m)",
+      "said": "The listing describes an attractive people-watching café with attentive service, though evenings can crowd.",
+      "saidSrc": "https://exa.ai/library/place/k0flss4g0x8",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.336537%2C38.939922",
+      "src": "https://www.trip.com/restaurant/eritrea/asmara/detail/Pasticceria%20Moderna-19889785"
+    },
+    {
+      "id": "venue:er-sweet_corner-keren",
+      "n": "Sweet Corner",
+      "city": "Keren",
+      "kind": "café",
+      "t": "cafe",
+      "why": "Relaxed Keren café popular for street-side seating and evening socializing.",
+      "order": "Sweet black tea or coffee",
+      "addr": "QFJ4+JHM",
+      "x": -1.577,
+      "y": 0.728,
+      "lat": 15.78159,
+      "lon": 38.45642,
+      "prec": "venue",
+      "hours": "Open seven days; often until 24:00",
+      "reach": "About 8 minutes’ walk from Keren center",
+      "said": "A 2023 travel guide describes relaxing in its shady downtown garden with locals and sweet drinks.",
+      "saidSrc": "https://www.taste2travel.com/eritrea-travel-guide/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.781587%2C38.456422",
+      "src": "https://worldcafemap.com/pt/eritrea/keren/sweet-corner"
+    },
+    {
+      "id": "venue:er-ghinda_coffee_plantations-ghinda",
+      "n": "Ghinda coffee plantations",
+      "city": "Ghinda",
+      "kind": "coffee plantation",
+      "t": "farm",
+      "why": "Terraced highland Arabica farms in Eritrea’s misty Green Belt zone.",
+      "order": "Freshly roasted local coffee from a small shop",
+      "addr": "Ghinda subregion, between Asmara and Massawa",
+      "x": -0.842,
+      "y": 0.317,
+      "lat": 15.45,
+      "lon": 39.08,
+      "prec": "venue",
+      "hours": "Harvest mainly October–January; some farms allow guided visits",
+      "reach": "View terraced plantations from the main road between Ghinda and Nefasit",
+      "said": "The profile says local farmers often show plantations and sell roasted or green beans.",
+      "saidSrc": "https://plizio.com/en/eritrea/er-sk/ghinda-coffee-plantations/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.45%2C39.08",
+      "src": "https://plizio.com/en/eritrea/er-sk/ghinda-coffee-plantations/"
+    },
+    {
+      "id": "venue:er-keih_bahri_cafe_piamente-keren",
+      "n": "Keih Bahri Cafe (piamente)",
+      "city": "Keren",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Local Keren café offering coffee, breakfast, lunch and snacks.",
+      "order": "Coffee and local snacks",
+      "addr": "QFH5+V3R, P-2",
+      "x": -1.576,
+      "y": 0.725,
+      "lat": 15.77974,
+      "lon": 38.45764,
+      "prec": "venue",
+      "said": "A guide describes it as a cozy Keren spot for Eritrean coffee and local snacks.",
+      "saidSrc": "https://evendo.com/locations/eritrea/keren/shop/keih-bahri-cafe-piamente",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.779738%2C38.457641",
+      "src": "https://exa.ai/library/place/pbmdxnr2vdj"
+    },
+    {
+      "id": "venue:er-negasi_kesete-keren",
+      "n": "Negasi kesete",
+      "city": "Keren",
+      "kind": "coffee shop",
+      "t": "cafe",
+      "why": "Small Keren coffee shop in the northern highland city.",
+      "order": "Coffee",
+      "addr": "QCPX+94",
+      "x": -1.587,
+      "y": 0.733,
+      "lat": 15.78594,
+      "lon": 38.44781,
+      "prec": "venue",
+      "said": "The 2026 profile records a 5.0 rating from one review.",
+      "saidSrc": "https://exa.ai/library/place/3wz26qf8v9g",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=15.785937%2C38.447813",
+      "src": "https://exa.ai/library/place/3wz26qf8v9g"
+    }
+  ],
+  "towns": [["Asmara", -1.018, 0.18, 563930], ["Keren", -1.584, 0.723, 74800], ["Ghinda", -0.842, 0.317, 0]],
+  "customs": [
+    {
+      "n": "Asmara café treating",
+      "d": "In Asmara, the friend who asks for an espresso or macchiato usually takes the bill.",
+      "src": "https://shabait.com/2016/03/23/homage-to-coffee-a-colorful-nature-of-eritrean-culture-2/"
+    },
+    {
+      "n": "Host and service order",
+      "d": "A woman usually hosts the ceremony; the eldest or most honoured guest is served first in each round.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Pastoral mobile brewing",
+      "d": "Among Tigre and Hedareb herders, men carry a metal jebena and raw beans to brew wherever they rest.",
+      "src": "https://shabait.com/2016/03/23/homage-to-coffee-a-colorful-nature-of-eritrean-culture-2/"
+    },
+    {
+      "n": "Praise the roast",
+      "d": "When the smoking roasting pan is passed around, accept it and say tu’um, meaning good or delicious.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Stay for baraka",
+      "d": "Guests should stay for all three rounds; leaving before baraka declines the blessing.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Sweet or savoury cup",
+      "d": "Sugar is normal; in some countryside households salt or spiced butter is taken instead.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    }
+  ],
+  "words": [
+    {
+      "n": "Baraka",
+      "d": "Third round, the blessing.",
+      "use": "Marks the final expected round of the ceremony.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Bun",
+      "d": "Coffee, and by extension the coffee occasion.",
+      "use": "Say bun to ask for coffee.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Etan",
+      "d": "Incense burned during the ceremony.",
+      "use": "Refers to the aromatic smoke part of the experience.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Finjal",
+      "d": "Small handleless coffee cup.",
+      "use": "Refers to the cup in which bun is served.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Jebena",
+      "d": "Clay brewing pot.",
+      "use": "Used when specifying traditional pot-brewed coffee.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Menkeshkesh",
+      "d": "Long-handled flat pan for roasting green beans.",
+      "use": "Names the roasting pan when describing or following the ceremony.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    },
+    {
+      "n": "Tu’um",
+      "d": "Good, delicious; customary praise.",
+      "use": "Say it when the roasting pan or brew is offered.",
+      "src": "https://coffeehq.app/preparations/eritrean-coffee-ceremony"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Festival Eritrea",
+      "d": "National expo including regional food stations and coffee brewing as part of cultural competition.",
+      "when": "July–August",
+      "m": 7,
+      "city": "Asmara",
+      "x": -1.018,
+      "y": 0.18,
+      "src": "https://shabait.com/2010/11/19/folk-fairs-and-festivals-part-ii/"
+    },
+    {
+      "n": "Filfil Highland Coffee Festival",
+      "d": "Highland harvest gathering where farmers roast and brew traditional coffee and sell beans direct.",
+      "when": "August",
+      "m": 8,
+      "city": "Filfil",
+      "src": "https://thingstodoineritrea.com/events/"
+    },
+    {
+      "n": "Highland Coffee Festival",
+      "d": "Coffee-culture event in a central garden or hall with ceremony demonstrations and special café blends.",
+      "when": "August",
+      "m": 8,
+      "city": "Asmara",
+      "x": -1.018,
+      "y": 0.18,
+      "src": "https://thingstodoinasmara.com/events/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Espresso at Bar Vittoria",
+      "p": "8 Nakfa",
+      "y": 2026,
+      "city": "Asmara",
+      "src": "https://threedayguides.com/africa/eritrea/asmara/food"
+    },
+    {
+      "n": "Macchiato at Bar Impero",
+      "p": "12–15 Nakfa",
+      "y": 2026,
+      "city": "Asmara",
+      "src": "https://threedayguides.com/africa/eritrea/asmara/food"
+    },
+    {
+      "n": "Macchiato at Bar Vittoria",
+      "p": "12 Nakfa",
+      "y": 2026,
+      "city": "Asmara",
+      "src": "https://threedayguides.com/africa/eritrea/asmara/food"
+    },
+    {
+      "n": "Roasted coffee in Mercato Coffee & Spice Alley",
+      "p": "300–600 Nakfa/kg",
+      "y": 2026,
+      "city": "Asmara",
+      "src": "https://threedayguides.com/africa/eritrea/asmara/shopping"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Boun Beans",
+      "city": "London",
+      "d": "Diaspora brand roasting in a menkeshkesh; buy hand-roasted, grade-1 specialty coffee.",
+      "src": "https://archive.voice-online.co.uk/article/ex-therapist-launches-traditional-eritrean-coffee-business"
+    },
+    {
+      "n": "Mercato Coffee & Spice Alley roasters",
+      "city": "Asmara",
+      "d": "Green and freshly roasted beans by the kilo, ground to order; ask for a spiced jebena blend.",
+      "src": "https://threedayguides.com/africa/eritrea/asmara/shopping"
+    },
+    {
+      "n": "Roasted Coffee",
+      "city": "Asmara",
+      "d": "Cinema Impero boutique with old roasting and milling machines; buy a kilo of Eritrean coffee.",
+      "src": "https://www.petitfute.co.uk/v61355-asmara/c650-produits-gourmands-vins/c1103-cafe-the-tisane/c651-cafe/635768-roasted-coffee.html"
+    }
+  ],
+  "history": [
+    {
+      "n": "Late-1800s colonial cultivation",
+      "y": "late 1800s",
+      "s": 1800,
+      "d": "Arabica coffee from Yemen was tried on experimental farms in Gura and Godofelassi after Italian settlers arrived.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Plantation acreage peak",
+      "y": "early 1900s",
+      "s": 1900,
+      "d": "Reported 12,500 acres set aside for coffee plantations, though a small number of Italians held a large share.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Land leasing renewed",
+      "y": "1903",
+      "s": 1903,
+      "d": "The colonial government began leasing land back to Eritrean peasants as part of renewed coffee expansion.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Coffee research stations established",
+      "y": "1910",
+      "s": 1910,
+      "d": "Italian colonial research stations for coffee, citrus, palm and eucalyptus were set up at Filfil, Fagena, Keren and Adi-wegri.",
+      "src": "http://www.eritreaembassy-japan.org/data/Ministry_of_Agriculture_April_2023_Newsletter.pdf"
+    },
+    {
+      "n": "Early colonial production statistics",
+      "y": "1924",
+      "s": 1924,
+      "d": "Reported Eritrean coffee production was 60 quintals, rising to 200 quintals by 1927-28 on the eastern slopes.",
+      "src": "https://www.treccani.it/enciclopedia/caffe_%28Enciclopedia-Italiana%29/"
+    },
+    {
+      "n": "British assumption",
+      "y": "1941",
+      "s": 1941,
+      "d": "British administration took over Eritrea, interrupting the Italian colonial coffee era.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Post-war contraction",
+      "y": "1947",
+      "s": 1947,
+      "d": "Six Italians farmed 750 acres of coffee land, a sharp contraction from the early plantations.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Post-war contraction of coffee land",
+      "y": "1947",
+      "s": 1947,
+      "d": "After British takeover, Italian coffee farming had shrunk to six Italians working 750 acres of coffee land.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Export re-reporting",
+      "y": "1990s",
+      "s": 1990,
+      "d": "Eritrea was reported exporting coffee, often after buying large quantities from neighbouring Ethiopia.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Transit coffee exports reported",
+      "y": "1990s",
+      "s": 1990,
+      "d": "Eritrea was reported to export coffee bought from neighbouring Ethiopia rather than produced domestically.",
+      "src": "https://www.omwani.com/post/eritrea-coffee-tracing-the-roots-of-a-flavourful-tradition"
+    },
+    {
+      "n": "Halhal coffee pilot project",
+      "y": "2009",
+      "s": 2009,
+      "d": "A Ministry of Agriculture pilot around Molobso had yielded well after four years, encouraging wider planting in Halhal sub-zone.",
+      "src": "https://shabait.com/2013/01/18/halhal-promising-development-in-coffee-cultivation/"
+    },
+    {
+      "n": "Halhal seedling expansion",
+      "y": "2013",
+      "s": 2013,
+      "d": "14,000 coffee trees had been planted in Halhal sub-zone after seedlings were distributed to farmers.",
+      "src": "https://shabait.com/2013/01/18/halhal-promising-development-in-coffee-cultivation/"
+    }
+  ],
+  "ritual": {"k": "jebena", "recipe": "recipe:er-485450b4"}
+}

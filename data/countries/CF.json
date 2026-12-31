@@ -1,0 +1,859 @@
+{
+  "iso": "CF",
+  "name": "Central African Republic",
+  "region": "Africa",
+  "sub": "Middle Africa",
+  "grows": "yes",
+  "culture": "CAR coffee is a simple social drink, usually strong robusta or instant with sugar and milk. Traditionally women roasted beans in coal ovens, pounded them in mortars, and boiled the grounds. Colonial excelsa was replaced by robusta after coffee-wilt disease, and output fell after conflict.",
+  "cultureSrc": "https://bunaa.de/en/central-african-republic/",
+  "growing": "1,145 tonnes in 2025; grown in southwest Lobaye, Ombella-M’Poko, Mambéré-Kadéï, Sangha-Mbaéré and southeast Ouaka, Basse-Kotto, Mbomou.",
+  "growingSrc": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html",
+  "capital": "Bangui",
+  "lang": "fr-FR",
+  "top": 1181,
+  "intro": {"year": "1921", "sort": 1921, "frm": "democratic-republic-of-the-congo"},
+  "beans": [
+    {
+      "n": "Coffea canephora",
+      "sp": "robusta",
+      "where": "Southwest and southeast coffee belts",
+      "note": "Main cultivated coffee, introduced from the Belgian Congo in 1921.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea dewevrei",
+      "sp": "excelsa",
+      "where": "Upper Chari and central African range",
+      "note": "Wild excelsa-type tree native to Central Africa, including CAR.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html",
+      "shape": "excelsa"
+    },
+    {
+      "n": "Coffea congensis",
+      "where": "Ubangi area",
+      "note": "Wild tree collected along the Ubangi, around Bangui and on Louma island.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "Nana coffee",
+      "where": "Carnot and Bouar",
+      "note": "Historical small-bean landrace growing in gallery forests and cultivated near Carnot and Bouar.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html",
+      "shape": "arabica"
+    },
+    {
+      "n": "B30",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected high-yield robusta clone; among the best 14-year diallel parents.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B38",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone used as a diallel parent.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B41",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone; strong late-cycle yield despite drought susceptibility.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B10",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko; evaluated at Kongbo",
+      "note": "Boukoko clone; rated best in a 12-clone Kongbo cup panel with a acidity point.",
+      "src": "https://agritrop.cirad.fr/326733/1/ID326733.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "B25",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta parent; top CAR parent in the Cameroon diallel trial.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B2",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B5",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B7",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B8",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B14",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B16",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B19",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B26",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B36",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {
+      "n": "B43",
+      "sp": "Robusta",
+      "where": "Lobaye, Boukoko near M’Baïki",
+      "note": "Boukoko-selected robusta clone in the 18-parent diallel set.",
+      "src": "https://doi.org/10.1038/sj.hdy.6800351",
+      "shape": "robusta"
+    },
+    {"n": "Excelsa", "shape": "excelsa"}
+  ],
+  "regions": [
+    {
+      "id": "region:basse-kotto-kembe-central-african-republic",
+      "n": "Basse-Kotto / Kembé",
+      "x": 0.722,
+      "y": -1.504,
+      "area": "Basse-Kotto prefecture, including Kembé near the eastern forest belt.",
+      "alt": "400-600 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "November-January.",
+      "months": [1, 11, 12],
+      "proc": "Dry process.",
+      "vars": "Robusta.",
+      "cup": "Dry-processed robusta; full-bodied and earthy.",
+      "near": "Kembé",
+      "lat": 4.62275,
+      "lon": 21.88645,
+      "visit": "Visit village coffee plots and former excelsa-edge trees around Kembé.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:haut-mbomou-central-african-republic",
+      "n": "Haut-Mbomou",
+      "x": 3.149,
+      "y": -1.186,
+      "area": "Southwest Haut-Mbomou prefecture.",
+      "alt": "400-600 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "November-January.",
+      "months": [1, 11, 12],
+      "proc": "Dry process.",
+      "vars": "Robusta.",
+      "cup": "Dry-processed robusta; full-bodied.",
+      "near": "Haut-Mbomou (Zemio)",
+      "lat": 5.03144,
+      "lon": 25.13614,
+      "visit": "Visit southeastern family farms near the Mbomou forest zone.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:lobaye-mbaiki-boukoko-central-african-republic",
+      "n": "Lobaye / M’Baïki-Boukoko",
+      "x": -2.58,
+      "y": -1.724,
+      "area": "Lobaye prefecture, M’Baïki, Boda and Boukoko southwest of Bangui.",
+      "alt": "400-600 m; farms near M’Baïki and La Maboké around 500 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "Picking November-January; first shipments January-February.",
+      "months": [1, 2, 11, 12],
+      "proc": "Dry process: whole cherry dried before hulling.",
+      "vars": "Robusta, including Boukoko-selected clones.",
+      "cup": "Woody, dark cocoa and roasted nuts; low acidity, heavy body.",
+      "near": "Boda",
+      "lat": 4.31887,
+      "lon": 17.46953,
+      "visit": "See smallholder drying yards and the ICRA Boukoko research centre near M’Baïki.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:mambere-kadei-berberati-central-african-republic",
+      "n": "Mambéré-Kadéï / Berbérati",
+      "x": -3.834,
+      "y": -1.758,
+      "area": "Mambéré-Kadéï prefecture near Berbérati.",
+      "alt": "400-600 m; southwestern border zone described as 500-700 m.",
+      "lo": 400,
+      "hi": 700,
+      "harvest": "November-January.",
+      "months": [1, 11, 12],
+      "proc": "Dry process.",
+      "vars": "Robusta.",
+      "cup": "Strong robusta; dry-processed body.",
+      "near": "Berbérati",
+      "lat": 4.26116,
+      "lon": 15.79216,
+      "visit": "Explore 1-10 ha family plots and ORCCPA collection groups at Berbérati.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:mbomou-bangassou-central-african-republic",
+      "n": "Mbomou / Bangassou",
+      "x": 1.419,
+      "y": -1.413,
+      "area": "Mbomou prefecture and Bangassou region.",
+      "alt": "400-600 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "November-January.",
+      "months": [1, 11, 12],
+      "proc": "Dry process.",
+      "vars": "Robusta; scattered ex-celsa trees remain locally.",
+      "cup": "Dry-processed robusta; strong, full-bodied.",
+      "near": "Bangassou",
+      "lat": 4.74132,
+      "lon": 22.81838,
+      "visit": "Seek village plots and old excelsa trees around Bangassou and road edges.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:ombella-mpoko-bimbo-central-african-republic",
+      "n": "Ombella-M’Poko / Bimbo",
+      "x": -1.873,
+      "y": -1.775,
+      "area": "South Ombella-M’Poko, Bimbo sub-prefecture on the M’Baïki axis.",
+      "alt": "400-600 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "November-January.",
+      "months": [1, 11, 12],
+      "proc": "Dry process.",
+      "vars": "Robusta.",
+      "cup": "Typical dry-processed robusta: strong, earthy and bitter-tinged.",
+      "near": "Bimbo",
+      "lat": 4.25671,
+      "lon": 18.41583,
+      "visit": "Visit family farms and collection points along the Bimbo-M’Baïki coffee axis.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:ouaka-kouango-bambari-central-african-republic",
+      "n": "Ouaka / Kouango-Bambari",
+      "x": -0.716,
+      "y": -1.226,
+      "area": "Southern Ouaka, Kouango sub-prefecture and Bambari.",
+      "alt": "400-500 m in the Bambari corridor; national range 400-600 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "November-January.",
+      "months": [1, 11, 12],
+      "proc": "Dry process.",
+      "vars": "Robusta.",
+      "cup": "Dry-processed robusta; strong and earthy.",
+      "near": "Kouango",
+      "lat": 4.99337,
+      "lon": 19.96186,
+      "visit": "Approach cautiously: Bambari was a contested collection corridor after 2013; check local security and permits.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "id": "region:ouham-bossangoa-central-african-republic",
+      "n": "Ouham / Bossangoa",
+      "x": -2.581,
+      "y": -0.094,
+      "area": "Northwest Ouham, Bossangoa savannah and gallery forests.",
+      "alt": "400-600 m.",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "Roughly November-February.",
+      "months": [1, 2, 11, 12],
+      "proc": "Natural.",
+      "vars": "Robusta and native excelsa forms.",
+      "cup": "Robusta and excelsa character; fruity, tart dark-fruit note for excelsa.",
+      "near": "Bossangoa",
+      "lat": 6.49263,
+      "lon": 17.45518,
+      "visit": "Look for gallery-forest coffee around Bossangoa; coverage is less documented than the southwest.",
+      "src": "https://kaffeefindr.de/en/know/producing-countries/central-african-republic.html"
+    },
+    {
+      "id": "region:sangha-mbaere-nola-bambio-central-african-republic",
+      "n": "Sangha-Mbaéré / Nola-Bambio",
+      "x": -3.648,
+      "y": -2.312,
+      "area": "Sangha-Mbaéré prefecture, Nola, Bambio and the Cameroon-Congo border.",
+      "alt": "400-700 m around Nola-Bambio; national range 400-600 m.",
+      "lo": 400,
+      "hi": 700,
+      "harvest": "November-January, centred on November-December.",
+      "months": [1, 11, 12],
+      "proc": "Natural drying on farmyards or sheets, then hulling.",
+      "vars": "Robusta; Boukoko-selected clones historically distributed.",
+      "cup": "Strong, earthy robusta; dry-process sweetness and fermented notes possible.",
+      "near": "Nola",
+      "lat": 3.52494,
+      "lon": 16.04583,
+      "visit": "Visit smallholder drying yards around Nola and Bambio, then trace cherries to Bangui.",
+      "src": "https://ownerowner-coffee.com/blog/central-african-republic-lobaye/"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:cf-af382442",
+      "n": "Central African Coffee",
+      "ing": "30 g ground coffee, 500 ml water, 3 tbsp sugar, 2 tbsp sweetened condensed milk.",
+      "how": "Boil water, add coffee off heat, steep 4 minutes, strain, dissolve sugar, pour and add condensed milk if desired.",
+      "src": "https://roru-recipes.com/en/recipes/cf-007.html"
+    },
+    {
+      "id": "recipe:cf-f7673863",
+      "n": "Traditional boiled coffee",
+      "ing": "Green local coffee beans, coal, hot water.",
+      "how": "Beans washed, dried, roasted in a coal-fired metal pan, ground hot in a mortar, then the grounds boiled several times with hot water; women's household preparation.",
+      "src": "https://bunaa.de/en/central-african-republic/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Coal-fired metal oven",
+      "use": "Roasts washed, dried green coffee beans.",
+      "src": "https://bunaa.de/en/central-african-republic/",
+      "std": "Drum roaster",
+      "m": "drum"
+    },
+    {
+      "n": "Flat metal pan",
+      "use": "Used while roasting beans over the coal fire.",
+      "src": "https://bunaa.de/en/central-african-republic/",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "menkeshkesh"
+    },
+    {
+      "n": "Mortar",
+      "use": "Grinds hot roasted beans before brewing.",
+      "src": "https://bunaa.de/en/central-african-republic/",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:cf-ge_le_cafe-bangui",
+      "n": "Gé, le Café",
+      "city": "Bangui",
+      "kind": "Small café-restaurant",
+      "t": "cafe",
+      "why": "Small named café on a side street, included for its local character.",
+      "addr": "670, Rue Durant Ferté, 1st Arrondissement",
+      "x": -1.75,
+      "y": -1.691,
+      "lat": 4.36946,
+      "lon": 18.5798,
+      "prec": "venue",
+      "hours": "Tuesday–Friday 10 AM–4 PM; Saturday–Sunday 9:30 AM–4 PM; closed Monday",
+      "web": "https://ge-le-cafe.business.site/?utm_source=gmb&utm_medium=referral",
+      "said": "The restaurant is described mainly as difficult to find.",
+      "saidSrc": "https://exa.ai/library/place/r8zg5xm1kc7",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.369456%2C18.579795",
+      "src": "https://www.courierslist.com/detail/central-african-republic/bangui/delivery-service/736772/g%C3%A9-le-caf%C3%A9"
+    },
+    {
+      "id": "venue:cf-l_avenue_restaurant_patisserie-bangui",
+      "n": "L'Avenue Restaurant & Pâtisserie",
+      "city": "Bangui",
+      "kind": "Lounge café and bakery",
+      "t": "cafe",
+      "why": "Modern lounge-style café with bakery, social seating and fast service.",
+      "order": "Coffee, shake or pastry",
+      "addr": "Avenue David Dacko, 1st Arrondissement",
+      "x": -1.749,
+      "y": -1.697,
+      "lat": 4.36144,
+      "lon": 18.58161,
+      "prec": "venue",
+      "hours": "Daily 7 AM–10 PM",
+      "web": "https://instagram.com/lavenue_bangui",
+      "said": "A welcoming social space for burgers, patisserie, shakes, football and shisha.",
+      "saidSrc": "https://exa.ai/library/place/ymwkmxh050s",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.361443%2C18.581615",
+      "src": "https://www.postcard.inc/places/lavenue-restaurant-and-patisserie-bangui-XkSRMVshGvn"
+    },
+    {
+      "id": "venue:cf-le_grand_cafe-bangui",
+      "n": "Le Grand Cafe",
+      "city": "Bangui",
+      "kind": "Historic café and bakery",
+      "t": "heritage",
+      "why": "Long-established bakery-café on a main avenue, noted as a local morning institution.",
+      "order": "Coffee with a fresh bakery pastry",
+      "addr": "9H7H+2PG, Av. Barthelemy Boganda, 1st Arrondissement",
+      "x": -1.75,
+      "y": -1.696,
+      "lat": 4.36256,
+      "lon": 18.57933,
+      "prec": "venue",
+      "hours": "Daily 6 AM–9 PM",
+      "said": "A central Bangui stop known for hot Sunday-morning croissants, pizza and pastries despite slow service.",
+      "saidSrc": "https://www.petitfute.com/v57171-bangui/c1165-restaurants/c1031-cuisines-du-monde/361815-le-grand-cafe.html",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.362562%2C18.579328",
+      "src": "https://www.petitfute.com/v57171-bangui/c1165-restaurants/c1031-cuisines-du-monde/361815-le-grand-cafe.html"
+    },
+    {
+      "id": "venue:cf-restaurant_cafe_patisserie_walia-bangui",
+      "n": "Restaurant café pâtisserie WALIA",
+      "city": "Bangui",
+      "kind": "Café-pâtisserie restaurant",
+      "t": "cafe",
+      "why": "Near-central café-pâtisserie combining food, coffee and pastry service.",
+      "order": "Coffee and a pastry",
+      "addr": "50 m from Canal+ toward central market, 1st Arrondissement",
+      "x": -1.747,
+      "y": -1.697,
+      "lat": 4.36141,
+      "lon": 18.58319,
+      "prec": "venue",
+      "hours": "Mon–Fri 6 AM–9 PM; Sat 10 AM–9 PM; Sun 7 AM–9 PM",
+      "said": "Staff are described as friendly and skilled with customers.",
+      "saidSrc": "https://exa.ai/library/place/pmq5c1zlznf",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.361412%2C18.583191",
+      "src": "https://mindtrip.ai/restaurant/bangui-central-african-republic/restaurant-cafe-patisserie-walia/re-RRNWttNE"
+    },
+    {
+      "id": "venue:cf-le_monjur_square-bangui",
+      "n": "Le Mônjur Square",
+      "city": "Bangui",
+      "kind": "Late-night coffee shop",
+      "t": "cafe",
+      "why": "Unusual 24-hour venue combining coffee, cinema, DJ events and a craft corner.",
+      "order": "Coffee and a milkshake",
+      "addr": "CG6C+R47, Unnamed Road",
+      "x": -1.794,
+      "y": -1.659,
+      "lat": 4.41204,
+      "lon": 18.5203,
+      "prec": "venue",
+      "hours": "Open 24 hours",
+      "said": "A lively relaxed space with coffee, milkshakes, open-air cinema and DJ parties.",
+      "saidSrc": "https://exa.ai/library/place/7kqr96q773g",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.412037%2C18.520297",
+      "src": "https://exa.ai/library/place/7kqr96q773g"
+    },
+    {
+      "id": "venue:cf-maggi-bangui",
+      "n": "Maggi",
+      "city": "Bangui",
+      "kind": "Neighborhood coffee shop",
+      "t": "cafe",
+      "why": "Small coffee shop with a top rating in Bangui's second arrondissement.",
+      "order": "Coffee",
+      "addr": "9H83+H3R, Rue Yakite, 2nd Arrondissement",
+      "x": -1.77,
+      "y": -1.693,
+      "lat": 4.36649,
+      "lon": 18.55264,
+      "prec": "venue",
+      "said": "The atmosphere is described as pleasant.",
+      "saidSrc": "https://exa.ai/library/place/wfqx1dhtwhl",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.366487%2C18.552641",
+      "src": "https://exa.ai/library/place/wfqx1dhtwhl"
+    },
+    {
+      "id": "venue:cf-moodbucks-bangui",
+      "n": "Moodbucks",
+      "city": "Bangui",
+      "kind": "Specialty-style café",
+      "t": "cafe",
+      "why": "Distinctive Bangui café with an international coffee-shop atmosphere and events.",
+      "order": "Coffee drink from its Starbucks-style menu",
+      "addr": "Avenue David Dacko, 1st Arrondissement",
+      "x": -1.751,
+      "y": -1.698,
+      "lat": 4.35946,
+      "lon": 18.57852,
+      "prec": "venue",
+      "hours": "Daily 8 AM–12 AM",
+      "said": "A lively, homey all-day café with music, family games and Friday dance parties.",
+      "saidSrc": "https://exa.ai/library/place/pfl4xldyndy",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.359463%2C18.578523",
+      "src": "https://exa.ai/library/place/pfl4xldyndy"
+    },
+    {
+      "id": "venue:cf-patisserie_manouche_cafe-bangui",
+      "n": "Patisserie Manouché café",
+      "city": "Bangui",
+      "kind": "Budget espresso café",
+      "t": "cafe",
+      "why": "Compact local café pairing espresso with fried beignets at low prices.",
+      "order": "Espresso and a beignet",
+      "addr": "9H7F+9HP, Av. Barthelemy Boganda, 1st Arrondissement",
+      "x": -1.754,
+      "y": -1.695,
+      "lat": 4.36346,
+      "lon": 18.57395,
+      "prec": "venue",
+      "hours": "Daily 7 AM–10 PM",
+      "said": "A small, inexpensive spot for espresso and beignets, though food quality can disappoint.",
+      "saidSrc": "https://exa.ai/library/place/bbhzfm8w4zy",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.363462%2C18.573953",
+      "src": "https://exa.ai/library/place/bbhzfm8w4zy"
+    },
+    {
+      "id": "venue:cf-restaurant_zoya-bangui",
+      "n": "Restaurant Zoya",
+      "city": "Bangui",
+      "kind": "Coffee-serving restaurant",
+      "t": "cafe",
+      "why": "Restaurant with a notably broad café menu in central Bangui.",
+      "order": "Cappuccino or café latte",
+      "addr": "9H7G+67R, Av. Barthelemy Boganda, 1st Arrondissement",
+      "x": -1.753,
+      "y": -1.696,
+      "lat": 4.36311,
+      "lon": 18.57564,
+      "prec": "venue",
+      "hours": "Daily 7 AM–10 PM",
+      "said": "Visitors praise the food and wide coffee choice, though drinks can wait about half an hour.",
+      "saidSrc": "https://exa.ai/library/place/6y4t4r35p0w",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=4.363112%2C18.575641",
+      "src": "https://exa.ai/library/place/6y4t4r35p0w"
+    },
+    {
+      "id": "venue:cf-tambuahe_garden_cafe-obo",
+      "n": "TAMBUAHE GARDEN CAFE",
+      "city": "Obo",
+      "kind": "Garden coffee shop",
+      "t": "cafe",
+      "why": "Rare non-capital coffee stop in Obo, Haut-Mbomou, with a garden setting.",
+      "order": "Coffee",
+      "addr": "9FXQ+X2Q",
+      "x": 4.155,
+      "y": -0.9,
+      "lat": 5.39996,
+      "lon": 26.48761,
+      "prec": "venue",
+      "hours": "Monday–Friday 8 AM–8 PM; closed Saturday–Sunday",
+      "said": "Visitors recall a striking cultural immersion with friendly staff and good coffee.",
+      "saidSrc": "https://exa.ai/library/place/qsps0m7k3w7",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=5.399962%2C26.487609",
+      "src": "https://exa.ai/library/place/qsps0m7k3w7"
+    }
+  ],
+  "towns": [
+    ["Bangui", -1.768, -1.697, 812407],
+    ["Kouango", -0.716, -1.226, 36575],
+    ["Mbaïki", -2.193, -2.065, 21867],
+    ["Obo", 4.158, -0.903, 14402],
+    ["Mobaye", 0.193, -1.732, 7179],
+    ["Annecy", -1.768, -1.697, 0],
+    ["Lobaye", -2.193, -2.065, 0],
+    ["Ouaka", -0.182, -0.646, 0]
+  ],
+  "num": {"per_capita_consumption": [["2019", 0.25], ["2020", 0.25], ["2021", 0.19], ["2022", 0.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Accept what is offered",
+      "d": "Accept coffee and food when offered, wait to be served and follow the host's lead; refusing an offered drink is looked down on.",
+      "src": "https://www.standardabroad.com/centralafrica/articles/central-african-etiquette"
+    },
+    {
+      "n": "Coffee made by women, boiled method",
+      "d": "Traditionally women alone prepare coffee: green beans washed, dried, roasted in a coal-fired pan, ground in a mortar, then boiled several times with hot water.",
+      "src": "https://bunaa.de/en/central-african-republic/"
+    },
+    {
+      "n": "One cup at breakfast",
+      "d": "A breakfast invitation brings a single cup of coffee; dinner pairs coffee with the main evening meal.",
+      "src": "https://bunaa.de/en/central-african-republic/"
+    },
+    {
+      "n": "Street thermos coffee",
+      "d": "Kettles of coffee stay on the fire under market hangars at all hours; vendors circulate with thermos flasks and coffee is the energy drink of manual workers.",
+      "src": "https://www.radioguira.org/actualites/12841"
+    },
+    {
+      "n": "Sweet coffee with condensed/evaporated milk",
+      "d": "Café is drunk sweet, with generous sugar and canned evaporated, condensed or powdered milk rather than fresh milk.",
+      "src": "https://www.standardabroad.com/centralafrica/articles/central-african-etiquette"
+    },
+    {
+      "n": "Tab at the market coffee pot",
+      "d": "Market sellers drink all day without counting cups and settle the bill at day's end, often 150–300 FCFA per cup.",
+      "src": "https://www.radioguira.org/actualites/12841"
+    }
+  ],
+  "words": [
+    {
+      "n": "Cuvette",
+      "d": "A cup or measure of ground coffee; the unit in which retail coffee is sold in Bangui and Mobaye.",
+      "use": "Buying or pricing ground coffee",
+      "src": "https://oubanguimedias.com/2024/07/01/centrafrique-forte-augmentation-du-prix-de-cafe/"
+    },
+    {
+      "n": "Singîla",
+      "d": "Thank you in Sango, the national lingua franca; 'singîla mingi' is thank you very much.",
+      "use": "Closing the order politely",
+      "src": "https://www.standardabroad.com/centralafrica/articles/central-african-etiquette"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Course de Filles et Garçons de Café (2nd edition)",
+      "d": "76 hotel and restaurant waiters ran a 1,500 m tray-carrying course from the Alliance française to PK0; Salles de Fêtes Lory won.",
+      "when": "5 October 2025",
+      "m": 10,
+      "city": "Bangui",
+      "x": -1.768,
+      "y": -1.697,
+      "src": "https://tribunalbangui.com/2025/10/09/bangui-vibre-au-rythme-de-la-2eme-edition-de-la-course-de-filles-et-garcons-de-cafe/"
+    },
+    {
+      "n": "FAO coffee equipment handover, Lobaye",
+      "d": "FAO handed 4,043 tools, harvest tarps and triporters to thirteen coffee-grower groups on International Coffee Day.",
+      "when": "October 2026",
+      "m": 10,
+      "city": "M'Baïki",
+      "x": -2.193,
+      "y": -2.065,
+      "src": "https://www.fao.org/central-african-republic/actualites/d%C3%A9tail/r%C3%A9publique-centrafricaine--des-%C3%A9quipements-pour-soutenir-la-relance-de-la-caf%C3%A9iculture-en-lobaye/fr"
+    },
+    {
+      "n": "International Coffee Day ceremony",
+      "d": "First celebration of the day in CAR, organized by ORCCPA with theme 'consume our coffee to relaunch the sector'.",
+      "when": "1 October 2020",
+      "m": 10,
+      "city": "Bangui",
+      "x": -1.768,
+      "y": -1.697,
+      "src": "http://news.abangui.com/h/73275.html"
+    },
+    {
+      "n": "Journée internationale du café",
+      "d": "Celebration held at Mamadou Mbaïki market amid scarce, low-quality coffee and an illegal production network found in Sibut.",
+      "when": "October 2024",
+      "m": 10,
+      "city": "Bangui",
+      "x": -1.768,
+      "y": -1.697,
+      "src": "https://www.radiondekeluka.org/74748-bangui-celebre-la-journee-du-cafe-presque-sans-cafe-et-avec-de-produits-de-qualite-inferieure"
+    }
+  ],
+  "prices": [
+    {
+      "n": "1 kg of coffee at farm-gate",
+      "p": "1,000 FCFA",
+      "y": 2024,
+      "city": "Ouaka / Basse-Kotto",
+      "src": "https://oubanguimedias.com/2024/07/01/centrafrique-forte-augmentation-du-prix-de-cafe/"
+    },
+    {
+      "n": "Cuvette of ground coffee",
+      "p": "13,000 FCFA",
+      "y": 2024,
+      "city": "Bangui",
+      "src": "https://oubanguimedias.com/2024/07/01/centrafrique-forte-augmentation-du-prix-de-cafe/"
+    },
+    {
+      "n": "Cuvette of ground coffee",
+      "p": "12,000 FCFA",
+      "y": 2024,
+      "city": "Mobaye",
+      "src": "https://oubanguimedias.com/2024/07/01/centrafrique-forte-augmentation-du-prix-de-cafe/"
+    },
+    {
+      "n": "Street cup of coffee",
+      "p": "150–300 FCFA",
+      "y": 2026,
+      "city": "Bangui",
+      "src": "https://www.radioguira.org/actualites/12841"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Atelier de torréfaction d'Aaron Hyppolite Kaïmba",
+      "city": "Bangui (6th arrondissement)",
+      "d": "Small hulling, roasting and grinding plant serving women ground-coffee sellers; buy freshly ground cuvettes.",
+      "src": "https://oubanguimedias.com/2024/07/01/centrafrique-forte-augmentation-du-prix-de-cafe/"
+    },
+    {
+      "n": "Café Gbako",
+      "city": "Bangui",
+      "d": "Local brand since 2002, own roasting plant; buy its 100 g ground-coffee sachets aimed at the low-income market.",
+      "src": "https://www.jeuneafrique.com/23754/economie-entreprises/centrafrique-caf-gbako-finance-son-ambition-r-gionale/"
+    },
+    {
+      "n": "Café Tino",
+      "city": "Bangui",
+      "d": "Producer Akandji Martinien 'Tino' makes about 200 sachets of ground coffee a day in Bangui's 6th arrondissement.",
+      "src": "https://oubanguimedias.com/2024/07/01/centrafrique-forte-augmentation-du-prix-de-cafe/"
+    },
+    {
+      "n": "EtnicAfrica",
+      "city": "Lobaye, CAR",
+      "d": "Green robusta from award-winning Lobaye zones, grades Extra-Prima to Courant, for export buyers.",
+      "src": "https://www.yumpu.com/fr/document/view/19214840/plaquette-cafe-etnicafrica-eurobusiness-partners"
+    },
+    {
+      "n": "Kangbi café moulu de Kouango",
+      "city": "Kouango (Ouaka)",
+      "d": "250 g bag of artisanal ground coffee from Kouango, €10, sold by the Central African diaspora.",
+      "web": "https://kangbi-shop.com/products/cafe-moulu-centrafrique-kouango",
+      "src": "https://kangbi-shop.com/products/cafe-moulu-centrafrique-kouango"
+    },
+    {
+      "n": "Koya Bêafrîka",
+      "city": "Annecy, France (plantation near Bangui)",
+      "d": "Green beans from a forest plantation near Bangui, harvested in December, hulled and roasted; €15/kg green.",
+      "web": "https://koya-beafrika.com/cafe.html",
+      "src": "https://koya-beafrika.com/cafe.html"
+    }
+  ],
+  "history": [
+    {
+      "n": "Excelsa discovery",
+      "y": "1902",
+      "s": 1902,
+      "d": "Auguste Chevalier discovered wild Coffea excelsa in the Upper Chari basin of Ubangi-Shari.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Canephora introduction",
+      "y": "1921",
+      "s": 1921,
+      "d": "Robusta canephora was brought from Léopoldville to replace excelsa after coffee wilt disease.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "n": "Robusta introduced",
+      "y": "1921",
+      "s": 1921,
+      "d": "Robusta (canephora) introduced from the Belgian Congo to replace excelsa being killed by coffee wilt disease.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Boukoko station created",
+      "y": "1939",
+      "s": 1939,
+      "d": "Boukoko experiment station was founded near M’Baïki in Lobaye for coffee research.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Boukoko station founded",
+      "y": "1939",
+      "s": 1939,
+      "d": "Boukoko experiment station created near M'Baïki to research coffee and find wilt-resistant varieties.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Wilt disease devastates excelsa",
+      "y": "1942",
+      "s": 1942,
+      "d": "Coffee wilt disease had almost destroyed 15,000 hectares of excelsa plantations by this year.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Independence",
+      "y": "1960",
+      "s": 1960,
+      "d": "Independence on 13 August; coffee was the second agricultural export after cotton.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "ICO accession",
+      "y": "1962",
+      "s": 1962,
+      "d": "CAR joined the International Coffee Organization within the African and Malagasy group.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Peak exports",
+      "y": "1988",
+      "s": 1988,
+      "d": "Control office recorded 362,000 60-kg bags exported in 1988-89, the export peak.",
+      "src": "https://ico.org/documents/icc100-7e.pdf"
+    },
+    {
+      "n": "ORCCPA created",
+      "y": "1991",
+      "s": 1991,
+      "d": "ORCCPA was created to weigh, grade and tax coffee in production zones.",
+      "src": "https://www.pxlroasters.com/en/pays-republique-centrafricaine.html"
+    },
+    {
+      "n": "Export collapse",
+      "y": "2005",
+      "s": 2005,
+      "d": "Controlled exports reached a post-crisis low of 1,500 tonnes in crop year 2005/06.",
+      "src": "https://ico.org/documents/cy2012-13/icc-111-21e-statement-car-coffee-policy.pdf"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:cf-f7673863"}
+}

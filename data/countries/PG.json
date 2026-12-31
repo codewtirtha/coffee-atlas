@@ -1,0 +1,937 @@
+{
+  "iso": "PG",
+  "name": "Papua New Guinea",
+  "region": "Oceania",
+  "sub": "Melanesia",
+  "grows": "yes",
+  "culture": "Coffee arrived in PNG in the late 1800s, expanded through Wau and Aiyura, and became a highlands smallholder staple. Most is washed Arabica, valued for bright, clean cups. Coffee supports hundreds of thousands of rural households.",
+  "cultureSrc": "https://www.cic.org.pg/coffee-in-png/history-of-coffee-in-png/",
+  "growing": "About 752,000 60 kg bags in 2019; main regions are Eastern Highlands, Western Highlands, Jiwaka, Morobe and Simbu.",
+  "growingSrc": "https://perfectdailygrind.com/2021/12/a-guide-to-papua-new-guineas-coffee-sector/",
+  "capital": "Port Moresby",
+  "lang": "en-GB",
+  "top": 2939,
+  "tonnes": [58800, "2023/24"],
+  "intro": {"year": "1926", "sort": 1926, "frm": "jamaica"},
+  "beans": [
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Highlands",
+      "note": "First identified PNG variety; Blue Mountain lineage.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf",
+      "shape": "typica"
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Highlands",
+      "note": "Original highlands variety with green leaf tips.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Arusha",
+      "sp": "Arabica",
+      "where": "Highlands",
+      "note": "Drought-resistant Bourbon selection widely grown since the 1960s.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf",
+      "shape": "arabica",
+      "par": [["selected from", "Bourbon"]]
+    },
+    {
+      "n": "Mundo Novo",
+      "sp": "Arabica",
+      "where": "Highlands",
+      "note": "Typica-Bourbon cross, high yielding in trials.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Bourbon"], ["hybrid of", "Typica"]]
+    },
+    {
+      "n": "Caturra",
+      "sp": "Arabica",
+      "where": "Highlands",
+      "note": "Dwarf Bourbon mutant suited to higher-input systems.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf",
+      "shape": "bourbon",
+      "par": [["mutation of", "Bourbon"]]
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica-Robusta hybrid",
+      "where": "Highlands",
+      "note": "Rust-tolerant Arabica-Robusta hybrid recommended where leaf rust is serious.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf",
+      "shape": "robusta",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Blue Mountain",
+      "sp": "Arabica",
+      "where": "Morobe, Highlands",
+      "note": "First identified variety grown in PNG; introduced from Jamaica and developed at Wau in late 1920s.",
+      "src": "https://www.cic.org.pg/wp-content/uploads/2021/08/52029_CIC-Handbook.pdf",
+      "shape": "typica",
+      "par": [["selected from", "Typica"]]
+    },
+    {
+      "n": "Geisha",
+      "sp": "Arabica",
+      "where": "Kainantu, Eastern Highlands",
+      "note": "Planted at Baroida Estate in 2017; first fully washed lot produced in 2021.",
+      "src": "https://www.sucafina.com/na/offerings/baroida-estate-geisha-washed",
+      "shape": "geisha"
+    },
+    {
+      "n": "Besouki",
+      "sp": "Robusta",
+      "where": "PNG Robusta areas",
+      "note": "Robusta strain introduced in 1959; vigorous, large beans, lower yielding than other populations.",
+      "src": "https://www.cic.org.pg/wp-content/uploads/2021/08/52029_CIC-Handbook.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Omuru 1",
+      "sp": "Robusta",
+      "where": "Madang/Omuru research area, coastal PNG",
+      "note": "Composite Robusta clonal variety of PNI 191, PNI 194 and PNI 195; introduced in 1994.",
+      "src": "https://www.cic.org.pg/wp-content/uploads/2021/08/52029_CIC-Handbook.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea arabica",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region:central-province-papua-new-guinea",
+      "n": "Central Province",
+      "x": -0.441,
+      "y": -1.978,
+      "area": "Sogeri plateau, Warirata, Central Province",
+      "cup": "Rich, full-bodied, floral aroma, smooth fresh flavours",
+      "near": "Central Province (Kwikila)",
+      "lat": -9.81847,
+      "lon": 147.65968,
+      "src": "https://perfectdailygrind.com/2021/12/a-guide-to-papua-new-guineas-coffee-sector/"
+    },
+    {
+      "id": "region:eastern-highlands-papua-new-guinea",
+      "n": "Eastern Highlands",
+      "x": -1.677,
+      "y": -0.0,
+      "alt": "400−1,900m (1,300–6,200ft)",
+      "lo": 400,
+      "hi": 1900,
+      "harvest": "April–September",
+      "months": [4, 5, 6, 7, 8, 9],
+      "vars": "Bourbon, Typica, Arusha",
+      "lat": -6.5,
+      "lon": 145.58333
+    },
+    {
+      "id": "region:eastern-highlands-goroka-papua-new-guinea",
+      "n": "Eastern Highlands — Goroka",
+      "x": -1.795,
+      "y": 0.247,
+      "area": "Goroka, Kainantu districts",
+      "alt": "1,548-1,898 m",
+      "lo": 1548,
+      "hi": 1898,
+      "harvest": "May-September",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Washed",
+      "vars": "Typica, Arusha, Blue Mountain",
+      "cup": "Sweet, cocoa, spicy, tea-like body, lemon, fruity finish",
+      "near": "Goroka",
+      "lat": -6.085,
+      "lon": 145.38667,
+      "visit": "Fly to Goroka; join local farm tours and exporter offices near the airstrip.",
+      "src": "https://beanesis.com/origins/papua-new-guinea/eastern-highlands/"
+    },
+    {
+      "id": "region:eastern-highlands-kainantu-baroida-papua-new-guinea",
+      "n": "Eastern Highlands — Kainantu/Baroida",
+      "x": -1.51,
+      "y": 0.127,
+      "area": "Baroida, Aiyura, Kainantu",
+      "alt": "1,700-1,850 m",
+      "lo": 1700,
+      "hi": 1850,
+      "harvest": "May-September main; Jan-Feb fly",
+      "months": [1, 2, 5, 6, 7, 8, 9],
+      "proc": "Washed; disk pulped, 36-hour fermentation, sun-dried",
+      "vars": "Geisha",
+      "cup": "Black tea, Mandarin orange, florals, stone fruit",
+      "near": "Kainantu",
+      "lat": -6.28872,
+      "lon": 145.86548,
+      "visit": "Visit Baroida Estate in Kainantu; estate tours around Lamari valley.",
+      "src": "https://www.sucafina.com/na/offerings/baroida-estate-geisha-washed"
+    },
+    {
+      "id": "region:eastern-highlands-okapa-unggai-papua-new-guinea",
+      "n": "Eastern Highlands — Okapa/Unggai",
+      "x": -1.795,
+      "y": 0.248,
+      "area": "Unggai District and surrounds",
+      "alt": "1,800-2,200 m; lot about 2,000 m",
+      "lo": 1800,
+      "hi": 2200,
+      "harvest": "April-September",
+      "months": [4, 5, 6, 7, 8, 9],
+      "proc": "Washed; pulped, fermented, washed, sun-dried to 10-12%",
+      "vars": "Typica, Bourbon, Arusha",
+      "cup": "Sweet, chocolate, green tea, herbal, brown sugar, almond, citrus",
+      "near": "Eastern Highlands (Goroka)",
+      "lat": -6.08336,
+      "lon": 145.38735,
+      "visit": "Access via remote Okapa smallholder supply chain; use local partners.",
+      "src": "https://projectorigin.coffee/wp-content/uploads/2026/05/PNG%5FRegionalAurea%5F2026.pdf"
+    },
+    {
+      "id": "region:enga-papua-new-guinea",
+      "n": "Enga",
+      "x": -2.798,
+      "y": 0.602,
+      "area": "Wapenamanda, Enga Province",
+      "proc": "Fully washed at smallholder facilities; dry-milled at Wapenamanda",
+      "cup": "PNG A, B and Y grades; clean washed profile",
+      "near": "Enga (Wabag)",
+      "lat": -5.47808,
+      "lon": 143.70215,
+      "visit": "Visit Wapenamanda dry-milling facility and surrounding smallholder supply chain.",
+      "src": "https://www.intracen.org/file/pngcoffeeguidebooklet-mice2026v1pdf"
+    },
+    {
+      "id": "region:highlands-travel-circuit-papua-new-guinea",
+      "n": "Highlands travel circuit",
+      "x": -1.795,
+      "y": 0.247,
+      "area": "Goroka, Mt Hagen, Mendi, Kundiawa, Wabag, Tari",
+      "harvest": "Dry season June-September best for travel",
+      "months": [6, 7, 8, 9],
+      "proc": "Washed dominant",
+      "cup": "Highlands coffee region with provincial variation",
+      "near": "Goroka",
+      "lat": -6.085,
+      "lon": 145.38667,
+      "visit": "Combine flights to Goroka, Mt Hagen or Mendi with road travel to valleys.",
+      "src": "https://papuanewguinea.travel/highlands-region/"
+    },
+    {
+      "id": "region:jiwaka-papua-new-guinea",
+      "n": "Jiwaka",
+      "x": -2.208,
+      "y": 0.35,
+      "area": "Anglimp-South Waghi, Jimi, North Waghi",
+      "alt": "1,400-2,000 m",
+      "lo": 1400,
+      "hi": 2000,
+      "harvest": "Mid-February to June",
+      "months": [2, 3, 4, 5, 6],
+      "proc": "Honey “Proceso Puro”; washed also common",
+      "cup": "Orange, melon, berry, medium acidity, honey aftertaste",
+      "near": "Jiwaka (Minj)",
+      "lat": -5.90752,
+      "lon": 144.69159,
+      "src": "https://perfectdailygrind.com/2021/12/a-guide-to-papua-new-guineas-coffee-sector/"
+    },
+    {
+      "id": "region:lowland-robusta-areas-papua-new-guinea",
+      "n": "Lowland Robusta areas",
+      "x": 1.205,
+      "y": -2.277,
+      "area": "Sepik, Milne Bay, East New Britain",
+      "alt": "Below 550 m",
+      "hi": 550,
+      "cup": "Lowland Robusta, smaller share of national output",
+      "near": "Milne Bay (Alotau)",
+      "lat": -10.31509,
+      "lon": 150.45742,
+      "src": "https://perfectdailygrind.com/2021/12/a-guide-to-papua-new-guineas-coffee-sector/"
+    },
+    {
+      "id": "region:morobe-coastal-papua-new-guinea",
+      "n": "Morobe coastal",
+      "x": -0.845,
+      "y": -0.13,
+      "area": "Lae, Wau, Morobe Province",
+      "proc": "Washed; coastal coffee collected through Lae",
+      "cup": "Lower-altitude coastal coffee; heavier body, lower acidity",
+      "near": "Morobe (Lae)",
+      "lat": -6.72208,
+      "lon": 146.98469,
+      "visit": "Use Lae port town as collection centre; visit lower-altitude farms around Lae.",
+      "src": "https://www.croptocup.com/papua-new-guineas-coffee-context/"
+    },
+    {
+      "id": "region:oro-province-papua-new-guinea",
+      "n": "Oro Province",
+      "x": -0.397,
+      "y": -1.417,
+      "area": "Ijivitari and Sohe districts, northern Kokoda Track",
+      "cup": "Rich, full-bodied, floral aromas, smooth fresh flavours",
+      "near": "Kokoda",
+      "lat": -8.87778,
+      "lon": 147.73642,
+      "src": "https://perfectdailygrind.com/2021/12/a-guide-to-papua-new-guineas-coffee-sector/"
+    },
+    {
+      "id": "region:simbu-province-papua-new-guinea",
+      "n": "Simbu Province",
+      "x": -2.123,
+      "y": 0.146,
+      "area": "Kundiawa, Chuave, Gumine, Kerowagi, Bomai",
+      "alt": "1,300–1,900m (4,300–6,200ft)",
+      "lo": 1300,
+      "hi": 1900,
+      "harvest": "April–September",
+      "months": [4, 5, 6, 7, 8, 9],
+      "proc": "Washed; largely organic smallholder",
+      "vars": "Bourbon, Typica, Arusha",
+      "cup": "Sweet fruity, floral, cocoa, caramel, tropical fruit, melon, honey",
+      "near": "Kundiawa",
+      "lat": -6.25,
+      "lon": 144.83333,
+      "visit": "Use Kundiawa as base; visit highland smallholder coffee gardens."
+    },
+    {
+      "id": "region:western-highlands-papua-new-guinea",
+      "n": "Western Highlands",
+      "x": -2.48,
+      "y": 0.388,
+      "area": "Mt Hagen, Nebilyer, Baiyer, Lai, Kaugel, Waghi",
+      "alt": "1,000–1,800m (3,300–5,900ft)",
+      "lo": 1000,
+      "hi": 1800,
+      "harvest": "April–September",
+      "months": [4, 5, 6, 7, 8, 9],
+      "proc": "Washed; smallholder and estate norm",
+      "vars": "Bourbon, Typica, Arusha",
+      "cup": "Sweet, nutty, toffee, cocoa, caramel, citrus, clean balanced cup",
+      "near": "Hagen (Mount Hagen)",
+      "lat": -5.84159,
+      "lon": 144.23553,
+      "visit": "Fly to Mt Hagen; visit valley coffee gardens and wet mills."
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:pg-85a3c308",
+      "n": "Highlands black brew",
+      "ing": "Coffee, hot water, optional raw sugar.",
+      "how": "Brew medium-ground highland Arabica off-boil water for about 4 minutes, strain and drink black.",
+      "src": "https://spintheglobeofficial.com/recipe/png-highland-coffee"
+    },
+    {
+      "id": "recipe:pg-63cd326c",
+      "n": "Kopi wantaim susu",
+      "ing": "Coffee and milk.",
+      "how": "Prepare white coffee in Tok Pisin as kopi wantaim susu.",
+      "src": "https://tokpisin.info/coffee/"
+    },
+    {
+      "id": "recipe:pg-814129f4",
+      "n": "Niugini Iced Coffee",
+      "ing": "Cooled brewed Niugini coffee, ice, cold milk, sugar or Highlands honey.",
+      "how": "Chill brewed coffee, fill glass with ice, pour coffee, add milk and sweetener, stir.",
+      "src": "https://newguineafruit.com/niugini-iced-coffee/"
+    },
+    {
+      "id": "recipe:pg-416e2a27",
+      "n": "PNG Highland Coffee",
+      "ing": "3 tbsp medium-ground highland Arabica, 2 cups hot water just off boil, optional raw sugar.",
+      "how": "Settle water 30 seconds, add coffee to pot/plunger/filter, brew 4 minutes, strain and drink black.",
+      "src": "https://spintheglobeofficial.com/recipe/png-highland-coffee"
+    },
+    {
+      "id": "recipe:pg-9557c296",
+      "n": "Rice Whipped Iced Coffee",
+      "ing": "Rice, almonds, cinnamon, chilled evaporated milk, ice, vanilla, instant coffee, sugar, boiling water.",
+      "how": "Cook and chill rice mixture, blend with milk and ice, whip coffee foam with hot water, top and sprinkle cinnamon.",
+      "src": "https://trukai.com.pg/index.php/campaigns/view/rice-whipped-iced-coffee"
+    },
+    {
+      "id": "recipe:pg-80f5a41e",
+      "n": "Village-roasted coffee",
+      "ing": "Roasted village coffee.",
+      "how": "Roast beans in a pan over fire, pound, then brew as a Highland home style.",
+      "src": "https://bakukitchen.com/highlands-coffee/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Hand pulper",
+      "use": "Removes cherry skin and pulp during village wet processing.",
+      "src": "https://www.aciar.gov.au/sites/default/files/2025-04/FTG_Unit3-M1-PDF_harvest-&-process.pdf",
+      "std": "Pulper or huller",
+      "m": "handmill",
+      "l": "pulper"
+    },
+    {
+      "n": "Demucilager-pulper",
+      "use": "Mechanically removes pulp and mucilage from parchment coffee.",
+      "src": "https://www.aciar.gov.au/sites/default/files/2025-04/FTG_Unit3-M1-PDF_harvest-&-process.pdf",
+      "std": "Pulper or huller",
+      "m": "handmill",
+      "l": "pulper"
+    },
+    {
+      "n": "Fermentation bags",
+      "use": "Hold pulped beans while mucilage ferments before washing.",
+      "src": "https://www.aciar.gov.au/sites/default/files/2025-04/FTG_Unit3-M1-PDF_harvest-&-process.pdf",
+      "m": "sack"
+    },
+    {
+      "n": "Coffee plunger",
+      "use": "Borosilicate glass brewer sold in PNG towns for coffee.",
+      "src": "https://www.able.com.pg/3-cup-coffee-plunger",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Ceramic cup",
+      "use": "Used for PNG coffee cupping and tasting.",
+      "src": "https://www.aciar.gov.au/sites/default/files/2021-08/final_report_ASEM2004017_0.pdf",
+      "std": "Cup, mug or glass",
+      "m": "mug"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:pg-tribes_coffee_shop-port_moresby",
+      "n": "Tribes Coffee Shop",
+      "city": "Port Moresby",
+      "kind": "Coffee shop and restaurant",
+      "t": "cafe",
+      "why": "Air-conditioned Oasis-building venue offering a calmer alternative to Port Moresby street cafés.",
+      "order": "Coffee, cake and fish soup",
+      "addr": "H53M+VP2, The Oasis building, Steamships Compound, Islander Dr",
+      "x": -0.722,
+      "y": -1.756,
+      "lat": -9.44536,
+      "lon": 147.18427,
+      "prec": "venue",
+      "hours": "Daily 7am-10pm",
+      "web": "https://tribescoffeeclub.com.pg/",
+      "said": "A quiet, secure Waigani hideout with good coffee, friendly service and ample parking.",
+      "saidSrc": "https://exa.ai/library/place/9c63g7bzxxn",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-9.445363%2C147.184266",
+      "src": "https://tribescoffeeclub.com.pg/?page_id=140"
+    },
+    {
+      "id": "venue:pg-duffy_cafe_harbourside-port_moresby",
+      "n": "Duffy Café (Harbourside)",
+      "city": "Port Moresby",
+      "kind": "Harbourfront café",
+      "t": "cafe",
+      "why": "Waterfront branch serving beans roasted at Duffy’s Gabaka store, ideal for harbour views.",
+      "order": "Freshly brewed specialty coffee",
+      "addr": "Stanley Esplanade, Harbourside East",
+      "x": -0.743,
+      "y": -1.775,
+      "lat": -9.47705,
+      "lon": 147.14848,
+      "prec": "venue",
+      "hours": "Mon-Fri 7am-3pm; Sat-Sun 7:30am-3pm",
+      "web": "http://www.duffypng.com",
+      "bus": "Down Town (250 m)",
+      "said": "A harbour-side spot where locally roasted coffee is paired with port views and brunch.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294118-d10086694-Reviews-or30-Duffy_Cafe_Harbourside-Port_Moresby_Papua_Region.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-9.477048%2C147.14848",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294118-d10086694-Reviews-or30-Duffy_Cafe_Harbourside-Port_Moresby_Papua_Region.html"
+    },
+    {
+      "id": "venue:pg-jiwaka_coffee-jiwaka",
+      "n": "Jiwaka Coffee",
+      "city": "Jiwaka",
+      "kind": "Specialty coffee social enterprise",
+      "t": "cafe",
+      "why": "Traceable Waghi Valley estate working with 904 farmers across 11 villages.",
+      "order": "Single-origin Waghi Valley honey-processed coffee",
+      "addr": "Highlands Region, Jiwaka Province, Anglimp/South Waghi Electorate, Minj District, Kawil LLG",
+      "x": -2.231,
+      "y": 0.373,
+      "lat": -5.86961,
+      "lon": 144.65427,
+      "prec": "venue",
+      "web": "https://www.jiwakacoffeepng.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-5.869615%2C144.65427",
+      "src": "https://www.jiwakacoffeepng.com/"
+    },
+    {
+      "id": "venue:pg-kofi_by_77-port_moresby",
+      "n": "KoFi by 77",
+      "city": "Port Moresby",
+      "kind": "Neighbourhood coffee shop",
+      "t": "cafe",
+      "why": "Compact Gordon coffee shop noted for a clean, relaxing daily coffee stop.",
+      "order": "Blended coffee",
+      "addr": "G5XQ+H3F",
+      "x": -0.72,
+      "y": -1.76,
+      "lat": -9.45112,
+      "lon": 147.1875,
+      "prec": "venue",
+      "hours": "Daily 6am-4pm",
+      "bus": "Garden Hill (500 m)",
+      "caution": "Found only in a place listing; no independent page confirms it yet",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-9.451116%2C147.187498",
+      "src": "https://exa.ai/library/place/545pwn0brp7"
+    },
+    {
+      "id": "venue:pg-nebilyer_coffee_png-mount_hagen",
+      "n": "Nebilyer Coffee PNG",
+      "city": "Mount Hagen",
+      "kind": "Farm roastery",
+      "t": "farm",
+      "why": "Grower, processor and roaster working directly in fertile Nebilyer Valley volcanic soils.",
+      "order": "Espresso, cappuccino or plunger coffee",
+      "addr": "Nebilyer Valley",
+      "x": -2.491,
+      "y": 0.373,
+      "lat": -5.86667,
+      "lon": 144.217,
+      "prec": "venue",
+      "hours": "Mon-Fri 8:30am-5pm; Sat 8:30am-11:30am",
+      "web": "http://www.nebilyercoffeepng.net/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-5.86667%2C144.217",
+      "src": "https://www.restaurants10.org/PG/Mount-Hagen/698639663633071/Nebilyer-Coffee-PNG"
+    },
+    {
+      "id": "venue:pg-penden_cafe-mount_hagen",
+      "n": "Penden Café",
+      "city": "Mount Hagen",
+      "kind": "Small-batch roaster café",
+      "t": "roastery",
+      "why": "Compact local roaster serving small-batch PNG coffee beside a busy Mount Hagen shopping centre.",
+      "order": "Chocolate kofi or iced coffee",
+      "addr": "Penden Centre, NBS Estate, Okuk Highway, Dobel",
+      "x": -2.451,
+      "y": 0.388,
+      "lat": -5.84125,
+      "lon": 144.28334,
+      "prec": "venue",
+      "hours": "9am-5pm, Monday-Saturday",
+      "reach": "Next to Tininga supermarket.",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-5.84125%2C144.283336",
+      "src": "https://novovibe.com/en/papua-new-guinea/mount-hagen/bars/penden-cafe"
+    },
+    {
+      "id": "venue:pg-banz_kofi-mount_hagen",
+      "n": "Banz Kofi",
+      "city": "Mount Hagen",
+      "kind": "Specialty roastery café",
+      "t": "roastery",
+      "why": "Roasts Waghi Valley Arabica on site in a garden setting near Kagamuga Airport.",
+      "order": "Flat white and mocha cheesecake",
+      "addr": "Airport Road",
+      "x": -2.464,
+      "y": 0.405,
+      "lat": -5.8137,
+      "lon": 144.2625,
+      "prec": "street",
+      "hours": "Mon-Fri 8am-4:30pm; Sat 8am-3pm; Sun closed",
+      "web": "http://www.banzkofi.com/",
+      "reach": "Walk left from airport gate 200-300m to the large gate on the right.",
+      "said": "A hidden garden oasis near the airport with on-site roasted coffee, koi pond and aviary.",
+      "saidSrc": "https://www.postcard.inc/places/kofi-kave-mount-hagen-85zLFHuq0a-",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Banz%20Kofi%2C%20Airport%20Road%2C%20Papua%20New%20Guinea",
+      "src": "https://www.postcard.inc/places/kofi-kave-mount-hagen-85zLFHuq0a-"
+    },
+    {
+      "id": "venue:pg-duffy_cafe_gabaka-port_moresby",
+      "n": "Duffy Café (Gabaka)",
+      "city": "Port Moresby",
+      "kind": "Café and roastery",
+      "t": "roastery",
+      "why": "Home of Duffy’s flagship café and roastery, serving its signature PNG blends.",
+      "order": "Fuzzy Wuzzy coffee",
+      "addr": "Gabaka Street, Gordons",
+      "x": -0.717,
+      "y": -1.762,
+      "lat": -9.45514,
+      "lon": 147.19227,
+      "prec": "street",
+      "hours": "Mon-Fri 7:30am-3:30pm; Sat 8am-2pm; Sun closed",
+      "web": "http://duffypng.com",
+      "bus": "Garden Hill (290 m)",
+      "said": "A stylish, secure Port Moresby café with strong PNG coffee, leafy patio and good brunch.",
+      "saidSrc": "https://www.postcard.inc/places/duffy-png-cafe-gabaka-st-port-moresby",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Duffy%20Caf%C3%A9%20%28Gabaka%29%2C%20Gabaka%20Street%2C%20Gordons%2C%20Papua%20New%20Guinea",
+      "src": "https://www.postcard.inc/places/duffy-png-cafe-gabaka-st-port-moresby"
+    },
+    {
+      "id": "venue:pg-goroka_coffee_roasters_ltd-goroka",
+      "n": "Goroka Coffee Roasters Ltd",
+      "city": "Goroka",
+      "kind": "Family coffee roastery",
+      "t": "roastery",
+      "why": "Family-run roaster in the Eastern Highlands coffee centre, close to Goroka’s processing district.",
+      "order": "Locally roasted Goroka coffee",
+      "addr": "3 Airport Road, Goroka 441",
+      "x": -1.791,
+      "y": 0.247,
+      "lat": -6.08512,
+      "lon": 145.39318,
+      "prec": "street",
+      "hours": "Mon-Fri 8am-4:30pm",
+      "web": "https://www.facebook.com/107638534303018/",
+      "said": "A reviewer praises the roastery’s coffee used for smooth cappuccinos in PNG hotels.",
+      "saidSrc": "https://www.foodbevg.com/PG/Goroka/107638534303018/Goroka-Coffee-Roasters-Ltd",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Goroka%20Coffee%20Roasters%20Ltd%2C%203%20Airport%20Road%2C%20Goroka%20441%2C%20Papua%20New%20Guinea",
+      "src": "https://www.foodbevg.com/PG/Goroka/107638534303018/Goroka-Coffee-Roasters-Ltd"
+    },
+    {
+      "id": "venue:pg-kongo_coffee-kundiawa",
+      "n": "Kongo Coffee",
+      "city": "Kundiawa",
+      "kind": "Village-based roastery café",
+      "t": "roastery",
+      "why": "Community-linked roaster operating near 1,800 m and showcasing Simbu highland coffee.",
+      "order": "Espresso, cold brew or traditional PNG coffee",
+      "addr": "V3QX+7V9, Highlands Hwy, Kundiawa",
+      "x": -1.965,
+      "y": 0.23,
+      "lat": -6.11148,
+      "lon": 145.09999,
+      "prec": "venue",
+      "hours": "Mon-Fri 6am-6pm; Sat-Sun closed",
+      "web": "https://kongocoffee.com.pg/",
+      "said": "A cozy Highlands café where staff explain local bean sourcing beside striking mountain views.",
+      "saidSrc": "https://evendo.com/locations/papua-new-guinea/chimbu-region/bar/kongo-coffee",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-6.111477%2C145.09999",
+      "src": "https://evendo.com/locations/papua-new-guinea/chimbu-region/bar/kongo-coffee"
+    }
+  ],
+  "towns": [
+    ["Port Moresby", -0.741, -1.775, 283733],
+    ["Lae", -0.838, -0.13, 76255],
+    ["Mount Hagen", -2.483, 0.378, 33623],
+    ["Goroka", -1.795, 0.247, 18503],
+    ["Kundiawa", -2.043, 0.285, 9383],
+    ["Chimbu", -2.045, 0.286, 0],
+    ["Eastern Highlands", -1.795, 0.248, 0],
+    ["Enga", -2.798, 0.602, 0],
+    ["Jiwaka", -2.231, 0.373, 0],
+    ["Morobe", -0.845, -0.13, 0]
+  ],
+  "num": {
+    "arabica_production": [["2020/21", 39000.0], ["2021/22", 43500.0], ["2022/23", 49500.0], ["2023/24", 55800.0]],
+    "exports": [
+      ["2014", 48410.0],
+      ["2015", 42689.0],
+      ["2016", 67991.0],
+      ["2017", 47646.0],
+      ["2018", 52197.0],
+      ["2019", 47224.0],
+      ["2020", 40669.0],
+      ["2021", 44692.0],
+      ["2022", 53547.0],
+      ["2023", 57765.0]
+    ],
+    "per_capita_consumption": [["2019", 0.01], ["2020", 0.01], ["2021", 0.0], ["2022", 0.0]],
+    "production": [["2020/21", 42000.0], ["2021/22", 46500.0], ["2022/23", 52500.0], ["2023/24", 58800.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café scene",
+      "d": "Specialty cafés appear in Port Moresby and Highlands towns, with espresso around K10 at Mount Hagen Airport.",
+      "src": "https://perfectdailygrind.com/2019/11/papua-new-guinea-staging-a-coffee-comeback/"
+    },
+    {
+      "n": "Cash",
+      "d": "Markets, kai bars and guesthouses usually need cash, so carry small kina notes.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "Highlands style",
+      "d": "Highlands coffee is often served as a strong local brew in Goroka and Mount Hagen.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "Language",
+      "d": "Use Tok Pisin in markets and guesthouses; English dominates hotels and business.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "Paying",
+      "d": "Tipping is not expected and market haggling can offend; prices are usually fixed.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "Sachet habit",
+      "d": "Imported three-in-one sachets are common; local sachets such as Kongo cost about K4.",
+      "src": "https://www.businessadvantagepng.com/its-all-in-the-bag-a-new-way-to-drink-papua-new-guinean-coffee/"
+    }
+  ],
+  "words": [
+    {
+      "n": "hamas long dispela?",
+      "d": "How much is this?",
+      "use": "Ask price at a market or shop.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {"n": "kopi / kofi", "d": "Coffee.", "use": "Basic word for coffee.", "src": "https://tokpisin.info/coffee/"},
+    {
+      "n": "lukim yu",
+      "d": "See you.",
+      "use": "Friendly farewell.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "mi laik baim dispela",
+      "d": "I would like to buy this.",
+      "use": "Point at packaged coffee or beans.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "plis",
+      "d": "Please.",
+      "use": "Softens requests.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {
+      "n": "tenkyu tru",
+      "d": "Thank you very much.",
+      "use": "Close a purchase or service.",
+      "src": "https://swap.menu/guides/papua-new-guinea-food-guide"
+    },
+    {"n": "wanpela kap kopi", "d": "One cup of coffee.", "use": "Order a cup.", "src": "https://tokpisin.info/coffee/"},
+    {
+      "n": "wanpela kap kopi wantaim milk plis",
+      "d": "One coffee with milk, please.",
+      "use": "Polite order in Tok Pisin.",
+      "src": "http://airniuginiparadise.com/wp-content/uploads/2017/02/WEB_Paradise_MarApr2017_FNL_LR.pdf"
+    },
+    {
+      "n": "wokim kopi nating",
+      "d": "Make black coffee.",
+      "use": "Ask for coffee without milk.",
+      "src": "https://tokpisin.info/coffee/"
+    },
+    {
+      "n": "wokim kopi wantaim susu",
+      "d": "Make coffee with milk.",
+      "use": "Ask for white coffee.",
+      "src": "https://tokpisin.info/coffee/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Goroka Coffee Festival",
+      "d": "First festival showcased coffee production, roasting, art and Raun Raun Theatre performance.",
+      "when": "May 2001",
+      "m": 5,
+      "city": "Goroka",
+      "x": -1.795,
+      "y": 0.247,
+      "src": "http://airniuginiparadise.com/wp-content/uploads/2017/02/WEB_Paradise_MarApr2017_FNL_LR.pdf"
+    },
+    {
+      "n": "National Coffee Symposium",
+      "d": "Inaugural national industry symposium and expo organised by Coffee Industry Corporation.",
+      "when": "May 2019",
+      "m": 5,
+      "city": "Port Moresby",
+      "x": -0.741,
+      "y": -1.775,
+      "src": "https://www.thenational.com.pg/png-coffee-our-national-pride/"
+    },
+    {
+      "n": "PNG Coffee Cupping Competition",
+      "d": "National SCA cupping competition judged 67 samples; awards followed on September 14.",
+      "when": "September 2018",
+      "m": 9,
+      "city": "Port Moresby",
+      "x": -0.741,
+      "y": -1.775,
+      "src": "https://www.comunicaffe.com/progress-for-smallholder-coffees-at-2018-png-competition/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Good espresso at airport café",
+      "p": "K10",
+      "y": 2019,
+      "city": "Mount Hagen",
+      "src": "https://perfectdailygrind.com/2019/11/papua-new-guinea-staging-a-coffee-comeback/"
+    },
+    {
+      "n": "High-quality bean purchase price",
+      "p": "K6 per unit reported",
+      "y": 2019,
+      "city": "Mount Hagen",
+      "src": "https://perfectdailygrind.com/2019/11/papua-new-guinea-staging-a-coffee-comeback/"
+    },
+    {
+      "n": "Kongo small coffee packet",
+      "p": "K4",
+      "y": 2021,
+      "city": "Papua New Guinea",
+      "src": "https://www.businessadvantagepng.com/its-all-in-the-bag-a-new-way-to-drink-papua-new-guinean-coffee/"
+    },
+    {
+      "n": "Organic A/X Arabica market price",
+      "p": "US$15 per pound",
+      "y": 2024,
+      "city": "Morobe",
+      "src": "https://www.coffeeness.de/en/papua-new-guinea-coffee/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Banz Kofi",
+      "city": "Mount Hagen",
+      "d": "Buy single-origin Western Highlands organic Arabica.",
+      "src": "https://www.cic.org.pg/manufacturers/"
+    },
+    {
+      "n": "Duffy Café",
+      "city": "Port Moresby",
+      "d": "Visit for specialty café espresso using local supply.",
+      "src": "https://www.cic.org.pg/manufacturers/"
+    },
+    {
+      "n": "Goroka Coffee Roasters",
+      "city": "Goroka",
+      "d": "Choose a major local roast-and-ground supplier.",
+      "src": "https://www.cic.org.pg/manufacturers/"
+    },
+    {
+      "n": "Kanite Mountain Coffee",
+      "city": "Eastern Highlands",
+      "d": "Buy cooperative roast-and-ground coffee in supermarkets.",
+      "src": "https://www.cic.org.pg/coffee-in-png/coffee-products/kanite-mountain-coffee-2/"
+    },
+    {
+      "n": "Kongo Coffee",
+      "city": "Chimbu",
+      "d": "Buy roasted or ground PNG coffee found in supermarkets.",
+      "web": "https://www.thenational.com.pg/kongo-coffee-from-tree-to-cup/",
+      "src": "https://www.thenational.com.pg/kongo-coffee-from-tree-to-cup/"
+    },
+    {
+      "n": "Mohoné Coffee",
+      "city": "Lae",
+      "d": "Try organic Eastern Highlands single-serve coffee bags.",
+      "src": "https://www.businessadvantagepng.com/its-all-in-the-bag-a-new-way-to-drink-papua-new-guinean-coffee/"
+    },
+    {
+      "n": "Togoba Kofi",
+      "city": "Mount Hagen",
+      "d": "Try Nambawan Shot 3-in-1 or Nebilyer ground Arabica.",
+      "src": "https://www.thenational.com.pg/pm-lauds-local-coffee-producer-at-launch/"
+    },
+    {
+      "n": "Wapenamanda Coffee",
+      "city": "Enga",
+      "d": "Seek award-winning Enga A-grade Arabica.",
+      "web": "https://www.wapenamandacoffee.com.pg/home",
+      "src": "https://www.wapenamandacoffee.com.pg/home"
+    }
+  ],
+  "history": [
+    {
+      "n": "First official coffee record",
+      "y": "1890",
+      "s": 1890,
+      "d": "Colonial government report first officially records coffee presence and growth in Papua.",
+      "src": "https://www.cic.org.pg/coffee-in-png/history-of-coffee-in-png/"
+    },
+    {
+      "n": "Warirata estate planting",
+      "y": "1897",
+      "s": 1897,
+      "d": "Arabica estate planted at Warirata outside Port Moresby; reported flourishing by 1899.",
+      "src": "https://www.cic.org.pg/coffee-in-png/history-of-coffee-in-png/"
+    },
+    {
+      "n": "Early planting",
+      "y": "1920s",
+      "s": 1920,
+      "d": "Jamaican Blue Mountain seeds were planted in southeastern Sangara province.",
+      "src": "https://perfectdailygrind.com/2019/11/papua-new-guinea-staging-a-coffee-comeback/"
+    },
+    {
+      "n": "Wau Arabica station",
+      "y": "1928",
+      "s": 1928,
+      "d": "Colonial Department of Agriculture planted Arabica at Wau experimental station, later sold to Carl L.B. Wilde.",
+      "src": "https://www.cic.org.pg/coffee-in-png/history-of-coffee-in-png/"
+    },
+    {
+      "n": "Aiyura Highlands station",
+      "y": "1937",
+      "s": 1937,
+      "d": "Aiyura research station planted first Highlands coffee using Arabica seeds from the Wau plantation.",
+      "src": "https://www.cic.org.pg/coffee-in-png/history-of-coffee-in-png/"
+    },
+    {
+      "n": "Coffee Marketing Board established",
+      "y": "1964",
+      "s": 1964,
+      "d": "Legislative Council established the Coffee Marketing Board under the Coffee Marketing Board Ordinance.",
+      "src": "https://www.cic.org.pg/wp-content/uploads/2021/08/52029_CIC-Handbook.pdf"
+    },
+    {
+      "n": "Coffee Research Institute established",
+      "y": "1986",
+      "s": 1986,
+      "d": "Coffee Industry Board established the Coffee Research Institute to coordinate coffee research.",
+      "src": "https://www.cic.org.pg/wp-content/uploads/2021/08/52029_CIC-Handbook.pdf"
+    },
+    {
+      "n": "Production peak",
+      "y": "1999",
+      "s": 1999,
+      "d": "Production reached a reported all-time high of 87,000 tonnes.",
+      "src": "https://perfectdailygrind.com/2019/11/papua-new-guinea-staging-a-coffee-comeback/"
+    },
+    {
+      "n": "Kongo roasting starts",
+      "y": "2002",
+      "s": 2002,
+      "d": "Kongo Coffee began roasting with a 4 kg roaster in Chimbu.",
+      "src": "https://www.thenational.com.pg/kongo-coffee-from-tree-to-cup/"
+    },
+    {
+      "n": "Wapenamanda export licence",
+      "y": "2016",
+      "s": 2016,
+      "d": "CIC issued Wapenamanda Coffee an export licence.",
+      "src": "https://www.wapenamandacoffee.com.pg/home"
+    },
+    {
+      "n": "National Coffee Symposium",
+      "y": "2019",
+      "s": 2019,
+      "d": "First national coffee symposium and expo met in Port Moresby.",
+      "src": "https://www.thenational.com.pg/png-coffee-our-national-pride/"
+    },
+    {
+      "n": "Togoba Kofi export licence",
+      "y": "2024",
+      "s": 2024,
+      "d": "Togoba Kofi received a CIC export licence before launching Nambawan Shot and Nebilyer.",
+      "src": "https://www.thenational.com.pg/pm-lauds-local-coffee-producer-at-launch/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:pg-85a3c308"}
+}

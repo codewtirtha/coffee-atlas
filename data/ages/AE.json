@@ -1,0 +1,258 @@
+{
+  "ages": {
+    "2000": {
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "keffiyeh", "e": "#f6f0e1", "k": 0},
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["orn"],
+        "z": "l"
+      },
+      "s": {
+        "n": 1,
+        "p": "court",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "sash",
+        "x": ["lamp", "yard"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#567f4d"},
+      "b": {"k": "box"},
+      "say": {
+        "m": [
+          "Kandura",
+          "Loose, ankle-length white cotton robe; white ghutra on the head secured by a black agal, with a collarless neckline and small tassel.",
+          "A",
+          [51, 52]
+        ],
+        "h": [
+          "Villa",
+          "Detached, usually two-storey, on a closed plot; large glazed windows framed by shallow arches or pilasters, with marble, face-brick or ceramic-tile cladding.",
+          "B",
+          [49, 50]
+        ],
+        "s": [
+          "Maqha",
+          "Courtyard café in a plaza; raw textured concrete walls, an open minimalist bar and cone-shaped wall lamps; white and light-wood café palette, with outdoor seating.",
+          "A",
+          [47, 48]
+        ],
+        "l": ["Dry-van truck", "Road lorry with an enclosed box trailer and rubber tires.", "B", [53, 54]],
+        "b": ["Container ship", "Large seagoing cargo vessel carrying containers.", "B", [53, 54]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "hall",
+      "who": [
+        {"g": "point", "h": "pot", "r": "chair"},
+        {"g": "wave", "r": "member"},
+        {"g": "serve", "h": "ledger", "r": "secretary"}
+      ],
+      "th": ["chairs", "letter"],
+      "sky": "day",
+      "snd": ["paper", "steps", "voices", "chairs"],
+      "wd": "القهوة العربية رمز الكرم",
+      "o": "NA",
+      "at": [-22.617, 17.079],
+      "say": {"x": [1, "2015, Windhoek, Namibia—not Abu Dhabi.", [29, 30]]}
+    },
+    "1": {
+      "in": "office",
+      "b": {"n": 8, "p": "block", "w": "panel", "c": "#efe6d2", "r": "flat", "o": "wide", "x": ["ver"], "z": "l"},
+      "who": [{"g": "point", "h": "filter", "r": "barista"}, {"g": "lift", "h": "cup", "r": "visitor"}],
+      "th": ["espresso", "grinder2", "bottle"],
+      "sky": "dusk",
+      "snd": ["grinder", "steam", "cups", "market"],
+      "nm": "Meydan Grandstand and Racecourse, Dubai",
+      "wd": "International Coffee & Tea Festival",
+      "at": [25.158, 55.304],
+      "say": {
+        "p": [
+          "Meydan Grandstand and Racecourse, Dubai",
+          "The Gallery sits in a vast ten-storey complex with a 1.5-kilometre frontage beneath a sweeping crescent roof clad with solar panels; broad glazed bays, pale metal facing, wide entry doors, paved forecourt and racecourse apron.",
+          "B",
+          [31, 32]
+        ],
+        "t": [
+          "Espresso machine",
+          "Brushed-steel counter unit, group head, portafilters and steam wand, beside a dark grinder; the barista tamps grounds, pulls espresso and steams milk for latte art; visitors taste coffee and tea at the Brew Bar; stands display roasters and café equipment.",
+          "B",
+          [33, 34]
+        ],
+        "x": [0, "2–4 November 2016, Meydan Gallery, Dubai.", [31, 35]]
+      }
+    },
+    "2": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "coral",
+        "c": "#ead9b4",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [
+        {"g": "point", "h": "cup", "r": "barista"},
+        {"g": "serve", "h": "cup", "r": "judge"},
+        {"g": "lift", "h": "medal", "r": "winner"}
+      ],
+      "no": ["rows"],
+      "th": ["cups", "trophy", "crate"],
+      "sky": "dusk",
+      "snd": ["steam", "cups", "market", "voices"],
+      "nm": "Al Fahidi courtyard, Dubai",
+      "at": [25.264, 55.3],
+      "say": {
+        "p": [
+          "Al Fahidi courtyard, Dubai",
+          "An open event court beside the Dubai Coffee Museum, with tightly spaced pale coral-stone and mud houses around it, one or two storeys high, narrow high-set windows, timber doors and rooftop barjeel wind towers; flat pale paving underfoot.",
+          "B",
+          [36, 37]
+        ],
+        "x": [0, "19 March 2016, first UAE national.", [36, 38]]
+      }
+    },
+    "3": {
+      "who": [{"g": "rake", "h": "pot"}, {"g": "lift"}, {"g": "pour", "h": "pot", "r": "server"}],
+      "no": ["espresso", "cups"],
+      "th": ["dallah", "mortar", "pan", "tins", "tray"],
+      "sky": "dusk",
+      "snd": ["beans", "mortar", "cups", "bell"],
+      "at": [24.481, 54.355],
+      "say": {
+        "t": [
+          "Dallah",
+          "Rounded metal pot with long curved spout, lid and handle; smaller al-Mazlah pours into palm-sized handleless finyal cups.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "2018 launch: Manarat Al Saadiyat; House of Artisans is at Al Hosn.", [41, 39]]
+      }
+    },
+    "4": {
+      "in": "hall",
+      "who": [{"g": "lift"}, {"g": "pour", "h": "pot", "r": "server"}, {"g": "drink", "h": "cup", "r": "judge"}],
+      "th": ["money", "trophy", "mortar", "roaster", "dallah", "filter"],
+      "sky": "day",
+      "snd": ["mortar", "cups", "market", "voices"],
+      "at": [24.418, 54.437],
+      "say": {
+        "w": [
+          "Five winners",
+          "Ahmed Al Ahbabi and Afra Alkhyeli brew; Hussain Almalki and Pratama Winarto roast; Jerry Flores presents concept drink. Nine judges evaluate; two DCT officials attend; crowd watches.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "Sane’ Al Gahwa cash awards",
+          "Ahmed Al Ahbabi and Afra Alkhyeli AED 125,000 each; roaster winners AED 25,000 each; Jerry Flores AED 20,000. Gahwa is poured from three decorated dallahs—boiling, filtering, serving—into a small handleless finjal, one-quarter full.",
+          "B",
+          [42, 0]
+        ]
+      }
+    }
+  },
+  "f": [[2000, 2026, "flag-of-the-united-arab-emirates", "Flag of the United Arab Emirates", 0]],
+  "far": {
+    "NA": {
+      "n": "Namibia",
+      "r": "Africa",
+      "s": "Southern Africa",
+      "l": "af",
+      "la": -20.575,
+      "g": "no",
+      "f": [[2000, 9999, "flag-of-namibia", "Flag of Namibia", 0]],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#eae0c8",
+            "l": "skirt",
+            "d": "#eae0c8",
+            "n": "K",
+            "s": "s",
+            "f": "sandal",
+            "x": [["ear", "#d9a93c"]]
+          },
+          "m": {"g": "tee", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+          "l": {"k": "artic", "c": "#567f4d", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "Blouse and skirt",
+              "Light cotton short-sleeved blouse, dark knee-length skirt; bareheaded, hair tied back, flat sandals, small earrings.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "m": [
+              "",
+              "Plain short-sleeved T-shirt and blue jeans; bareheaded, short hair, clean-shaven, dark everyday shoes.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "h": [
+              "Brick house",
+              "Compact, single-storey rectangular dwelling, pale plastered walls, door and windows, shallow corrugated-zinc roof.",
+              "B",
+              [
+                "https://nsa.org.na/cms-media/api/media/file/2023-Population-and-Housing-Census-Main-Report-28-Oct-2024.pdf"
+              ]
+            ],
+            "s": [
+              "Slowtown",
+              "Ground-floor café below FNB Headquarters on Independence Avenue; sparkling-glass frontage, wood-and-copper trim framing coffee displays, warmly lit interior with olive-green couch.",
+              "A",
+              ["https://www.namibian.com.na/slowtown-in-the-cbd"]
+            ],
+            "l": [
+              "Road-freight lorry",
+              "Articulated diesel tractor with box trailer, multi-axle black tyres, white cab and trailer.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ],
+            "b": [
+              "",
+              "Atlantic cargo ship: Steel container vessel.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

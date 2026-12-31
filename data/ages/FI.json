@@ -1,0 +1,701 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "p": "stripe",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "q": "stripe",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#ebe0c5",
+        "x": [["vest", "#6f6558"], ["apron", "#ebe0c5"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a5a38",
+        "h": "round",
+        "e": "#3b3a40",
+        "b": 2,
+        "x": [["jacket", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#aab0ae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "x": ["lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "oxcart", "c": "#d9cdb8"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Pellavapaita",
+          "White full-sleeved linen shirt, woollen bodice, long striped wool skirt and apron; a tanu cloth cap or linen kerchief over tucked hair; plain leather shoes, little jewellery.",
+          "B",
+          [64, 65]
+        ],
+        "m": [
+          "Pellavapaita",
+          "White linen shirt, rough wool jacket, narrow chamois breeches, wool stockings and leather shoes; plain felt cap, collar-length hair and a short beard.",
+          "B",
+          [64, 66]
+        ],
+        "h": [
+          "Tupa",
+          "Small, one-storey rectangular timber house, weathered brown walls, steep saddle roof, small square windows and a plain plank door.",
+          "B",
+          [62, 63]
+        ],
+        "s": [
+          "Kestikievari",
+          "One low storey, brown board-faced timber; long wall to street, steep saddle roof, plain plank door and small square windows, no awning; a simple iron wall lantern.",
+          "C",
+          [60, 61]
+        ],
+        "l": ["Härkävankkurit", "Brown Finnish ox in a wooden yoke, pulling a plain two-wheeled timber cart.", "C", [67, 61]],
+        "b": ["", "Wooden coastal sailing vessel, one mast and square sail.", "C", [67, 61]]
+      }
+    },
+    "1700": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": -1,
+        "o": "sash",
+        "z": "s"
+      },
+      "say": {
+        "h": [
+          "Hirsitalo",
+          "Compact one-storey house of horizontal, notched logs, low bark-and-shingle gable roof, small square windows and plank door; usually unpainted brown timber.",
+          "B",
+          [68, 69]
+        ]
+      }
+    },
+    "1850": {
+      "w": {"g": "blouse", "c": "#dccaa4", "l": "skirt", "d": "#5f6672", "n": "L", "r": "bun", "f": "boot"},
+      "m": {
+        "g": "tunic",
+        "c": "#bccbca",
+        "l": "trouser",
+        "d": "#8a7560",
+        "r": "crop",
+        "f": "boot",
+        "x": [["jacket", "#7c5a44"], ["vest", "#8a7560"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "u": "stone",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "d": "#f3ead6",
+        "z": "s"
+      },
+      "s": {
+        "n": 4,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "sash",
+        "x": ["lamp", "orn"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#54403a", "n": 4, "l": "sack"},
+      "b": {"k": "steamer"},
+      "t": ["kettle", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Pusero and long hame of plain cotton, with esiliina; dark, loose work clothes, huivi over pinned hair, high-laced leather boots, little or no jewellery.",
+          "B",
+          [74, 75]
+        ],
+        "m": [
+          "Työpuku",
+          "Straight sarka trousers, small wool jacket and collarless cotton or flannel shirt, sometimes a waistcoat; loose work smock, lippalakki, short hair, clean-shaven, leather knee-boots.",
+          "B",
+          [74]
+        ],
+        "h": [
+          "Puutalo",
+          "Compact one-and-a-half-storey timber house on a rough natural-stone plinth, red vertical boards and white trim; steep gabled roof, tall narrow sash windows and a plain front door.",
+          "B",
+          [72, 73]
+        ],
+        "s": [
+          "Catani",
+          "Multi-storey Neo-Renaissance coffee-and-pastry house; stone façade, broad glazed shop windows and doorway below aligned upper windows, carved trim, pale masonry with dark frames and a wall lantern.",
+          "B",
+          [70, 71]
+        ],
+        "l": [
+          "Hevoskärryt",
+          "A dark bay Finnish horse in leather harness pulls a four-wheeled wooden dray laden with sacks.",
+          "B",
+          [76, 77]
+        ],
+        "b": ["Höyrylaiva", "Iron-hulled coastal cargo steamer.", "B", [76, 77]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "M",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["jacket", "#8a6a4a"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "say": {
+        "w": [
+          "Kävelypuku",
+          "A tailored jacket and straight, economical skirt; a hat and gloves; cloth uppers on postwar fish-leather shoes.",
+          "B",
+          [81, 82]
+        ],
+        "h": [
+          "Rintamamiestalo",
+          "Small one-and-a-half-storey timber house, pale vertical boarding, high plinth, gabled roof, undivided windows and a larger living-room window.",
+          "B",
+          [80]
+        ],
+        "l": ["Valtionrautatiet", "A steam locomotive hauling freight wagons.", "B", [83, 84]],
+        "b": ["", "Finnish merchant steamer, the principal type in the 1946 merchant fleet.", "B", [83, 84]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#bccbca",
+        "n": "L",
+        "f": "boot",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#d9c49a", "p": "stripe", "l": "trouser", "d": "#d9c49a", "q": "stripe"},
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 1,
+        "p": "round",
+        "w": "plank",
+        "c": "#f7f0e0",
+        "r": "cone",
+        "m": "slate",
+        "t": "#45474a",
+        "o": "wide",
+        "d": "#7d9b72",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "t": ["dripmachine", "m", "#fffaf0"],
+      "say": {
+        "w": [
+          "Nainen",
+          "Ruskea villakangastakki over a pale ribbed knit and a straight knit skirt, burgundy ankle boots and small bronze earrings.",
+          "A",
+          [88, 89]
+        ],
+        "m": [
+          "Mies",
+          "Striped shirt, beige straight trousers, lightweight blue waterproof raincoat, brown Derby shoes and a wristwatch.",
+          "A",
+          [88, 90]
+        ],
+        "h": [
+          "Kerrostalo",
+          "Multi-storey apartment block with rows of windows; Helsinki is overwhelmingly apartment housing, and one- or two-room flats of about 40–60 m² are common.",
+          "A",
+          [86, 87]
+        ],
+        "s": [
+          "Cajsan Helmi",
+          "Low, round white timber pavilion with a dark roof, large glazed doors and green entrance doors, standing on paving.",
+          "A",
+          [85]
+        ],
+        "l": [
+          "Kuorma-auto ja täysperävaunu",
+          "A heavy lorry pulling a full trailer, the leading road-freight combination.",
+          "A",
+          [91, 92]
+        ],
+        "b": ["", "Rahtilaiva: A Baltic cargo ship.", "A", [91, 92]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "box", "w": 0, "r": "porter"}, {"g": "serve", "w": 0, "r": "trader"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#5f6672",
+        "h": "felt",
+        "e": "#6b5a45",
+        "x": [["jacket", "#5f6672"]]
+      },
+      "sex": "m",
+      "th": ["packets", "scale"],
+      "l_b": {"k": "barge", "w": 1},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "grey",
+      "wx": ["wind"],
+      "snd": ["ship", "chairs", "water", "gulls"],
+      "nm": "Stora Hamnkanalen, Gothenburg",
+      "o": "SE",
+      "at": [57.706, 11.959],
+      "say": {
+        "p": [
+          "Stora Hamnkanalen, Gothenburg",
+          "Shallow water fills the central basin, with stone-edged quays and low, steep-gabled timber storehouses along both banks; merchant houses rise behind them.",
+          "C",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "Male sailors and porters transfer the small parcel from barge; a receiving trader checks it. Linen shirts, coarse wool jackets, knee breeches, wool stockings, leather shoes and broad-brimmed hats or caps.",
+          "C",
+          [31, 32]
+        ],
+        "t": [
+          "Dutch fluit",
+          "Broad wooden hull, three masts, bowsprit and square sails, tar-dark below, towering over a person at anchor; a shallow wooden barge carries one Swedish pound (about 425 g) of beans in a small woven-fibre parcel.",
+          "C",
+          [33, 34]
+        ],
+        "x": [1, "1685 Gothenburg, Sweden—not Finland; Finnish imports began in the 1720s.", [35, 36]]
+      }
+    },
+    "1": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "sack", "w": 0, "r": "porter"}, {"g": "weigh", "w": 0, "r": "clerk"}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a7560",
+        "h": "round",
+        "e": "#6b5a45",
+        "x": [["frock", "#7c5a44"]]
+      },
+      "sex": "m",
+      "no": ["crane"],
+      "th": ["sack", "scale"],
+      "l_b": {"k": "schooner"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["steps", "sack", "cups", "ship"],
+      "nm": "Linnanpuomi, Turku",
+      "at": [60.435, 22.229],
+      "say": {
+        "p": [
+          "Linnanpuomi, Turku",
+          "A modest timber customs hut and broad, low storehouse face the Aura River; plank walls, steep shingle gables, double cargo doors and small square windows. A loading berth and storehouses flank the landing; the castle stands nearby.",
+          "C",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Male sailors and porters carry coffee from the boat; a customs clerk weighs and records it while a merchant directs the unloading.",
+          "C",
+          [36, 39]
+        ],
+        "t": [
+          "Kuutto",
+          "A low, broad, shallow-draft, pine clinker-built coastal sailing vessel, about 10–15 m long, partly open or half-decked, with two masts and sails; coffee rides in coarse woven-fibre sacks, beside a person, with a hand balance for weighing.",
+          "C",
+          [39, 40]
+        ],
+        "x": [0, "1720s Turku (then Åbo), Finland under Swedish rule.", [38, 36]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#96693f",
+        "i": -1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "pour", "h": "kettle", "w": 0, "r": "keeper"},
+        {"g": "point", "w": 0, "r": "guest"},
+        {"g": "lift", "h": "cup", "w": 0}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "breeches",
+        "d": "#f6f0e1",
+        "h": "tricorn",
+        "e": "#6b5a45",
+        "x": [["vest", "#6f6558"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["kettle", "fire", "games", "tray", "lamp"],
+      "sky": "day",
+      "wx": ["snow"],
+      "snd": ["fire", "beans", "cups"],
+      "nm": "Gelhard’s coffeehouse, Turku",
+      "sg": "Gelhard’s coffeehouse",
+      "at": [60.447, 22.26],
+      "say": {
+        "p": [
+          "Gelhard’s coffeehouse, Turku",
+          "The first documented premises (1743) stood on plot 612: a timber street house on stone footings, rear sheds; a low brown gabled façade, small-paned windows and narrow door, with a plain plank-floored room, table, stools and candlelight.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "One keeper, Wilhelm Petter Gelhard, serves several male university guests; they drink, play dice and cards.",
+          "B",
+          [41, 43]
+        ],
+        "t": [
+          "Coffee service",
+          "A rounded copper kettle with lid and spout heats over a brazier; coffee pours into a small serving pot. Tiny handleless Chinese porcelain cups and saucers, a wooden tray, cards, dice, candle and pipe fit the table.",
+          "B",
+          [44, 41]
+        ],
+        "x": [1, "Turku’s first coffeehouse was Gelhard’s, opened February 1743—not 1773.", [41, 45]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "scoop", "w": 0, "r": "roaster"}, {"g": "pour", "h": "scoop", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#8a5a38",
+        "h": "cap",
+        "e": "#8a5a38",
+        "x": [["vest", "#433f49"], ["apron", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["roaster", "bottle", "fire", "sack", "tins"],
+      "sky": "day",
+      "snd": ["beans", "steam", "machine", "chairs"],
+      "nm": "Victor Ek’s warehouse, Helsinki",
+      "at": [60.167, 24.968],
+      "say": {
+        "p": [
+          "Victor Ek’s warehouse, Helsinki",
+          "Near Katajanokka Bridge, a broad, low red-brick harbor storehouse with pitched roof, loading doors and high windows; rail and neighboring sheds by the quay, cobbled ground. Inside: a bare warehouse bay holds sacks and a brazier.",
+          "B",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "One roaster feeds green beans into the drum and tends the fire. He wears a pale cotton shirt, dark wool waistcoat and trousers, leather apron, flat cap and sturdy leather shoes; rolled sleeves, a scoop in hand.",
+          "C",
+          [46, 48]
+        ],
+        "t": [
+          "Rotating roasting drum",
+          "A waist-high horizontal metal cylinder turns above a brazier, with an end opening for beans. Initially the roasted beans were sold loose; later they went into five-kilo cylindrical lidded tin cans, plain silver metal.",
+          "B",
+          [46, 49]
+        ],
+        "x": [0, "Gustav Paulig began roasting in Victor Ek’s Katajanokka warehouse in 1904.", [46, 50]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "plank", "c": "#a87a4c", "r": "gable", "m": "felt", "o": "sash", "z": "s"},
+      "who": [
+        {"g": "serve", "r": "customer"},
+        {"g": "weigh", "h": "blade", "r": "shopkeeper"},
+        {"g": "lift", "h": "box", "r": "customer"}
+      ],
+      "pw": {"g": "blouse", "c": "#efe4c9", "l": "skirt", "d": "#6f6558", "n": "M"},
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a7560"},
+      "th": ["scale", "packets", "basket"],
+      "sky": "grey",
+      "snd": ["type", "cups", "paper", "voices"],
+      "nm": "Elanto Kivinokka shop-kiosk, Helsinki",
+      "at": [60.17, 24.938],
+      "say": {
+        "p": [
+          "Elanto Kivinokka shop-kiosk, Helsinki",
+          "A small, low timber shop with horizontal painted overlapping boards and a felt roof; shop, kiosk, store and tiny dwelling shared one building. Its front faced the park clearing, with a shop door and kiosk hatch.",
+          "B",
+          [51]
+        ],
+        "w": [
+          "",
+          "A queue of customers waits; one presents a ration coupon while the shopkeeper cuts it and weighs the substitute. Women wear practical wool coats, skirts and headscarves; men wool coats, trousers and caps.",
+          "B",
+          [52, 53]
+        ],
+        "x": [0, "April 1943, Finland: coffee-free substitute replaced coffee.", [54, 55]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "brick",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "z": "s"
+      },
+      "who": [{"g": "read", "h": "cup"}, {"g": "pick", "h": "sack", "w": 1}, {"g": "walk", "r": "police"}],
+      "pw": {"g": "blouse", "c": "#efe4c9", "l": "skirt", "d": "#6f6558", "n": "M"},
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#8a7560", "f": "boot"},
+      "th": ["sack"],
+      "l_b": {"k": "steamer"},
+      "sky": "day",
+      "snd": ["machine", "gulls", "ship", "chairs"],
+      "nm": "Kanavaniemi cargo quay, Turku",
+      "at": [60.434, 22.221],
+      "say": {
+        "p": [
+          "Kanavaniemi cargo quay, Turku",
+          "A long two-storey brick customs store stood between the quay and the red-brick Warrant Warehouse, whose small towers and arched windows faced the harbor; the ship lay at the working quay before the store.",
+          "B",
+          [56]
+        ],
+        "w": [
+          "",
+          "A large crowd fills the pier; older working women reach toward the sacks, police hold a cordon, crew unload, and officials watch.",
+          "B",
+          [55, 53]
+        ],
+        "t": [
+          "S/S Herakles",
+          "A 1910-built steel steam cargo ship, about 129 metres long and 16 metres wide, with a long hull, bridge, holds and deck cargo gear; 2,500 tonnes of Brazilian green coffee came ashore in sacks, stacked beside people.",
+          "B",
+          [57, 58]
+        ],
+        "x": [0, "24 February 1946, Turku, Finland.", [58, 55]]
+      }
+    }
+  },
+  "f": [
+    [1650, 1809, "naval-ensign-of-sweden", "Swedish flag", 0],
+    [1720, 1773, "naval-ensign-of-sweden", "Sweden", 0],
+    [1896, 1918, "flag-of-russia-18961918", "Russian Empire tricolour", 0],
+    [1920, 9999, "flag-of-finland", "Finnish civil flag", 1],
+    [1920, 1978, "flag-of-finland-1920-1978-state", "Finnish state flag", 1],
+    [1920, 1978, "flag-of-finland-1920-1978-military", "Finnish military flag", 0],
+    [2000, 9999, "flag-of-finland", "Finnish national flag (siniristilippu)", 0]
+  ],
+  "far": {
+    "SE": {
+      "n": "Sweden",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "sv",
+      "la": 65.859,
+      "g": "no",
+      "f": [
+        [1663, 1685, "flag-of-sweden", "Swedish merchant flag", 4],
+        [1761, 1813, "sweden-1761-army-fleet", "Archipelago Fleet ensign", 3],
+        [1815, 1823, "svensk-flagg-1815", "Swedish civil/merchant flag", 4],
+        [1818, 1823, "swedish-and-norwegian-merchant-flag-1818-1844", "Sweden–Norway distant-waters merchant ensign", 4],
+        [1844, 1905, "swedish-civil-ensign-18441905", "Swedish civil ensign with the Union mark", 4],
+        [
+          1844,
+          1905,
+          "jack-of-sweden-and-norway-18441905",
+          "Sweden-Norway Union Jack, naval jack and diplomatic flag",
+          0
+        ],
+        [2000, 9999, "flag-of-sweden", "Swedish civil, national and state flag", 1]
+      ],
+      "ages": {
+        "0": {
+          "w": {
+            "g": "blouse",
+            "c": "#ebe0c5",
+            "l": "skirt",
+            "d": "#8a6a4a",
+            "n": "L",
+            "h": "kerchief",
+            "e": "#bccbca",
+            "x": [["vest", "#8a7560"], ["apron", "#b7c6b0"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#d9c8a2",
+            "l": "breeches",
+            "d": "#5f6672",
+            "h": "felt",
+            "e": "#6b5a45",
+            "r": "long",
+            "b": 2,
+            "f": "boot",
+            "x": [["frock", "#5f6672"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#b0493a",
+            "r": "gable",
+            "m": "wood",
+            "t": "#8a6242",
+            "i": 1,
+            "o": "tiny",
+            "z": "s"
+          },
+          "l": {"k": "horsecart", "c": "#80593c", "l": "sack"},
+          "b": {"k": "schooner"},
+          "say": {
+            "w": [
+              "Kvinna",
+              "Coarse homespun linen särk, woollen bodice and vadmal skirt with a work apron; square woven headscarf over tucked hair, leather shoes, little jewellery.",
+              "B",
+              ["https://ltu.diva-portal.org/smash/get/diva2:1814922/FULLTEXT01.pdf"]
+            ],
+            "m": [
+              "",
+              "Coarse grey homespun shirt, woollen knee-length coat, simple breeches, wool stockings, leather boots and a round felt hat; natural hair, short beard.",
+              "B",
+              [
+                "https://ltu.diva-portal.org/smash/get/diva2:1814922/FULLTEXT01.pdf",
+                "https://historyhysteria.wordpress.com/2016/03/22/swedish-commoner-of-18th-century"
+              ]
+            ],
+            "h": [
+              "Parstuga",
+              "Compact, one-storey log dwelling, red-painted walls, steep shingle roof, small square-paned windows flanking a plain door; a low, broad farmhouse.",
+              "B",
+              [
+                "https://stockholmslansmuseum.se/byggnadswebben/arkitekturstilar/byggnadsguide/landsbygdens-bostadshus/traditionella-hustyper-och-planlosningar",
+                "https://www.kompetensitra.se/byggnadsvard/hitta-ditt-hus/landsbygdens-traditionella-hus"
+              ]
+            ],
+            "l": [
+              "Bondekärra",
+              "Small wooden two-wheeled horse cart, timber-brown, carrying sacks or barrels.",
+              "B",
+              [
+                "https://vanersborg.se/uppleva-och-gora/arkiv-och-slaktforskning/kommunens-historia/vanersborgs-maritima-historia/vanersborg%C2%B4s-maritime-history-engelska",
+                "https://www.diva-portal.org/smash/get/diva2:431840/fulltext01.pdf"
+              ]
+            ],
+            "b": [
+              "Sailing cargo ship",
+              "Broad wooden hull, tar-dark sides, square canvas sails.",
+              "B",
+              [
+                "https://vanersborg.se/uppleva-och-gora/arkiv-och-slaktforskning/kommunens-historia/vanersborgs-maritima-historia/vanersborg%C2%B4s-maritime-history-engelska",
+                "https://www.diva-portal.org/smash/get/diva2:431840/fulltext01.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

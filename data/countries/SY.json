@@ -1,0 +1,565 @@
+{
+  "iso": "SY",
+  "name": "Syria",
+  "region": "Asia",
+  "sub": "Western Asia",
+  "grows": "no",
+  "culture": "Coffee reached Syria under Ottoman expansion, with early coffeehouses in Damascus and Aleppo. It remains a hospitality ritual, served sweet, medium or bitter. Damascene style emphasizes dark roast and cardamom. Grounds are sometimes read for fortune.",
+  "cultureSrc": "https://bunaa.de/en/syria/",
+  "growing": "No commercial coffee is grown in Syria; local use is imported. Estimated consumption was about 100 tons annually in 2026, and ICO recorded 409,594 60-kg bags consumed in 2008.",
+  "growingSrc": "https://syrian-today.net/ar/article/12718/%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AB%D9%85%D8%B1%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%81%D9%86%D8%AC%D8%A7%D9%86-%D9%83%D9%85-%D9%8A%D8%B3%D8%AA%D9%87%D9%84%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%88%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7%D8%A9-%D9%88%D9%83%D9%8A%D9%81-%D9%8A%D8%AA%D9%85-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1",
+  "capital": "Damascus",
+  "lang": "ar-SA",
+  "top": 2044,
+  "recipes": [
+    {
+      "id": "recipe:sy-85a8459e",
+      "n": "Arabic/Turkish coffee",
+      "ing": "200 ml water, 4 heaped tsp fine coffee, cardamom, sugar to taste",
+      "how": "Boil in copper kettle until foaming, divide foam, boil again, fill cups",
+      "src": "https://bunaa.de/en/syria/"
+    },
+    {
+      "id": "recipe:sy-04662284",
+      "n": "Damascene (unfiltered) coffee",
+      "ing": "Finely ground dark coffee, water, cardamom; sugar optional (sada/wasat/hilweh)",
+      "how": "Boiled in a long-handled rakwa/cezve with grounds left in; served in finjan",
+      "src": "https://comesyria.com/en/guides/syrian-coffeehouse-culture"
+    },
+    {
+      "id": "recipe:sy-4c469ce1",
+      "n": "Mate (coastal/Jabal)",
+      "ing": "Yerba mate, water; gourd and metal straw",
+      "how": "Poured repeatedly and shared in a long sitting; a home drink, common in Hama, Homs, Tartus, Latakia, Sweida",
+      "src": "https://mysimsem.com/syrian-food/"
+    },
+    {
+      "id": "recipe:sy-e810f5d3",
+      "n": "Qahwa Murra (Bedouin bitter coffee)",
+      "ing": "Coarsely ground beans, whole cardamom, sometimes khamira starter; no sugar",
+      "how": "Boiled for hours in a long-spouted pot (dallah/bakraj), served unsweetened in a small handleless cup",
+      "src": "https://comesyria.com/en/food/arabic-coffee-in-syria"
+    },
+    {
+      "id": "recipe:sy-c175d526",
+      "n": "Sahlab (winter)",
+      "ing": "Thickened milk, cinnamon, crushed pistachio",
+      "how": "Winter drink (Nov–Mar) at sweet shops and souq carts",
+      "src": "https://comesyria.com/en/guides/what-to-drink-in-syria"
+    },
+    {
+      "id": "recipe:sy-1e7e20a9",
+      "n": "Syrian coffee",
+      "ing": "1 cup water, 1 tsp fine dark coffee, pinch cardamom, sugar optional",
+      "how": "Boil water, off-heat add coffee, stir to boil again, control foam, serve unfiltered",
+      "src": "https://www.syriancooking.com/2016/02/08/syrian-coffee/"
+    },
+    {
+      "id": "recipe:sy-74a814b3",
+      "n": "White coffee (white, no coffee)",
+      "ing": "Hot water with a few drops of orange blossom / rose water; no coffee",
+      "how": "Served after a meal as a palate drink",
+      "src": "https://comesyria.com/en/guides/what-to-drink-in-syria"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Copper kettle/rakweh",
+      "use": "Small long-handled pot for boiling fine coffee",
+      "src": "https://bunaa.de/en/syria/",
+      "std": "Cezve / ibrik",
+      "m": "cezve",
+      "l": "rakwe"
+    },
+    {
+      "n": "Small mocha cups",
+      "use": "Serve strong coffee in small sips",
+      "src": "https://bunaa.de/en/syria/",
+      "std": "Demitasse / espresso cup",
+      "m": "demitasse",
+      "l": "smallcups"
+    },
+    {
+      "n": "Small cups and saucers",
+      "use": "Espresso-style serving for Syrian coffee",
+      "src": "https://www.syriancooking.com/2016/02/08/syrian-coffee/",
+      "std": "Cup, mug or glass",
+      "m": "demitasse",
+      "l": "smallcups"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:sy-al_rawda_cafe-homs",
+      "n": "Al Rawda Café",
+      "city": "Homs",
+      "kind": "Historic traditional café",
+      "t": "heritage",
+      "why": "Historic local atmosphere with deep Homs significance.",
+      "order": "Coffee",
+      "addr": "PPJ6+PF6, Hayy al Baghtasiya",
+      "x": -2.575,
+      "y": -0.134,
+      "lat": 34.73179,
+      "lon": 36.71114,
+      "prec": "venue",
+      "hours": "Open 24 hours",
+      "rail": "Homs station (1330 m)",
+      "bus": "موقف سرفيس الوعر و تل الشور (40 m)",
+      "said": "A traditional central Homs café with trees, water and card games.",
+      "saidSrc": "https://exa.ai/library/place/cmjw9hdd5j7",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=34.731787%2C36.711141",
+      "src": "https://ouruba.alwehda.gov.sy/?p=154630"
+    },
+    {
+      "id": "venue:sy-al_nawfara_cafe-damascus",
+      "n": "Al-Nawfara Café",
+      "city": "Damascus",
+      "kind": "Historic café",
+      "t": "heritage",
+      "why": "Described as Syria’s oldest café, with Hakawati storytelling.",
+      "order": "Arabic coffee or tea",
+      "addr": "Al-Qaymariyya, next to Umayyad Mosque",
+      "x": -3.077,
+      "y": -1.807,
+      "lat": 33.51163,
+      "lon": 36.30759,
+      "prec": "venue",
+      "reach": "Follow Al-Hamidiyeh Souq to the mosque walls",
+      "said": "A functional old courtyard where locals play backgammon and hear Hakawati storytelling.",
+      "saidSrc": "https://www.youngpioneertours.com/al-nofara-the-oldest-cafe-in-syria/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=33.511625%2C36.307588",
+      "src": "https://www.youngpioneertours.com/al-nofara-the-oldest-cafe-in-syria/"
+    },
+    {
+      "id": "venue:sy-ghazal_cafe-damascus",
+      "n": "Ghazal Cafe",
+      "city": "Damascus",
+      "kind": "View café",
+      "t": "cafe",
+      "why": "Café overlooking Mount Qasioun from Al-Qaymariyya.",
+      "order": "Coffee with Mount Qasioun view",
+      "addr": "Al-Qaymariyya, second turn after Croissant Al-Qaymariya",
+      "x": -3.073,
+      "y": -1.807,
+      "lat": 33.51145,
+      "lon": 36.31114,
+      "prec": "venue",
+      "bus": "موقف جرمانا باب توما (510 m)",
+      "said": "A calm Old Damascus café with one of the best city views.",
+      "saidSrc": "https://www.thisisdimashq.com/en/7352/top-6-cafes-in-damascus-you-absolutely-must-try/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=33.511454%2C36.311137",
+      "src": "https://www.thisisdimashq.com/en/7352/top-6-cafes-in-damascus-you-absolutely-must-try/"
+    },
+    {
+      "id": "venue:sy-kaffa_caffe-aleppo",
+      "n": "Kaffa Caffe",
+      "city": "Aleppo",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Known for hand brews and a focused coffee-bar atmosphere.",
+      "order": "V60, flat white or Spanish latte",
+      "addr": "649H+429, Hayy al Mohafaza",
+      "x": -2.064,
+      "y": 1.908,
+      "lat": 36.21779,
+      "lon": 37.12761,
+      "prec": "venue",
+      "hours": "Mon–Thu and Sun 10:00–00:30; Fri 13:30–00:30",
+      "bus": "موقف البولمان (550 m)",
+      "said": "Professional staff and elite specialty flavor profiles.",
+      "saidSrc": "https://exa.ai/library/place/tpch65xpzwl",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.217787%2C37.127609",
+      "src": "https://travel963.com/en/aleppo-best-cafes-guide/"
+    },
+    {
+      "id": "venue:sy-clouds_coffeeshop-aleppo",
+      "n": "Clouds Coffeeshop",
+      "city": "Aleppo",
+      "kind": "Coffeehouse and productivity space",
+      "t": "heritage",
+      "why": "Designed for long work and study sessions.",
+      "order": "Coffee with hour package",
+      "addr": "Al Mogambo",
+      "x": -2.065,
+      "y": 1.909,
+      "lat": 36.2186,
+      "lon": 37.1262,
+      "prec": "venue",
+      "hours": "Sat–Thu 10:00–00:00; Fri 14:00–00:00",
+      "web": "https://cloudsmws.com/",
+      "reach": "Google Maps directions link on website",
+      "bus": "موقف كلية الصيدلة (580 m)",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=36.2186%2C37.1262",
+      "src": "https://cloudsmws.com/visit"
+    },
+    {
+      "id": "venue:sy-set_el_hosn_cafe-damascus",
+      "n": "Set El Hosn Café",
+      "city": "Damascus",
+      "kind": "Restored Damascene house café",
+      "t": "cafe",
+      "why": "Specialty coffee inside a restored old-city house with fountain.",
+      "order": "Flat white or long Damascene coffee",
+      "addr": "Past Souq Al-Khoja, first right into Sarouja",
+      "x": -3.086,
+      "y": -1.801,
+      "lat": 33.51556,
+      "lon": 36.29966,
+      "prec": "venue",
+      "hours": "Sat–Thu 09:00–01:00; Fri 14:00–01:00",
+      "web": "https://setelhosncafe.com/en/",
+      "reach": "Walk from nearest main street; look for brass seal",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=33.515564%2C36.299659",
+      "src": "https://setelhosncafe.com/en/"
+    },
+    {
+      "id": "venue:sy-albal_cafe-damascus",
+      "n": "Albal Café",
+      "city": "Damascus",
+      "kind": "Heritage café",
+      "t": "heritage",
+      "why": "Old-quarter café with a Fairuz-themed heritage atmosphere.",
+      "order": "Fresh Damascene coffee",
+      "addr": "Al-Qaymariyya, Harat Al-Shawish",
+      "x": -3.074,
+      "y": -1.805,
+      "lat": 33.51307,
+      "lon": 36.30958,
+      "prec": "city",
+      "said": "Fairuz photos, songs and warm wooden chairs create a story-like room.",
+      "saidSrc": "https://www.thisisdimashq.com/en/7352/top-6-cafes-in-damascus-you-absolutely-must-try/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Albal%20Caf%C3%A9%2C%20Al-Qaymariyya%2C%20Harat%20Al-Shawish%2C%20Syria",
+      "src": "https://www.thisisdimashq.com/en/7352/top-6-cafes-in-damascus-you-absolutely-must-try/"
+    },
+    {
+      "id": "venue:sy-beit_jeddi-aleppo",
+      "n": "Beit Jeddi",
+      "city": "Aleppo",
+      "kind": "Heritage café",
+      "t": "heritage",
+      "why": "Heritage setting with collected old Aleppine furnishings.",
+      "order": "Ask current drink menu",
+      "addr": "Aziziyah",
+      "x": -2.024,
+      "y": 1.882,
+      "lat": 36.19924,
+      "lon": 37.16372,
+      "prec": "city",
+      "said": "Old tools and furniture recreate the warm atmosphere of an old Aleppo house.",
+      "saidSrc": "https://travel963.com/en/aleppo-best-cafes-guide/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Beit%20Jeddi%2C%20Aziziyah%2C%20Syria",
+      "src": "https://travel963.com/en/aleppo-best-cafes-guide/"
+    },
+    {
+      "id": "venue:sy-cafeteria_al_attar_aleppo-aleppo",
+      "n": "Cafeteria Al-Attar Aleppo",
+      "city": "Aleppo",
+      "kind": "Citadel-view cafeteria",
+      "t": "cafe",
+      "why": "Direct view of Aleppo’s citadel from the old city.",
+      "order": "Drink or dessert with citadel view",
+      "addr": "Facing Aleppo citadel",
+      "x": -2.024,
+      "y": 1.882,
+      "lat": 36.19924,
+      "lon": 37.16372,
+      "prec": "city",
+      "reach": "After walking through the old city",
+      "said": "The citadel view sets it apart before the menu does.",
+      "saidSrc": "https://travel963.com/en/aleppo-best-cafes-guide/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Cafeteria%20Al-Attar%20Aleppo%2C%20Facing%20Aleppo%20citadel%2C%20Syria",
+      "src": "https://travel963.com/en/aleppo-best-cafes-guide/"
+    },
+    {
+      "id": "venue:sy-flavora_cafe-damascus",
+      "n": "Flavora Cafe",
+      "city": "Damascus",
+      "kind": "Specialty roastery-café",
+      "t": "roastery",
+      "why": "Hand-roasted specialty beans in a quiet modern café.",
+      "order": "Cappuccino or brewed coffee",
+      "addr": "Abu Roummaneh, across from Qatari Embassy",
+      "x": -3.074,
+      "y": -1.805,
+      "lat": 33.51307,
+      "lon": 36.30958,
+      "prec": "city",
+      "hours": "Daily 09:00–23:30",
+      "web": "https://flavora.cafe/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Flavora%20Cafe%2C%20Abu%20Roummaneh%2C%20across%20from%20Qatari%20Embassy%2C%20Syria",
+      "src": "https://flavora.cafe/"
+    }
+  ],
+  "towns": [
+    ["Aleppo", -2.027, 1.885, 2098210],
+    ["Damascus", -3.095, -1.808, 1569394],
+    ["Homs", -2.558, -0.145, 775404],
+    ["‘Āmūdā", 2.147, 3.134, 26821],
+    ["Ad Dānā", -2.462, 1.909, 21987]
+  ],
+  "num": {"imports_from_india": [["2023-24", 2401.0]]},
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Coffee as hospitality reflex",
+      "d": "Offering coffee is a social reflex in Damascus/Aleppo homes; accepting the cup signals you're welcome, refusing feels impolite.",
+      "src": "https://speakrealarabic.com/post/arabic-coffee-in-arabic"
+    },
+    {
+      "n": "Host pours, small cup",
+      "d": "The host (or eldest son) pours clockwise by age into a small handleless cup that is never filled; a mouthful each time.",
+      "src": "https://comesyria.com/en/guides/syrian-coffeehouse-culture"
+    },
+    {
+      "n": "Murra for mourning/weddings",
+      "d": "Murra (unsweetened, cardamom-heavy) is the coffee of condolence visits and weddings, served in homes, not cafés.",
+      "src": "https://comesyria.com/en/food/arabic-coffee-in-syria"
+    },
+    {
+      "n": "Settle sugar at the counter",
+      "d": "Sugar is fixed at ordering (sada/wasat/hilweh); it cannot be adjusted afterwards in a coffeehouse.",
+      "src": "https://comesyria.com/en/guides/syrian-coffeehouse-culture"
+    },
+    {
+      "n": "Shake the cup to stop",
+      "d": "A small shake of the cup from the wrist means 'enough, thank you'; no words needed.",
+      "src": "https://comesyria.com/en/guides/syrian-coffeehouse-culture"
+    },
+    {
+      "n": "Tribal serving order (Raqqa)",
+      "d": "In Raqqa tribal culture, serving begins at the right or the eldest guest; three cups (guest, pleasure, sword) carry symbolic meaning.",
+      "src": "https://npasyria.com/84050/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Ahwe (قهوة)",
+      "d": "Coffee; the base word in Syrian speech (qahwa softened)",
+      "use": "Say it to order coffee",
+      "src": "https://speakrealarabic.com/post/arabic-coffee-in-arabic"
+    },
+    {
+      "n": "Biddi ahwe (بدي قهوة)",
+      "d": "I want coffee",
+      "use": "Direct request to order",
+      "src": "https://www.speaksyrian.com/lessons/first-request/"
+    },
+    {
+      "n": "Daymen (دائماً)",
+      "d": "'Always' / forever; thank-you and signal to stop pouring",
+      "use": "Close the last cup to stop the host",
+      "src": "https://comesyria.com/en/food/arabic-coffee-in-syria"
+    },
+    {
+      "n": "Finjan (فنجان)",
+      "d": "The small coffee cup",
+      "use": "Ask for 'a finjan ahwe'",
+      "src": "https://www.speaksyrian.com/lessons/offering-refreshments/"
+    },
+    {
+      "n": "Hilweh (حليوة)",
+      "d": "Sweet / extra sugar",
+      "use": "State sugar level when ordering",
+      "src": "https://comesyria.com/en/guides/syrian-coffeehouse-culture"
+    },
+    {
+      "n": "Mazboutah (مذبوتة)",
+      "d": "Little sugar / balanced",
+      "use": "Order mildly sweet coffee",
+      "src": "https://bunaa.de/en/syria/"
+    },
+    {
+      "n": "Murra (مرّة)",
+      "d": "Bitter, unsweetened cardamom coffee of Bedouin/hospitality use",
+      "use": "Order the unsweetened style",
+      "src": "https://comesyria.com/en/guides/syrian-coffeehouse-culture"
+    },
+    {
+      "n": "Rakweh / cezve (ركوة)",
+      "d": "The small long-handled pot coffee is brewed in",
+      "use": "Names the traditional brew pot",
+      "src": "https://speakrealarabic.com/post/arabic-coffee-in-arabic"
+    },
+    {
+      "n": "Sāde (سادة)",
+      "d": "No sugar / plain",
+      "use": "State sugar level when ordering",
+      "src": "https://speakrealarabic.com/post/arabic-coffee-in-arabic"
+    },
+    {
+      "n": "Wasat (وسط)",
+      "d": "Medium sugar",
+      "use": "State sugar level when ordering",
+      "src": "https://speakrealarabic.com/post/arabic-coffee-in-arabic"
+    }
+  ],
+  "fests": [
+    {
+      "n": "1st International Tea & Coffee Exhibition",
+      "d": "The first tea and coffee exhibition held in Syria, organized by the Syrian Exhibitions group.",
+      "when": "October 28–31, 2008",
+      "m": 10,
+      "city": "Damascus",
+      "x": -3.095,
+      "y": -1.808,
+      "src": "https://www.nashiri.net/index.php/agenda/culture-calendar/3887--ae-v15-3887"
+    },
+    {
+      "n": "360Food Syria",
+      "d": "Food show with barista masterclasses (Nader Mustafa, Refat Drej) at Syrian Expo Center / Damascus International Fairgrounds.",
+      "when": "October 1–3, 2026",
+      "m": 10,
+      "city": "Damascus",
+      "x": -3.095,
+      "y": -1.808,
+      "src": "https://www.linkedin.com/posts/360-food-syria_nader-mustafa-brings-a-coffee-masterclass-activity-7511311324526686208-8Trs"
+    },
+    {
+      "n": "Aleppo International Coffee, Chocolate & Sweets Expo",
+      "d": "First international specialty exhibition for coffee, chocolate and sweets, ~40 companies, at Sheraton Aleppo, three days.",
+      "when": "February 2026",
+      "m": 2,
+      "city": "Aleppo",
+      "x": -2.027,
+      "y": 1.885,
+      "src": "https://alhurriyah.sy/%D9%85%D8%B9%D8%B1%D8%B6-%D8%AF%D9%88%D9%84%D9%8A-%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A-%D9%84%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7/"
+    },
+    {
+      "n": "Host Expo Syria",
+      "d": "Hotel/restaurant/cafés equipment show at the Damascus fairgrounds (airport road) including coffee exhibitors; 3pm–9pm.",
+      "when": "December 20–22, 2026",
+      "m": 12,
+      "city": "Damascus",
+      "x": -3.095,
+      "y": -1.808,
+      "src": "https://www.hostexposyria.com/"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cup of coffee (Bab Touma cafés)",
+      "p": "25,000–35,000 SYP",
+      "y": 2025,
+      "city": "Damascus",
+      "src": "https://www.sy-24.com/167860/"
+    },
+    {
+      "n": "Cup of coffee (official 2-star tea-hall price list)",
+      "p": "2,000–2,500 SYP",
+      "y": 2022,
+      "city": "Damascus",
+      "src": "https://www.syria.tv/%D9%85%D9%86-%D8%B4%D8%A7%D9%8A-%D9%88%D9%82%D9%87%D9%88%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88-%D9%88%D9%84%D8%A7%D8%AA%D9%8A%D9%87-%D9%85%D8%B4%D8%B1%D9%88%D8%A8%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AE%D9%86%D8%A9-%D9%81%D9%8A-%D8%B4%D8%AA%D8%A7%D8%A1-%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%BA%D9%84%D8%A7%D8%A1-%D8%A8%D8%AF%D9%85%D8%B4%D9%82"
+    },
+    {
+      "n": "Cup of coffee (popular café, Marjeh square)",
+      "p": "10,000 SYP (up to 50,000+ in upscale Kafar Sousah)",
+      "y": 2025,
+      "city": "Damascus",
+      "src": "https://www.sy-24.com/167860/"
+    },
+    {
+      "n": "Espresso / Cappuccino (White Coffee & Bun menu)",
+      "p": "Espresso 200 SYP; Cappuccino 450 SYP",
+      "y": 2026,
+      "city": "Damascus",
+      "src": "https://syriafinds.com/en/places/white-coffee-bun-damascus/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Ben al-Mustaqbal (Coffee of the Future)",
+      "city": "Dana, Idlib",
+      "d": "Coffee varieties plus sweets/quick drinks and Arabic coffee",
+      "src": "https://alhurriyah.sy/%D9%85%D8%B9%D8%B1%D8%B6-%D8%AF%D9%88%D9%84%D9%8A-%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A-%D9%84%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7/"
+    },
+    {
+      "n": "Ben al-Shami / Ben al-Ulbi",
+      "city": "Damascus",
+      "d": "Known Levantine-style heritage coffee brands for a strong small cup",
+      "src": "https://www.syria-today.org/%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%8A%D9%86-%D8%AA%D8%B3/"
+    },
+    {
+      "n": "Hamwi (Ben al-Hamwi)",
+      "city": "Damascus",
+      "d": "Since 1951; buy Hamwi Cafe Classic/Dark with cardamom Turkish coffee and Liquid Arabic Coffee",
+      "web": "https://hamwi-int.com/",
+      "src": "https://hamwi-int.com/product-category/hamwi-cafe/"
+    },
+    {
+      "n": "Haseeb",
+      "city": "Damascus",
+      "d": "Founded 1946; buy cardamom blends (Extra/Super Extra) or Serrado without cardamom",
+      "web": "https://www.haseebcoffee.com/",
+      "src": "https://www.haseebcoffee.com/cofee-haseeb-en.html"
+    },
+    {
+      "n": "Kajjo Coffee",
+      "city": "Amude (northern Syria)",
+      "d": "Roasting since 1998; Arabica with cardamom, also non-cardamom blends",
+      "web": "https://kajjocoffee.com/",
+      "src": "https://kajjocoffee.com/about-us/"
+    },
+    {
+      "n": "Lugano Caffè Syria",
+      "city": "Damascus",
+      "d": "Coffee and grinder trading; exhibited at Host Expo Syria",
+      "src": "https://linkedin.com/company/host-expo-syria"
+    }
+  ],
+  "history": [
+    {
+      "n": "Damascus coffeehouses",
+      "y": "1530",
+      "s": 1530,
+      "d": "First coffeehouses opened in Damascus; initially only men admitted.",
+      "src": "https://bunaa.de/en/syria/"
+    },
+    {
+      "n": "Coffee reaches Damascus",
+      "y": "1540",
+      "s": 1540,
+      "d": "Coffee arrived in Damascus; Sheikh Saad al-Arraq credited with bringing it; coffee sellers began selling outside homes from ~1540.",
+      "src": "https://www.turkpress.co/node/50444"
+    },
+    {
+      "n": "Waqf coffeehouses in old Damascus",
+      "y": "1595",
+      "s": 1595,
+      "d": "First Damascus coffeehouse attributed to Governor Murad Pasha's waqf near the Umayyad Mosque (1595); an earlier one in Souq al-Arwam under Ahmad Pasha's waqf (r. 1550–54).",
+      "src": "https://www.tandfonline.com/doi/full/10.1080/23311983.2026.2660061"
+    },
+    {
+      "n": "Haseeb company founded",
+      "y": "1946",
+      "s": 1946,
+      "d": "Haseeb company established in Damascus, later winning an innovation award at the Abu Dhabi International Food show.",
+      "src": "https://www.syria-today.org/%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%8A%D9%86-%D8%AA%D8%B3/"
+    },
+    {
+      "n": "Hamwi company founded",
+      "y": "1951",
+      "s": 1951,
+      "d": "Mohammad al-Hamwi founded the Hamwi company and opened a small Damascus shop selling Damascene coffee.",
+      "src": "https://kajjocoffee.com/about-us/"
+    },
+    {
+      "n": "First coffee-tree cultivation (Tartous)",
+      "y": "2024",
+      "s": 2024,
+      "d": "A Tartous farmer successfully grew coffee cherries, reportedly the first in Syria, harvesting ~14 kg per tree after three years.",
+      "src": "https://www.syria-today.org/%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D9%84%D8%B3%D8%A7%D8%AA-%D9%85%D9%86-%D8%A3%D9%8A%D9%86-%D8%AA%D8%B3/"
+    }
+  ],
+  "ritual": {"k": "cezve", "recipe": "recipe:sy-04662284"}
+}

@@ -1,0 +1,344 @@
+{
+  "iso": "TV",
+  "name": "Tuvalu",
+  "region": "Oceania",
+  "sub": "Polynesia",
+  "grows": "no",
+  "culture": "Tuvalu has no historic coffee-growing tradition; coffee arrived with imported goods and is mainly consumed as instant coffee in homes, guesthouses and small cafés. British colonial contact embedded tea strongly in daily life, while coffee functions as a modern stimulant and café drink, especially in Funafuti. Coffee culture is recent and supply-limited, with proper brewed coffee appearing only in a few newer establishments. Younger residents are adopting café-style drinks, but household instant coffee remains common across the atolls.",
+  "cultureSrc": "https://www.javawithoutborders.com/tuvalu-coffee/",
+  "growing": "Tuvalu does not grow coffee; production is zero and all coffee is imported. FAO trade data show small imports, for example 5 MT of green and roast coffee in 2002, and no exports.",
+  "growingSrc": "https://www.fao.org/4/ad513e/ad513e10.htm",
+  "capital": "Funafuti",
+  "lang": "en-GB",
+  "top": 16,
+  "recipes": [
+    {
+      "id": "recipe:tv-59a4e983",
+      "n": "Instant coffee",
+      "ing": "Instant coffee, hot water, milk if wanted (quantities not given)",
+      "how": "Spoon instant coffee into a cup and add hot water from a flask. At Filamona, guests added their own shop-bought milk.",
+      "src": "https://www.tripadvisor.com.au/Hotel_Review-g294482-d585037-Reviews-Filamona_Guesthouse_Funafuti-Funafuti.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Plunger / French press",
+      "use": "Used at L’s Lodge to brew the island’s noted plunger coffee",
+      "src": "https://www.taste2travel.com/tuvalu-travel-guide/",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Hot water flask",
+      "use": "Keeps hot water ready for guests to make their own coffee or tea at a Funafuti guesthouse",
+      "src": "https://www.tripadvisor.com.au/Hotel_Review-g294482-d585037-Reviews-Filamona_Guesthouse_Funafuti-Funafuti.html",
+      "std": "Thermos flask",
+      "m": "thermos"
+    },
+    {
+      "n": "Hot water and cup",
+      "use": "Enough to prepare soluble or packaged ground coffee in homes and shops.",
+      "src": "https://www.javawithoutborders.com/tuvalu-coffee/",
+      "std": "Cup, mug or glass",
+      "m": "mug"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:tv-funafuti_lagoon_hotel_restaurant-funafuti",
+      "n": "Funafuti Lagoon Hotel Restaurant",
+      "city": "Funafuti",
+      "kind": "Hotel restaurant",
+      "t": "cafe",
+      "why": "Most dependable hotel dining and late-evening coffee option",
+      "order": "Breakfast coffee and western/local plates",
+      "addr": "Vaiaku",
+      "x": -1.163,
+      "y": -2.588,
+      "lat": -8.52349,
+      "lon": 179.19435,
+      "prec": "venue",
+      "reach": "Vaiaku, Funafuti",
+      "said": "Guide singles it out as the only reliable dinner option after 9PM in Funafuti.",
+      "saidSrc": "https://opentravelguide.com/tuvalu/restaurants/",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.523486%2C179.194346",
+      "src": "https://opentravelguide.com/tuvalu/restaurants/"
+    },
+    {
+      "id": "venue:tv-sue_s_kitchen-funafuti",
+      "n": "Sue's Kitchen",
+      "city": "Funafuti",
+      "kind": "Café / restaurant",
+      "t": "cafe",
+      "why": "Only place reliably serving proper non-instant coffee, with runway views",
+      "order": "Brewed coffee, roast chicken and chips or fish and chips",
+      "addr": "Beside Funafuti International Airport runway, Vaiaku",
+      "x": -1.011,
+      "y": -2.707,
+      "lat": -8.5245,
+      "lon": 179.19566,
+      "prec": "venue",
+      "hours": "Mon-Fri 7:30am-8:30pm; Sat 8:30am-8pm; closed Sun",
+      "web": "https://sueskitchen.tv/",
+      "reach": "On the airport side of Funafuti, next to Funafuti Lagoon Hotel",
+      "said": "A visitor praised its fresh food, friendly service and rare chance to watch planes land beside the tables.",
+      "saidSrc": "https://novovibe.com/en/tuvalu/funafuti/bars/sue-s-kitchen",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.5245%2C179.195656",
+      "src": "https://sueskitchen.tv/"
+    },
+    {
+      "id": "venue:tv-wavestone_cafe-funafuti",
+      "n": "Wavestone Café",
+      "city": "Funafuti",
+      "kind": "Café / bakery / restaurant",
+      "t": "cafe",
+      "why": "One of the few combined bakery, coffee shop and local restaurant on the atoll",
+      "order": "Coffee plus same-day tuna sashimi and homemade cake",
+      "addr": "Tuvalu Rd, Vaiaku",
+      "x": -0.631,
+      "y": -2.375,
+      "lat": -8.52167,
+      "lon": 179.19894,
+      "prec": "address",
+      "reach": "On Tuvalu Rd in Vaiaku, Funafuti",
+      "said": "Travelers and aid workers point each other to it as Funafuti’s best local table, known for fresh tuna and cakes.",
+      "saidSrc": "https://novovibe.com/en/tuvalu/funafuti/bars/wavestone-cafe",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-8.521669%2C179.198942",
+      "src": "https://novovibe.com/en/tuvalu/funafuti/bars/wavestone-cafe"
+    },
+    {
+      "id": "venue:tv-esfam_hotel-funafuti",
+      "n": "Esfam Hotel",
+      "city": "Funafuti",
+      "kind": "Family-run lodge with breakfast",
+      "t": "cafe",
+      "why": "A guest reports coffee among the included breakfast items at this lodge near the airport",
+      "addr": "Tuvalu Rd",
+      "x": -1.183,
+      "y": -2.677,
+      "lat": -8.52425,
+      "lon": 179.19417,
+      "prec": "city",
+      "said": "A 2025 guest listed coffee, juice, milk, cereal and eggs at breakfast",
+      "saidSrc": "https://www.tripadvisor.co.uk/Hotel_Review-g294482-d7806541-Reviews-Esfam_Hotel-Funafuti.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Esfam%20Hotel%2C%20Tuvalu%20Rd%2C%20Tuvalu",
+      "src": "https://www.tripadvisor.co.uk/Hotel_Review-g294482-d7806541-Reviews-Esfam_Hotel-Funafuti.html"
+    },
+    {
+      "id": "venue:tv-island_cafe-funafuti",
+      "n": "Island Cafe",
+      "city": "Funafuti",
+      "kind": "Local café / restaurant",
+      "t": "cafe",
+      "why": "Popular local meeting spot for coffee and signature Tuvaluan raw tuna",
+      "order": "Coffee, milkshake and raw tuna in coconut milk",
+      "addr": "Central Vaiaku",
+      "x": -0.71,
+      "y": -2.176,
+      "lat": -8.51996,
+      "lon": 179.19825,
+      "prec": "city",
+      "reach": "Central Vaiaku, Funafuti",
+      "said": "Visitors highly praise its raw tuna with coconut milk and casual breakfast/lunch setting.",
+      "saidSrc": "https://opentravelguide.com/tuvalu/restaurants/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Island%20Cafe%2C%20Central%20Vaiaku%2C%20Tuvalu",
+      "src": "https://opentravelguide.com/tuvalu/restaurants/"
+    },
+    {
+      "id": "venue:tv-ls_lodge-funafuti",
+      "n": "L’s Lodge",
+      "city": "Funafuti",
+      "kind": "Guesthouse coffee",
+      "t": "cafe",
+      "why": "Historic guesthouse known for proper plunger coffee when cafés were scarce",
+      "order": "Plunger coffee cooked breakfast",
+      "x": -0.71,
+      "y": -2.176,
+      "lat": -8.51996,
+      "lon": 179.19825,
+      "prec": "city",
+      "reach": "Family-run lodge in Funafuti",
+      "said": "A traveler called the lodge’s plunger coffee the best coffee found on the island in 2018.",
+      "saidSrc": "https://www.taste2travel.com/tuvalu-travel-guide/",
+      "caution": "The plunger coffee detail comes from a January 2018 visit and was not re-confirmed",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=L%E2%80%99s%20Lodge%2C%20Funafuti%2C%20Tuvalu",
+      "src": "https://www.tripadvisor.ca/Hotel_Review-g294482-d10640643-Reviews-L_s_Lodge-Funafuti.html"
+    },
+    {
+      "id": "venue:tv-avarau_cafe-funafuti",
+      "n": "Avarau Cafe",
+      "city": "Funafuti",
+      "kind": "Historic local café",
+      "t": "heritage",
+      "why": "Run by a Tuvaluan owner; a 2020 writer praised its local food and decent coffee",
+      "order": "Decent coffee with local food",
+      "x": -1.183,
+      "y": -2.677,
+      "lat": -8.52425,
+      "lon": 179.19417,
+      "prec": "city",
+      "said": "A visitor called it the island's only place then serving good local food and decent coffee.",
+      "saidSrc": "https://streetfoodguy.com/funafuti-is-booming/",
+      "caution": "Only sign is from 2020; may no longer operate",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Avarau%20Cafe%2C%20Funafuti%2C%20Tuvalu",
+      "src": "https://streetfoodguy.com/funafuti-is-booming/"
+    },
+    {
+      "id": "venue:tv-filamona_lodge-funafuti",
+      "n": "Filamona Lodge",
+      "city": "Funafuti",
+      "kind": "Guesthouse with restaurant and bar",
+      "t": "cafe",
+      "why": "Guesthouse beside the airport where guests could help themselves to instant coffee and tea through the day",
+      "addr": "Vaiaku side",
+      "x": -1.183,
+      "y": -2.677,
+      "lat": -8.52425,
+      "lon": 179.19417,
+      "prec": "city",
+      "said": "A 2018 guest found instant coffee and tea available all day, with milk bought separately from a shop",
+      "saidSrc": "https://www.tripadvisor.com.au/Hotel_Review-g294482-d585037-Reviews-Filamona_Guesthouse_Funafuti-Funafuti.html",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Filamona%20Lodge%2C%20Vaiaku%20side%2C%20Tuvalu",
+      "src": "https://www.tripadvisor.com.au/Hotel_Review-g294482-d585037-Reviews-Filamona_Guesthouse_Funafuti-Funafuti.html"
+    },
+    {
+      "id": "venue:tv-halavai_restaurant-funafuti",
+      "n": "Halavai Restaurant",
+      "city": "Funafuti",
+      "kind": "Café-restaurant",
+      "t": "cafe",
+      "why": "Compact Vaiaku café serving fresh brewed coffee alongside Chinese and local lunch plates.",
+      "order": "Freshly brewed coffee",
+      "addr": "F5JX+RRX, Te Auala O Tuvalu",
+      "x": -1.183,
+      "y": -2.677,
+      "lat": -8.52425,
+      "lon": 179.19417,
+      "prec": "city",
+      "hours": "Mon–Sat 9am–3pm; Sun 9am–9:30pm",
+      "caution": "Only an automatic directory listing supports the coffee; January and August 2026 visitors reportedly named Sue's Kitchen as the only place for coffee",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Halavai%20Restaurant%2C%20F5JX%2BRRX%2C%20Te%20Auala%20O%20Tuvalu%2C%20Tuvalu",
+      "src": "https://evendo.com/locations/tuvalu/funafuti-atoll/restaurant/halavai-restaurant"
+    }
+  ],
+  "towns": [["Funafuti", -1.183, -2.677, 6320]],
+  "customs": [
+    {
+      "n": "Café-integrated service",
+      "d": "Funafuti cafés often combine coffee with breakfast, lunch, catering or local food because the market is small.",
+      "src": "https://www.javawithoutborders.com/tuvalu-coffee/"
+    },
+    {
+      "n": "Dining etiquette",
+      "d": "Meals begin with a blessing and eating customs are relaxed; let the host seat you and follow their lead.",
+      "src": "https://www.safaritheglobe.com/tuvalu/culture/food-drinks/"
+    },
+    {
+      "n": "Host offering drinks",
+      "d": "Hosts commonly offer tea, green coconuts or fresh toddy to visitors; coffee may appear as part of hospitality.",
+      "src": "https://www.presbyterian.org.nz/sites/default/files/national_mission/packages/Tuvalu.pdf"
+    },
+    {
+      "n": "Outer-island pantry coffee",
+      "d": "Outside Funafuti there may be no café or espresso equipment; imported packaged coffee is a pantry item.",
+      "src": "https://www.javawithoutborders.com/tuvalu-coffee/"
+    },
+    {
+      "n": "Practical everyday coffee",
+      "d": "Coffee is usually a simple daily refreshment, not a major ritual; instant or packaged coffee dominates outside cafés.",
+      "src": "https://www.javawithoutborders.com/tuvalu-coffee/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Talofa",
+      "d": "General greeting, also used when meeting staff or locals.",
+      "use": "Open an interaction before ordering.",
+      "src": "https://www.presbyterian.org.nz/sites/default/files/national_mission/packages/Tuvalu.pdf"
+    },
+    {
+      "n": "kōfe",
+      "d": "Tuvaluan word for coffee.",
+      "use": "Use when asking for coffee in Tuvaluan.",
+      "src": "https://tuvalu.aa-ken.jp/en/word_index/all"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Cappuccino",
+      "p": "US$4.85",
+      "y": 2026,
+      "city": "Funafuti",
+      "src": "https://www.numbeo.com/cost-of-living/in/Funafuti-Tuvalu"
+    },
+    {
+      "n": "Coffee or soft drink",
+      "p": "A$3–6 / about US$2–4",
+      "y": 2026,
+      "city": "Funafuti",
+      "src": "https://www.voykit.com/funafuti-tuvalu"
+    },
+    {
+      "n": "Espresso coffee",
+      "p": "US$0.79 / A$1.10",
+      "y": 2026,
+      "city": "Funafuti",
+      "src": "https://world-prices.com/en/tuvalu/prices-restaurants"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Wavestone Cafe",
+      "city": "Funafuti",
+      "d": "Buy coffee plus same-day tuna sashimi and homemade cakes.",
+      "src": "https://novovibe.com/en/tuvalu/funafuti/bars/wavestone-cafe"
+    }
+  ],
+  "history": [
+    {
+      "n": "No café scene observed",
+      "y": "2018",
+      "s": 2018,
+      "d": "A visitor found no cafés or coffee machines; the best coffee was plunger coffee at L’s Lodge on Funafuti.",
+      "src": "https://www.taste2travel.com/tuvalu-travel-guide/"
+    },
+    {
+      "n": "Avarau Cafe startup",
+      "y": "2019",
+      "s": 2019,
+      "d": "Marriane returned to Funafuti the previous year with the idea of starting a real coffee shop, Avarau Cafe.",
+      "src": "https://streetfoodguy.com/funafuti-is-booming/"
+    },
+    {
+      "n": "Sugar-in-coffee observation",
+      "y": "2019",
+      "s": 2019,
+      "d": "GAFSP food-security study noted it was common to add two to three tea spoons of sugar to tea, coffee and milo.",
+      "src": "https://www.gafspfund.org/sites/default/files/inline-files/Note%202.%20Multi-country_GAFSP%20SIFWaP%20Tuvalu%20Market%20Study.pdf"
+    },
+    {
+      "n": "Small 2024 import total",
+      "y": "2024",
+      "s": 2024,
+      "d": "Partner-country customs data recorded about 1,149 kg of conventional coffee exported to Tuvalu, mostly from Fiji, New Zealand and Australia.",
+      "src": "https://www.javawithoutborders.com/tuvalu-coffee/"
+    },
+    {
+      "n": "FAO development focus",
+      "y": "2025",
+      "s": 2025,
+      "d": "Tuvalu and FAO focused investment cases on taro and poultry rather than export perennial crops such as coffee.",
+      "src": "https://www.javawithoutborders.com/tuvalu-coffee/"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:tv-59a4e983"}
+}

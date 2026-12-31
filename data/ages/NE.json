@@ -1,0 +1,467 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "wrapskirt",
+        "d": "#e3cf9f",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#eae0c8",
+        "r": "braid",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "boubou",
+        "c": "#8a6a4a",
+        "n": "L",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "h": "turban",
+        "e": "#ccd2b3",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "rect", "w": "mud", "c": "#b0835a", "r": "flat", "i": -1, "o": "tiny", "z": "s"},
+      "say": {
+        "w": [
+          "Zani",
+          "A cotton wrapper worn as a long skirt with a loose blouse; a light headscarf covers braided hair, with simple leather sandals and little jewellery.",
+          "B",
+          [37, 38]
+        ],
+        "m": [
+          "Boubou",
+          "A loose, long cotton tunic over roomy trousers, in plain light cloth; a small cap or headwrap, short hair, a close beard and simple leather sandals.",
+          "B",
+          [38, 37]
+        ],
+        "h": [
+          "Banco",
+          "A compact square earthen house, brown mud walls, a low flat roof, one doorway and few small windows.",
+          "B",
+          [13, 36]
+        ]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#dccaa4",
+        "l": "wrapskirt",
+        "d": "#b7c6b0",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#e3cf9f",
+        "r": "bun",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "boubou",
+        "c": "#efe4c9",
+        "n": "L",
+        "l": "baggy",
+        "d": "#ccd2b3",
+        "h": "skull",
+        "e": "#eae0c8",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "flat",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "donkey", "c": "#8f8a82", "l": "basket"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Hausa cotton wrapper wound to the ankles, with a loose cotton blouse and headscarf; hair gathered beneath it, leather sandals, small simple earrings; plain or lightly patterned woven cloth.",
+          "B",
+          [41, 38]
+        ],
+        "m": [
+          "Riga",
+          "Long loose cotton gown over a short Hausa shirt and loose trousers; round hula cap, plain light cloth, leather sandals, close-cropped hair and a short beard.",
+          "B",
+          [42, 38]
+        ],
+        "h": [
+          "Gida",
+          "One-storey Hausa courtyard compound, thick sun-dried earth walls, high enclosing wall, single gate and few small street openings; flat or shallow domed earthen roof, ochre-brown.",
+          "B",
+          [39, 40]
+        ],
+        "l": ["Donkey", "Pack donkey with rope halter and balanced woven panniers.", "B", [21, 43]],
+        "b": ["Niger River", "A simple pirogue, used seasonally.", "B", [21, 43]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "boubou",
+        "c": "#e3cf9f",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#dccaa4",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "gown",
+        "c": "#ccd2b3",
+        "n": "L",
+        "l": "trouser",
+        "d": "#dbb79c",
+        "h": "turban",
+        "e": "#8a5a38",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mudbrick",
+        "c": "#cf9a4e",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "artic", "c": "#c8a04a"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Boubou",
+          "Loose ankle-length robe over a wrapped pagne, in printed cotton; a large scarf covers tied-back hair, with plain sandals and small metal earrings.",
+          "B",
+          [41, 46]
+        ],
+        "m": [
+          "Boubou",
+          "A loose long robe over full trousers, with a wrapped headcloth and leather sandals; short hair and a close beard.",
+          "B",
+          [41, 46]
+        ],
+        "h": [
+          "Case",
+          "A small, single-storey round house of ochre banco, with a conical thatch roof, one low doorway and few or no windows.",
+          "B",
+          [44, 45]
+        ],
+        "l": [
+          "Camion",
+          "A 5–25-ton freight lorry with a forward cab, open bed and rubber tyres, hauling sacks on dusty roads.",
+          "B",
+          [47, 48]
+        ],
+        "b": ["", "Small boats on the Niger seasonally.", "B", [47, 48]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "dress",
+        "c": "#e3cf9f",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#e3cf9f",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#8a7560",
+        "s": "s",
+        "h": "turban",
+        "e": "#dccaa4",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {"n": 1, "p": "court", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "s"},
+      "l": {"k": "tarp", "c": "#567f4d"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Robe",
+          "Loose, ankle-length patterned cotton over a pagne, with a matching headscarf covering the hair; flat sandals and small earrings complete the practical, modest outfit.",
+          "B",
+          [30, 38]
+        ],
+        "m": [
+          "Chemise",
+          "A light button-front shirt with long trousers; short hair, a simple foula cap or headwrap, a closely trimmed beard, and leather sandals make an ordinary working outfit.",
+          "B",
+          [26, 51]
+        ],
+        "h": [
+          "Maison de cour",
+          "A one-storey family dwelling inside a perimeter wall, with rooms opening inward to a courtyard, small shaded openings, pale plastered block walls and a flat roof.",
+          "B",
+          [49, 50]
+        ],
+        "l": [
+          "Camion porteur",
+          "Three-axle road freight truck with a cab, black tyres and a tarpaulin-covered load.",
+          "B",
+          [52, 53]
+        ],
+        "b": ["Pirogue", "Long, narrow wooden motor canoe carrying goods on the Niger River.", "B", [52, 53]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "serve", "r": "editor"}, {"g": "read", "h": "ledger"}],
+      "no": ["rows"],
+      "th": ["money"],
+      "sky": "day",
+      "snd": ["paper", "river"],
+      "at": [13.514, 2.11]
+    },
+    "1": {
+      "who": [{"g": "point", "r": "editor"}, {"g": "serve"}, {"g": "read", "h": "ledger"}],
+      "no": ["rows"],
+      "sky": "day",
+      "snd": ["paper", "river"],
+      "at": [13.514, 2.11]
+    },
+    "2": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [
+        {
+          "g": "lift",
+          "h": "sack",
+          "r": "agent",
+          "s": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"}
+        },
+        {"g": "pour", "h": "basket", "w": 0, "r": "farmer"},
+        {"g": "point", "h": "plant", "w": 1}
+      ],
+      "pw": {"g": "dress", "c": "#d2b03a", "p": "print", "n": "M", "s": "s", "h": "headwrap", "e": "#dccaa4", "f": "sandal"},
+      "pm": {
+        "g": "boubou",
+        "c": "#eae0c8",
+        "n": "L",
+        "l": "trouser",
+        "d": "#dbb79c",
+        "h": "skull",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "th": ["seeds", "basket", "sack", "ledger", "seedling"],
+      "sky": "dawn",
+      "snd": ["sack", "paper", "beans", "steps"],
+      "nm": "Ministry of Rural Economy, Niamey",
+      "at": [13.51, 2.122],
+      "say": {
+        "p": [
+          "Ministry of Rural Economy, Niamey",
+          "A modest 7-metre-wide, single-storey rendered-concrete office, shallow flat roof, shaded central door, two barred windows, pale ochre walls; a neem tree to the left, sandy yard to the right, hard-packed earth.",
+          "C",
+          [23, 13]
+        ],
+        "w": [
+          "",
+          "Three figures: one extension worker hands improved millet seed to two farmers. The agent wears a pale cotton shirt, dark trousers and leather sandals; the man farmer a loose light boubou, trousers, cap and sandals.",
+          "B",
+          [24, 23]
+        ],
+        "t": [
+          "Improved millet seed",
+          "Small pale grains in a tied, knee-high burlap sack; a shallow woven basket holds grain for sowing, beside a ruled paper ledger.",
+          "B",
+          [23]
+        ],
+        "x": [1, "1960–1973: state agricultural development, not coffee rehabilitation.", [24, 23]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "wide",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [
+        {"g": "point", "h": "stick", "r": "staff"},
+        {"g": "serve", "h": "cup", "r": "customer"},
+        {"g": "serve", "h": "cup"}
+      ],
+      "pw": {"g": "dress", "c": "#d2b03a", "p": "print", "n": "M", "s": "s", "h": "headwrap", "e": "#bccbca", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#8a7560", "s": "s", "r": "crop"},
+      "th": ["espresso", "tray", "packets"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "cups", "voices"],
+      "nm": "Planète des Cafés Niger, Koira Kano, Niamey",
+      "sg": "Planète des Cafés Niger",
+      "at": [13.537, 2.07],
+      "say": {
+        "p": [
+          "Planète des Cafés Niger, Koira Kano, Niamey",
+          "A narrow, single-storey showroom, about 5 metres wide, pale rendered walls, low corrugated-metal roof, glazed metal-framed door and display window; neighboring shops on both sides, concrete apron.",
+          "C",
+          [1, 25]
+        ],
+        "w": [
+          "",
+          "Seven figures: Fodé Madé Mahamadou, five young team members and one browsing customer; he demonstrates an espresso machine while staff arrange coffee.",
+          "B",
+          [1, 26]
+        ],
+        "t": [
+          "Planète des Cafés Niger",
+          "A waist-high chrome espresso machine, rectangular, with group heads, black knobs, steam wand and drip tray; hand-sized white ceramic cups and saucers on a metal tray; capsules, ground coffee, beans, soluble coffee and chocolate displayed on shelves.",
+          "C",
+          [1]
+        ],
+        "x": [0, "Founded 2017, Koira Kano, Niamey.", [1, 27]]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "w": 0, "r": "clerk"}, {"g": "serve", "h": "box", "w": 0, "r": "porter"}],
+      "pm": {
+        "g": "tunic",
+        "c": "#e3cf9f",
+        "l": "baggy",
+        "d": "#eae0c8",
+        "h": "skull",
+        "e": "#eae0c8",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "th": ["ledger", "sack", "crate"],
+      "l_l": {"k": "artic", "c": "#567f4d"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["paper", "steps", "wheels"],
+      "nm": "Bureau Niamey Route, Niamey",
+      "at": [13.473, 2.18],
+      "say": {
+        "p": [
+          "Bureau Niamey Route, Niamey",
+          "Broad customs yard, single-storey pale masonry office, shallow metal roof, small high windows and a wide truck gate; inspection space and parked lorries inside, hard dusty ground outside.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Fifty customs staff serve the post in shifts; inspectors check T1 papers while drivers wait and porters unload. Men wear loose cotton tunics and trousers, light skullcaps and leather sandals.",
+          "B",
+          [28, 30]
+        ],
+        "t": [
+          "Coffee cargo",
+          "A small green-bean lot in coarse jute sacks, with the much larger soluble-coffee trade in sealed retail cartons; a road tractor and box trailer stand for checks, with T1 papers and a handcart beside the load.",
+          "B",
+          [28, 31]
+        ]
+      }
+    },
+    "5": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": 1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "cup", "r": "host"}, {"g": "serve", "r": "visitor"}, {"g": "pour", "h": "pot", "r": "server"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "trouser", "d": "#8a6a4a", "s": "s", "f": "sandal"},
+      "pm": {"g": "boubou", "c": "#ccd2b3", "p": "embr", "n": "L", "r": "crop", "f": "sandal"},
+      "th": ["kettle", "cups", "bottle", "tent"],
+      "sky": "day",
+      "snd": ["voices", "drums", "steam", "cups"],
+      "nm": "Palais du 29 Juillet, Niamey",
+      "wd": "NICATFEST 2026",
+      "at": [13.525, 2.109],
+      "say": {
+        "p": [
+          "Palais du 29 Juillet, Niamey",
+          "Broad single-storey sports-hall frontage, pale walls, high metal roof, wide entry doors and high vents; a large hall with temporary exhibition stalls, opening onto a hard forecourt.",
+          "B",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "An open public crowd; 91 people had said they would come. Farmers, roasters, brewers, hosts and cultural performers meet visitors.",
+          "B",
+          [35, 34]
+        ],
+        "t": [
+          "Tasting table",
+          "Low wooden trestles under printed cloth, cups and a kettle; coffee is brewed in a pot and poured into small tasting cups beside traditional tea, tisanes and milk. A hand drum marks cultural performances.",
+          "B",
+          [34]
+        ],
+        "x": [1, "The last dates announced were 2 to 4 October, not 9 to 11 April.", [33, 35]]
+      }
+    }
+  },
+  "f": [
+    [1890, 1940, "flag-of-france", "French Tricolour", 0],
+    [1940, 1942, "flag-of-france", "French Tricolour", 0],
+    [1959, 9999, "flag-of-niger", "Flag of Niger", 0],
+    [2000, 9999, "flag-of-niger", "National flag of Niger", 0]
+  ]
+}

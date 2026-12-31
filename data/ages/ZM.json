@@ -1,0 +1,585 @@
+{
+  "ages": {
+    "1960": {
+      "w": {"g": "blouse", "c": "#efe4c9", "l": "wrapskirt", "d": "#d2b03a", "q": "print", "n": "L", "s": "s"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "say": {
+        "w": [
+          "Chitenge",
+          "Printed cotton wrapper or skirt with a top edged in contrasting ribbons; a matching cloth may cover the head.",
+          "B",
+          [48, 7]
+        ],
+        "h": [
+          "House",
+          "Two-room dwelling with mud-brick walls, a grass roof and mud floor; small, plain, earth-coloured.",
+          "B",
+          [47]
+        ],
+        "l": [
+          "Road lorry",
+          "Freight truck carrying consumer goods and agricultural products on rubber tyres.",
+          "A",
+          [49, 50]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#dbb79c",
+        "l": "wrapskirt",
+        "d": "#3f8450",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "r": "braid",
+        "f": "sandal"
+      },
+      "m": {"g": "tee", "c": "#efe4c9", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "artic", "c": "#a5382b"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Chitenge",
+          "Bright printed cotton wrapped as a long skirt over a short-sleeved T-shirt or blouse; sometimes a matching cloth covers the head. Braided or covered hair, simple flat sandals, little visible jewellery.",
+          "B",
+          [53, 48]
+        ],
+        "m": [
+          "",
+          "Men’s everyday wear is Western-style: a short-sleeved T-shirt or shirt with jeans or straight trousers, sometimes a tropical-print shirt; low-cut sneakers or boat shoes, bareheaded, with short hair and usually no beard.",
+          "B",
+          [53, 54]
+        ],
+        "h": [
+          "Ing’anda",
+          "A small, separate family house of mud brick, sometimes baked brick, with a grass-thatch or corrugated-iron roof; one door, small high windows, and natural brown or earth-plastered walls.",
+          "B",
+          [51, 52]
+        ],
+        "l": [
+          "Road lorry",
+          "A diesel freight truck with a cab and cargo body or trailer, multiple black wheels and a plain light-coloured cab.",
+          "B",
+          [55, 56]
+        ],
+        "b": ["", "Small wooden river boat or cargo barge on inland waters.", "B", [55, 56]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "read", "h": "scroll", "w": 0, "r": "member"},
+        {"g": "point", "w": 0, "r": "settler"},
+        {"g": "hoe", "h": "hoe", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "th": ["book", "crate", "hoe"],
+      "sky": "day",
+      "snd": ["paper", "sack", "hoe", "birds"],
+      "nm": "Ngoli Coffee Scheme, Kasama",
+      "at": [-10.767, 31.217],
+      "say": {
+        "p": [
+          "Ngoli Coffee Scheme, Kasama",
+          "A typical rural field office, about 7 m wide, one storey, pale limewashed brick walls, low corrugated-iron gable roof, timber door, two small windows; packed red-earth yard, scrub left, pegged clearing right.",
+          "C",
+          [31, 7]
+        ],
+        "w": [
+          "",
+          "A small Provincial Office/Rural Council committee selects prospective settler-labourers; men in faded cotton shirts and dark straight trousers, short hair, bareheaded, leather sandals; one holds the paper proposal, another a hoe.",
+          "C",
+          [31, 7]
+        ],
+        "t": [
+          "1966 Ngoli scheme proposal",
+          "A thin paper folio, cream sheets forearm-high, held open; beside it, a wood-handled iron hoe and short timber survey stakes, earth-brown, knee-high.",
+          "C",
+          [31]
+        ]
+      }
+    },
+    "1": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#9aa3a3",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "write", "h": "pen", "w": 0, "r": "clerk"}],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "th": ["pulper", "sack", "scale", "ledger"],
+      "l_l": {"k": "truck", "c": "#46403c"},
+      "sky": "day",
+      "snd": ["sack", "cups", "machine", "wheels"],
+      "nm": "Misamfu Research Station, Kasama",
+      "at": [-10.173, 31.223],
+      "say": {
+        "p": [
+          "",
+          "A typical one-storey processing block, about 9 m wide, pale limewashed brick, low corrugated-iron roof, broad timber receiving door, high windows; packed-earth yard, sacks left, open-bed lorry right.",
+          "C",
+          [31, 10]
+        ],
+        "w": [
+          "",
+          "Several male workers load parchment coffee for RUCOM; a clerk weighs and notes the lot. Cotton work shirts, dark trousers, short hair, bare heads, leather sandals; one grips a sack mouth, the clerk holds a ledger.",
+          "C",
+          [31, 7]
+        ],
+        "t": [
+          "RUCOM parchment-coffee lot",
+          "Coarse jute sacks, tapered stitched necks, brown, shoulder-high when full; a thigh-high iron platform balance with beam and hanging pan; a 1970s open-bed lorry with dark cab, wooden sides and large wheels.",
+          "C",
+          [31, 10]
+        ],
+        "x": [1, "1974 record: 7 tonnes parchment, not green coffee.", [31, 10]]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {"n": 1, "p": "row", "w": "mud", "c": "#b98a5a", "r": "gable", "m": "tin", "t": "#9aa3a3", "o": "tiny", "z": "s"},
+      "who": [{"g": "point", "r": "manager"}, {"g": "lift", "h": "plant", "r": "assistant"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ece1c8",
+        "l": "trouser",
+        "d": "#b9a472",
+        "s": "s",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop",
+        "f": "boot"
+      },
+      "th": ["seedling"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "water", "river", "leaves"],
+      "nm": "Kateshi Coffee Estate, near Kasama",
+      "at": [-10.017, 31.25],
+      "say": {
+        "p": [
+          "Kateshi Coffee Estate, near Kasama",
+          "Low one-storey temporary office, narrow rectangular front, pale plastered walls, corrugated-metal gable roof, one door and two windows; a water furrow left, nursery beds right, bare ochre earth underfoot.",
+          "C",
+          [31]
+        ],
+        "w": [
+          "Two estate managers",
+          "Kakowa directs development, Shumba assists; both wear broad-brimmed canvas hats over short hair, pale cotton shirts, khaki work trousers and brown leather boots; one carries a field notebook, the other a seedling.",
+          "C",
+          [31]
+        ],
+        "t": [
+          "Kateshi SL 34 seedlings",
+          "Knee-high green coffee plants with paired oval leaves on slender stems, in dark-soil nursery rows; beside them, a cut-earth furrow carries shallow irrigation water, both small beside a standing worker.",
+          "C",
+          [10]
+        ],
+        "x": [
+          1,
+          "IDA credit approved 14 December 1978; estate development began in 1976. Kateshi had a 140,000-seedling nursery and was not yet in production.",
+          [32, 10]
+        ]
+      }
+    },
+    "3": {
+      "in": "office",
+      "b": {"n": 5, "p": "block", "w": "brick", "c": "#96693f", "r": "flat", "o": "wide", "z": "s"},
+      "who": [{"g": "serve", "h": "scroll", "r": "clerk"}, {"g": "point", "h": "pen"}],
+      "th": ["letter"],
+      "sky": "grey",
+      "snd": ["paper", "pen", "chairs", "street"],
+      "nm": "International Coffee Organization headquarters, London",
+      "o": "GB",
+      "at": [51.518, -0.137],
+      "say": {
+        "p": [
+          "International Coffee Organization headquarters, London",
+          "22 Berners Street’s five-storey 1960s office block, narrow brown-grey brick-and-concrete front, flat roof, rows of dark metal-framed windows and a street-level door; pavement and asphalt before it, commercial façades adjoining both sides.",
+          "C",
+          [33, 34]
+        ],
+        "t": [
+          "ICO quota schedule",
+          "A flat cream paper table with ruled country and tonnage columns, black type and one handwritten figure, squared edges on the council table; about half a forearm wide beside a seated figure.",
+          "C",
+          [31, 33]
+        ],
+        "x": [1, "September 1984; ICO seat at 22 Berners Street, London. 350 came later, not at the first award.", [31, 34]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "plant", "r": "porter"}],
+      "no": ["sack"],
+      "th": ["scale", "crane"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "sky": "day",
+      "snd": ["sack", "machine", "train", "ship"],
+      "nm": "Port of Dar es Salaam, Dar es Salaam",
+      "o": "TZ",
+      "at": [-6.834, 39.299],
+      "say": {
+        "p": [
+          "Port of Dar es Salaam, Dar es Salaam",
+          "A roughly 150-m quay-front, single-storey cargo shed, about 30 m deep; grey concrete walls, corrugated-metal roof, broad sliding doors, high narrow windows; water left, rail siding right, paved apron.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "ZCCL coffee sacks",
+          "60-kg tan hessian, sewn necks, soft rectangular side, roughly hip-high; platform scale and forklift at the apron; steel quay crane and cable sling; TAZARA covered goods wagon and a steel break-bulk ship with masts and derricks.",
+          "B",
+          [31, 37]
+        ],
+        "x": [1, "1985 first formal export; a separate 12-ton 1984 shipment is reported.", [35, 38]]
+      }
+    },
+    "5": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "no": ["sack"],
+      "th": ["scale", "ledger", "crane"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "horsewagon", "c": "#7a4a2e", "n": 4, "l": "sack"},
+      "sky": "day",
+      "snd": ["steps", "sack", "pen", "steam"],
+      "nm": "Port of Dar es Salaam, Dar es Salaam",
+      "o": "TZ",
+      "at": [-6.834, 39.299],
+      "say": {
+        "p": [
+          "Port of Dar es Salaam, Dar es Salaam",
+          "A roughly 150-m quay-front, single-storey cargo shed, about 30 m deep; grey concrete walls, corrugated-metal roof, broad sliding doors, high narrow windows; water left, rail siding right, paved apron.",
+          "B",
+          [35, 36]
+        ],
+        "t": [
+          "ZCCL coffee sacks",
+          "60-kg tan hessian, sewn necks, soft rectangular side, roughly hip-high; platform scale and forklift at the apron; steel quay crane and cable sling; TAZARA covered goods wagon and a steel break-bulk ship with masts and derricks.",
+          "B",
+          [31, 37]
+        ],
+        "x": [0, "1985 official quota export: 377 t, chiefly quota markets.", [35, 39]]
+      }
+    },
+    "6": {
+      "who": [{"g": "serve", "r": "clerk"}, {"g": "serve", "h": "pot"}],
+      "th": ["pulper", "bottle", "computer", "sack", "shrub"],
+      "sky": "day",
+      "snd": ["paper", "machine", "beans"],
+      "sg": "ZCGA",
+      "at": [-15.407, 28.287],
+      "say": {
+        "t": [
+          "Kateshi processing mill",
+          "Motor-driven dry huller/grader with feed hopper, horizontal turning drum and screen chutes; steel casing, about shoulder-high. It discharges clean green Arabica into coarse tan jute sacks, each 60 kg and knee-high to an adult.",
+          "C",
+          [31, 40]
+        ],
+        "x": [0, "ZCGA existed by August 1986; Act commenced 29 December 1989.", [41, 42]]
+      }
+    },
+    "7": {
+      "who": [{"g": "write", "h": "pen", "r": "buyer"}, {"g": "serve", "r": "official"}],
+      "no": ["flag"],
+      "th": ["scroll", "typewriter", "ink"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "paper", "steps", "machine"],
+      "at": [-15.407, 28.287],
+      "say": {
+        "t": [
+          "ZCCL sale agreement",
+          "White typed sheets with ink signatures, a black ballpoint and two brown file folders on a waist-high wooden table.",
+          "C",
+          [31]
+        ],
+        "x": [0, "ZCCL sold to Golan Mekel/APC; agreements signed 10 April 1996.", [31, 43]]
+      }
+    },
+    "8": {
+      "who": [
+        {"g": "serve", "h": "box", "r": "buyer"},
+        {"g": "serve", "r": "officer"},
+        {"g": "lift", "h": "cup", "r": "porter"}
+      ],
+      "th": ["crate", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["paper", "steps", "sack", "grinder"],
+      "wd": "Northern Coffee Corporation Ltd",
+      "at": [-10.015, 31.207],
+      "say": {"x": [1, "2012 acquisition; NCCL formed March 2011; Kateshi Estate, Kasama, not Lusaka.", [44, 45]]}
+    }
+  },
+  "f": [
+    [1967, 1996, "flag-of-zambia-19641996", "Flag of Zambia", 0],
+    [1996, 1996, "flag-of-zambia", "Flag of Zambia", 0],
+    [2000, 9999, "flag-of-zambia", "National flag of Zambia", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "1960": {
+          "w": {
+            "g": "blouse",
+            "c": "#d9c49a",
+            "l": "skirt",
+            "d": "#8a6a4a",
+            "n": "M",
+            "r": "long",
+            "x": [["jacket", "#6f6558"], ["ear", "#d9a93c"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "row",
+            "f": 1,
+            "w": "brick",
+            "c": "#ecd9b4",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "d": "#f3ead6",
+            "x": ["tab"],
+            "z": "m"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "f": 1,
+            "w": "brick",
+            "c": "#efe6d2",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "wide",
+            "x": ["sign", "lamp"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "freighter"},
+          "t": ["filter", "m", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "Softly tailored trouser suit and blouse, in beige or dark colours; bareheaded, loose shoulder-length hair, leather slingback shoes and small earrings.",
+              "B",
+              [
+                "https://www.aberdeencity.gov.uk/AAGM/museum-from-home/blogs/1990s-fashion",
+                "https://fashion-era.com/fashion-history/1990s-fashion-history"
+              ]
+            ],
+            "h": [
+              "Terraced house",
+              "Two storeys, brick or rendered walls, pitched tiled roof, front door and double-glazed windows, often white-framed; a modest family-sized urban home.",
+              "B",
+              [
+                "https://www.flettons.com/a-comprehensive-guide-to-buying-a-1990s-property-typical-defects-hazards-and-characteristics",
+                "https://historicengland.org.uk/images-books/publications/conserving-georgian-victorian-terraced-housing/heag277-conserving-georgian-and-victorian-terraced-housing"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront beneath upper brick storeys, with a painted signboard, glazed door and broad misted windows, a closed door, simple dark trim and one wall lamp.",
+              "B",
+              [
+                "https://flashbak.com/a-look-inside-london-cafes-and-greasy-spoons-in-the-early-1990s-468517",
+                "https://www.shutterstock.com/editorial/image-editorial/cafe-nero-coffee-shop-311284aw"
+              ]
+            ],
+            "l": [
+              "38-tonne articulated lorry",
+              "Five axles, box trailer, black tyres, commonly a white cab and pale trailer.",
+              "C",
+              [
+                "https://researchbriefings.files.parliament.uk/documents/RP99-42/RP99-42.pdf",
+                "https://publications.parliament.uk/pa/cm199900/cmselect/cmenvtra/296/29605.htm"
+              ]
+            ],
+            "b": [
+              "",
+              "Coastal cargo ship: Steel-hulled freighter.",
+              "C",
+              [
+                "https://researchbriefings.files.parliament.uk/documents/RP99-42/RP99-42.pdf",
+                "https://publications.parliament.uk/pa/cm199900/cmselect/cmenvtra/296/29605.htm"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "TZ": {
+      "n": "Tanzania",
+      "r": "Africa",
+      "s": "Eastern Africa",
+      "l": "sw",
+      "la": -6.052,
+      "g": "yes",
+      "f": [
+        [1885, 1891, "flagge-doag1885", "German East Africa Company flag", 3],
+        [1923, 1961, "flag-of-tanganyika-19231961", "Tanganyika Territory Red Ensign", 4],
+        [1964, 9999, "flag-of-tanzania", "National flag of Tanzania", 0],
+        [2000, 9999, "flag-of-tanzania", "Flag of Tanzania", 0],
+        [2005, 9999, "flag-of-zanzibar", "Zanzibar regional flag", 0]
+      ],
+      "ages": {
+        "1960": {
+          "w": {
+            "g": "blouse",
+            "c": "#bccbca",
+            "l": "wrapskirt",
+            "d": "#8a3f78",
+            "q": "print",
+            "n": "L",
+            "s": "s",
+            "f": "sandal",
+            "x": [["shawl", "#ccd2b3"]]
+          },
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "mud",
+            "c": "#b98a5a",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "o": "tiny",
+            "z": "s"
+          },
+          "l": {"k": "truck", "c": "#efe9da"},
+          "b": {"k": "dhow"},
+          "say": {
+            "w": [
+              "Kanga",
+              "Printed cotton cloth wrapped as a long skirt, with a second matching piece over the shoulders or head; a simple blouse beneath, hair covered, and plain sandals.",
+              "B",
+              [
+                "https://oapub.org/lit/index.php/EJLLL/article/download/47/78",
+                "https://www.aramcoworld.com/articles/2017/kangas-woven-voices"
+              ]
+            ],
+            "h": [
+              "Nyumba ya Kiswahili",
+              "A compact, single-storey rectangular house, commonly self-built in Dar es Salaam; modest mud-and-wattle walls and a simple roof, with small openings.",
+              "B",
+              [
+                "https://www.cogitatiopress.com/urbanplanning/article/download/4849/2602",
+                "https://retrospectjournal.com/2019/01/21/research-seminar-review-emily-brownells-concrete-and-bricks-materialising-the-future-in-1970s-tanzania"
+              ]
+            ],
+            "l": [
+              "Scania lorry",
+              "Heavy multi-wheel freight truck used on road routes for goods.",
+              "B",
+              [
+                "https://documents1.worldbank.org/curated/en/852171468313197209/pdf/multi-page.pdf",
+                "https://documents1.worldbank.org/curated/en/442361468132273046/pdf/multi0page.pdf"
+              ]
+            ],
+            "b": [
+              "Dhow",
+              "A coastal sailing boat on the Indian Ocean.",
+              "B",
+              [
+                "https://documents1.worldbank.org/curated/en/852171468313197209/pdf/multi-page.pdf",
+                "https://documents1.worldbank.org/curated/en/442361468132273046/pdf/multi0page.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

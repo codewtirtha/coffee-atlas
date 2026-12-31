@@ -1,0 +1,282 @@
+{
+  "iso": "NR",
+  "name": "Nauru",
+  "region": "Oceania",
+  "sub": "Micronesia",
+  "grows": "no",
+  "culture": "Nauru's national drink is iced coffee, brewed strong and loaded with sugar and milk, often sold in reused plastic bottles or tubs from roadside shacks. Coffee is imported, mostly as espresso, instant or drip styles. It functions as a daily stimulant rather than a deep cultural symbol, with younger residents increasingly drawn to specialty brewing.",
+  "cultureSrc": "https://en.wikipedia.org/wiki/Nauruan_cuisine",
+  "growing": "Nauru does not grow coffee; soils are too thin and degraded after phosphate mining, and most food is imported. Coffee consumed is imported from regional suppliers.",
+  "growingSrc": "https://faolex.fao.org/docs/pdf/nau216371.pdf",
+  "capital": "Yaren",
+  "lang": "en-GB",
+  "top": 51,
+  "recipes": [
+    {
+      "id": "recipe:nr-a58e3ef1",
+      "n": "Nauru's \"Recycled\" Iced Coffee (cold brew)",
+      "ing": "2 cups ground coffee, 2 quarts water, 2 quarts milk added at serving, sugar to taste",
+      "how": "Cold-brew grounds with water at room temperature for ~8 hours; filter; serve over half a glass of ice topped with cold milk and sugar",
+      "src": "https://globaltableadventure.com/recipe/recipe-naurus-recycled-iced-coffee-with-poll/"
+    },
+    {
+      "id": "recipe:nr-c098fded",
+      "n": "Nauruan Iced Coffee (Sweet Milk Coffee over Ice)",
+      "ing": "360 ml strong hot coffee, 3 tbsp sweetened condensed milk, 2 tbsp sugar, 120 ml cold whole milk, 2 cups ice",
+      "how": "Stir condensed milk and sugar into hot coffee; cool 10 min; pour over ice; top with cold milk; stir and adjust sweetness",
+      "src": "https://yumundi.com/en/recipes/nauruan-iced-coffee-sweet-milk-coffee-over-ice/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "French press / plunger",
+      "use": "Brewing strong coffee, customer operates their own plunger",
+      "src": "https://www.postcard.inc/places/somewhere-else-in-nauru-arijejen-rjobYXdSvw1",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Plastic bottle / tub",
+      "use": "Serving iced coffee in recycled containers",
+      "src": "https://globaltableadventure.com/recipe/recipe-naurus-recycled-iced-coffee-with-poll/",
+      "m": "mug",
+      "l": "bottle"
+    },
+    {
+      "n": "Coffee filter",
+      "use": "Filters strong cold-brew or brewed coffee before serving over ice.",
+      "src": "https://globaltableadventure.com/recipe/recipe-naurus-recycled-iced-coffee-with-poll/",
+      "m": "v60"
+    },
+    {
+      "n": "Strainer",
+      "use": "Holds the filter while ladling out coffee and squeezing out grounds.",
+      "src": "https://globaltableadventure.com/recipe/recipe-naurus-recycled-iced-coffee-with-poll/",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:nr-somewhere_else_in_nauru-aiwo",
+      "n": "Somewhere Else in Nauru",
+      "city": "Aiwo",
+      "kind": "Breakfast restaurant",
+      "t": "cafe",
+      "why": "Distinctive hidden spot with big-screen TVs and plunger coffee",
+      "order": "French press coffee, ask for it strong",
+      "addr": "FWF8+32F, Arijejen",
+      "x": -2.696,
+      "y": -0.948,
+      "lat": -0.52731,
+      "lon": 166.91505,
+      "prec": "venue",
+      "hours": "Breakfast 7 days; dinner Wednesdays",
+      "reach": "Up a gravel path; look for the food van and the driveway next to it",
+      "bus": "Nauru Hospital (380 m)",
+      "said": "Serves by far the best coffee on the island via French press, though the venue is hard to find up a gravel path.",
+      "saidSrc": "https://www.postcard.inc/places/somewhere-else-in-nauru-arijejen-rjobYXdSvw1",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.527313%2C166.915047",
+      "src": "https://www.postcard.inc/places/somewhere-else-in-nauru-arijejen-rjobYXdSvw1"
+    },
+    {
+      "id": "venue:nr-tropicana_cafe-ewa",
+      "n": "Tropicana Cafe",
+      "city": "Ewa",
+      "kind": "Café in shopping complex",
+      "t": "cafe",
+      "why": "Widely cited as the best coffee on the island, veranda facing Ewa Beach",
+      "order": "Freshly brewed coffee / flat white",
+      "addr": "Capelle Building, Ewa Beach",
+      "x": 0.919,
+      "y": 2.699,
+      "lat": -0.50354,
+      "lon": 166.93862,
+      "prec": "venue",
+      "hours": "Mon–Sat 7am–5pm; Sun 7am–11am",
+      "web": "https://www.capelle.com.nr/about",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.503537%2C166.938618",
+      "src": "https://www.capelle.com.nr/about"
+    },
+    {
+      "id": "venue:nr-cafe_island-yaren",
+      "n": "Café Island",
+      "city": "Boe",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Late-hours café in the capital with outdoor seating",
+      "order": "Coffee, plus Nauruan and Persian food",
+      "x": -2.529,
+      "y": -3.33,
+      "lat": -0.54284,
+      "lon": 166.91614,
+      "prec": "venue",
+      "hours": "Daily 08:00–23:00",
+      "said": "Good food and coffee with friendly owners, in a nice outdoor eating area.",
+      "saidSrc": "https://nr.near-place.com/cafe-island-yaren",
+      "caution": "Real, but last dated mention is 2017; described as an Iranian eatery, with no coffee mentioned",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.542842%2C166.91614",
+      "src": "https://passportparty.ch/2017/12/01/republic-of-nauru-travel-information/"
+    },
+    {
+      "id": "venue:nr-tsiode_coffee-yaren",
+      "n": "Tsiode Coffee",
+      "city": "Yaren",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Cozy specialty coffee shop in the capital",
+      "order": "Local specialty coffee blends and pastries",
+      "addr": "FW47+3RJ, Yaren",
+      "x": -2.778,
+      "y": -3.628,
+      "lat": -0.54479,
+      "lon": 166.91452,
+      "prec": "venue",
+      "caution": "Only listed in a weak directory",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.544788%2C166.914516",
+      "src": "https://evendo.com/locations/nauru/yaren/shop/tsiode-coffee"
+    },
+    {
+      "id": "venue:nr-ma_vari_restaurant-yaren",
+      "n": "Ma-Vari Restaurant",
+      "city": "Yaren",
+      "kind": "Family-home eatery",
+      "t": "cafe",
+      "why": "A small family home run as a restaurant, selling iced coffee, iced tea, food and yoghurt",
+      "order": "Iced coffee",
+      "x": -1.139,
+      "y": -4.558,
+      "lat": -0.55085,
+      "lon": 166.9252,
+      "prec": "city",
+      "caution": "Latest dated sign that it is open is from 2019",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Ma-Vari%20Restaurant%2C%20Yaren%2C%20Nauru",
+      "src": "https://dontstopliving.net/backpacking-in-nauru-top-16-sights-in-yaren-the-capital/"
+    },
+    {
+      "id": "venue:nr-turtle_shop_food_and_drinks-nibok",
+      "n": "Turtle Shop (Food and Drinks)",
+      "city": "Nibok",
+      "kind": "neighbourhood coffee shop",
+      "t": "cafe",
+      "why": "Small Nibok coffee store with local artwork, comfortable seating and espresso, latte and iced-coffee options.",
+      "order": "local coffee blend and homemade pastry",
+      "addr": "FWJC+Q2, Nibok",
+      "x": -1.809,
+      "y": 0.6,
+      "lat": -0.51722,
+      "lon": 166.92083,
+      "prec": "city",
+      "caution": "Only an automatic directory listing supports the coffee; no dated or independent sign",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Turtle%20Shop%20%28Food%20and%20Drinks%29%2C%20FWJC%2BQ2%2C%20Nibok%2C%20Nauru",
+      "src": "https://evendo.com/locations/nauru/uaboe/shop/turtle-shop-food-and-drinks"
+    }
+  ],
+  "towns": [
+    ["Nibok", -1.809, 0.6, 6000],
+    ["Yaren", -1.139, -4.558, 1100],
+    ["Boe", -3.003, -3.044, 950],
+    ["Aiwo", -2.696, -0.948, 0],
+    ["Ewa", 0.919, 2.699, 0]
+  ],
+  "customs": [
+    {
+      "n": "Accept hospitality",
+      "d": "Nauruan hospitality treats offered food and drink as welcome; refusing can be impolite.",
+      "src": "https://republicofnauru.com/about/culture/"
+    },
+    {
+      "n": "Coffee with breakfast",
+      "d": "Cafés pair coffee with breakfast; Tropicana opens early and locals use it for morning meals and meetings.",
+      "src": "https://www.javawithoutborders.com/nauru-coffee/"
+    },
+    {
+      "n": "Veranda seating",
+      "d": "Tropicana’s veranda facing Ewa Beach is a social meeting spot as well as a café seat.",
+      "src": "https://novovibe.com/en/nauru/yaren/bars/tropicana-cafe"
+    }
+  ],
+  "words": [
+    {
+      "n": "kabe",
+      "d": "Nauruan word for coffee.",
+      "use": "Use when asking for a cup of coffee.",
+      "src": "https://en.wikivoyage.org/wiki/Nauruan_phrasebook"
+    }
+  ],
+  "prices": [
+    {
+      "n": "B/G Freeze dried Coffee 100 g",
+      "p": "AU$6.70",
+      "city": "Aiwo",
+      "src": "https://eigigu.net/B-G-Freeze-dried-Coffee-100g-p824466316"
+    },
+    {
+      "n": "Nescafe 3 In 1 155 g",
+      "p": "A$20.30",
+      "y": 2026,
+      "city": "Nauru",
+      "src": "https://www.numbeo.com/supermarket-brand-prices/country_result.jsp?country=Nauru"
+    },
+    {
+      "n": "Nescafe Classic Instant Coffee 100 g",
+      "p": "A$5.50",
+      "y": 2026,
+      "city": "Nauru",
+      "src": "https://www.numbeo.com/supermarket-brand-prices/country_result.jsp?country=Nauru"
+    },
+    {
+      "n": "Regular cappuccino at Tropicana",
+      "p": "A$4",
+      "y": 2020,
+      "city": "Ewa",
+      "src": "https://www.taste2travel.com/nauru-travel-guide/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Capelle & Partner",
+      "city": "Ewa",
+      "d": "Supermarket source for imported packaged coffee, milk, sugar and café staples.",
+      "web": "https://www.capelle.com.nr/",
+      "src": "https://www.capelle.com.nr/"
+    },
+    {
+      "n": "Eigigu Supermarket",
+      "city": "Aiwo",
+      "d": "Buy shelf-stable options such as B/G freeze-dried, Nescafé Blend 43 or Indocafe.",
+      "web": "https://eigigu.net/B-G-Freeze-dried-Coffee-100g-p824466316",
+      "src": "https://eigigu.net/B-G-Freeze-dried-Coffee-100g-p824466316"
+    },
+    {
+      "n": "Tropicana Café",
+      "city": "Ewa",
+      "d": "Buy freshly brewed coffee, flat whites and iced café drinks.",
+      "web": "https://www.capelle.com.nr/about",
+      "src": "https://www.capelle.com.nr/about"
+    },
+    {
+      "n": "Tsiode Coffee",
+      "city": "Yaren",
+      "d": "Ask staff for local specialty coffee blends and morning pastries.",
+      "src": "https://evendo.com/locations/nauru/yaren/shop/tsiode-coffee"
+    }
+  ],
+  "history": [
+    {
+      "n": "Capelle & Partner founded",
+      "y": "1965",
+      "s": 1965,
+      "d": "Capelle & Partner began as a tiny roadside shop in Ewa and later became the island’s main retail and coffee hub.",
+      "src": "https://www.capelle.com.nr/"
+    }
+  ],
+  "ritual": {"k": "press", "recipe": "recipe:nr-c098fded"}
+}

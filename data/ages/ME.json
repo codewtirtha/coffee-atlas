@@ -1,0 +1,230 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#5f6672",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#b7c6b0",
+        "x": [["apron", "#b7c6b0"], ["sash", "#7c5a44"]]
+      },
+      "m": {"g": "shirt", "c": "#f6f0e1", "l": "baggy", "d": "#6f6558", "h": "round", "e": "#ccd2b3", "b": 2},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "cone",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": -1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Košulja",
+          "Loose linen shirt, wool kotula skirt, plain flax apron, woven waist sash and kerchief over covered hair; wool socks and leather opanci, without jewellery.",
+          "B",
+          [34, 35]
+        ],
+        "m": [
+          "Košulja",
+          "White linen shirt, loose natural-wool gaće/čakšire tied by a wool pojas, plain wool gunj, undyed knee socks and rawhide opanci; a simple wool cap, short hair and beard.",
+          "B",
+          [36, 37]
+        ],
+        "h": [
+          "Kuća",
+          "A compact rectangular stone house, thick pale limestone walls, one low storey, tiny square windows and a timber door, beneath a shallow pitched timber roof of half-round tiles.",
+          "B",
+          [32, 33]
+        ],
+        "l": [
+          "Nosačica",
+          "Woman porter in opanci, with tied bundles on her back; pack mules carry a few loads.",
+          "B",
+          [38, 39]
+        ],
+        "b": ["Trabakula", "Small wooden sailing cargo boat.", "B", [38, 39]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "tee",
+        "c": "#4b6fa0",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "r": "crop",
+        "b": 2,
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"]]
+      },
+      "h": {"n": 1, "p": "rect", "f": 1, "w": "stone", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["bal"], "z": "l"},
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "Majica",
+          "A cotton T-shirt or blouse, blue jeans or dark trousers, a light jacket, uncovered head and loose or tied hair, low trainers, small earrings; denim and cotton in muted or dark colours.",
+          "B",
+          [42, 43]
+        ],
+        "m": [
+          "Majica",
+          "A cotton crew-neck T-shirt, blue jeans or dark trousers, light jacket, uncovered short hair, clean-shaven or short beard, low trainers, no headwear; muted colours.",
+          "B",
+          [42, 44]
+        ],
+        "h": [
+          "Stan u stambenoj zgradi",
+          "An ordinary flat in a multi-unit block, pale rendered block or masonry walls, flat roof, rectangular windows and balcony door; white, cream or light grey exterior, modest family-sized rooms.",
+          "B",
+          [40, 41]
+        ],
+        "l": ["Kamion", "A white six-wheeled rigid or curtain-sided freight lorry.", "B", [45, 46]],
+        "b": ["Trajekt", "A road-vehicle and freight ferry on the Adriatic route to Bar.", "B", [45, 46]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["twr", "ver"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "stick", "r": "bearer"}, {"g": "serve"}, {"g": "point", "h": "flag"}],
+      "th": ["flag"],
+      "sky": "day",
+      "snd": ["voices", "steps", "bell", "market"],
+      "nm": "Church of St Nicholas, Perast",
+      "say": {
+        "p": [
+          "Church of St Nicholas, Perast",
+          "The older one-storey, single-nave stone church has a narrow front, central portal and rose window; its unfinished larger apse rises behind, with the five-stage bell tower beside it; pale stone faces the town square.",
+          "B",
+          [21, 22]
+        ],
+        "t": [
+          "Venetian gonfalon",
+          "A silk, rectangular banner with St Mark’s winged lion, lowered from its pole; the standard rests in a silver basin, carried into St Nicholas and buried under the main altar. Afterward Austria’s red-white-red flag rises.",
+          "B",
+          [23, 22]
+        ],
+        "x": [1, "23 August 1797; Perast, not Podgorica.", [23, 22]]
+      }
+    },
+    "1": {
+      "who": [{"g": "serve", "h": "cup", "r": "barista"}, {"g": "drink", "h": "cup", "r": "visitor"}],
+      "th": ["grinder2", "espresso"],
+      "sky": "day",
+      "snd": ["grinder", "cups", "steps", "voices"]
+    },
+    "2": {
+      "who": [{"g": "lift", "h": "sack", "r": "operator"}, {"g": "serve", "h": "box", "r": "packer"}],
+      "th": ["sack", "packets", "bottle"],
+      "sky": "day",
+      "snd": ["fire", "machine", "beans", "type"]
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "serve", "h": "box", "r": "packer"}],
+      "th": ["packets", "sack", "bottle"],
+      "sky": "day",
+      "snd": ["fire", "machine", "beans", "type"],
+      "nm": "Zrnomont, Podgorica",
+      "sg": "Zrnomont",
+      "say": {
+        "p": [
+          "Zrnomont, Podgorica",
+          "Zona Čelebić, Cetinjski put; low, broad one-storey rendered block hall, shallow metal roof, roller loading door and high rectangular windows; small office frontage, concrete apron and service yard; roaster and packing room within.",
+          "C",
+          [24]
+        ]
+      }
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "pour", "r": "operator"}, {"g": "point", "h": "pot"}],
+      "sky": "grey",
+      "snd": ["beans", "fire", "steam", "machine"],
+      "sg": "Órigins Roastery",
+      "at": [42.289, 18.835],
+      "say": {"x": [0, "2022; Órigins Roastery, Budva.", [25, 26]]}
+    },
+    "5": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "operator"}, {"g": "rake", "h": "rake"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#6f6558",
+        "s": "s",
+        "h": "cap",
+        "e": "#4a3b2f",
+        "x": [["apron", "#433f49"]]
+      },
+      "th": ["tray"],
+      "sky": "grey",
+      "snd": ["machine", "beans"],
+      "at": [42.457, 18.552],
+      "say": {
+        "w": [
+          "",
+          "The production roaster selects the lot, charges the Besca, monitors the roast and clears the cooling tray. Cotton short-sleeved shirt, dark apron, straight trousers, closed nonslip shoes; hair under a cap, scoop at hand.",
+          "B",
+          [27, 28]
+        ],
+        "x": [0, "2024; Ionoff specialty roastery, Herceg Novi; legal entity registered 2019.", [27, 29]]
+      }
+    }
+  },
+  "f": [
+    [697, 1797, "flag-of-republic-of-venice-1659-1675", "Flag of the Republic of Venice", 0],
+    [1516, 1852, "flag-of-montenegro-15161852", "Flag of the Prince-Bishopric of Montenegro", 0],
+    [2000, 2003, "flag-of-serbia-and-montenegro-19922006", "Federal Republic of Yugoslavia national flag", 0],
+    [2000, 2004, "flag-of-montenegro-19932004", "Republic of Montenegro flag", 0],
+    [2003, 2006, "flag-of-serbia-and-montenegro-19922006", "State Union of Serbia and Montenegro national flag", 1],
+    [2004, 9999, "flag-of-montenegro", "Montenegro flag", 0]
+  ]
+}

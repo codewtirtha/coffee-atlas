@@ -1,0 +1,346 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "wrapskirt",
+        "d": "#dccaa4",
+        "q": "print",
+        "n": "L",
+        "h": "veil",
+        "e": "#efe4c9",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "gown",
+        "c": "#5f6672",
+        "n": "L",
+        "l": "trouser",
+        "d": "#bccbca",
+        "h": "turban",
+        "e": "#f6f0e1",
+        "r": "crop",
+        "b": 2,
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "Pagne",
+          "A cotton wrap skirt and loose blouse, with a broad veil over head and shoulders; hair covered, simple leather sandals, little jewellery; plain white, indigo or muted patterned cloth.",
+          "C",
+          [39, 33]
+        ],
+        "m": [
+          "Jalabiya",
+          "A loose, long cotton robe over trousers, with a white turban-like tagiya; cropped hair, short beard, simple leather sandals, little jewellery; white or earth-toned cloth.",
+          "C",
+          [33]
+        ],
+        "h": [
+          "Case kotoko",
+          "A small round dwelling with earth walls and a steep thatched roof; one low doorway, no glazed windows, brown mud and straw.",
+          "B",
+          [37, 38]
+        ],
+        "s": [
+          "Étal",
+          "A one-storey, open-front earthen stall beneath a thatch shade roof; a low doorway, no glazed windows, awning or lamp; ochre-brown walls and pale straw.",
+          "C",
+          [37, 5]
+        ]
+      }
+    },
+    "2000": {
+      "l": {"k": "horsecart", "c": "#7a4a2e"},
+      "b": {"k": "canoe"},
+      "say": {
+        "l": [
+          "Charrette",
+          "Deux roues, tirée à bras, chargée de sacs de riz ou de farine et de fûts d’huile.",
+          "B",
+          [40, 41]
+        ],
+        "b": [
+          "Pirogue",
+          "Petite embarcation en bois sans moteur, pour traverser le Chari et porter les produits maraîchers.",
+          "B",
+          [40, 41]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "forest",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "who": [{"g": "plant"}, {"g": "serve", "r": "porter"}],
+      "th": ["branch", "seeds", "specimen"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "snd": ["steps", "fire", "birds"],
+      "nm": "Galerie forestière du Boro, beside Ndofouti near Ndellé, present-day Central African Republic",
+      "o": "CF",
+      "at": [8.411, 20.648],
+      "say": {
+        "p": [
+          "Galerie forestière du Boro, beside Ndofouti near Ndellé, present-day Central African Republic",
+          "A 50–80 m strip of trees and bamboo follows a stream in a 5–15 m-deep ravine; steep iron-red ground rises to open savanna on both sides.",
+          "A",
+          [23, 24]
+        ],
+        "t": [
+          "Coffea excelsa",
+          "A 6–15 m tree, gray fissured bark, large 18–28 cm lance-shaped leaves, white clustered flowers and short crimson berries with two seeds; a fruiting twig beside a person. A hand-sized field notebook and paper plant press.",
+          "B",
+          [25, 26]
+        ],
+        "x": [0, "2 Jan 1903; Boro near Ndofouti, now CAR.", [23, 27]]
+      }
+    },
+    "1": {
+      "who": [
+        {"g": "serve", "h": "cup", "r": "seller"},
+        {"g": "drink", "h": "cup", "r": "visitor"},
+        {"g": "pour", "h": "kettle"}
+      ],
+      "pw": {"g": "dress", "c": "#345f9c", "p": "print", "n": "M", "f": "sandal"},
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#8a6a4a", "s": "s", "r": "crop"},
+      "th": ["cups", "pot"],
+      "sky": "dawn",
+      "snd": ["voices", "steps", "cups", "water"],
+      "at": [12.11, 15.05],
+      "say": {
+        "w": [
+          "",
+          "Two young women entrepreneurs organize it; 40 local-drink start-ups sell to more than 5,000 visitors. Men wear cotton shirts or robes, some with a white kadamoul; women in long printed dresses or pagnes, headscarves and sandals.",
+          "B",
+          [28, 29]
+        ],
+        "x": [0, "First FESBOL edition, 2022, N’Djamena.", [28, 30]]
+      }
+    },
+    "2": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "m",
+        "sh": 1
+      },
+      "who": [{"g": "rake", "w": 1}, {"g": "crank", "w": 1}, {"g": "crank", "w": 1}],
+      "pw": {"g": "gown", "c": "#eae0c8", "n": "L", "h": "headwrap", "e": "#cbbfd0", "f": "sandal"},
+      "no": ["roaster"],
+      "th": ["pan", "seeds", "sieve", "packets", "bottle"],
+      "sky": "day",
+      "snd": ["fire", "grinder", "beans"],
+      "nm": "N’Djamena market stalls, N’Djamena",
+      "at": [12.108, 15.058],
+      "say": {
+        "p": [
+          "N’Djamena market stalls, N’Djamena",
+          "Open wooden tables beneath sun parasols; baskets on the tables, neighboring produce sellers, packed earth or dusty roadside underfoot.",
+          "B",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "A light cotton long robe, headscarf covering her hair, flat sandals, sieve and seeds in hand.",
+          "B",
+          [31, 33]
+        ],
+        "t": [
+          "Metal roasting pan",
+          "Shallow, round, roughly forearm-wide metal pan over low heat; seeds are hand-stirred, with no powered or rotating part. Brown ground powder goes into a plastic packet or bottle.",
+          "B",
+          [31]
+        ],
+        "x": [0, "2024; N’Djamena, Chad.", [31]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "o": "wide",
+        "x": ["arc", "col", "yard"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "r": "attendant"},
+        {"g": "drink", "h": "cup", "r": "visitor"},
+        {"g": "pour", "r": "attendant"}
+      ],
+      "th": ["cups"],
+      "sky": "day",
+      "snd": ["voices", "cups", "grinder", "machine"],
+      "nm": "Palazzo della FAO, Rome",
+      "o": "IT",
+      "at": [41.883, 12.489],
+      "say": {
+        "p": [
+          "Palazzo della FAO, Rome",
+          "Broad rationalist complex; five-storey entrance block with projecting red-marble portico, regular windows and main door, beside an eight-storey wing; travertine front and paved garden forecourt.",
+          "B",
+          [34, 35]
+        ],
+        "x": [1, "Rome, Italy—not N’Djamena.", [34, 36]]
+      }
+    }
+  },
+  "f": [[1900, 1958, "flag-of-france", "French tricolour", 0]],
+  "far": {
+    "CF": {
+      "n": "Central African Republic",
+      "r": "Africa",
+      "s": "Middle Africa",
+      "l": "fr",
+      "la": 6.99,
+      "g": "yes",
+      "f": [
+        [1903, 1960, "flag-of-france-1794-1815", "French Tricolour", 0],
+        [1921, 1942, "flag-of-france-1794-1815", "French tricolour", 0],
+        [1960, 1960, "flag-of-france-1794-1815", "Flag of France", 0],
+        [1960, 1991, "flag-of-the-central-african-republic", "Flag of the Central African Republic", 0],
+        [2000, 2026, "flag-of-the-central-african-republic", "Central African Republic", 0]
+      ],
+      "ages": {
+        "1850": {
+          "w": {
+            "g": "blouse",
+            "c": "#ccd2b3",
+            "l": "skirt",
+            "d": "#9a6a42",
+            "n": "L",
+            "f": "bare",
+            "x": [["shawl", "#dbb79c"]]
+          },
+          "m": {"g": "bare", "c": "#b7c6b0", "l": "sarong", "d": "#9a6a42", "n": "L", "s": "n", "r": "crop", "f": "bare"},
+          "h": {
+            "n": 1,
+            "p": "round",
+            "w": "mud",
+            "c": "#a9774c",
+            "r": "cone",
+            "m": "thatch",
+            "t": "#cda45c",
+            "i": 1,
+            "o": "tiny",
+            "z": "s"
+          },
+          "l": {"k": "porter", "l": "head"},
+          "b": {"k": "canoe"},
+          "t": [null, null, "#fffaf0"],
+          "say": {
+            "w": [
+              "Wrapped skirt",
+              "A bark-cloth or hand-woven cotton wrap from the waist below the knee, with a second cloth over one shoulder; simple, earth-toned, bare feet, little or no jewellery.",
+              "B",
+              ["https://www.thegarmentatlas.com/guides/traditional-clothing-in-central-african-republic"]
+            ],
+            "m": [
+              "Waistcloth",
+              "A bark-cloth or hand-woven cotton wrap around the hips, with the upper body bare or lightly covered; plain earth tones, barefoot, without elaborate ornaments.",
+              "B",
+              ["https://www.thegarmentatlas.com/guides/traditional-clothing-in-central-african-republic"]
+            ],
+            "h": [
+              "Round hut",
+              "A small circular dwelling of mud or wattle walls beneath a steep conical thatch roof, in earth-brown and straw tones.",
+              "B",
+              [
+                "https://unitedcultures.org/center/central-african-republic/architecture",
+                "https://journals.openedition.org/com/6794"
+              ]
+            ],
+            "l": [
+              "Banda porter",
+              "A person carrying the load on the head; horses were rarely usable.",
+              "A",
+              ["https://archive.org/stream/lafriquecentrale00chev/lafriquecentrale00chev_djvu.txt"]
+            ],
+            "b": [
+              "Pirogue",
+              "A dugout canoe, paddled on the river.",
+              "A",
+              ["https://archive.org/stream/lafriquecentrale00chev/lafriquecentrale00chev_djvu.txt"]
+            ]
+          }
+        }
+      }
+    },
+    "IT": {
+      "n": "Italy",
+      "r": "Europe",
+      "s": "Southern Europe",
+      "l": "it",
+      "la": 44.732,
+      "g": "trial",
+      "f": [
+        [697, 1797, "flag-of-the-republic-of-venice", "Republic of Venice", 0],
+        [1160, 1805, "flag-of-lucca", "Republic of Lucca", 0],
+        [1177, 1797, "flag-of-the-republic-of-venice", "Banner of Saint Mark", 1],
+        [1545, 1731, "flag-of-the-duchy-of-parma", "Duchy of Parma and Piacenza", 0],
+        [1569, 1737, "flag-of-the-grand-duchy-of-tuscany-medici-period", "Grand Duchy of Tuscany (Medici)", 0],
+        [1861, 1946, "flag-of-italy-18611946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [1861, 1946, "flag-of-italy-1861-1946", "Kingdom of Italy national tricolour with Savoy shield", 0],
+        [
+          1861,
+          1946,
+          "flag-of-italy-1861-1946-crowned",
+          "Kingdom of Italy state flag, tricolour with crowned Savoy shield",
+          1
+        ],
+        [1925, 1946, "flag-of-italy-18611946", "Kingdom of Italy state flag with crowned Savoy arms", 1],
+        [2000, 9999, "flag-of-italy", "Italian Tricolour", 0]
+      ],
+      "ages": {}
+    }
+  }
+}

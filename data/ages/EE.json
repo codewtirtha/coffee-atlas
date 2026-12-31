@@ -1,0 +1,524 @@
+{
+  "ages": {
+    "0": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#7d5636",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#c5c6c4",
+        "r": "braid",
+        "x": [["jacket", "#7c5a44"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#433f49",
+        "h": "round",
+        "e": "#3b3a40",
+        "b": 2,
+        "x": [["jacket", "#5f6672"], ["vest", "#5f6672"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#9a8770",
+        "u": "stone",
+        "r": "hip",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["chi"],
+        "z": "s"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "i": 1,
+        "o": "sash",
+        "x": ["sign"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horsecart", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Talunaine",
+          "Linen shirt, narrow dark-brown wool skirt, patched wool overcoat with standing collar and sleeveless coat; long braid under plain headcloth, silver brooch, knitted mittens, cowhide pastlad.",
+          "B",
+          [48, 49]
+        ],
+        "m": [
+          "Talumees",
+          "White linen särk with turned-down collar, coarse dark wool knee-breeches, short vatt and plain waistcoat; wool stockings tied below the knee, cowhide pastlad, felt cap, short hair and beard.",
+          "C",
+          [50, 49]
+        ],
+        "h": [
+          "Linnamaja",
+          "Single-storey rectangular timber dwelling on a low stone base, tall half-hipped thatched roof, small windows and low door, grey-brown walls, central chimney.",
+          "B",
+          [46, 47]
+        ],
+        "s": [
+          "Kohvimaja",
+          "Two storeys, pale plastered masonry, steep dark-tiled roof, broad street door, tall small-paned windows and a plain hanging sign; restrained Narva merchant-town frontage.",
+          "C",
+          [45, 31]
+        ],
+        "l": [
+          "Hobuvanker",
+          "Unpainted two-wheeled wooden cart, brown farm horse in simple harness, sacks tied on.",
+          "C",
+          [51, 52]
+        ],
+        "b": ["", "Clinker-planked pine cargo ship with one mast and square sail.", "C", [51, 52]]
+      }
+    },
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#ebe0c5",
+        "x": [["apron", "#dccaa4"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "round",
+        "e": "#6b5a45",
+        "r": "crop",
+        "x": [["jacket", "#7d5636"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#9a6b41",
+        "r": "hip",
+        "m": "wood",
+        "t": "#8a6242",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "shutter",
+        "x": ["lamp", "noawn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "horse", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Naise tööriided",
+          "White linen särk under short puff-sleeved käised, narrow dark woollen ümbrik skirt, plain apron and woven vöö; married woman’s linen tanu covers her hair; wool stockings, leather pastlad, no ornament.",
+          "B",
+          [53, 54]
+        ],
+        "m": [
+          "Mehe tööriided",
+          "Coarse white linen särk, undyed brown woollen vatt and knee-length põlvpüksid, wool stockings, leather pastlad; plain felt cap, short hair, clean-shaven face, no trim.",
+          "B",
+          [55, 54]
+        ],
+        "h": [
+          "Palkmaja",
+          "Compact one-storey rectangle of horizontal logs, tall half-hipped shingle roof, small divided windows and plain timber door; dark-brown wood, with pale limewash around openings.",
+          "B",
+          [46]
+        ],
+        "s": [
+          "Kohvimaja",
+          "Small rented house facing Raekoja plats, probably two low storeys, pale lime-plastered stone, steep red-tile roof, timber door, small leaded windows and shutters; a candle lantern by the door.",
+          "C",
+          [32, 46]
+        ],
+        "l": [
+          "Hobuvanker",
+          "Sturdy brown horse in leather harness pulling a plain two-wheeled wooden cart with sacks.",
+          "B",
+          [56, 57]
+        ],
+        "b": ["", "Wooden sailing cargo ship in Tallinn harbor.", "B", [56, 57]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#ebe0c5",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#8a5a38",
+        "r": "bun",
+        "x": [["jacket", "#5f6672"], ["shawl", "#bccbca"], ["apron", "#ccd2b3"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "round",
+        "e": "#8a5a38",
+        "r": "crop",
+        "b": 1,
+        "x": [["jacket", "#6f6558"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "log",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "i": 1,
+        "o": "sash",
+        "z": "s"
+      },
+      "say": {
+        "w": [
+          "Särk and seelik",
+          "Plain linen shirt under a long dark wool skirt, with a work apron, simple jacket and wool shawl; hair pinned beneath a kerchief, wool stockings and leather shoes.",
+          "B",
+          [60, 55]
+        ],
+        "m": [
+          "Särk",
+          "Plain linen shirt, dark wool trousers and short vatt jacket, leather belt, wool cap, stockings and sturdy leather shoes; short hair, clean-shaven or moustached.",
+          "B",
+          [55, 61]
+        ],
+        "h": [
+          "Puitelamu",
+          "Modest one-storey timber house, horizontal log walls under plain board siding, steep dark roof, small evenly spaced windows and a simple door; brown or pale-painted exterior.",
+          "B",
+          [58, 59]
+        ]
+      }
+    },
+    "1920": {
+      "h": {"n": 2, "p": "block", "w": "plank", "c": "#a87a4c", "r": "flat", "o": "wide", "z": "s"},
+      "s": {"n": 7, "p": "block", "w": "plaster", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["orn"], "z": "l", "sh": 1},
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "steamer"},
+      "say": {
+        "h": [
+          "Tallinna maja",
+          "A symmetrical timber rental house with a central stone stairwell, high limestone or rendered plinth, two full storeys and an attic; its flats were usually small, with two or three rooms.",
+          "B",
+          [64, 65]
+        ],
+        "s": [
+          "Kohvik Kultas",
+          "The café occupied the ground floor of the seven-storey Majaomanike Panga building; its name glowed in neon above the entrance, and broad floor-to-ceiling windows faced Vabaduse väljak.",
+          "A",
+          [62, 63]
+        ],
+        "l": [
+          "Kaubarong",
+          "A steam locomotive hauling boxy freight wagons on iron wheels, dark metal and wood.",
+          "B",
+          [66, 67]
+        ],
+        "b": ["", "Coastal cargo steamer.", "B", [66, 67]]
+      }
+    },
+    "1960": {
+      "h": {"n": 5, "p": "block", "w": "concrete", "c": "#f7f0e0", "r": "flat", "o": "wide", "z": "l"},
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "h": [
+          "Korterelamu",
+          "Many families lived in multi-storey Soviet-era apartment blocks, with repeated rectangular windows, flat roofs and grey, white or brown walls; individual houses expanded in the 1990s.",
+          "B",
+          [68, 69]
+        ],
+        "l": ["Kaubarong", "Diesel locomotive on steel wheels hauling freight wagons.", "B", [70]],
+        "b": ["Kaubalaev", "Baltic cargo ship with a steel hull.", "B", [70]]
+      }
+    },
+    "2000": {
+      "l": {"k": "artic", "c": "#567f4d"},
+      "b": {"k": "freighter"},
+      "say": {
+        "l": [
+          "Veoauto",
+          "A white articulated lorry with box trailer, black rubber tyres and a dark cab grille.",
+          "B",
+          [71, 72]
+        ],
+        "b": ["Kaubalaev", "A motor cargo ship in a Baltic port.", "B", [71, 72]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#a9a8a2",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [
+        {"g": "serve", "h": "pot", "w": 0, "r": "keeper"},
+        {"g": "point", "w": 0, "r": "guest"},
+        {"g": "pick", "w": 0, "r": "merchant"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#3b3a40",
+        "x": [["vest", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pot", "tray"],
+      "sky": "dusk",
+      "snd": ["cups", "chairs", "voices"],
+      "nm": "Kehrwieder's Coffeehouse, Narva",
+      "sg": "Kehrwieder's Coffeehouse",
+      "at": [59.379, 28.199],
+      "say": {
+        "p": [
+          "Kehrwieder's Coffeehouse, Narva",
+          "A narrow two-storey stone merchant house, smooth grey walls, high gable and carved portal; small leaded windows, merchant fronts on either side, cobbled lane.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Three men: Kehrwieder keeps and pours; two documented patrons, an Italian dance teacher and an English merchant, sit at the table.",
+          "C",
+          [30, 31]
+        ],
+        "t": [
+          "Coffee pot",
+          "Tall, slender copper body, lid, high spout and side handle, about forearm-high; small handleless earthenware cups, shallow saucers, a low wooden tray and plain wooden table.",
+          "C",
+          [32, 33]
+        ],
+        "x": [1, "An earlier café is also claimed.", [32, 31]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "front",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "x": ["ver", "orn"],
+        "z": "s",
+        "sh": 1
+      },
+      "fr": 1,
+      "who": [
+        {"g": "pour", "h": "pot", "w": 0},
+        {"g": "drink", "h": "cup", "w": 0, "r": "customer"},
+        {"g": "point", "h": "pot", "w": 0, "r": "keeper"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "h": "felt",
+        "e": "#6b5a45",
+        "x": [["frock", "#433f49"], ["vest", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["espresso"],
+      "th": ["pot", "tray", "fire"],
+      "sky": "grey",
+      "snd": ["water", "cups", "steps", "market"],
+      "nm": "Carvallido Coffeehouse, Tallinn",
+      "sg": "Caffe Schenker",
+      "wd": "Caffe Schenker",
+      "at": [59.437, 24.745],
+      "say": {
+        "p": [
+          "Carvallido Coffeehouse, Tallinn",
+          "Raekoja plats 12, a narrow two-storey limestone merchant house with high gable, tiled roof, carved portal and small leaded windows; market square before, houses alongside, cobbled ground.",
+          "B",
+          [32, 34]
+        ],
+        "w": [
+          "",
+          "Two men: Carvallido, the named keeper, pours; one male customer receives the cup. A linen shirt, plain dark wool coat and waistcoat, knee breeches, wool stockings, leather shoes; tied-back hair and felt hat held in hand.",
+          "C",
+          [32, 35]
+        ],
+        "t": [
+          "Coffee pot",
+          "Tall, slender copper body, lid, high spout and side handle, about forearm-high; small handleless earthenware cups, shallow saucers, a low wooden tray and plain wooden table.",
+          "C",
+          [32, 33]
+        ],
+        "x": [0, "1702; address resolved to Raekoja plats 12.", [32, 34]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#6b5138",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "lift", "h": "pot", "r": "server"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "read", "h": "ledger"}],
+      "th": ["tray", "pot", "letter"],
+      "sky": "day",
+      "snd": ["voices", "cups", "type", "chairs"],
+      "nm": "Werner Café, Tartu",
+      "sg": "Werner Café",
+      "at": [58.38, 26.721],
+      "say": {
+        "p": [
+          "Werner Café, Tartu",
+          "Inside: a small coffee room: counter, bentwood chairs, little tables, oil lamps, plank floor.",
+          "C",
+          [36, 37]
+        ],
+        "x": [1, "1895, not 1894.", [36, 38]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 7, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["ver"], "z": "l", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "pot", "w": 1, "r": "waitress"},
+        {"g": "serve", "h": "cup", "r": "guest"},
+        {"g": "point", "h": "news"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "M",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "bun",
+        "x": [["apron", "#e3cf9f"]]
+      },
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#7c5a44", "h": "felt", "e": "#4a3b2f"},
+      "th": ["cups", "pot", "sugar", "cake", "newspaper"],
+      "sky": "day",
+      "snd": ["cups", "type", "steps", "voices"],
+      "nm": "Kultas café, Tallinn",
+      "sg": "Kultas café",
+      "wd": "Kultas",
+      "at": [59.435, 24.745],
+      "say": {
+        "p": [
+          "Kultas café, Tallinn",
+          "On Vabaduse Square, the seven-storey EEKS house has a functionalist frontage of Saaremaa dolomite and polished granite, vertical recessed windows, roofline frieze and projecting canopy.",
+          "B",
+          [39, 40]
+        ],
+        "w": [
+          "",
+          "About 400 opening guests fill the hall; 25 waitresses carry coffee and pastries while the keeper oversees service. Men wear dark suits, white shirts, ties and brimmed hats.",
+          "C",
+          [40]
+        ],
+        "t": [
+          "Kultas service",
+          "Small porcelain cups and a lidded pot beside alpaca coffee-and-cream jugs; silver-toned spoons, sugar tongs, cake forks, ice-cream cups, platters and sugar bowls.",
+          "B",
+          [41, 40]
+        ]
+      }
+    },
+    "4": {
+      "who": [{"g": "serve", "h": "sack"}],
+      "th": ["crane", "sack"],
+      "sky": "grey",
+      "snd": ["ship", "water"],
+      "at": [59.5, 24.967],
+      "say": {"x": [1, "1999 launch is reported; a 2002 account places Leitham’s move to Estonia in April 2000.", [42, 43]]}
+    },
+    "5": {
+      "in": "works",
+      "who": [{"g": "pour", "h": "scoop", "r": "roaster"}, {"g": "pour", "r": "barista"}],
+      "no": ["roaster"],
+      "th": ["bottle", "filter"],
+      "sky": "day",
+      "snd": ["fire", "machine", "beans", "steam"],
+      "sg": "Gourmet Coffee",
+      "wd": "Gourmet Coffee",
+      "at": [59.438, 24.781],
+      "say": {
+        "x": [
+          1,
+          "Roasting began in 2007; an opening notice dates the Kadriorg café to 2010, while one account says 2008. Coffee People was not yet the roastery name.",
+          [42, 44]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1561, 1710, "flag-of-the-swedish-empire", "Swedish Empire flag over Estonia", 0],
+    [1721, 1896, "flag-of-russia", "Russian Empire civil ensign, white-blue-red", 4],
+    [1858, 1896, "flag-of-russia-18581896", "Russian Empire state flag, black-yellow-white", 1],
+    [1918, 1940, "flag-of-estonia", "Estonian state flag (sinimustvalge)", 1],
+    [1990, 9999, "flag-of-estonia", "Estonian state flag (sinimustvalge)", 1],
+    [2000, 9999, "flag-of-estonia", "Estonian national flag (sinimustvalge)", 0]
+  ]
+}

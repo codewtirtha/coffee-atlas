@@ -1,0 +1,431 @@
+{
+  "ages": {
+    "0": {
+      "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#4a4548", "r": "flat", "o": "lattice", "z": "s"},
+      "l": {"k": "camel", "c": "#d0ab74", "l": "bale"},
+      "b": {"k": "schooner", "c": "#a5382b"},
+      "say": {
+        "h": [
+          "Bayt",
+          "A tall, compact stone house, black and white lower walls with lighter brick above, whitewashed, flat-roofed, with projecting teak lattice windows and a plain wooden door.",
+          "B",
+          [63]
+        ],
+        "l": ["Dromedary camel", "Sandy coat, single hump, pack saddle with balanced bundles.", "C", [64, 43]],
+        "b": ["", "Red Sea wooden sailing vessel.", "C", [64, 43]]
+      }
+    },
+    "1960": {
+      "w": {"g": "gown", "c": "#2f2b30", "n": "L", "h": "hijab", "e": "#2f2b30", "x": [["cloak", "#2f2b30"]]},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "keffiyeh", "e": "#f6f0e1", "k": 1, "b": 2, "f": "sandal"},
+      "say": {
+        "w": [
+          "Abaya Islamiyah",
+          "Black, ankle-length head-slip cloak with a fitted shoulder line, over simple work clothes; black shayla covers the hair, low dark shoes, little visible jewellery.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Thobe",
+          "Loose white polyester-cotton ankle-length robe, three buttons; red-and-white shemagh over a white cap, held by a broad agal; short hair, neat beard, dark leather sandals.",
+          "B",
+          [67, 68]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "gown", "c": "#2f2b30", "n": "L", "h": "hijab", "e": "#2f2b30", "f": "sandal", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "gown", "c": "#f6f0e1", "n": "L", "h": "keffiyeh", "e": "#f6f0e1", "k": 1, "b": 2, "f": "sandal"},
+      "h": {"n": 1, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {
+        "n": 8,
+        "p": "block",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "artic", "c": "#46403c"},
+      "b": {"k": "freighter", "c": "#a5382b"},
+      "t": ["dallah", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Abaya",
+          "A loose, full-length outer robe, usually black, over modest everyday clothes; a shayla or hijab covers the hair, with the face visible. Flat dark sandals and small earrings finish the working-day outfit.",
+          "B",
+          [72, 65]
+        ],
+        "m": [
+          "Thobe",
+          "A long-sleeved, ankle-length white cotton robe with a standing collar; a red-and-white shemagh or white ghutra rests over the head, held by a black agal. Leather sandals, short dark hair and a trimmed beard.",
+          "B",
+          [73, 74]
+        ],
+        "h": [
+          "Villa",
+          "The prevalent detached home, built in reinforced concrete, with a solid, plain street facade, broad windows and balconies; a flat roof and light sand-colored rendered walls complete the usual form.",
+          "B",
+          [70, 71]
+        ],
+        "s": [
+          "Maqha",
+          "A contemporary café frontage with a glazed ground-floor pavilion, dark-framed glass doors and windows, cream tile, a curved upper mass and a rounded tiled corner tower; palms edge the pavement.",
+          "A",
+          [69]
+        ],
+        "l": [
+          "Freight truck",
+          "Articulated tractor and multi-axle trailer, dark rubber tires, carrying palletized goods; cab and trailer colors vary.",
+          "A",
+          [75, 76]
+        ],
+        "b": ["", "Coastal cargo ship serving Red Sea and Gulf ports.", "A", [75, 76]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {"n": 3, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "sash", "z": "l"},
+      "who": [
+        {"g": "serve", "h": "box", "w": 0, "r": "traveler"},
+        {"g": "point", "w": 0},
+        {"g": "point", "h": "pot", "w": 0, "r": "porter"}
+      ],
+      "sex": "m",
+      "th": ["seeds", "packets", "chairs", "sack"],
+      "l_b": {"k": "sloop", "c": "#a5382b"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["water", "ship", "chairs", "steps"],
+      "nm": "Al-Furḍa Customs House, Aden, Yemen",
+      "o": "YE",
+      "at": [12.78, 45.038],
+      "say": {
+        "p": [
+          "Al-Furḍa Customs House, Aden, Yemen",
+          "Broad stone frontage, about three storeys, flat earth-or-brick roof; shaded tally benches face the water, stores to the left, rocky Crater town rising right, hard shore below.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "",
+          "Yemeni Sufi travelers bring coffee to Aden; local Sufi men receive and brew it for night devotions. They wear wrapped headcloths, wool or embroidered hemp-silk saḥala tunics, pale natural cloth and leather shoes.",
+          "B",
+          [34, 35]
+        ],
+        "t": [
+          "Jalbah",
+          "Small Red Sea cargo boat, shallow wooden hull with sewn planks, one mast and a square mat sail; a small tied cloth packet holds coffee seeds, beside a person-sized cargo sack.",
+          "C",
+          [36, 37]
+        ],
+        "x": [1, "C.1450, Aden in historic Yemen—not a securely identified modern Saudi site.", [38, 39]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "flat",
+        "i": -1,
+        "o": "arch",
+        "x": ["arc", "col"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "h": "cup", "w": 0, "r": "carrier"}, {"g": "pour", "h": "pot", "w": 0}],
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "breeches", "d": "#8a6a4a", "h": "turban", "e": "#8a5a38"},
+      "sex": "m",
+      "th": ["camel", "packets", "basket", "sock", "sack", "pot"],
+      "l_l": {"k": "camel", "c": "#c79a5e", "l": "basket"},
+      "sky": "dawn",
+      "snd": ["bell", "steps", "voices", "cups"],
+      "nm": "Al-Masjid al-Haram, Makkah",
+      "at": [21.427, 39.826],
+      "say": {
+        "p": [
+          "Al-Masjid al-Haram, Makkah",
+          "About 196 by 142 metres, an open court ringed by low roofed arcades on marble columns; mosaic arches and many gates, Kaaba centered, stone underfoot, close-built town and bare hills beyond.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "A Yemeni pilgrim band brings coffee; Meccan Sufi men receive and prepare it. Pilgrims wear two plain unstitched white wraps, bareheaded, with sandals or bare feet; local men wear long qamis, a wrap and turban, leather shoes.",
+          "B",
+          [42, 43]
+        ],
+        "t": [
+          "Yemeni Hajj caravan",
+          "One-humped camels in single file, wooden pack saddles and paired woven panniers; a small tied cloth bag of coffee beans or husks rests among the loads, hanging around a carrier’s waist.",
+          "C",
+          [44, 45]
+        ],
+        "x": [0, "C.1500 (905 AH), coffee from Yemen to Makkah, then al-Madinah.", [42, 46]]
+      }
+    },
+    "3": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "point", "h": "pot", "r": "delegate"}, {"g": "wave", "r": "chair"}],
+      "no": ["trophy"],
+      "th": ["chairs", "letter"],
+      "sky": "day",
+      "snd": ["voices", "paper", "chairs"],
+      "nm": "Windhoek Country Club and Resort, Windhoek",
+      "o": "NA",
+      "at": [-22.619, 17.073],
+      "say": {
+        "p": [
+          "Windhoek Country Club and Resort, Windhoek",
+          "The session used the resort conference centre; a broad, one-storey modern block, pale rendered walls, flat roof, glass entrance and long windows, paved drive and lawns.",
+          "C",
+          [47, 48]
+        ],
+        "x": [0, "2 Dec 2015; Windhoek, Namibia; Arabic coffee, a symbol of generosity.", [49, 50]]
+      }
+    },
+    "4": {
+      "out": "square",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "stone",
+        "c": "#d9b679",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["tab", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "pot", "r": "minister"}, {"g": "lift", "w": 0}],
+      "no": ["cups", "trophy"],
+      "th": ["sign", "computer"],
+      "sky": "day",
+      "snd": ["voices", "paper", "street"],
+      "nm": "Ministry of Culture complex, Riyadh",
+      "wd": "عام القهوة السعودية",
+      "at": [24.736, 46.577],
+      "say": {
+        "p": [
+          "Ministry of Culture complex, Riyadh",
+          "Broad, low-rise sandstone-and-glass frontage, recessed glass entry and courtyard glazing; the sloping roof flows into terraces, with a mosque at its backbone, Al Turaif beyond and terraced ground.",
+          "B",
+          [51, 52]
+        ],
+        "t": [
+          "Year of Saudi Coffee notice",
+          "A slim black-bezel digital display showing a pale page with a short Arabic heading, about tablet-sized beside a person; the official notice names 2022.",
+          "C",
+          [53, 54]
+        ],
+        "x": [1, "Announced 9 Dec 2021; 2022 designated. The visual logo came later, on 31 Dec 2021.", [53, 54]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "b": {"n": 8, "p": "block", "w": "concrete", "c": "#c3c6c6", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "serve", "h": "scroll"}, {"g": "point", "h": "pot", "r": "colleague"}],
+      "th": ["map"],
+      "sky": "day",
+      "snd": ["paper", "voices", "machine"],
+      "nm": "Public Investment Fund Tower, Riyadh",
+      "at": [24.763, 46.64],
+      "say": {
+        "p": [
+          "Public Investment Fund Tower, Riyadh",
+          "80 storeys of faceted reflective glass, silver-grey fins and a broad podium; glazed entrance opens onto a paved KAFD plaza, with neighboring towers on both sides. Its two-storey auditorium as the announcement hall.",
+          "C",
+          [55, 56]
+        ],
+        "x": [1, "The Jazan factory came later.", [55, 57]]
+      }
+    },
+    "6": {
+      "out": "nursery",
+      "b": {"n": 1, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "serve", "h": "branch", "w": 0, "r": "trainee"}, {"g": "serve", "h": "box"}],
+      "pw": {"g": "blouse", "c": "#f6f0e1", "l": "trouser", "d": "#8a7560"},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#5f6672"},
+      "th": ["shrub", "microscope", "tins", "seedling"],
+      "sky": "day",
+      "snd": ["machine", "cups", "steps"],
+      "nm": "Estidamah Center, Riyadh",
+      "at": [24.738, 46.622],
+      "say": {
+        "p": ["Estidamah Center, Riyadh", "The campus has laboratories and extensive greenhouse space.", "C", [58, 59]],
+        "w": [
+          "",
+          "Five Saudi trainees—two men and three women—work at the culture bench: two trim leaf pieces, two transfer them, one labels jars.",
+          "C",
+          [60, 61]
+        ],
+        "t": [
+          "Saudi Arabica leaf explants",
+          "Green leaf strips in palm-sized clear culture jars with translucent lids and pale gel; steel forceps and scalpel, a glass-fronted sterile-flow cabinet and nearby pressure autoclave.",
+          "C",
+          [60, 62]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1973, 9999, "flag-of-saudi-arabia", "Flag of Saudi Arabia", 0],
+    [2000, 9999, "flag-of-saudi-arabia", "Saudi Arabian flag", 0]
+  ],
+  "far": {
+    "YE": {
+      "n": "Yemen",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 15.328,
+      "g": "yes",
+      "f": [
+        [1538, 1635, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire", 0],
+        [1918, 1923, "flag-of-yemen-1918", "Kingdom of Yemen", 0],
+        [2000, 9999, "flag-of-yemen", "Republic of Yemen national flag", 0]
+      ],
+      "ages": {
+        "0": {
+          "m": {
+            "g": "shirt",
+            "c": "#b7c6b0",
+            "l": "sarong",
+            "d": "#2f4568",
+            "n": "L",
+            "h": "turban",
+            "e": "#efe4c9",
+            "r": "long",
+            "b": 2,
+            "f": "sandal",
+            "x": [["frock", "#dccbaa"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "stone", "c": "#a9a8a2", "r": "flat", "o": "shutter", "z": "m"},
+          "l": {"k": "camel", "c": "#80593c", "l": "sack"},
+          "b": {"k": "schooner"},
+          "say": {
+            "m": [
+              "Fūṭa",
+              "Dark-blue wrapped loincloth, thick sheepskin coat with wool inward, cloth turban, long hair, shaved upper lip and small pointed chin beard; leather sandals.",
+              "B",
+              ["https://www.gutenberg.org/cache/epub/76757/pg76757-images.html"]
+            ],
+            "h": [
+              "Bayt",
+              "Tall, several-storey mountain house of local stone, flat roof, wooden-shuttered windows in deep openings, grey stone with pale lime trim.",
+              "C",
+              ["https://books.openedition.org/iremam/2341"]
+            ],
+            "l": [
+              "Camel",
+              "Brown dromedary with pack saddle and paired coffee sacks.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ],
+            "b": [
+              "Jalba",
+              "Small wooden sailing vessel.",
+              "B",
+              ["https://ndl.ethernet.edu.et/server/api/core/bitstreams/9f46752f-66a6-4983-bf51-ac3e795898e0/content"]
+            ]
+          }
+        }
+      }
+    },
+    "NA": {
+      "n": "Namibia",
+      "r": "Africa",
+      "s": "Southern Africa",
+      "l": "af",
+      "la": -20.575,
+      "g": "no",
+      "f": [[2000, 9999, "flag-of-namibia", "Flag of Namibia", 0]],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "blouse",
+            "c": "#eae0c8",
+            "l": "skirt",
+            "d": "#eae0c8",
+            "n": "K",
+            "s": "s",
+            "f": "sandal",
+            "x": [["ear", "#d9a93c"]]
+          },
+          "m": {"g": "tee", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop"},
+          "h": {
+            "n": 1,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "gable",
+            "m": "tin",
+            "t": "#b3b2a8",
+            "i": -1,
+            "o": "sash",
+            "z": "s"
+          },
+          "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "m", "sh": 1},
+          "l": {"k": "artic", "c": "#567f4d", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "Blouse and skirt",
+              "Light cotton short-sleeved blouse, dark knee-length skirt; bareheaded, hair tied back, flat sandals, small earrings.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "m": [
+              "",
+              "Plain short-sleeved T-shirt and blue jeans; bareheaded, short hair, clean-shaven, dark everyday shoes.",
+              "B",
+              [
+                "https://www.safaritravelplus.com/travel/what-to-wear-in-windhoek",
+                "https://globaldiversityhub.com/dressing-code-in-namibia"
+              ]
+            ],
+            "h": [
+              "Brick house",
+              "Compact, single-storey rectangular dwelling, pale plastered walls, door and windows, shallow corrugated-zinc roof.",
+              "B",
+              [
+                "https://nsa.org.na/cms-media/api/media/file/2023-Population-and-Housing-Census-Main-Report-28-Oct-2024.pdf"
+              ]
+            ],
+            "s": [
+              "Slowtown",
+              "Ground-floor café below FNB Headquarters on Independence Avenue; sparkling-glass frontage, wood-and-copper trim framing coffee displays, warmly lit interior with olive-green couch.",
+              "A",
+              ["https://www.namibian.com.na/slowtown-in-the-cbd"]
+            ],
+            "l": [
+              "Road-freight lorry",
+              "Articulated diesel tractor with box trailer, multi-axle black tyres, white cab and trailer.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ],
+            "b": [
+              "",
+              "Atlantic cargo ship: Steel container vessel.",
+              "B",
+              ["https://aictem.org/files/publications/trade/NAM_report.pdf", "https://www.vanderwaltlogistics.com/"]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

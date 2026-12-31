@@ -1,0 +1,474 @@
+{
+  "ages": {
+    "1850": {
+      "m": {"g": "shirt", "c": "#e3cf9f", "l": "sarong", "d": "#efe4c9", "n": "L", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "canoe"},
+      "say": {
+        "m": [
+          "",
+          "Akan man: bareheaded, short natural hair; a narrow tɛklɛ beneath a larger cloth wrapper hanging in front, simply woven in dark indigo, blue and white; bare feet, no conspicuous ornament.",
+          "B",
+          [59, 60]
+        ],
+        "h": [
+          "Akan case",
+          "Compact, one-storey rectangular family dwelling; timber-and-bamboo frame packed with brown earth, steep palm-thatch roof, simple doorway and small openings, within a shared courtyard.",
+          "B",
+          [57, 58]
+        ],
+        "l": ["Human porter", "A balanced bundle carried on the head or shoulder along narrow footpaths.", "B", [61, 62]],
+        "b": ["Canoe", "A narrow wooden craft for lagoon and coastal waters.", "B", [61, 62]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#ccd2b3",
+        "l": "wrapskirt",
+        "d": "#bccbca",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#433f49",
+        "f": "bare"
+      },
+      "m": {"g": "shirt", "c": "#b7c6b0", "l": "sarong", "d": "#dccaa4", "n": "L", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "round",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#e6cfae",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "tab"],
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Everyday cotton cloth worn as a waist wrap, with another piece as a head-tie; narrow woven stripes in dark indigo, lighter blue and white.",
+          "B",
+          [60, 66]
+        ],
+        "m": [
+          "Pagne",
+          "Everyday woven cotton cloth, in a smaller size than women’s cloth, worn around the waist; narrow stripes in dark indigo, lighter blue and white.",
+          "B",
+          [60]
+        ],
+        "h": [
+          "Case",
+          "Small one-storey round or square earth house, banco walls beneath a steep conical thatch or palm-leaf roof; a narrow doorway and few openings, brown earth and straw colours.",
+          "C",
+          [64, 65]
+        ],
+        "s": [
+          "Comptoir",
+          "Ground-floor storefront beneath an arcade, with café terraces along the street and open arcade bays; shaded frontage beside commercial counters.",
+          "A",
+          [63]
+        ],
+        "l": ["Abidjan–Niger train", "Narrow-gauge steam locomotive hauling freight wagons on steel wheels.", "B", [67, 68]]
+      }
+    },
+    "1960": {
+      "w": {"g": "blouse", "c": "#dbb79c", "l": "wrapskirt", "d": "#3f8450", "q": "print", "n": "L", "s": "s"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "court",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Pagne",
+          "A brightly printed cotton wrapper skirt with a simple blouse; a matching cloth tied over the hair. Shoes and jewellery are not included.",
+          "B",
+          [71, 66]
+        ],
+        "h": ["Case", "Family dwelling with mud walls and a thatched roof, in plain earth tones.", "B", [70]],
+        "s": [
+          "Maquis",
+          "A family courtyard meeting-place set back from the street, with a few benches and bamboo mats.",
+          "B",
+          [69]
+        ],
+        "l": ["Goods lorry", "Small/medium road truck, about 8-ton class.", "B", [46, 72]],
+        "b": ["", "Dugout canoe on the lagoons.", "B", [46, 72]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#d2b03a",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#d2b03a",
+        "k": 1,
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#8a5a38", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["kettle", "p", "#fffaf0"],
+      "say": {
+        "w": [
+          "Pagne",
+          "Bright printed-cotton wrap skirt to the ankles with a short-sleeved blouse; a matching cloth headwrap covers the hair, and flat sandals complete an ordinary working-day outfit.",
+          "B",
+          [75, 76]
+        ],
+        "m": [
+          "Chemise",
+          "Pale, long-sleeved cotton-poplin shirt with straight lightweight trousers and ventilated leather moccasins, a neat everyday working outfit for town.",
+          "B",
+          [77, 75]
+        ],
+        "h": [
+          "Maison rurale",
+          "Modest one-storey dwelling with earth or mud-brick walls, a corrugated-metal roof, wooden door and small façade windows; ochre earth walls, a simple low house.",
+          "B",
+          [73, 74]
+        ],
+        "l": ["Camion porteur", "Six-wheel freight truck with a cab and cargo bed for road goods.", "B", [78, 79]],
+        "b": ["Porte-conteneurs", "Large cargo ship carrying stacked containers through Abidjan’s port.", "B", [78, 79]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "beach",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "worker"}, {"g": "hoe", "h": "hoe"}, {"g": "plant"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "wrapskirt", "d": "#dbb79c", "n": "K", "r": "afro", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "sarong", "d": "#efe4c9", "n": "K", "r": "crop", "f": "bare"},
+      "th": ["seedling", "basket", "hoe", "seeds"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "birds", "insects"],
+      "nm": "Maison blanche, Élima",
+      "at": [5.237, -3.204],
+      "say": {
+        "p": [
+          "Maison blanche, Élima",
+          "On the steep bank above Aby Lagoon, a broad two-storey white house stood uphill from the landing; thick walls, deep eaves and a front verandah, storage and trade below, European rooms above.",
+          "B",
+          [30, 31]
+        ],
+        "w": [
+          "",
+          "Four set out Liberian seedlings, two carry planting baskets; later accounts give 60 year-round workers and a larger harvest crew.",
+          "C",
+          [31, 32]
+        ],
+        "t": [
+          "Liberian coffee (Coffea liberica)",
+          "Newly planted seedlings on a forest clearing, in loose rows several paces apart. Rudimentary iron hoes and cutlasses with wooden handles; plant-fiber baskets carry seedlings by hand.",
+          "C",
+          [32, 33]
+        ],
+        "x": [1, "The plantation was at Élima on Aby Lagoon, not Assinie town.", [32, 30]]
+      }
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver", "yard"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "pick", "h": "branch", "r": "picker"},
+        {"g": "lift", "r": "carrier"},
+        {"g": "rake", "h": "rake", "r": "worker"}
+      ],
+      "pw": {"g": "dress", "c": "#dccaa4", "n": "M", "r": "afro", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "sarong", "d": "#dccaa4", "n": "L", "r": "crop", "f": "bare"},
+      "no": ["rows"],
+      "th": ["basket", "branch", "hoe", "drying"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "beans", "hoe"],
+      "nm": "Mussard-Blachon plantation, Bingerville",
+      "at": [5.35, -3.9],
+      "say": {
+        "p": [
+          "Mussard-Blachon plantation, Bingerville",
+          "Coffee and cacao blocks on gently undulating ferrallitic ground, with forest at the edge and a dirt track to a drying yard. A broad, white two-storey veranda house, deep eaves, storage below and rooms above.",
+          "C",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Six local wage laborers weed and pick; they were not enslaved or indentured, and colonial forced recruitment was formally ended in January 1925.",
+          "C",
+          [36, 31]
+        ],
+        "t": [
+          "Liberian and small-Indénié coffee shrubs",
+          "Broad-leaved, several feet high, in loose mixed blocks. Workers use wooden-handled iron hoes and machetes, carrying red cherries in shallow plaited baskets; spread them on raised mats for sun-drying.",
+          "C",
+          [37, 33]
+        ]
+      }
+    },
+    "2": {
+      "out": "forest",
+      "who": [
+        {"g": "pick", "h": "branch", "r": "picker"},
+        {"g": "hoe", "h": "hoe", "r": "planter"},
+        {"g": "lift", "h": "sack", "r": "porter"}
+      ],
+      "th": ["basket", "branch", "seedling", "hoe", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind", "wet"],
+      "snd": ["birds", "leaves", "hoe", "sack"],
+      "nm": "Gagnoa coffee clearing, Gagnoa",
+      "at": [6.133, -5.95],
+      "say": {
+        "p": [
+          "Gagnoa coffee clearing, Gagnoa",
+          "A broad, gently rising forest clearing; young Robusta bushes in orderly rows, scattered shade trees, a bare-earth drying patch to the left and forest edge to the right; packed earth underfoot.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "1930; Robusta plantations expanded 1925–32.", [41, 42]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "louvre",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant"}, {"g": "plant", "r": "worker"}, {"g": "serve", "h": "basket", "r": "carrier"}],
+      "pw": {
+        "g": "kameez",
+        "c": "#7d5636",
+        "l": "wrapskirt",
+        "d": "#cbbfd0",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#ccd2b3",
+        "r": "afro",
+        "f": "bare"
+      },
+      "pm": {
+        "g": "tunic",
+        "c": "#7d5636",
+        "l": "sarong",
+        "d": "#e3cf9f",
+        "n": "L",
+        "h": "turban",
+        "e": "#b7c6b0",
+        "r": "crop",
+        "f": "bare"
+      },
+      "th": ["seedling", "basket"],
+      "sky": "day",
+      "snd": ["birds", "hoe", "leaves", "paper"],
+      "nm": "Man coffee research garden, Man",
+      "at": [7.4, -7.55],
+      "say": {
+        "p": [
+          "",
+          "A long, low one-storey station block, plain rendered walls, shallow corrugated-metal roof, front door and louvred windows; trial rows rise behind it on a cool wooded slope, with a nursery bed left and forested hills right.",
+          "C",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "The station team plants and labels hybrid seedlings; field workers hoe the trial rows and carry nursery stock. They wear locally woven brown cotton work tunics or waist wraps, simple cloth headwraps, natural hair and bare feet.",
+          "B",
+          [43, 42]
+        ],
+        "x": [0, "1960s; first families planted 1967/68.", [42, 45]]
+      }
+    },
+    "6": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "r": "porter"}, {"g": "read", "h": "ledger"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["sack", "scale", "newspaper", "ledger"],
+      "l_b": {"k": "freighter"},
+      "l_l": {"k": "handcart"},
+      "sky": "night",
+      "snd": ["gulls", "ship", "chairs", "steps"],
+      "nm": "Port Autonome d'Abidjan, Abidjan",
+      "at": [5.283, -4.017],
+      "say": {
+        "p": [
+          "Port Autonome d'Abidjan, Abidjan",
+          "A long, one-storey cargo shed fronts the quay, with repeated broad loading doors under a shallow corrugated roof; pale walls, open concrete apron, dock road and further sheds on either side.",
+          "B",
+          [46, 47]
+        ],
+        "t": [
+          "Green-coffee sack",
+          "A bulging, tan woven-jute bag, 60 kg, stitched mouth, about waist-high beside a person; a hand scale and two-wheel cart stand nearby; a broadside cargo ship waits at the quay, with dark hull, deck gear and rope sling.",
+          "C",
+          [48, 49]
+        ]
+      }
+    },
+    "9": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#cf9a4e",
+        "r": "gable",
+        "m": "tin",
+        "t": "#6d93b0",
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "walk", "h": "cup", "r": "farmer"},
+        {"g": "point", "h": "pot", "r": "minister"},
+        {"g": "serve", "h": "cup", "r": "visitor"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#c4452f",
+        "p": "print",
+        "l": "wrapskirt",
+        "d": "#e3cf9f",
+        "q": "print",
+        "n": "L",
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop"},
+      "no": ["sack"],
+      "th": ["cups", "letter"],
+      "sky": "day",
+      "snd": ["clap", "market", "voices", "steps"],
+      "nm": "Parc des Expositions d'Abidjan, Port-Bouët, Abidjan",
+      "wd": "1 500 FCFA/kg",
+      "at": [5.263, -3.947],
+      "say": {
+        "p": [
+          "Parc des Expositions d'Abidjan, Port-Bouët, Abidjan",
+          "The central hall sits beneath a vast projecting square roof; curved ochre-clad walls, blue roof panels, broad entry openings, paved forecourt and parking areas spread to both sides.",
+          "A",
+          [51, 52]
+        ],
+        "w": [
+          "",
+          "Producer attendees fill the hall as one minister announces the price, with clerks and exhibitors at stands. Men wear cotton shirts, trousers and shoes; women printed blouses, wrapped pagne skirts, headscarves and sandals.",
+          "C",
+          [53, 54]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1844, 1959, "flag-of-france-17941815-18301958", "French flag", 0],
+    [1925, 1959, "flag-of-france", "French tricolour", 0],
+    [1960, 1970, "flag-of-cote-d-ivoire", "Flag of Côte d'Ivoire", 0],
+    [2000, 9999, "flag-of-cote-d-ivoire", "National flag of Côte d’Ivoire", 0]
+  ]
+}

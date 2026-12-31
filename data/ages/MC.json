@@ -1,0 +1,509 @@
+{
+  "ages": {
+    "1960": {
+      "w": {"g": "blouse", "c": "#b7c6b0", "l": "trouser", "d": "#8a6a4a", "s": "s", "r": "long", "x": [["ear", "#d9a93c"]]},
+      "m": {
+        "g": "jumper",
+        "c": "#ccd2b3",
+        "l": "trouser",
+        "d": "#50719a",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#4b6fa0"]]
+      },
+      "h": {
+        "n": 5,
+        "p": "block",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "flat",
+        "m": "concrete",
+        "o": "wide",
+        "x": ["ver", "bal"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "dome",
+        "o": "wide",
+        "x": ["tab", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#41658a"},
+      "b": {"k": "freighter", "c": "#efe9da"},
+      "say": {
+        "w": [
+          "",
+          "Cotton blouse, short skirt over opaque tights, soft knitted jumper, bareheaded with loose shoulder-length hair, flat shoes and small earrings.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "",
+          "Open-neck cotton shirt under a knitted sweater or casual jacket, straight blue jeans, bareheaded short hair, clean-shaven, low lace-up trainers.",
+          "B",
+          [54, 56]
+        ],
+        "h": [
+          "Immeuble",
+          "Tall, flat-roofed apartment block of concrete with pale, slightly rosy rendered walls; rows of rectangular windows open onto recessed loggias or balconies, with compact flats stacked over many storeys.",
+          "B",
+          [52, 53]
+        ],
+        "s": [
+          "Café de Paris",
+          "Multi-level Belle Époque frontage, pale pink-beige stone, light-oak shopfronts with brass trim, tall glazed doors and windows, weathered-copper dome, glass-roofed hall; terrace pergola and electric wall lamps.",
+          "B",
+          [38, 1]
+        ],
+        "l": [
+          "Renault Express fourgonnette",
+          "Compact steel panel van, four wheels, light-colored body and twin rear doors.",
+          "B",
+          [57, 58]
+        ],
+        "b": ["", "White motor yacht.", "B", [57, 58]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 5,
+        "p": "block",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "wide",
+        "x": ["bal"],
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "x": ["tab"], "z": "l", "sh": 1},
+      "say": {
+        "h": [
+          "Appartement monégasque",
+          "Compact flats in multi-storey urban buildings; pale plastered-stone walls, tall windows and iron balconies, with cream, ochre and terracotta façades and tiled roofs.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Café de Paris",
+          "Two light-filled storeys, restored curved façade and broad glazed doors opening onto Place du Casino; a street-level terrace fronts it, with an upper terrace and rooftop above.",
+          "A",
+          [8, 59]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "lift", "h": "tray", "w": 0, "r": "waiter"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "point"}],
+      "pw": {
+        "g": "dress",
+        "c": "#bccbca",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#e3cf9f",
+        "r": "bun",
+        "f": "boot",
+        "x": [["vest", "#5f6672"], ["shawl", "#b7c6b0"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "tophat",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["vest", "#8a6a4a"], ["apron", "#ccd2b3"], ["tie", "#2f3d5c"]]
+      },
+      "no": ["espresso"],
+      "th": ["tray", "pot", "pipe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hooves", "wheels", "cups", "voices"],
+      "nm": "Café Divan, Monte-Carlo",
+      "sg": "Café Divan",
+      "wd": "Café-Divan",
+      "at": [43.74, 7.428],
+      "say": {
+        "p": [
+          "Café Divan, Monte-Carlo",
+          "Compact chalet front, pale stucco and dark timber beneath a steep tiled roof; door and broad windows face Place du Casino, palms and fountain before it, Hôtel de Paris opposite.",
+          "C",
+          [1, 33]
+        ],
+        "w": [
+          "",
+          "Guests sit or play billiards; keeper minds counter, waiter carries a tray. Women wear silk day gowns, fitted bodices, gathered skirts, shawls, bonnets, pinned hair, leather boots, parasols.",
+          "C",
+          [1, 34]
+        ],
+        "t": [
+          "Coffee service",
+          "A lidded Sèvres-style white, pink and gold porcelain pot, rounded, spouted, loop-handled, 19 cm high; cups 4 cm tall with saucers, on a shallow 50 cm tray. Marble table, billiard cues, tobacco pipes.",
+          "C",
+          [1, 35]
+        ],
+        "x": [1, "January 1868, first Monte-Carlo café, not 1867.", [1, 36]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "lift", "h": "tray", "w": 0, "r": "waiter"}, {"g": "drink", "h": "cup", "r": "guest"}, {"g": "point"}],
+      "pw": {
+        "g": "dress",
+        "c": "#bccbca",
+        "n": "L",
+        "h": "bonnet",
+        "e": "#e3cf9f",
+        "r": "bun",
+        "f": "boot",
+        "x": [["vest", "#5f6672"], ["shawl", "#b7c6b0"]]
+      },
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "tophat",
+        "e": "#3b3a40",
+        "f": "boot",
+        "x": [["frock", "#433f49"], ["vest", "#8a6a4a"], ["apron", "#ccd2b3"], ["tie", "#2f3d5c"]]
+      },
+      "no": ["espresso"],
+      "th": ["tray", "pot", "pipe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hooves", "wheels", "cups", "voices"],
+      "nm": "Grand Café de Monte-Carlo, Monte-Carlo",
+      "wd": "Grand Café de Monte-Carlo",
+      "at": [43.74, 7.428],
+      "say": {
+        "p": [
+          "Grand Café de Monte-Carlo, Monte-Carlo",
+          "The chalet remains, enlarged, pale stucco and dark timber under a steep tiled roof; door and broad windows face Place du Casino, palms and fountain, Hôtel de Paris opposite.",
+          "C",
+          [1, 33]
+        ],
+        "w": [
+          "",
+          "Guests sit or play billiards; keeper minds counter, waiter carries a tray. Women wear silk day gowns, fitted bodices, gathered skirts, shawls, bonnets, pinned hair, leather boots, parasols.",
+          "C",
+          [1, 34]
+        ],
+        "t": [
+          "Coffee service",
+          "A lidded Sèvres-style white, pink and gold porcelain pot, rounded, spouted, loop-handled, 19 cm high; cups 4 cm tall with saucers, on a shallow 50 cm tray. Marble table, billiard cues, tobacco pipes.",
+          "C",
+          [1, 35]
+        ],
+        "x": [0, "December 1869, Café Divan enlarged and renamed, Monte-Carlo.", [1, 36]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "dome", "o": "sash", "z": "l", "sh": 1, "x": ["dom"]},
+      "who": [{"g": "serve", "h": "tray", "w": 0, "r": "waiter"}, {"g": "point"}, {"g": "serve", "h": "cup"}],
+      "pw": {"g": "dress", "c": "#e3cf9f", "n": "M", "r": "long"},
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#6f6558",
+        "x": [["vest", "#2f2b30"], ["apron", "#ccd2b3"], ["tie", "#2f3d5c"]]
+      },
+      "th": ["espresso", "tray", "trophy", "sugar", "newspaper"],
+      "sky": "dusk",
+      "snd": ["cups", "voices", "clap", "steam"],
+      "nm": "Café de Paris Monte-Carlo, Monaco",
+      "wd": "Café de Paris Monte-Carlo",
+      "at": [43.74, 7.428],
+      "say": {
+        "p": [
+          "Café de Paris Monte-Carlo, Monaco",
+          "Broad Belle Époque frontage, aged-copper dome, entry onto Place du Casino; the Casino stands beside it, Hôtel de Paris across the paved square.",
+          "B",
+          [37, 38]
+        ],
+        "w": [
+          "",
+          "Prince Rainier unveils the plaque; princely relatives attend; a maître d’ and waiter receive guests. Men: dark wool suits, white cotton shirts, silk ties, polished black shoes, short hair.",
+          "C",
+          [1, 39]
+        ],
+        "t": [
+          "Coffee-bar service",
+          "Counter-high chrome-and-steel espresso boiler with group head, portafilter and lever; squat stainless coffee pot; white porcelain demitasse cups and saucers; oval metal tray, teaspoons, sugar bowl, water glasses and folded newspapers.",
+          "C",
+          [37]
+        ],
+        "x": [0, "Inaugurated 21 July 1988 by Prince Rainier.", [37, 40]]
+      }
+    },
+    "3": {
+      "who": [{"g": "point", "h": "scoop", "r": "roaster"}, {"g": "pour", "h": "scoop", "r": "operator"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "h": "cap",
+        "e": "#eae0c8",
+        "x": [["apron", "#e3cf9f"]]
+      },
+      "th": ["roaster", "bottle", "sack"],
+      "sky": "grey",
+      "snd": ["machine", "beans"],
+      "sg": "GREEN COFFEE MONACO",
+      "wd": "GREEN COFFEE MONACO",
+      "o": "FR",
+      "at": [43.792, 7.188],
+      "say": {
+        "w": [
+          "",
+          "One documented roaster, Grégory Levita, feeds and checks the batch, then bags beans. Typical 2020s food-work wear: cotton work shirt, dark trousers, washable apron, closed shoes; short hair under a light cap, scoop in hand.",
+          "C",
+          [4, 41]
+        ],
+        "t": [
+          "Green Coffee drum roaster",
+          "Small-batch steel machine, hopper above a horizontal rotating drum, burner, sample trier and front cooling tray; about waist-high beside its operator.",
+          "C",
+          [42, 41]
+        ],
+        "x": [
+          0,
+          "Company deed 10 December 2019; Monaco establishment in 2020; Carina Luis y Prado managed it, Grégory Levita roasted.",
+          [43, 41]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 5, "p": "block", "w": "concrete", "c": "#efe6d2", "r": "flat", "o": "wide", "z": "l"},
+      "who": [
+        {"g": "point", "h": "filter", "r": "barista"},
+        {"g": "pour", "h": "filter"},
+        {"g": "serve", "h": "cup", "r": "server"}
+      ],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "x": [["apron", "#2f2b30"]]},
+      "no": ["roaster", "espresso", "packets", "tins"],
+      "th": ["grinder2", "crate"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "Costadoro Social Coffee, Monaco",
+      "sg": "Costadoro Social Coffee",
+      "at": [43.732, 7.417],
+      "say": {
+        "p": [
+          "Costadoro Social Coffee, Monaco",
+          "A ground-floor café bay in Les Jardines d’Apollines, Block D1; a modern apartment block with glazed street frontage, doors and windows, pale upper storeys and a flat roofline, set against the paved Promenade Honoré II and adjoining façades.",
+          "B",
+          [44]
+        ],
+        "w": [
+          "Four professional baristas",
+          "One makes espresso, one prepares filter coffee, one explains beans and methods, one hands cups to customers. Typical unisex café workwear: plain dark cotton shirt, black waist apron, dark trousers, closed black shoes.",
+          "C",
+          [45, 44]
+        ],
+        "t": [
+          "Professional espresso machine",
+          "Countertop pump type, stainless-steel rectangular body, group heads and steam wand; portafilter handles twist-lock into the groups while the pump drives water through coffee. Counter-high, about a forearm below a worker’s chest.",
+          "C",
+          [44, 45]
+        ],
+        "x": [0, "17 June 2022; Les Jardines D’apollines, Block D1, Promenade Honoré II, Monaco.", [45, 44]]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {"n": 3, "p": "row", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "who": [
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "lift", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "serve", "w": 0, "r": "server"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"], ["vest", "#433f49"]]},
+      "sex": "m",
+      "th": ["tray", "pot"],
+      "sky": "day",
+      "snd": ["steam", "cups", "voices", "street"],
+      "nm": "Café de Paris Monte-Carlo, Monaco",
+      "at": [43.739, 7.427],
+      "say": {
+        "p": [
+          "Café de Paris Monte-Carlo, Monaco",
+          "Broad three-level frontage on Place du Casino, with balustraded upper façade, glazed ground-floor restaurant doors and windows, and adjoining shop bays; paved square, Casino alongside and Hôtel de Paris opposite.",
+          "B",
+          [46, 47]
+        ],
+        "w": [
+          "",
+          "About twenty bartenders across three bars, six sommeliers, management and serving staff, with guests at tables; bartenders mix drinks, sommeliers serve wine, a waiter carries coffee.",
+          "C",
+          [46, 48]
+        ],
+        "t": [
+          "French brasserie coffee service",
+          "A stainless coffee pot with rounded body, spout, lid and loop handle; small white porcelain espresso cups and saucers; shallow silver tray, water tumblers and menus on tables.",
+          "C",
+          [46, 49]
+        ],
+        "x": [0, "14 November 2023; Place du Casino, Monaco.", [46, 50]]
+      }
+    }
+  },
+  "f": [
+    [1814, 1881, "flag-of-monaco-state", "Principality of Monaco, arms on a white field", 0],
+    [1881, 9999, "flag-of-monaco", "National flag", 0],
+    [1881, 9999, "flag-of-monaco-state", "Princely flag", 0],
+    [2000, 2026, "flag-of-monaco", "Monegasque national flag", 0],
+    [2000, 2026, "flag-of-monaco-state", "Princely flag", 0]
+  ],
+  "far": {
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#433f49", "l": "trouser", "d": "#48464a", "s": "s", "x": [["ear", "#d9a93c"]]},
+          "m": {
+            "g": "tee",
+            "c": "#433f49",
+            "l": "trouser",
+            "d": "#433f49",
+            "s": "s",
+            "r": "crop",
+            "f": "sneak",
+            "x": [["jacket", "#8d8d8a"]]
+          },
+          "h": {
+            "n": 6,
+            "p": "block",
+            "f": 1,
+            "w": "stone",
+            "c": "#eddfc0",
+            "r": "mansard",
+            "m": "tin",
+            "t": "#9aa3a3",
+            "o": "wide",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "concrete",
+            "c": "#4a4548",
+            "r": "flat",
+            "o": "sash",
+            "x": ["sign"],
+            "z": "m",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "",
+              "Bareheaded, hair tucked behind the ears; an oat-gray fine knit over a cotton top, straight dark jeans, black leather loafers and small gold hoop earrings.",
+              "B",
+              [
+                "https://www.workingal.com/articles/parisian-street-style-real-outfit-formulas",
+                "https://www.sewmamasew.com/15-paris-street-style-2026-fall-ideas"
+              ]
+            ],
+            "m": [
+              "",
+              "Bareheaded, short hair and clean-shaven; a gray wool or canvas overshirt over a plain tee, straight dark trousers and low white leather sneakers.",
+              "B",
+              [
+                "https://www.obviousmag.com/european-mens-fashion-tips-for-a-quintessential-look",
+                "https://dmarge.com/style/how-to-dress-like-parisian"
+              ]
+            ],
+            "h": [
+              "Appartement haussmannien",
+              "Flats in a six-storey block, pale limestone walls, tall aligned windows, wrought-iron balconies and a gray zinc mansard roof.",
+              "B",
+              [
+                "http://www.parlezmoideparis.com/actualites/architecture-haussmannienne",
+                "https://www.explorano.com/blog/en/haussmannian-buildings"
+              ]
+            ],
+            "s": [
+              "Café",
+              "A street-level shopfront in black, with tall clear windows onto plants, a round sign beside the door, pendant lights inside and three benches on the pavement.",
+              "A",
+              ["https://coffeespots.com/cities/paris"]
+            ],
+            "l": [
+              "Poids lourd",
+              "White cab pulling a gray box semitrailer on black wheels.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ],
+            "b": [
+              "Cargo ship",
+              "Long steel hull with stacked colored containers.",
+              "B",
+              [
+                "https://www.statistiques.developpement-durable.gouv.fr/media/9883/download?inline",
+                "https://www.statistiques.developpement-durable.gouv.fr/rebond-du-trafic-maritime-de-fret-en-france-en-2025"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

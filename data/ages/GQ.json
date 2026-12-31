@@ -1,0 +1,268 @@
+{
+  "ages": {
+    "1850": {
+      "m": {"g": "shirt", "c": "#cbbfd0", "l": "trouser", "d": "#8a7560", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "back"},
+      "b": {"k": "canoe"},
+      "say": {
+        "m": ["", "Bubi man: body otherwise uncovered, with a narrow covering of plant fibres at the pubic area.", "B", [43]],
+        "h": [
+          "Bubi dwelling",
+          "Rectangular timber-and-earth walls, a pitched roof thatched with nipa palm leaves, openings arranged for cross-ventilation; natural brown and straw colours.",
+          "B",
+          [41, 42]
+        ],
+        "s": [
+          "Casa Verde",
+          "Two storeys, wooden plank walls, a covered gallery, repeated window openings, deep eaves, pale green-grey paint.",
+          "B",
+          [39, 40]
+        ],
+        "l": ["Porter", "A person on foot carrying a small load against the body.", "B", [24]],
+        "b": ["", "Cayuco: A small wooden canoe.", "B", [24]]
+      }
+    },
+    "1920": {
+      "w": {"g": "blouse", "c": "#b7c6b0", "l": "skirt", "d": "#8a6a4a", "n": "M", "f": "bare", "x": [["apron", "#cda55e"]]},
+      "m": {"g": "bare", "c": "#ccd2b3", "l": "sarong", "d": "#9a6a42", "n": "L", "s": "n", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "l"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["ver"],
+        "z": "m",
+        "sh": 1
+      },
+      "say": {
+        "w": [
+          "",
+          "Fang woman: pliant leafy work wrap tied at the waist, with a bark or raffia back apron; upper body otherwise uncovered, natural fibers sometimes plant-dyed.",
+          "B",
+          [44, 43]
+        ],
+        "m": [
+          "",
+          "Fang man: obóm bark-cloth waist wrap, or imported lapá/cloté knotted at the waist; for garden work, fresh pliant leaves tied at a belt, upper body bare.",
+          "B",
+          [44]
+        ],
+        "h": [
+          "Fang house",
+          "Long, rectangular dwelling of timber or mud, beneath a two-pitched nipa-leaf roof; earth-brown walls, separate low rooms and ventilation for cross-breezes.",
+          "B",
+          [41]
+        ],
+        "s": [
+          "Casa Verde",
+          "Timber-built commercial house, painted façade and covered street gallery, with a shop entrance beneath.",
+          "B",
+          [39, 31]
+        ]
+      }
+    },
+    "1960": {
+      "h": {"n": 1, "p": "rect", "w": "mud", "c": "#a9774c", "r": "gable", "m": "tin", "t": "#b3b2a8", "o": "tiny", "z": "l"},
+      "l": {"k": "pickup", "c": "#a5382b"},
+      "b": {"k": "canoe"},
+      "say": {
+        "h": [
+          "Bantu dwelling",
+          "Elongated rectangular house of timber or mud, with a light two-pitched roof, formerly sewn nipa-palm leaves and later metal sheets; cross-ventilated, with separate nearby living, cooking and service rooms; earth-brown walls.",
+          "B",
+          [41]
+        ],
+        "l": ["Pickup truck", "Small road vehicle for goods on the chiefly road-based network.", "B", [45, 29]],
+        "b": ["Cayuco", "Small canoe used in commerce.", "B", [45, 29]]
+      }
+    },
+    "2000": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "truck", "c": "#c8a04a"},
+      "b": {"k": "freighter"},
+      "say": {
+        "h": ["Casa", "A modest self-built dwelling of wood, earth and bamboo.", "B", [46]],
+        "l": ["", "Camión de carga: Road truck for freight.", "B", [47, 48]],
+        "b": ["Buque mercante", "Cargo vessel serving Malabo’s seaport.", "B", [47, 48]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "point", "h": "hoe", "r": "worker"}, {"g": "lift", "h": "basket"}],
+      "th": ["basket"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "leaves", "birds", "voices"],
+      "at": [3.73, 8.773],
+      "say": {"x": [0, "Banapá, Fernando Póo (Bioko), Spanish Guinea; now Banapá, Malabo, Equatorial Guinea.", [25, 26]]}
+    },
+    "1": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "blade", "w": 0}, {"g": "lift", "h": "basket", "r": "picker"}],
+      "pw": {"g": "blouse", "c": "#b7c6b0", "l": "wrapskirt", "d": "#dccaa4", "n": "L", "f": "bare"},
+      "pm": {"g": "shirt", "c": "#ccd2b3", "l": "sarong", "d": "#bccbca", "n": "L", "r": "long", "f": "bare"},
+      "th": ["hoe", "basket", "branch"],
+      "sky": "day",
+      "snd": ["beans", "leaves", "insects"],
+      "nm": "Nkué coffee plot, Nkué (Ncue), Río Muni",
+      "at": [2.016, 10.471],
+      "say": {
+        "p": [
+          "Nkué coffee plot, Nkué (Ncue), Río Muni",
+          "A small gently sloping forest clearing, coffee rows among retained shade trees; a one-storey, roughly four-metre-wide timber-frame hut with woven bark-and-leaf walls, palm-thatch roof, one doorway and no glazed windows; earth yard and open drying patch.",
+          "B",
+          [27, 28]
+        ],
+        "w": [
+          "A Fang family smallholding",
+          "The man clears brush with a cutlass; the woman plants, tends and picks, carrying cherries in a basket. This is work on their own plot, distinct from coercively recruited plantation labor.",
+          "B",
+          [28, 0]
+        ],
+        "t": [
+          "Coffee",
+          "Coffea canephora (robusta), with Coffea liberica also grown; 1–2 m bushes about 3 m apart beneath shade trees. Iron hoes, steel cutlass, dark wood handles; red cherries in dark woven palm-fibre baskets, hand-carried.",
+          "B",
+          [27, 29]
+        ],
+        "x": [0, "Nkué, Río Muni, Spanish Guinea; now Ncue, Equatorial Guinea.", [27, 30]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["col", "orn", "ver"],
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "scroll"}, {"g": "lift", "r": "guard"}],
+      "th": ["flag", "crane", "scroll", "microphone"],
+      "sky": "day",
+      "snd": ["bell", "market"],
+      "nm": "Palacio de Gobernación, Santa Isabel (now Malabo)",
+      "at": [3.746, 8.774],
+      "say": {
+        "p": [
+          "Palacio de Gobernación, Santa Isabel (now Malabo)",
+          "Broad two-storey pale-stucco façade, classical pediment, balustrades, arched upper gallery, tiled roof, central doors and glazed windows; rectangular paved square opens to the Atlantic, cathedral on one side, mission and shipping office opposite.",
+          "B",
+          [31, 32]
+        ],
+        "t": [
+          "Equatorial Guinea’s first national flag",
+          "Green, white and red horizontal bands with a blue hoist triangle, raised on a slender mast before the palace; nearby, a raised signing podium holds the act. Flag fabric and mast appear small beside the officials.",
+          "B",
+          [33]
+        ],
+        "x": [
+          1,
+          "12 October 1968, Santa Isabel (now Malabo). Macías Nguema Biyogo Island was not renamed until 1973.",
+          [34, 35]
+        ]
+      }
+    },
+    "4": {
+      "q": 1,
+      "who": [{"g": "plant", "r": "grower"}, {"g": "lift", "h": "sack", "r": "worker"}],
+      "th": ["basket", "branch", "sack"],
+      "sky": "day",
+      "snd": ["leaves", "paper", "sack"],
+      "say": {"x": [0, "1978 recorded output: 578 metric tonnes; harvest year ended 31 May.", [29]]}
+    },
+    "8": {
+      "who": [{"g": "wave", "h": "phone", "w": 0}, {"g": "point", "h": "pot", "w": 0}, {"g": "point", "h": "camera", "w": 0}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#6f6558", "s": "s", "r": "crop"},
+      "sex": "m",
+      "th": ["computer", "camera"],
+      "sky": "grey",
+      "snd": ["voices", "paper", "chairs", "machine"],
+      "say": {
+        "w": [
+          "",
+          "About 15–20 growers sit around the table; several staff stand, one speaker addresses them, and two camera operators film. Men wear light short-sleeved shirts and trousers.",
+          "A",
+          [36, 37]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1875, 1931, "flag-of-spain-17851873-18751931", "Flag of Spain", 0],
+    [1967, 1968, "flag-of-spain-19451977", "Flag of Francoist Spain", 0],
+    [1968, 1969, "flag-of-equatorial-guinea-without-coat-of-arms", "First state flag of Equatorial Guinea", 1],
+    [1969, 1973, "flag-of-equatorial-guinea", "Flag of Equatorial Guinea", 0],
+    [1973, 1979, "flag-of-equatorial-guinea-19731979", "Third state flag of Equatorial Guinea", 1],
+    [1979, 1999, "flag-of-equatorial-guinea", "Flag of Equatorial Guinea", 0],
+    [2000, 9999, "flag-of-equatorial-guinea", "Equatorial Guinea national flag", 0]
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "ages": {
+    "2000": {
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "sash",
+        "z": "m"
+      },
+      "l": {"k": "truck", "c": "#a5382b"},
+      "b": {"k": "box"},
+      "say": {
+        "h": [
+          "Blai",
+          "Detached family house, commonly timber outer walls on a concrete base, corrugated metal roof, simple door and windows, light-painted exterior, modest single-family size.",
+          "B",
+          [39, 40]
+        ],
+        "l": ["Flatbed truck", "Rigid two-axle delivery lorry with an open bed carrying goods.", "B", [41, 42]],
+        "b": ["", "Powered container cargo ship serving Koror port.", "B", [41, 42]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "z": "s"
+      },
+      "who": [{"g": "lift", "h": "cup", "r": "server"}, {"g": "pick", "h": "tray", "r": "customer"}],
+      "pw": {"g": "hubbard", "c": "#cbbfd0", "n": "L", "f": "sandal"},
+      "pm": {"g": "tee", "c": "#efe4c9", "l": "shorts", "d": "#8a7560", "s": "s", "f": "sandal"},
+      "th": ["chairs", "tray"],
+      "sky": "day",
+      "snd": ["chairs", "bell", "water", "cups"],
+      "nm": "Best Coffee & Donut House, Koror",
+      "sg": "Donut House",
+      "at": [7.343, 134.479],
+      "say": {
+        "p": [
+          "Best Coffee & Donut House, Koror",
+          "Opposite West Lebuu on a side street parallel to the main road; a narrow, one-storey pale concrete shop, corrugated-metal roof, glass door and windows, trees beside a paved verge; inside, counter, small tables, chairs, fluorescent lights and tiled floor.",
+          "B",
+          [24, 25]
+        ],
+        "w": [
+          "",
+          "The keeper works the till, a counter server passes cups, customers sit or collect doughnuts. Men wear cotton T-shirts or polos, light trousers or shorts and sandals; women cotton blouses with skirts or muumuus and sandals.",
+          "B",
+          [26, 27]
+        ]
+      }
+    },
+    "1": {
+      "in": "office",
+      "who": [{"g": "serve", "r": "entrant"}, {"g": "drink", "h": "cup", "r": "judge"}, {"g": "point", "h": "pot"}],
+      "th": ["cake", "cups"],
+      "sky": "day",
+      "snd": ["machine", "water", "cups", "chairs"]
+    },
+    "2": {
+      "out": "quay",
+      "b": {"n": 2, "p": "rect", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "tiny", "z": "s"},
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point"}],
+      "th": ["sack"],
+      "l_b": {"k": "box", "c": "#567f4d"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["wheels", "chairs", "sack", "paper"],
+      "nm": "Malakal Commercial Port, Koror",
+      "say": {
+        "p": [
+          "Malakal Commercial Port, Koror",
+          "Two-storey concrete terminal block, about 46 feet square beside a 46-by-62-foot freight bay; plain flat-roofed front, loading doors and small windows, containers and corrugated shed to either side, worn paved quay with puddles at the lagoon.",
+          "B",
+          [29, 30]
+        ],
+        "t": [
+          "Jute coffee sack",
+          "Rough tan weave, sewn mouth, 60-kg load about torso-sized; green beans inside. A ribbed steel 20-foot dry container rides a cargo vessel; shipboard gantry lifts it, forklift shifts it across the quay.",
+          "C",
+          [31, 29]
+        ]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "point", "h": "filter", "r": "barista"}, {"g": "serve", "r": "server"}],
+      "no": ["roaster", "packets"],
+      "th": ["espresso", "bottle"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "Cro.fe, RT Building, Koror",
+      "sg": "Cro.fe",
+      "at": [7.343, 134.475],
+      "say": {
+        "p": [
+          "",
+          "Cro.fe, RT Building, Koror: second floor above Bank of Guam, beside Palau Community College and the Australian Embassy; low concrete commercial block, flat roof, glazed upper windows and street stair, paved frontage.",
+          "B",
+          [32, 20]
+        ]
+      }
+    },
+    "4": {
+      "in": "office",
+      "who": [{"g": "pick", "r": "broker"}, {"g": "point", "h": "phone", "r": "officer"}, {"g": "point"}],
+      "th": ["computer"],
+      "sky": "day",
+      "snd": ["type", "machine"],
+      "at": [7.337, 134.456],
+      "say": {
+        "t": [
+          "Single Administrative Document (SAD)",
+          "Electronic ASYCUDAWorld declaration on a flat black desktop monitor, a wide rectangle about half an adult's shoulder width, rows of fields; black keyboard and mouse on a pale laminate desk, no binding or pictures.",
+          "B",
+          [34, 35]
+        ]
+      }
+    }
+  },
+  "f": [[2000, 9999, "flag-of-palau", "Palau National Flag", 0]]
+}

@@ -1,0 +1,286 @@
+{
+  "ages": {
+    "2000": {
+      "w": {"g": "jeogori", "c": "#dccaa4", "d": "#d2b03a", "x": [["ear", "#d9a93c"], ["bag", "#8a5a38"]]},
+      "m": {
+        "g": "shirt",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "r": "crop",
+        "f": "sneak",
+        "x": [["jacket", "#433f49"]]
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "noawn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#41658a", "t": "#41658a"},
+      "b": {"k": "freighter"},
+      "t": ["espresso", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "",
+          "Blouse (bl라우스), knee-length skirt (chima) or practical trousers, and a short fitted coat; muted or bright woven cloth, neat dark hair, no hat, high-heeled shoes (ppettogu-du), small handbag and modest earrings.",
+          "B",
+          [47, 48]
+        ],
+        "m": [
+          "",
+          "Khaki, charcoal or dark zip-front jacket (janggun-nim jumper) or loose-cut suit, straight trousers, sometimes a red knit beneath; short conservative hair, clean-shaven, no hat, plain sneakers (undonghwa).",
+          "B",
+          [47, 49]
+        ],
+        "s": [
+          "Haemaji restaurant (해맞이식당)",
+          "Two-storey, simple glass-fronted building, glazed revolving entrance, name sign and red commemorative plaque above.",
+          "B",
+          [31]
+        ],
+        "l": [
+          "Servi-cha (써비차)",
+          "Used 10-ton box lorry, often Japanese or Chinese make, six wheels, faded blue cab and pale cargo body.",
+          "C",
+          [50, 51]
+        ],
+        "b": ["", "Coastal cargo ship.", "C", [50, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "wide",
+        "x": ["lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "pour", "h": "cup", "r": "barista"}, {"g": "point", "h": "cup", "w": 1, "r": "guest"}],
+      "pw": {"g": "blouse", "c": "#efe4c9", "l": "skirt", "d": "#6f6558", "n": "K"},
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#2f2b30",
+        "s": "s",
+        "h": "cap",
+        "e": "#7d5636",
+        "x": [["apron", "#eae0c8"]]
+      },
+      "th": ["filter", "tray", "cake"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "water", "cups"],
+      "nm": "Pyongyang Hotel, Pyongyang",
+      "sg": "전망대 커피점",
+      "wd": "전망대 커피점",
+      "at": [39.01, 125.752],
+      "say": {
+        "p": [
+          "Pyongyang Hotel, Pyongyang",
+          "Modest five-storey block, flat roof, pale plain walls and glazed bar windows; Grand Theatre opposite, Taedong River behind, paved frontage.",
+          "B",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "A few guests sit at window tables; one barista prepares hand-drip coffee. Attendant: brown cap, apron, light blouse, dark skirt and flat shoes; women guests in blouse, pleated skirt and heels.",
+          "B",
+          [5, 31]
+        ],
+        "t": [
+          "Hand-drip set",
+          "Filter and dripper over a clear glass server, counter-height; small white ceramic cups and saucers, teaspoons, tray, water tumbler and cake plate.",
+          "B",
+          [5, 32]
+        ],
+        "x": [0, "Pyolmuri (2005) predates this; Ryongwang was the October 2011 History Museum shop.", [5, 30]]
+      }
+    },
+    "1": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "eaves",
+        "m": "tile",
+        "t": "#77797a",
+        "o": "wide",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "r": "server"},
+        {"g": "point", "h": "pot", "w": 1},
+        {"g": "serve", "h": "cup", "w": 0}
+      ],
+      "pw": {"g": "blouse", "c": "#eae0c8", "l": "skirt", "d": "#6f6558", "n": "K", "x": [["beads", "#c8952f"]]},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#433f49", "x": [["jacket", "#433f49"]]},
+      "th": ["cake", "cups"],
+      "sky": "day",
+      "snd": ["cups", "voices", "steps", "music"],
+      "nm": "Changjon Haemaji Restaurant, Pyongyang",
+      "sg": "해맞이커피점",
+      "wd": "해맞이커피점",
+      "at": [39.028, 125.756],
+      "say": {
+        "p": [
+          "Changjon Haemaji Restaurant, Pyongyang",
+          "Two-storey, glass-fronted block with revolving glass doors and red visit plaque; matching glass service building on the left, paved street on the right.",
+          "B",
+          [31]
+        ],
+        "w": [
+          "Two guests",
+          "A man in a dark suit, pale shirt, trousers and black shoes; a woman in a light jacket, skirt and heels, swept-back hair, decorative headband and gold necklace, holding popcorn. One server brings coffee.",
+          "B",
+          [9, 33]
+        ],
+        "x": [0, "Visit: Aug. 31, 2012; restaurant opened to the public Oct. 1.", [31, 9]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 5,
+        "p": "block",
+        "w": "concrete",
+        "c": "#dfa79a",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign"],
+        "z": "l",
+        "sh": 1
+      },
+      "who": [
+        {"g": "pour", "h": "kettle", "w": 1, "r": "barista"},
+        {"g": "point", "h": "cup", "w": 1, "r": "customer"},
+        {"g": "point", "h": "pot", "w": 1, "r": "roaster"}
+      ],
+      "pw": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "K",
+        "s": "s",
+        "h": "bonnet",
+        "e": "#7d5636",
+        "x": [["apron", "#eae0c8"]]
+      },
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "sarong", "d": "#eae0c8", "n": "L", "s": "s", "h": "cap", "e": "#7d5636"},
+      "sex": "w",
+      "th": ["roaster", "kettle", "bottle", "letter", "filter", "cups"],
+      "sky": "day",
+      "snd": ["water", "river", "machine", "cups"],
+      "nm": "Observatory Cafe, Pyongyang",
+      "sg": "전망대 커피점",
+      "wd": "전망대 커피점",
+      "at": [39.01, 125.752],
+      "say": {
+        "p": [
+          "Observatory Cafe, Pyongyang",
+          "The upper-floor room of the plain five-storey Pyongyang Hotel, opposite the Grand Theatre, faces the Taedong River; glazed windows, flat-topped roof with pink-lit lettering, paved street and forecourt.",
+          "B",
+          [29, 9]
+        ],
+        "w": [
+          "",
+          "A woman barista pours hand-drip coffee for customers; brown cap and apron, light blouse, dark skirt, stockings and low shoes; hair tucked under the cap, kettle and filter in hand.",
+          "B",
+          [34, 5]
+        ],
+        "t": [
+          "Observatory Cafe roaster",
+          "Small counter-top metal coffee roaster with a squat body and turning drum; hand-drip cone, paper filter, long-spout kettle, handled cup and saucer, beans in a jar; roaster about counter-high.",
+          "B",
+          [35, 36]
+        ],
+        "x": [1, "2013: first artisan shop, not Pyongyang’s first café; a Viennese coffeehouse opened in 2011.", [36, 37]]
+      }
+    },
+    "3": {
+      "out": "square",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [
+        {"g": "serve", "h": "cup", "r": "attendant"},
+        {"g": "point", "h": "cup", "r": "passenger"},
+        {"g": "point", "h": "cup"}
+      ],
+      "th": ["espresso", "cake"],
+      "sky": "day",
+      "snd": ["machine", "steam", "cups", "voices"],
+      "nm": "Pyongyang Sunan International Airport Terminal 2, Pyongyang",
+      "at": [39.224, 125.67],
+      "say": {
+        "p": [
+          "Pyongyang Sunan International Airport Terminal 2, Pyongyang",
+          "Broad, low two-storey terminal with a glass-curtain front and shallow roof, forecourt opening toward runway and apron; coffee bar inside among shops and gate-side seats.",
+          "B",
+          [38, 39]
+        ],
+        "t": [
+          "Sunan airport coffee bar",
+          "Compact stainless espresso machine on the counter; handled porcelain cappuccino cup and saucer, biscuit on a hand-sized wooden platter; cup fits one hand, platter rests easily within a passenger’s reach.",
+          "B",
+          [9, 40]
+        ],
+        "x": [
+          1,
+          "2015, Terminal 2 opened 1 July; airport coffee was listed in 2013. Terminal 1 did not open until 2016.",
+          [41, 42]
+        ]
+      }
+    },
+    "4": {
+      "in": "works",
+      "who": [{"g": "serve", "h": "stick", "r": "operator"}, {"g": "crank"}, {"g": "stamp", "h": "box"}],
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#433f49", "x": [["apron", "#dccaa4"]]},
+      "no": ["rows"],
+      "th": ["tray", "packets", "stamp"],
+      "sky": "day",
+      "snd": ["machine", "steam", "beans", "fire"],
+      "sg": "삼복커피",
+      "wd": "삼복커피",
+      "at": [39.034, 125.754],
+      "say": {
+        "w": [
+          "Line workers check sealed sticks and monitor the controls",
+          "White cotton work coats and aprons, white hairnets over tucked hair, dark trousers, gloves and rubber-soled shoes; hands on packets and switches.",
+          "B",
+          [43]
+        ],
+        "x": [0, "2016; made in Pyongyang, distributed in Pyongyang, Sinuiju and Kaesong.", [44, 0]]
+      }
+    }
+  },
+  "f": [
+    [2000, 2026, "flag-of-north-korea-19922026", "National flag of North Korea", 0],
+    [2026, 9999, "flag-of-north-korea-2026present", "National flag of North Korea", 0]
+  ]
+}

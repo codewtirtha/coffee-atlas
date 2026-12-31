@@ -1,0 +1,154 @@
+{
+  "ages": {
+    "2000": {
+      "w": {"g": "boubou", "c": "#efe4c9", "n": "L", "h": "veil", "e": "#dccaa4", "f": "sandal"},
+      "m": {"g": "gown", "c": "#4b6fa0", "n": "L", "h": "turban", "e": "#bccbca", "m": 1, "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "truck", "c": "#567f4d"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Melhafa",
+          "A long, fine rectangular cloth wrapped over the head and body to the feet, face open, over a loose long dress; vivid solid or multicoloured cloth, hair covered, with flat sandals and light jewellery.",
+          "B",
+          [33, 34]
+        ],
+        "m": [
+          "Daraa",
+          "Loose ankle-length cotton robe, often blue or white, with broad sleeves and side openings, over a roomy sarouel; a long haouli cloth wraps the head and may cover the face; leather sandals.",
+          "B",
+          [35, 36]
+        ],
+        "h": [
+          "Maison ordinaire",
+          "A modest ground-floor dwelling, with a small courtyard and a zinc-sheet roof; simple openings, plain walls, and a plot that may grow by adding rooms.",
+          "B",
+          [31, 32]
+        ],
+        "l": [
+          "Camion de marchandises",
+          "Road-freight lorry, multi-axle with black rubber tires and a light-painted cab and cargo body.",
+          "B",
+          [37, 38]
+        ],
+        "b": ["Container ship", "Cargo vessel serving Nouakchott’s Atlantic port.", "B", [37, 38]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "plant", "r": "porter"}, {"g": "read", "h": "ledger", "r": "clerk"}],
+      "th": ["crate", "ledger", "crane"],
+      "l_l": {"k": "handcart"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["wheels", "paper", "pen", "voices"],
+      "at": [17.993, -16.021]
+    },
+    "1": {
+      "who": [{"g": "weigh", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "no": ["crane"],
+      "th": ["scale", "sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["gulls", "sack", "voices"],
+      "at": [17.993, -16.021]
+    },
+    "2": {
+      "who": [{"g": "pour", "h": "kettle"}, {"g": "serve", "h": "cup", "r": "guest"}, {"g": "serve"}],
+      "th": ["kettle", "cups"],
+      "sky": "dusk",
+      "snd": ["steam", "cups", "market", "voices"],
+      "sg": "Saha Café"
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#b3b2a8",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "serve", "h": "sack", "r": "porter"}, {"g": "write", "h": "pen", "r": "clerk"}, {"g": "point"}],
+      "th": ["sack", "ledger", "book"],
+      "l_b": {"k": "row"},
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["ship", "chairs", "machine", "gulls"],
+      "nm": "Port Autonome de Nouakchott (Port de l’Amitié), Nouakchott",
+      "at": [17.993, -16.021],
+      "say": {
+        "p": [
+          "Port Autonome de Nouakchott (Port de l’Amitié), Nouakchott",
+          "Broad open concrete quay faces the Atlantic; container cranes and ship masts rise behind long low goods sheds with metal roofs; pale hardstanding, sand and breakwater at the edges.",
+          "C",
+          [24, 25]
+        ],
+        "t": [
+          "Coffee sacks",
+          "Coarse tan woven jute, roughly 60 kg, broad rectangular bags with stitched ends and folded mouths, knee-high beside a person, dark stencil marks. On a pallet beneath a lifting sling beside a container ship and forklift.",
+          "C",
+          [26, 24]
+        ]
+      }
+    },
+    "4": {
+      "out": "street",
+      "b": {"n": 4, "p": "rect", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "x": ["yard"], "z": "l"},
+      "fr": 1,
+      "who": [{"g": "point", "w": 0, "r": "clerk"}, {"g": "lift", "h": "scroll"}],
+      "pm": {
+        "g": "boubou",
+        "c": "#f6f0e1",
+        "n": "L",
+        "l": "trouser",
+        "d": "#dbb79c",
+        "h": "turban",
+        "e": "#bccbca",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "th": ["pot", "letter"],
+      "sky": "day",
+      "snd": ["type", "paper", "machine"],
+      "nm": "ANSADE headquarters, Tevragh Zeina, Nouakchott",
+      "at": [18.114, -15.983],
+      "say": {
+        "p": [
+          "ANSADE headquarters, Tevragh Zeina, Nouakchott",
+          "Fenced, level compound; a four-level office block with pale rendered walls, flat roof, rectangular windows and recessed double doors. Houses border one side, a school the other; asphalt road front, unpaved lane behind.",
+          "C",
+          [27, 28]
+        ],
+        "w": [
+          "",
+          "A man enters the import row; a woman checks it, both seated upright. Man: white cotton boubou, wrapped headcloth, trousers, sandals; woman: long cotton malahfa covering hair, sandals. One works the keyboard, one holds the page.",
+          "C",
+          [29, 27]
+        ]
+      }
+    }
+  },
+  "f": [
+    [2000, 2017, "flag-of-mauritania-19592017", "Flag of Mauritania (1959–2017)", 0],
+    [2017, 9999, "flag-of-mauritania", "Flag of Mauritania", 0]
+  ]
+}

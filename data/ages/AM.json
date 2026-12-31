@@ -1,0 +1,658 @@
+{
+  "ages": {
+    "0": {
+      "h": {"n": 1, "p": "court", "w": "mud", "c": "#a9a8a2", "r": "flat", "o": "tiny", "x": ["yard"], "z": "s"},
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f6eedc",
+        "r": "dome",
+        "o": "arch",
+        "x": ["arc", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "say": {
+        "h": [
+          "Tun",
+          "Compact one-storey house of gray raw clay, flat earth roof, street walls often without windows, opening inward to a green courtyard.",
+          "B",
+          [45]
+        ],
+        "s": [
+          "Qahveh-khaneh",
+          "Broad vaulted coffeehouse near a mosque; whitewashed walls, a high arched entrance, raised wall recesses and a central water basin; lamps within.",
+          "B",
+          [2, 44]
+        ]
+      }
+    },
+    "1700": {
+      "w": {"g": "kameez", "c": "#b0392f", "l": "trouser", "d": "#b0392f", "h": "kerchief", "e": "#b7c6b0"},
+      "m": {"g": "tunic", "c": "#d9c8a2", "l": "baggy", "d": "#7d5636", "b": 2, "x": [["sash", "#433f49"]]},
+      "h": {"n": 1, "p": "court", "w": "mudbrick", "c": "#a9a8a2", "r": "flat", "o": "tiny", "x": ["yard"], "z": "m"},
+      "l": {"k": "mule", "c": "#857465", "l": "sack"},
+      "b": {"k": "raft"},
+      "say": {
+        "w": [
+          "Halav",
+          "Long red cotton shirt with straight sleeves and side gussets, red under-trousers, dark blue or green long open archalukh tied at the waist; plain scarf covers hair, leather shoes, simple belt, little jewelry.",
+          "B",
+          [46, 47]
+        ],
+        "m": [
+          "Shapik",
+          "Homespun tunic shirt and vartik under black or dark-brown wool shalvar; knee-length dark archalukh, open chukha, woven belt, lambskin papak; dark hair, short beard, leather shoes.",
+          "B",
+          [48, 49]
+        ],
+        "h": [
+          "Tun",
+          "Low one-storey courtyard house of gray sun-dried earth, flat packed-earth roof, nearly blank street wall with few windows and a plain door; green courtyard with trees and flowers.",
+          "B",
+          [45]
+        ],
+        "l": [
+          "Pack mule",
+          "Sturdy gray-brown mule with wooden keh pack saddle and paired leather sacks or baskets bound across its back.",
+          "B",
+          [50]
+        ],
+        "b": ["Tkalast", "Low skin-float raft for river crossings.", "B", [50]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#433f49",
+        "l": "skirt",
+        "d": "#433f49",
+        "n": "M",
+        "h": "kerchief",
+        "e": "#8a5a38",
+        "m": 1,
+        "r": "bun",
+        "x": [["jacket", "#5f6672"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "cap",
+        "e": "#3b3a40",
+        "r": "crop",
+        "x": [["jacket", "#433f49"]]
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "row"},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "European-style daywear",
+          "A plain cotton blouse, dark below-knee skirt and a simple coat in cold weather; hair pinned back, bare head or plain scarf, low leather shoes, little jewellery.",
+          "C",
+          [51, 46]
+        ],
+        "m": [
+          "European city clothes",
+          "Cotton shirt, buttoned jacket, straight dark trousers held by a belt, flat cap, short hair, usually clean-shaven, and leather lace-up shoes.",
+          "B",
+          [52, 48]
+        ],
+        "l": [
+          "Freight train",
+          "Steam locomotive on broad-gauge steel rails, hauling dark box wagons for bulk goods.",
+          "C",
+          [53, 54]
+        ],
+        "b": ["Lake Sevan", "Small wooden rowing boat.", "C", [53, 54]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "skirt",
+        "d": "#8a7560",
+        "n": "M",
+        "r": "curl",
+        "x": [["cardigan", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#8a7560",
+        "h": "cap",
+        "e": "#6b5a45",
+        "r": "crop",
+        "x": [["jacket", "#433f49"]]
+      },
+      "h": {"n": 5, "p": "block", "w": "lava", "c": "#cf9a4e", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#ecd9b4",
+        "r": "flat",
+        "o": "sash",
+        "x": ["ver", "tab"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "van", "c": "#567f4d"},
+      "say": {
+        "w": [
+          "",
+          "Շապիկ (shapik), blouse, and a plain below-knee skirt, or a simple cotton dress; light cardigan, bare head, short curled hair, stockings, low-heeled leather shoes, small earrings.",
+          "B",
+          [58, 59]
+        ],
+        "m": [
+          "Շապիկ (shapik)",
+          "Collared cotton shirt under a plain dark jacket, straight trousers, cloth cap, short hair, clean-shaven face and leather lace-up shoes; ordinary Soviet city wear, not taraz.",
+          "B",
+          [58, 52]
+        ],
+        "h": [
+          "Բազմաբնակարան շենք (bazmabnakaran shenk)",
+          "A five-storey apartment block with local volcanic-tuff facing, repeated rectangular windows and a flat roof; warm ochre-pink stone.",
+          "B",
+          [56, 57]
+        ],
+        "s": [
+          "Արագաստ (Փոփլավոկ)",
+          "Two levels; an open rectangular upper terrace under a tent canopy held by a mast, with the lower level beneath; coffee and desserts were served above.",
+          "B",
+          [55]
+        ],
+        "l": [
+          "ԿՀԱ-2-57 bakery van on a GAZ-51A chassis",
+          "Box body, six wheels, service-green paint; a delivery vehicle for goods.",
+          "B",
+          [60, 61]
+        ]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "tee",
+        "c": "#50719a",
+        "l": "trouser",
+        "d": "#50719a",
+        "s": "s",
+        "f": "sneak",
+        "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#cbbfd0", "p": "stripe", "l": "trouser", "d": "#5f6672", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {"n": 5, "p": "block", "w": "stone", "c": "#cdbb98", "r": "flat", "o": "wide", "x": ["bal"], "z": "l"},
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+      "t": ["cezve", "h", "#fffaf0"],
+      "say": {
+        "w": [
+          "Everyday Yerevan",
+          "A cotton blouse or T-shirt, straight jeans or trousers, light jacket; uncovered, tied-back hair, small earrings, low shoes or sneakers, sometimes heels.",
+          "B",
+          [65, 66]
+        ],
+        "m": [
+          "Everyday Yerevan",
+          "A striped shirt or T-shirt under a sweatshirt or knit top, straight trousers, trainers.",
+          "B",
+          [67, 65]
+        ],
+        "h": [
+          "Բազմաբնակարան շենք",
+          "A typical Yerevan family flat in a grey five-to-nine-storey apartment block, concrete-panel or stone walls, repeated rectangular windows, enclosed balconies and a flat roof.",
+          "A",
+          [63, 64]
+        ],
+        "s": [
+          "FEIN",
+          "A street-level specialty café front, its broad guillotine window lifting open to the pavement; clean contemporary framing, no shutters.",
+          "A",
+          [62]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "chapel",
+      "b": {"n": 1, "p": "rect", "w": "stone", "c": "#cdbb98", "r": "dome", "o": "tiny", "z": "s", "x": ["dom"]},
+      "who": [{"g": "serve"}, {"g": "lift", "h": "cup"}, {"g": "point", "w": 0, "r": "monk"}],
+      "th": ["fire"],
+      "sky": "dusk",
+      "wx": ["snow"],
+      "snd": ["fire", "steps", "cups"],
+      "nm": "Bjni St Astvatsatsin Monastery, Bjni",
+      "wd": "cahvé",
+      "at": [40.459, 44.649],
+      "say": {
+        "p": [
+          "Bjni St Astvatsatsin Monastery, Bjni",
+          "A compact church of red-brown hewn tuff, about 22.1 by 13.4 metres, with a polygonal drum and umbrella-ribbed dome, stood within high, thick cut-stone walls between village and mountain; rocky ground.",
+          "B",
+          [30, 31]
+        ],
+        "x": [1, "1673; Bjni, not Yerevan.", [32, 30]]
+      }
+    },
+    "1": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "pour", "h": "pot"},
+        {"g": "serve", "h": "tray", "w": 0, "r": "waiter"},
+        {"g": "serve", "h": "cup", "r": "guest"}
+      ],
+      "th": ["fire", "pot", "tray"],
+      "sky": "day",
+      "snd": ["cups", "voices", "steps", "market"],
+      "nm": "Foire Saint-Germain coffee booth, Paris",
+      "wd": "café! café!",
+      "o": "FR",
+      "at": [48.851, 2.333],
+      "say": {
+        "p": [
+          "Foire Saint-Germain coffee booth, Paris",
+          "A narrow, one-storey tented stall stood among the fair’s timber-covered rows; canvas roof, open serving side, counter and stools, with neighboring booths and crowds close by. The aisle is packed earth.",
+          "B",
+          [33, 34]
+        ],
+        "x": [1, "1672; Pascal’s fair stall, not Procope (1686).", [33, 35]]
+      }
+    },
+    "2": {
+      "in": "cafe",
+      "b": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#4a4548",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "arch",
+        "z": "m",
+        "sh": 1
+      },
+      "who": [
+        {"g": "lift", "h": "pot", "w": 0, "r": "server"},
+        {"g": "drink", "h": "cup", "w": 0, "r": "guest"},
+        {"g": "point", "h": "pot", "w": 0, "r": "singer"}
+      ],
+      "pm": {
+        "g": "gown",
+        "c": "#7c5a44",
+        "n": "L",
+        "l": "baggy",
+        "d": "#433f49",
+        "h": "round",
+        "e": "#ccd2b3",
+        "x": [["sash", "#6f6558"]]
+      },
+      "sex": "m",
+      "th": ["pot", "fire", "tray", "handmill"],
+      "sky": "dusk",
+      "snd": ["voices", "cups", "grinder", "music"],
+      "nm": "Yerevan’s nineteenth-century coffeehouses, Yerevan",
+      "at": [40.2, 44.5],
+      "say": {
+        "p": [
+          "Yerevan’s nineteenth-century coffeehouses, Yerevan",
+          "A two-storey black-tuff street house, rectangular windows, a central arched passage, and pitched sheet-metal roof; inside, a spacious room with a raised gallery, water basin, low tables, and bench seating.",
+          "B",
+          [1, 36]
+        ],
+        "w": [
+          "",
+          "Five men: one keeper tends the coffee, one server carries cups, and three guests—two craftsmen seated in conversation, one ashugh singing.",
+          "B",
+          [1, 37]
+        ],
+        "t": [
+          "Jazzve",
+          "A hand-sized copper coffee pot, rounded below with narrow neck, lip, and long handle; small cups and a shallow tray, plus a low game board and counters on the table. A hand grinder.",
+          "B",
+          [1, 37]
+        ],
+        "x": [1, "Yerevan, 19th century; 23 cafés reported.", [1]]
+      }
+    },
+    "3": {
+      "in": "office",
+      "who": [{"g": "serve", "h": "scroll"}, {"g": "write", "h": "pen"}, {"g": "read", "h": "ledger"}],
+      "th": ["letter"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "chairs"],
+      "wd": "О мероприятиях по возвращению армян",
+      "o": "LB",
+      "at": [33.894, 35.502],
+      "say": {"x": [0, "1946 registration; decree dated 21 November 1945.", [38, 39]]}
+    },
+    "4": {
+      "in": "cafe",
+      "b": {"n": 5, "p": "block", "w": "concrete", "c": "#f0e2c2", "r": "flat", "o": "wide", "x": ["tab"], "z": "l"},
+      "who": [{"g": "serve", "h": "cup", "w": 1, "r": "waitress"}, {"g": "point", "h": "cup", "r": "student"}],
+      "pw": {"g": "blouse", "c": "#cbbfd0", "l": "skirt", "d": "#8a7560", "n": "M", "r": "bun"},
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#8a7560"},
+      "th": ["espresso", "tray", "chairs"],
+      "sky": "grey",
+      "snd": ["voices", "cups", "music"],
+      "nm": "Ponchikanots, Yerevan",
+      "say": {
+        "p": [
+          "Ponchikanots, Yerevan",
+          "Street-level café at the Koryun–Mashtots corner, below the Filmmakers’ House apartments; wooden entrance doors face the sidewalk beneath the upper residential floors. Inside: high-legged tables and bar stools.",
+          "B",
+          [40, 41]
+        ],
+        "w": [
+          "",
+          "Two saleswomen serve coffee and doughnuts; a well-dressed male manager oversees the room; male and female students sit talking. Women wear plain skirts or dresses, blouses, stockings and low shoes, hair pinned.",
+          "C",
+          [41, 42]
+        ],
+        "t": [
+          "Hungarian coffee machine",
+          "Compact metal counter appliance with upright boiler and spout; small ceramic cups and saucers; metal baking tray of jam- and cream-filled doughnuts; tall tables and bar stools. A Dnepr reel-to-reel recorder plays nearby.",
+          "C",
+          [41]
+        ]
+      }
+    },
+    "5": {
+      "in": "cafe",
+      "b": {"n": 5, "p": "block", "w": "concrete", "c": "#e6cfae", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "point", "h": "cup", "r": "barista"}, {"g": "serve", "h": "cup", "r": "guest"}],
+      "th": ["roaster", "bottle", "espresso", "grinder2", "letter", "chairs"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "voices"],
+      "nm": "Lumen Coffee, Yerevan",
+      "sg": "Lumen Coffee",
+      "at": [40.182, 44.512],
+      "say": {
+        "p": [
+          "Lumen Coffee, Yerevan",
+          "The 2020 roasting project led to a café completed in 2021; hidden entrance between apartment doors in a mid-1990s block, no shopfront, small high windows.",
+          "B",
+          [43, 24]
+        ],
+        "t": [
+          "Giesen W5A",
+          "Floor-standing drum roaster beside the entrance; espresso machine and grinder at the bar, small ceramic cups and saucers, paper filter brewer. Plywood round table, corner bench and low stools.",
+          "B",
+          [43, 24]
+        ],
+        "x": [
+          1,
+          "Roaster campaign funded in 2020; first café followed in 2021. The Teryan café was not open in 2020.",
+          [43, 24]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1747, 1828, "flag-of-the-yerevan-khanate", "Yerevan Khanate", 0],
+    [1936, 1955, "flag-of-the-soviet-union-1936-1955", "Soviet Union flag", 0],
+    [
+      1952,
+      1990,
+      "flag-of-the-armenian-soviet-socialist-republic-19521990",
+      "Flag of the Armenian Soviet Socialist Republic",
+      0
+    ],
+    [2000, 9999, "flag-of-armenia", "Flag of Armenia", 0]
+  ],
+  "far": {
+    "FR": {
+      "n": "France",
+      "r": "Europe",
+      "s": "Western Europe",
+      "l": "fr",
+      "la": 46.696,
+      "g": "small",
+      "f": [
+        [1790, 1794, "flag-of-france-17901794", "French tricolour, first flag", 0],
+        [1794, 1802, "flag-of-france-17941815-18301974", "French tricolour", 0],
+        [2000, 2020, "flag-of-france-19762020", "French tricolour, lighter shade", 0],
+        [2020, 9999, "flag-of-france", "French tricolour", 0]
+      ],
+      "ages": {
+        "0": {
+          "w": {
+            "g": "blouse",
+            "c": "#f6f0e1",
+            "l": "skirt",
+            "d": "#8a7560",
+            "n": "L",
+            "h": "bonnet",
+            "e": "#ebe0c5",
+            "r": "bun",
+            "x": [["apron", "#dbb79c"]]
+          },
+          "m": {
+            "g": "shirt",
+            "c": "#ebe0c5",
+            "l": "breeches",
+            "d": "#7c5a44",
+            "h": "felt",
+            "e": "#4a3b2f",
+            "b": 2,
+            "f": "clog",
+            "x": [["jacket", "#6f6558"]]
+          },
+          "h": {
+            "n": 2,
+            "p": "row",
+            "w": "stone",
+            "c": "#cdbb98",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "shutter",
+            "z": "s"
+          },
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#ecd9b4",
+            "r": "gable",
+            "m": "tile",
+            "t": "#b4573a",
+            "o": "sash",
+            "x": ["awn", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "mule", "c": "#857465", "l": "basket"},
+          "b": {"k": "galleon"},
+          "t": ["pot", "c", "#b8794a"],
+          "say": {
+            "w": [
+              "Chemise",
+              "White coarse linen; dark serge corps and cotte, a plain work jupe and apron, wool stockings, white linen coiffe over pinned hair, sturdy leather shoes; little or no jewellery.",
+              "B",
+              [
+                "https://books.openedition.org/pur/7402?lang=fr",
+                "https://dumas.ccsd.cnrs.fr/dumas-05660930v1/file/2025MEMART01_SEGOUIN_Megan.pdf"
+              ]
+            ],
+            "m": [
+              "",
+              "Chemise of coarse linen, dark wool pourpoint or short jacket, loose hauts-de-chausses, wool stockings and sturdy leather shoes or clogs; plain felt hat or bonnet, short hair, moustache, no full beard.",
+              "B",
+              [
+                "https://books.openedition.org/pur/7402?lang=fr",
+                "https://dumas.ccsd.cnrs.fr/dumas-05660930v1/file/2025MEMART01_SEGOUIN_Megan.pdf"
+              ]
+            ],
+            "h": [
+              "Maison marseillaise",
+              "Narrow two-storey urban house, pale stone walls, tiled pitched roof, small rectangular street windows with wooden shutters, and a plain ground-floor doorway; tightly joined to its neighbors.",
+              "B",
+              ["https://journals.openedition.org/lectures/20683", "https://books.openedition.org/pup/27058?lang=fr"]
+            ],
+            "s": [
+              "Café",
+              "Modest open-air échoppe by the Loge, on the communal house’s ground floor; a small timber counter beneath a canvas awning, with an open serving front and a hanging oil lamp.",
+              "C",
+              ["https://books.openedition.org/iremam/1191", "https://patrimoine-medical.univ-amu.fr/articles.htm"]
+            ],
+            "l": [
+              "Mulet",
+              "Sturdy grey-brown pack mule with a simple blanket and panniers.",
+              "C",
+              [
+                "https://www.etudesheraultaises.fr/publi/les-etats-du-languedoc-et-la-construction-du-canal-royal-des-deux-mers-ou-canal-du-midi-1661-1681",
+                "https://www.academie-medecine.fr/wp-content/uploads/2016/11/P.1709-1720.pdf"
+              ]
+            ],
+            "b": [
+              "Barque de commerce",
+              "Low wooden Mediterranean cargo boat under sail.",
+              "C",
+              [
+                "https://www.etudesheraultaises.fr/publi/les-etats-du-languedoc-et-la-construction-du-canal-royal-des-deux-mers-ou-canal-du-midi-1661-1681",
+                "https://www.academie-medecine.fr/wp-content/uploads/2016/11/P.1709-1720.pdf"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "LB": {
+      "n": "Lebanon",
+      "r": "Asia",
+      "s": "Western Asia",
+      "l": "ar",
+      "la": 34.133,
+      "g": "trial",
+      "f": [
+        [1450, 1500, "flag-of-the-mamluk-sultanate-alexandria", "Mamluk Sultanate (sultan’s banner)", 1],
+        [
+          1920,
+          1943,
+          "flag-of-lebanon-during-french-mandate-1920-1943",
+          "Flag of Greater Lebanon under the French Mandate",
+          0
+        ],
+        [1922, 1935, "flag-of-france", "French Republic (mandatory power)", 0],
+        [2000, 9999, "flag-of-lebanon", "Flag of Lebanon", 0]
+      ],
+      "ages": {
+        "1920": {
+          "w": {"g": "blouse", "c": "#bccbca", "l": "skirt", "d": "#8a6a4a", "n": "M", "r": "bun"},
+          "m": {
+            "g": "shirt",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#eae0c8",
+            "h": "fez",
+            "e": "#a5382b",
+            "r": "crop",
+            "b": 1,
+            "x": [["jacket", "#433f49"]]
+          },
+          "h": {
+            "n": 5,
+            "p": "block",
+            "f": 1,
+            "w": "concrete",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "wide",
+            "x": ["bal"],
+            "z": "l"
+          },
+          "s": {
+            "n": 3,
+            "p": "row",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "sash",
+            "a": "#a5382b",
+            "x": ["awn", "lamp"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "train", "c": "#46403c"},
+          "b": {"k": "steamer"},
+          "t": ["cezve", "h", "#fffaf0"],
+          "say": {
+            "w": [
+              "",
+              "A plain European-cut cotton fustan, long-sleeved and calf-length, with a high neckline and modest print; hair pinned back, head uncovered, low leather shoes and little jewellery.",
+              "B",
+              [
+                "https://dialnet.unirioja.es/descarga/articulo/4951792.pdf",
+                "https://ciaotest.cc.columbia.edu/book/the01/the01_10.pdf"
+              ]
+            ],
+            "m": [
+              "Complet-veston",
+              "A plain dark jacket and trousers over a light shirt, with a red tarbush; short hair, clean-shaven or a small moustache, and dark leather lace-up shoes.",
+              "B",
+              [
+                "https://shs.cairn.info/revue-histoire-urbaine-2025-1-page-121?lang=fr",
+                "http://nationalclothing.org/middle-east/44-lebanon/83-national-costume-of-lebanon-sleeves-of-traditional-female-dresses-can-be-attached-and-detached.html"
+              ]
+            ],
+            "h": [
+              "Bayt Beiruti",
+              "A four-to-five-storey apartment block of reinforced concrete, pale painted walls, rectangular windows and balconies; red roof tiles are giving way to flat rooflines, with each flat arranged around a central hall.",
+              "B",
+              [
+                "https://beirutheritageinitiative.com/wp-content/uploads/2023/09/Architectures-of-Beirut-1925-1970-Restoration-Manual.pdf",
+                "http://www.karimnader.com/all-projects/2023/6/le-1935"
+              ]
+            ],
+            "s": [
+              "Maqha",
+              "Modest ground-floor coffee room, with a broad glazed shopfront, plain timber door, pale painted walls, a narrow striped awning and a small metal lamp over the entrance.",
+              "B",
+              [
+                "https://www.cntravellerme.com/story/the-best-cafes-and-coffee-shops-in-beirut",
+                "https://www.portal9journal.org/articles_id-52.html"
+              ]
+            ],
+            "l": [
+              "Train",
+              "A narrow-gauge Beirut–Damascus steam locomotive with coupled goods wagons, dark-painted engine.",
+              "B",
+              [
+                "https://www.cantab.net/users/brian.walling/MiddleEast/2020%2008%2016%20Beirut%20train%20text%20v2.0.pdf",
+                "https://scholarworks.aub.edu.lb/bitstreams/f48bb8a9-4a5d-42af-b6cf-48407db7b3a8/download"
+              ]
+            ],
+            "b": [
+              "",
+              "A merchant steamship at Beirut’s Mediterranean port.",
+              "B",
+              [
+                "https://www.cantab.net/users/brian.walling/MiddleEast/2020%2008%2016%20Beirut%20train%20text%20v2.0.pdf",
+                "https://scholarworks.aub.edu.lb/bitstreams/f48bb8a9-4a5d-42af-b6cf-48407db7b3a8/download"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

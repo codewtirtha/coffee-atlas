@@ -1,0 +1,695 @@
+{
+  "iso": "GA",
+  "name": "Gabon",
+  "region": "Africa",
+  "sub": "Middle Africa",
+  "grows": "yes",
+  "culture": "Coffee entered Gabon in the 19th–early 20th century under French colonisation and peaked at 2,500 t in 1962 before the oil boom marginalised farming. Today it is a symbol of hospitality: beans are roasted over fire in a berekete clay pot and brewed in a cafétière, shared with snacks during gatherings. State fund Caistab is reviving the sector, debuting 100% Robusta 'Alanga' coffee in 2018.",
+  "cultureSrc": "https://coffeewdy.com/gabon-coffee-beans/",
+  "growing": "About 104 t of green coffee in 2024 (FAO estimate, ~274 ha); all robusta commercially, with small arabica in highlands. Peak was 2,500 t in 1962. Main regions: Woleu-Ntem (Oyem), Ogooué-Ivindo (Makokou), Haut-Ogooué (Okondja) and Ngounié.",
+  "growingSrc": "https://beanesis.com/origins/gabon/",
+  "capital": "Libreville",
+  "lang": "fr-FR",
+  "top": 811,
+  "beans": [
+    {
+      "n": "Robusta (Coffea canephora)",
+      "sp": "Robusta",
+      "where": "Woleu-Ntem, Ogooué-Ivindo, Haut-Ogooué, Ogooué-Lolo",
+      "note": "The dominant, essentially 100% of commercial output; bold, earthy, cocoa notes; 'Alanga' gourmet robusta revived by Caistab",
+      "src": "https://beanesis.com/origins/gabon/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Arabica",
+      "sp": "Arabica",
+      "where": "Haut-Ogooué, Ngounié",
+      "note": "Grown in higher-altitude highlands (Haut-Ogooué, Ngounié); smaller volume, target of gourmet/washed relaunch",
+      "src": "https://coffeewdy.com/gabon-coffee-beans/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor",
+      "where": "Woleu-Ntem, Ngounié and Ogooué-Ivindo",
+      "note": "Listed among Gabon’s main varieties on an importer origin page.",
+      "src": "https://im-co.com/gabon",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Bourbon",
+      "where": "Woleu-Ntem, Ngounié and Ogooué-Ivindo",
+      "note": "Listed among Gabon’s main varieties on an importer origin page.",
+      "src": "https://im-co.com/gabon",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Typica",
+      "where": "Woleu-Ntem, Ngounié and Ogooué-Ivindo",
+      "note": "Listed among Gabon’s main varieties on an importer origin page.",
+      "src": "https://im-co.com/gabon",
+      "shape": "typica"
+    },
+    {
+      "n": "Conillon",
+      "sp": "Coffea canephora",
+      "where": "Alanga near Okondja",
+      "note": "Microsatellite study identified Conillon accessions, also called Kouilou or SG1, in southeastern Gabon.",
+      "src": "https://www.rafea-congo.com/admin/pdfFile/Raf_242_Rafea-Article.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Congo-Ouganda robusta",
+      "sp": "Coffea canephora",
+      "where": "Alanga near Okondja and Kélé near Franceville",
+      "note": "Identified as the SG2 group in Alanga and Kélé collections; rust-resistant and late flowering.",
+      "src": "https://www.rafea-congo.com/admin/pdfFile/Raf_242_Rafea-Article.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Conillon × Robusta hybrid",
+      "sp": "Coffea canephora",
+      "where": "Alanga and Kélé",
+      "note": "Hybrid accessions showing intermediate traits and possible heterosis were found in the study orchards.",
+      "src": "https://www.rafea-congo.com/admin/pdfFile/Raf_242_Rafea-Article.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Guinéen × Conillon hybrid",
+      "sp": "Coffea canephora",
+      "where": "Kélé near Franceville and Alanga",
+      "note": "Hybrid accessions likely introduced from selection work were detected at Kélé and partially at Alanga.",
+      "src": "https://www.rafea-congo.com/admin/pdfFile/Raf_242_Rafea-Article.pdf",
+      "shape": "robusta"
+    },
+    {
+      "n": "Koillou",
+      "sp": "Coffea canephora",
+      "where": "Between Gabon and the mouth of the Congo River",
+      "note": "Wild robusta subtype observed by the French along the Kouilou-Niari region; later renamed conilon in Brazil.",
+      "src": "https://worldcoffeeresearch.org/news/2024/the-roots-of-robusta",
+      "shape": "robusta"
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"},
+    {"n": "Conilon (Kouilou)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:alanga-okondja-gabon",
+      "n": "Alanga, Okondja",
+      "x": 2.976,
+      "y": 0.217,
+      "area": "Alanga orchard near Okondja, Haut-Ogooué",
+      "alt": "346 m",
+      "lo": 346,
+      "hi": 346,
+      "vars": "Conillon and Congo-Ouganda robusta accessions",
+      "near": "Okondja",
+      "lat": -0.65487,
+      "lon": 13.67533,
+      "src": "https://www.rafea-congo.com/admin/pdfFile/Raf_242_Rafea-Article.pdf"
+    },
+    {
+      "id": "region:cafe-dondjeye-okondja-gabon",
+      "n": "Café d’Ondjeye, Okondja",
+      "x": 2.976,
+      "y": 0.217,
+      "area": "Plantation about 6 km from Okondja, Haut-Ogooué; 93 ha of coffee within about 300 ha estate",
+      "vars": "Arabica and Robusta",
+      "near": "Okondja",
+      "lat": -0.65487,
+      "lon": 13.67533,
+      "visit": "Estate presents an “Expérience Ondjeye” visitor experience near Okondja.",
+      "src": "https://xn--cafdondjeye-dbb.com/"
+    },
+    {
+      "id": "region:haut-ogooue-bateke-plateau-gabon",
+      "n": "Haut-Ogooué, Batéké Plateau",
+      "x": 2.843,
+      "y": -1.184,
+      "area": "Haut-Ogooué province in southeastern Gabon, described as the top coffee region",
+      "alt": "550–830 m near the Batéké Plateau",
+      "lo": 550,
+      "hi": 830,
+      "proc": "Dry processed",
+      "vars": "Robusta",
+      "cup": "Chocolate earthiness with slight bitter notes",
+      "near": "Haut-Ogooue (Franceville)",
+      "lat": -1.63333,
+      "lon": 13.58357,
+      "src": "https://www.omwani.com/post/gabon-coffee-production"
+    },
+    {
+      "id": "region:kele-franceville-gabon",
+      "n": "Kélé, Franceville",
+      "x": 2.843,
+      "y": -1.184,
+      "area": "Kélé orchard near Franceville, Haut-Ogooué",
+      "alt": "451 m",
+      "lo": 451,
+      "hi": 451,
+      "vars": "Conillon × Robusta and Guinéen × Conillon hybrids",
+      "near": "Franceville",
+      "lat": -1.63333,
+      "lon": 13.58357,
+      "src": "https://www.rafea-congo.com/admin/pdfFile/Raf_242_Rafea-Article.pdf"
+    },
+    {
+      "id": "region:ngounie-gabon",
+      "n": "Ngounié",
+      "x": -0.775,
+      "y": -1.52,
+      "area": "Ngounié province in south-central Gabon, under dense forest shade",
+      "alt": "600–900 m in main growing areas",
+      "lo": 600,
+      "hi": 900,
+      "proc": "Almost entirely natural",
+      "vars": "Catimor, Bourbon, Typica",
+      "cup": "Deep, sweet, warm; full body, low acidity; cocoa, woody, tobacco, spices, caramel",
+      "near": "Ngounie (Mouila)",
+      "lat": -1.86846,
+      "lon": 11.05594,
+      "src": "https://im-co.com/gabon"
+    },
+    {
+      "id": "region:ogooue-ivindo-makokou-gabon",
+      "n": "Ogooué-Ivindo, Makokou",
+      "x": 1.814,
+      "y": 1.977,
+      "area": "Ogooué-Ivindo province near Makokou in remote northeast forest",
+      "alt": "400–600 m",
+      "lo": 400,
+      "hi": 600,
+      "harvest": "October to January",
+      "months": [1, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Strong",
+      "near": "Makokou",
+      "lat": 0.57381,
+      "lon": 12.86419,
+      "src": "https://kaffeefindr.de/en/know/producing-countries/gabon.html"
+    },
+    {
+      "id": "region:ogooue-lolo-koulamoutou-and-lastoursville-gabon",
+      "n": "Ogooué-Lolo, Koulamoutou and Lastoursville",
+      "x": 1.241,
+      "y": -0.472,
+      "area": "Ogooué-Lolo province around Koulamoutou and Lastoursville",
+      "harvest": "May to September; processing peaks to October",
+      "months": [5, 6, 7, 8, 9, 10],
+      "proc": "Washed or sun-dried",
+      "vars": "Robusta",
+      "cup": "Bold flavor and high caffeine",
+      "near": "Koulamoutou",
+      "lat": -1.13667,
+      "lon": 12.46399,
+      "visit": "Visit smallholder gardens near Koulamoutou by prior arrangement; combine with Lopé National Park.",
+      "src": "https://plizio.com/en/gabon/ga-5/ogooue-lolo-coffee-gardens/"
+    },
+    {
+      "id": "region:woleu-ntem-oyem-gabon",
+      "n": "Woleu-Ntem, Oyem",
+      "x": -0.026,
+      "y": 3.446,
+      "area": "Woleu-Ntem province around Oyem, on the Cameroon border",
+      "alt": "400–700 m",
+      "lo": 400,
+      "hi": 700,
+      "harvest": "October to January",
+      "months": [1, 10, 11, 12],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Cocoa and earthy",
+      "near": "Oyem",
+      "lat": 1.5995,
+      "lon": 11.57933,
+      "src": "https://kaffeefindr.de/en/know/producing-countries/gabon.html"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:ga-f4a53b9d",
+      "n": "Café Touba",
+      "ing": "Gabon robusta beans, ginger, cloves, cinnamon",
+      "how": "Roast the beans together with the spice mix, then grind and brew, giving a spiced coffee",
+      "src": "https://coffeewdy.com/gabon-coffee-beans/"
+    },
+    {
+      "id": "recipe:ga-4406ef0c",
+      "n": "Traditional berekete coffee",
+      "ing": "Roasted coffee beans, water, served with roasted maize or peanuts",
+      "how": "Roast beans over open fire in a berekete clay pot, grind, brew in a cafétière (French press) and share",
+      "src": "https://coffeewdy.com/gabon-coffee-beans/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Berekete",
+      "use": "Small clay pot with long handle used to roast beans over an open fire",
+      "src": "https://coffeewdy.com/gabon-coffee-beans/",
+      "m": "pan",
+      "l": "claypan"
+    },
+    {
+      "n": "Cafetière (French press)",
+      "use": "Brews the ground coffee in households",
+      "src": "https://coffeewdy.com/gabon-coffee-beans/",
+      "std": "French press",
+      "m": "press"
+    },
+    {
+      "n": "Coffee pods (nylon/fabric bags)",
+      "use": "Small sachets used to brew coffee",
+      "src": "https://coffeewdy.com/gabon-coffee-beans/",
+      "std": "Capsule machine",
+      "m": "sachet"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:ga-brothers_caffe_more-port_gentil",
+      "n": "Brothers Caffè More",
+      "city": "Port-Gentil",
+      "kind": "Specialty coffee shop",
+      "t": "cafe",
+      "why": "Port-Gentil's top-rated independent specialty café, open late",
+      "order": "Specialty espresso or latte; quiet on Wednesdays",
+      "addr": "7QCJ+9MG, Port-Gentil",
+      "x": -4.031,
+      "y": 0.111,
+      "lat": -0.72906,
+      "lon": 8.7817,
+      "prec": "venue",
+      "hours": "Daily, open until 00:00",
+      "reach": "Port-Gentil city centre",
+      "said": "A specialty coffee spot praised for service, with terrace and laptop-friendly seating, busiest Friday evenings.",
+      "saidSrc": "https://worldcafemap.com/fr/gabon/port-gentil/brothers-caffe-more",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.729063%2C8.781703",
+      "src": "https://worldcafemap.com/fr/gabon/port-gentil/brothers-caffe-more"
+    },
+    {
+      "id": "venue:ga-cafe_pelisson-libreville",
+      "n": "Café Pélisson",
+      "city": "Libreville",
+      "kind": "Historic café",
+      "t": "heritage",
+      "why": "Iconic 1936 colonial building, a historic centre of Libreville business district coffee life",
+      "order": "Coffee and a pastry at the table where Samuel L. Jackson sat",
+      "addr": "9CPW+R8Q, Montagne Sainte",
+      "x": -3.081,
+      "y": 1.71,
+      "lat": 0.38709,
+      "lon": 9.44586,
+      "prec": "venue",
+      "reach": "Downtown business district, Montagne Sainte",
+      "said": "Amazing ambience and historical significance since 1936 make it a great spot for coffee; I always sit at the table where Samuel L. Jackson had coffee.",
+      "saidSrc": "https://www.postcard.inc/places/cafe-pelisson-libreville-j8WVjVk7fD7",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.387087%2C9.445859",
+      "src": "https://www.postcard.inc/places/cafe-pelisson-libreville-j8WVjVk7fD7"
+    },
+    {
+      "id": "venue:ga-cafe_du_wharf-port_gentil",
+      "n": "Café du Wharf",
+      "city": "Port-Gentil",
+      "kind": "Specialty waterfront café",
+      "t": "cafe",
+      "why": "Specialty coffee on the Port-Gentil wharf with outdoor seating",
+      "order": "Breakfast coffee on the outdoor terrace",
+      "x": -4.026,
+      "y": 0.131,
+      "lat": -0.71446,
+      "lon": 8.78557,
+      "prec": "venue",
+      "hours": "Daily 09:00–22:00",
+      "reach": "Waterfront wharf area, Port-Gentil",
+      "said": "A specialty café with outdoor seating and a bar, popular for breakfast and praised for its service.",
+      "saidSrc": "https://worldcafemap.com/fr/gabon/port-gentil/cafe-du-wharf",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-0.714462%2C8.785567",
+      "src": "https://worldcafemap.com/fr/gabon/port-gentil/cafe-du-wharf"
+    },
+    {
+      "id": "venue:ga-l_escale_gourmet-libreville",
+      "n": "L'Escale Gourmet",
+      "city": "Libreville",
+      "kind": "Café",
+      "t": "cafe",
+      "why": "Well-reviewed Libreville café with outdoor seating, among the city's top-listed coffee spots",
+      "order": "Coffee with outdoor seating",
+      "addr": "134 Boulevard Monseigneur Jean-Rémi Bessieux",
+      "x": -3.091,
+      "y": 1.73,
+      "lat": 0.40106,
+      "lon": 9.43855,
+      "prec": "venue",
+      "reach": "Boulevard Monseigneur Jean-Rémi Bessieux, Libreville",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.401056%2C9.438546",
+      "src": "https://worldcafemap.com/fr/gabon/libreville"
+    },
+    {
+      "id": "venue:ga-pierre_andre-libreville",
+      "n": "Pierre André",
+      "city": "Libreville",
+      "kind": "Specialty roaster/café",
+      "t": "roastery",
+      "why": "Specialty roasted-coffee point of sale in Libreville",
+      "order": "Cameroonian/Pierre André roasted coffee",
+      "addr": "CCCX+7F, Libreville",
+      "x": -3.077,
+      "y": 1.758,
+      "lat": 0.42069,
+      "lon": 9.44869,
+      "prec": "venue",
+      "reach": "Libreville city",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.420687%2C9.448688",
+      "src": "https://worldcafemap.com/fr/gabon/libreville"
+    },
+    {
+      "id": "venue:ga-ogooue_lolo_coffee_gardens-koulamoutou_ogooue_l",
+      "n": "Ogooué-Lolo Coffee Gardens",
+      "city": "Koulamoutou (Ogooué-Lolo)",
+      "kind": "Coffee gardens / farm",
+      "t": "farm",
+      "why": "Shade-grown robusta gardens in the Ogooué-Lolo valleys, visitable around Koulamoutou",
+      "order": "Freshly roasted robusta from local co-ops",
+      "addr": "Koulamoutou, Ogooué-Lolo",
+      "x": 1.207,
+      "y": -0.539,
+      "lat": -1.1837,
+      "lon": 12.44043,
+      "prec": "address",
+      "reach": "Koulamoutou town, Ogooué-Lolo province",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.183701%2C12.440431",
+      "src": "https://plizio.com/en/gabon/ga-5/ogooue-lolo-coffee-gardens/"
+    },
+    {
+      "id": "venue:ga-le_moulin_d_okala-libreville",
+      "n": "Le Moulin d'Okala",
+      "city": "Libreville",
+      "kind": "Bakery-restaurant",
+      "t": "cafe",
+      "why": "Neighbourhood institution by the airport serving bean coffee, pastries and cocktails all day",
+      "order": "Espresso or cappuccino with a fresh croissant",
+      "addr": "Rond-point Cité des Ailes, Okala",
+      "x": -3.145,
+      "y": 1.842,
+      "lat": 0.47915,
+      "lon": 9.40098,
+      "prec": "venue",
+      "hours": "Mon–Thu and Sun 6:00-22:30; Fri–Sat 6:00-23:00",
+      "web": "https://lemoulin.ga/",
+      "reach": "At the Cité des Ailes roundabout, 1 min from Léon-Mba airport",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.479155%2C9.400982",
+      "src": "https://lemoulin.ga/"
+    },
+    {
+      "id": "venue:ga-moanda_haut_ogooue_coffee_shop-moanda_haut_ogooue",
+      "n": "Moanda (Haut Ogooué) Coffee Shop",
+      "city": "Moanda (Haut-Ogooué)",
+      "kind": "Coffee shop",
+      "t": "cafe",
+      "why": "Coffee shop in the producing town of Moanda, Haut-Ogooué",
+      "order": "Local robusta coffee",
+      "addr": "C6JH+C2, Moanda",
+      "x": 2.334,
+      "y": -1.091,
+      "lat": -1.56894,
+      "lon": 13.22756,
+      "prec": "venue",
+      "reach": "Moanda town, Haut-Ogooué",
+      "caution": "Found only in a listing of several places; confirm the details",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-1.568937%2C13.227563",
+      "src": "https://exa.ai/library/places?ids=tvj9nc64j6r%2C1t4rhqdtvms%2Cwm93p75z7gs%2Cc0yj3bdt0ly%2Ccmt9b9cqb6j%2Cs5kqjx7wb01%2Cd8hl2xjqjtq%2Cq4nx2m7rps4%2Cd8mw2g1ql6c%2Cmnd3l6fb94p"
+    },
+    {
+      "id": "venue:ga-paul-libreville",
+      "n": "Paul",
+      "city": "Libreville",
+      "kind": "Café/bakery chain",
+      "t": "cafe",
+      "why": "High-end French bakery-café, the most-reviewed café in Libreville",
+      "order": "Cappuccino with fresh croissants",
+      "addr": "Boulevard Quaben",
+      "x": -3.106,
+      "y": 1.761,
+      "lat": 0.42313,
+      "lon": 9.42841,
+      "prec": "venue",
+      "hours": "Daily 7:00 AM–11:00 PM",
+      "web": "http://www.paul.fr/fr/",
+      "reach": "Boulevard Quaben, Gue-Gue district",
+      "said": "Cozy authentic Paul with excellent placement, good staff and a great variety of bread and coffee; the handmade pastries are worth trying.",
+      "saidSrc": "https://www.top-rated.online/cities/Libreville/place/p/1528776/Paul",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=0.42313%2C9.428406",
+      "src": "https://www.top-rated.online/cities/Libreville/place/p/1528776/Paul"
+    },
+    {
+      "id": "venue:ga-plantation_cafe_d_ondjeye-okondja_haut_ogooue",
+      "n": "Plantation Café d'Ondjeye",
+      "city": "Okondja (Haut-Ogooué)",
+      "kind": "Coffee plantation/farm",
+      "t": "farm",
+      "why": "93-hectare farm growing both arabica and robusta, a hands-on origin experience in the producing region",
+      "order": "Tasting of arabica and robusta lot",
+      "addr": "6 km from Okondja, Sébé-Brikolo",
+      "x": 2.981,
+      "y": 0.22,
+      "lat": -0.6532,
+      "lon": 13.67928,
+      "prec": "city",
+      "hours": "Mon–Sat 8:00–18:30",
+      "web": "https://xn--cafdondjeye-dbb.com/",
+      "reach": "6 km from Okondja town",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Plantation%20Caf%C3%A9%20d%27Ondjeye%2C%206%20km%20from%20Okondja%2C%20S%C3%A9b%C3%A9-Brikolo%2C%20Gabon",
+      "src": "https://xn--cafdondjeye-dbb.com/"
+    }
+  ],
+  "towns": [
+    ["Libreville", -3.07, 1.717, 846090],
+    ["Port-Gentil", -4.032, 0.124, 164018],
+    ["Moanda", 2.292, -1.088, 71099],
+    ["Koulamoutou", 1.241, -0.472, 30830],
+    ["Okondja", 2.976, 0.217, 12962],
+    ["Mbigou", 0.442, -1.566, 7069],
+    ["Haut-Ogooué", 2.843, -1.184, 0]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 555.0],
+      ["2015", 859.0],
+      ["2016", 910.0],
+      ["2017", 933.0],
+      ["2018", 840.0],
+      ["2019", 823.0],
+      ["2020", 785.0],
+      ["2021", 594.0],
+      ["2022", 900.0],
+      ["2023", 776.0]
+    ],
+    "per_capita_consumption": [["2019", 0.01], ["2020", 0.01], ["2021", 0.01], ["2022", 0.0]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "French-style café rhythm",
+      "d": "Libreville cafés follow a Francophone hospitality style: short espresso is a natural after-meal drink, with pastries and breakfast service often as important as the coffee.",
+      "src": "https://www.javawithoutbolders.com/gabon-coffee/"
+    }
+  ],
+  "words": [
+    {
+      "n": "Café crème",
+      "d": "Soft, smooth milky coffee described as a morning coffee.",
+      "use": "Order for a gentle breakfast or afternoon coffee.",
+      "src": "https://www.boucheedoubletraiteur.com/en/carte/boissons-chaudes"
+    },
+    {
+      "n": "Double expresso",
+      "d": "Two espresso shots for a stronger cup.",
+      "use": "Order when one shot feels too mild.",
+      "src": "https://www.boucheedoubletraiteur.com/en/carte/boissons-chaudes"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Awards des cafés torréfiés à l’origine",
+      "d": "Cafés Pierre André represented Gabon and won a medal among origin-roasted coffees from Cameroon, Togo and Côte d’Ivoire.",
+      "when": "April 2018",
+      "m": 4,
+      "city": "Yaoundé",
+      "src": "https://www.gabonreview.com/cafe-le-gabon-prime-a-yaounde/"
+    },
+    {
+      "n": "CAISTAB roaster and barista seminar",
+      "d": "CAISTAB and OIAC opened a regional workshop for roasters and baristas to improve local roasting, coffee-shop service and domestic consumption.",
+      "when": "August 2021",
+      "m": 8,
+      "city": "Libreville",
+      "x": -3.07,
+      "y": 1.717,
+      "src": "https://www.gabonreview.com/filiere-cafe-les-torrefacteurs-et-baristas-en-formation-a-libreville/"
+    },
+    {
+      "n": "Concours international des cafés torréfiés à l’origine",
+      "d": "Gabon’s Café Alanga won the Gourmet d’Or for balanced roasted coffee at the AVPA international competition at the food salon near Paris.",
+      "when": "October 2018",
+      "m": 10,
+      "city": "Paris",
+      "src": "http://news.alibreville.com/h/84949.html"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café Alanga Oyeri ground coffee, 250 g",
+      "p": "3,000 FCFA",
+      "y": 2019,
+      "city": "Libreville",
+      "src": "https://www.gabonreview.com/caistab-le-cafe-dalanga-disponible-dans-les-surfaces-commerciales/"
+    },
+    {
+      "n": "Café Kéfi, Mbigou Robusta",
+      "p": "6,000 FCFA",
+      "y": 2021,
+      "city": "Libreville",
+      "src": "https://gabonmediatime.com/gabon-kefi-la-marque-de-cafe-made-in-mbigou-desormais-disponible/"
+    },
+    {
+      "n": "Cappuccino at Le Moulin d’Okala",
+      "p": "1,500 FCFA",
+      "y": 2026,
+      "city": "Libreville",
+      "src": "https://lemoulin.ga/"
+    },
+    {
+      "n": "Espresso at Le Moulin d’Okala",
+      "p": "1,000 FCFA",
+      "y": 2026,
+      "city": "Libreville",
+      "src": "https://lemoulin.ga/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Alanga",
+      "city": "Haut-Ogooué / Libreville",
+      "d": "CAISTAB’s 100% Robusta brand; buy capsules, beans or ground coffee such as Oyeri and Ambalaha.",
+      "src": "https://www.gabonreview.com/caistab-le-cafe-dalanga-disponible-dans-les-surfaces-commerciales/"
+    },
+    {
+      "n": "Café Kéfi",
+      "city": "Mbigou / Libreville",
+      "d": "'Made in Mbigou' pure robusta with a smoother profile; buy it ground",
+      "src": "https://gabonmediatime.com/gabon-kefi-la-marque-de-cafe-made-in-mbigou-desormais-disponible/"
+    },
+    {
+      "n": "Cafés Pierre André",
+      "city": "Libreville",
+      "d": "Heritage Central African roaster; buy blended Robusta/Arabica packs and café-terrasse coffee.",
+      "web": "https://cafepierreandre.com/",
+      "src": "https://cafepierreandre.com/"
+    },
+    {
+      "n": "Coffee Shop Ango Barista",
+      "city": "Libreville",
+      "d": "Lalala market coffee shop promoting 100% organic Gabonese-grown coffee.",
+      "src": "https://pointnoirtv.com/2025/02/04/andre-yanick-ango-ekang-ambassadeur-dun-savoir-faire-local-du-cafe-100-bio/"
+    },
+    {
+      "n": "Les Saveurs du Gabon",
+      "city": "Libreville",
+      "d": "Gabonese roaster Serge Magaya’s label; buy local Robusta blends from the Box à Café.",
+      "src": "https://www.linkedin.com/posts/ivan-duboze-227779_coffee-coffeetime-coffeeculture-activity-7067617266099478529-H6DG"
+    }
+  ],
+  "history": [
+    {
+      "n": "Sibang coffee plantation",
+      "y": "1879",
+      "s": 1879,
+      "d": "German firm Wöermann ran a coffee plantation at Sibang under botanist Hermann Soyaux, an early marker of cultivated coffee in Gabon.",
+      "src": "https://www.miboue.com/principales-productions-exportatrices-du-gabon-durant-la-colonisation/"
+    },
+    {
+      "n": "Wild koillou observed",
+      "y": "1880",
+      "s": 1880,
+      "d": "French observers noted wild “koillou,” later called conilon, between Gabon and the Congo mouth, mainly along Kouilou-Niari.",
+      "src": "https://worldcoffeeresearch.org/news/2024/the-roots-of-robusta"
+    },
+    {
+      "n": "Species named from Gabon specimen",
+      "y": "1895",
+      "s": 1895,
+      "d": "Louis Pierre named Coffea canephora from a plant sample Reverend Théophile Klaine collected in Gabon.",
+      "src": "https://worldcoffeeresearch.org/news/2024/the-roots-of-robusta"
+    },
+    {
+      "n": "Coffee export value",
+      "y": "1910",
+      "s": 1910,
+      "d": "Coffee exports were worth half as much as cacao exports, showing coffee’s place in the colonial export economy.",
+      "src": "https://www.miboue.com/principales-productions-exportatrices-du-gabon-durant-la-colonisation/"
+    },
+    {
+      "n": "Village plantations established",
+      "y": "1925",
+      "s": 1925,
+      "d": "Village coffee plantations are described as existing from the mid-1920s, with Woleu-Ntem a notable early success area.",
+      "src": "https://doi.org/10.3917/geoec.070.0085"
+    },
+    {
+      "n": "Peak coffee-cacao production",
+      "y": "1975",
+      "s": 1975,
+      "d": "Coffee and cacao reached a combined production record of 17,000 tonnes before the sector later contracted sharply.",
+      "src": "https://doi.org/10.3917/geoec.070.0085"
+    },
+    {
+      "n": "Agro-industrial plantations established",
+      "y": "1980",
+      "s": 1980,
+      "d": "Industrial-style coffee plantations were established during the 1980s relance era after an earlier decline.",
+      "src": "https://agritrop.cirad.fr/10958"
+    },
+    {
+      "n": "Café Alanga gold award",
+      "y": "2018",
+      "s": 2018,
+      "d": "Alanga café, from Haut-Ogooué’s Sébé-Brikolo department, won gold in the “Rond équilibré” category in Paris.",
+      "src": "https://www.conjonctures.net/agro/gabon-la-caistab-lance-la-commercialisation-de-son-cafe-dalanga/"
+    },
+    {
+      "n": "Café Alanga launched",
+      "y": "2019",
+      "s": 2019,
+      "d": "Café Alanga, a 100% Gabonese Robusta brand, was officially launched for commercial sale under the “Café du Gabon” label.",
+      "src": "https://www.gabonreview.com/caistab-le-cafe-dalanga-disponible-dans-les-surfaces-commerciales/"
+    },
+    {
+      "n": "Café Alanga launched commercially",
+      "y": "2019",
+      "s": 2019,
+      "d": "CAISTAB officially marketed Café du Gabon’s first Alanga brand in major Libreville and Port-Gentil stores.",
+      "src": "https://www.conjonctures.net/agro/gabon-la-caistab-lance-la-commercialisation-de-son-cafe-dalanga/"
+    },
+    {
+      "n": "Farm purchases rebound",
+      "y": "2024",
+      "s": 2024,
+      "d": "Government reporting recorded 26.72 tonnes of coffee purchased from growers, about a 70% rise over the previous season.",
+      "src": "https://www.javawithoutborders.com/gabon-coffee/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:ga-4406ef0c"}
+}

@@ -1,0 +1,260 @@
+{
+  "ages": {
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "wrapskirt",
+        "d": "#efe4c9",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#dccaa4"
+      },
+      "m": {"g": "boubou", "c": "#dccaa4", "n": "L", "l": "trouser", "d": "#dbb79c", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "l": {"k": "artic", "c": "#41658a"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Cotton wrapper wound around the waist and tucked in place, worn with a blouse or loose boubou and a head-tie; Bamako women also alternated Malian and Western dress.",
+          "B",
+          [40, 41]
+        ],
+        "m": [
+          "Boubou",
+          "Loose, wide-sleeved cotton robe over trousers; men also wore Western shirts and trousers for work. A Malian white boubou with gold embroidery is documented in the 1980s.",
+          "B",
+          [42, 43]
+        ],
+        "h": [
+          "Concession",
+          "Rectangular, single-storey banco house of dried mud brick, with a tin roof; some walls reinforced with cement and painted, rooms around a walled courtyard.",
+          "A",
+          [39]
+        ],
+        "l": ["Freight lorry", "Heavy goods truck or tractor-trailer on rubber wheels.", "B", [44, 45]],
+        "b": ["", "Niger River boat.", "B", [44, 45]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "wrapskirt",
+        "d": "#dbb79c",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#dbb79c",
+        "k": 1,
+        "r": "braid",
+        "f": "sandal"
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#e3cf9f",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "q": "print",
+        "h": "cap",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "m": "concrete",
+        "o": "sash",
+        "x": ["tab", "yard"],
+        "z": "l"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#dfd0b0", "r": "flat", "o": "sash", "z": "m", "sh": 1},
+      "l": {"k": "artic", "c": "#c8a04a"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Pagne et blouse",
+          "A long wrapped skirt and short-sleeved cotton blouse, often brightly printed; matching musoro headscarf over braided hair, with flat sandals and modest everyday jewelry.",
+          "B",
+          [48, 40]
+        ],
+        "m": [
+          "Zerebou",
+          "A loose, long tunic over trousers, in light cotton or a local bogolan-patterned cloth; a simple cap and flat sandals complete this practical everyday outfit.",
+          "B",
+          [48, 49]
+        ],
+        "h": [
+          "Maison individuelle",
+          "Mostly a modest one-storey home, cement-block walls, a flat concrete roof terrace, simple rectangular door and windows, pale cement or ochre plaster, around a family courtyard.",
+          "B",
+          [46, 47]
+        ],
+        "s": [
+          "Cafétéria roulante",
+          "Open coffee counter on an adapted pousse-pousse, set beside busy passages or inside markets.",
+          "A",
+          [35]
+        ],
+        "l": [
+          "Camion semi-remorque",
+          "High cab and long multi-wheel freight trailer; road haulage dominates.",
+          "A",
+          [50, 51]
+        ],
+        "b": ["Pinasse motorisée", "Long, low river craft carrying goods on the Niger.", "A", [50, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#dfa79a",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "drink", "h": "cup", "r": "trader"}, {"g": "lift", "h": "box", "r": "porter"}, {"g": "point"}],
+      "th": ["cups", "crate", "tent"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["market", "voices", "steps", "wheels"],
+      "nm": "Marché Rose within the Grand Marché, Bamako",
+      "at": [12.639, -8.003],
+      "say": {
+        "p": [
+          "Marché Rose within the Grand Marché, Bamako",
+          "A broad, low, rose-plastered Sudanese-style hall, one storey, shaded door bays and high rectangular openings beneath a flat parapet; stalls crowd both sides, on hard dusty ground.",
+          "C",
+          [21, 24]
+        ]
+      }
+    },
+    "1": {
+      "who": [{"g": "point", "h": "pot", "r": "clerk"}, {"g": "serve", "h": "box", "r": "porter"}, {"g": "point", "h": "box"}],
+      "no": ["roaster"],
+      "th": ["tins", "crate"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["voices", "water", "type"],
+      "sg": "Café Niger",
+      "at": [12.639, -8.003],
+      "say": {"x": [0, "2003: NIGER INTERNATIONAL founded in Bamako; Café Niger is its brand.", [27, 28]]}
+    },
+    "2": {
+      "out": "street",
+      "b": {"n": 4, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "shutter", "z": "s"},
+      "who": [
+        {"g": "serve", "h": "ledger", "r": "clerk"},
+        {"g": "serve", "h": "box", "r": "porter"},
+        {"g": "point", "h": "box"}
+      ],
+      "th": ["ledger", "crate", "tins", "money"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "snd": ["paper", "cups", "market", "voices"],
+      "nm": "SOYADIS/Yara logistics platform, Bamako",
+      "sg": "Café Niger",
+      "say": {
+        "p": [
+          "SOYADIS/Yara logistics platform, Bamako",
+          "A multi-storey commercial block above a shaded loading entrance, pale rendered walls, metal shutters, small barred windows; cartons stand on a hard-surfaced forecourt.",
+          "C",
+          [29]
+        ],
+        "x": [0, "2005, SOYADIS in-house brand, Bamako.", [29, 30]]
+      }
+    },
+    "3": {
+      "out": "market",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "step",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["awn"],
+        "z": "s"
+      },
+      "who": [{"g": "lift", "r": "clerk"}, {"g": "point", "r": "trader"}, {"g": "point", "r": "porter"}],
+      "th": ["ledger", "tent"],
+      "l_l": {"k": "truck", "c": "#c8a04a"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["market", "voices", "paper", "fire"],
+      "nm": "Dabanani Market, Bamako",
+      "wd": "toutes les marchandises importées ou exportées",
+      "at": [12.642, -7.996],
+      "say": {
+        "p": [
+          "Dabanani Market, Bamako",
+          "Crowded central lanes, narrow low-rise shop fronts, open metal shutters and small windows, awnings over pavement stalls; cartons sit beside both fronts on hard dusty ground.",
+          "C",
+          [31, 32]
+        ],
+        "x": [0, "2024, Mali customs declaration order 2024-4420.", [33, 34]]
+      }
+    },
+    "5": {
+      "out": "street",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#b0835a", "r": "flat", "m": "concrete", "o": "tiny", "z": "s"},
+      "who": [
+        {"g": "drink", "h": "cup", "w": 0, "r": "leader"},
+        {"g": "point", "h": "pot", "w": 0, "r": "companion"},
+        {"g": "serve", "h": "pot", "w": 0}
+      ],
+      "pm": {"g": "tee", "c": "#e3cf9f", "l": "baggy", "d": "#5f6672", "s": "s", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "th": ["cups", "pot"],
+      "sky": "night",
+      "snd": ["voices", "cups", "press", "type"],
+      "nm": "Yirimadio grin, Bamako",
+      "at": [12.617, -7.902],
+      "say": {
+        "p": [
+          "Yirimadio grin, Bamako",
+          "A compact single-storey house at the street edge, cement-block walls, a flat concrete roof, one plain door and small windows. The frontage faces an earth lane; neighboring low houses continue on both sides, with chairs outside.",
+          "B",
+          [35, 36]
+        ],
+        "w": [
+          "",
+          "Seven young men: the grin leader sits beside the brewer; six others gather close, talking and listening. They are seated in plain T-shirts or football jerseys, loose trousers and sandals or trainers.",
+          "B",
+          [35, 37]
+        ]
+      }
+    }
+  },
+  "f": [[1961, 9999, "flag-of-mali", "Flag of Mali", 0], [2000, 9999, "flag-of-mali", "National flag of Mali", 0]]
+}

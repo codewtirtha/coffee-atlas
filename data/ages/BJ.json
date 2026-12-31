@@ -1,0 +1,491 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#e3cf9f",
+        "l": "wrapskirt",
+        "d": "#efe4c9",
+        "q": "print",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#36487a",
+        "f": "bare",
+        "x": [["shawl", "#dbb79c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#cbbfd0",
+        "l": "sarong",
+        "d": "#dbb79c",
+        "n": "L",
+        "r": "crop",
+        "f": "bare",
+        "x": [["shawl", "#e3cf9f"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#cda873",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plaster",
+        "c": "#efe6d2",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "l",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Pagne",
+          "Cotton wrapper wound from waist to ankles, with a second cloth over the upper body; printed or indigo-dyed cotton, headcloth knotted over the hair; simple working dress, little ornament.",
+          "B",
+          [41, 42]
+        ],
+        "m": [
+          "Draped cloth",
+          "Plain cotton wrapper at the waist, sometimes a second cloth over the shoulder; simple unsewn everyday clothing in white, bleached or indigo-dyed cloth.",
+          "B",
+          [41, 43]
+        ],
+        "h": [
+          "Case",
+          "Small, single-storey rectangular family dwelling, built mainly from bamboo and other plant material, with a straw-thatched roof, one plain doorway and small unglazed openings; natural tan and brown.",
+          "B",
+          [39, 40]
+        ],
+        "s": [
+          "Apatam",
+          "Low, single-storey market stall, open to the street, with plant-built sides and a broad straw-thatched roof over the selling front; tan bamboo and brown thatch.",
+          "B",
+          [39]
+        ],
+        "l": ["Porteur", "A person carries goods balanced on the head.", "B", [43, 44]],
+        "b": ["Pirogue", "Narrow wooden canoe carrying lagoon cargo.", "B", [43, 44]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "wrapskirt",
+        "d": "#dccaa4",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#efe4c9",
+        "r": "bun",
+        "f": "bare"
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "sarong", "d": "#bccbca", "n": "L", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#d0ab66",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["awn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#7a5236"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "Pagne",
+          "A cloth wrapper tied to the ankles, a loose blouse and second wrap across the shoulders; head-tie over gathered hair, bare feet, little jewellery.",
+          "B",
+          [41, 45]
+        ],
+        "m": [
+          "Pagne",
+          "A single cloth wrapped at the waist, with a light plain shirt; short hair, clean-shaven face, bare feet, no jewellery.",
+          "C",
+          [41]
+        ],
+        "h": [
+          "Case traditionnelle",
+          "Low, single-storey rectangle of bamboo and other plant materials, thatched roof, a simple doorway and small unglazed openings; natural brown walls and pale straw roof.",
+          "B",
+          [39]
+        ],
+        "s": [
+          "Échoppe de marché",
+          "Single low, ground-level stall, open front, bamboo-and-wood frame, straw-thatched projecting awning, no door or glazed windows; natural brown wood and pale straw.",
+          "B",
+          [39]
+        ],
+        "l": [
+          "Cotonou freight train",
+          "Metre-gauge steam locomotive with iron wheels and freight wagons, black boiler and wood-brown cars.",
+          "B",
+          [39, 46]
+        ],
+        "b": ["", "Chaland: Low cargo lighter.", "B", [39, 46]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#e3cf9f",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#b7c6b0"
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#3f8450",
+        "q": "print",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "r": "crop"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "truck", "c": "#41658a"},
+      "say": {
+        "w": [
+          "Bomba",
+          "Loose short-sleeved blouse and rectangular pagne tied at the waist, in wax-print cloth, with a headscarf.",
+          "B",
+          [47, 48]
+        ],
+        "m": ["Bomba", "Relatively long tunic over trousers, generally in wax-print cloth, with a Gôbi hat.", "B", [48]],
+        "s": [
+          "Cafétéria",
+          "An open-air roadside setup, a small table with two benches; makeshift stalls were wooden.",
+          "B",
+          [22, 21]
+        ],
+        "l": ["Freight truck", "A road truck carrying merchandise.", "B", [49, 50]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "wrapskirt",
+        "d": "#3f8450",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#3f8450",
+        "f": "sandal"
+      },
+      "m": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "s"
+      },
+      "l": {"k": "tarp", "c": "#41658a", "t": "#a5382b"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Bomba",
+          "Colorful wax-cotton pagne wrapped to the ankles, loose short-sleeved blouse, matching Gélé headscarf over tucked hair, flat washable sandals; simple workday jewelry.",
+          "B",
+          [47, 48]
+        ],
+        "m": [
+          "Tenue de ville",
+          "Plain short-sleeved cotton shirt over straight dark trousers, bare head, close-cropped hair, clean-shaven face, and simple washable sandals.",
+          "B",
+          [53, 54]
+        ],
+        "h": [
+          "Maison populaire",
+          "Modest one-storey cement-block house, plastered and pale-painted walls, timber or metal door and windows, corrugated-metal roof, compact horizontal plan.",
+          "A",
+          [51, 52]
+        ],
+        "l": [
+          "Véhicule utilitaire bâché",
+          "Four-wheeled light truck with a covered load bed, carrying farm sacks.",
+          "B",
+          [55, 51]
+        ],
+        "b": ["Pirogue", "Narrow wooden dugout for local waters.", "B", [55, 51]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "hoe", "h": "hoe", "r": "attendant"}, {"g": "plant", "r": "agronomist"}],
+      "th": ["hoe"],
+      "sky": "day",
+      "snd": ["hoe", "paper", "birds", "insects"],
+      "at": [6.753, 2.137],
+      "say": {"x": [0, "1905; Dahomey, now Benin; Niaouli near Allada.", [24, 25]]}
+    },
+    "1": {
+      "who": [{"g": "plant", "r": "attendant"}, {"g": "write", "h": "pen", "r": "agronomist"}],
+      "th": ["branch"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hoe", "pen", "birds", "insects"],
+      "at": [6.753, 2.137],
+      "say": {"x": [0, "1926; Dahomey, now Benin; Niaouli near Allada.", [24, 26]]}
+    },
+    "2": {
+      "who": [
+        {"g": "lift", "h": "box", "r": "gardener"},
+        {"g": "point", "h": "box", "r": "agronomist"},
+        {"g": "pour", "h": "plant", "r": "gardener"}
+      ],
+      "th": ["packets", "tins", "seedling"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["surf", "steam", "machine", "sack"],
+      "at": [6.753, 2.137],
+      "say": {"x": [0, "1930 (OECD; other reports say c.1923).", [27, 24]]}
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "louvre",
+        "z": "l"
+      },
+      "who": [{"g": "walk", "h": "sack"}, {"g": "write", "h": "pen", "r": "clerk"}],
+      "th": ["sack", "ledger"],
+      "sky": "day",
+      "snd": ["surf", "steps", "sack", "voices"],
+      "nm": "Port of Cotonou, Cotonou",
+      "at": [6.344, 2.458],
+      "say": {
+        "p": [
+          "Port of Cotonou, Cotonou",
+          "Four long, single-storey cargo sheds line the quay, with pale concrete walls, corrugated roofs, wide sliding doors and high louvres; open storage and a rail siding lie landward across the flat concrete apron.",
+          "C",
+          [28]
+        ],
+        "x": [0, "1969: 2,100-t quota; Dahomey share estimated at about 700 t.", [29, 30]]
+      }
+    },
+    "6": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "r": "porter"}, {"g": "point", "h": "pot", "r": "clerk"}, {"g": "point"}],
+      "th": ["ledger", "sack", "crane"],
+      "l_b": {"k": "dhow"},
+      "l_l": {"k": "truck", "c": "#41658a", "l": "container"},
+      "sky": "dawn",
+      "wx": ["haze", "wind"],
+      "snd": ["steps", "sack", "beans", "machine"],
+      "nm": "Port Autonome de Cotonou, Cotonou",
+      "at": [6.35, 2.43],
+      "say": {
+        "p": [
+          "Port Autonome de Cotonou, Cotonou",
+          "The long 1,300-m commercial quay; behind its paved apron, a low single-storey cargo shed with pale block walls, a shallow corrugated-metal roof, broad sliding doors and high vents; sea beyond, shed fronts along either side.",
+          "C",
+          [31]
+        ],
+        "t": [
+          "Coffee export container",
+          "Twenty-foot corrugated-steel box, ribbed rectangular side, corner posts, double doors; sewn jute coffee sack, waist-high beside a person; crane boom, cable and hook lift the box onto a ship; lorry waits on quay.",
+          "B",
+          [31, 32]
+        ],
+        "x": [0, "IMF crop-year table: 1994/95, 115; 1995/96, 300 CFA francs/kg.", [33, 34]]
+      }
+    },
+    "7": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "wide",
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "lift", "h": "ledger", "r": "clerk"}],
+      "th": ["sack", "ledger", "crane"],
+      "l_b": {"k": "dhow"},
+      "l_l": {"k": "truck", "c": "#41658a", "l": "container"},
+      "sky": "day",
+      "wx": ["haze", "wind"],
+      "snd": ["sack", "steps", "machine", "gulls"],
+      "nm": "Port Autonome de Cotonou, Cotonou",
+      "at": [6.35, 2.43],
+      "say": {
+        "p": [
+          "Port Autonome de Cotonou, Cotonou",
+          "The long 1,300-m commercial quay; behind its paved apron, a low single-storey cargo shed with pale block walls, a shallow corrugated-metal roof, broad sliding doors and high vents; sea beyond, shed fronts along either side.",
+          "C",
+          [31]
+        ],
+        "t": [
+          "Coffee export container",
+          "Twenty-foot corrugated-steel box, ribbed rectangular side, corner posts, double doors; sewn jute coffee sack, waist-high beside a person; crane boom, cable and hook lift the box onto a ship; lorry waits on quay.",
+          "B",
+          [31, 32]
+        ],
+        "x": [0, "IMF crop-year table: 1994/95, 115; 1995/96, 300 CFA francs/kg.", [33, 34]]
+      }
+    },
+    "8": {
+      "out": "farm",
+      "b": {"n": 1, "p": "rect", "w": "mud", "c": "#b0493a", "r": "gable", "m": "tin", "t": "#a86a50", "o": "tiny", "z": "m"},
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "grower"}, {"g": "point", "r": "worker"}, {"g": "hoe", "h": "hoe"}],
+      "pw": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "trouser",
+        "d": "#5f6672",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#b7c6b0",
+        "f": "sandal"
+      },
+      "pm": {"g": "shirt", "c": "#dbb79c", "l": "trouser", "d": "#7c5a44", "s": "s", "r": "crop", "f": "sandal"},
+      "th": ["seedling", "basket", "hoe"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["hoe", "sack", "wheels", "leaves"],
+      "nm": "Bassila coffee plot, Bassila",
+      "at": [9.017, 1.667],
+      "say": {
+        "p": ["Bassila coffee plot, Bassila", "Red earth between the rows of coffee.", "B", [33]],
+        "w": [
+          "",
+          "A man opens a planting hole; a woman lowers a seedling and firms soil. Plain cotton shirt and trousers, sandals; cotton blouse, printed pagne, headscarf, sandals; hoe and seedlings in hand.",
+          "C",
+          [33, 35]
+        ],
+        "x": [1, "78.50 ha installed across 1997–1999, not in 1997 alone.", [33, 36]]
+      }
+    },
+    "9": {
+      "in": "palace",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "sash",
+        "x": ["orn"],
+        "z": "l"
+      },
+      "who": [{"g": "write", "h": "pen", "r": "president"}, {"g": "serve", "h": "scroll", "r": "minister"}],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#7c5a44", "r": "crop", "x": [["jacket", "#433f49"]]},
+      "th": ["scroll", "ink"],
+      "sky": "day",
+      "wx": ["rain"],
+      "snd": ["pen", "paper", "rain", "street"],
+      "nm": "Palais de la Marina, Cotonou",
+      "wd": "Accord International de 2001 sur le Café",
+      "at": [6.352, 2.409],
+      "say": {
+        "p": [
+          "Palais de la Marina, Cotonou",
+          "Broad pale neoclassical façade, east-facing main entrance and evenly set windows; enclosed presidential grounds with a paved forecourt, French diplomatic representation and the Palace of Justice nearby; low roofline.",
+          "B",
+          [33, 37]
+        ],
+        "w": [
+          "Three officials are involved",
+          "The president signs the decree; the agriculture and foreign-affairs ministers are tasked with presenting it to the Assembly. Formal dark jackets, light shirts, ties, trousers and polished shoes; one holds the decree, another a pen.",
+          "C",
+          [33]
+        ],
+        "t": [
+          "Ratification decree",
+          "A thin, upright paper sheet with black French type, a short heading and handwritten signatures below; held in one hand beside a pen, about forearm-length.",
+          "A",
+          [33]
+        ],
+        "x": [
+          1,
+          "Benin’s ICA 1994 membership dates to 19 August 1999; ICA 2001 accession took effect 21 March 2003. ICA 2001 accession was not completed in 2001.",
+          [33, 38]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1894, 1959, "flag-of-france-17941815-18301958", "French Dahomey (French tricolour)", 0],
+    [1960, 1975, "flag-of-benin", "Flag of the Republic of Dahomey", 0],
+    [1975, 1990, "flag-of-benin-19751990", "Flag of the People’s Republic of Benin", 0],
+    [1990, 1997, "flag-of-benin", "Flag of Benin", 0],
+    [2000, 9999, "flag-of-benin", "National flag of Benin", 0]
+  ]
+}

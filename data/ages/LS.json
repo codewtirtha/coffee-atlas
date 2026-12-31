@@ -1,0 +1,326 @@
+{
+  "ages": {
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#50719a",
+        "f": "sneak",
+        "x": [["cardigan", "#dbb79c"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "jumper", "c": "#eae0c8", "l": "trouser", "d": "#48464a", "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "brick",
+        "c": "#a9a8a2",
+        "r": "shed",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "l": {"k": "truck", "c": "#efe9da", "t": "#efe9da"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "",
+          "A Mosotho woman: light cotton blouse, dark-blue jeans and a plain cardigan; bareheaded, dark hair tied back, low trainers and small earrings.",
+          "B",
+          [40, 41]
+        ],
+        "m": [
+          "",
+          "A Mosotho man: plain collared cotton shirt, dark jeans and light sweater; bareheaded, short dark hair, clean-shaven, in low lace-up shoes.",
+          "B",
+          [42, 41]
+        ],
+        "h": [
+          "Malaene",
+          "Low rectangular row of roughly 4 m rooms, concrete-block or local-brick walls, shallow single-pitch corrugated-iron roof, front door and one or two windows.",
+          "A",
+          [39]
+        ],
+        "l": [
+          "Teraka",
+          "Medium white box-bodied diesel lorry with cab, enclosed load bay and six black wheels.",
+          "B",
+          [43, 44]
+        ],
+        "b": ["Seketswana", "Small aluminium rowing boat with bench seats, used at river-crossing ferries.", "B", [43, 44]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "cafe",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "wide",
+        "x": ["tab"],
+        "z": "l"
+      },
+      "who": [{"g": "lift", "h": "filter", "r": "barista"}, {"g": "serve", "h": "tray", "r": "partner"}],
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#433f49", "s": "s", "r": "crop", "x": [["apron", "#b7c6b0"]]},
+      "th": ["espresso", "grinder2", "tray", "fire", "crate", "letter"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["grinder", "steam", "cups", "fire"],
+      "nm": "Artisan, Maseru",
+      "sg": "Artisan",
+      "at": [-29.34, 27.45],
+      "say": {
+        "p": [
+          "Artisan, Maseru",
+          "At Thetsane West, a broad, low, single-storey café: pale rendered-block walls, shallow metal roof, dark-framed glass door and front windows, with a paved apron and side patio tables.",
+          "C",
+          [8, 1]
+        ],
+        "w": [
+          "Two founders only",
+          "One works the espresso bar, the other serves coffee or pizza. Both wear plain cotton shirts, dark trousers, waist aprons and closed shoes, bareheaded; one holds a cup, the other a tray.",
+          "C",
+          [8]
+        ],
+        "t": [
+          "Espresso bar",
+          "Counter-height metal espresso machine with group heads and steam wand, burr grinder, white ceramic cups and saucers, small tray; beside it a domed wood-fired oven, roughly chest-high, for the documented pizzas.",
+          "C",
+          [8, 28]
+        ],
+        "x": [0, "2022; Artisan, Thetsane West, Maseru.", [8, 28]]
+      }
+    },
+    "1": {
+      "out": "road",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "i": -1,
+        "o": "sash",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "read", "h": "ledger", "r": "porter"}, {"g": "lift", "r": "officer"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "h": "cap",
+        "e": "#3b3a40",
+        "r": "crop",
+        "f": "boot",
+        "x": [["vest", "#6f6558"]]
+      },
+      "l_l": {"k": "truck", "c": "#567f4d"},
+      "sky": "day",
+      "snd": ["machine", "steps", "paper"],
+      "nm": "Maseru Bridge Border Post, Maseru",
+      "at": [-29.298, 27.453],
+      "say": {
+        "p": [
+          "Maseru Bridge Border Post, Maseru",
+          "A low, spread-out road checkpoint with pale masonry offices, shallow roofs, inspection canopies, booth windows and a broad asphalt truck apron; barriers and marked lanes cross the paved approach. It functional, not monumental.",
+          "C",
+          [29, 30]
+        ],
+        "w": [
+          "",
+          "A truck driver presents papers while customs officers check the declaration and inspect the load. The driver in cotton shirt, dark trousers, boots and reflective vest.",
+          "C",
+          [30, 31]
+        ],
+        "x": [0, "2024; South Africa–Lesotho, Maseru Bridge likely.", [29, 30]]
+      }
+    },
+    "2": {
+      "out": "road",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "i": -1,
+        "o": "wide",
+        "z": "l",
+        "sh": 1
+      },
+      "who": [{"g": "lift", "h": "filter", "r": "barista"}],
+      "pm": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#433f49", "s": "s", "r": "long", "x": [["apron", "#b7c6b0"]]},
+      "no": ["roaster", "tins"],
+      "th": ["espresso", "crate", "tray"],
+      "sky": "day",
+      "snd": ["grinder", "machine", "steam", "cups"],
+      "nm": "Divine Delights Coffee House, Maseru",
+      "sg": "Divine Delights Coffee",
+      "wd": "Divine Delights Coffee",
+      "o": "EG",
+      "at": [29.3, 27.473],
+      "say": {
+        "p": [
+          "Divine Delights Coffee House, Maseru",
+          "In MRM Complex on Moshoeshoe Road opposite Road Directorate; a broad single-storey pale plaster-and-block frontage, shallow corrugated-metal roof, central glass door and display windows, shop bays left and right, level paved parking in front.",
+          "C",
+          [32]
+        ],
+        "w": [
+          "",
+          "Limpho Debeshe is the proprietor; café staff work the espresso machine and serve cups. They wear clean cotton shirts, waist aprons, dark trousers and closed shoes, hair tied back and bareheaded.",
+          "B",
+          [2, 33]
+        ],
+        "t": [
+          "Espresso machine",
+          "Countertop pump machine with stainless-steel case, brew group, portafilter, drip tray and steam wand; pump cycles water, with no exterior wheel. A hand-sized ceramic cup and saucer.",
+          "B",
+          [2]
+        ]
+      }
+    },
+    "3": {
+      "in": "store",
+      "b": {"n": 2, "p": "rect", "f": 1, "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "pick", "h": "cup", "r": "server"}, {"g": "lift", "h": "phone", "r": "chair"}],
+      "pm": {"g": "shirt", "c": "#433f49", "l": "trouser", "d": "#433f49", "s": "s", "r": "long", "x": [["apron", "#b7c6b0"]]},
+      "th": ["chairs", "cups", "computer", "sign"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["cups", "chairs", "type", "street"],
+      "nm": "Pioneer Mall, Maseru",
+      "wd": "Renaissance Coffee & Café",
+      "o": "EG",
+      "at": [29.317, 27.478],
+      "say": {
+        "p": [
+          "Pioneer Mall, Maseru",
+          "Broad two-level modern retail block with four entrances, pale concrete-and-plaster walls, flat roof and glass shop fronts; stores extend left and right, polished indoor floor and paved parking outside.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Café staff finish service and clear tables; They wear clean dark cotton shirts, waist aprons, dark trousers and closed shoes, hair tied back and bareheaded. A server gathers cups while another stacks chairs by the counter.",
+          "B",
+          [34, 33]
+        ]
+      }
+    }
+  },
+  "f": [
+    [2000, 2006, "flag-of-lesotho-19872006", "National flag of Lesotho (1987–2006)", 0],
+    [2006, 9999, "flag-of-lesotho", "National flag of Lesotho", 0]
+  ],
+  "far": {
+    "EG": {
+      "n": "Egypt",
+      "r": "Africa",
+      "s": "Northern Africa",
+      "l": "ar",
+      "la": 26.186,
+      "g": "trial",
+      "f": [
+        [1517, 1650, "flag-of-the-ottoman-empire-1540s-1701", "Ottoman Empire flag", 0],
+        [1793, 1844, "flag-of-egypt-1793-1844", "Flag of Ottoman Egypt", 0],
+        [1798, 1801, "flag-of-france-1794-1815", "French First Republic", 0],
+        [2000, 9999, "flag-of-egypt", "Egyptian national flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {"g": "blouse", "c": "#bccbca", "l": "trouser", "d": "#5f6672", "h": "hijab", "e": "#eae0c8"},
+          "m": {"g": "shirt", "c": "#dccaa4", "l": "trouser", "d": "#ece1c8", "s": "s", "r": "crop", "b": 2, "f": "sneak"},
+          "h": {"n": 7, "p": "block", "w": "brick", "c": "#b0493a", "r": "flat", "o": "wide", "z": "l"},
+          "s": {
+            "n": 3,
+            "p": "rect",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "sash",
+            "x": ["noawn"],
+            "z": "s",
+            "sh": 1
+          },
+          "l": {"k": "truck", "c": "#efe9da"},
+          "b": {"k": "box"},
+          "say": {
+            "w": [
+              "Hijab",
+              "A light scarf covers the hair and neck; loose long-sleeved blouse over wide trousers or a long skirt, light cotton in muted colors, flat shoes; hair covered, small practical jewelry.",
+              "C",
+              [
+                "https://www.cairotourism.org/what-to-wear-in-cairo-dress-code-guide",
+                "https://girlsourced.com/what-do-women-wear-in-egypt"
+              ]
+            ],
+            "m": [
+              "Qamīṣ and bantalūn",
+              "Short-sleeved cotton shirt with long lightweight trousers, usually pale or neutral; short dark hair, clean-shaven or a close beard, ordinary leather or canvas shoes.",
+              "C",
+              [
+                "https://nourbelletours.com/travel-guide/travel-tips/what-men-wear-egypt",
+                "https://www.cairotourism.org/what-to-wear-in-cairo-dress-code-guide"
+              ]
+            ],
+            "h": [
+              "ʿImāra",
+              "Family apartment block, commonly five to seven storeys; reinforced-concrete frame, red-brick walls, rectangular windows, unfinished flat roof with exposed rebar; brick red and concrete grey.",
+              "B",
+              [
+                "https://books.openbookpublishers.com/10.11647/obp.0460.06.pdf",
+                "https://www.architectmagazine.com/design/beyond-the-pyramids_o"
+              ]
+            ],
+            "s": [
+              "Ahwa baladi",
+              "One low, street-level room with an open front, pale plastered walls and flat roof.",
+              "C",
+              [
+                "https://thisis-egypt.com/guides/ahwa-coffeehouse-culture",
+                "https://www.spottedbylocals.com/cairo/halawa-cafe"
+              ]
+            ],
+            "l": [
+              "Six-wheel goods lorry",
+              "Cab and cargo body on six road wheels, used for city and intercity loads.",
+              "B",
+              [
+                "https://transportforcairo.com/wp-content/uploads/2025/08/en_Report-Print-Draft_Pages_250604.pdf",
+                "https://naqla.xyz/cargo-trucks-in-egypt-types-uses-and-how-to-choose-the-right-truck-for-your-cargo"
+              ]
+            ],
+            "b": [
+              "Cargo ship",
+              "Steel vessel carrying containers or bulk goods through Egyptian seaports.",
+              "B",
+              [
+                "https://transportforcairo.com/wp-content/uploads/2025/08/en_Report-Print-Draft_Pages_250604.pdf",
+                "https://naqla.xyz/cargo-trucks-in-egypt-types-uses-and-how-to-choose-the-right-truck-for-your-cargo"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

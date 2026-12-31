@@ -1,0 +1,734 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "l": "wrapskirt",
+        "d": "#433f49",
+        "n": "L",
+        "r": "braid",
+        "x": [["shawl", "#dbb79c"], ["sash", "#8a7560"], ["ear", "#d9a93c"]]
+      },
+      "m": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["sash", "#433f49"]]
+      },
+      "h": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#b98f50",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "u": "stone",
+        "r": "shed",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["ver", "arc", "lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#7a4a2e", "l": "basket"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Huipil",
+          "Straight woven-cotton blouse; dark cotton corte wrapped at the waist and secured by a faja, with a perraje over the shoulders; braided hair under a folded tzute, leather caites, small earrings.",
+          "B",
+          [72, 73]
+        ],
+        "m": [
+          "Camisa",
+          "Coarse woven-cotton shirt and loose trousers, with a dark wool capixay to the knee and a woven sash; palm-straw hat, leather caites, short hair and little or no beard.",
+          "B",
+          [72, 74]
+        ],
+        "h": [
+          "Casa de adobe",
+          "A small, single-storey earth-walled dwelling under a thatched roof, with a narrow door and few small openings; ochre-brown walls and a straw-brown roof.",
+          "B",
+          [71]
+        ],
+        "s": [
+          "Portal de las Panaderas",
+          "An open market arcade beneath a Spanish-tile roof, timber columns on stone bases; shallow stalls face the street, with no glazed shopfront, and a small oil lamp.",
+          "B",
+          [70]
+        ],
+        "l": [
+          "Mule",
+          "Sturdy bay pack mule with a leather pack saddle and tied bundles in panniers; arrieros led mule trains over rough trails.",
+          "B",
+          [75, 76]
+        ],
+        "b": ["", "Wooden piragua or bote on rivers and coastal waters.", "B", [75, 76]]
+      }
+    },
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#f6f0e1",
+        "p": "embr",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "n": "L",
+        "r": "braids",
+        "x": [["sash", "#bf3a2c"]]
+      },
+      "m": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#7c5a44", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#a9774c",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "z": "m"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#ecd9b4",
+        "u": "stone",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "arch",
+        "x": ["ver", "arc"],
+        "z": "m",
+        "sh": 1
+      },
+      "t": ["pot", "g", "#fffaf0"],
+      "say": {
+        "w": [
+          "Guipil",
+          "Square, coarse white-cotton blouse with colored embroidery and a wide neck opening; straight wrapped plaid-cotton sabana, secured by a scarlet pita-fiber sash; bare head, long black braids.",
+          "A",
+          [78]
+        ],
+        "m": [
+          "",
+          "Camisa de algodón blanca and short loose trousers; the shirt was worn in town but removed on the road; homemade cowhide sandals.",
+          "A",
+          [78]
+        ],
+        "h": [
+          "Rancho",
+          "Modest finca-worker dwelling with adobe and bamboo walls; roof of palm thatch, or zinc sheet or clay tile; earth-brown natural surfaces.",
+          "B",
+          [77]
+        ],
+        "s": [
+          "Portal de las Panaderas",
+          "Single-storey open market arcade, Spanish-terrace roof on wooden columns, stone floor and column bases; bread sellers occupied its bays.",
+          "B",
+          [70]
+        ]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "kameez",
+        "c": "#b0392f",
+        "p": "print",
+        "l": "skirt",
+        "d": "#36487a",
+        "n": "M",
+        "f": "sandal",
+        "x": [["sash", "#3f8450"], ["beads", "#d2b03a"]]
+      },
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#8a5a38", "h": "felt", "e": "#6b5a45", "m": 1, "r": "crop"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#e8c9b0", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "Huipil",
+          "Heavy cotton tunic with red-lined panels and brocaded motifs; indigo morga skirt with woven randa, tied by a faja; multicolored wool hair ribbons wound as a crown, coral necklace, leather sandals.",
+          "A",
+          [40]
+        ],
+        "m": [
+          "Camisa",
+          "Plain collared shirt with long trousers and leather shoes; a brimmed hat for outdoors. Short hair, usually clean-shaven; a common western-style working outfit in the capital.",
+          "B",
+          [84]
+        ],
+        "h": [
+          "Casa de adobe",
+          "A modest one-storey rectangular home, thick earth-brick walls, pitched clay-tile roof, small wooden doors and windows, often limewashed white or pale ochre.",
+          "B",
+          [82, 83]
+        ],
+        "s": [
+          "El Portalito",
+          "Ground-floor café in the multilevel concrete Pasaje Rubio; Art Deco street frontage, wooden windows, broad commercial openings and pastel walls.",
+          "B",
+          [80, 81]
+        ],
+        "l": ["IRCA freight train", "Locomotive hauling goods in rail wagons on iron wheels.", "B", [85, 86]],
+        "b": [
+          "Coastal cargo ship",
+          "A working vessel carrying freight between the Pacific or Caribbean ports.",
+          "B",
+          [85, 86]
+        ]
+      }
+    },
+    "2000": {
+      "w": {"g": "blouse", "c": "#ece1c8", "l": "trouser", "d": "#50719a", "s": "s", "x": [["ear", "#d9a93c"]]},
+      "m": {"g": "shirt", "c": "#4b6fa0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#a9a8a2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "s"
+      },
+      "s": {"n": 3, "p": "rect", "w": "concrete", "c": "#d98f80", "r": "flat", "o": "wide", "z": "l", "sh": 1},
+      "l": {"k": "van", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "t": ["pot", "c", "#b8794a"],
+      "say": {
+        "w": [
+          "Blusa",
+          "Pale short-sleeved cotton top, narrow blue skinny jeans, uncovered head, dark hair tied back, small earrings, flat walking shoes.",
+          "B",
+          [90, 91]
+        ],
+        "m": [
+          "Playera",
+          "Plain short-sleeved cotton shirt, blue jeans, uncovered short hair, clean-shaven face, no hat, dark sneakers.",
+          "B",
+          [92, 93]
+        ],
+        "h": [
+          "Casa de block",
+          "Compact, one-storey square, about 6–10 m each way; reinforced gray concrete-block walls, one front and rear door, three windows, galvanized corrugated-metal roof, sometimes extended over the entrance.",
+          "B",
+          [88, 89]
+        ],
+        "s": [
+          "La Tacita de Plata",
+          "Street-level glass-fronted café, broad glazed façade and entry, name displayed on the glass; art-deco and modernist detailing, colorful tables within.",
+          "A",
+          [87]
+        ],
+        "l": [
+          "Camión de carga",
+          "Medium rigid box truck, white cab, six black wheels, cargo secured under a cover.",
+          "B",
+          [94, 95]
+        ],
+        "b": ["", "Buque portacontenedores at the Pacific and Caribbean ports.", "B", [94, 95]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "palace",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "z": "l"
+      },
+      "who": [
+        {"g": "lift", "h": "tray", "w": 0, "r": "servant"},
+        {"g": "write", "h": "pen", "w": 0},
+        {"g": "lift", "h": "cup", "w": 0, "r": "guest"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#7c5a44",
+        "x": [["frock", "#433f49"], ["vest", "#6f6558"], ["cloak", "#2f2b30"], ["apron", "#efe4c9"]]
+      },
+      "sex": "m",
+      "th": ["book", "tray", "ink", "lamp"],
+      "sky": "late",
+      "snd": ["cups", "voices"],
+      "nm": "Palacio Arzobispal, Antigua Guatemala",
+      "sg": "Caffé",
+      "wd": "Caffé",
+      "at": [14.559, -90.73],
+      "say": {
+        "p": [
+          "Palacio Arzobispal, Antigua Guatemala",
+          "A block-long, two-storey stone-and-lime palace, low red-tile roof, three west-facing bronze-trimmed doors and the bishop’s arms above the main door; shuttered windows, pale plaster, cathedral adjoining one side, cobbled plaza before.",
+          "B",
+          [33, 34]
+        ],
+        "w": [
+          "",
+          "One male recorder writes beside the feast; two male servants carry and pour the coffee. Recorder: white linen shirt, dark knee-length coat and waistcoat, knee breeches, stockings, buckled shoes, black cloak, tied hair.",
+          "C",
+          [33, 35]
+        ],
+        "t": ["Las luces del cielo de la Iglesia", "Quill, inkpot, wooden desk and beeswax candle.", "C", [33]],
+        "x": [1, "14 November 1745, not 1743.", [33, 36]]
+      }
+    },
+    "1": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "stone",
+        "c": "#f4ead2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "arch",
+        "x": ["arc", "yard"],
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "gardener"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f1e8d2",
+        "l": "breeches",
+        "d": "#4b6fa0",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["sash", "#5f6672"]]
+      },
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["shrub"],
+      "sky": "grey",
+      "wx": ["wet"],
+      "snd": ["birds", "water", "bell", "wheels"],
+      "nm": "Former Colegio de la Compañía de Jesús, Antigua Guatemala",
+      "at": [14.559, -90.73],
+      "say": {
+        "p": [
+          "Former Colegio de la Compañía de Jesús, Antigua Guatemala",
+          "A broad, low, lime-plastered stone front, red-tile roof, tall wooden doors and shuttered windows; behind it, arcades surround a paved cloister court and garden beds.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "One unnamed caretaker tends the already-rooted coffee shrub. He wears a plain off-white cotton shirt, coarse blue breeches, woven sash, broad straw hat, tied hair and leather shoes, and holds a short wooden dibble.",
+          "C",
+          [36, 35]
+        ],
+        "t": [
+          "Jesuit garden",
+          "Coffee shrubs rooted in garden beds; slender woody stems, paired glossy oval dark-green leaves, one small tree beside a person.",
+          "B",
+          [36]
+        ]
+      }
+    },
+    "2": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {
+          "g": "plant",
+          "h": "plant",
+          "w": 0,
+          "r": "farmer",
+          "s": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#7c5a44", "h": "straw", "e": "#dcbd7c"}
+        },
+        {"g": "lift", "h": "plant", "w": 0}
+      ],
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "baggy", "d": "#7c5a44", "h": "straw", "e": "#dcbd7c"},
+      "sex": "m",
+      "th": ["seedling"],
+      "sky": "grey",
+      "snd": ["birds", "insects", "steps", "leaves"],
+      "nm": "Finca Medina, San Lorenzo El Cubo, outside Antigua Guatemala",
+      "at": [14.538, -90.757],
+      "say": {
+        "p": [
+          "Finca Medina, San Lorenzo El Cubo, outside Antigua Guatemala",
+          "A modest, roughly 8-m-wide, one-storey farm house in pale limewashed adobe, red clay-tile gable roof, timber door and small shutters; earth courtyard, coffee rows to either side.",
+          "C",
+          [38, 39]
+        ],
+        "w": [
+          "",
+          "A farmer plants coffee starts, wearing a plain light-cotton shirt, loose trousers, straw hat, dark hair and leather caites; a coarse chamarra rests over his shoulder.",
+          "C",
+          [40, 41]
+        ],
+        "t": [
+          "Finca Medina coffee seedlings",
+          "A low nursery row of green starts in soil beds, each knee-high beside a worker, with slender woody stems and paired leaves.",
+          "C",
+          [41]
+        ],
+        "x": [0, "Finca Medina, founded 1842, outside Antigua Guatemala.", [38, 42]]
+      }
+    },
+    "3": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plank",
+        "c": "#96693f",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": -1,
+        "o": "shutter",
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "serve", "h": "sack", "r": "porter"}, {"g": "lift", "h": "ledger", "r": "clerk"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#eae0c8",
+        "l": "baggy",
+        "d": "#7c5a44",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "x": [["shawl", "#dbb79c"], ["braces", "#bccbca"]]
+      },
+      "th": ["sack", "ledger"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["ship", "chairs", "steps"],
+      "nm": "San José Customs House, Puerto San José, Escuintla",
+      "at": [13.925, -90.819],
+      "say": {
+        "p": [
+          "San José Customs House, Puerto San José, Escuintla",
+          "About 10 m wide, two timber storeys, plain board walls, low pitched roof, central door and shutters, unpainted brown; sandy open beach and scrub on both sides, no pier.",
+          "C",
+          [43, 44]
+        ],
+        "w": [
+          "",
+          "Porter carries a sack; customs clerk checks it. Both wear light-cotton shirts, loose trousers, straw hats, dark hair and leather caites; the porter braces the load with a shoulder cloth, the clerk holds a ledger.",
+          "C",
+          [40, 44]
+        ],
+        "x": [
+          1,
+          "First official export record: 1853; 1854: eight quintals, 64 pesos; 95 quintals reported for 1855, though the account also gives 93.",
+          [44, 45]
+        ]
+      }
+    },
+    "4": {
+      "out": "farm",
+      "b": {
+        "n": 2,
+        "p": "court",
+        "w": "plank",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "lift", "h": "basket", "r": "worker"}],
+      "no": ["roaster"],
+      "th": ["seedling", "basket", "hoe"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["birds", "hoe", "paper", "leaves"],
+      "nm": "Finca Oná, El Quetzal, San Marcos",
+      "at": [14.76, -91.799],
+      "say": {
+        "p": [
+          "Finca Oná, El Quetzal, San Marcos",
+          "A broad two-storey timber beneficio, plank walls, sheet-metal roof, open doors and windows; drying court to the left, coffee rows to the right, packed earth following the bocacosta slope.",
+          "B",
+          [46, 47]
+        ],
+        "t": [
+          "Coffee seedbed",
+          "Low earthen nursery beds, rows of green shoots, with a woven carrying basket and short-handled hoe; the bed edge sits below a worker’s knee.",
+          "B",
+          [46, 48]
+        ],
+        "x": [0, "Oná formed circa 1860.", [46, 49]]
+      }
+    },
+    "5": {
+      "who": [{"g": "plant", "h": "plant", "r": "planter"}, {"g": "lift", "h": "tool"}],
+      "no": ["tins"],
+      "th": ["seedling", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["hammer", "hooves", "leaves", "birds"],
+      "at": [14.58, -90.732],
+      "say": {
+        "x": [
+          1,
+          "1870 transition in the historical account; Coffee Bird family account says 1864. The brand came later.",
+          [50, 48]
+        ]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "bamboo",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "i": 1,
+        "o": "tiny",
+        "d": "#6d93b0",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "hoe", "h": "hoe", "r": "worker"}, {"g": "lift", "h": "blade"}],
+      "no": ["sack"],
+      "th": ["hoe", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["mist"],
+      "snd": ["hoe", "sack", "leaves", "birds"],
+      "nm": "El Injerto farmstead, La Libertad, Huehuetenango",
+      "at": [15.516, -91.87],
+      "say": {
+        "p": [
+          "El Injerto farmstead, La Libertad, Huehuetenango",
+          "Sloping highland plots of sugarcane, maize, beans and tobacco flank a compact, one-storey whitewashed adobe house with a steep clay-tile roof, blue plank door, small windows and packed-earth yard; wooded rise behind.",
+          "C",
+          [51, 52]
+        ],
+        "x": [0, "1874 is the land purchase; coffee begins around 1900.", [51, 53]]
+      }
+    },
+    "7": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "brick",
+        "c": "#ad6246",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "x": ["col", "orn"],
+        "z": "l"
+      },
+      "who": [
+        {"g": "lift", "h": "scroll", "w": 0, "r": "member"},
+        {"g": "point", "h": "pot", "w": 0, "r": "chair"},
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"}
+      ],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558"},
+      "sex": "m",
+      "no": ["sack", "rows"],
+      "th": ["scroll", "stamp", "ledger", "crate", "ink", "chairs"],
+      "sky": "day",
+      "snd": ["paper", "chairs", "voices", "pen"],
+      "nm": "Palacio Legislativo, Guatemala City",
+      "sg": "Anacafé",
+      "wd": "Decreto Nº 1397",
+      "at": [14.642, -90.513],
+      "say": {
+        "p": [
+          "Palacio Legislativo, Guatemala City",
+          "Its broad, symmetrical, 50-metre brick-and-concrete front has eighteen Ionic columns, wooden doors with copper ornament and window bays above the street entrance. The working Congress building, not Anacafé’s later headquarters.",
+          "B",
+          [54, 55]
+        ],
+        "w": [
+          "",
+          "Coffee growers and officials gather around the association’s creation; Roberto Alejos Arzú became its first president. Men in dark business suits, white shirts, ties and leather shoes confer over papers.",
+          "B",
+          [56, 57]
+        ],
+        "t": [
+          "Decree 1397",
+          "A cream legal folio in black type with official seal and signature lies beside a ruled ledger and fountain pen on a table. Paper stacks reach hand height.",
+          "C",
+          [57, 56]
+        ]
+      }
+    },
+    "8": {
+      "out": "square",
+      "b": {"n": 4, "p": "rect", "w": "concrete", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "who": [{"g": "drink", "h": "cup", "r": "cupper"}, {"g": "point", "h": "pot"}, {"g": "point", "h": "phone"}],
+      "pw": {"g": "blouse", "c": "#ccd2b3", "l": "skirt", "d": "#8a7560", "n": "K", "s": "s"},
+      "pm": {"g": "shirt", "c": "#ece1c8", "l": "trouser", "d": "#8a7560", "s": "s"},
+      "th": ["cups", "computer", "sack"],
+      "sky": "day",
+      "snd": ["cups", "voices", "type", "water"],
+      "nm": "Anacafé headquarters, Guatemala City",
+      "wd": "Cup of Excellence",
+      "at": [14.59, -90.519],
+      "say": {
+        "p": [
+          "Anacafé headquarters, Guatemala City",
+          "A broad 1990s institutional complex, several storeys of pale concrete and glass beneath a flat roof; square windows flank a recessed glazed entrance, with a paved approach, planted verge and trees at the sides.",
+          "C",
+          [58, 59]
+        ],
+        "w": [
+          "",
+          "Fifteen winning-lot representatives, five Guatemalan cuppers and 22 international cuppers: jurors cup samples; growers receive the rankings.",
+          "B",
+          [60, 61]
+        ],
+        "t": [
+          "Cup of Excellence recognition",
+          "Ranked lots went to an online auction; green coffee in 69-kg upright, brown jute sacks, waist-high beside a person. Judges sample brewed coffee in small cups rather than serving a public drink.",
+          "C",
+          [60, 61]
+        ]
+      }
+    },
+    "9": {
+      "out": "square",
+      "b": {"n": 4, "p": "court", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "s"},
+      "fr": 1,
+      "who": [{"g": "point", "h": "pot", "r": "barista"}, {"g": "lift", "h": "cup", "r": "host"}, {"g": "walk", "r": "child"}],
+      "pw": {"g": "blouse", "c": "#ccd2b3", "l": "trouser", "d": "#8a7560"},
+      "pm": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#433f49", "s": "s"},
+      "th": ["grinder2", "flag", "espresso", "tent"],
+      "sky": "day",
+      "snd": ["grinder", "steam", "voices", "music"],
+      "nm": "Calle del Café (Anacafé), Guatemala City",
+      "wd": "Coffee Fest",
+      "at": [14.59, -90.519],
+      "say": {
+        "p": [
+          "Calle del Café (Anacafé), Guatemala City",
+          "A paved forecourt before the multi-storey headquarters, pale walls, flat roof, glass doors and square windows; temporary coffee stalls line both sides, with a small stage at the far end, trees and parking at the edges.",
+          "C",
+          [62, 63]
+        ],
+        "w": [
+          "",
+          "A family crowd fills the walkways; baristas compete, stall hosts serve coffee and crafts, children use game spaces, and musicians play.",
+          "C",
+          [62, 64]
+        ],
+        "t": [
+          "Coffee Fest booths",
+          "Wooden-and-metal counters under fabric canopies, coffee-brown and leaf-green cloth banners; espresso machines, grinders, kettles and small cups; brewed coffee and coffee desserts for tasting; children's games and coffee crafts; a DJ mixer and speakers for music.",
+          "C",
+          [62]
+        ]
+      }
+    },
+    "10": {
+      "who": [{"g": "wave", "h": "phone", "r": "grower"}, {"g": "point", "h": "pot"}, {"g": "point"}],
+      "pw": {"g": "blouse", "c": "#ccd2b3", "l": "trouser", "d": "#8a7560"},
+      "pm": {"g": "shirt", "c": "#b7c6b0", "l": "trouser", "d": "#8a5a38", "x": [["jacket", "#433f49"]]},
+      "th": ["computer", "cups"],
+      "sky": "late",
+      "snd": ["type", "water", "voices", "clap"],
+      "at": [14.59, -90.519],
+      "say": {
+        "w": [
+          "",
+          "A small group of growers and organizers gathers at the result screens; Arturo Aguirre watches the $80.20 bid, then joins their cheers.",
+          "B",
+          [65, 66]
+        ],
+        "x": [0, "2008; El Injerto I, La Libertad, Huehuetenango.", [65, 66]]
+      }
+    },
+    "11": {
+      "who": [{"g": "point", "r": "operator"}, {"g": "read", "h": "ledger"}, {"g": "point", "h": "stick", "r": "staff"}],
+      "th": ["trophy", "cups", "computer", "siphon", "sack"],
+      "l_b": {"k": "freighter", "c": "#567f4d"},
+      "sky": "grey",
+      "snd": ["type", "water", "machine", "voices"],
+      "at": [14.59, -90.519],
+      "say": {
+        "t": [
+          "Cup of Excellence trophy",
+          "Hand-high gold-tone cup, two small handles, short stem and dark square base. El Morito’s green coffee ships in a rectangular 30 kg box holding two 15 kg vacuum bags, each about forearm-long.",
+          "B",
+          [67, 68]
+        ],
+        "x": [0, "2022; top lot El Morito, Mataquescuintla, Jalapa.", [69, 67]]
+      }
+    }
+  },
+  "f": [
+    [1743, 1821, "flag-of-new-spain", "Flag of New Spain", 0],
+    [1821, 1823, "first-flag-of-the-mexican-empire", "First Mexican Empire", 0],
+    [1823, 1824, "flag-of-the-united-provinces-of-central-america", "United Provinces of Central America", 0],
+    [1824, 1838, "flag-of-the-federal-republic-of-central-america", "Federal Republic of Central America", 0],
+    [1825, 1838, "flag-of-guatemala-1825-1838", "Guatemala within the federation", 0],
+    [1838, 1842, "flag-of-guatemala-1838-1843", "Guatemala", 0],
+    [1854, 1858, "flag-of-guatemala-1851-1858", "Flag of Guatemala", 0],
+    [1858, 1871, "state-flag-of-guatemala-1858-1871", "State Flag of Guatemala", 1],
+    [1871, 1874, "flag-of-guatemala-1871-1968", "Flag of Guatemala", 0],
+    [1871, 1968, "flag-of-guatemala-1871-1968", "Flag of Guatemala", 0],
+    [1871, 1968, "bandera-6-republica-de-guatemala-17-agosto-1871-civil", "Civil flag of Guatemala", 1],
+    [2000, 9999, "flag-of-guatemala", "Guatemalan national flag", 0],
+    [2008, 2012, "bandera-de-los-pueblos-guatemala-circle", "Peoples’ Flag", 0],
+    [2024, 9999, "bandera-de-los-pueblos-guatemala-circle", "Peoples’ Flag", 0]
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "ages": {
+    "1850": {
+      "w": {"g": "gown", "c": "#4b6fa0", "n": "L", "f": "bare"},
+      "m": {"g": "tunic", "c": "#dbb79c", "l": "baggy", "d": "#6f6558", "s": "n", "r": "crop", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "l": {"k": "donkey", "c": "#d0ab74", "l": "sack"},
+      "b": {"k": "barge", "w": 1},
+      "say": {
+        "w": [
+          "",
+          "Long blue-cotton robe, loose and drawn at the waist; a plain mouchoir de tête covers her hair; bare feet and little or no jewellery.",
+          "B",
+          [55, 56]
+        ],
+        "m": [
+          "Mbubb",
+          "A plain, short, sleeveless tunic of bulky handwoven strip cloth over loose trousers; close-cut hair, short beard, bare head and simple sandals.",
+          "B",
+          [57, 58]
+        ],
+        "h": [
+          "Keur",
+          "An enclosed family compound of small, single-storey earth rooms around a shared yard, with few small openings and steep thatched roofs; brown banco walls, timber and straw.",
+          "B",
+          [53, 54]
+        ],
+        "l": ["Pack donkey", "A small sandy-brown animal with a cloth back-pad and paired sacks.", "B", [59]],
+        "b": ["", "Flat-bottomed steamship on the Senegal River.", "B", [59]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#cbbfd0",
+        "l": "wrapskirt",
+        "d": "#dbb79c",
+        "q": "print",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#dbb79c",
+        "k": 1,
+        "r": "bun",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tunic", "c": "#433f49", "l": "baggy", "d": "#433f49", "r": "crop", "b": 2, "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "m": "concrete",
+        "i": -1,
+        "o": "sash",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a87a4c",
+        "r": "shed",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "x": ["awn"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da", "t": "#41658a"},
+      "b": {"k": "canoe"},
+      "t": ["sock", "p", "#fffaf0"],
+      "say": {
+        "w": [
+          "Pagne",
+          "Matching moussor over gathered hair; light cotton blouse and ankle-length vivid wax-print wrapper tied at the waist; flat leather sandals, small gold earrings and bracelet.",
+          "A",
+          [63, 64]
+        ],
+        "m": [
+          "Ensemble tunique-pantalon",
+          "Lightweight cotton straight tunic over loose dark trousers; pale shirt, uncovered short-cropped hair, close-trimmed beard, leather sandals.",
+          "A",
+          [65, 66]
+        ],
+        "h": [
+          "Keur",
+          "Compact mainly ground-floor courtyard home; coated cement-block walls, flat concrete slab or shallow double-pitch roof, street door and rectangular windows, pale painted plaster, gray trim.",
+          "A",
+          [61, 62]
+        ],
+        "s": [
+          "Tangana",
+          "Low, open-front roadside stall, rough plywood counter, timber or sheet-metal sides under a tied plastic-sheet awning.",
+          "A",
+          [7, 60]
+        ],
+        "l": [
+          "Camion porteur",
+          "Road-freight lorry, steel cab, multiple black tires, goods under a blue tarpaulin.",
+          "A",
+          [67, 68]
+        ],
+        "b": ["Pirogue", "Long narrow wooden coastal boat, painted bright colors.", "A", [67, 68]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "street",
+      "b": {
+        "n": 1,
+        "p": "round",
+        "w": "mud",
+        "c": "#cf9a4e",
+        "r": "cone",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "serve", "h": "ledger", "w": 0}, {"g": "shake", "w": 0}],
+      "sex": "m",
+      "th": ["book"],
+      "sky": "dawn",
+      "snd": ["paper"],
+      "nm": "Mbacké-Cayor, Senegal",
+      "say": {
+        "p": [
+          "Mbacké-Cayor, Senegal",
+          "A small, one-storey round Wolof house with stalk-and-mud walls, grass thatch, a plain doorway, no glazed windows, and an ochre-earth yard with open ground on both sides.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "",
+          "Bamba and a small group of male disciples: he teaches and leads the pledge; they listen, one holding a manuscript. Handwoven cotton, short hip-length sleeveless boubou, wrapped lower cloth, muted indigo or undyed.",
+          "B",
+          [28, 30]
+        ],
+        "x": [0, "1883 (also 1882–83); Mbacké-Cayor, Senegal.", [28, 30]]
+      }
+    },
+    "1": {
+      "fr": 1,
+      "who": [{"g": "hoe", "h": "blade", "w": 0}, {"g": "point", "w": 0}, {"g": "walk", "h": "plant", "w": 0}],
+      "sex": "m",
+      "th": ["branch"],
+      "sky": "dawn",
+      "snd": ["leaves", "paper", "voices"],
+      "sg": "Touba",
+      "at": [14.862, -15.875],
+      "say": {
+        "w": [
+          "",
+          "Bamba with his family and close disciples; disciples cut trees and clear earth, one leads the work. Men wear handwoven cotton short boubous, wrapped lower cloth, plain headcloth, natural short hair and leather sandals.",
+          "B",
+          [31, 32]
+        ],
+        "x": [0, "1887; often 1888; Touba, Senegal.", [31, 33]]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "pot", "w": 0}, {"g": "walk", "w": 0}],
+      "pm": {"g": "gown", "c": "#8a7560", "n": "L", "l": "trouser", "d": "#cbbfd0", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "no": ["sack"],
+      "l_b": {"k": "steamer"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["gulls", "surf", "steam", "train"],
+      "nm": "Port of Dakar, Dakar",
+      "at": [14.667, -17.417],
+      "say": {
+        "p": [
+          "Port of Dakar, Dakar",
+          "A low quay fronts the sheltered roadstead; unfinished stone breakwaters edge the water, with modest one-storey port sheds in plain masonry, pitched metal roofs, broad cargo doors and few windows.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "Mame Cheikh Anta boards to greet Bamba; Bamba steps ashore; a dense crowd of Mouride disciples waits. The men wear ankle-length cotton boubous over tunics and trousers, wrapped cloth or caps, hair covered, leather sandals.",
+          "B",
+          [34, 36]
+        ],
+        "t": [
+          "Passenger steamer",
+          "An unnamed steel liner with low bow, single funnel, deckhouse, mast and open passenger deck, dark hull several times a person’s length. The story is a returned drink or recipe.",
+          "B",
+          [34, 37]
+        ],
+        "x": [
+          1,
+          "1902: Bamba landed at Dakar; the coffee tradition was shared with Mouride followers at Touba. The Great Mosque of Touba was not yet built.",
+          [36, 38]
+        ]
+      }
+    },
+    "3": {
+      "who": [{"g": "pour", "h": "pot", "w": 0, "r": "seller"}, {"g": "serve", "w": 0, "r": "customer"}],
+      "pm": {
+        "g": "boubou",
+        "c": "#eae0c8",
+        "n": "L",
+        "l": "trouser",
+        "d": "#efe4c9",
+        "h": "turban",
+        "e": "#dccaa4",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "sex": "m",
+      "no": ["rows"],
+      "th": ["fire", "pot", "cups"],
+      "sky": "day",
+      "snd": ["cups", "steam", "voices", "street"],
+      "at": [14.696, -17.444],
+      "say": {
+        "w": [
+          "",
+          "One male coffee seller tends the pot and serves passing customers; other vendors and buyers move through. He wears a light cotton boubou over trousers, a knit cap or wrapped headcloth, and sandals.",
+          "B",
+          [8, 39]
+        ],
+        "x": [1, "The 2007 sales drop is reported; a later account dates the broader shift to 2008.", [3, 40]]
+      }
+    },
+    "4": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a86a50",
+        "o": "tiny",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "lift", "h": "sack", "w": 0, "r": "porter"}, {"g": "pour", "h": "scoop", "w": 0, "r": "trader"}],
+      "pm": {"g": "tunic", "c": "#e3cf9f", "l": "trouser", "d": "#433f49", "r": "crop", "f": "sandal"},
+      "sex": "m",
+      "th": ["sack", "scale"],
+      "l_l": {"k": "truck", "c": "#efe9da"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["wheels", "beans", "cups", "voices"],
+      "nm": "Diaobé-Kabendou weekly market, Diaobé",
+      "at": [12.913, -14.142],
+      "say": {
+        "p": [
+          "Diaobé-Kabendou weekly market, Diaobé",
+          "Coffee stalls line RN6; a low, single-storey open-fronted cantine with zinc-sheet roof and cement piers, small tables on both sides, packed-earth ground, the road and bus stand beside it.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "Two men: a Guinean coffee trader weighs green beans; a Senegalese porter shifts a sack from lorry to table. Light cotton shirts, dark trousers, plain caps, leather sandals, short hair.",
+          "C",
+          [43, 42]
+        ],
+        "t": [
+          "Guinean green-coffee lot",
+          "Plain brown jute sack, waist-high and tied at the neck; a small hanging balance with iron hook and pan; a used cab-over diesel flatbed with wooden sides, sacks piled beside a person on RN6.",
+          "C",
+          [41, 44]
+        ],
+        "x": [1, "Dialibatou-branded café Touba packs and capsules did not yet exist.", [45, 46]]
+      }
+    },
+    "5": {
+      "in": "works",
+      "b": {"n": 1, "p": "rect", "w": "concrete", "c": "#ecd9b4", "r": "flat", "o": "sash", "z": "l", "sh": 1},
+      "who": [{"g": "point", "h": "scoop", "r": "worker"}, {"g": "pour", "r": "worker"}],
+      "pm": {"g": "shirt", "c": "#e3cf9f", "l": "trouser", "d": "#8a7560", "s": "s", "r": "crop", "x": [["apron", "#e3cf9f"]]},
+      "no": ["tent"],
+      "th": ["roaster", "bottle", "grinder2", "packets", "cups"],
+      "sky": "day",
+      "snd": ["machine", "grinder", "beans", "fire"],
+      "nm": "Dialibatou's existing roasting workshop, Thiès",
+      "sg": "Dialibatou Café Touba",
+      "wd": "Dialibatou Café Touba",
+      "at": [14.791, -16.925],
+      "say": {
+        "p": [
+          "Dialibatou's existing roasting workshop, Thiès",
+          "A low, one-storey rectangular blockwork shed under corrugated metal, broad steel loading door and high windows; inside, an open concrete-floored hall with roaster and packing benches, service yard and industrial plots either side.",
+          "C",
+          [47, 48]
+        ],
+        "w": [
+          "Five workers",
+          "One sorts beans, one tends roasting, one adds spice, one grinds, one fills sachets. Work shirts and trousers, cotton aprons, hair wrapped or capped, closed shoes; hands hold beans, scoop, sachets and a capsule tray.",
+          "C",
+          [45, 49]
+        ],
+        "t": [
+          "Dialibatou's batch drum roaster",
+          "Box-shaped steel housing around a horizontal turning drum and burner, beside a grinder; it fills hand-sized laminated sachets and small cup-shaped aluminium capsules with foil lids, coffee-brown packets.",
+          "C",
+          [47, 50]
+        ],
+        "x": [1, "The planned 2,000 m² expansion unit and added machines were not yet installed.", [50, 47]]
+      }
+    }
+  },
+  "f": [[1883, 1902, "flag-of-france", "Flag of France", 0], [2000, 9999, "flag-of-senegal", "National flag of Senegal", 0]]
+}

@@ -1,0 +1,491 @@
+{
+  "ages": {
+    "1700": {
+      "w": {
+        "g": "blouse",
+        "c": "#ebe0c5",
+        "l": "skirt",
+        "d": "#6f6558",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#b7c6b0",
+        "r": "braid",
+        "x": [["apron", "#e3cf9f"], ["sash", "#8a6a4a"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#dbb79c",
+        "l": "trouser",
+        "d": "#f6f0e1",
+        "h": "round",
+        "e": "#e0b848",
+        "b": 2,
+        "x": [["vest", "#7d5636"], ["sash", "#7d5636"]]
+      },
+      "h": {
+        "n": 2,
+        "p": "court",
+        "w": "stone",
+        "c": "#cdbb98",
+        "w2": "plank",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["bal", "yard"],
+        "z": "l"
+      },
+      "l": {"k": "mule", "c": "#857465", "l": "sack"},
+      "b": {"k": "row"},
+      "say": {
+        "w": [
+          "Poukamiso",
+          "Long white cotton or linen shirt beneath a plain wool skirt and sleeveless wool segouni; apron, sash and headscarf over braided hair; simple leather shoes, little jewellery.",
+          "B",
+          [54, 55]
+        ],
+        "m": [
+          "Sourelo",
+          "Close white trousers, straight tunic and crossed wool gouneli waistcoat; brown wool cummerbund and kerchief, yellow cotton cap, black leather shoes; short hair and close beard.",
+          "B",
+          [56]
+        ],
+        "h": [
+          "Konaki",
+          "Modest two-storey house around a walled court; stone lower walls, timber upper storey with rows of windows, enclosed wooden balcony, broad gabled roof, pale plaster.",
+          "B",
+          [52, 53]
+        ],
+        "l": ["Mule", "Sturdy grey-brown pack animal with baskets or sacks strapped over a simple saddle.", "B", [57, 58]],
+        "b": ["", "Small wooden coastal boat, carrying cargo by sea.", "B", [57, 58]]
+      }
+    },
+    "1850": {
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["ver", "yard", "orn"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f0e2c2",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["sign", "lamp"],
+        "z": "l",
+        "sh": 1
+      },
+      "say": {
+        "h": [
+          "Spiti",
+          "A modest one- or two-storey house, closed to the street, with plastered classical façade, small windows, upper gallery, interior courtyard and terracotta corner tiles.",
+          "B",
+          [61, 62]
+        ],
+        "s": [
+          "Kafeneio",
+          "A single-storey street shop with a plastered front, broad doorway and glazed shop windows; tables extend onto the pavement, with a simple sign and lamp.",
+          "B",
+          [59, 60]
+        ]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#bccbca",
+        "p": "stripe",
+        "l": "skirt",
+        "d": "#7c5a44",
+        "q": "check",
+        "n": "L",
+        "h": "kerchief",
+        "e": "#cbbfd0",
+        "r": "bun"
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#8d8d8a",
+        "l": "trouser",
+        "d": "#433f49",
+        "q": "check",
+        "h": "bowler",
+        "e": "#2f2b30",
+        "r": "crop"
+      },
+      "h": {
+        "n": 2,
+        "p": "rect",
+        "f": 1,
+        "w": "stone",
+        "c": "#e3bd62",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "d": "#6d93b0",
+        "z": "m"
+      },
+      "s": {
+        "n": 2,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#f1e2bd",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["bal", "awn", "lamp", "orn"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634", "d": 1},
+      "b": {"k": "steamer"},
+      "t": ["cezve", "c", "#fffaf0"],
+      "say": {
+        "w": [
+          "Alatzas",
+          "Durable cotton blouse and long work skirt, striped, checked or plain; a plain headscarf over pinned hair, simple leather shoes, little jewellery.",
+          "B",
+          [67]
+        ],
+        "m": [
+          "Poukamiso",
+          "Loose cotton work tunic in small grey- or blue-and-white checks, dark straight trousers, black billycock; short hair, clean-shaven, worn leather shoes.",
+          "B",
+          [35]
+        ],
+        "h": [
+          "Polykatoikia",
+          "Box-like two- or three-storey family dwelling over a basement, plastered masonry, parapet roof, tall regular windows and wooden entry door; faded yellow-beige walls, pale-blue frames, modest scale.",
+          "B",
+          [65, 66]
+        ],
+        "s": [
+          "Kafeneio",
+          "Two storeys, café at street level beneath offices; neoclassical or eclectic front with cornice, moulded trim and balcony; parapet roof, timber door and shutters, glazed windows, shallow awning, wall lamp, cream walls and dark trim.",
+          "C",
+          [63, 64]
+        ],
+        "l": [
+          "Athens–Piraeus electric railway",
+          "Goods moved on electric rail with steel wheels and freight wagons.",
+          "B",
+          [68, 69]
+        ],
+        "b": ["", "Coastal steamship.", "B", [68, 69]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#2f4568",
+        "l": "trouser",
+        "d": "#2f4568",
+        "f": "sneak",
+        "x": [["beads", "#b83a5a"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "tee", "c": "#cbbfd0", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "b": 2, "f": "sneak"},
+      "h": {"n": 5, "p": "block", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "wide", "z": "l"},
+      "s": {
+        "n": 3,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#efe6d2",
+        "r": "flat",
+        "o": "wide",
+        "x": ["sign", "tab"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "tarp", "c": "#efe9da", "t": "#a5382b"},
+      "b": {"k": "ferry"},
+      "say": {
+        "w": [
+          "",
+          "Blouza or casual top, dark-blue tzin trousers and flat sneakers; bareheaded, hair loose or tied back, with small earrings or a simple necklace.",
+          "B",
+          [73, 74]
+        ],
+        "m": [
+          "",
+          "Casual T-shirt or button shirt, dark or blue tzin jeans, belt and sneakers; bareheaded, short hair, usually clean-shaven or with a short beard.",
+          "B",
+          [74, 75]
+        ],
+        "h": [
+          "Polykatoikía",
+          "The usual urban apartment block, reinforced-concrete frame, ground floor and about three to five upper storeys, repeated apartment openings and a central stair-and-lift core; pale rendered walls.",
+          "B",
+          [71, 72]
+        ],
+        "s": [
+          "Kafeneio",
+          "A street-level coffee room in an older Plaka building, with its entrance on the pavement and a few small tables outside; plain frontage, doorway, glazed windows and a modest sign.",
+          "B",
+          [28]
+        ],
+        "l": ["Fortigó", "A road-freight lorry with a covered cargo body, several wheels and a white cab.", "B", [76, 77]],
+        "b": [
+          "Ro-ro ferry",
+          "A large passenger-and-cargo vessel carrying trucks between Greek ports and other Mediterranean ports.",
+          "B",
+          [76, 77]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "who": [{"g": "lift", "h": "sack", "r": "porter"}, {"g": "point", "r": "merchant"}],
+      "th": ["sack"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "dawn",
+      "snd": ["ship", "chairs", "gulls", "steps"]
+    },
+    "1": {
+      "in": "works",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "who": [
+        {"g": "pour", "h": "scoop", "w": 0, "r": "partner"},
+        {"g": "point", "h": "pot", "w": 0, "r": "roaster"},
+        {"g": "weigh", "h": "scroll", "w": 0, "r": "worker"}
+      ],
+      "pm": {
+        "g": "tunic",
+        "c": "#efe4c9",
+        "p": "check",
+        "l": "trouser",
+        "d": "#433f49",
+        "q": "check",
+        "h": "bowler",
+        "e": "#8a5a38",
+        "x": [["jacket", "#433f49"], ["vest", "#7c5a44"], ["tie", "#4a5a3a"], ["bag", "#8a5a38"]]
+      },
+      "sex": "m",
+      "th": ["roaster", "bottle", "scale", "packets", "sack"],
+      "sky": "day",
+      "wx": ["wind"],
+      "snd": ["beans", "machine", "grinder", "paper"],
+      "nm": "Skoufa Street at Kolonaki Square, Athens",
+      "at": [37.977, 23.741],
+      "say": {
+        "p": [
+          "Skoufa Street at Kolonaki Square, Athens",
+          "A narrow two-storey masonry shop-house, glass-fronted ground floor and timber door, pale plaster, upper sash windows and tiled roof; neighboring shop-houses flank a paved street.",
+          "B",
+          [32, 33]
+        ],
+        "w": [
+          "Two male partners",
+          "One tends the roaster, the other grinds, weighs and serves. One wears a checked cotton work tunic, trousers, dark jacket, bowler and leather shoes; the other a white shirt, wool suit, waistcoat, tie, bowler and leather shoes.",
+          "B",
+          [34, 35]
+        ],
+        "x": [1, "Skoufa 2 in firm history; Skoufa 3 in family account.", [32, 34]]
+      }
+    },
+    "2": {
+      "in": "works",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "f": 1,
+        "w": "stone",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "pour", "h": "kettle", "w": 0, "r": "roaster"}, {"g": "lift", "h": "cup", "w": 0, "r": "buyer"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#f6f0e1",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["vest", "#6f6558"], ["apron", "#ebe0c5"]]
+      },
+      "sex": "m",
+      "no": ["presswork"],
+      "th": ["sock", "kettle", "cups", "filter"],
+      "sky": "day",
+      "snd": ["steam", "water", "cups", "street"],
+      "nm": "Misseyannis Coffee Roastery, Athens",
+      "at": [37.977, 23.741],
+      "say": {
+        "p": [
+          "Misseyannis Coffee Roastery, Athens",
+          "One narrow shop bay in a two-storey shop-house, pale plaster walls and red-tile roof; timber door beside a broad glazed shop window, small upper windows; neighboring shops on both sides, stone pavement and paved street.",
+          "B",
+          [36, 37]
+        ],
+        "w": [
+          "",
+          "Two men: a roaster pours the first filter brew; a hotel buyer tastes it. Both wear dark wool suits, white cotton shirts, waistcoats, narrow ties, dark trousers and leather shoes; short, combed hair, brimmed felt hats set aside.",
+          "B",
+          [36, 38]
+        ],
+        "t": [
+          "Cloth drip filter",
+          "Tapered dark cotton sleeve held open by a metal ring above a small dull-metal pot; grounds sit in the cloth, hand-poured hot water drains into the pot; hand-high beside a person.",
+          "B",
+          [39, 40]
+        ],
+        "x": [0, "1920, Misseyannis, Athens; Hotel Grande Bretagne order.", [39, 36]]
+      }
+    },
+    "3": {
+      "out": "street",
+      "b": {
+        "n": 2,
+        "p": "row",
+        "w": "stone",
+        "c": "#cdbb98",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "s",
+        "sh": 1
+      },
+      "who": [{"g": "crank", "w": 0, "r": "brother"}, {"g": "point", "h": "scoop", "w": 0}, {"g": "lift", "h": "sack", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#dccaa4",
+        "l": "trouser",
+        "d": "#433f49",
+        "h": "felt",
+        "e": "#4a3b2f",
+        "x": [["jacket", "#433f49"], ["vest", "#6f6558"], ["apron", "#ccd2b3"]]
+      },
+      "sex": "m",
+      "th": ["roaster", "bottle", "fire", "sack", "grinder2", "horse"],
+      "l_l": {"k": "horsecart", "c": "#7a4a2e"},
+      "sky": "day",
+      "snd": ["fire", "beans", "grinder", "wheels"],
+      "nm": "Loumidis Coffee Roasting Shop, Piraeus",
+      "sg": "Loumidis",
+      "wd": "Αντώνιος Αρ. Λουμίδης",
+      "at": [37.942, 23.646],
+      "say": {
+        "p": [
+          "Loumidis Coffee Roasting Shop, Piraeus",
+          "One narrow bay in a modest two-storey shop-house, pale plastered masonry and tiled roof; timber door beside a shop window, small upper sash windows; plain adjoining shops, raised stone pavement and cobbled road; inside, counter, roaster, mill and coffee sacks.",
+          "B",
+          [41, 42]
+        ],
+        "w": [
+          "",
+          "Three men, the Loumidis brothers: one tends the hand roaster; one turns the stone mill; one weighs and bags coffee beside the delivery cart.",
+          "B",
+          [41, 42]
+        ],
+        "t": [
+          "Ten-okka hand roaster and stone mill",
+          "Closed roasting drum over wood or charcoal, hand-turned; beside it a waist-high stone mill with hopper and crank. Beans rattle in the drum, then feed the grinder. A horse cart carries the ground coffee.",
+          "B",
+          [41, 43]
+        ],
+        "x": [
+          0,
+          "1919 start at Retsina 12; dedicated fresh-ground coffee shop and cart delivery in 1920, Piraeus.",
+          [41, 44]
+        ]
+      }
+    },
+    "4": {
+      "in": "office",
+      "b": {"n": 4, "p": "row", "w": "plaster", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+      "who": [{"g": "rake", "r": "roaster"}, {"g": "point", "h": "pot", "r": "member"}],
+      "th": ["ledger", "roaster", "ink"],
+      "sky": "day",
+      "snd": ["beans", "paper", "street", "wheels"],
+      "nm": "Athens Association of Coffee Roasters, Athens",
+      "at": [37.984, 23.727],
+      "say": {
+        "p": [
+          "Athens Association of Coffee Roasters, Athens",
+          "A typical narrow four-storey 1930s shop-office block, pale rendered walls, flat parapet roof, ground-floor door beside a broad shop window, upper sash windows, paved pavement and continuous neighboring façades.",
+          "C",
+          [45, 46]
+        ],
+        "t": [
+          "Founding minute book",
+          "Slim folio register, dark leather boards, pale paper leaves and ink, forearm-tall beside a person; a squat covered metal roasting pan with long stirring handle represents the trade.",
+          "C",
+          [45]
+        ],
+        "x": [0, "1936; Athens Association of Coffee Roasters.", [45]]
+      }
+    },
+    "5": {
+      "fr": 1,
+      "who": [{"g": "pour", "w": 0}, {"g": "read", "h": "cup", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#2f2b30", "x": [["jacket", "#8a6a4a"]]},
+      "sex": "m",
+      "th": ["cups", "tins", "sugar", "stamp"],
+      "sky": "day",
+      "snd": ["voices", "steps", "cups", "beans"],
+      "at": [40.627, 22.958],
+      "say": {
+        "w": [
+          "",
+          "Two men: Dritsas demonstrates the chocolate drink; Vakondios makes cold instant coffee. Both are bareheaded, short-haired, in dark wool suits, white shirts, narrow ties, trousers and polished black leather shoes.",
+          "B",
+          [47, 48]
+        ],
+        "t": [
+          "Nesquik mixing shaker",
+          "Hand-sized tapered silver metal cup, fitted lid and small cap, without gauge or valves. Instant coffee, sugar and cold water, seal and shake briskly to foam, then open and pour.",
+          "C",
+          [47, 49]
+        ],
+        "x": [
+          1,
+          "1957 Thessaloniki: Vakondios’s foamy preparation is the familiar story, but earlier frappé forms are documented. It was not a new cold-coffee idea.",
+          [47, 49]
+        ]
+      }
+    }
+  },
+  "f": [
+    [
+      1863,
+      1924,
+      "state-flag-of-greece-1863-1924-and-1935-1973",
+      "Kingdom of Greece state flag (crowned white cross on blue)",
+      1
+    ],
+    [1920, 1924, "state-flag-of-greece-1863-1924-and-1935-1973", "Kingdom of Greece, crowned land flag", 0],
+    [1924, 1935, "flag-of-greece-1822-1978", "Second Hellenic Republic, uncrowned land flag", 0],
+    [1935, 1957, "state-flag-of-greece-1863-1924-and-1935-1973", "Kingdom of Greece, crowned land flag", 0],
+    [2000, 2026, "flag-of-greece", "Hellenic Republic national flag", 0]
+  ]
+}

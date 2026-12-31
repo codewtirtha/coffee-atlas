@@ -1,0 +1,581 @@
+{
+  "ages": {
+    "1850": {
+      "w": {
+        "g": "blouse",
+        "c": "#36487a",
+        "l": "wrapskirt",
+        "d": "#36487a",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#e3cf9f",
+        "r": "braid",
+        "f": "bare",
+        "x": [["shawl", "#cbbfd0"], ["beads", "#c4452f"], ["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#bccbca", "l": "baggy", "d": "#36487a", "r": "crop", "f": "bare"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "w": "mudbrick",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "i": 1,
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "porter", "l": "head"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Ìró and bùbá",
+          "Indigo cotton wrapper at the waist, a second cloth across the chest, loose short blouse, gèlè headtie; plaited hair, bare feet, small bead earrings.",
+          "B",
+          [27, 42]
+        ],
+        "m": [
+          "Bùbá and ṣòkòtò",
+          "Loose cotton top over trousers, plain indigo or undyed cloth, brimless fila; closely shaved hair, bare feet.",
+          "B",
+          [27, 43]
+        ],
+        "h": [
+          "Ilé",
+          "A small, one-storey house of sun-dried earth on a pole frame, with plaited-straw thatch, wooden door and shuttered windows; ochre walls, brown roof, little or no glass.",
+          "B",
+          [40]
+        ],
+        "s": [
+          "Ilé ìtajà",
+          "A low, one-storey shopfront of sun-dried earth, steep plaited-straw roof, open doorway, wooden shutters and a small palm-oil lamp; ochre walls, brown roof.",
+          "B",
+          [40, 41]
+        ],
+        "l": ["Porter", "A person with a produce load balanced on the head along narrow forest paths.", "B", [44, 45]],
+        "b": ["", "A dugout canoe carrying goods on lagoon and river channels.", "B", [44, 45]]
+      }
+    },
+    "1920": {
+      "w": {
+        "g": "blouse",
+        "c": "#efe4c9",
+        "l": "wrapskirt",
+        "d": "#36487a",
+        "n": "L",
+        "h": "headwrap",
+        "e": "#b7c6b0",
+        "f": "sandal",
+        "x": [["beads", "#d9912f"]]
+      },
+      "m": {
+        "g": "tunic",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#8a6a4a",
+        "h": "skull",
+        "e": "#433f49",
+        "r": "crop",
+        "f": "sandal"
+      },
+      "h": {
+        "n": 1,
+        "p": "court",
+        "w": "mud",
+        "c": "#b98a5a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "stall",
+        "w": "plank",
+        "c": "#a9774c",
+        "r": "shed",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "sash",
+        "x": ["lamp"],
+        "z": "m",
+        "sh": 1
+      },
+      "l": {"k": "train", "c": "#3a3634"},
+      "b": {"k": "canoe"},
+      "say": {
+        "w": [
+          "Bùbá",
+          "Loose short cotton blouse with wide sleeves; indigo ìró wrapper at the waist, gèlè headcloth over bound hair, simple lagidigba waist beads, flat sandals.",
+          "B",
+          [27, 49]
+        ],
+        "m": [
+          "Bùbá and ṣòkòtò",
+          "Loose light-cotton tunic and long trousers, simple fila cap, dark indigo cloth, short hair, clean-shaven face, plain sandals.",
+          "B",
+          [27, 50]
+        ],
+        "h": [
+          "Ile",
+          "A small, single-storey rectangular Yoruba house, brown mud walls, grass-thatch roof over timber and mud ceiling, a plain doorway and small window, opening onto a courtyard.",
+          "B",
+          [32, 48]
+        ],
+        "s": [
+          "Iso",
+          "A low, open-front market stall, stakes and bamboo supporting a thatched shade, wares on a plank.",
+          "B",
+          [46, 47]
+        ],
+        "l": [
+          "Nigerian Railway goods train",
+          "Steam locomotive and freight wagons on 3-ft-6-in track, dark engine and wagons.",
+          "B",
+          [51, 33]
+        ],
+        "b": ["Dug-out canoe", "Long, narrow timber hull carrying cargo on the Lagos Lagoon.", "B", [51, 33]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#b7c6b0",
+        "l": "wrapskirt",
+        "d": "#dccaa4",
+        "n": "L",
+        "s": "s",
+        "h": "headwrap",
+        "e": "#efe4c9"
+      },
+      "m": {"g": "shirt", "c": "#ccd2b3", "l": "trouser", "d": "#8a6a4a", "h": "skull", "e": "#4a3b2f", "r": "crop"},
+      "h": {"n": 1, "p": "rect", "w": "mud", "c": "#cf9a4e", "r": "gable", "m": "tin", "t": "#a7adab", "o": "tiny", "z": "m"},
+      "l": {"k": "truck", "c": "#41658a"},
+      "b": {"k": "launch"},
+      "say": {
+        "w": [
+          "Ìró, bùbá, gèlè",
+          "Everyday wrapper and blouse with a head-tie; factory-woven cotton àdìrẹ in indigo blue and white, wrapped at the waist.",
+          "A",
+          [54, 55]
+        ],
+        "m": [
+          "Bùbá and ṣòkòtò",
+          "A top and trousers with a fila cap; the longer agbádá robe was especially associated with ceremonies.",
+          "B",
+          [56]
+        ],
+        "h": [
+          "Ilé",
+          "Common family house of mud or laterite, often unpainted ochre to rusty red; in old Ibadan, mud walls could be cement-plastered beneath galvanized or asbestos-sheet roofs.",
+          "B",
+          [52, 53]
+        ],
+        "l": ["Road lorry", "Freight truck used for goods.", "B", [57, 58]],
+        "b": ["", "Cargo craft on the Niger and Benue rivers.", "B", [57, 58]]
+      }
+    },
+    "2000": {
+      "w": {
+        "g": "blouse",
+        "c": "#eae0c8",
+        "l": "trouser",
+        "d": "#eae0c8",
+        "s": "s",
+        "r": "braids",
+        "f": "sandal",
+        "x": [["jacket", "#83776a"]]
+      },
+      "m": {"g": "shirt", "c": "#eae0c8", "l": "trouser", "d": "#eae0c8", "s": "s", "r": "crop", "f": "sneak"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#efe6d2",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "wide",
+        "z": "l"
+      },
+      "s": {"n": 1, "p": "rect", "w": "concrete", "c": "#e2c36c", "r": "flat", "o": "sash", "x": ["tab"], "z": "s", "sh": 1},
+      "l": {"k": "artic", "c": "#567f4d"},
+      "say": {
+        "w": [
+          "Blouse-and-trousers",
+          "A light blouse with tailored trousers in subdued colours; neat braids, bareheaded, flat polished sandals and small discreet jewellery.",
+          "B",
+          [62, 63]
+        ],
+        "m": [
+          "Button-down shirt and trousers",
+          "A light shirt, dark straight-leg trousers, short close-cropped hair, clean-shaven, bareheaded, and simple dark trainers.",
+          "B",
+          [62, 64]
+        ],
+        "h": [
+          "Ilé",
+          "A low, one-storey bungalow with sandcrete-block walls, aluminium-sheet roof, aluminium-framed windows and wooden or steel doors; usually three or four rooms.",
+          "B",
+          [60, 61]
+        ],
+        "s": [
+          "Café Verde",
+          "Compact coffee shop with a plain monochrome frontage and bright indoor counter; an outdoor terrace sits beneath dark-green umbrellas, with plants against the façade.",
+          "B",
+          [59]
+        ],
+        "l": [
+          "Lorry",
+          "Articulated freight truck on black multi-axle tires, cab and trailer in fleet colours.",
+          "B",
+          [65, 66]
+        ]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#b0493a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [
+        {"g": "plant", "r": "picker"},
+        {"g": "hoe", "h": "hoe", "r": "worker"},
+        {"g": "lift", "h": "basket", "r": "porter"}
+      ],
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "shorts",
+        "d": "#8a7560",
+        "h": "skull",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare"
+      },
+      "th": ["basket", "cups", "branch", "seedling", "hoe"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["leaves", "paper", "hoe", "steps"],
+      "nm": "Soto plantation, Ilaro",
+      "say": {
+        "p": [
+          "Soto plantation, Ilaro",
+          "150 acres under cultivation, with Liberian coffee and about 1,000 Arabicas, cacao and Ceará rubber. Cut roads and shelter belts divide the ground.",
+          "C",
+          [25, 26]
+        ],
+        "w": [
+          "About 70 Kroo and local labourers under a European manager",
+          "Some plant and hoe, others pick berries. Work clothing: coarse woven cotton; men in buba and wrapper or short trousers with a cap, women in buba, indigo iro and gele; bare feet.",
+          "B",
+          [25, 27]
+        ]
+      }
+    },
+    "1": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "x": ["ver", "yard"],
+        "z": "m"
+      },
+      "who": [{"g": "serve", "h": "plant", "r": "gardener"}, {"g": "serve"}],
+      "pm": {
+        "g": "shirt",
+        "c": "#bccbca",
+        "l": "shorts",
+        "d": "#8a7560",
+        "h": "skull",
+        "e": "#6b5a45",
+        "r": "crop",
+        "f": "bare"
+      },
+      "th": ["seedling", "basket"],
+      "sky": "day",
+      "snd": ["hoe", "steps", "leaves", "birds"],
+      "nm": "Ebute Metta Government Botanical Station, Lagos",
+      "say": {
+        "p": [
+          "Ebute Metta Government Botanical Station, Lagos",
+          "Enclosed lowland garden with coffee seedbeds, nursery rows and paths; coffee among economic plants. A modest one-storey station house, pale plaster walls, veranda, pitched metal roof, double doors and shuttered windows.",
+          "C",
+          [25, 28]
+        ],
+        "w": [
+          "",
+          "Station gardeners tend seedbeds and lift Liberian seedlings for distribution; local recipients, including chiefs, carry plants away.",
+          "B",
+          [25, 28]
+        ]
+      }
+    },
+    "2": {
+      "out": "quay",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tin",
+        "t": "#a7adab",
+        "o": "shutter",
+        "x": ["ver"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [
+        {"g": "write", "h": "pen", "w": 0, "r": "clerk"},
+        {"g": "point", "h": "ledger", "w": 0},
+        {"g": "point", "h": "sack", "w": 0, "r": "porter"}
+      ],
+      "sex": "m",
+      "no": ["sack"],
+      "th": ["ledger"],
+      "l_l": {"k": "porter", "l": "back"},
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["water", "gulls", "ship", "chairs"],
+      "nm": "Lagos Port Customs Office, Lagos",
+      "at": [6.455, 3.384],
+      "say": {
+        "p": [
+          "Lagos Port Customs Office, Lagos",
+          "A low, broad colonial office beside the harbor, pale walls beneath a pitched metal roof, shaded veranda, shuttered windows and double doors; wharf to the left, lagoon to the right, packed ground.",
+          "C",
+          [29, 25]
+        ],
+        "w": [
+          "",
+          "One male Lagos clerk sits upright, entering figures with a pen. He wears a white cotton buba, dark indigo sokoto, blue fila cap and simple sandals; close-cropped hair, no likeness.",
+          "B",
+          [27]
+        ],
+        "x": [1, "1896: 35,000 lb, not 5.5 t; 1901: 57,000 lb.", [29, 30]]
+      }
+    },
+    "3": {
+      "out": "nursery",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "tiny",
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "plant", "h": "plant", "r": "farmer"}, {"g": "point", "w": 1}, {"g": "pour", "h": "branch", "r": "picker"}],
+      "th": ["seedling", "basket", "branch", "sack", "seeds"],
+      "sky": "dawn",
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Moor Plantation, Ibadan",
+      "at": [7.38, 3.85],
+      "say": {
+        "p": [
+          "Moor Plantation, Ibadan",
+          "Level earth, parallel nursery beds under scattered shade trees; a low, one-storey corrugated-iron farm building with broad front doors and small windows; cleared plots to either side, bare earth underfoot.",
+          "C",
+          [31, 32]
+        ],
+        "w": [
+          "",
+          "Two family farmers, a man opening holes and a woman setting seedlings; coarse indigo-dyed cotton kijipa workwear, her wrapper and head tie, his buba and short sokoto, close-cropped hair, bare feet, wooden hoes in hand.",
+          "B",
+          [33, 27]
+        ],
+        "x": [1, "CRIN did not yet exist.", [30, 34]]
+      }
+    },
+    "4": {
+      "who": [{"g": "plant", "r": "researcher"}, {"g": "pour", "h": "pen", "r": "assistant"}],
+      "sky": "day",
+      "wx": ["haze"],
+      "snd": ["birds", "insects", "steps", "hoe"],
+      "at": [7.379, 3.844],
+      "say": {"x": [1, "CRIN established 1 December 1964; coffee added by Act 33. Those came later.", [35, 36]]}
+    },
+    "7": {
+      "who": [{"g": "walk", "h": "scroll", "w": 0}, {"g": "serve", "w": 0}, {"g": "point", "h": "scroll", "w": 0}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#6f6558"},
+      "sex": "m",
+      "th": ["ink", "crate", "letter"],
+      "sky": "grey",
+      "snd": ["paper", "voices", "steps", "street"],
+      "o": "GB",
+      "at": [51.524, -0.115],
+      "say": {
+        "w": [
+          "Four officials",
+          "Bukar Abdulasalam presents the signed instrument to José Sette; Agwase Deborah and Gerardo Patacconi join the talks. Men wear dark business suits, white shirts, ties and polished shoes.",
+          "C",
+          [37]
+        ],
+        "t": [
+          "Nigeria’s Instrument of Ratification",
+          "Signed rectangular paper document, dark ink, held at chest height between two officials; a few sheets about forearm-wide, with no coffee plant or laboratory gear in this London handover.",
+          "C",
+          [38, 37]
+        ],
+        "x": [
+          1,
+          "Nigeria deposited the instrument 30 November 2021 and joined under ICA 2007. Nigeria was not yet an ICO member before deposit.",
+          [38, 39]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+    [1886, 1906, "flag-of-lagos-colony-18881906", "Lagos Colony ensign", 3],
+    [1914, 1960, "flag-of-the-united-kingdom", "British Union Flag", 0],
+    [1914, 1952, "flag-of-nigeria-19141952", "Flag of the Colony and Protectorate of Nigeria", 2.2],
+    [1960, 9999, "flag-of-nigeria", "Nigerian national flag", 0],
+    [2000, 9999, "flag-of-nigeria", "Flag of Nigeria", 0]
+  ],
+  "far": {
+    "GB": {
+      "n": "United Kingdom",
+      "r": "Europe",
+      "s": "Northern Europe",
+      "l": "en",
+      "la": 54.403,
+      "g": "trial",
+      "f": [
+        [1650, 1688, "flag-of-england", "England, St George’s Cross", 0],
+        [1650, 1688, "flag-of-scotland", "Scotland, St Andrew’s Cross", 0],
+        [1801, 9999, "flag-of-the-united-kingdom", "Union Flag (Union Jack)", 0],
+        [1953, 1972, "flag-of-northern-ireland-19531972", "Ulster Banner", 1],
+        [2000, 9999, "flag-of-the-united-kingdom-3-5", "Union Flag", 0]
+      ],
+      "ages": {
+        "2000": {
+          "w": {
+            "g": "tee",
+            "c": "#eae0c8",
+            "l": "trouser",
+            "d": "#50719a",
+            "s": "s",
+            "f": "sneak",
+            "x": [["jacket", "#eae0c8"], ["ear", "#d9a93c"]]
+          },
+          "m": {
+            "g": "tee",
+            "c": "#2d3d5c",
+            "l": "trouser",
+            "d": "#48464a",
+            "s": "s",
+            "b": 2,
+            "f": "sneak",
+            "x": [["jacket", "#2d3d5c"]]
+          },
+          "h": {"n": 4, "p": "rect", "f": 1, "w": "brick", "c": "#eddfc0", "r": "flat", "o": "sash", "z": "s"},
+          "s": {
+            "n": 5,
+            "p": "block",
+            "w": "plaster",
+            "c": "#eddfc0",
+            "r": "flat",
+            "o": "wide",
+            "x": ["awn", "sign"],
+            "z": "l",
+            "sh": 1
+          },
+          "l": {"k": "artic", "c": "#efe9da", "t": "#efe9da"},
+          "b": {"k": "box"},
+          "t": ["kettle", "m", "#8d959a"],
+          "say": {
+            "w": [
+              "Everyday clothes",
+              "Cotton T-shirt under a light waterproof jacket, relaxed blue jeans, socks and low trainers; bareheaded, hair tied back, small stud earrings.",
+              "C",
+              [
+                "https://womanarounduk.co.uk/capsule-wardrobe-women-uk",
+                "https://fmmagazine.co.uk/casual-clothes-for-women"
+              ]
+            ],
+            "m": [
+              "Everyday clothes",
+              "Plain T-shirt under a navy lightweight jacket, straight dark jeans, socks and trainers; bareheaded, short hair, close stubble.",
+              "C",
+              ["https://fashion.dhgate.com/uk-men-s-fashion-key-styles-and-how-to-start-exploring-them"]
+            ],
+            "h": [
+              "London flat",
+              "One home in a low-rise block of two to five storeys, with pale brick or rendered walls, a flat roof, rectangular windows and a shared entrance.",
+              "B",
+              [
+                "https://www.london.gov.uk/sites/default/files/2024-11/London%27s%20Housing%20Stock%20-%20Research%20Unit%20-%20November%202024.pdf"
+              ]
+            ],
+            "s": [
+              "Coffee shop",
+              "Ground-floor shopfront beneath flats, with a pale-green painted frontage, broad glazed windows and door, three awnings, and an illuminated sign.",
+              "A",
+              ["https://mglprojects.com/portfolio/blank-street-coffee-long-acre"]
+            ],
+            "l": [
+              "Articulated HGV",
+              "Tractor cab with a long white box trailer on black multi-axle wheels, carrying palletised freight.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ],
+            "b": [
+              "Container ship",
+              "Long steel hull with stacked containers.",
+              "B",
+              [
+                "https://www.gov.uk/government/statistics/transport-statistics-great-britain-2026/transport-statistics-great-britain-2025-freight",
+                "https://orcasinformatica.co.uk/blog/uk-road-freight-statistics"
+              ]
+            ]
+          }
+        }
+      }
+    }
+  }
+}

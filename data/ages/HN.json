@@ -1,0 +1,502 @@
+{
+  "ages": {
+    "1700": {
+      "w": {"g": "dress", "c": "#e3cf9f", "p": "check", "n": "L", "h": "veil", "e": "#433f49", "r": "bun", "f": "sandal"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "plaster",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "x": ["tab"],
+        "z": "s"
+      },
+      "s": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "shutter",
+        "x": ["lamp"],
+        "z": "s",
+        "sh": 1
+      },
+      "l": {"k": "mule", "c": "#80593c", "l": "sack"},
+      "b": {"k": "schooner"},
+      "say": {
+        "w": [
+          "Vestido sencillo de algodón",
+          "Coarse gingham or calico, with a plain skirt and blouse; a dark mantilla over pinned-back hair, leather sandals, and little or no jewellery.",
+          "B",
+          [67, 68]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Modest, single-storey, thick pale-plastered walls, a tiled pitched roof, central timber door and spaced tall windows with dark stone surrounds; a small street front opens to a patio behind.",
+          "B",
+          [65, 66]
+        ],
+        "s": [
+          "Pulpería",
+          "Single-storey, straight plastered adobe front beneath a tiled pitched roof and projecting eaves; a timber street door, tall spaced windows with dark stone frames, pale walls, wooden shutters and a small iron oil lamp.",
+          "B",
+          [64, 65]
+        ],
+        "l": [
+          "Mule",
+          "Sturdy brown pack mule with a leather aparejo and balanced sacks slung on either side.",
+          "B",
+          [69, 70]
+        ],
+        "b": ["Coastal sailing vessel", "A small wooden ship under sail.", "B", [69, 70]]
+      }
+    },
+    "1960": {
+      "w": {
+        "g": "blouse",
+        "c": "#dbb79c",
+        "l": "skirt",
+        "d": "#8a6a4a",
+        "n": "M",
+        "s": "s",
+        "f": "sandal",
+        "x": [["ear", "#d9a93c"]]
+      },
+      "m": {"g": "shirt", "c": "#efe4c9", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "f": "boot"},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#f7f0e0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["ver"],
+        "z": "s"
+      },
+      "l": {"k": "van", "c": "#7a5236"},
+      "b": {"k": "freighter"},
+      "say": {
+        "w": [
+          "",
+          "Blusa holgada and falda of cotton, or a one-piece calico dress; hair tied back, bareheaded, small earrings, open sandals.",
+          "C",
+          [73, 74]
+        ],
+        "m": [
+          "",
+          "Camisa, plain short-sleeved shirt, and straight jeans or work trousers, often worn and mended; short hair, bareheaded, clean-shaven, rubber boots for farm work.",
+          "B",
+          [74]
+        ],
+        "h": [
+          "Casa de adobe",
+          "Compact, one-storey, three-room home; white or brown earthen walls, small front windows and a door, timber-framed pitched roof of red clay tiles, often a front corredor.",
+          "B",
+          [71, 72]
+        ],
+        "l": [
+          "Carreta de bueyes",
+          "Two yoked oxen pull a wooden two-wheeled cart with a high-sided bed, brown timber and dark iron-rimmed wheels.",
+          "C",
+          [75, 76]
+        ],
+        "b": ["Buque carguero", "Steel-hulled coastal cargo ship.", "C", [75, 76]]
+      }
+    },
+    "2000": {
+      "w": {"g": "jumper", "c": "#efe4c9", "l": "skirt", "d": "#7c5a44", "n": "K", "s": "s", "f": "boot"},
+      "m": {"g": "tee", "c": "#dbb79c", "l": "trouser", "d": "#50719a", "s": "s", "r": "crop", "b": 2},
+      "h": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "wood",
+        "t": "#8a6242",
+        "o": "tiny",
+        "z": "s"
+      },
+      "l": {"k": "artic", "c": "#efe9da"},
+      "b": {"k": "box"},
+      "say": {
+        "w": [
+          "Blusa",
+          "Western-cut short-sleeved blouse with a straight or A-line skirt to the knee, often black or another nontraditional color; a chumpa or sweater and rubber boots occur; tapado is often omitted.",
+          "A",
+          [77]
+        ],
+        "m": [
+          "Camiseta",
+          "Cotton short-sleeved T-shirt with chinos or jeans and low-cut shoes; bareheaded, short hair, clean-shaven or lightly bearded.",
+          "C",
+          [78, 79]
+        ],
+        "h": [
+          "Casa de adobe",
+          "One-storey, three-room rural dwelling, compact rectangular plan, thick earth walls, timber roof with clay tiles, one exterior door and two small front windows; brown earth and red-orange tiles.",
+          "B",
+          [72]
+        ],
+        "l": ["Camión articulado", "Tractor unit hauling a freight semitrailer.", "B", [80, 81]],
+        "b": ["", "Buque de carga or container ship through Puerto Cortés.", "B", [80, 81]]
+      }
+    }
+  },
+  "pages": {
+    "0": {
+      "in": "store",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "tin",
+        "c": "#f6eedc",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "sash",
+        "z": "l"
+      },
+      "who": [{"g": "point", "h": "tool", "w": 0}, {"g": "serve", "h": "scroll", "w": 0}, {"g": "point", "h": "tool", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#8a6a4a"},
+      "sex": "m",
+      "th": ["presswork", "crate", "ink", "newspaper"],
+      "sky": "day",
+      "snd": ["chairs", "paper"],
+      "nm": "Imprenta de Ignacio Beteta, Guatemala City",
+      "wd": "GAZETA DE GUATEMALA",
+      "at": [15.917, -85.953],
+      "say": {
+        "p": [
+          "Imprenta de Ignacio Beteta, Guatemala City",
+          "One-storey, wide, whitewashed stucco front, thick walls, red-tile roof, a central door and tall spaced windows; low houses continue on both sides, facing a broad, straight street of hard-packed earth.",
+          "B",
+          [28, 29]
+        ],
+        "w": [
+          "Two male workers",
+          "The beater inks the type; the puller lays paper and draws the press bar. Both wear white linen shirts, dark wool chupas, knee breeches, wool stockings, leather shoes, tied-back hair and plain dark hats; each holds his tool.",
+          "C",
+          [30, 31]
+        ],
+        "t": [
+          "Gazeta de Guatemala",
+          "Folded, unbound, eight-page weekly, forearm-wide, cream rag paper, black Spanish movable type, uppercase masthead and dated imprint.",
+          "C",
+          [28, 30]
+        ],
+        "x": [0, "12 September 1799; Trujillo; schooner Reyna Luisa.", [32, 33]]
+      }
+    },
+    "1": {
+      "in": "chapel",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "f": 1,
+        "w": "mudbrick",
+        "c": "#dfd0b0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "z": "l"
+      },
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "official"}, {"g": "point", "w": 0}],
+      "pm": {"g": "shirt", "c": "#ebe0c5", "l": "breeches", "d": "#ece1c8", "x": [["frock", "#433f49"], ["vest", "#5f6672"]]},
+      "sex": "m",
+      "th": ["book", "ink", "lamp", "pot"],
+      "sky": "grey",
+      "snd": ["pen", "paper", "birds"],
+      "nm": "Caxa Real, Comayagua",
+      "wd": "Población de la Provincia de Honduras",
+      "at": [14.456, -87.64],
+      "say": {
+        "p": [
+          "Caxa Real, Comayagua",
+          "A broad, one-storey rectangular government front of plastered adobe beneath red clay tiles, with two entrances and tall, evenly spaced openings; the cathedral and Cabildo stood nearby, along a level plaza block.",
+          "B",
+          [34, 35]
+        ],
+        "w": [
+          "",
+          "One male provincial official sits forward, writing the report. He wears a white linen shirt, dark wool coat and waistcoat, knee breeches, pale stockings and buckled leather shoes.",
+          "C",
+          [34, 36]
+        ],
+        "t": [
+          "Matrícula de 1801",
+          "Feather quill, iron-gall ink in a small pot, broad wooden table and a tallow candle in a metal holder.",
+          "C",
+          [37, 38]
+        ],
+        "x": [0, "Enrollment 1801; report to the Crown by 1804.", [37, 39]]
+      }
+    },
+    "2": {
+      "in": "palace",
+      "b": {
+        "n": 1,
+        "p": "court",
+        "f": 1,
+        "w": "mud",
+        "c": "#eddfc0",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "m"
+      },
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "clerk"}, {"g": "point", "h": "pot", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#ebe0c5",
+        "l": "breeches",
+        "d": "#8a6a4a",
+        "x": [["frock", "#433f49"], ["vest", "#5f6672"], ["neck", "#ccd2b3"]]
+      },
+      "sex": "m",
+      "th": ["letter", "ink", "pot"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["pen", "paper", "steps", "birds"],
+      "nm": "Caxa Real, Comayagua",
+      "wd": "el Café es de tan excelente calidad",
+      "at": [14.456, -87.64],
+      "say": {
+        "p": [
+          "Caxa Real, Comayagua",
+          "Low one-storey royal office, with a straight, pale plaster frontage about five metres high; adobe mixed with fired brick, tall evenly spaced openings, timber eaves, red clay-tile gabled roof, central door to a courtyard; continuous neighboring façades and a level hard-earth threshold.",
+          "B",
+          [40, 35]
+        ],
+        "w": [
+          "",
+          "The male clerk sits at the table, leaning over the register and writing with his right hand. White linen shirt, dark wool coat and waistcoat, knee breeches, stockings, buckled leather shoes, neckcloth.",
+          "C",
+          [41, 42]
+        ],
+        "t": [
+          "Anguiano’s 1801 matrícula, reported in 1804",
+          "Feather quill, black ink in a small pot, plain wooden writing table.",
+          "C",
+          [39, 43]
+        ],
+        "x": [0, "Survey in 1801; report in 1804.", [39, 43]]
+      }
+    },
+    "3": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "tile",
+        "t": "#b4573a",
+        "o": "tiny",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "who": [{"g": "plant", "h": "plant", "w": 0, "r": "planter"}, {"g": "walk", "h": "sack", "w": 0}],
+      "pm": {"g": "shirt", "c": "#cbbfd0", "l": "baggy", "d": "#8a6a4a", "f": "bare"},
+      "sex": "m",
+      "no": ["pulper"],
+      "th": ["seedling", "mule"],
+      "l_l": {"k": "mule", "c": "#80593c"},
+      "sky": "day",
+      "wx": ["rain", "wet"],
+      "snd": ["hoe", "leaves", "paper", "birds"],
+      "nm": "Peña Blanca, Colinas, Santa Bárbara",
+      "at": [15.041, -88.302],
+      "say": {
+        "p": [
+          "Peña Blanca, Colinas, Santa Bárbara",
+          "Gently sloping family plot with scattered shade trees; a low, one-storey bahareque farmhouse, about 11 by 5.5 metres, earthen floor, timber posts, front corridor, plank door and small windows, clay-tile gable roof, pale mud walls, bare-earth yard.",
+          "C",
+          [39, 44]
+        ],
+        "w": [
+          "",
+          "One male planter sets the seedlings. He wears a plain cotton shirt and loose wide cotton trousers, bare feet, head uncovered, short dark hair; he holds a young coffee plant and a hoe.",
+          "B",
+          [39, 45]
+        ],
+        "x": [0, "1835, Peña Blanca, Colinas; plants brought from Casa Quemada, Cortés.", [39, 46]]
+      }
+    },
+    "4": {
+      "in": "hall",
+      "b": {
+        "n": 1,
+        "p": "rect",
+        "w": "concrete",
+        "c": "#eddfc0",
+        "r": "flat",
+        "o": "wide",
+        "x": ["col", "orn", "stp"],
+        "z": "l"
+      },
+      "fr": 1,
+      "who": [{"g": "write", "h": "pen", "w": 0, "r": "secretary"}, {"g": "point", "h": "pot", "w": 0, "r": "officer"}],
+      "pm": {"g": "shirt", "c": "#f6f0e1", "l": "trouser", "d": "#8a5a38"},
+      "sex": "m",
+      "th": ["scroll", "book", "newspaper", "ink"],
+      "sky": "late",
+      "snd": ["paper", "pen", "voices", "chairs"],
+      "nm": "Palacio Legislativo, Tegucigalpa",
+      "sg": "IHCAFE",
+      "wd": "LEY ORGANICA DEL INSTITUTO HONDURENO DEL CAFE",
+      "at": [14.072, -87.192],
+      "say": {
+        "p": [
+          "Palacio Legislativo, Tegucigalpa",
+          "A broad, low-rise modern concrete block, its hemicycle above forty pillars clad in ornamental aluminum; pale marble front stairs and bronze rails lead to the entrance. Horizontal windows face a hard plaza.",
+          "B",
+          [47, 48]
+        ],
+        "w": [
+          "",
+          "Deputies sit in the hemicycle; the presiding officer directs proceedings while the secretary handles the decree. The men wear dark wool suits, white shirts, ties, pressed trousers and polished leather shoes.",
+          "C",
+          [47, 48]
+        ],
+        "t": [
+          "",
+          "Decree No. 83: a folded, folio-size official gazette sheet, cream paper with dense black Spanish type, held open like a book beside the secretary; its printed title is smaller than a person's torso.",
+          "C",
+          [47]
+        ],
+        "x": [0, "1970; congressional approval 9 December, sanction 18 December.", [47, 49]]
+      }
+    },
+    "5": {
+      "out": "farm",
+      "b": {
+        "n": 1,
+        "p": "row",
+        "w": "mud",
+        "c": "#b0835a",
+        "r": "gable",
+        "m": "thatch",
+        "t": "#cda45c",
+        "o": "shutter",
+        "x": ["yard"],
+        "z": "s"
+      },
+      "fr": 1,
+      "who": [{"g": "hoe", "h": "blade", "w": 0, "r": "farmer"}, {"g": "point", "w": 0}],
+      "pm": {
+        "g": "shirt",
+        "c": "#433f49",
+        "l": "trouser",
+        "d": "#433f49",
+        "s": "s",
+        "h": "straw",
+        "e": "#dcbd7c",
+        "f": "boot"
+      },
+      "sex": "m",
+      "th": ["branch"],
+      "sky": "storm",
+      "wx": ["wet"],
+      "snd": ["steps", "water", "leaves"],
+      "nm": "Mico Quemado, above El Progreso, Yoro",
+      "at": [15.367, -87.747],
+      "say": {
+        "p": [
+          "Mico Quemado, above El Progreso, Yoro",
+          "Coffee plots climb a steep, wooded ridge; a one-storey bahareque-and-mud hut, thatch roof, small shuttered windows and packed-earth yard stands beside a narrow dirt track. A slide scar exposes wet brown soil.",
+          "B",
+          [50, 23]
+        ],
+        "w": [
+          "",
+          "One smallholder checks a damaged coffee bush beside the path, machete at his belt. He wears a faded cotton shirt, dark trousers, straw-brimmed hat and rubber boots; short hair, sleeves rolled, no ornament.",
+          "C",
+          [50, 51]
+        ],
+        "t": [
+          "Mico Quemado coffee slope",
+          "Leafy shrubs occupy a steep, wooded hillside, interrupted by raw brown landslide scars; loosened soil and stones run downslope, leaving gaps in the coffee rows. Leaves stay rain-dark green, not frosted.",
+          "B",
+          [50, 23]
+        ],
+        "x": [1, "1998; FAO put coffee losses above 20% of expected production, not 80%.", [52, 53]]
+      }
+    },
+    "6": {
+      "out": "farm",
+      "who": [{"g": "serve", "h": "cup"}, {"g": "drink", "h": "cup", "r": "judge"}, {"g": "serve", "h": "box"}],
+      "th": ["cups"],
+      "sky": "day",
+      "wx": ["wet"],
+      "snd": ["cups", "type", "voices", "paper"],
+      "nm": "Finca El Pezote, Lepaera, Lempira",
+      "wd": "Taza de Excelencia",
+      "at": [14.815, -88.593],
+      "say": {
+        "p": [
+          "Finca El Pezote, Lepaera, Lempira",
+          "At 1,560 metres, coffee shrubs follow uneven green slopes beneath scattered shade trees; narrow earth paths cut the hillside, with wooded ridges beyond.",
+          "B",
+          [54, 55]
+        ]
+      }
+    },
+    "7": {
+      "out": "farm",
+      "who": [
+        {"g": "read", "h": "scroll", "r": "delegate"},
+        {"g": "serve", "h": "sack", "r": "farmer"},
+        {"g": "point", "h": "pot"}
+      ],
+      "th": ["certificate", "stamp", "sack"],
+      "sky": "day",
+      "snd": ["paper", "fire", "steps", "beans"],
+      "nm": "Café Marcala highlands, Marcala, La Paz",
+      "wd": "Café de Marcala",
+      "at": [14.148, -88.024],
+      "say": {
+        "p": [
+          "Café Marcala highlands, Marcala, La Paz",
+          "A high valley ringed by steep green Montecillos slopes; coffee plants climb irregular ground among shade trees, with pine-covered ridges behind and earth paths below.",
+          "B",
+          [58, 59]
+        ],
+        "t": [
+          "Café de Marcala registration",
+          "One rectangular paper certificate, pale stock with black type and official seal, hand-sized beside an adult; a coarse jute sack holds green beans, without a DOP mark before certified exports began.",
+          "C",
+          [60, 61]
+        ]
+      }
+    }
+  },
+  "f": [
+    [1799, 1821, "flag-of-spain-17851873-18751931", "Spanish Crown", 0],
+    [1822, 1823, "bandera-del-primer-imperio-mexicano", "First Mexican Empire", 0],
+    [1823, 1824, "flag-of-the-united-provinces-of-central-america", "United Provinces of Central America", 0],
+    [1824, 1835, "flag-of-the-federal-republic-of-central-america", "Federal Republic of Central America", 0],
+    [1970, 1998, "flag-of-honduras-19492022", "National flag of Honduras", 0],
+    [
+      2022,
+      2026,
+      "flag-of-honduras-20222026",
+      "Honduran national flag, turquoise-blue, white and turquoise-blue triba",
+      0
+    ]
+  ]
+}

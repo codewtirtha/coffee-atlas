@@ -1,0 +1,647 @@
+{
+  "iso": "PK",
+  "name": "Pakistan",
+  "region": "Asia",
+  "sub": "Southern Asia",
+  "grows": "trial",
+  "culture": "Pakistan is overwhelmingly a tea-drinking nation, with chai and doodh patti as daily beverages. Coffee has a young urban café culture, with specialty roasters emerging in Karachi and Lahore since the late 2010s. Domestic cultivation is a 21st-century experiment in the northern mountains, not a historical tradition.",
+  "cultureSrc": "https://www.javawithoutborders.com/coffee-in-pakistan/",
+  "growing": "Pre-commercial: no meaningful commercial coffee production; FAO records no green-coffee production data for Pakistan (2024). Experimental Arabica plantings exist in Kaghan and Swat valleys (KPK), with trials in Azad Kashmir and Ziarat (Balochistan).",
+  "growingSrc": "https://ourworldindata.org/grapher/coffee-bean-production",
+  "capital": "Islamabad",
+  "lang": "ur-PK",
+  "top": 5395,
+  "beans": [
+    {
+      "n": "Bourbon",
+      "sp": "Arabica",
+      "where": "Kaghan and Swat valleys, KPK",
+      "note": "Primary introduction; suited to mountain slopes; moderate yields and quality cups at altitude",
+      "src": "https://vauldt.github.io/all-about-coffee/coffee/coffee-geography/pakistan/",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Arabica",
+      "where": "Kaghan and Swat valleys, KPK",
+      "note": "Present in early experimental plantings; lower yield; quality benchmark",
+      "src": "https://vauldt.github.io/all-about-coffee/coffee/coffee-geography/pakistan/",
+      "shape": "typica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Arabica (hybrid)",
+      "where": "Kaghan and Swat valleys, KPK",
+      "note": "Introduced for rust resistance and higher yield; cup quality inferior to Bourbon",
+      "src": "https://vauldt.github.io/all-about-coffee/coffee/coffee-geography/pakistan/",
+      "shape": "arabica",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:pk-edb1f275",
+      "n": "Chai Espresso Coffee",
+      "ing": "Instant coffee, caster sugar, hot water, milk, tea bag.",
+      "how": "Beat coffee base frothy, boil milk and tea, add base, whisk and serve hot.",
+      "src": "https://foodfusion.com/recipe/coffee-4-ways/"
+    },
+    {
+      "id": "recipe:pk-eab447b1",
+      "n": "Cold Coffee",
+      "ing": "4 cups cold milk, 1 cup boiling water, 6 tsp instant coffee, 4 Tbsp cream, 3 Tbsp sugar, crushed ice",
+      "how": "Dissolve coffee and sugar in boiling water, cool, blend with milk, add cream and ice, blend until frothy, serve chilled",
+      "src": "https://www.kamli.com/recipes/313/cold-coffee.html"
+    },
+    {
+      "id": "recipe:pk-ac2f7542",
+      "n": "Cookie & Cream Coffee",
+      "ing": "Instant coffee, sugar, hot water, milk, crushed cream biscuits.",
+      "how": "Boil milk with crushed biscuit, add beaten coffee base, whisk until frothy.",
+      "src": "https://foodfusion.com/recipe/coffee-4-ways/"
+    },
+    {
+      "id": "recipe:pk-928f1732",
+      "n": "Masala Coffee",
+      "ing": "3 cups water, 3 cups milk, 3 Tbsp ground coffee, 6 Tbsp sugar, 5 cardamom pods, 1 cinnamon stick",
+      "how": "Boil water and milk, add spices and coffee, boil 3–4 minutes, strain, re-boil, and pour between pans until thick and creamy",
+      "src": "https://hamariweb.com/recipes/masala_coffee_by_chef_fauzia_rid5142.aspx"
+    },
+    {
+      "id": "recipe:pk-24a6f457",
+      "n": "Matka (Tandoori) Coffee",
+      "ing": "½ cup caster sugar, ¼ cup instant coffee, 3 Tbsp hot water, ½ litre milk, soaked clay pot",
+      "how": "Beat sugar, coffee and water into a frothy base; boil milk, add base, pour into a heated soaked clay pot and serve hot",
+      "src": "https://foodfusion.com/recipe/matka-coffee/"
+    },
+    {
+      "id": "recipe:pk-e8eed1bc",
+      "n": "Mocha Coffee",
+      "ing": "Milk, chocolate, cocoa, instant coffee, sugar, hot water.",
+      "how": "Boil milk, add chocolate and cocoa, then beaten coffee base; whisk and serve.",
+      "src": "https://foodfusion.com/recipe/coffee-4-ways/"
+    },
+    {
+      "id": "recipe:pk-b36ba106",
+      "n": "Pakistani Coffee with Cinnamon & Cardamom",
+      "ing": "3 cups water, 3 cups milk, 1 cinnamon stick, 5 cracked cardamom pods, 3 Tbsp coffee, sugar to taste",
+      "how": "Simmer 10 minutes, then ladle and pour from up high repeatedly to aerate; strain and serve with a cinnamon stick",
+      "src": "https://globaltableadventure.com/recipe/pakistani-coffee-with-cinnamon-cardamom/"
+    },
+    {
+      "id": "recipe:pk-56628cab",
+      "n": "Pakistani-style Cappuccino",
+      "ing": "Milk, beaten instant-coffee base.",
+      "how": "Boil milk, add 2-3 tbsp coffee base, whisk until frothy and sprinkle coffee.",
+      "src": "https://foodfusion.com/recipe/coffee-4-ways/"
+    },
+    {
+      "id": "recipe:pk-95105f5d",
+      "n": "Phitti Hui (Whipped) Coffee",
+      "ing": "¼ cup instant coffee, 6 Tbsp caster sugar, 6 Tbsp boiled water, plus milk and water to serve",
+      "how": "Beat coffee, sugar and water into a mousse, then add a dollop to a mug with boiling water and milk to taste",
+      "src": "https://www.flourandspiceblog.com/phitti-hui-coffee-whipped-coffee-pakistani-latte/"
+    },
+    {
+      "id": "recipe:pk-3ad36375",
+      "n": "Spanish Latte",
+      "ing": "Condensed milk, full-cream milk, instant coffee or espresso, hot water.",
+      "how": "Warm and foam milk, dissolve strong coffee, layer condensed milk, milk, foam and coffee.",
+      "src": "https://spiceistry.com/ur/drinks/spanish-latte/"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Matka (clay pot)",
+      "use": "Soaked clay vessel heated over flame to serve tandoori/matka coffee",
+      "src": "https://foodfusion.com/recipe/matka-coffee/",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "matka"
+    },
+    {
+      "n": "Jebena",
+      "use": "Handcrafted clay pot used to simmer and pour Ethiopian-style coffee at Habesha",
+      "src": "https://www.youlinmagazine.com/article/from-the-horn-of-africa-to-bahria-town-habesha-caf%C3%A9-brings-centuries-of-coffee-culture-to-rawalpindi/MzM4OA==",
+      "m": "jebena"
+    },
+    {
+      "n": "V60 pour-over",
+      "use": "Manual pour-over brewing used at specialty cafés such as LUNA and FLOC",
+      "src": "https://yaafta.com/blog/best-20-coffee-shops-in-karachi",
+      "std": "Hario V60",
+      "m": "v60"
+    },
+    {
+      "n": "La Marzocco espresso machine",
+      "use": "Espresso machine used to pull double shots at Baraza Coffee",
+      "src": "https://barazacoffee.com/",
+      "std": "Espresso machine",
+      "m": "espresso"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:pk-floc_for_the_love_of_coffee-karachi",
+      "n": "FLOC (For the Love of Coffee)",
+      "city": "Karachi",
+      "kind": "Third-wave specialty café",
+      "t": "cafe",
+      "why": "Karachi's coffee-focused, pour-over specialist rather than a big café menu",
+      "order": "Pour-over or a milk-based specialty coffee",
+      "addr": "Zamzama Commercial Lane 10, DHA Phase 5, Karachi",
+      "x": -0.886,
+      "y": -3.268,
+      "lat": 24.81876,
+      "lon": 67.03954,
+      "prec": "venue",
+      "hours": "Open late",
+      "bus": "Zamzama Commercial Area DHA (240 m)",
+      "said": "Consistently pointed to as one of Karachi's most coffee-focused spots, known for pour-over and a quieter third-wave setup.",
+      "saidSrc": "https://yaafta.com/blog/best-20-coffee-shops-in-karachi",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=24.818757%2C67.039538",
+      "src": "https://yaafta.com/blog/best-20-coffee-shops-in-karachi"
+    },
+    {
+      "id": "venue:pk-kaf_coffee-islamabad",
+      "n": "KAF Coffee",
+      "city": "Islamabad",
+      "kind": "Roaster and café",
+      "t": "roastery",
+      "why": "Islamabad in-house roaster since 2018, also serving Arabic kahwa with dates",
+      "order": "Flat white or Spanish iced latte",
+      "addr": "Block 7, Roomy Signature Hotel, Super Market, Agha Khan Rd, F-6 Markaz, Islamabad 44000",
+      "x": 2.114,
+      "y": 1.957,
+      "lat": 33.72875,
+      "lon": 73.07538,
+      "prec": "venue",
+      "hours": "Daily 8 AM – 11 PM",
+      "web": "https://instagram.com/kaf_pk",
+      "said": "My favourite coffee in Pakistan; the flat white is super smooth and creamy, a great stop before heading into the mountains.",
+      "saidSrc": "https://wanderlog.com/place/details/7787839/kaf-coffee",
+      "g": "B",
+      "since": 2018,
+      "map": "https://www.google.com/maps/search/?api=1&query=33.728745%2C73.075378",
+      "src": "https://wanderlog.com/place/details/7787839/kaf-coffee"
+    },
+    {
+      "id": "venue:pk-artisan_coffee_roasters-lahore",
+      "n": "Artisan Coffee Roasters",
+      "city": "Lahore",
+      "kind": "Roaster and café",
+      "t": "roastery",
+      "why": "Lahore's most-recommended roaster on Reddit, roasting its own beans with the lowest latte prices",
+      "order": "Spanish latte or iced Philadelphia cheese latte",
+      "addr": "77 T Block, DHA Phase 2, Lahore",
+      "x": 2.828,
+      "y": 0.679,
+      "lat": 31.48382,
+      "lon": 74.40851,
+      "prec": "street",
+      "hours": "8 AM – 11 PM",
+      "bus": "Bhutta Chowk (530 m)",
+      "said": "Reddit's answer to best coffee in Lahore; they take it the most seriously and have the cheapest latte on the list.",
+      "saidSrc": "https://www.lahoreeatery.com/blogs/lahore-food-guide/best-coffee-lahore",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Artisan%20Coffee%20Roasters%2C%2077%20T%20Block%2C%20DHA%20Phase%202%2C%20Lahore%2C%20Pakistan",
+      "src": "https://www.lahoreeatery.com/blogs/lahore-food-guide/best-coffee-lahore"
+    },
+    {
+      "id": "venue:pk-tribal_cafe-lahore",
+      "n": "Tribal Cafe",
+      "city": "Lahore",
+      "kind": "Specialty coffee café",
+      "t": "cafe",
+      "why": "Neighbourhood roastery in DHA Phase 6 roasting beans in-house and open 18 hours daily",
+      "order": "Shaken espresso or cortado with a chocolate fudge brownie",
+      "addr": "9C, Street 9, DHA Phase 6, Lahore, 54000",
+      "x": 2.852,
+      "y": 0.673,
+      "lat": 31.471,
+      "lon": 74.45512,
+      "prec": "street",
+      "hours": "Mon–Wed 10AM–2AM; Thu–Sun 10AM–3AM",
+      "web": "https://tribal.cafe/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Tribal%20Cafe%2C%209C%2C%20Street%209%2C%20DHA%20Phase%206%2C%20Lahore%2C%2054000%2C%20Pakistan",
+      "src": "https://tribal.cafe/"
+    },
+    {
+      "id": "venue:pk-baraza_coffee-lahore",
+      "n": "Baraza Coffee",
+      "city": "Lahore",
+      "kind": "Specialty coffee house",
+      "t": "cafe",
+      "why": "Directly sourced single-origin beans from Ethiopia, Colombia and Kenya, brewed on La Marzocco",
+      "order": "Ethiopian pour-over or the nitro float cold brew",
+      "addr": "Faishon Avenue, Gulberg, Lahore, Punjab 54000",
+      "x": 2.779,
+      "y": 0.725,
+      "lat": 31.56568,
+      "lon": 74.31418,
+      "prec": "city",
+      "web": "https://barazacoffee.com/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Baraza%20Coffee%2C%20Faishon%20Avenue%2C%20Gulberg%2C%20Lahore%2C%20Punjab%2054000%2C%20Pakistan",
+      "src": "https://barazacoffee.com/"
+    },
+    {
+      "id": "venue:pk-habesha_cafe-rawalpindi",
+      "n": "Habesha Café",
+      "city": "Rawalpindi",
+      "kind": "Ethiopian coffee ceremony venue",
+      "t": "heritage",
+      "why": "Pakistan's first dedicated Ethiopian coffee café, offering the traditional ceremony with hand-roasted beans",
+      "order": "Full three-round Ethiopian ceremony (Abol, Tona, Baraka) with single-origin Yirgacheffe",
+      "addr": "Bahria Town Phase 7, Rawalpindi",
+      "x": 2.107,
+      "y": 1.877,
+      "lat": 33.59155,
+      "lon": 73.05372,
+      "prec": "city",
+      "reach": "Tucked in Bahria Town's Intellectual Village between Islamabad and Rawalpindi",
+      "said": "An immersive hour-long ritual of beans roasted and steamed in a clay jebena before your eyes; earthy, citrus coffee served in flag-emblazoned cups.",
+      "saidSrc": "https://zakikhalid.substack.com/p/experiencing-ethiopian-coffee-in",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Habesha%20Caf%C3%A9%2C%20Bahria%20Town%20Phase%207%2C%20Rawalpindi%2C%20Pakistan",
+      "src": "https://www.youlinmagazine.com/article/from-the-horn-of-africa-to-bahria-town-habesha-caf%C3%A9-brings-centuries-of-coffee-culture-to-rawalpindi/MzM4OA=="
+    },
+    {
+      "id": "venue:pk-luna_coffee-karachi",
+      "n": "LUNA Coffee",
+      "city": "Karachi",
+      "kind": "Late-night specialty café",
+      "t": "cafe",
+      "why": "A 24-hour specialty coffee destination covering Spanish lattes, V60 and matcha",
+      "order": "Spanish latte or V60",
+      "addr": "DHA Phase 8, Karachi",
+      "x": -0.895,
+      "y": -3.247,
+      "lat": 24.85468,
+      "lon": 67.02071,
+      "prec": "city",
+      "hours": "24 hours",
+      "said": "One of Karachi's largest review followings; a rare genuine late-night specialty option, though some flag steep pricing.",
+      "saidSrc": "https://yaafta.com/blog/best-20-coffee-shops-in-karachi",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=LUNA%20Coffee%2C%20DHA%20Phase%208%2C%20Karachi%2C%20Pakistan",
+      "src": "https://yaafta.com/blog/best-20-coffee-shops-in-karachi"
+    },
+    {
+      "id": "venue:pk-red_berry_roasters-lahore",
+      "n": "Red Berry Roasters",
+      "city": "Lahore",
+      "kind": "Specialty roaster",
+      "t": "roastery",
+      "why": "Specialty roaster where you can buy beans and have them ground to order",
+      "order": "Iced Spanish latte; ask which bean is on today",
+      "addr": "119 P Mini Market, Gulberg 2, Lahore",
+      "x": 2.779,
+      "y": 0.725,
+      "lat": 31.56568,
+      "lon": 74.31418,
+      "prec": "city",
+      "hours": "8 AM – 1 AM",
+      "said": "Called 'most legit' on Reddit; its specialty beans hold up against coffee abroad, per Dubai and US visitors.",
+      "saidSrc": "https://www.lahoreeatery.com/blogs/lahore-food-guide/best-coffee-lahore",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Red%20Berry%20Roasters%2C%20119%20P%20Mini%20Market%2C%20Gulberg%202%2C%20Lahore%2C%20Pakistan",
+      "src": "https://www.lahoreeatery.com/blogs/lahore-food-guide/best-coffee-lahore"
+    },
+    {
+      "id": "venue:pk-kaffekos-lahore",
+      "n": "Kaffekos",
+      "city": "Lahore",
+      "kind": "Nordic-style café",
+      "t": "cafe",
+      "why": "Brings a Norwegian 'kos' concept and exclusively Italian Hausbrandt coffee to Lahore",
+      "order": "Capo cappuccino or Milan mocha",
+      "addr": "Grand Park Block A, Phase 1, Johar Town, Lahore",
+      "x": 2.779,
+      "y": 0.725,
+      "lat": 31.56568,
+      "lon": 74.31418,
+      "prec": "city",
+      "hours": "Daily 7:00 AM – 3:00 AM",
+      "web": "https://kaffekos.pk/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Kaffekos%2C%20Grand%20Park%20Block%20A%2C%20Phase%201%2C%20Johar%20Town%2C%20Lahore%2C%20Pakistan",
+      "src": "https://kaffekos.pk/index.md"
+    },
+    {
+      "id": "venue:pk-nomad_coffee_studio-karachi",
+      "n": "Nomad Coffee Studio",
+      "city": "Karachi",
+      "kind": "Specialty roastery",
+      "t": "roastery",
+      "why": "Karachi roastery sourcing traceable microlots and exotic Colombian ferments for the specialty market",
+      "order": "Single-origin filter or house espresso blend",
+      "addr": "32 Korangi Industrial Area, Sector 19, adjacent Nelson Paints, Singer Chowrangi, Karachi 74900",
+      "x": -0.895,
+      "y": -3.247,
+      "lat": 24.85468,
+      "lon": 67.02071,
+      "prec": "city",
+      "hours": "Mon–Fri 10 AM – 5 PM",
+      "web": "https://nomadcoffeestudio.com/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Nomad%20Coffee%20Studio%2C%2032%20Korangi%20Industrial%20Area%2C%20Sector%2019%2C%20adjacent%20Nelson%20Paints%2C%20Singer%20Chowrangi%2C%20Karachi%2074900%2C%20Pakistan",
+      "src": "https://nomadcoffeestudio.com/pages/contact"
+    }
+  ],
+  "towns": [
+    ["Lahore", 2.797, 0.721, 13004135],
+    ["Karachi", -0.901, -3.243, 11624219],
+    ["Rawalpindi", 2.104, 1.88, 3357612],
+    ["Islamabad", 2.099, 1.952, 601600],
+    ["Sahiwal", 1.788, 0.922, 538344]
+  ],
+  "num": {
+    "imports": [
+      ["2014", 1099.0],
+      ["2015", 757.0],
+      ["2016", 728.0],
+      ["2017", 1580.0],
+      ["2018", 1376.0],
+      ["2019", 1409.0],
+      ["2020", 1295.0],
+      ["2021", 1487.0],
+      ["2022", 1576.0],
+      ["2023", 1615.0]
+    ],
+    "per_capita_consumption": [["2019", 0.01], ["2020", 0.01], ["2021", 0.01], ["2022", 0.01]]
+  },
+  "numSrc": "https://coffeeboard.gov.in/Database/DATABASE3_JULY2024.pdf",
+  "customs": [
+    {
+      "n": "Café status culture",
+      "d": "Urban café visits often signal modernity and affluence; Lahore drinkers treat coffee as social, not morning fuel.",
+      "src": "https://purehost.bath.ac.uk/ws/portalfiles/portal/369804358/368639026_Redacted.pdf"
+    },
+    {
+      "n": "Chai first",
+      "d": "Tea remains the default guest drink; asking for coffee is acceptable but can read as modern or café-oriented.",
+      "src": "https://purehost.bath.ac.uk/ws/portalfiles/portal/369804358/368639026_Redacted.pdf"
+    },
+    {
+      "n": "Evening gathering",
+      "d": "Cafés are usually fuller in evening; coffee is for friends, discussion and socialising rather than solo office coffee.",
+      "src": "https://purehost.bath.ac.uk/ws/portalfiles/portal/369804358/368639026_Redacted.pdf"
+    },
+    {
+      "n": "Gentle insistence",
+      "d": "Hosts repeatedly offer more; a polite “bas, shukriya” may need repetition.",
+      "src": "https://www.urducraft.com/learn/food"
+    },
+    {
+      "n": "North-west qehwa hospitality",
+      "d": "In north-west tea houses, small cups are refilled continuously; leaving a little signals enough.",
+      "src": "https://dailylife.pk/food/chai-culture-in-pakistan/"
+    },
+    {
+      "n": "Sweet milky coffee",
+      "d": "Pakistanis commonly prefer milky, sweet, creamy drinks such as cappuccino, latte and mocha.",
+      "src": "https://gulfnews.com/world/asia/pakistan/coffee-culture-is-on-every-lip-1.1965199"
+    }
+  ],
+  "words": [
+    {
+      "n": "Bun / بن",
+      "d": "Unroasted coffee bean; roasted bean is qahwa in older usage.",
+      "use": "Use when discussing beans, not ordering a cup.",
+      "src": "https://www.express.pk/story/2742484/zabaan-fehmi-number-233-qahwe-se-coffee-tak-2742484"
+    },
+    {
+      "n": "Cheeni / چینی",
+      "d": "Sugar; commonly added to coffee and tea.",
+      "use": "Ask for extra or none.",
+      "src": "https://www.urducraft.com/learn/food"
+    },
+    {
+      "n": "Doodh / دودھ",
+      "d": "Milk; the usual addition to Pakistani coffee.",
+      "use": "Specify milk amount or type.",
+      "src": "https://www.urducraft.com/learn/food"
+    },
+    {
+      "n": "Kafi / کافی",
+      "d": "Coffee; the standard modern word in cafés and homes.",
+      "use": "Basic order: “kafi”.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENUR/ENUR031.HTM"
+    },
+    {
+      "n": "Kafi doodh ke sath",
+      "d": "Coffee with milk.",
+      "use": "Order when you want milk added.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENUR/ENUR031.HTM"
+    },
+    {
+      "n": "Meharbaani / مہربانی",
+      "d": "Please or kindness; softens an order.",
+      "use": "Append to drink requests.",
+      "src": "https://www.urducraft.com/learn/food"
+    },
+    {
+      "n": "Mujhe kafi chahiye",
+      "d": "I would like coffee.",
+      "use": "Polite café or home request.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENUR/ENUR031.HTM"
+    },
+    {
+      "n": "Qahwa / قہوہ",
+      "d": "Older word for coffee; now often means green or herbal tea in Pakistan.",
+      "use": "Historical or regional reference, not a reliable café order for bean coffee.",
+      "src": "https://www.express.pk/story/2742484/zabaan-fehmi-number-233-qahwe-se-coffee-tak-2742484"
+    },
+    {
+      "n": "Qahwakhana / قہوہ خانہ",
+      "d": "Coffeehouse or place where coffee drinkers gather.",
+      "use": "Describes a coffeehouse, not a drink.",
+      "src": "https://www.express.pk/story/2742484/zabaan-fehmi-number-233-qahwe-se-coffee-tak-2742484"
+    },
+    {
+      "n": "Shukar ke sath",
+      "d": "With sugar, please.",
+      "use": "Add to any coffee order.",
+      "src": "https://www.goethe-verlag.com/book2/EN/ENUR/ENUR031.HTM"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Lahore Coffee Festival",
+      "d": "Recurring café-culture festival with local roasters, baristas and specialty cafés.",
+      "when": "December",
+      "m": 12,
+      "city": "Lahore",
+      "x": 2.797,
+      "y": 0.721,
+      "src": "https://thingstodoinlahore.com/events/"
+    },
+    {
+      "n": "Pakistan AeroPress Championship 2025",
+      "d": "First official Pakistani AeroPress competition with World AeroPress Championship.",
+      "when": "November 2025",
+      "m": 11,
+      "city": "Lahore",
+      "x": 2.797,
+      "y": 0.721,
+      "src": "https://worldaeropresschampionship.com/pages/pakistan"
+    },
+    {
+      "n": "Pakistan AeroPress Championship 2026",
+      "d": "Second national AeroPress championship co-hosted by SCAFE and Red Berry Roasters.",
+      "when": "September 2026",
+      "m": 9,
+      "city": "Lahore",
+      "x": 2.797,
+      "y": 0.721,
+      "src": "https://scafe.pk/pages/pakistan-aeropress-championship-2026"
+    },
+    {
+      "n": "Pakistan Coffee Festival",
+      "d": "Community festival with roasters, tastings, latte-art competition and workshops.",
+      "when": "November 2023",
+      "m": 11,
+      "city": "Lahore",
+      "x": 2.797,
+      "y": 0.721,
+      "src": "https://www.linkedin.com/posts/coffeewagera_pakistan-coffee-festival-now-happening-on-activity-7113047915949928448-CxwZ"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Mid-range cappuccino",
+      "p": "PKR 550-800",
+      "y": 2026,
+      "city": "Karachi",
+      "src": "https://padelcafe.pk/blogs/cappuccino-coffee-price-in-pakistan"
+    },
+    {
+      "n": "Mid-range cappuccino",
+      "p": "PKR 500-800",
+      "y": 2026,
+      "city": "Islamabad",
+      "src": "https://padelcafe.pk/blogs/cappuccino-coffee-price-in-pakistan"
+    },
+    {
+      "n": "Mid-range cappuccino",
+      "p": "PKR 600-850",
+      "y": 2026,
+      "city": "Lahore",
+      "src": "https://padelcafe.pk/blogs/cappuccino-coffee-price-in-pakistan"
+    },
+    {
+      "n": "Tim Hortons small brewed coffee",
+      "p": "PKR 350",
+      "y": 2023,
+      "city": "Lahore",
+      "src": "https://www.reuters.com/business/retail-consumer/coffee-trumps-economic-crisis-tim-hortons-opens-pakistan-2023-02-14/"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Alchemy Coffee",
+      "city": "Karachi",
+      "d": "Small-batch beans and specialty-compatible pods.",
+      "web": "https://alchemycoffee.wixsite.com/alchemycoffee",
+      "src": "https://roastlab.com.pk/coffee-roasters-in-pakistan/"
+    },
+    {
+      "n": "Orika Coffee",
+      "city": "Karachi",
+      "d": "Q-grader-approved single origins and espresso lots, for example Guji or Yirgacheffe.",
+      "web": "https://orikacoffee.com/",
+      "src": "https://orikacoffee.com/"
+    },
+    {
+      "n": "Qahwah",
+      "city": "Karachi",
+      "d": "Direct-sourced Yemen, Ethiopia, Brazil and Vietnam, plus drip bags.",
+      "web": "https://qahwah.com.pk/",
+      "src": "https://roastlab.com.pk/coffee-roasters-in-pakistan/"
+    },
+    {
+      "n": "Raaz Life",
+      "city": "Karachi",
+      "d": "Cold brew, concentrates, blends and single origins.",
+      "web": "https://raazlife.com/",
+      "src": "https://roastlab.com.pk/coffee-roasters-in-pakistan/"
+    },
+    {
+      "n": "Red Berry Roasters",
+      "city": "Lahore",
+      "d": "SCA-scored Arabica such as Euphoria V2 and Ethiopia Yirgacheffe.",
+      "web": "https://redberryroasters.com/",
+      "src": "https://redberryroasters.com/"
+    },
+    {
+      "n": "Roast Lab",
+      "city": "Lahore",
+      "d": "Rotating single origins, co-fermented Colombians, decaf and espresso beans.",
+      "web": "https://roastlab.com.pk/",
+      "src": "https://roastlab.com.pk/coffee-roasters-in-pakistan/"
+    },
+    {
+      "n": "SCAFE",
+      "city": "Sahiwal",
+      "d": "Affordable beans, custom roasts, brewing gear and AeroPress events.",
+      "web": "https://scafe.pk/",
+      "src": "https://scafe.pk/"
+    },
+    {
+      "n": "afterfive",
+      "city": "Karachi",
+      "d": "Single origins and blends such as Colombia, Guji and Brazil Cerrado.",
+      "web": "https://www.afterfive.pk/",
+      "src": "https://www.afterfive.pk/"
+    }
+  ],
+  "history": [
+    {
+      "n": "Lahore coffee-house era",
+      "y": "1935",
+      "s": 1935,
+      "d": "India Coffee House became a Lahore intellectual hub later associated with Pak Tea House.",
+      "src": "https://purehost.bath.ac.uk/ws/portalfiles/portal/369804358/368639026_Redacted.pdf"
+    },
+    {
+      "n": "Zelin Coffee House",
+      "y": "1947",
+      "s": 1947,
+      "d": "Karachi’s India Coffee House was renamed Zelin Coffee House after partition.",
+      "src": "https://nomadcoffeestudio.com/blogs/origins/origins-of-coffee-in-pakistan-part-two"
+    },
+    {
+      "n": "Nescafé Pakistan entry",
+      "y": "1988",
+      "s": 1988,
+      "d": "Nestlé Pakistan began operating through a joint venture with Milk Pak Ltd.",
+      "src": "https://profit.pakistantoday.com.pk/2023/11/05/is-coffee-pakistans-cup-of-tea"
+    },
+    {
+      "n": "Gloria Jean’s launch",
+      "y": "2007",
+      "s": 2007,
+      "d": "Gloria Jean’s opened flagship on Kasuri Road, Lahore.",
+      "src": "https://profit.pakistantoday.com.pk/2023/11/05/is-coffee-pakistans-cup-of-tea"
+    },
+    {
+      "n": "Matkiccino launch",
+      "y": "2018",
+      "s": 2018,
+      "d": "FLOC introduced Matkiccino as a Pakistani espresso-based signature drink.",
+      "src": "https://floccoffee.com/"
+    },
+    {
+      "n": "Tim Hortons Pakistan",
+      "y": "2023",
+      "s": 2023,
+      "d": "Tim Hortons opened first Pakistan outlet in Lahore, drawing long queues.",
+      "src": "https://purehost.bath.ac.uk/ws/portalfiles/portal/369804358/368639026_Redacted.pdf"
+    }
+  ],
+  "ritual": {"k": "shake", "recipe": "recipe:pk-95105f5d"}
+}

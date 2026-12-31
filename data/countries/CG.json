@@ -1,0 +1,769 @@
+{
+  "iso": "CG",
+  "name": "Congo (Republic)",
+  "region": "Africa",
+  "sub": "Middle Africa",
+  "grows": "yes",
+  "culture": "Coffee is a minor northern cash crop, historically tied to cocoa and state marketing. Robusta dominates, with wild Coffea species in forests. Urban drinking favors sweetened robusta and spiced kahawa; a 2024 revival plan targets the north.",
+  "cultureSrc": "https://beanesis.com/origins/republic-of-the-congo/",
+  "growing": "FAOSTAT reports 3,177 t green coffee in 2024 from 10,455 ha, mostly robusta in Sangha, Cuvette and Likouala.",
+  "growingSrc": "https://beanesis.com/origins/republic-of-the-congo/",
+  "capital": "Brazzaville",
+  "lang": "fr-FR",
+  "top": 775,
+  "beans": [
+    {
+      "n": "Coffea canephora / Robusta",
+      "sp": "Coffea canephora",
+      "where": "Sangha, Cuvette and Likouala",
+      "note": "Dominant cultivated coffee; old northern plantations",
+      "src": "https://beanesis.com/origins/republic-of-the-congo/",
+      "shape": "robusta"
+    },
+    {
+      "n": "Coffea liberica",
+      "sp": "Coffea liberica",
+      "where": "Northern forests",
+      "note": "Recorded in a 1985 wild-coffee survey",
+      "src": "https://beanesis.com/origins/republic-of-the-congo/",
+      "shape": "liberica"
+    },
+    {
+      "n": "Coffea congensis",
+      "sp": "Coffea congensis",
+      "where": "Northern forests",
+      "note": "Recorded in a 1985 wild-coffee survey",
+      "src": "https://beanesis.com/origins/republic-of-the-congo/",
+      "shape": "arabica"
+    },
+    {
+      "n": "Catimor",
+      "sp": "Coffea arabica (robusta cross)",
+      "where": "Pool, Bouenza, Lékoumou",
+      "note": "Listed among main varieties for the origin",
+      "src": "https://im-co.com/republic_congo",
+      "shape": "robusta",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Hybrido de Timor"]]
+    },
+    {
+      "n": "Typica",
+      "sp": "Coffea arabica",
+      "where": "Pool, Bouenza, Lékoumou",
+      "note": "Listed among main varieties",
+      "src": "https://im-co.com/republic_congo",
+      "shape": "typica"
+    },
+    {
+      "n": "Catuai",
+      "sp": "Coffea arabica",
+      "where": "Pool, Bouenza, Lékoumou",
+      "note": "Listed among main varieties",
+      "src": "https://im-co.com/republic_congo",
+      "shape": "bourbon",
+      "par": [["hybrid of", "Caturra"], ["hybrid of", "Mundo Novo"]]
+    },
+    {
+      "n": "Bourbon",
+      "sp": "Coffea arabica",
+      "where": "Pool, Bouenza, Lékoumou",
+      "note": "Listed among main varieties",
+      "src": "https://im-co.com/republic_congo",
+      "shape": "bourbon",
+      "par": [["mutation of", "Typica"]]
+    },
+    {
+      "n": "Coffea arabica",
+      "sp": "Coffea arabica",
+      "where": "Kouilou, Mayombe",
+      "note": "Named in FAO PGR country report as grown, alongside catimor and catuai; cultivated in Kouilou valley and Mayombe",
+      "src": "https://www.fao.org/fileadmin/templates/agphome/documents/PGR/SoW1/africa/CONGO.pdf",
+      "shape": "arabica",
+      "par": [["hybrid of", "Coffea canephora (Robusta)"], ["hybrid of", "Coffea eugenioides"]]
+    },
+    {"n": "Coffea canephora (Robusta)", "shape": "robusta"}
+  ],
+  "regions": [
+    {
+      "id": "region:bouenza-congo-republic",
+      "n": "Bouenza",
+      "x": -1.422,
+      "y": -3.155,
+      "area": "Bouenza department, inland from coast",
+      "alt": "500–900 m",
+      "lo": 500,
+      "hi": 900,
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural; patio or wooden-table drying",
+      "vars": "Catimor, Typica, Catuai, Bourbon",
+      "cup": "Warm, sweet, full body; cocoa, dark chocolate, nuts",
+      "near": "Bouenza (Nkayi)",
+      "lat": -4.18396,
+      "lon": 13.2859,
+      "visit": "Private modern farms in the department; smallholder plots under shade",
+      "src": "https://im-co.com/republic_congo"
+    },
+    {
+      "id": "region:chaillu-congo-republic",
+      "n": "Chaillu",
+      "x": -1.943,
+      "y": -2.051,
+      "area": "Chaillu massif, near Mossendjo",
+      "alt": "300–500 m massif",
+      "lo": 300,
+      "hi": 500,
+      "harvest": "—",
+      "proc": "—",
+      "vars": "—",
+      "cup": "—",
+      "near": "Mossendjo",
+      "lat": -2.94968,
+      "lon": 12.70423,
+      "visit": "Mossendjo hub; forest massif south of the coast",
+      "src": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers20-05/010027513.pdf"
+    },
+    {
+      "id": "region:cuvette-congo-republic",
+      "n": "Cuvette",
+      "x": 0.912,
+      "y": 0.156,
+      "area": "Cuvette dept, Owando–Owanda area",
+      "alt": "basin plateau",
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Robusta",
+      "near": "Owando",
+      "lat": -0.48193,
+      "lon": 15.89988,
+      "visit": "Owando cuttings centre (centre de bouturage); old plantations; near Odzala-Kokoua park",
+      "src": "https://www.lefondsbleu.africa/wp-content/uploads/2022/02/F2BC-CONG.9-FICHE-DE-PROJET-N-4-SUR-LES-CHAINES-DE-VALEUR-DE-CAFE-ET-CACAO.pdf"
+    },
+    {
+      "id": "region:kouilou-mayombe-congo-republic",
+      "n": "Kouilou–Mayombe",
+      "x": -2.735,
+      "y": -3.574,
+      "area": "Kouilou dept, Kouilou valley; Mayombe highlands",
+      "alt": "valley and highlands",
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural (dry process)",
+      "vars": "Robusta, Arabica",
+      "cup": "Robusta neutral, valued in European blends; arabica in highlands",
+      "near": "Kouilou (Loango)",
+      "lat": -4.65194,
+      "lon": 11.8125,
+      "visit": "Old plantations near Pointe-Noire; Mayombe highlands up to 800 m",
+      "src": "https://edepot.wur.nl/485169"
+    },
+    {
+      "id": "region:likouala-congo-republic",
+      "n": "Likouala",
+      "x": 2.843,
+      "y": 2.034,
+      "area": "Likouala dept, Oubangui river, Impfondo–Épéna",
+      "alt": "lowland, floodplain",
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Robusta, neutral",
+      "near": "Impfondo",
+      "lat": 1.61804,
+      "lon": 18.05981,
+      "visit": "Remote; river access via Congo/Oubangui; old plantations and wild coffee in forests",
+      "src": "https://arvantagricultural.com/global-markets/central-africa/republic-of-the-congo"
+    },
+    {
+      "id": "region:lekoumou-congo-republic",
+      "n": "Lékoumou",
+      "x": -1.366,
+      "y": -2.706,
+      "area": "Lékoumou dept, Mayéyé district, 20 villages",
+      "alt": "highland, >500 m",
+      "lo": 500,
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural (dry process)",
+      "vars": "Robusta",
+      "cup": "Robusta; strong, earthy",
+      "near": "Lekoumou (Sibiti)",
+      "lat": -3.68192,
+      "lon": 13.34985,
+      "visit": "State-run nursery and new plantings in Mayéyé; seedling distribution sites",
+      "src": "https://financialcongo.com/lekoumou-bets-on-robusta-to-revive-coffee-exports/"
+    },
+    {
+      "id": "region:niari-congo-republic",
+      "n": "Niari",
+      "x": -1.975,
+      "y": -3.168,
+      "area": "Niari valley, near Dolisie",
+      "alt": "moderate, hilly",
+      "harvest": "May–Sep",
+      "months": [5, 6, 7, 8, 9],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Strong body, earthy aroma",
+      "near": "Dolisie",
+      "lat": -4.19834,
+      "lon": 12.66664,
+      "visit": "Some plantations offer guided tours during harvest; views from high points and access roads; combine with Odzala-Kokoua park",
+      "src": "https://plizio.com/en/congo/cg-9/niari-coffee-plantations/"
+    },
+    {
+      "id": "region:plateaux-congo-republic",
+      "n": "Plateaux",
+      "x": -0.113,
+      "y": -1.688,
+      "area": "Plateaux dept, Teké plateaux (Mbé, Nsa, Djambala)",
+      "alt": "plateau",
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Robusta",
+      "near": "Djambala",
+      "lat": -2.54472,
+      "lon": 14.75333,
+      "visit": "Djambala base; interior plateaux, slow road access from Brazzaville",
+      "src": "https://www.lefondsbleu.africa/wp-content/uploads/2022/02/F2BC-CONG.9-FICHE-DE-PROJET-N-4-SUR-LES-CHAINES-DE-VALEUR-DE-CAFE-ET-CACAO.pdf"
+    },
+    {
+      "id": "region:pool-congo-republic",
+      "n": "Pool",
+      "x": 0.36,
+      "y": -3.227,
+      "area": "Pool department, around Brazzaville",
+      "alt": "500–900 m",
+      "lo": 500,
+      "hi": 900,
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural; patio or wooden-table drying",
+      "vars": "Catimor, Typica, Catuai, Bourbon",
+      "cup": "Warm, sweet, full body, low-moderate acidity; cocoa, chocolate, nuts, cane sugar",
+      "near": "Brazzaville",
+      "lat": -4.26613,
+      "lon": 15.28318,
+      "visit": "Reachable from capital Brazzaville; smallholder agroforestry plots",
+      "src": "https://im-co.com/republic_congo"
+    },
+    {
+      "id": "region:sangha-congo-republic",
+      "n": "Sangha",
+      "x": 1.048,
+      "y": 2.03,
+      "area": "Sangha dept, around Ouesso, near Gabon border",
+      "alt": "lowland forest",
+      "harvest": "Sep–Oct (main)",
+      "months": [9, 10],
+      "proc": "Natural",
+      "vars": "Robusta",
+      "cup": "Robusta, relatively neutral",
+      "near": "Ouesso",
+      "lat": 1.61361,
+      "lon": 16.05167,
+      "visit": "Remote; river transport on the Sangha; old plantations around Ouesso",
+      "src": "https://arvantagricultural.com/global-markets/central-africa/republic-of-the-congo"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "recipe:cg-0d75778b",
+      "n": "Café Baoulé",
+      "ing": "Sugar cubes, water and bread at least three days old.",
+      "how": "Dissolve the sugar cubes in water, then soak the day-old bread in the sweetened liquid as a quick breakfast.",
+      "src": "http://www.pagesafrik.com/musique-un-cafe-baoule-et-cest-tout-pour-zina-hope/"
+    },
+    {
+      "id": "recipe:cg-6be3710f",
+      "n": "Café simple",
+      "ing": "Instant coffee, hot water, sugar and powdered milk.",
+      "how": "Cart sellers mix the ingredients by pouring between cups, then serve hot in a plastic cup.",
+      "src": "https://www.africanews.com/2017/09/13/the-kinkeliba-cart-congo-republic-s-roving-tea-center/"
+    },
+    {
+      "id": "recipe:cg-02bbe7bb",
+      "n": "Congolese Kahawa",
+      "ing": "¼ cup cold water, seeds from 1-2 cardamom pods, 3 tbsp freshly ground coffee, optional ¼ tsp ground cardamom and ¼ tsp ginger",
+      "how": "Combine in a saucepan, boil, reduce heat and simmer 10-15 minutes; strain and serve hot",
+      "src": "https://coffeecapsulesdirect.co.za/blogs/coffee-recipes/congolese-kahawa-coffee-recipe"
+    },
+    {
+      "id": "recipe:cg-fdb39781",
+      "n": "Marketplace robusta coffee",
+      "ing": "Green robusta beans, tiny amount of palm oil, water, powdered milk and sugar",
+      "how": "Roast beans in a flat pan, pound in a wooden mortar and pestle, then brew in an open pot and sweeten",
+      "src": "http://delfisgrainsofgoldensand-bonobos.blogspot.com/2008/12/congolese-coffee.html"
+    }
+  ],
+  "tools": [
+    {
+      "n": "Saucepan or pot",
+      "use": "Boil water, cardamom and coffee",
+      "src": "https://coffeecapsulesdirect.co.za/blogs/coffee-recipes/congolese-kahawa-coffee-recipe",
+      "std": "Coffee pot (open pot)",
+      "m": "olla",
+      "l": "saucepan"
+    },
+    {
+      "n": "Strainer",
+      "use": "Pour brewed kahawa into a coffeepot",
+      "src": "https://coffeecapsulesdirect.co.za/blogs/coffee-recipes/congolese-kahawa-coffee-recipe",
+      "std": "Strainer or sieve",
+      "m": "strainer",
+      "l": "sieve"
+    },
+    {
+      "n": "Flat pan",
+      "use": "Roast green beans with a little palm oil",
+      "src": "http://delfisgrainsofgoldensand-bonobos.blogspot.com/2008/12/congolese-coffee.html",
+      "std": "Roasting pan",
+      "m": "pan",
+      "l": "menkeshkesh"
+    },
+    {
+      "n": "Wooden mortar and pestle",
+      "use": "Pound roasted beans into grounds",
+      "src": "http://delfisgrainsofgoldensand-bonobos.blogspot.com/2008/12/congolese-coffee.html",
+      "std": "Mortar and pestle",
+      "m": "mortar",
+      "l": "pilon"
+    }
+  ],
+  "places": [
+    {
+      "id": "venue:cg-la_mandarine-brazzaville",
+      "n": "La Mandarine",
+      "city": "Brazzaville",
+      "kind": "Patisserie restaurant",
+      "t": "cafe",
+      "why": "Busy centre-city patisserie known for coffee, pastries and Lebanese dishes",
+      "order": "Cappuccino and croissant",
+      "addr": "03 Avenue du Maréchal Foch",
+      "x": 0.355,
+      "y": -3.238,
+      "lat": -4.27771,
+      "lon": 15.27796,
+      "prec": "venue",
+      "web": "https://instagram.com/lamandarine_congo",
+      "rail": "Gare de Brazzaville (1480 m)",
+      "said": "A Google visitor praised excellent cappuccinos, croissants and quick service.",
+      "saidSrc": "https://www.postcard.inc/places/la-mandarine-brazzaville",
+      "g": "A",
+      "map": "https://www.google.com/maps/search/?api=1&query=-4.277715%2C15.277957",
+      "src": "https://www.postcard.inc/places/la-mandarine-brazzaville"
+    },
+    {
+      "id": "venue:cg-gourmandine-brazzaville",
+      "n": "Gourmandine",
+      "city": "Brazzaville",
+      "kind": "Tea salon and patisserie",
+      "t": "cafe",
+      "why": "Comfortable air-conditioned salon for breakfast, lunch or a sweet pause",
+      "order": "Café, club sandwich and viennoiseries",
+      "addr": "Avenue Nelson Mandela",
+      "x": 0.358,
+      "y": -3.232,
+      "lat": -4.27083,
+      "lon": 15.28133,
+      "prec": "venue",
+      "web": "https://www.facebook.com/gourmandinebrazzaville/",
+      "rail": "Gare de Brazzaville (800 m)",
+      "said": "A Mapstr visitor called the café very good and the air-conditioned setting welcoming.",
+      "saidSrc": "https://mapstr.com/place/mdmfuoXAtJg",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-4.270827%2C15.281328",
+      "src": "https://mapstr.com/place/mdmfuoXAtJg"
+    },
+    {
+      "id": "venue:cg-les_rapides-brazzaville",
+      "n": "Les Rapides",
+      "city": "Brazzaville",
+      "kind": "Riverside bar restaurant",
+      "t": "cafe",
+      "why": "Unusual setting overlooking the Congo River rapids",
+      "order": "Riverside coffee or drink with garden view",
+      "addr": "Congo River, 9 km southwest of downtown",
+      "x": 0.314,
+      "y": -3.266,
+      "lat": -4.3098,
+      "lon": 15.23164,
+      "prec": "venue",
+      "said": "A traveler described shady riverside gardens where locals relax while watching swimmers in the rapids.",
+      "saidSrc": "https://www.taste2travel.com/republic-of-the-congo-travel-guide/",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-4.309802%2C15.231644",
+      "src": "https://www.taste2travel.com/republic-of-the-congo-travel-guide/"
+    },
+    {
+      "id": "venue:cg-la_sanza-pointe_noire",
+      "n": "La Sanza",
+      "city": "Pointe-Noire",
+      "kind": "Piano bar café",
+      "t": "cafe",
+      "why": "Cozy 1980s-style piano bar in coastal Pointe-Noire",
+      "order": "Coffee or drink with live piano",
+      "addr": "Centre-ville",
+      "x": -2.706,
+      "y": -3.706,
+      "lat": -4.7992,
+      "lon": 11.84453,
+      "prec": "address",
+      "hours": "18:00-02:00 Monday-Saturday",
+      "rail": "Pointe-Noire (540 m)",
+      "said": "A December 2024 visitor gave the intimate afro piano-bar five stars.",
+      "saidSrc": "https://www.petitfute.com/v46997-pointe-noire/c1169-s-amuser-sortir/c182-bar-cafe/172776-la-sanza.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=-4.799196%2C11.844534",
+      "src": "https://www.petitfute.com/v46997-pointe-noire/c1169-s-amuser-sortir/c182-bar-cafe/172776-la-sanza.html"
+    },
+    {
+      "id": "venue:cg-le_cafe_de_paris-brazzaville",
+      "n": "Le Café de Paris",
+      "city": "Brazzaville",
+      "kind": "Hotel café",
+      "t": "cafe",
+      "why": "Elegant Parisian-style café overlooking the Congo River",
+      "order": "Refined coffee with French pastry",
+      "addr": "Av. Amilcar Cabral",
+      "x": 0.355,
+      "y": -3.238,
+      "lat": -4.27827,
+      "lon": 15.27806,
+      "prec": "street",
+      "hours": "08:00-23:00 daily",
+      "web": "https://www.kempinski.com/fr/hotel-brazzaville/restaurants-bars/le-cafe-de-paris",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Caf%C3%A9%20de%20Paris%2C%20Av.%20Amilcar%20Cabral%2C%20Congo%20%28Republic%29",
+      "src": "https://www.kempinski.com/fr/hotel-brazzaville/restaurants-bars/le-cafe-de-paris"
+    },
+    {
+      "id": "venue:cg-africafe-brazzaville",
+      "n": "Africafe",
+      "city": "Brazzaville",
+      "kind": "Contemporary café restaurant",
+      "t": "cafe",
+      "why": "Modern Congolese menu in a welcoming Plaine-district setting",
+      "order": "Saka-saka and bissap juice",
+      "addr": "Rez-de-chaussée, Immeuble de l'Arc, opposite Boulangerie de la Plaine",
+      "x": 0.36,
+      "y": -3.233,
+      "lat": -4.27251,
+      "lon": 15.28304,
+      "prec": "city",
+      "hours": "08:00-22:00 Sunday, Monday and Fri-Sat",
+      "said": "A Tripadvisor visitor called it a warm gourmet discovery blending modern and African atmosphere.",
+      "saidSrc": "https://www.tripadvisor.com/Restaurant_Review-g294189-d33113539-Reviews-Africafe-Brazzaville.html",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Africafe%2C%20Rez-de-chauss%C3%A9e%2C%20Immeuble%20de%20l%27Arc%2C%20opposite%20Boulangerie%20de%20la%20Plaine%2C%20Congo%20%28Republic%29",
+      "src": "https://www.tripadvisor.com/Restaurant_Review-g294189-d33113539-Reviews-Africafe-Brazzaville.html"
+    },
+    {
+      "id": "venue:cg-le_christella-brazzaville",
+      "n": "Le Christella",
+      "city": "Brazzaville",
+      "kind": "Historic café",
+      "t": "heritage",
+      "why": "Bacongo sape landmark with rooftop terrace and nightclub-style VIP seating",
+      "order": "Café and croissant in VIP space",
+      "addr": "Bacongo",
+      "x": 0.36,
+      "y": -3.233,
+      "lat": -4.27251,
+      "lon": 15.28304,
+      "prec": "city",
+      "hours": "06:00-22:00 daily",
+      "g": "B",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20Christella%2C%20Bacongo%2C%20Congo%20%28Republic%29",
+      "src": "https://www.petitfute.com/v46963-brazzaville/c1169-s-amuser-sortir/c182-bar-cafe/c219-coffee-shop-et-salon-de-the/172564-le-christella.html"
+    },
+    {
+      "id": "venue:cg-paul_congo-brazzaville",
+      "n": "Paul Congo",
+      "city": "Brazzaville",
+      "kind": "French patisserie",
+      "t": "cafe",
+      "why": "French patisserie franchise serving polished café fare in central Brazzaville",
+      "order": "Cappuccino and mille-feuille",
+      "addr": "Av. Amilcar Cabral",
+      "x": 0.355,
+      "y": -3.238,
+      "lat": -4.27827,
+      "lon": 15.27806,
+      "prec": "street",
+      "said": "A traveler visited daily and praised the barista-made coffee and fresh pastries.",
+      "saidSrc": "https://www.taste2travel.com/republic-of-the-congo-travel-guide/",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Paul%20Congo%2C%20Av.%20Amilcar%20Cabral%2C%20Congo%20%28Republic%29",
+      "src": "https://www.taste2travel.com/republic-of-the-congo-travel-guide/"
+    },
+    {
+      "id": "venue:cg-la_virgule-ouesso",
+      "n": "La Virgule",
+      "city": "Ouesso",
+      "kind": "Coffee bar",
+      "t": "cafe",
+      "why": "Quiet Congolese bistro in coffee-growing Sangha's administrative capital",
+      "order": "Coffee on the sound-equipped terrace",
+      "addr": "Rue Elapa",
+      "x": 1.048,
+      "y": 2.03,
+      "lat": 1.61361,
+      "lon": 16.05167,
+      "prec": "city",
+      "hours": "07:00-22:00",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=La%20Virgule%2C%20Rue%20Elapa%2C%20Congo%20%28Republic%29",
+      "src": "https://www.petitfute.co.uk/v46982-ouesso/c1169-s-amuser-sortir/c182-bar-cafe/172703-la-virgule.html"
+    },
+    {
+      "id": "venue:cg-le_reseau-ouesso",
+      "n": "Le Réseau",
+      "city": "Ouesso",
+      "kind": "Nganda coffee bar",
+      "t": "cafe",
+      "why": "Terraced Ouesso bar with dance floor and cable-TV back room",
+      "order": "Coffee with coupé-décalé or rumba",
+      "addr": "Avenue Marien Ngoubi",
+      "x": 1.048,
+      "y": 2.03,
+      "lat": 1.61361,
+      "lon": 16.05167,
+      "prec": "city",
+      "g": "C",
+      "map": "https://www.google.com/maps/search/?api=1&query=Le%20R%C3%A9seau%2C%20Avenue%20Marien%20Ngoubi%2C%20Congo%20%28Republic%29",
+      "src": "https://www.petitfute.co.uk/v46982-ouesso/c1169-s-amuser-sortir/c182-bar-cafe/172704-le-reseau.html"
+    }
+  ],
+  "towns": [
+    ["Brazzaville", 0.36, -3.227, 1982000],
+    ["Pointe-Noire", -2.689, -3.685, 1032000],
+    ["Ouesso", 1.048, 2.03, 40667],
+    ["Bambou-Mingali", 0.36, -3.227, 0]
+  ],
+  "customs": [
+    {
+      "n": "Cash and tipping",
+      "d": "Cash in CFA francs dominates; tipping is optional, about 5-10% in restaurants and rounding up at stalls.",
+      "src": "https://swap.menu/guides/republic-of-the-congo-food-guide"
+    },
+    {
+      "n": "Greet first",
+      "d": "In Brazzaville and Pointe-Noire, greeting in French or Lingala before ordering is expected.",
+      "src": "https://swap.menu/guides/republic-of-the-congo-food-guide"
+    },
+    {
+      "n": "On-the-go Pointe-Noire habit",
+      "d": "Pointe-Noire commuters often buy hot cart coffee or tea in plastic cups on the way to work.",
+      "src": "https://www.africanews.com/2017/09/13/the-kinkeliba-cart-congo-republic-s-roving-tea-center/"
+    },
+    {
+      "n": "Street-cart coffee",
+      "d": "Cart sellers at bus stops and street corners serve quick coffee with breakfast items before work.",
+      "src": "https://www.adiac-congo.com/content/petit-commerce-la-vente-ambulante-de-cafe-se-developpe-brazzaville-107610"
+    }
+  ],
+  "words": [
+    {
+      "n": "café",
+      "d": "Coffee in French, commonly used to order.",
+      "use": "Ask for a basic coffee.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    },
+    {
+      "n": "café ya miliki",
+      "d": "Coffee with milk.",
+      "use": "Order a milky coffee.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    },
+    {
+      "n": "café ya pamba",
+      "d": "Black coffee.",
+      "use": "Order coffee without milk.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    },
+    {
+      "n": "kafi",
+      "d": "Coffee in Lingala, also recorded in everyday vocabulary.",
+      "use": "Another local spelling for coffee.",
+      "src": "https://www.ksludotique.com/lingala-space/lingala-words-in-their-context/?lang=en"
+    },
+    {
+      "n": "kawa",
+      "d": "Coffee in Lingala.",
+      "use": "Use in Lingala-speaking settings.",
+      "src": "https://www.evaneos.fr/congo/voyage/vocabulaire-de-survie/"
+    },
+    {
+      "n": "komela",
+      "d": "To drink.",
+      "use": "Use in drink-related requests.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    },
+    {
+      "n": "kopo",
+      "d": "Cup.",
+      "use": "Refer to the cup when ordering.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    },
+    {
+      "n": "nalingi",
+      "d": "I would like.",
+      "use": "Start a polite order.",
+      "src": "https://www.evaneos.fr/congo/voyage/vocabulaire-de-survie/"
+    },
+    {
+      "n": "olingi nini",
+      "d": "What do you want?",
+      "use": "Understand the seller's question.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    },
+    {
+      "n": "sukali",
+      "d": "Sugar.",
+      "use": "Ask for or decline sugar.",
+      "src": "https://lobalingala.wordpress.com/4-molongo-the-world/"
+    }
+  ],
+  "fests": [
+    {
+      "n": "Grande Foire Agricole du Congo",
+      "d": "Agricultural fair with a cacao, coffee and palm pavilion, department days and debates.",
+      "when": "August 2026",
+      "m": 8,
+      "city": "Bambou-Mingali, near Brazzaville",
+      "x": 0.36,
+      "y": -3.227,
+      "src": "https://gfac.agriculture.gouv.cg/wp-content/uploads/2026/07/GFAC2026_Programme_General_Edition-2-1.pdf"
+    }
+  ],
+  "prices": [
+    {
+      "n": "Café Bio Brazzaville roasted beans",
+      "p": "8,500 XAF",
+      "y": 2024,
+      "city": "Brazzaville",
+      "src": "https://la-pastorale-du-congo.neocities.org/produits"
+    },
+    {
+      "n": "Café Eric Arabica 250g packet",
+      "p": "1,500 FCFA",
+      "y": 2019,
+      "city": "Pointe-Noire",
+      "src": "https://www.adiac-congo.com/content/agro-alimentaire-le-cafe-eric-arabica-une-production-signee-eric-mpassy-94215"
+    },
+    {
+      "n": "Cappuccino at Paul Congo",
+      "p": "2,500 XAF",
+      "y": 2024,
+      "city": "Brazzaville",
+      "src": "https://www.taste2travel.com/republic-of-the-congo-travel-guide/"
+    },
+    {
+      "n": "Simple street-cart coffee",
+      "p": "100 FCFA",
+      "y": 2019,
+      "city": "Brazzaville",
+      "src": "https://www.adiac-congo.com/content/petit-commerce-la-vente-ambulante-de-cafe-se-developpe-brazzaville-107610"
+    }
+  ],
+  "roasters": [
+    {
+      "n": "Café Eric Arabica",
+      "city": "Pointe-Noire",
+      "d": "Buy 250g packets of ground arabica from Lékoumou, sold in shops in Brazzaville and Pointe-Noire.",
+      "src": "https://www.adiac-congo.com/content/agro-alimentaire-le-cafe-eric-arabica-une-production-signee-eric-mpassy-94215"
+    },
+    {
+      "n": "DINAS Compagnie via Paloma Market",
+      "city": "Brazzaville",
+      "d": "Buy 100g Triple Root Coffee at Paloma Market in Brazzaville.",
+      "web": "https://paloma.topcenter.cg/",
+      "src": "https://paloma.topcenter.cg/"
+    },
+    {
+      "n": "La Pastorale du Congo",
+      "city": "Brazzaville",
+      "d": "Buy artisanally roasted Café Bio Brazzaville beans.",
+      "web": "https://la-pastorale-du-congo.neocities.org/produits",
+      "src": "https://la-pastorale-du-congo.neocities.org/produits"
+    }
+  ],
+  "history": [
+    {
+      "n": "Kouilou plantation begins",
+      "y": "1893",
+      "s": 1893,
+      "d": "Sargos frères planted coffee at Magna Matali in the Kouilou, starting with 1,500 coffee trees.",
+      "src": "https://www.entreprises-coloniales.fr/afrique-equatoriale/Sargos_freres-SFAK.pdf"
+    },
+    {
+      "n": "Independence and early production",
+      "y": "1960",
+      "s": 1960,
+      "d": "Congo (Brazzaville) became independent; green coffee output recorded at ~481 t, up from 67 t in 1957.",
+      "src": "https://documents1.worldbank.org/curated/en/829381468233086443/pdf/multi0page.pdf"
+    },
+    {
+      "n": "Record harvest year",
+      "y": "1977",
+      "s": 1977,
+      "d": "Record green-coffee harvest of 5,244 t, the highest in the country's history.",
+      "src": "https://husfarm.com/production/coffee/congo-brazzaville/"
+    },
+    {
+      "n": "OCC coffee sector review",
+      "y": "1985",
+      "s": 1985,
+      "d": "UNIDO found the Office du Café et Cacao managed production and roasting units in Brazzaville and Pointe-Noire.",
+      "src": "https://downloads.unido.org/ot/48/09/4809740/15001-20000_15163.pdf"
+    },
+    {
+      "n": "Wild coffee survey",
+      "y": "1985",
+      "s": 1985,
+      "d": "ORSTOM wild-coffee prospection logged Coffea species at 65 sites, over 900 plants, across Cuvette, Sangha, Likouala, Chaillu and Mayombe.",
+      "src": "https://beanesis.com/origins/republic-of-the-congo/"
+    },
+    {
+      "n": "Coffee value-chain revival project",
+      "y": "2020",
+      "s": 2020,
+      "d": "Five-year AFD-backed coffee-and-cocoa value-chain project launched, targeting rehab of old plantations and new nurseries.",
+      "src": "https://www.lefondsbleu.africa/wp-content/uploads/2022/02/F2BC-CONG.9-FICHE-DE-PROJET-N-4-SUR-LES-CHAINES-DE-VALEUR-DE-CAFE-ET-CACAO.pdf"
+    },
+    {
+      "n": "Lékoumou coffee decline and revival",
+      "y": "2023",
+      "s": 2023,
+      "d": "Lékoumou was a former leading coffee-producing department, with a young farmer later reviving arabica as Café Eric.",
+      "src": "https://www.finances.gouv.cg/sites/default/files/documents/BrochureCongo-CNIECG-PDF-planches-17.10.23.pdf"
+    },
+    {
+      "n": "New coffee/cocoa rules drafted",
+      "y": "2024",
+      "s": 2024,
+      "d": "Government drafted eight texts to certify, warehouse, process and market coffee and cocoa, focusing on northern Sangha, Cuvette and Likouala.",
+      "src": "https://beanesis.com/origins/republic-of-the-congo/"
+    },
+    {
+      "n": "Lékoumou robusta relaunch",
+      "y": "2026",
+      "s": 2026,
+      "d": "State distributed robusta seedlings and equipment to 20 villages in Mayéyé district, backed by a 40,000-plant nursery, to relaunch Lékoumou coffee.",
+      "src": "https://financialcongo.com/lekoumou-bets-on-robusta-to-revive-coffee-exports/"
+    },
+    {
+      "n": "Mayé-Yé Robusta relaunch",
+      "y": "2026",
+      "s": 2026,
+      "d": "Mayé-Yé received 40,000 Robusta seedlings and tools as part of a national coffee relaunch.",
+      "src": "https://lejournalducongo.com/14/03/2026/lor-vert-de-la-lekoumou-chronique-dune-renaissance-cafeiere-au-coeur-du-congo/"
+    }
+  ],
+  "ritual": {"k": "pot", "recipe": "recipe:cg-02bbe7bb"}
+}
