@@ -7,7 +7,7 @@ import { store, save } from '../engine/store.js';
 import * as A from './custom-scenes.js';
 import './festival-scenes.js';
 import { hand } from '../art/hands.js';
-import { figure } from '../history/people.js';
+import { bust } from '../art/folk.js';
 import * as Signs from '../art/emblems.js';
 import { sfx, level, tone, puff, say as speak, hush } from '../engine/audio.js';
 
@@ -33,7 +33,7 @@ const SUIT = {
   s: 'l',
   x: [
     ['jacket', '#2f6f68'],
-    ['bag', '#8a5a34'],
+    ['pack', '#8a5a34'],
   ],
 };
 export const traveller = (i = store.me ?? 0) => {
@@ -51,7 +51,6 @@ export const traveller = (i = store.me ?? 0) => {
     seed: 7,
   };
 };
-const bust = (p) => `<svg viewBox="22 30 76 72" aria-hidden="true">${figure({ ...p, two: 1, hold: 'none' })[2]}</svg>`;
 const withMe = (c, m) => {
   const put = (L) => {
     const B = [...L];
@@ -97,7 +96,7 @@ export const PLAY = {
       const w = word(o.w, c.say.hi);
       return [
         ...(w ? [S(w, 0.27, 0.42, 'Say hello')] : []),
-        shake(w ? 0.42 : 0.27, 0.7, w ? 'And wave' : 'Wave hello', [306, 96]),
+        shake(w ? 0.42 : 0.27, 0.7, w ? 'And wave' : 'Wave hello', [284, 134]),
       ];
     },
   ],
@@ -110,17 +109,17 @@ export const PLAY = {
     ],
   ],
   wash: [16, () => [shake(0.1, 0.8, 'Rub your hands under the water', [238, 196])]],
-  seat: [18, () => [drag(0.2, 0.68, 'Sit down where your host points', [430, 130], [236, 130])]],
+  seat: [18, () => [drag(0.2, 0.68, 'Sit down where your host points', [452, 116], [236, 130])]],
   ask: [
     22,
     (c, o) =>
       o.cam === 0
         ? [
-            hold(0.08, 0.4, 'Ask if you may join them', [352, 66], 1),
+            hold(0.08, 0.4, 'Ask if you may join them', [250, 66], 1),
             wait(0.5, 0.92, 'Wait for the answer', 2.5, { no: 'Let them answer first.' }),
           ]
         : [
-            hold(0.08, 0.4, 'Ask before you take a picture', [352, 66], 1),
+            hold(0.08, 0.4, 'Ask before you take a picture', [250, 66], 1),
             tap(0.7, 0.9, 'You may. Press the button', [226, 216], 1),
           ],
   ],
@@ -128,14 +127,14 @@ export const PLAY = {
   order: [
     24,
     (c, o) => {
-      if (o.palm) return [shake(0.08, 0.5, 'Palm down. Draw it toward you', [306, 100], { d: 420 })];
+      if (o.palm) return [shake(0.08, 0.5, 'Palm down. Draw it toward you', [250, 160], { d: 420 })];
       const t = o.hw ? 0.28 : 0.04,
         w = word(o.w, c.say.order);
       return w
         ? o.w2
           ? [S(w, 0.04, 0.28, 'Speak to the house'), S(o.w2, 0.3, 0.54, 'And order')]
           : [S(w, t, 0.5, 'Order your coffee')]
-        : [hold(t, 0.5, 'Ask for your coffee', [300, 66], 1.1)];
+        : [hold(t, 0.5, 'Ask for your coffee', [246, 66], 1.1)];
     },
   ],
   sizes: [
@@ -203,7 +202,7 @@ export const PLAY = {
   counter: [
     28,
     () => [
-      drag(0.34, 0.54, 'Drink it standing at the bar', [292, 184], [388, 148]),
+      drag(0.34, 0.54, 'Drink it standing at the bar', [297, 204], [384, 150]),
       tap(0.82, 0.96, 'Leave your coin on the bar', 'coin', 1),
     ],
   ],
@@ -214,7 +213,7 @@ export const PLAY = {
       drag(0.68, 0.86, 'Screw the lid on', [330, 76], [268, 138]),
     ],
   ],
-  street: [30, () => [drag(0.54, 0.82, 'Take your cup', [250, 176], [330, 156])]],
+  street: [30, () => [drag(0.54, 0.82, 'Take your cup', [252, 196], [330, 222])]],
   togo: [
     31,
     (c, o) =>
@@ -293,7 +292,7 @@ export const PLAY = {
       ];
     },
   ],
-  smoke: [38, () => [shake(0.24, 0.84, 'Sweep the smoke toward your face', [306, 132])]],
+  smoke: [38, () => [shake(0.24, 0.84, 'Sweep the smoke toward your face', [256, 178])]],
   wait: [
     38.2,
     (c) => [
@@ -329,9 +328,9 @@ export const PLAY = {
   taarof: [
     39.4,
     () => [
-      shake(0.12, 0.3, 'Say no, politely', [306, 110], { d: 300 }),
-      shake(0.4, 0.6, 'Say no once more', [306, 110], { d: 300 }),
-      drag(0.72, 0.95, 'The third time, accept', [330, 190], [250, 150]),
+      shake(0.12, 0.3, 'Say no, politely', [284, 134], { d: 300 }),
+      shake(0.4, 0.6, 'Say no once more', [284, 134], { d: 300 }),
+      drag(0.72, 0.95, 'The third time, accept', [300, 232], [246, 200]),
     ],
   ],
   accept: [40, () => [drag(0.3, 0.64, 'Take the cup from your host', [440, 226], [270, 160])]],
@@ -386,7 +385,7 @@ export const PLAY = {
         wait(0.04, 0.5, e ? 'The eldest drinks first' : 'Your host drinks first', 3, {
           no: e ? 'Wait for the eldest.' : 'Your host goes first.',
         }),
-        drag(0.54, 0.76, 'Now you', [232, 220], [366, 150]),
+        drag(0.54, 0.76, 'Now you', [380, 238], [362, 150]),
       ];
     },
   ],
@@ -451,8 +450,8 @@ export const PLAY = {
   sip: [
     50,
     () => [
-      drag(0.04, 0.22, 'Lift the cup and sip', [410, 250], [236, 148]),
-      drag(0.44, 0.62, 'And once more', [410, 250], [236, 148]),
+      drag(0.04, 0.22, 'Lift the cup and sip', [216, 262], [240, 148]),
+      drag(0.44, 0.62, 'And once more', [216, 262], [240, 148]),
     ],
   ],
   chew: [
@@ -588,7 +587,7 @@ export const PLAY = {
       const w = word(o.w, c.say.bill);
       return w
         ? [S(w, 0.08, 0.44, 'Ask for the bill')]
-        : [shake(0.06, 0.36, 'Catch an eye and write in the air', [306, 100])];
+        : [shake(0.06, 0.36, 'Catch an eye and write in the air', [262, 140])];
     },
   ],
   praise: [
@@ -596,7 +595,7 @@ export const PLAY = {
     (c, o, s) => {
       const w = word(o.w, c.say.good || c.say.thanks);
       return [
-        drag(0.04, 0.2, 'Finish your cup', [232, 220], [366, 150]),
+        drag(0.04, 0.2, 'Finish your cup', [380, 238], [362, 150]),
         ...(w
           ? [S(w, 0.36, 0.66, /prais|vívi/i.test(s.n) || (!o.w && c.say.good) ? 'Praise the cup' : 'Say thank you')]
           : []),
@@ -644,7 +643,7 @@ export const PLAY = {
     96,
     (c) => [
       ...(word(null, c.say.thanks) ? [S(c.say.thanks, 0.28, 0.5, 'Say thank you')] : []),
-      shake(0.6, 0.97, 'Wave goodbye', [320, 96]),
+      shake(0.6, 0.97, 'Wave goodbye', [270, 110]),
     ],
   ],
   fair: [30, () => [wait(0.05, 0.95, 'Look around for a moment', 3, { no: 'Just look for now.' })]],

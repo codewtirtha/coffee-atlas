@@ -30,7 +30,7 @@ export async function play(d, root) {
       s = d.r?.scn,
       t =
         k === 'h'
-          ? s?.home && { act: 'kitchen', a: { home: s.home } }
+          ? s?.home && { act: 'kitchen', a: { home: s.home, bg: A.room({ home: s.home }) } }
           : k === 'w'
             ? s?.dress && { act: 'work', a: { dress: s.dress, bg: A.room({ dress: s.dress }) } }
             : (k === 'c' ? d.customs : d.fests)?.[i];

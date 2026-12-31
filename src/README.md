@@ -1,6 +1,6 @@
 # The code
 
-79 JavaScript modules, loaded by the browser as they are. `main.js` is the entry point. It imports most of the game at
+81 JavaScript modules, loaded by the browser as they are. `main.js` is the entry point. It imports most of the game at
 once and fetches the rest when it is needed: the drawings of landmarks, animals, plants and borders, the customs and
 festival scenes, "Be the guest", the guided tour and the credits.
 
@@ -40,24 +40,25 @@ If the player has moved on in the meantime, the counter `token` has changed and 
 
 ### `art/`: drawings and models used by several screens
 
-| File                | What it does                                                                     |
-| ------------------- | -------------------------------------------------------------------------------- |
-| `engraving-kit.js`  | The engraver's kit: walls, domes, towers, trees, boats, hatching                 |
-| `landmarks.js`      | One landmark for every country, built with the kit                               |
-| `animals.js`        | The national animals, from about 25 body shapes                                  |
-| `flora.js`          | The national flowers and trees                                                   |
-| `borders.js`        | A craft border for every country: weave, tile, print or basket                   |
-| `emblems.js`        | Loads the four above once and hands out landmark, animal, plant, border and flag |
-| `stamp.js`          | The passport stamp                                                               |
-| `scenery.js`        | A country's skyline from real elevation, its climate, plants and colours         |
-| `engraved-views.js` | Engraved views for banners, tickets and cards                                    |
-| `card-pictures.js`  | Small 3D pictures, drinks cut in half, dials and calendars for the cards         |
-| `coffee-heaps.js`   | Coffee in flat drawings: blossom, heaps, a covered basket                        |
-| `snacks.js`         | What is eaten with the coffee                                                    |
-| `hands.js`          | Hands and cups, large enough to see what they do                                 |
-| `hand-shapes.js`    | The outlines of those hands. Generated, do not edit                              |
-| `small-hands.js`    | Small hands for the figures                                                      |
-| `models.js`         | Pots, mills and cups in 3D. One unit is about 6 cm                               |
+| File                | What it does                                                                         |
+| ------------------- | ------------------------------------------------------------------------------------ |
+| `engraving-kit.js`  | The engraver's kit: walls, domes, towers, trees, boats, hatching                     |
+| `landmarks.js`      | One landmark for every country, built with the kit                                   |
+| `animals.js`        | The national animals, from about 25 body shapes                                      |
+| `flora.js`          | The national flowers and trees                                                       |
+| `borders.js`        | A craft border for every country: weave, tile, print or basket                       |
+| `emblems.js`        | Loads the four above once and hands out landmark, animal, plant, border and flag     |
+| `stamp.js`          | The passport stamp                                                                   |
+| `scenery.js`        | A country's skyline from real elevation, its climate, plants and colours             |
+| `engraved-views.js` | Engraved views for banners, tickets and cards                                        |
+| `card-pictures.js`  | Small 3D pictures, drinks cut in half, dials and calendars for the cards             |
+| `coffee-heaps.js`   | Coffee in flat drawings: blossom, heaps, a covered basket                            |
+| `snacks.js`         | What is eaten with the coffee                                                        |
+| `folk.js`           | People of today, seen from near: faces, hair, clothes, arms that move at every joint |
+| `hands.js`          | Hands and cups, large enough to see what they do                                     |
+| `hand-shapes.js`    | The outlines of those hands. Generated, do not edit                                  |
+| `small-hands.js`    | Small hands for the figures                                                          |
+| `models.js`         | Pots, mills and cups in 3D. One unit is about 6 cm                                   |
 
 ### `world/`: the map
 
@@ -115,13 +116,14 @@ If the player has moved on in the meantime, the counter `token` has changed and 
 
 ### `customs/`: people and habits
 
-| File                 | What it does                                                                  |
-| -------------------- | ----------------------------------------------------------------------------- |
-| `custom-scenes.js`   | The stage: the room, the people, the pot, the cup and the border of a country |
-| `gestures.js`        | About seventy gestures, each a drawing and its movement                       |
-| `festival-scenes.js` | Fairs, competitions, music, parades                                           |
-| `scene-cards.js`     | The small moving scenes on the cards, drawn when they come into view          |
-| `guest.js`           | "Be the guest": the same scenes, moved by the player's hand                   |
+| File                 | What it does                                                                                  |
+| -------------------- | --------------------------------------------------------------------------------------------- |
+| `custom-scenes.js`   | The stage: the painted room or view, the people, the pot, the cup and the border of a country |
+| `home-rooms.js`      | The room behind a scene at home: a kitchen, or a simple house with the fire on the floor      |
+| `gestures.js`        | About eighty gestures, each a drawing and its movement                                        |
+| `festival-scenes.js` | Fairs, competitions, music, parades                                                           |
+| `scene-cards.js`     | The small moving scenes on the cards, drawn when they come into view                          |
+| `guest.js`           | "Be the guest": the same scenes, moved by the player's hand                                   |
 
 ### `history/`: the pop-up book
 
@@ -176,6 +178,14 @@ result as an image.
   photographs of real ones.
 - **Figures** carry their clothes in a short instruction, for example `{ "g": "wrap", "c": "#dbb79c", "f": "bare" }`:
   garment, colour, feet. The words for it are at the top of `history/people.js` and `customs/custom-scenes.js`.
+- **People come in two sizes.** The history book cuts small figures out of paper (`history/people.js`). Customs,
+  festivals, work scenes and the farm guide show people from near (`art/folk.js`). `person(o)` draws one, and
+  `pose(e, angle)` moves the arm: upper arm, forearm and hand each find their own angle, so that an arm bends at the
+  elbow and a hand never leaves its sleeve. Something held (`hold`, `grip`, `take`) is drawn between palm and fingers.
+- **A scene stands in a real place.** `painted()` in `customs/custom-scenes.js` puts the painting of that country's café,
+  town or farm behind the people, soft and pale. Kitchens at home, and countries without a painting, get a room from
+  `customs/home-rooms.js`. Countries whose painting shows a tomb or a memorial are listed in `QUIET`: a coffee cart does
+  not belong there.
 
 ## The saved game
 

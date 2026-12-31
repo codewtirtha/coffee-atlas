@@ -3524,10 +3524,9 @@ button.fr:hover {
 }
 .fst .scn {
   display: block;
-  aspect-ratio: 480/300;
-  max-height: 210px;
+  width: min(100%, 430px);
+  margin: 0 auto;
   border-radius: 5px;
-  overflow: hidden;
   box-shadow: 0 0 0 1.5px #4a2e18;
 }
 .fst .scn svg {

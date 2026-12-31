@@ -64,8 +64,7 @@ const sm = (c) => (/[bdco]/.test(c.own) ? c.own : 'd'),
 const lot = (c) => (/[bh]/.test(c.own) ? [c.own, 2.1] : [big(c), 1.7]);
 const U = (c, k = c.own, o = {}) =>
   cup(k, k === c.own ? c.ware : k === 'e' ? '#eef0ea' : '#fbf6ea', { band: c.band, ...o });
-const wob = (p, n) => Math.sin(p * Math.PI * 2 * n),
-  arc = (g, n, a, b, e, h) => g(n, { x: lerp(a[0], b[0], e), y: lerp(a[1], b[1], e) - Math.sin(e * Math.PI) * h });
+const wob = (p, n) => Math.sin(p * Math.PI * 2 * n);
 const tag = (n, x, y, t, c = '#fffaf0') => {
   const w = [...t].length * 9.5 + 20;
   return pt(
@@ -191,9 +190,51 @@ const GIVE = {
     for (const n of ['gb', 'gf']) g(n, { x: lerp(330, 0, b) + 74 * d, y: lerp(70, 0, b) - 26 * d });
   },
 };
+// a cup as large as it is beside a person: on an open hand, or taken by the hand around it
+const SERVED = (c) => at(3, 3, 0.33, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 6, 2, 0.8)),
+  TAKE = (c, k = sm(c)) => ({ form: k, size: 0.6, thing: at(0, 0, 0.6, U(c, k)) }),
+  ONTABLE = (k) => (/[mgpt]/.test(k) ? 0.58 : 0.72); // and on the table in front of them
+// a camera, seen from the side of the person who takes the picture
+const CAMERA =
+  P('M13 -17H21V-5H13Z', '#4a4744', 1.3) +
+  O(21, -11, 2.4, '#8fb8c4', 1.2, 6) +
+  P('M-6 -21H9L11 -25H4L2 -28H-3L-4 -25H-6Z', '#c9ccca', 1.2) +
+  P('M-7 -21Q-7 -23 -5 -23H12Q14 -23 14 -21V-1Q14 1 12 1H-5Q-7 1 -7 -1Z', '#3a3634', 1.4) +
+  F('M-6.4 -16H13.4V-5H-6.4Z', '#7a5232') +
+  L('M-6 -16H13M-6 -5H13', 0.8, 0.8) +
+  F('M-4 -21.4H11V-20H-4Z', '#ffffff', 0.35);
+// a cart with an awning in a street; the host stands behind it. mid: what is on its top
+const CART = (c, mid = '', arm = 40) => {
+  const k = paperOr(c);
+  return (
+    L('M22 60V290M262 60V290', 9, 1) +
+    L('M22 60V290M262 60V290', 5.5, 1, '#8f5d37') +
+    who(c, 0, 112, { n: 'host', y: 214, k: 1.08, arm }) +
+    P('M2 212H284V228H2Z', '#a8713f', 2.2) +
+    F('M3 213H283V218H3Z', '#ffe9c0', 0.35) +
+    P('M10 228H276V292H10Z', '#c08a58', 2.2) +
+    F('M11 229H275V236H11Z', '#2a160b', 0.28) +
+    (Signs.hasBorder(c.iso) ? `<g transform="translate(12 242)">${Signs.strip(c.iso, 262, 20)}</g>` : '') +
+    O(58, 292, 21, '#5b3a22', 2.2) +
+    O(58, 292, 6, GOLD, 1.3) +
+    O(226, 292, 21, '#5b3a22', 2.2) +
+    O(226, 292, 6, GOLD, 1.3) +
+    Pieces.awning(4, 14, 276, 46, c.A[0], '#fbf1d8', 8) +
+    P('M-2 8H286V19H-2Z', '#6b4a2f', 2) +
+    [32, 51, 70].map((x) => at(x, 213, 0.44, U(c, k, { empty: 1 }))).join('') +
+    mid
+  );
+};
+const paperOr = (c) => (/[pebgct]/.test(c.own) ? c.own : 'p');
 // two people at the table; the guest sits in front, larger
 const PAIR = (c, o = {}) =>
-  who(c, 0, o.x0 ?? 146, { n: 'host', arm: o.a0, thing: o.t0, hold: o.h0, set: o.set, bend: o.b0 }) +
+  who(c, 0, o.x0 ?? 146, {
+    n: 'host',
+    arm: o.bar && o.a0 ? Math.min(o.a0, 28) : o.a0, // the counter is higher than a table
+    thing: o.t0,
+    set: o.set,
+    bend: o.b0,
+  }) +
   (o.bar ? bar(c) : table(c)) +
   (o.mid || '') +
   who(c, 1, o.x1 ?? 372, {
@@ -202,8 +243,10 @@ const PAIR = (c, o = {}) =>
     k: 1.56,
     y: 272,
     arm: o.a1,
+    hand: o.f1,
     thing: o.t1,
-    hold: o.h1,
+    grip: o.g1,
+    take: o.k1,
     set: o.set,
     old: 0,
     bend: o.b1,
@@ -217,11 +260,9 @@ const say = (g, n, p, a, b) => {
 // pouring into a cup that is cut open, so that the level shows
 const FILL = (c, k, x, y, K, o = {}) =>
   table(c) +
-  (o.under || '') +
   line('st', 5, o.c || COFFEE) +
   pt('cup', x, y, cup(k, k === c.own ? c.ware : '#fbf6ea', { cut: 1, fill: 0, saucer: o.saucer, drink: o.c }), 0, K) +
   pt('pot', 62, 122, heldPot(c, 1.7, o.kind));
-const three = (c) => [96, 232, 366].map((x, i) => who(c, i, x, { n: 'p' + i, flip: i === 2, old: 0 })).join('');
 
 export const ACT = {
   // ---- arriving
@@ -275,7 +316,7 @@ export const ACT = {
     t: 5.5,
     still: 0.5,
     draw: (c, o) =>
-      PAIR(c, { a0: 44, a1: 30, h1: o.cam === 0 ? undefined : 'camera' }) +
+      PAIR(c, { a0: 44, a1: 30, g1: o.cam === 0 ? undefined : CAMERA }) +
       bubble('q', 352, 76, '*ask', -1) +
       bubble('y', 176, 96, '*yes', 1, '#3f7a4a') +
       (o.cam === 0
@@ -360,12 +401,12 @@ export const ACT = {
     still: 0.8,
     bg: 'cafe',
     draw: (c) =>
-      [66, 236, 406].map((x) => at(x - 42, 122, 1.2, Pieces.chair(c.A[1])[2])).join('') +
+      [66, 230, 376].map((x) => at(x - 42, 122, 1.2, Pieces.chair(c.A[1])[2])).join('') +
+      pt('me', 230, TY, who(c, 1, 0, { n: 'guest', y: 0 })) +
       who(c, 0, 66, { n: 'host', arm: 26 }) +
-      who(c, 2, 406, { n: 'b', flip: 1 }) +
-      pt('me', 236, TY, who(c, 1, 0, { n: 'guest', y: 0 })) +
+      who(c, 2, 376, { n: 'b', flip: 1 }) +
       table(c) +
-      [66, 236, 406]
+      [66, 230, 376]
         .map((x, i) =>
           pt(
             'c' + i,
@@ -373,7 +414,7 @@ export const ACT = {
             262,
             U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.7),
             0,
-            0.9,
+            ONTABLE(c.own),
             i === 1 ? 0 : 1,
           ),
         )
@@ -382,27 +423,29 @@ export const ACT = {
       g('hostA', { r: -30 * blip(p, 0.08, 0.4, 0.1) + wob(p, 4) * 5 * blip(p, 0.1, 0.38) });
       const a = span(p, 0.2, 0.55),
         b = span(p, 0.55, 0.68);
-      g('me', { x: lerp(330, 0, a), y: lerp(-26, 0, b) });
+      g('me', { x: lerp(226, 0, a), y: lerp(-26, 0, b) });
       g('c1', { y: -20 * (1 - span(p, 0.72, 0.86)), o: span(p, 0.72, 0.82) });
     },
   },
   queue: {
     t: 5,
-    still: 0.7,
+    still: 0.56,
     bg: 'street',
     draw: (c) =>
-      at(-60, 118, 0.72, Pieces.stall(c.A[0], '#fbf1d8')[2]) +
-      [0, 1, 2].map((i) => who(c, i + 2, 196 + i * 62, { n: 'q' + i, full: 1, k: 0.84, y: 288 })).join('') +
-      who(c, 1, 390, { n: 'me', full: 1, k: 0.92, y: 292 }) +
+      at(-34, 60, 0.72, CART(c)) +
+      // the first one, served, who turns around and walks off behind the others
+      who(c, 2, 200, { n: 'go', full: 1, k: 0.84, y: 285, bend: 1, rest: -8, thing: at(0, 0, 0.66, U(c, sm(c))) }) +
+      [0, 1, 2].map((i) => who(c, i + 2, 200 + i * 62, { n: 'q' + i, full: 1, k: 0.84, y: 288, flip: 1 })).join('') +
+      who(c, 1, 392, { n: 'me', full: 1, k: 0.92, y: 292, flip: 1 }) +
       bubble('ok', 398, 108, '*smile', -1),
     move(g, p) {
-      g('me', { x: lerp(150, 0, span(p, 0, 0.4)) - 34 * span(p, 0.72, 0.86) });
-      [0, 1, 2].forEach((i) =>
-        g('q' + i, {
-          x: i ? -34 * span(p, 0.6 + i * 0.04, 0.76 + i * 0.04) : -190 * span(p, 0.5, 0.8),
-          o: i ? 1 : 1 - span(p, 0.7, 0.8),
-        }),
-      );
+      const u = span(p, 0.54, 0.92),
+        out = p > 0.5;
+      g('me', { x: lerp(150, 0, span(p, 0, 0.4)) - 62 * span(p, 0.74, 0.9) });
+      g('go', { x: 330 * u, y: -3 * Math.abs(Math.sin(u * 15)), o: out ? 1 : 0 });
+      g('q0', { o: out ? 0 : 1 });
+      g('q1', { x: -62 * span(p, 0.62, 0.78) });
+      g('q2', { x: -62 * span(p, 0.68, 0.84) });
       say(g, 'ok', p, 0.42, 0.66);
     },
   },
@@ -413,8 +456,16 @@ export const ACT = {
     still: 0.4,
     bg: 'cafe',
     draw: (c, o) =>
-      PAIR(c, { bar: 1, a0: 46, ...(o.palm ? { a1: 30 } : {}) }) +
-      pt('cup', 170, 214, U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 2, 0.7), 0, 1.05, 0) +
+      PAIR(c, { bar: 1, a0: 46, ...(o.palm ? { a1: 30, f1: 'flat!' } : { a1: 9, f1: 'flat' }) }) +
+      pt(
+        'cup',
+        174,
+        216,
+        U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 2, 0.7),
+        0,
+        ONTABLE(c.own),
+        0,
+      ) +
       (o.hw ? bubble('h0', 176, 96, o.hw, 1) : '') +
       bubble('gs', 352, 76, o.palm ? '*cup' : o.w || c.say.order || '*cup', -1) +
       (o.w2 ? bubble('g2', 352, 76, o.w2, -1) : '') +
@@ -535,16 +586,16 @@ export const ACT = {
       who(c, 0, 130, { n: 'host', arm: 24 }) +
       at(238, 214, 0.78, ON.espresso(c.A[0], 2005)[1]) +
       bar(c) +
-      pt('cup', 150, 220, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 4, 1, 0.7), 0, 1.05) +
+      pt('cup', 158, 220, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 4, 1, 0.7), 0, ONTABLE(sm(c))) +
       who(c, 1, 392, { n: 'guest', flip: 1, k: 1.56, y: 272, bend: 1, rest: -8, thing: at(0, 0, 0.66, U(c, sm(c))) }) +
       pt('coin', 300, 224, coin(0, 0, 11) + coin(9, -4, 10), 0, 1, 0),
     move(g, p) {
       const a = span(p, 0.05, 0.26),
-        b = span(p, 0.36, 0.5),
-        d = span(p, 0.66, 0.78);
+        b = span(p, 0.37, 0.5),
+        d = span(p, 0.62, 0.74);
       g('hostA', { r: -10 * a });
-      g('cup', { x: 142 * a, o: 1 - span(p, 0.33, 0.36) + span(p, 0.78, 0.8) });
-      lift(g, 'guest', b * (1 - d), { o: span(p, 0.33, 0.36) - span(p, 0.78, 0.8) });
+      g('cup', { x: 140 * a, o: 1 - span(p, 0.35, 0.37) + span(p, 0.74, 0.76) });
+      lift(g, 'guest', b * (1 - d), { o: span(p, 0.35, 0.37) - span(p, 0.74, 0.76) });
       g('coin', { y: -26 * (1 - span(p, 0.84, 0.94)), o: span(p, 0.84, 0.88) });
     },
   },
@@ -800,7 +851,7 @@ export const ACT = {
     still: 0.55,
     near: 1,
     draw: (c, o) =>
-      table(c, { wood: 1 }) +
+      table(c) +
       (kindOf(c, o) === 'press' ? '' : pt('fl', 142, 276, flame(0, 0, 0.92))) +
       (o.sand
         ? P('M34 238H250L238 268H46Z', '#b5622a', 2.2) +
@@ -847,7 +898,7 @@ export const ACT = {
     t: 5,
     near: 1,
     draw: (c, o) =>
-      table(c, { wood: 1 }) +
+      table(c) +
       flame(214, 282, 1) +
       steam(214, 176, 3, 1.3) +
       pt(
@@ -905,7 +956,7 @@ export const ACT = {
           : P('M-30 -4Q0 -12 30 -4Q20 8 0 8T-30 -4Z', '#3a3634', 1.7) + heap(0, -5, 22, 7, '#6b3a1c', 1.2, 10),
       }) +
       table(c) +
-      who(c, 1, 384, { n: 'guest', flip: 1, k: 1.56, y: 272, arm: 30 }) +
+      who(c, 1, 384, { n: 'guest', flip: 1, k: 1.56, y: 272, arm: 30, hand: 'flat!' }) +
       [0, 1, 2, 3]
         .map((i) =>
           pt(
@@ -1234,7 +1285,7 @@ export const ACT = {
       table(c) +
       [204, 316, 424]
         .map((x, i) =>
-          pt('c' + i, x + 6, 262, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 4, 1, 0.7), 0, 0.95, 0),
+          pt('c' + i, x + 6, 260, U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 4, 1, 0.7), 0, ONTABLE(sm(c)), 0),
         )
         .join('') +
       [204, 316, 424]
@@ -1254,18 +1305,18 @@ export const ACT = {
     t: 6,
     still: 0.85,
     draw: (c) =>
-      PAIR(c, { a0: 46, a1: 40 }) +
-      pt('cup', 236, 206, U(c, sm(c)) + steam(0, -H[sm(c)] - 4, 1, 0.7), 0, 1.1) +
-      ['no', 'no', 'yes'].map((k, i) => mark('m' + i, 190 + i * 50, 40, k)).join('') +
-      '',
+      PAIR(c, { a0: 40, a1: 44, t0: SERVED(c), k1: TAKE(c) }) +
+      ['no', 'no', 'yes'].map((k, i) => mark('m' + i, 190 + i * 50, 40, k)).join(''),
     move(g, p) {
       const a = Math.max(blip(p, 0.04, 0.28, 0.09), blip(p, 0.34, 0.58, 0.09)),
         b = Math.max(blip(p, 0.12, 0.3, 0.06), blip(p, 0.42, 0.6, 0.06)),
-        d = span(p, 0.64, 0.74),
-        e = span(p, 0.78, 0.94);
-      g('hostA', { r: -34 * Math.max(a, d) + 20 * e });
-      g('guestA', { r: -100 * b + wob(p, 14) * 8 * b - 30 * d });
-      g('cup', { x: -34 + 34 * Math.max(a, d) + 62 * e, y: 14 - 26 * Math.max(a, d) });
+        d = span(p, 0.62, 0.72),
+        e = span(p, 0.7, 0.8),
+        z = span(p, 0.85, 0.96),
+        has = p > 0.82;
+      g('hostA', { r: -18 * Math.max(a, d) * (1 - z) });
+      g('hostAT', { o: has ? 0 : 1 });
+      g('guestA', { r: -104 * b + wob(p, 14) * 8 * b - 58 * e + 40 * z, has });
       [0.16, 0.46, 0.8].forEach((t, i) => g('m' + i, { s: span(p, t, t + 0.08), o: span(p, t, t + 0.06) }));
     },
   },
@@ -1273,30 +1324,35 @@ export const ACT = {
     t: 5.5,
     still: 0.7,
     draw: (c) => {
-      const S = [c.P.find((p) => p.lady) || c.P[0], c.P.find((p) => !p.lady) || c.P[1]];
+      const S = [c.P.find((p) => p.lady) || c.P[0], c.P.find((p) => !p.lady) || c.P[1]],
+        cup1 = at(0, 0, 0.33, U(c, 'd', { saucer: 1 }) + steam(0, -46, 1, 0.7));
       return (
         PAIR(c, {
           set: S,
-          a0: 34,
-          a1: 40,
-          t0: P('M-30 0H30L26 6H-26Z', GOLD, 1.5) + at(-14, 0, 0.5, U(c, 'd')) + at(14, 0, 0.5, U(c, 'd')),
+          a0: 36,
+          a1: 44,
+          t0: P('M-24 0H32L28 5H-20Z', GOLD, 1.2) + at(-10, 0, 1, cup1) + pt('mine', 17, 0, cup1),
+          k1: TAKE(c, 'd'),
         }) +
-        L('M96 252Q150 236 204 252', 5, 1, '#a5382b') +
         pt(
           'salt',
-          244,
-          150,
+          262,
+          142,
           P('M-9 18L-6 -10H6L9 18Z', '#eef4f2', 1.7) +
             P('M-6 -10H6L4 -18H-4Z', '#8a8d8c', 1.4) +
             N(3, (i) => O(-2 + i * 2, 12, 1.6, '#ffffff', 0.6)),
           180,
+          0.8,
         ) +
-        N(8, (i) => pt('g' + i, 240 + (i % 3) * 5, 176, O(0, 0, 1.9, '#ffffff', 0.8), 0, 1, 0)) +
+        N(8, (i) => pt('g' + i, 258 + (i % 3) * 5, 160, O(0, 0, 1.9, '#ffffff', 0.8), 0, 1, 0)) +
         bubble('ht', 352, 76, '*heart', -1)
       );
     },
     move(g, p) {
-      const e = blip(p, 0.1, 0.42);
+      const e = blip(p, 0.1, 0.42),
+        a = span(p, 0.5, 0.64),
+        z = span(p, 0.74, 0.88),
+        has = p > 0.7;
       g('salt', {
         r: wob(p, 12) * 16 * e,
         y: -60 * (1 - span(p, 0.02, 0.12)) - 90 * span(p, 0.44, 0.56),
@@ -1304,10 +1360,11 @@ export const ACT = {
       });
       for (let i = 0; i < 8; i++) {
         const u = (p * 9 + i / 8) % 1;
-        g('g' + i, { y: u * 36, x: -u * 8, o: e * (1 - u) });
+        g('g' + i, { y: u * 26, x: -u * 5, o: e * (1 - u) });
       }
-      g('hostA', { r: -16 * span(p, 0.52, 0.7) });
-      g('guestA', { r: -84 * blip(p, 0.7, 0.98, 0.1) });
+      g('hostA', { r: -14 * a * (1 - z) });
+      g('mine', { o: has ? 0 : 1 });
+      g('guestA', { r: -56 * a + 38 * z, has });
       say(g, 'ht', p, 0.8, 1.1);
     },
   },
@@ -1858,7 +1915,8 @@ export const ACT = {
               flip: i === 2,
               old: o.old && i === 0 ? 1 : f[i % f.length].old,
               bend: i === 1 && !o.games,
-              thing: V ? at(0, 0, 0.62, V) : at(0, 0, 0.6, U(c, sm(c))),
+              thing: V ? at(0, 0, 0.6, V) : at(0, 0, 0.6, U(c, sm(c))),
+              form: V && 'g',
             }),
           )
           .join('') +
@@ -1866,10 +1924,15 @@ export const ACT = {
         (o.games
           ? at(236, 264, 1.35, ON.games()[1])
           : V
-            ? [118, 356].map((x) => at(x, 264, 0.92, V)).join('')
+            ? [118, 356].map((x) => at(x, 262, 0.78, V)).join('')
             : [118, 356]
                 .map((x) =>
-                  at(x, 262, 0.85, U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.7)),
+                  at(
+                    x,
+                    260,
+                    ONTABLE(c.own),
+                    U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.7),
+                  ),
                 )
                 .join('')) +
         bubble('b0', 128, 92, o.w || (V ? '*note' : '*cup'), 1) +
@@ -1929,15 +1992,17 @@ export const ACT = {
             278,
             62,
             L('M0 -40V0', 4, 1) + P('M-22 34Q-24 -4 0 -6T22 34Q0 42 -22 34Z', GOLD, 2) + O(0, 40, 6, '#a97a2c', 1.5),
-          ) + at(180, 262, 0.95, U(c, c.own, { saucer: /[bdg]/.test(c.own) }))
-        : pt('lap', 196, 266, P('M-52 0L-46 -7H46L52 0Z', '#b9bcba', 1.8)) +
+          ) + at(180, 262, ONTABLE(c.own), U(c, c.own, { saucer: /[bdg]/.test(c.own) }))
+        : pt('lap', 196, 262, P('M-52 0L-46 -7H46L52 0Z', '#b9bcba', 1.8), 0, 0.86) +
           pt(
             'lid',
             196,
-            259,
+            256,
             P('M-46 0L-42 -62H42L46 0Z', '#55595c', 2) +
               P('M-38 -6L-35 -56H35L38 -6Z', '#dfeef0', 1.3) +
               L('M-26 -44H10M-26 -32H20M-26 -20H2', 3, 0.7, '#41658a'),
+            0,
+            0.86,
           ) +
           pt(
             'cup',
@@ -1945,7 +2010,7 @@ export const ACT = {
             262,
             U(c, c.own, { saucer: /[bdg]/.test(c.own) }) + steam(0, -H[c.own] - 4, 1, 0.8),
             0,
-            0.95,
+            ONTABLE(c.own),
           )) +
       [0, 1].map((i) => pt('n' + i, 250 + i * 34, 96 + i * 12, icon('note', '#7a5232', 1.2), 0, 1, 0)).join('') +
       bubble('sh', 200, 92, o.w || (o.bell ? '*dots' : 'shh…'), 1),
@@ -1966,39 +2031,29 @@ export const ACT = {
   },
   street: {
     t: 6,
-    still: 0.7,
+    still: 0.92,
     bg: 'street',
     draw: (c) => {
-      const k = /[pebgct]/.test(c.own) ? c.own : 'p';
+      const k = paperOr(c);
       return (
-        L('M22 60V290M262 60V290', 9, 1) +
-        L('M22 60V290M262 60V290', 5.5, 1, '#8f5d37') +
-        who(c, 0, 112, { n: 'host', y: 214, k: 1.08, arm: 40 }) +
-        P('M2 212H284V228H2Z', '#a8713f', 2.2) +
-        P('M10 228H276V292H10Z', '#c08a58', 2.2) +
-        (Signs.hasBorder(c.iso) ? `<g transform="translate(12 242)">${Signs.strip(c.iso, 262, 20)}</g>` : '') +
-        O(58, 292, 21, '#5b3a22', 2.2) +
-        O(58, 292, 6, GOLD, 1.3) +
-        O(226, 292, 21, '#5b3a22', 2.2) +
-        O(226, 292, 6, GOLD, 1.3) +
-        Pieces.awning(4, 14, 276, 46, c.A[0], '#fbf1d8', 8) +
-        P('M-2 8H286V19H-2Z', '#6b4a2f', 2) +
-        [30, 52, 74].map((x, i) => at(x, 213, 0.5, U(c, k, { empty: 1 }))).join('') +
-        pt(
-          'th',
-          172,
-          212,
-          P('M-15 0V-52Q-15 -60 -8 -62H8Q15 -60 15 -52V0Z', c.A[1], 1.9) +
-            P('M-9 -62H9V-72H-9Z', '#d5dad8', 1.7) +
-            L('M-15 -48Q-30 -40 -15 -16', 4, 1) +
-            F('M-10 -4V-50H-5V-3Z', '#ffffff', 0.35),
-          0,
-          1,
+        CART(
+          c,
+          pt(
+            'th',
+            172,
+            212,
+            P('M-15 0V-52Q-15 -60 -8 -62H8Q15 -60 15 -52V0Z', c.A[1], 1.9) +
+              P('M-9 -62H9V-72H-9Z', '#d5dad8', 1.7) +
+              L('M-15 -48Q-30 -40 -15 -16', 4, 1) +
+              F('M-10 -4V-50H-5V-3Z', '#ffffff', 0.35),
+            0,
+            0.82,
+          ) +
+            line('st', 3.4, COFFEE) +
+            pt('cup', 252, 214, U(c, k) + steam(0, -H[k] - 4, 1, 0.8), 0, 0.5),
         ) +
-        line('st', 4, COFFEE) +
-        pt('cup', 250, 213, U(c, k, {}) + steam(0, -H[k] - 4, 1, 0.8), 0, 0.66) +
-        who(c, 1, 396, { n: 'guest', flip: 1, k: 1.42, y: 292, arm: 50 }) +
-        bubble('ok', 376, 96, '*heart', -1)
+        who(c, 1, 386, { n: 'guest', flip: 1, k: 1.42, y: 292, arm: 50, take: TAKE(c, k) }) +
+        bubble('ok', 366, 96, '*heart', -1)
       );
     },
     move(g, p) {
@@ -2006,15 +2061,17 @@ export const ACT = {
         m = smooth(0, 0.6, e),
         a = 78 * smooth(0.4, 1, e),
         r = (a * Math.PI) / 180,
-        X = 172 + 8 * m,
+        X = 172 + 22 * m,
         Y = 212 - 34 * m;
       g('hostA', { r: -22 * m });
-      g('th', { y: -34 * m, x: 8 * m, r: a });
-      g.stream('st', e > 0.85 ? [X + 71 * Math.sin(r), Y - 71 * Math.cos(r), 250, 176] : null);
-      const b = span(p, 0.56, 0.8);
-      g('guestA', { r: -20 * span(p, 0.5, 0.66) + 6 * b });
-      g('cup', { x: 40 * b, y: -14 * b });
-      say(g, 'ok', p, 0.8, 1.1);
+      g('th', { y: -34 * m, x: 22 * m, r: a });
+      g.stream('st', e > 0.85 ? [X + 58 * Math.sin(r), Y - 58 * Math.cos(r), 252, 190] : null);
+      const b = span(p, 0.52, 0.66),
+        z = span(p, 0.74, 0.9),
+        has = p > 0.7;
+      g('guestA', { r: -58 * b + 36 * z, has });
+      g('cup', { o: has ? 0 : 1 });
+      say(g, 'ok', p, 0.84, 1.1);
     },
   },
   night: {
@@ -2044,10 +2101,16 @@ export const ACT = {
             `<g transform="translate(${x} 0)">${L('M0 0V58', 2.4, 1) + P('M-13 58H13L18 92H-18Z', '#ffd98a', 1.9) + P('M-16 58Q0 40 16 58Z', GOLD, 1.7)}<circle cy="76" r="60" fill="#ffd27a" opacity=".22"/></g>`,
         )
         .join('') +
-      who(c, 0, 130, { n: 'a', bend: 1, thing: at(0, 0, 0.6, GLASS[o.on] || U(c, sm(c))) }) +
-      who(c, 1, 354, { n: 'b', flip: 1, bend: 1, thing: at(0, 0, 0.6, GLASS[o.on] || U(c, sm(c))) }) +
+      who(c, 0, 130, { n: 'a', bend: 1, form: GLASS[o.on] && 'g', thing: at(0, 0, 0.6, GLASS[o.on] || U(c, sm(c))) }) +
+      who(c, 1, 354, {
+        n: 'b',
+        flip: 1,
+        bend: 1,
+        form: GLASS[o.on] && 'g',
+        thing: at(0, 0, 0.6, GLASS[o.on] || U(c, sm(c))),
+      }) +
       table(c) +
-      (o.on ? at(242, 264, 1, WINE) : at(242, 262, 1.15, ON[c.kind](c.A[0], 2005)[1])),
+      (o.on ? at(242, 262, 0.84, WINE) : at(242, 260, 0.96, ON[c.kind](c.A[0], 2005)[1])),
     move(g, p) {
       g('mn', { x: -64 + 128 * p, y: 34 - 46 * Math.sin(p * Math.PI * 0.7) });
       lift(g, 'a', Math.max(blip(p, 0.1, 0.4, 0.08), blip(p, 0.74, 0.98, 0.08)));
@@ -2059,10 +2122,12 @@ export const ACT = {
     still: 0.5,
     draw: (c, o) =>
       [96, 232, 366]
-        .map((x, i) => who(c, i, x, { n: 'p' + i, flip: i === 2, old: 0, bend: 1, thing: SHARE(c, o) }))
+        .map((x, i) =>
+          who(c, i, x, { n: 'p' + i, flip: i === 2, old: 0, bend: 1, form: o.mate && 'b', thing: SHARE(c, o) }),
+        )
         .join('') +
       table(c) +
-      (o.each ? mark('no', 300, 178, 'no') : pt('cup', 0, 252, SHARE(c, o), 0, 1.3, 0)),
+      (o.each ? mark('no', 300, 178, 'no') : pt('cup', 0, 254, SHARE(c, o), 0, 1.12, 0)),
     move(g, p, c, o) {
       if (o.each) {
         [
@@ -2301,8 +2366,8 @@ export const ACT = {
     still: 0.62,
     bg: 'cafe',
     draw: (c, o) =>
-      PAIR(c, { a1: 40, a0: 44 }) +
-      `<path data-a="sc" data-b="0,0,0,1" d="M286 96q10 -16 18 0t18 0t18 0q8 -14 20 -4" fill="none" stroke="#a5382b" stroke-width="5" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="110"/>` +
+      PAIR(c, { a1: 40, a0: 44, f1: 'point!' }) +
+      `<path data-a="sc" data-b="0,0,0,1" d="M196 112q10 -16 18 0t18 0t18 0q8 -14 20 -4" fill="none" stroke="#a5382b" stroke-width="5" stroke-linecap="round" stroke-dasharray="110" stroke-dashoffset="110"/>` +
       pt(
         'tr',
         226,
@@ -2318,7 +2383,7 @@ export const ACT = {
               L('M-26 -20H28', 2, 0.9),
           ),
         0,
-        1.05,
+        0.86,
         0,
       ) +
       bubble('gs', 352, 76, o.w || c.say.bill || '*news', -1),
@@ -2452,7 +2517,7 @@ export const ACT = {
               steam(0, -44, 2, 0.9)
           : U(c, sm(c), { saucer: 1 }) + steam(0, -H[sm(c)] - 4, 2, 0.8),
         0,
-        1.25,
+        ONTABLE(sm(c)),
       ) +
       bubble('hs', 116, 96, '*wave', -1) +
       bubble('gs', 352, 76, '*heart', -1),

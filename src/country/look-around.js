@@ -12,7 +12,6 @@ import {
   ON,
   cup,
   steam,
-  clamp,
   smooth,
   lerp,
   mix,
@@ -26,7 +25,7 @@ import {
   lift,
   blip,
   icon,
-  sleeveOf,
+  potArt,
   acts,
 } from '../customs/custom-scenes.js';
 import '../customs/gestures.js'; // sets the list of scenes that this file adds to
@@ -360,8 +359,7 @@ const FIRE = {
 };
 
 // ---- the worktop and the floor
-const X0 = 26,
-  X1 = 458;
+const X1 = 458;
 function shelf(c, L0, x0, x1, y) {
   // sets the things side by side, as large as the space allows
   const T = L0.map((k) => (THING[k] || THING.cup)(c)),
@@ -383,6 +381,35 @@ function shelf(c, L0, x0, x1, y) {
   }).join('');
   return [s, last, k];
 }
+// the crossed legs of somebody who sits on the ground, the middle of the waist at x, 0
+const crossed = (p, x) => {
+  const s = p.spec,
+    gown = /^(gown|dress|hubbard|boubou|kaftan)$/.test(s.g || ''),
+    skirt = gown || /^(skirt|wrapskirt|sarong)$/.test(s.l || ''),
+    cloth = gown ? s.c : s.d || '#4a5a6a',
+    part = (d) => P(d, cloth, 1.8) + `<path d="${d}" fill="url(#fk-arm)"/>`,
+    foot = (d) => P(d, p.skin, 1.5);
+  return at(
+    x,
+    0,
+    1,
+    skirt
+      ? part(
+          'M-27 -8C-52 -8 -80 10 -87 25C-90 34 -80 38 -62 38Q0 46 62 38C80 38 90 34 87 25C80 10 52 -8 27 -8Q0 -2 -27 -8Z',
+        ) +
+          L(
+            'M-20 -2C-40 4 -60 16 -70 30M-8 2C-20 12 -30 24 -34 38M22 -2C42 4 60 16 70 30M10 2C20 12 30 24 34 38M0 4C1 14 1 26 0 40',
+            1.2,
+            0.4,
+          )
+      : part('M4 -8C34 -8 68 6 83 21C90 30 84 37 70 37C44 37 16 32 -8 25L-6 4Z') +
+          foot('M-46 34C-47 28 -40 25 -31 27L-14 31C-10 34 -12 39 -19 40C-31 42 -43 41 -46 34Z') +
+          L('M60 14C68 19 74 25 76 31M22 6C30 10 36 14 40 20', 1.2, 0.45) +
+          part('M-4 -8C-34 -8 -68 6 -83 21C-90 30 -84 37 -70 37C-42 38 -12 34 16 26C24 18 18 6 6 -2Z') +
+          foot('M47 35C48 29 41 25 32 26L14 28C9 31 11 38 18 40C30 43 44 42 47 35Z') +
+          L('M-60 14C-68 19 -74 25 -76 31M-22 6C-30 10 -36 14 -40 20M-2 28C6 26 12 22 14 17', 1.2, 0.45),
+  );
+};
 const kitchen = {
   t: 6,
   still: 0.1,
@@ -396,10 +423,10 @@ const kitchen = {
       F1 = FIRE[fire],
       K = 1.32,
       thing = sip(c),
-      p = c.P[0],
-      lap = p.spec.l ? p.spec.d || '#4a5a6a' : p.spec.c;
+      p = c.P[0];
     const [things] = shelf(c, items, hot ? 274 : 162, X1, y);
-    const cook = who(c, 0, cx, { n: 'w', bend: 1, rest: 14, thing, y: low ? 252 : TY });
+    const hat = p.spec.h === 'straw' ? 0 : undefined; // a field hat hangs on its peg at home
+    const cook = who(c, 0, cx, { n: 'w', bend: 1, rest: 14, thing, hat, y: low ? 252 : TY });
     const ground =
       P('M-12 232Q120 224 250 230T492 228V314H-12Z', '#d3b182', 2) +
       (Signs.hasBorder(c.iso)
@@ -409,13 +436,8 @@ const kitchen = {
       (low
         ? ground +
           `<svg width="480" height="258" viewBox="0 0 480 258">${cook}</svg>` +
-          P(
-            `M${cx - 78} 268Q${cx - 74} 236 ${cx - 30} 236H${cx + 30}Q${cx + 74} 236 ${cx + 78} 268Q${cx} 286 ${cx - 78} 268Z`,
-            lap,
-            1.9,
-          ) +
-          L(`M${cx - 52} 262Q${cx} 246 ${cx + 52} 262`, 1.4, 0.4)
-        : cook + table(c, { wood: 1 })) +
+          `<g transform="translate(0 244)">${crossed(p, cx)}</g>`
+        : cook + table(c)) +
       (hot
         ? at(fx, y + 4, K, F1[1]) +
           (fire === 'coal' ? at(fx, y + 4, K, F1[2]) : '') +
@@ -480,8 +502,8 @@ const work = {
       set = [person(c, o)],
       pours = POURS[hold],
       A = (set[0].spec.x || []).find((e) => e[0] === 'apron')?.[1] || c.A[0],
-      z = 0.72 * Math.min(1, 58 / H[c.own]),
-      mug = at(0, 0, z, own(c)) + steam(0, -H[c.own] * z, 1, 0.5);
+      z = 0.4 * Math.min(1, 58 / H[c.own]), // a cup on the open hand, as large as it is beside a person
+      mug = at(3, 2, z, own(c)) + steam(3, -H[c.own] * z, 1, 0.45);
     if (place === 'farm')
       return (
         F('M-10 250Q120 230 240 246T490 240V310H-10Z', '#7f8f4a') +
@@ -534,11 +556,19 @@ const work = {
       );
     if (place === 'home')
       return (
-        who(c, 0, 150, { n: 'w', set, arm: -14, hold }) +
+        who(c, 0, 150, {
+          n: 'w',
+          set,
+          arm: 28,
+          grip:
+            pt('hs', 41, 9, L('M0 0V30', 3.6, 1) + L('M0 0V30', 2.2, 1, BREW), 0, 1, 0) +
+            pt('hp', 0, 0, potArt(c, 0.62, hold)),
+        }) +
         table(c) +
-        at(368, 250, 1, own(c)) +
-        steam(368, 248 - H[c.own], 2, 0.7) +
-        at(426, 262, 1, own(c))
+        at(309, 254, 0.72, own(c)) +
+        steam(309, 252 - H[c.own] * 0.72, 1, 0.6) +
+        at(384, 262, 0.72, own(c)) +
+        steam(384, 260 - H[c.own] * 0.72, 1, 0.6)
       );
     if (pours)
       return (
@@ -575,8 +605,15 @@ const work = {
       g('wA', { r: wob(p, 5) * 0.8 });
       return;
     }
-    if (place === 'home' || place === 'street') {
-      g('wA', { r: (place === 'home' ? 20 : 16) * s + wob(p, 1) });
+    if (place === 'home') {
+      const t = smooth(0.35, 1, e);
+      g('wA', { r: -10 * smooth(0, 0.6, e) });
+      g('hp', { r: 38 * t });
+      g('hs', { o: t > 0.96 ? 1 : 0 });
+      return;
+    }
+    if (place === 'street') {
+      g('wA', { r: 16 * s + wob(p, 1) });
       g('w', { r: wob(p, 1) * 0.7 });
       return;
     }
@@ -590,7 +627,11 @@ const work = {
     g('wA', { r: -14 * (1 - s) + wob(p, 3) * 0.8 });
   },
 };
-Object.assign(acts(), { kitchen: { ...kitchen, bg: 'home' }, work: { ...work, bg: 'cafe' } });
-// which room stands behind somebody at work
+Object.assign(acts(), { kitchen: { ...kitchen, bg: 'room' }, work: { ...work, bg: 'cafe' } });
+// which room stands behind somebody at work, and behind the kitchen things of a home
 export const room = (o) =>
-  o.dress ? { bar: 'cafe', floor: 'cafe', farm: 'farm', home: 'home', street: 'street' }[o.dress[1]] : 'home';
+  o.dress
+    ? { bar: 'cafe', floor: 'cafe', farm: 'farm', home: 'home', street: 'street' }[o.dress[1]]
+    : /wood|coal/.test(o.home?.[0])
+      ? 'hut'
+      : 'room';

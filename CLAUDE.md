@@ -107,6 +107,8 @@ index.html ──▶ src/main.js ──▶ route()  reads location.hash
 | the relief map, its towns and houses             | `src/country/relief-map.js`                                                  |
 | the world map                                    | `src/world/globe.js`, what lies around it in `src/world/hub.js`              |
 | a custom or a gesture                            | `src/customs/gestures.js`; who does what: field `acts` in `data/research/`   |
+| a face, an arm, today's clothes                  | `src/art/folk.js`; hands in `src/art/hands.js`                               |
+| the room behind the people                       | `painted()` in `src/customs/custom-scenes.js`; `src/customs/home-rooms.js`   |
 | a page of the history book                       | `data/ages/<ISO>.json`; drawing in `src/history/`                            |
 | a landmark, animal, plant or border              | `src/art/landmarks.js`, `animals.js`, `flora.js`, `borders.js`               |
 | the look of buttons, cards, wood and paper       | `styles/base.css`, `styles/atlas.css`, `src/engine/skin.js`                  |
@@ -176,6 +178,9 @@ This atlas shows real countries to the people who live there.
 - **No coffee beans or coffee fruit as 3D shapes**, on no screen. Coffee appears as a branch with leaves and blossom, a
   paper tag, a heap, a sack or a drink.
 - **Hands look like hands.** Use the painted shapes in `src/art/hand-shapes.js`. Do not draw new ones by eye.
+- **People look like people.** Use `person()` in `src/art/folk.js`. Skin, hair and clothes come from the country's data,
+  every arm has an elbow and a wrist, and nothing floats beside a hand. A scarf goes with long sleeves.
+- **The picture says what the text says.** Coffee over a charcoal fire in a simple house does not stand in a café.
 - **Holy buildings are buildings.** No scenes of worship and no portraits of leaders, living or dead.
 - **Sacred patterns and signs of rank** never become decoration. Borders use everyday weaves, tiles and baskets.
 - **War, slavery and colonial rule** are told soberly. Plantation scenes of that time show no workers.
@@ -220,6 +225,7 @@ Check what you touched, at least in these sizes: **1440 × 810** (desktop), **82
 | brewing            | ET (jebena), TR (cezve), VN (phin), IT (espresso), IN (davara), MY (pulled), a cold drink, a drink with a topping                                   |
 | the farm           | ET, BR, VN and a small grower. All five views: from the air, in the field, into the soil, a year here, drying yard. One full harvest                |
 | the history book   | turn every page of one old (YE, TR) and one young coffee country, forward and back                                                                  |
+| people or hands    | `/JP/guest`, `/SA/guest`, `/ET/customs`, the festivals of BR and the guide on `/VN/farm/0`: does every hand hold what it moves?                     |
 | "Be the guest"     | one country to the end, with the mouse and by touch                                                                                                 |
 | the title or map   | the guided tour from the first card to the last, as a new player                                                                                    |
 | styles             | the longest names (Saint Vincent and the Grenadines, Democratic Republic of the Congo) and the smallest phone                                       |

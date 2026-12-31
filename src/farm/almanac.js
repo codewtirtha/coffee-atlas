@@ -6,12 +6,12 @@ import { MONTHS, phase, SAY } from './farm.js';
 import { wet } from './weather.js';
 import { NB } from './neighbour-plants.js';
 import { th } from '../art/card-pictures.js';
-import { people, figure, apart, rngOf } from '../history/people.js';
+import { people, apart, rngOf } from '../history/people.js';
+import { person } from '../art/folk.js';
 import { sfx } from '../engine/audio.js';
 import { card } from './ripeness-tags.js';
 
-const list = (L) => (L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L.at(-1)),
-  low = (s) => s[0].toLowerCase() + s.slice(1);
+const low = (s) => s[0].toLowerCase() + s.slice(1);
 
 // ---- the guide
 const CROWN = { sun: ['straw', '#e3c583'] };
@@ -30,7 +30,7 @@ export function guide(d) {
   p.spec.c = apart(s.c, p.skin);
   p.old = false;
   p.hat = 1;
-  return `<svg class="face" viewBox="22 26 76 76" aria-hidden="true"><defs><clipPath id="gcp"><circle cx="60" cy="64" r="35.5"/></clipPath></defs><circle cx="60" cy="64" r="36" fill="#dfe6cf"/><path d="M24 78q18-14 36-6t36-8v40H24z" fill="#a9bf86"/><g clip-path="url(#gcp)">${figure({ ...p, two: 1, hold: 'none' })[2]}</g><circle cx="60" cy="64" r="36" fill="none" stroke="#b98d4f" stroke-width="2.6"/></svg>`;
+  return `<svg class="face" viewBox="20 26 80 80" aria-hidden="true"><defs><clipPath id="gcp"><circle cx="60" cy="66" r="37.5"/></clipPath></defs><circle cx="60" cy="66" r="38" fill="#dfe6cf"/><path d="M20 82q20-15 38-6t42-9v44H20z" fill="#a9bf86"/><g clip-path="url(#gcp)">${person({ ...p, two: 1, low: 0 }, 1.1)}</g><circle cx="60" cy="66" r="38" fill="none" stroke="#b98d4f" stroke-width="2.6"/></svg>`;
 }
 
 // ---- the year: a warmth line above, rain bars below, on one row of months

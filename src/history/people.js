@@ -86,7 +86,7 @@ const HAIRS = (d) =>
 
 // ---- cloth
 let uid = 0;
-function cloth(c, p, q, big) {
+export function cloth(c, p, q, big) {
   // a colour, or a pattern printed, striped or checked on it
   if (!p || p === 'embr') return ['', c];
   const i = 'c' + ++uid,
@@ -118,9 +118,9 @@ const hem = (x0, x1, y, c) => {
   return L(d, 1.5, 0.95, c) + L(`M${x0} ${y + 6.5}H${x1}`, 1.2, 0.9, c);
 };
 
-const Y = { L: 203, M: 184, K: 160 };
+export const Y = { L: 203, M: 184, K: 160 };
 const legs = (sk, y0, c, x = '') => S(`M46 ${y0}H56L55 205H47ZM64 ${y0}H74L73 205H65Z`, c || sk, 1.4) + x;
-const FEET = {
+export const FEET = {
   shoe: (sk, c = '#33231b') => S('M45 203H56V212H40Q39 206 45 203ZM64 203H75Q81 206 80 212H64Z', c, 1.4),
   sneak: () =>
     S('M45 202H56V212H39Q38 206 45 202ZM64 202H75Q82 206 81 212H64Z', '#f3efe6', 1.4) +
@@ -136,7 +136,7 @@ const FEET = {
   clog: () => S('M44 202H56V213H36Q38 204 44 202ZM64 202H76Q82 204 84 213H64Z', '#c99a5e', 1.5),
 };
 const slit = 'M60 122V200';
-const LOW = {
+export const LOW = {
   // from the waist down
   trouser: (c, o) =>
     S('M42 114H78L76 205H63.5L60 134L56.5 205H44Z', c) +
@@ -163,7 +163,7 @@ const LOW = {
   hakama: (c) =>
     S('M42 100H78L96 203H24Z', c) + L('M50 104L38 200M56 104L50 202M60 104V203M64 104L70 202M70 104L82 200', 1.2, 0.4),
 };
-const skirt = (c, o, full) => {
+export const skirt = (c, o, full) => {
   const y = Y[o.n || 'L'],
     w = full ? { L: 46, M: 40, K: 30 }[o.n || 'L'] : { L: 28, M: 26, K: 22 }[o.n || 'L'],
     a = 60 - w,
@@ -189,7 +189,7 @@ const btn = (y0, n, d = 11, c = '#f3ead2') =>
     { length: n },
     (_, i) => `<circle cx="60" cy="${y0 + i * d}" r="1.5" fill="${c}" stroke="${INK}" stroke-width=".7"/>`,
   ).join('');
-const TOP = {
+export const TOP = {
   // from the shoulders to the waist or below; tucked in or worn outside
   shirt: (c, o) =>
     S(`M39 64Q60 54 81 64L${o.out ? '80 128H40' : '77 118H43'}Z`, c) +
@@ -221,7 +221,7 @@ const TOP = {
 TOP.kameez = TOP.tunic;
 const wideArm = new Set(['kimono', 'boubou', 'gown', 'aba']),
   OLDW = /Africa|Asia/;
-const FULL = {
+export const FULL = {
   // one garment from the shoulders to the feet
   gown: (c, o) =>
     (Y[o.n || 'L'] < 200 ? legs(o.sk, Y[o.n || 'L'] - 12) : '') +
@@ -327,7 +327,7 @@ const FULL = {
     );
   },
 };
-const LAYER = {
+export const LAYER = {
   // worn over the rest
   jacket: (c) =>
     S('M39 64L52 57L56 88L55 131Q46 134 37 131ZM81 64L68 57L64 88L65 131Q74 134 83 131Z', c) +
@@ -441,7 +441,7 @@ FRONT.tail = FRONT.braids = FRONT.braid;
 const overBraid = (h) =>
   Array.from({ length: 7 }, (_, i) => O(47 - i * 0.7, 50 + i * 8.4, 4.2, h, 1.1, 5.4)).join('') +
   L('M41 106q2 6 0 10', 3, 0.9, '#a5382b');
-const HEAD = {
+export const HEAD = {
   // e is its colour
   turban: (e) =>
     S('M43 27C37 0 83 0 77 27Q60 13 43 27Z', e, 1.7) +

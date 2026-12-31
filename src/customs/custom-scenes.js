@@ -6,16 +6,18 @@
 // drives p, in "Be the guest" the player does.
 import { rng, hash, clamp, smooth, lerp, calm } from '../engine/core.js';
 import { colours, biome } from '../art/scenery.js';
-import { figure, reach, people, mix, apart, sleeveOf as armOf } from '../history/people.js';
+import { people, mix, apart, sleeveOf as armOf } from '../history/people.js';
+import * as Folk from '../art/folk.js';
+import * as Art from '../country/paintings.js';
 import { ON } from '../history/props.js';
 import { home } from '../history/houses.js';
 import * as Rooms from '../history/rooms.js';
+import * as Home from './home-rooms.js';
 import * as Signs from '../art/emblems.js';
 import { spec } from '../brewing/drinks.js';
 import { hand, holds, pourer, potHand, cup, vessel, steam, mirror, COFFEE } from '../art/hands.js';
 import { P, F, L, O, INK, N, q } from '../art/engraving-kit.js';
 import { rows, treeFor } from '../history/cutouts.js';
-import { small } from '../art/small-hands.js';
 export { P, F, L, O, INK, N, q, ON, hand, holds, pourer, cup, vessel, steam, mirror, COFFEE, clamp, smooth, lerp, mix };
 
 export const TY = 226; // where the back edge of the table is
@@ -130,6 +132,8 @@ async function make(d) {
   if (!look.m) look.m = { ...MOD.m }; // today's clothes, never those of the 1920s
   for (const k of ['w', 'm']) if (look[k].h === 'knit') look[k] = { ...look[k], h: undefined, e: undefined };
   if (look.w.h === 'straw' && look.w.g === 'gown') look.w = { ...look.w, h: 'hijab', e: '#2f2d33' }; // no winter cap indoors, no field hat in the café
+  if (iso === 'IR' && look.w.h === 'kerchief') look.w = { ...look.w, h: 'veil' }; // draped loosely, as it is worn there
+  if (/^(hijab|veil)$/.test(look.w.h || '')) look.w = { ...look.w, s: 'l' }; // a covered head goes with covered arms
   const rec = d.recipes?.find((r) => r.id === d.ritual?.recipe) || d.recipes?.[0],
     o = rec ? spec(d, rec) : {},
     t = get('t', 1700),
@@ -273,73 +277,46 @@ export const jug = (milk = '#fffaf0') =>
 export const spooned = (c, thing = '', turn = 0) =>
   at(46, -36, 1, paw(c, 'spoon', 1, at(-46, 36, 1, spoon() + thing), turn));
 export const spoon = (c = '#cfd4d2') => P('M-3 -4L70 -58Q76 -60 75 -53L1 2Z', c, 1.5) + O(-6, 2, 11, c, 1.6, 7);
-// an arm in two parts that brings a cup to the mouth: lift(g, n, e). rest: how the forearm lies
-// when it is down
-function bent(p, n, o) {
-  const c = sleeveOf(p).slice(0, 7),
-    short =
-      !c && p.spec.s === 's' && !/bare|wrap/.test(p.spec.g)
-        ? p.spec.g === 'sari'
-          ? p.spec.u || '#a5382b'
-          : p.spec.c
-        : '',
-    up = 'M75 91C85 84 95 93 99 105L105 121Q105 134 93 132L85 117Z',
-    fore = 'M-7 -6Q-9 3 -3 7L43 5.5V-5.5Z';
-  return (
-    P(up, c || p.skin, 1.5) +
-    (short ? P('M75 91C85 84 95 93 99 105L102 113L85 119Z', short, 1.5) : '') +
-    `<g data-a="${n}C" data-b="0,0,0,1" transform="translate(140 158)">${o.thing || ''}</g>` +
-    pt(
-      n + 'F',
-      96,
-      125,
-      c ? small('wrap', p.skin, 40, 0) + P(fore, c, 1.5) : P(fore, p.skin, 1.5) + small('wrap', p.skin, 40, 0),
-      o.rest ?? 20,
-    )
-  );
-}
+// the cup of a drinking person at e: 0 in front of the chest, 1 at the mouth. o.o: can it be seen
 export function lift(g, n, e, o = {}) {
-  const B = g.base(n + 'F'),
-    a = lerp(B[2], -121, e),
-    r = (a * Math.PI) / 180,
-    x = B[0] + 52 * Math.cos(r),
-    y = B[1] + 52 * Math.sin(r);
-  g(n + 'F', { r: a - B[2] });
-  g(n + 'C', { x: x + lerp(5, -9, e), y: y + lerp(B[2] > 0 ? 8 : 11, 3, e), r: -7 * e, ...o });
+  Folk.raise(g.el(n + 'F'), e);
+  if ('o' in o) g.o(n + 'C', o.o);
 }
-// somebody standing behind the table, seen to the waist; or o.full: standing on the ground
+// somebody standing behind the table, seen to the waist; or o.full: standing on the ground.
+// arm: the angle of the arm that moves (see POSE in art/folk.js), with thing or hold in the hand;
+// bend: the person holds thing, a cup, and can drink. form, size: its letter in art/hands.js and its
+// scale. wear: more layers over the clothes, [[name, colour]]
 export function who(c, i, x, o = {}) {
   const S = o.set || c.P,
     p = S[i % S.length],
     k = o.k || (o.full ? 1.06 : 1.3),
     n = o.n || 'p' + i,
-    up = o.arm != null || o.bend,
+    turn = o.arm ?? (o.grip || (o.hold && o.hold !== 'none') ? 40 : null),
     f = {
       ...p,
-      hold: o.hold || 'none',
       c: c.A[0],
-      two: !up,
+      two: turn == null && !o.bend,
+      low: o.full ? 1 : 0,
       old: o.old ?? 0,
-      spec: o.spec ? { ...p.spec, ...o.spec } : p.spec,
+      spec: o.spec || o.wear ? { ...p.spec, ...o.spec, x: [...(p.spec.x || []), ...(o.wear || [])] } : p.spec,
       hat: o.hat ?? p.hat,
     };
-  const arm =
-    o.arm != null
-      ? pt(
-          n + 'A',
-          82,
-          94,
-          `<g transform="translate(0 -118)">${reach(f)[2]}</g>${o.thing ? `<g data-a="${n}AT" data-b="78,6,0,1" transform="translate(78 6) rotate(${-o.arm})">${o.thing}</g>` : ''}`,
-          o.arm,
-        )
-      : o.bend
-        ? bent(p, n, o)
-        : '';
+  const body = Folk.person(f, k),
+    arm =
+      turn != null
+        ? Folk.arm(f, k, turn, n, o)
+        : o.bend
+          ? Folk.cupArm(f, k, n, {
+              thing: o.thing,
+              form: o.form || (/[bdco]/.test(c.own) ? c.own : 'd'),
+              size: o.size || 0.6,
+            })
+          : '';
   return pt(
     n,
     x,
     o.y ?? (o.full ? 286 : TY),
-    `<g transform="scale(${o.flip ? -k : k} ${k}) translate(-60 ${o.full ? -236 : -(o.cut || 150)})">${o.armBack ? arm : ''}${figure(f)[2]}${o.armBack ? '' : arm}</g>`,
+    `<g transform="scale(${o.flip ? -k : k} ${k}) translate(-60 ${o.full ? -236 : -(o.cut || 150)})">${body}<g transform="translate(0 22)">${arm}</g></g>`,
   );
 }
 export const potSize = (c, kind = c.kind) => POT[kind] || POT.pot;
@@ -390,34 +367,105 @@ export function pour(g, n, c, e, [x, y, rim], o = {}) {
 }
 
 // ---- tables, bubbles and small signs
+// light and shade that all rooms share stand once in the page
+let ready = 0;
+function light() {
+  if (ready++) return;
+  const e = document.createElement('div');
+  e.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
+  e.setAttribute('aria-hidden', 'true');
+  const g = (id, L, x = '') =>
+    `<linearGradient id="${id}" x2="0" y2="1"${x}>${L.map(([o, c, a]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</linearGradient>`;
+  e.innerHTML = `<svg width="0" height="0"><defs>${
+    g('rm-top', [
+      [0, '#1f0f06', 0.42],
+      [0.16, '#1f0f06', 0.2],
+      [0.6, '#ffe9c0', 0.04],
+      [1, '#ffe9c0', 0.24],
+    ]) +
+    g('rm-front', [
+      [0, '#1a0c05', 0.55],
+      [0.3, '#1a0c05', 0.12],
+      [1, '#1a0c05', 0.3],
+    ]) +
+    g('rm-air', [
+      [0, '#fbedcb', 0.4],
+      [0.45, '#fbedcb', 0.16],
+      [1, '#2a160b', 0.3],
+    ])
+  }<radialGradient id="rm-edge" cx=".5" cy=".42" r=".75"><stop offset=".55" stop-color="#2a160b" stop-opacity="0"/><stop offset="1" stop-color="#2a160b" stop-opacity=".34"/></radialGradient></defs></svg>`;
+  document.body.prepend(e);
+}
+// the shade that a thing throws on the table around its foot
+const WOOD = [
+  ['#a4683c', '#6a4025'],
+  ['#8f5732', '#59351f'],
+  ['#b57f4e', '#7b5030'],
+  ['#96623f', '#5f3b25'],
+];
+// the grain of a board: long, quiet lines
+const grain = (x0, x1, y0, y1, n, seed) =>
+  `<path d="${N(n, (i) => {
+    const y = y0 + ((y1 - y0) * (i + 0.6)) / n,
+      a = x0 + ((seed * 37 + i * 173) % 160),
+      z = x1 - ((seed * 53 + i * 97) % 190);
+    return `M${q(a)} ${q(y)}Q${q((a + z) / 2)} ${q(y + (i % 2 ? 2.4 : -2))} ${q(z)} ${q(y + 0.6)}`;
+  })}" fill="none" stroke="#2a1409" stroke-width=".9" stroke-linecap="round" opacity=".26"/>`;
 export const table = (c, o = {}) => {
+  light();
   const y = o.y || TY,
-    wood = o.wood ?? (c.sub === 'west' || c.sub === 'east'),
-    top = wood ? '#c08a58' : '#f1e2bd',
-    H = 300;
+    [top, front] = WOOD[c.seed % 4],
+    e = y + 44;
   return (
-    P(`M-12 ${y}H492V${y + 46}H-12Z`, top, 2) +
-    (wood
-      ? L(`M-10 ${y + 12}H190M230 ${y + 9}H490M-10 ${y + 27}H320M360 ${y + 30}H490M60 ${y + 38}H260`, 1.2, 0.3)
-      : L(`M-10 ${y + 6}H490`, 1.6, 0.35, c.A[0])) +
-    P(`M-12 ${y + 46}H492V${H + 14}H-12Z`, wood ? '#8f5d37' : '#e6d2a2', 2) +
+    P(`M-12 ${y}H492V${e}H-12Z`, top, 1.7) +
+    grain(-10, 490, y + 3, e - 2, 7, c.seed) +
+    F(`M-12 ${y}H492V${e}H-12Z`, 'url(#rm-top)') +
+    P(`M-12 ${e}H492V316H-12Z`, front, 1.7) +
+    F(`M-12 ${e}H492V316H-12Z`, 'url(#rm-front)') +
+    // the rounded edge catches the light
+    F(`M-12 ${e - 1}H492V${e + 4.5}H-12Z`, mix(top, '#ffe9c0', 0.34)) +
+    L(`M-12 ${e + 5}H492`, 1.5, 0.9) +
     (Signs.hasBorder(c.iso)
-      ? `<g transform="translate(0 ${y + 51})">${Signs.strip(c.iso, 480, 19)}</g>` +
-        L(`M-10 ${y + 50}H490M-10 ${y + 71}H490`, 1.4, 0.7)
+      ? F(`M-12 ${e + 8}H492V${e + 31}H-12Z`, '#f3e6c6') +
+        `<g transform="translate(-6 ${e + 10})">${Signs.strip(c.iso, 492, 18)}</g>` +
+        F(`M-12 ${e + 5}H492V${e + 32}H-12Z`, 'url(#rm-front)') +
+        L(`M-10 ${e + 8}H490M-10 ${e + 31}H490`, 1.1, 0.75)
       : '')
   );
 };
-export const bar = (c, x0 = -12, x1 = 492, y = 212) =>
-  P(`M${x0} ${y}H${x1}V${y + 15}H${x0}Z`, '#e9d9b6', 2) +
-  P(`M${x0 + 8} ${y + 15}H${x1 - 8}V314H${x0 + 8}Z`, '#8a5636', 2) +
-  L(
-    N(Math.floor((x1 - x0) / 60), (i) => `M${x0 + 34 + i * 60} ${y + 24}V310`),
-    1.6,
-    0.4,
-  ) +
-  (Signs.hasBorder(c.iso)
-    ? `<g transform="translate(${x0 + 8} ${y + 24})">${Signs.strip(c.iso, x1 - x0 - 16, 16)}</g>`
-    : '');
+export const bar = (c, x0 = -12, x1 = 492, y = 212) => {
+  light();
+  const [top, front] = WOOD[(c.seed + 1) % 4],
+    n = Math.max(2, Math.round((x1 - x0) / 84)),
+    w = (x1 - x0 - 16) / n;
+  return (
+    P(`M${x0 + 8} ${y + 14}H${x1 - 8}V316H${x0 + 8}Z`, front, 1.8) +
+    // panels between frames
+    N(n, (i) =>
+      P(
+        `M${q(x0 + 16 + i * w)} ${y + 50}H${q(x0 + 8 + (i + 1) * w - 8)}V308H${q(x0 + 16 + i * w)}Z`,
+        mix(front, '#1a0c05', 0.16),
+        1.1,
+      ),
+    ) +
+    L(
+      N(n, (i) => `M${q(x0 + 16 + i * w)} 308V${y + 50}H${q(x0 + (i + 1) * w)}`),
+      1.4,
+      0.35,
+      '#ffe0b0',
+    ) +
+    F(`M${x0 + 8} ${y + 14}H${x1 - 8}V316H${x0 + 8}Z`, 'url(#rm-front)') +
+    (Signs.hasBorder(c.iso)
+      ? F(`M${x0 + 8} ${y + 22}H${x1 - 8}V${y + 43}H${x0 + 8}Z`, '#f3e6c6') +
+        `<g transform="translate(${x0 + 10} ${y + 24})">${Signs.strip(c.iso, x1 - x0 - 20, 17)}</g>` +
+        F(`M${x0 + 8} ${y + 14}H${x1 - 8}V${y + 43}H${x0 + 8}Z`, 'url(#rm-front)') +
+        L(`M${x0 + 8} ${y + 22}H${x1 - 8}M${x0 + 8} ${y + 43}H${x1 - 8}`, 1.1, 0.75)
+      : '') +
+    P(`M${x0} ${y}H${x1}V${y + 14}H${x0}Z`, mix(top, '#ffe9c0', 0.2), 1.8) +
+    F(`M${x0} ${y}H${x1}V${y + 6}H${x0}Z`, '#ffe9c0', 0.3) +
+    grain(x0, x1, y + 6, y + 14, 2, c.seed)
+  );
+};
 let ruler = null;
 const wide = (s) => {
     if (!ruler) {
@@ -532,6 +580,12 @@ const url = {},
     `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${s}</svg>`;
 const day = (c, h = 200, id = 's') =>
   `<defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${SKY[c.b][0]}"/><stop offset="1" stop-color="${SKY[c.b][1]}"/></linearGradient></defs><rect width="960" height="${h * 2}" fill="url(#${id})"/>`;
+// what stands over a café door: the country's own word for coffee, where the sources give one
+const sign = (d) => {
+  const short = (x) => x.n.split(/ [(/]/)[0],
+    w = d.words?.find((x) => /^coffee(?=[;,.]|$| in [A-Z])/i.test(x.d) && short(x).length <= 12);
+  return w ? short(w)[0].toUpperCase() + short(w).slice(1) : 'Café';
+};
 function place(c, k) {
   const id = c.iso + k;
   if (url[id]) return url[id];
@@ -539,7 +593,7 @@ function place(c, k) {
   if (k === 'street') {
     const S = c.s || c.h,
       H = HILL[c.b],
-      a = S ? home(S, c.A[0], c.A[1], S.sh ? c.d.words?.[0]?.n?.slice(0, 12) || 'Café' : '', c.seed, 2008) : null,
+      a = S ? home(S, c.A[0], c.A[1], S.sh ? sign(c.d) : '', c.seed, 2008) : null,
       b = c.h ? home(c.h, c.A[1], c.A[0], '', c.seed + 4, 2008) : a,
       put = (h, x, y, mx) =>
         h
@@ -601,36 +655,84 @@ function place(c, k) {
       ]
         .map((f) => fir(...f))
         .join('');
+  } else if (k !== 'cafe') {
+    s = Home[k === 'hut' ? 'hut' : 'kitchen']({ ...c, sky: SKY[c.b], hills: HILL[c.b] });
   } else {
-    const kind = k === 'cafe' ? 'cafe' : 'home',
-      b = k === 'cafe' ? c.s || c.h : c.h || c.s;
     s = Rooms.wall({
-      kind,
+      kind: 'cafe',
       W: 960,
       y: 2012,
       A: c.A,
-      b: b || {},
+      b: c.s || c.h || {},
       sub: c.sub,
       sky: [...SKY[c.b], 0],
       hills: HILL[c.b],
       zone: c.b,
-      view: k === 'cafe' ? 'town' : 'hills',
+      view: 'town',
       strip: Signs.hasBorder(c.iso) ? (w, h, y) => Signs.strip(c.iso, w, h, { y }) : null,
-      words: k === 'cafe' ? (c.d.words?.[0]?.n || 'COFFEE').slice(0, 14) : '',
+      words: sign(c.d),
       seed: 20 + (hash(c.iso + k) % 900),
     })[2];
   }
   return (url[id] = blob(box(960, 640, s)));
 }
+// The room is the café of this country as it was painted for its page. At home the view goes to one
+// side of it, so that two scenes of a country do not look alike. Without a painting, or when the
+// player prefers drawings, the drawn room stands there.
+// Which side has no large people, 0 left to 1 right, and no lamp behind a head
+const SIDE = { JP: 0.27, TR: 0, MY: 0, SG: 0, IT: 1, IN: 0, CH: 1 };
+const air = (o) =>
+  `<rect width="480" height="300" fill="#f3e3bf" opacity="${o}"/><rect width="480" height="300" fill="url(#rm-air)"/><rect width="480" height="300" fill="url(#rm-edge)"/>`;
+// their landmark is a tomb or remembers the dead, so no stall, fair or parade stands in front of it
+const QUIET = /^(BF|DZ|IQ|MW|PK|UG|ZW)$/;
+const painted = (c, k, near) => {
+  const slot = /^(home|cafe|night)$/.test(k) ? 'cafe' : k === 'street' ? 'landmark' : k === 'farm' ? 'farm' : '',
+    u = slot && !(slot === 'landmark' && QUIET.test(c.iso)) && Art.url(c.d, slot);
+  if (!u) return '';
+  const img = (x, y, w, h) =>
+    `<image href="${u}" x="${q(x)}" y="${q(y)}" width="${q(w)}" height="${q(h)}" preserveAspectRatio="xMidYMid slice"/>`;
+  if (slot === 'cafe') {
+    const z = near ? 1.9 : k === 'home' ? 1.42 : 1.04,
+      right = SIDE[c.iso] ?? c.seed % 2,
+      w = 480 * z;
+    return (
+      `<rect width="480" height="300" fill="#d9bd8a"/>` +
+      img((480 - w) * (k === 'cafe' ? 0.5 : right), near ? -46 : k === 'home' ? -34 : -4, w, w * 0.75) +
+      air(near ? 0.46 : 0.14)
+    );
+  }
+  if (slot === 'farm') return `<rect width="480" height="300" fill="#b9c79a"/>` + img(-30, -4, 540, 304) + air(0.1);
+  // outside: the landmark of the country seen from a terrace
+  const z = near ? 1.5 : 1.06,
+    y = near ? 178 : 214,
+    [top] = WOOD[c.seed % 4],
+    stone = mix('#d8c39a', top, 0.14);
+  return (
+    `<rect width="480" height="300" fill="#e8d9b4"/>` +
+    img(240 - 240 * z, near ? -60 : -22, 480 * z, 268 * z) +
+    air(near ? 0.3 : 0.12) +
+    F(`M-10 ${y + 20}H490V310H-10Z`, mix(stone, '#8a6a42', 0.16)) +
+    L(
+      `M-10 ${y + 44}H490M-10 ${y + 72}H490M70 ${y + 20}L20 310M170 ${y + 20}L144 310M280 ${y + 20}L300 310M390 ${y + 20}L446 310`,
+      1.2,
+      0.2,
+    ) +
+    P(`M-10 ${y + 5}H490V${y + 22}H-10Z`, stone, 1.4) +
+    N(9, (i) => L(`M${30 + i * 54} ${y + 6}V${y + 21}`, 1, 0.3)) +
+    P(`M-10 ${y}H490V${y + 6}H-10Z`, mix(stone, '#fff6e0', 0.45), 1.4) +
+    F(`M-10 ${y + 22}H490V${y + 30}H-10Z`, '#2a160b', 0.18)
+  );
+};
 export const backdrop = (c, k, near = 0) => {
-  const u = place(c, k === 'night' ? 'home' : k),
-    z = near ? 1.55 : 1,
+  light();
+  const z = near ? 1.55 : 1,
     w = 480 * z,
     h = 320 * z;
   return (
-    `<image href="${u}" x="${q((480 - w) * (near ? 0.3 : 0.5))}" y="${near ? -86 : 0}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
-    (near ? `<rect width="480" height="300" fill="#f3e3bf" opacity=".5"/>` : '') +
-    (k === 'night' ? `<rect width="480" height="300" fill="#1f2a4a" opacity=".5"/>` : '')
+    (painted(c, k, near) ||
+      `<image href="${place(c, k === 'night' ? 'home' : k)}" x="${q((480 - w) * (near ? 0.3 : 0.5))}" y="${near ? -86 : 0}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>` +
+        (near ? `<rect width="480" height="300" fill="#f3e3bf" opacity=".5"/>` : '')) +
+    (k === 'night' ? `<rect width="480" height="300" fill="#1f2a4a" opacity=".56"/>` : '')
   );
 };
 
@@ -663,13 +765,16 @@ export function bind(svg, c0, o = {}) {
     if (!e) return;
     const [x, y, r, s] = M[n],
       k = s * (m.s ?? 1);
+    if (e.dataset.arm) {
+      Folk.pose(e, r + (m.r || 0), m.has);
+      if ('o' in m) e.setAttribute('opacity', clamp(m.o).toFixed(2));
+      return;
+    }
     e.setAttribute(
       'transform',
       `translate(${(x + (m.x || 0)).toFixed(1)} ${(y + (m.y || 0)).toFixed(1)}) rotate(${(r + (m.r || 0)).toFixed(1)}) scale(${(k * (m.w ?? 1)).toFixed(3)} ${(k * (m.h ?? 1)).toFixed(3)})`,
     );
     if ('o' in m) e.setAttribute('opacity', clamp(m.o).toFixed(2));
-    const t = B[n + 'T'];
-    if (t) t.setAttribute('transform', `translate(78 6) rotate(${(-r - (m.r || 0)).toFixed(1)})`);
   };
   g.base = (n) => M[n] || [0, 0, 0, 1];
   g.el = (n) => B[n];

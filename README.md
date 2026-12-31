@@ -141,10 +141,10 @@ server.
 coffee-atlas/
 ├── index.html          the only page; loads the styles and src/main.js
 ├── serve.py            small local web server for playing and developing
-├── src/                the game: 79 JavaScript modules, no build step
+├── src/                the game: 81 JavaScript modules, no build step
 │   ├── main.js         screens, routes and rules
 │   ├── engine/         rendering loop, input, sound, saved game
-│   ├── art/            drawings: landmarks, animals, plants, hands, 3D models
+│   ├── art/            drawings: landmarks, animals, plants, people, hands, 3D models
 │   ├── world/          the world map and the Postcard mystery
 │   ├── country/        the relief map, the seven tabs and their cards
 │   ├── farm/           growing regions, plants, weather, harvest, drying yard

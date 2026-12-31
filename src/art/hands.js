@@ -186,6 +186,30 @@ export const hand = (k, c, s, turn = 0) =>
     const [a, b] = paint(n, c, s, turn);
     return WHOLE[n] ? ['', a] : [a, b];
   })(NAME[k] || k));
+// only the hand, for the arms of whole people (folk.js): the wrist on 0,0, the fingers towards the
+// right. [where it points in the painting, 1: mirrored, so that the thumb is on top]
+const AXIS = {
+  palm: [24, 0],
+  reach: [8, 0],
+  point: [-31, 0],
+  refuse: [-130, 0],
+  flat: [-171, 1],
+  wrap: [-171, 1],
+  mug: [-172, 1],
+  ear: [-166, 1],
+  glass: [-172, 1],
+  hold: [-160, 1],
+  offer: [-157, 1],
+};
+export const atWrist = (n, skin, soft) => {
+  shades();
+  const g = G[n],
+    [x1, y1, x2, y2] = g.w,
+    [a, turned] = AXIS[n],
+    u = CM / H[n][0],
+    p = g.s ? 's' : 'b';
+  return `<g transform="scale(${(turned ? -u : u).toFixed(4)} ${u.toFixed(4)}) rotate(${turned ? 180 - a : -a}) translate(${q(-(x1 + x2) / 2)} ${q(-(y1 + y2) / 2)})">${flat(n, p, mul(skin, soft ? g.m.map((v) => v + (1 - v) * (1 - soft)) : g.m))}${soft ? `<g opacity="${soft}">${paintOf(n, p)}</g>` : paintOf(n, p)}${g.f ? flat(n, 'f', mul(skin, g.m)) + paintOf(n, 'f') : ''}</g>`;
+};
 export const grip = (k, c, s, thing) => {
   const [a, b] = hand(k, c, s);
   return a + thing + b;
@@ -208,6 +232,28 @@ const FIT = {
 export const holds = (k, c, s) => {
   const [n, x, y] = FIT[k] || FIT.d;
   return hand(n, c, s).map((v) => v && `<g transform="translate(${x} ${y})">${v}</g>`);
+};
+// the hand around a cup k for the arm of a whole person (folk.js): [behind the cup, in front of it, where
+// the middle of the wrist is]. The cup stands on 0,0 and is drawn q times its size, the hand z times
+export const around = (k, skin, q0, z) => {
+  shades();
+  const [n, x, y] = FIT[k] || FIT.d,
+    g = G[n],
+    [pc, ax, ay] = H[n],
+    u = (CM / pc) * z,
+    p = g.s ? 's' : 'b',
+    c = mul(skin, g.m),
+    dx = g.o[0] - ax,
+    dy = g.o[1] - ay,
+    put = (s) =>
+      `<g transform="translate(${q(x * q0)} ${q(y * q0)}) scale(${u.toFixed(4)}) translate(${dx} ${dy})">${s}</g>`,
+    a = put(flat(n, p, c) + paintOf(n, p)),
+    b = g.f ? put(flat(n, 'f', c) + paintOf(n, 'f')) : '';
+  return [
+    WHOLE[n] ? '' : a,
+    WHOLE[n] ? a + b : b,
+    [x * q0 + ((g.w[0] + g.w[2]) / 2 + dx) * u, y * q0 + ((g.w[1] + g.w[3]) / 2 + dy) * u],
+  ];
 };
 // a pot painted together with the hand that pours from it: [its grip, the tip of the spout, how far
 // it leans in the painting, the middle of its foot when upright]. 0,0 is the grip, the arm comes

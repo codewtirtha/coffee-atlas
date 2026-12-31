@@ -23,6 +23,7 @@ import {
   at,
   line,
   paw,
+  fit,
   jug,
   spooned,
   who,
@@ -99,6 +100,21 @@ const TROPHY = (k) =>
       L('M-17 -40Q-29 -38 -14 -25M17 -40Q29 -38 14 -25', 2.3, 1, '#e6bb55') +
       `<g transform="translate(0 -32)">${icon('bean', '#8a4a22', 0.62)}</g>`,
   );
+// what musicians have in the hand: a microphone at the mouth, a stick over the drum, nothing over the strings
+const MIC =
+    L('M-1 4L1 -40', 9, 1) +
+    L('M-1 4L1 -40', 5.6, 1, '#4a4744') +
+    O(1, -50, 13, '#8d8a86', 2.4, 14) +
+    L('M-9 -56Q1 -50 11 -56M-10 -48Q1 -42 12 -48M-4 -63V-38M6 -63V-38', 1.4, 0.5),
+  STICK = L('M44 -34L-32 0', 7, 1) + L('M44 -34L-32 0', 4, 1, '#c99a5a') + O(-34, 1, 8, '#fbf1da', 2.2);
+const plays = { bend: 1, form: 'd', thing: '' };
+// somebody in the audience raises a cup: the arm comes from below
+const cheers = (c, n, i, x, y, k) => {
+  const f = /[pgmt]/.test(c.own) ? 'p' : 'd',
+    [a, b] = fit(c, f, i),
+    turned = (s) => s && `<g transform="rotate(${f === 'p' ? 56 : 48} 0 -30)">${s}</g>`;
+  return pt(n, x, y, turned(a) + cup(f, c.ware, { band: c.band }) + turned(b), 0, k);
+};
 const booth = (c, x, w, a, inner = '') =>
   `<g transform="translate(${x} 0)">${L(`M6 62V286M${w - 6} 62V286`, 7, 1) + L(`M6 62V286M${w - 6} 62V286`, 4, 1, WOOD) + inner + P(`M-4 214H${w + 4}V227H-4Z`, '#a8713f', 2) + P(`M2 227H${w - 2}V288H2Z`, '#c08a58', 2) + strip(c, 4, 238, w - 8, 17) + Pieces.awning(-6, 26, w + 12, 38, a, CREAM, Math.round(w / 24)) + P(`M-10 20H${w + 10}V30H-10Z`, '#6b4a2f', 1.9)}</g>`;
 const heads = (n, y = 312, k = 1.35, x0 = 44, dx = 98) =>
@@ -137,7 +153,7 @@ const bag = (x, y, k, a) =>
       F('M-24 -62Q0 -72 24 -62L24 -52Q0 -62 -24 -52Z', '#ffffff55') +
       `<g transform="translate(0 -26)">${O(0, 0, 14, CREAM, 1.5)}${icon('bean', '#8a4a22', 0.72)}</g>`,
   );
-const cups = (c, x, y, n, k = 0.5) => N(n, (i) => at(x + i * 17, y, k, cup(c.own, c.ware, { band: c.band })));
+const cups = (c, x, y, n, k = 0.32) => N(n, (i) => at(x + i * 42 * k, y, k, cup(c.own, c.ware, { band: c.band })));
 const guest = (c, i, x, o = {}) =>
   stand(c, i, x, { bend: 1, thing: at(0, 0, 0.55, cup(c.own, c.ware, { band: c.band })), rest: 4, ...o });
 
@@ -168,7 +184,7 @@ export const FEST = {
             .map(
               ([x, y]) =>
                 at(x, y, 1, L('M0 0V-66M-16 0H16', 5, 1, '#6b4a2f') + O(0, -68, 32, '#c08a58', 1.9, 8)) +
-                cups(c, x - 9, y - 68, 2, 0.5),
+                cups(c, x - 7, y - 68, 2),
             )
             .join('') +
           guest(c, 1, 146, { n: 'a', flip: 1 }) +
@@ -205,7 +221,7 @@ export const FEST = {
               who(c, 0, 68, { n: 'h1', y: 216, k: 0.92 }) + at(110, 214, 0.55, ON.espresso(c.A[1], 2005)[1]),
             ) +
             booth(c, 330, 130, c.A[1], who(c, 5, 64, { n: 'h2', y: 216, k: 0.92 })) +
-            cups(c, 350, 213, 4) +
+            cups(c, 356, 213, 5) +
             flags(c, 'f', -8, 8, 488, 8, 30) +
             guest(c, 1, 196, { n: 'a' }) +
             guest(c, 2, 286, { n: 'b', flip: 1 }) +
@@ -253,7 +269,7 @@ export const FEST = {
               pt('s' + i, 326 + i * 59, 222, P('M-19 -34H19V0H-19Z', '#fffaf0', 1.9) + words(0, -8, t, 25), 0, 1, 0),
             )
             .join('') +
-          pt('u', 78, 211, at(0, 0, 0.66, cup(c.own, c.ware, { band: c.band })))
+          pt('u', 84, 211, at(0, 0, 0.42, cup(c.own, c.ware, { band: c.band })))
         );
       return (
         F('M0 0H480V300H0Z', '#e9d6a8') +
@@ -537,28 +553,26 @@ export const FEST = {
         flags(c, 'f', -8, 6, 488, 6, 24) +
         P('M58 208H422V226H58Z', '#b98352', 2.2) +
         P('M66 226H414V306H66Z', '#8a5636', 2.2) +
-        stand(c, 0, 210, { n: 's', y: 212, k: 0.8, arm: 10, hold: 'mic' }) +
-        stand(c, 3, 318, { n: 'h', y: 212, k: 0.76, hold: 'horn', arm: -18 }) +
-        at(
-          128,
-          208,
-          0.9,
-          O(0, -26, 26, c.A[0], 2, 26) + O(0, -26, 19, CREAM, 1.5, 19) + L('M-22 -2L-28 4M22 -2L28 4', 4, 1),
-        ) +
-        [0, 1, 2, 3].map((i) => pt('n' + i, 250 + i * 30, 96, icon('note', '#f3cf6a', 1.2), 0, 1, 0)).join('') +
+        stand(c, 5, 136, { ...plays, n: 'd', y: 212, k: 0.78, thing: STICK, wear: [['drum', c.A[0]]] }) +
+        stand(c, 0, 234, { n: 's', y: 212, k: 0.82, bend: 1, form: 'h', thing: at(0, 0, 0.6, MIC) }) +
+        stand(c, 3, 342, { ...plays, n: 'h', y: 212, k: 0.78, flip: 1, wear: [['guitar', '#c9874a']] }) +
+        [0, 1, 2, 3].map((i) => pt('n' + i, 268 + i * 9, 88, icon('note', '#f3cf6a', 1.1), 0, 1, 0)).join('') +
         heads(5) +
-        pt('u1', 142, 262, at(0, 0, 0.8, cup(c.own, c.ware, { band: c.band }))) +
-        pt('u2', 338, 262, at(0, 0, 0.8, cup(c.own, c.ware, { band: c.band })))
+        cheers(c, 'u1', 1, 180, 292, 0.66) +
+        cheers(c, 'u2', 2, 376, 296, 0.66)
       );
     },
     move(g, p) {
       swing(g, 'f', 19, p, 7);
       g('s', { r: 3 * wob(p, 3) });
-      g('sA', { r: 10 * wob(p, 3) });
-      g('h', { r: -3 * wob(p, 3) });
+      lift(g, 's', 0.8 + 0.08 * wob(p, 3));
+      g('h', { r: -2 * wob(p, 3) });
+      lift(g, 'h', 0.05 + 0.05 * wob(p, 12));
+      g('d', { r: 1.5 * wob(p, 3) });
+      lift(g, 'd', 0.12 * Math.abs(wob(p, 9)));
       [0, 1, 2, 3].forEach((i) => {
         const u = (p * 2 + i / 4) % 1;
-        g('n' + i, { x: 40 * u + 9 * Math.sin(u * 12), y: -84 * u, o: Math.sin(u * Math.PI) });
+        g('n' + i, { x: 8 * u + 7 * Math.sin(u * 12), y: -84 * u, o: Math.sin(u * Math.PI) });
       });
       for (let i = 0; i < 5; i++) g('a' + i, { x: 6 * wob(p + i * 0.07, 3), y: -4 * Math.abs(wob(p + i * 0.05, 3)) });
       g('u1', { y: -30 * blip(p, 0.2, 0.8, 0.12) + 4 * wob(p, 6), x: 6 * wob(p, 3) });
@@ -605,9 +619,13 @@ export const FEST = {
             n: 'p' + i,
             k: 0.92,
             y: 292,
-            arm: i === 2 ? 0 : [-46, -30, 0, -40, -46][i],
-            hold: ['flag', 'horn', 'none', 'lamp', 'flag'][i],
-            ...(i === 2 ? { thing: at(-10, 10, 0.9, O(0, 0, 24, c.A[0], 2, 24) + O(0, 0, 18, CREAM, 1.5, 18)) } : {}),
+            ...[
+              { arm: -46, hold: 'flag' },
+              { ...plays, flip: 1, wear: [['guitar', '#c9874a']] },
+              { ...plays, thing: STICK, wear: [['drum', c.A[0]]] },
+              { arm: -40, hold: 'lamp' },
+              { arm: -46, hold: 'flag' },
+            ][i],
           }),
         )
         .join(''),
@@ -615,7 +633,9 @@ export const FEST = {
       swing(g, 'f', 19, p);
       for (let i = 0; i < 5; i++) {
         g('p' + i, { x: lerp(-60, 60, p), y: -5 * Math.abs(wob(p + i * 0.06, 8)) });
-        g(`p${i}A`, { r: 7 * wob(p + i * 0.1, i === 2 ? 12 : 4) });
+        if (i === 1) lift(g, 'p1', 0.05 + 0.05 * wob(p, 14));
+        else if (i === 2) lift(g, 'p2', 0.13 * Math.abs(wob(p, 8)));
+        else g(`p${i}A`, { r: 7 * wob(p + i * 0.1, 4) });
       }
       [0, 1, 2].forEach((i) => {
         const u = (p * 2.5 + i * 0.37) % 1;
@@ -629,9 +649,9 @@ export const FEST = {
     near: 1,
     bg: 'cafe',
     draw: (c) =>
-      who(c, 0, 96, { n: 'a', k: 1.12, y: 226 }) +
-      who(c, 2, 400, { n: 'b', k: 1.12, y: 226, flip: 1 }) +
-      table(c, { wood: 1 }) +
+      who(c, 0, 344, { n: 'a', flip: 1 }) +
+      who(c, 2, 432, { n: 'b', flip: 1 }) +
+      table(c) +
       line('st', 4, '#cfe6ea') +
       at(262, 262, 1.15, cup('g', '', { fill: 0 })) +
       pt('lv', 262, 262, cup('g', '', { cut: 1, fill: 0 }), 0, 1.15) +
@@ -647,8 +667,8 @@ export const FEST = {
       ) +
       line('dp', 3, COFFEE) +
       pt('pot', 96, 62, heldPot(c, 1.5, 'kettle')) +
-      bubble('q', 372, 110, '*ask', -1) +
-      bubble('y', 122, 110, '*yes', 1, '#3f7a4a'),
+      bubble('q', 324, 84, '*ask', -1) +
+      bubble('y', 414, 84, '*yes', -1, '#3f7a4a'),
     move(g, p, c) {
       const e = blip(p, 0.06, 0.74, 0.13);
       pour(g, 'pot', c, e, [256 + 9 * wob(p, 4), 160, 140], { kind: 'kettle', K: 1.5, lift: 24 });
