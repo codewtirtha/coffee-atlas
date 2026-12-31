@@ -1,0 +1,38 @@
+name: Correction to a country
+description: A fact is wrong, out of date or missing.
+title: '[Country] '
+labels: [data]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      placeholder: Ethiopia
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: What is it about?
+      options: [Café or place, Recipe, Tool, Bean or growing region, Custom or word, Festival, History, Picture, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does the game say?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What is right?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link, a book, or "I live here and know it".
+    validations:
+      required: true

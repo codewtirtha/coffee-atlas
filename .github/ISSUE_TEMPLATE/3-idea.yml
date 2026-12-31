@@ -1,0 +1,14 @@
+name: Idea
+description: Something that would make the atlas better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would the player see or do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it make the atlas better?

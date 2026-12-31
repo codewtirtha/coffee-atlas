@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.webp binary
+*.png  binary
+*.jpg  binary
+*.woff2 binary
+
+# Not written by hand: leave them out of statistics and diffs
+vendor/**                linguist-vendored
+src/art/hand-shapes.js   linguist-generated
+data/relief/*.json       linguist-generated -diff
+data/farms/*.json        linguist-generated -diff

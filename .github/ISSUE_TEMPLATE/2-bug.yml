@@ -1,0 +1,28 @@
+name: Something is broken
+description: The game stops, looks wrong or does not react.
+labels: [bug]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do, and what happened?
+      placeholder: I opened Italy, chose Recipes, and the picture stayed empty.
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address of the screen
+      description: The end of the address says where you are.
+      placeholder: '#/IT/recipes'
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPad, Safari 26
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Picture or console messages

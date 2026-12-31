@@ -1,0 +1,25 @@
+# macOS and Windows
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Only needed if you use Prettier through npm
+node_modules/
+package-lock.json
+
+# Local settings and secrets
+.env*
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Pictures and logs from testing
+/shots/
+*.log
