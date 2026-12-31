@@ -14,7 +14,16 @@ body:
     id: part
     attributes:
       label: What is it about?
-      options: [Café or place, Recipe, Tool, Bean or growing region, Custom or word, Festival, History, Picture, Something else]
+      options:
+        - Café or place
+        - Recipe
+        - Tool
+        - Bean or growing region
+        - Custom or word
+        - Festival
+        - History
+        - Picture
+        - Something else
     validations:
       required: true
   - type: textarea
