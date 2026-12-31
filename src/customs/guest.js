@@ -88,7 +88,7 @@ export const PLAY = {
     2,
     (c, o) =>
       o.day
-        ? [tap(0.03, 0.6, 'Tear off the pages until it is Sunday', [418, 94], 2, { py: -58 })]
+        ? [tap(0.03, 0.6, 'Tear off the pages until it is Sunday', [418, 94], 2, { py: -73 })]
         : [turn(0, 0.6, 'Turn the clock and see when the door closes', 'kh', 2)],
   ],
   region: [3, () => [seq(0.03, 0.8, 'Touch the places on the map', ['p0', 'p1'], { seen: 1, dy: -18 })]],
@@ -446,7 +446,7 @@ export const PLAY = {
           o.what && o.what !== 'sugar' ? `Add the ${o.what === 'machica' ? 'máchica' : o.what}` : MANY[n],
           [116, 240],
           n,
-          { px: -66, py: -70 },
+          { dots: 0 },
         ),
       ];
     },
@@ -1029,14 +1029,14 @@ const KIND = {
     }
   },
   tap: class extends Act {
-    // n times on one spot
+    // n times on one spot. Dots count along, unless the scene does it (dots: 0)
     draw() {
       const [x, y] = this.at,
         n = this.o.n;
       return (
         RING(x, y, 24) +
-        (n > 1
-          ? `<g transform="translate(${x + (this.o.px || 0)} ${Math.max(16, y + (this.o.py ?? -44))})">${A.N(n, (i) => `<circle class="gpip" cx="${(i - (n - 1) / 2) * 20}" r="6.5" fill="#fff6dc" stroke="${DEEP}" stroke-width="2.4"/>`)}</g>`
+        (n > 1 && this.o.dots !== 0
+          ? `<g transform="translate(${x} ${Math.max(16, y + (this.o.py ?? -44))})">${A.N(n, (i) => `<circle class="gpip" cx="${(i - (n - 1) / 2) * 20}" r="6.5" fill="#fff6dc" stroke="${DEEP}" stroke-width="2.4"/>`)}</g>`
           : '') +
         tool(FINGER)
       );
