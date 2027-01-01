@@ -1939,9 +1939,11 @@ addEventListener('keydown', (e) => {
     else if (cur && screen === 'guest') go(`/${cur.iso}/customs`);
     else if (cur && ['lab', 'tool', 'brew', 'done', 'menu', 'farm', 'time'].includes(screen)) go('/' + cur.iso);
   }
+  // the search field is hidden until the magnifying glass has been pressed
   if (e.key === '/' && $('#q') && document.activeElement !== $('#q')) {
     e.preventDefault();
-    $('#q').focus();
+    if ($('#find').classList.contains('on')) $('#q').focus();
+    else DO.lens();
   }
 });
 
