@@ -1,0 +1,15 @@
+# The form of the Python files. The game itself is JavaScript, see .prettierrc.json
+line-length = 120
+target-version = "py39"
+
+[format]
+quote-style = "single"
+
+[lint]
+select = ["E", "F", "I", "B", "UP"]
+# short names in short loops are the style of this project; long sentences stay in one piece
+ignore = ["E741", "E731", "E501"]
+
+[lint.isort]
+known-first-party = ["atlas", "guidebook", "build_guide", "build_licences"]
+lines-after-imports = 2

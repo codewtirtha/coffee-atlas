@@ -1,0 +1,49 @@
+# Runs on every pull request and after every change on main. It only reads the repository.
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data:
+    name: Data, pictures, links
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      # tools/check.py compares with main, to notice a lost id
+      - run: git fetch --depth=1 origin +main:refs/remotes/origin/main
+      - run: python3 tools/check.py
+
+  format:
+    name: Format
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: npx --yes prettier@3.10.3 --check .
+      - run: pipx run ruff==0.17.8 format --check .
+      - run: pipx run ruff==0.17.8 check .
+
+  licences:
+    name: Licence of every file
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: pipx run --spec 'reuse[charset-normalizer]==6.3.0' reuse lint

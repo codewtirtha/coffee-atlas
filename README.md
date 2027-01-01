@@ -2,13 +2,18 @@
 
 [![Play online](https://img.shields.io/badge/play-online-8a4a24)](https://codewtirtha.github.io/coffee-atlas/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-46683b)](LICENSE)
-[![Content: CC BY-SA 4.0](https://img.shields.io/badge/content-CC%20BY--SA%204.0-46683b)](LICENSE-CONTENT.md)
+[![Content: CC BY-SA 4.0](https://img.shields.io/badge/content-CC%20BY--SA%204.0-46683b)](LICENSING.md)
 ![No build step](https://img.shields.io/badge/build%20step-none-5a3c26)
 
 An antique atlas you can play. Fly a small red plane to 197 countries, visit their cafés and coffee farms, handle their
-pots, and brew the local coffee by hand. It runs in the browser: nothing to install, no account, no tracking.
+pots, and brew the local coffee by hand. It is a free coffee game for the browser: nothing to install, no account, no
+tracking.
 
-### ▶ [Play the game](https://codewtirtha.github.io/coffee-atlas/)
+Would you rather read? [The coffee guide](https://codewtirtha.github.io/coffee-atlas/guide/) has the same facts as plain
+pages: coffee recipes from around the world, bean varieties, growing regions, brewing tools, cafés, coffee customs and the
+history of coffee, country by country and with sources.
+
+### ▶ [Play the game](https://codewtirtha.github.io/coffee-atlas/) · [Read the guide](https://codewtirtha.github.io/coffee-atlas/guide/)
 
 [![The world map of Coffee Atlas](docs/images/world-map.jpg)](https://codewtirtha.github.io/coffee-atlas/)
 
@@ -16,6 +21,7 @@ pots, and brew the local coffee by hand. It runs in the browser: nothing to inst
 
 - [What you can do](#what-you-can-do)
 - [What is inside](#what-is-inside)
+- [Answers about coffee](#answers-about-coffee)
 - [How to play](#how-to-play)
 - [Run it on your computer](#run-it-on-your-computer)
 - [Project structure](#project-structure)
@@ -86,17 +92,59 @@ planner that exports your own route for a map app.
 | Growing regions with their own farm            |  1,189 |
 | Customs                                        |  1,073 |
 | Festivals                                      |    595 |
-| Dated events                                   |  1,674 |
+| Dated events                                   |  1,673 |
 | Photographs, each with its maker and licence   |    976 |
 | Paintings, each marked with how it was painted |  1,855 |
 
 Facts carry a link to their source. Where the sources say nothing, the game says so or shows less. It never fills a gap
 with an invention.
 
+## Answers about coffee
+
+Each of these questions has a page of its own in the guide. The pages need no JavaScript, load fast on a phone and can be
+printed or quoted.
+
+| Question                                         | Page                                                                            |
+| ------------------------------------------------ | ------------------------------------------------------------------------------- |
+| How do other countries make their coffee?        | [1,212 coffee recipes][recipes]: [black][], [with milk][], [iced][], [spiced][] |
+| What are Geisha, Bourbon and Typica?             | [Coffee varieties and processing][varieties]                                    |
+| Where does coffee grow?                          | [1,189 growing regions][regions]: altitude, harvest, taste                      |
+| What is a cezve, a jebena, a phin?               | [Coffee makers and tools][tools]                                                |
+| Which are the oldest cafés in the world?         | [Historic cafés and coffee cities][cafes]                                       |
+| Where can I visit a coffee farm or museum?       | [Museums and farms][farms]                                                      |
+| How do I behave as a guest, and when do I tip?   | [Coffee customs and etiquette][customs]                                         |
+| How do I order a coffee abroad?                  | [Phrases][phrases] and [a coffee dictionary][words]                             |
+| When is the next coffee festival?                | [Festivals, month by month][festivals]                                          |
+| Which country grows and drinks the most?         | [Coffee in numbers][numbers]                                                    |
+| What does a cup cost?                            | [759 coffee prices][prices]                                                     |
+| Who discovered coffee, and how did it travel?    | [The history of coffee][history] in 1,673 dates                                 |
+| What is coffee like in Ethiopia, Italy, Vietnam? | [One page for each country][guide]                                              |
+
+Programs and AI assistants find an overview in [llms.txt](llms.txt) and all facts as JSON in [data/](data/README.md).
+
+[guide]: https://codewtirtha.github.io/coffee-atlas/guide/
+[recipes]: https://codewtirtha.github.io/coffee-atlas/guide/recipes/
+[black]: https://codewtirtha.github.io/coffee-atlas/guide/black-coffee/
+[with milk]: https://codewtirtha.github.io/coffee-atlas/guide/milk-coffee/
+[iced]: https://codewtirtha.github.io/coffee-atlas/guide/iced-coffee/
+[spiced]: https://codewtirtha.github.io/coffee-atlas/guide/spiced-coffee/
+[varieties]: https://codewtirtha.github.io/coffee-atlas/guide/varieties/
+[regions]: https://codewtirtha.github.io/coffee-atlas/guide/growing-regions/
+[tools]: https://codewtirtha.github.io/coffee-atlas/guide/tools/
+[cafes]: https://codewtirtha.github.io/coffee-atlas/guide/cafes/
+[farms]: https://codewtirtha.github.io/coffee-atlas/guide/museums-and-farms/
+[customs]: https://codewtirtha.github.io/coffee-atlas/guide/customs/
+[phrases]: https://codewtirtha.github.io/coffee-atlas/guide/phrases/
+[words]: https://codewtirtha.github.io/coffee-atlas/guide/coffee-words/
+[festivals]: https://codewtirtha.github.io/coffee-atlas/guide/festivals/
+[numbers]: https://codewtirtha.github.io/coffee-atlas/guide/numbers/
+[prices]: https://codewtirtha.github.io/coffee-atlas/guide/coffee-prices/
+[history]: https://codewtirtha.github.io/coffee-atlas/guide/history/
+
 ## How to play
 
 **The goal.** Every country has five seals: _Bean_, _Place_, _Tool_, _Word_ and _Brew_. Any three of them put the
-country's stamp into your passport. Points raise your rank from Green Bean to Coffee Alchemist.
+country's stamp into your passport. Points raise your rank from Green Bean to Atlas Keeper.
 
 **First flight.** Choose _Take the guided tour_ on the title page. In about five minutes it leads you through a real
 round of the game, up to your first stamp.
@@ -153,10 +201,13 @@ coffee-atlas/
 │   ├── customs/        "Be the guest", customs and festivals
 │   ├── history/        the pop-up book and the world timeline
 │   └── player/         journal, bag, team, guided tour, credits
-├── styles/             six style sheets
+├── styles/             style sheets: one for the guide, the others for the game
 ├── data/               all facts as JSON, relief maps and farm maps
 ├── assets/             paintings, photographs, flags, coats of arms, fonts
+├── guide/              the coffee guide: 220 reading pages, written by tools/
+├── tools/              checks for mistakes, and writes the guide, the sitemap and the licence lists
 ├── vendor/three/       three.js r188
+├── LICENSES/           the text of every licence that occurs
 └── docs/images/        the pictures in this file
 ```
 
@@ -165,8 +216,10 @@ Each large folder has its own guide:
 - [src/README.md](src/README.md): how the code works, module by module
 - [data/README.md](data/README.md): every data file and its fields
 - [assets/README.md](assets/README.md): pictures, their formats and licences
+- [tools/README.md](tools/README.md): the checks and how the guide is written
 
 [CLAUDE.md](CLAUDE.md) holds the working rules of the project in one place, for people and for coding assistants.
+[AGENTS.md](AGENTS.md) leads other assistants there.
 
 ## How it is built
 
@@ -192,9 +245,36 @@ Each large folder has its own guide:
 
 ## Contributing
 
-Corrections are the most valuable help: a café that has closed, a recipe that is made differently at home, a wrong date.
-Open an [issue](https://github.com/codewtirtha/coffee-atlas/issues) with a source, or send a pull request.
-[CONTRIBUTING.md](CONTRIBUTING.md) explains how, and how to test a change.
+Everybody can help, with or without code. Corrections are the most valuable: a café that has closed, a recipe that is made
+differently at home, a wrong date.
+
+- **You found a mistake?** Fill in the
+  [correction form](https://github.com/codewtirtha/coffee-atlas/issues/new?template=1-correction.yml) and add a source.
+- **You want to correct it yourself?** Every country is one text file in [data/countries](data/countries). You can
+  [edit it on the GitHub website](CONTRIBUTING.md#correct-something-on-the-github-website), without installing anything.
+- **You want to change the game?** Fork the repository, make a branch, play what you changed, and open a pull request:
+
+```bash
+gh repo fork codewtirtha/coffee-atlas --clone    # your own copy
+cd coffee-atlas
+git switch -c fix-lisbon-cafe                    # a branch for your change
+python3 serve.py                                 # change something and play it
+python3 tools/refresh.py                         # only after a change in data/, photographs or tools/
+python3 tools/check.py                           # finds mistakes before anybody else does
+git add --all
+git commit -m "Correct the address of Café A Brasileira"
+git push --set-upstream origin fix-lisbon-cafe
+gh pr create --web                               # opens the form for the pull request
+```
+
+[CONTRIBUTING.md](CONTRIBUTING.md) explains each step, also without the GitHub CLI.
+
+- **You work with an AI assistant, or you are one?** Start with [CLAUDE.md](CLAUDE.md#from-a-fork-to-a-pull-request): the
+  rules, the map of the code and the way to a pull request. The
+  [rules for working with an assistant](CONTRIBUTING.md#working-with-an-ai-assistant) say what we expect: known facts,
+  opened sources, small requests, and a person who stands behind them.
+
+We follow a short [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Publishing your own copy
 
@@ -202,15 +282,19 @@ The repository is the website. Fork it, open _Settings → Pages_, choose _Deplo
 and wait a few minutes. All paths are relative, so any sub-path works. `.nojekyll` tells GitHub Pages to serve the files
 as they are.
 
-If you publish a changed version, adapt the address in the `<head>` of `index.html` and the link in
-`src/player/credits.js`.
+If you publish a changed version, put your own address into the `<head>` of `index.html`, and your repository into `REPO` in
+`tools/atlas.py` and into `src/player/credits.js`. Then run `python3 tools/refresh.py`: the guide, the sitemap and
+`llms.txt` take over the new address.
 
 ## Licences and credits
 
 - **Code:** [MIT](LICENSE)
-- **Texts, drawings and paintings made for this game:** [CC BY-SA 4.0](LICENSE-CONTENT.md)
+- **Texts, data, drawings and paintings made for this game:** [CC BY-SA 4.0](LICENSE-CONTENT)
 - **Photographs, flags, coats of arms, map data, fonts and three.js:** each keeps its own licence, see
   [CREDITS.md](CREDITS.md)
+
+You may use all of it, also commercially. [LICENSING.md](LICENSING.md) explains how, with a line to copy for the credit.
+The repository follows the [REUSE](https://reuse.software/) standard: every single file has a recorded owner and licence.
 
 The atlas stands on the work of OpenStreetMap contributors, GeoNames, Wikidata, Natural Earth, Terrain Tiles, ESA
 WorldCover, ISRIC SoilGrids, NASA POWER and the photographers of Wikimedia Commons. Thank you.

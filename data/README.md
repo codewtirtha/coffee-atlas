@@ -1,7 +1,10 @@
-# The data
+# The data of Coffee Atlas
 
 Everything the game knows. Plain JSON, one file per country where it grows large. The files are edited by hand: there is
-no database behind them and nothing has to be generated.
+no database behind them, and the game reads them as they are.
+
+The [reading pages](../tools/README.md#the-reading-pages) in `guide/` are written from the same files. After a change, run
+`python3 tools/refresh.py` to renew them and `python3 tools/check.py` to look for mistakes.
 
 - [Layout](#layout)
 - [Three rules](#three-rules)
@@ -61,20 +64,20 @@ no database behind them and nothing has to be generated.
 
 The lists, with the fields of an entry (`n` is always the name, `d` a description, `src` the source):
 
-| List       | Fields of an entry                                                                                                                                                                            |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `beans`    | `n`, `sp` species, `where`, `note`, `shape` (which plant is drawn), `par` parents, `src`                                                                                                      |
-| `regions`  | `id`, `n`, `area`, `alt` as text, `lo` and `hi` in metres, `proc` processing, `harvest`, `months`, `cup` taste, `vars` varieties, `near` nearest town, `visit`, `lat`, `lon`, `x`, `y`, `src` |
-| `recipes`  | `id`, `n`, `ing` ingredients, `how`, `src`                                                                                                                                                    |
-| `tools`    | `n`, `use`, `m` model in `src/art/models.js`, `l` local shape in `src/brewing/instruments.js`, `src`                                                                                          |
-| `places`   | see below                                                                                                                                                                                     |
-| `towns`    | `[name, x, y, population]`                                                                                                                                                                    |
-| `customs`  | `n`, `d`, `src`                                                                                                                                                                               |
-| `words`    | `n` the word, `d` what it means, `use` when to say it, `src`                                                                                                                                  |
-| `fests`    | `n`, `d`, `when` as text, `m` months, `city`, `x`, `y`, `src`                                                                                                                                 |
-| `prices`   | `n`, `p` price, `y` year, `city`, `src`                                                                                                                                                       |
-| `roasters` | `n`, `city`, `d`, `web`, `src`                                                                                                                                                                |
-| `history`  | `n`, `y` year as text, `s` year for sorting, `d`, `src`                                                                                                                                       |
+| List       | Fields of an entry                                                                                                                                                                                                                              |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `beans`    | `n`, `sp` species, `where`, `note`, `shape` (which plant is drawn), `par` parents, `src`                                                                                                                                                        |
+| `regions`  | `id`, `n`, `area`, `alt` as text, `lo` and `hi` in metres, `proc` processing, `harvest`, `months`, `cup` taste, `vars` varieties, `near` nearest town, `visit`, `lat`, `lon`, `x`, `y`, `rough`: `1` if the position is only approximate, `src` |
+| `recipes`  | `id`, `n`, `ing` ingredients, `how`, `src`                                                                                                                                                                                                      |
+| `tools`    | `n`, `std` the name used elsewhere, `use`, `m` model in `src/art/models.js`, `l` local shape in `src/brewing/instruments.js`, `src`                                                                                                             |
+| `places`   | see below                                                                                                                                                                                                                                       |
+| `towns`    | `[name, x, y, population]`                                                                                                                                                                                                                      |
+| `customs`  | `n`, `d`, `src`                                                                                                                                                                                                                                 |
+| `words`    | `n` the word, `d` what it means, `use` when to say it, `src`                                                                                                                                                                                    |
+| `fests`    | `n`, `d`, `when` as text, `m` months, `city`, `x`, `y`, `src`                                                                                                                                                                                   |
+| `prices`   | `n`, `p` price, `y` year, `city`, `src`                                                                                                                                                                                                         |
+| `roasters` | `n`, `city`, `d`, `web`, `src`                                                                                                                                                                                                                  |
+| `history`  | `n`, `y` year as text, `s` year for sorting, `d`, `src`                                                                                                                                                                                         |
 
 A place:
 
@@ -82,14 +85,16 @@ A place:
 | ----------------------- | ----------------------------------------------------------------------------------- |
 | `id`, `n`, `kind`       | id, name, short description of the kind                                             |
 | `t`                     | group: `cafe`, `heritage`, `roastery`, `farm`, `museum`, `street`                   |
-| `city`, `addr`          | town and address                                                                    |
+| `city`, `addr`, `local` | town and address, the address in the script of the country                          |
 | `lat`, `lon`, `prec`    | position and how exact it is: `venue`, `address`, `street`, `neighbourhood`, `city` |
 | `x`, `y`                | position on the relief map                                                          |
 | `why`, `order`          | why go there, what to order                                                         |
 | `hours`, `web`, `since` | opening hours, website, year of opening                                             |
 | `said`, `saidSrc`       | what visitors say, in our words, and where                                          |
 | `bus`, `rail`, `reach`  | nearest stops and how to get there                                                  |
-| `caution`, `closed`     | a warning for travellers, closed for good                                           |
+| `caution`, `closed`     | a warning for travellers; `true` if it has closed for good                          |
+| `map`                   | the position as a link to a map                                                     |
+| `g`                     | how well the place is proven, from `A` (best) to `C`. The game does not show it     |
 
 ## `research/`: the second layer
 
@@ -184,20 +189,25 @@ These pictures hold **numbers, not colours**. Never open and save them with a ph
 
 ## Single files
 
-| File                 | Content                                                                                                                 |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| `emblems.json`       | names of landmark, animal, plant and craft border                                                                       |
-| `emblem-frames.json` | where the ink of these drawings lies on its plate, and how the animal moves                                             |
-| `flags.json`         | `then`: old flags with years, file, maker, licence, link. `arms`: coats of arms. `money`: currencies                    |
-| `paintings.json`     | by country and slot: file, description, width, height. A fifth value 2 means painted by code, without it by an AI model |
-| `days.json`          | "A day with coffee": time zone, position, stops of the day, how many places are open at each half hour                  |
-| `look-around.json`   | corrected wording and the objects for the scenes "Look around"                                                          |
-| `cafe-fronts.json`   | building style of cafés and houses by age                                                                               |
-| `festivals.json`     | festivals by month                                                                                                      |
-| `journal.json`       | varieties, processing, trade and flavours for the journal                                                               |
-| `soil.json`          | soil groups and which one a region has                                                                                  |
-| `tools.json`         | which countries use a tool                                                                                              |
-| `subregions.json`    | continent and subregion                                                                                                 |
+`world.json` holds under `c` a short entry for every country: `n` its name, `page` the address of its reading page
+(`guide/<page>/`), `r` the continent, `g` whether coffee grows there, `lat`, `lon` and `km` its place and size, `lead` one
+sentence, `rit` and `dish` the local way, `clues` for the games, `k` how much there is of each kind, `pts` its regions.
+`order` is the order of the countries. **A `page` never changes,** because other websites link to it.
+
+| File                 | Content                                                                                                                           |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `emblems.json`       | names of landmark, animal, plant and craft border                                                                                 |
+| `emblem-frames.json` | where the ink of these drawings lies on its plate, and how the animal moves                                                       |
+| `flags.json`         | `then`: old flags with years, file, maker, licence, link. `arms`: coats of arms. `noarms`: why there is none. `money`: currencies |
+| `paintings.json`     | by country and slot: file, description, width, height. A fifth value 2 means painted by code, without it by an AI model           |
+| `days.json`          | "A day with coffee": time zone, position, stops of the day, how many places are open at each half hour                            |
+| `look-around.json`   | corrected wording and the objects for the scenes "Look around"                                                                    |
+| `cafe-fronts.json`   | building style of cafés and houses by age                                                                                         |
+| `festivals.json`     | festivals by month                                                                                                                |
+| `journal.json`       | varieties, processing, trade and flavours for the journal                                                                         |
+| `soil.json`          | soil groups and which one a region has                                                                                            |
+| `tools.json`         | which countries use a tool                                                                                                        |
+| `subregions.json`    | continent and subregion                                                                                                           |
 
 If you add a tool, festival or event, add it to the matching index as well (`tools.json`, `festivals.json`,
 `history/scenes.json`, `history/timeline.json`).
@@ -207,8 +217,8 @@ If you add a tool, festival or event, add it to the matching index as well (`too
 Two spaces per level, and a list or object stays on one line if it fits into 120 columns. UTF-8 with real characters, no
 `\u` codes. `relief/` and `farms/` are written without spaces, because nobody edits them by hand.
 
-A quick check for typing errors, from the root of the repository:
+Check for mistakes, from the root of the repository:
 
 ```bash
-python3 -c "import json,glob; [json.load(open(f, encoding='utf-8')) for f in glob.glob('data/**/*.json', recursive=True)]; print('all fine')"
+python3 tools/check.py
 ```
