@@ -50,15 +50,15 @@ const LIST = [
         'tree',
         'ESA WorldCover',
         'Forests and fields around the farms',
-        '© ESA WorldCover project 2021, contains modified Copernicus Sentinel data, CC BY 4.0',
+        '© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0',
         'https://esa-worldcover.org/',
       ],
-      ['soil', 'SoilGrids', 'The likely soil', 'ISRIC World Soil Information, CC BY 4.0', 'https://soilgrids.org/'],
+      ['soil', 'SoilGrids', 'The likely soil', '© ISRIC – World Soil Information, CC BY 4.0', 'https://soilgrids.org/'],
       [
         'rain',
         'NASA POWER',
         'Rain and warmth, month by month',
-        'NASA Langley Research Center',
+        'NASA Langley Research Center, POWER project',
         'https://power.larc.nasa.gov/',
       ],
     ],
@@ -69,19 +69,25 @@ const LIST = [
       [
         'photo',
         'Wikimedia Commons',
-        '976 photographs, the coats of arms and the old flags',
-        'Open licences. Each one names its maker',
+        '976 photographs, 667 old flags and 191 coats of arms',
+        'Open licences. Every maker is in the list of pictures below',
         'https://commons.wikimedia.org/',
       ],
       ['flag', 'country-flags', 'The flags of today', 'Public domain', 'https://github.com/hampusborgos/country-flags'],
-      ['brush', 'Paintings', '1,196 painted by the game itself, 659 by an AI model', 'Each one says so'],
+      ['brush', 'Paintings', '1,196 painted by the game itself, 659 by an AI model', 'CC BY-SA 4.0'],
     ],
   ],
   [
     'Made with',
     [
       ['cube', 'three.js', 'The scenes in 3D', 'MIT licence', 'https://threejs.org/'],
-      ['type', 'Vollkorn, Asap Condensed', 'The letters', 'SIL Open Font License', 'https://openfontlicense.org/'],
+      [
+        'type',
+        'Vollkorn, Asap Condensed',
+        'The letters, by Friedrich Althausen and Omnibus-Type',
+        'SIL Open Font License',
+        'https://openfontlicense.org/',
+      ],
     ],
   ],
 ];
@@ -99,6 +105,7 @@ const HEIGHTS = [
   'United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved',
   'United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey',
 ];
+const out = (u, t) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${t}</a>`;
 const svg = (k) =>
   `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
 
@@ -106,4 +113,4 @@ export const page = (
   x,
 ) => `<section class="modal crd" role="dialog" aria-modal="true" aria-label="Credits"><button class="x" data-do="close" aria-label="Close">${x}</button><h1>Credits</h1><p class="crd-in">Many people made what this atlas is built from. Every recipe, café and fact names its own source where it stands.</p>
 ${LIST.map(([h, L]) => `<h2>${h}</h2><ul>${L.map(([i, n, w, l, u]) => `<li><i>${svg(i)}</i><b>${u ? `<a href="${u}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>` : esc(n)}</b><span>${esc(w)}</span><small>${esc(l)}</small></li>`).join('')}</ul>`).join('')}
-<details class="more"><summary>Who measured the mountains</summary><div class="note">${HEIGHTS.map((t) => `<p>${esc(t)}.</p>`).join('')}</div></details><p class="note">All map data was simplified and redrawn for the game.</p><h2>Open source</h2><p class="crd-in">Anyone may read, copy and improve this atlas. Found a mistake, or a café that has closed? <a href="https://github.com/codewtirtha/coffee-atlas" target="_blank" rel="noopener noreferrer">Tell us on GitHub</a>.</p></section>`;
+<details class="more"><summary>Who measured the mountains</summary><div class="note">${HEIGHTS.map((t) => `<p>${esc(t)}.</p>`).join('')}</div></details><p class="note">All map data was simplified and redrawn for the game. Borrowed pictures were made smaller and, where needed, turned upright. <a href="guide/picture-credits/" target="_blank" rel="noopener">All pictures with maker and licence</a></p><h2>Use it yourself</h2><p class="crd-in">The code of this atlas is free under the ${out('https://github.com/codewtirtha/coffee-atlas/blob/main/LICENSE', 'MIT licence')}, its texts, drawings and paintings under ${out('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')}. ${out('https://github.com/codewtirtha/coffee-atlas/blob/main/LICENSING.md', 'How to credit it')}</p><h2>Open source</h2><p class="crd-in">Anyone may read, copy and improve this atlas. Found a mistake, or a café that has closed? ${out('https://github.com/codewtirtha/coffee-atlas/issues/new/choose', 'Tell us on GitHub')}.</p></section>`;

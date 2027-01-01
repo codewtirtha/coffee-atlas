@@ -87,8 +87,26 @@ export function open(d, k) {
 }
 const flagText = (d, n) =>
   `${R.text(n.emblem) ? `<p>${esc(R.text(n.emblem))}</p>` : '<p>The meaning of its colours was not recorded.</p>'}<div id="armsb"></div>${R.text(n.care) ? `<details class="more"><summary>Handled with respect</summary><div><p>${esc(R.text(n.care))}</p>${R.from(d, n.care)[0] ? H.src(R.from(d, n.care)[0]) : ''}</div></details>` : ''}`;
-const who = ([a, l, u]) =>
-  `${a ? `Drawn by ${esc(a.replace(/^(User|Benutzer):/i, ''))}. ` : ''}${esc(l || 'Public domain')}${u ? `. <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Original</a>` : ''}`;
+// where the text of a licence stands. Most of them ask for this link
+const LICENCE = {
+  CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
+  GFDL: 'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html',
+  'OGL-om 1.0': 'https://www.moheri.gov.om/userupload/Policy/Open%20Government%20Licence.pdf',
+  Attribution: 'https://commons.wikimedia.org/wiki/Template:Attribution_only_license',
+};
+const out = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`,
+  licence = (l) => {
+    const m = /^CC (BY(?:-SA)?) (\d\.\d)$/.exec(l),
+      u = m ? `https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/` : LICENCE[l];
+    return u ? out(u, l) : esc(l || 'Public domain');
+  },
+  drawn = (a) =>
+    !a || a === 'Unknown author'
+      ? 'Author unknown. '
+      : /^(Original|Unknown)/.test(a)
+        ? `${esc(a)}. `
+        : `Drawn by ${esc(a.replace(/^Several/, 'several'))}. `;
+const who = ([a, l, u]) => `${drawn(a)}${licence(l)}${u ? `. ${out(u, 'Original')}` : ''}`;
 async function older(d) {
   // the arms and the flags of earlier times come with who drew them
   const F = await S.flags(),

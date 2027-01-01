@@ -1,13 +1,13 @@
-# The pictures
+# The pictures of Coffee Atlas
 
 | Folder            | Content                                           | Format                                | Licence                                    |
 | ----------------- | ------------------------------------------------- | ------------------------------------- | ------------------------------------------ |
-| `paintings/ai/`   | 659 paintings made with an AI image model         | WebP, longest side up to 1,584 pixels | CC BY-SA 4.0, as far as rights exist       |
+| `paintings/ai/`   | 659 paintings made with an AI image model         | WebP, longest side up to 1,584 pixels | CC BY-SA 4.0                               |
 | `paintings/code/` | 1,196 paintings made by the game's own JavaScript | WebP, longest side up to 1,400 pixels | CC BY-SA 4.0                               |
 | `photos/`         | 976 photographs from Wikimedia Commons            | WebP, longest side up to 720 pixels   | each its own, in `photos.json`             |
-| `coats-of-arms/`  | 194 coats of arms                                 | WebP                                  | each its own, in `data/flags.json`         |
+| `coats-of-arms/`  | 191 coats of arms                                 | WebP                                  | each its own, in `data/flags.json`         |
 | `flags/`          | the flags of today                                | WebP, 640 pixels wide                 | public domain                              |
-| `flags/past/`     | 671 old flags                                     | WebP, 260 pixels wide                 | each its own, in `data/flags.json`         |
+| `flags/past/`     | 667 old flags                                     | WebP, 260 pixels wide                 | each its own, in `data/flags.json`         |
 | `hands/`          | hands and vessels for the scenes of customs       | WebP with transparency                | CC BY-SA 4.0                               |
 | `backgrounds/`    | the workshop behind the bench, wide and tall      | JPEG                                  | CC BY-SA 4.0                               |
 | `fonts/`          | Vollkorn and Asap Condensed                       | WOFF2                                 | SIL Open Font License, texts in the folder |
@@ -46,3 +46,9 @@ Each folder has a `photos.json`:
 
 Free licences ask for the maker, the licence and a link, and the game shows them with every picture. Without all three a
 photograph cannot be used here.
+
+## Who made what
+
+[LICENSING.md](../LICENSING.md) explains the licences. The files `photos/REUSE.toml`, `flags/past/REUSE.toml` and
+`coats-of-arms/REUSE.toml` list maker, licence and original of every borrowed picture for programs. They are written by
+`python3 tools/refresh.py` from `photos.json` and `data/flags.json`, so correct a credit there.
