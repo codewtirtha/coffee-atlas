@@ -1,5 +1,6 @@
 // The player's progress, kept in this browser only.
-const KEY = 'coffee-alchemy-1' + (/[?&]test\b/.test(location.search) ? '-test' : ''); // ?test keeps a separate save
+const TEST = /[?&]test\b/.test(location.search) ? '-test' : ''; // ?test keeps a separate save
+const KEY = 'coffee-atlas-1' + TEST;
 const blank = () => ({
   at: 'ET',
   km: 0,
@@ -27,8 +28,19 @@ const blank = () => ({
   cards: {},
   days: {},
 });
+// Until January 2027 the save lay under another name. Such a save moves here once, so that nobody has to start again.
+// It is known by its shape: other pages of the same site may keep things in this storage too.
+const moveIn = () => {
+  if (localStorage.getItem(KEY)) return;
+  const name = new RegExp(`^coffee-\\w+-1${TEST}$`),
+    old = Object.keys(localStorage).find((k) => name.test(k) && /"seals":\{/.test(localStorage.getItem(k)));
+  if (!old) return;
+  localStorage.setItem(KEY, localStorage.getItem(old));
+  localStorage.removeItem(old);
+};
 let s;
 try {
+  moveIn();
   s = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') };
 } catch {
   s = blank();
@@ -60,7 +72,7 @@ export const RANKS = [
   [800, 'Brewer'],
   [1400, 'Host'],
   [2400, 'Master of the Pot'],
-  [4200, 'Coffee Alchemist'],
+  [4200, 'Atlas Keeper'],
 ];
 export const rank = () => {
   let i = 0;
