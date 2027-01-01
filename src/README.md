@@ -141,14 +141,15 @@ If the player has moved on in the meantime, the counter `token` has changed and 
 
 ### `player/`: what belongs to the player
 
-| File         | What it does                                                      |
-| ------------ | ----------------------------------------------------------------- |
-| `bag.js`     | The coffee bag: everything found so far, with a kind word         |
-| `journal.js` | The leather book with twelve chapters, the team, the trade routes |
-| `ledger.js`  | Money, lots, skills and people of the expedition                  |
-| `tour.js`    | The guided tour                                                   |
-| `pilot.js`   | Its pilot, plane and badge                                        |
-| `credits.js` | The credits page                                                  |
+| File           | What it does                                                       |
+| -------------- | ------------------------------------------------------------------ |
+| `bag.js`       | The coffee bag: everything found so far, with a kind word          |
+| `journal.js`   | The leather book with twelve chapters, the team, the trade routes  |
+| `ledger.js`    | Money, lots, skills and people of the expedition                   |
+| `tour.js`      | The guided tour: its stops, the pilot's card and the pointing hand |
+| `tour-lock.js` | Locks everything that does not belong to the current stop          |
+| `pilot.js`     | Its pilot, plane and badge                                         |
+| `credits.js`   | The credits page                                                   |
 
 ## The engine
 

@@ -150,7 +150,8 @@ index.html ──▶ src/main.js ──▶ route()  reads location.hash
   in `store.js` handle them.
 - The third seal makes the passport stamp. Points: 10 per seal, 20 for brew, 25 for the stamp, 25 for all five seals.
 - Points decide the rank (`RANKS`). Farm, lab and money are a second circle: pick a lot, cup it, sell it, hire people.
-- The guided tour (`src/player/tour.js`) stages nothing. Each stop waits for a real action in the real game.
+- The guided tour (`src/player/tour.js`) stages nothing. Each stop waits for a real action in the real game. Until the
+  tour is over, only that action works: `tour-lock.js` keeps every other button, country, key and movement locked.
 
 ## Where things are
 
@@ -169,7 +170,7 @@ index.html ──▶ src/main.js ──▶ route()  reads location.hash
 | a page of the history book                       | `data/ages/<ISO>.json`; drawing in `src/history/`                            |
 | a landmark, animal, plant or border              | `src/art/landmarks.js`, `animals.js`, `flora.js`, `borders.js`               |
 | the look of buttons, cards, wood and paper       | `styles/base.css`, `styles/atlas.css`, `src/engine/skin.js`                  |
-| a stop of the guided tour                        | `STOPS` in `src/player/tour.js`                                              |
+| a stop of the guided tour                        | `STOPS` in `src/player/tour.js`; what stays locked: `tour-lock.js` beside it |
 | sounds                                           | `src/engine/audio.js`, `src/history/sounds.js`                               |
 | the text that search engines find on `/`         | `<head>` and `.startpage` in `index.html`                                    |
 | a reading page in `guide/`                       | `tools/guidebook/`, its look in `styles/guide.css`                           |
@@ -217,8 +218,9 @@ own goes into `LOCAL` in `src/brewing/instruments.js` and is named in `l`.
 **Add a photograph.** Put a WebP file (longest side 720 pixels) into `assets/photos/<ISO>/`, add an entry to its
 `photos.json`, and the country to `assets/photos/index.json` if it had none.
 
-**Add a stop to the tour.** Add an object to `STOPS`. The comment above it explains each field. Play the whole tour
-afterwards, with a mouse and at phone size.
+**Add a stop to the tour.** Add an object to `STOPS`. The comment above it explains each field. Name everything the
+player needs at this stop (`spot`, `free`, `press`, `drag`, `zoom`, `roll`), because all the rest stays locked. Play the
+whole tour afterwards, with a mouse and at phone size, and also press what should _not_ work.
 
 **Release** (maintainer). Push to `main`. After a few minutes, open the live site and check the screen you changed.
 Browsers may keep an old module for up to ten minutes.

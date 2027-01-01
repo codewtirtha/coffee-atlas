@@ -245,6 +245,8 @@ async function tour(ask) {
     count: W.order.length,
     farm: () => (cur?.iso === 'ET' ? farmOf(cur) : 0),
     mystery: () => later(mystery),
+    rest: Wild.rest,
+    sound: () => DO.sound($('.bar [data-do=sound]') || document.createElement('button')),
     state: () => ({
       screen,
       tab,

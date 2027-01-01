@@ -177,6 +177,12 @@ export const box = () => {
     b = at.btn.matches('.new,.call') ? 30 : 0;
   return [x, y - b, X, Y];
 };
+// during the guided tour it stays away: whoever sees it wants to run after it
+let asleep = false;
+export const rest = (on) => {
+  asleep = on;
+  if (at) Object.assign(at, { ph: 'wait', t: 0, seen: 0 });
+};
 export function leave() {
   turnNo++;
   at?.beast?.drop();
@@ -491,7 +497,7 @@ function tick(dt, t) {
     if (a.ph === 'wait') {
       b.up = 0;
       b.g.visible = false;
-      if (a.t > (a.seen ? (map ? 2.4 : 5) : a.first) && !(map && a.view.town)) {
+      if (!asleep && a.t > (a.seen ? (map ? 2.4 : 5) : a.first) && !(map && a.view.town)) {
         a.ph = 'up';
         a.t = 0;
         a.k = 0;

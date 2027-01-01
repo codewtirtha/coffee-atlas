@@ -2,18 +2,21 @@
 // the map to the first passport stamp.
 // Nothing here is staged. Every stop is a real action in the real game, so the seals and the stamp
 // belong to the player.
+// Meanwhile only the action of the stop works. Everything else is locked until the tour is over
+// (tour-lock.js).
 import { $, $$, esc, clamp, lerp, fmt, pointer, calm } from '../engine/core.js';
 import { store, save, seals } from '../engine/store.js';
 import { sfx } from '../engine/audio.js';
 import { hand } from '../art/hands.js';
 import { pic } from '../country/paintings.js';
 import { pilot, flyer, wings } from './pilot.js';
+import { lock, unlock, renew, tend } from './tour-lock.js';
 
 const HOME = 'ET'; // the tour is flown in Ethiopia
 const touch = matchMedia('(pointer: coarse)').matches,
   Tap = touch ? 'Tap' : 'Click',
   tap = Tap.toLowerCase();
-let H = null; // what main.js lends: go, name, ico, globe, cup, state(), stampSvg, farmOf, toast, over, mystery
+let H = null; // what main.js lends: go, name, ico, globe, cup, state(), stampSvg, toast, over, rest(), sound() and more
 
 // ================= the route =================
 const ICON = {
@@ -38,15 +41,18 @@ const WAY = [
 ];
 
 // ================= the stops =================
-// way   its place on the route line          say    what the pilot says (HTML)
-// spot  what to look at: an element, or a box on the map [left, top, right, bottom]
-// lit   what stays bright round the spot, if that is more than the spot itself      at  where the
-// card sits, if not beside the spot soft  the ring is shown, but the rest of the screen stays
-// bright and in use
-// free  what else may be used meanwhile (CSS selectors; '*' = everything)      next  the button of
-// a stop that only shows something here  is the player on the right screen?   enter  lead there
-// first  what happens when the stop begins done  has it happened? May name another stop to go to
+// way    its place on the route line      say    what the pilot says (HTML)
+// spot   what to look at: an element, or a box on the map [left, top, right, bottom]
+// first  what happens when the stop begins
+// done   has it happened? May name another stop to go to
 // yes    [seal, praise]
+// What the player may do has to be named here. All the rest is locked:
+// spot   may be pressed itself, unless the card has a button of its own (next)
+// free   more buttons: a selector, or a function that returns a list
+// press  things in the 3D view: 1 for all of them, or (x, y) => true
+// take   does the step when something is pressed in the bright box on the map, or where press says so
+// drag   the 3D view can be dragged       zoom   and brought closer
+// roll   a list that can be scrolled: a selector
 const on = (S, ...k) => k.includes(S.screen) && (S.screen === 'world' || S.iso === HOME);
 const world = { here: (S) => S.screen === 'world', enter: () => H.go('/world') },
   land = { here: (S) => on(S, 'country'), enter: () => H.go(`/${HOME}`) };
@@ -71,7 +77,7 @@ const STOPS = [
     title: 'Welcome aboard',
     next: 'Take off',
     say: () =>
-      `I fly the little red plane. <b>Three seals make a passport stamp</b>, ${store.stamps[HOME] ? 'and I show you how to earn them.' : 'and we earn your first one together.'} It takes about five minutes.`,
+      `I fly the little red plane. <b>Three seals make a passport stamp</b>, ${store.stamps[HOME] ? 'and I show you how to earn them.' : 'and we earn your first one together.'} It takes about five minutes. On the way, only what I show you can be ${touch ? 'tapped' : 'clicked'}.`,
     more: () =>
       `<div class="tr-goal"><i class="tr-seal">${ico('place')}</i><i class="tr-seal">${ico('tool')}</i><i class="tr-seal">${ico('brew')}</i><svg class="tr-to" viewBox="0 0 34 16" aria-hidden="true"><path d="M1 8h28M23 2l7 6-7 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tr-stamp"></span></div>`,
     first: async () => {
@@ -85,8 +91,8 @@ const STOPS = [
     way: 0,
     ...world,
     quiet: 1,
-    free: '#gl',
     drag: 1,
+    zoom: 1,
     title: 'Your map',
     say: () =>
       `<b>Drag the map</b> to look around. ${touch ? 'Two fingers bring it closer.' : 'Scroll to come closer.'}`,
@@ -108,6 +114,8 @@ const STOPS = [
     ...world,
     quiet: 1,
     free: `#labels [data-v=${HOME}]`,
+    press: (x, y) => H.globe.at(x, y) === HOME,
+    take: () => H.globe.onPick(HOME),
     title: 'Pick a country',
     say: () => `${fmt(H.count)} countries wait here. <b>${Tap} Ethiopia</b>, the home of coffee.`,
     first: () => {
@@ -157,7 +165,8 @@ const STOPS = [
     way: 2,
     ...land,
     title: 'Find a café',
-    free: '#labels button',
+    free: () => $$('#labels button').filter((e) => e.textContent === capital()?.name),
+    take: () => H.cup.onPick({ town: capital() }),
     say: () => `Each little house is a place to drink coffee. <b>${Tap} Addis Ababa</b>, the capital.`,
     first: () => {
       if (H.cup.town) H.cup.closeTown(true);
@@ -171,7 +180,13 @@ const STOPS = [
     ...land,
     slim: 1,
     at: (w, h, W, V) => (W > 860 ? [20, V - h - 20] : [(W - w) / 2, W > 700 ? V - h - 20 : 4]),
-    free: '#gl,#labels button,.tsign,.sheet .body [data-do]',
+    // "All places" leads back to the whole country: from there a town is the way to the next house
+    free: () => $$(`#body [data-do=place],#body [data-do=tab][data-v=places]${H.cup.town ? '' : ',#labels button'}`),
+    press: (x, y) => {
+      const p = H.cup.pick(x, y);
+      return !!(p?.place || (!H.cup.town && p?.town));
+    },
+    roll: '#body',
     slots: ['place', 3],
     say: () =>
       seen.size
@@ -214,7 +229,8 @@ const STOPS = [
     slim: 1,
     drag: 1,
     at: (w, h, W, V, bar) => [(W - w) / 2, W > 860 ? V - h - 24 : W > 700 ? bar + 12 : 4],
-    free: '#gl,.dot,.parts button,.side a',
+    free: '.dot,.parts button',
+    roll: '.side',
     title: '',
     say: () => `<b>Drag the pot</b> to turn it. ${Tap} a brass dot to learn about a part.`,
     first: () => {
@@ -266,7 +282,8 @@ const STOPS = [
     slim: 1,
     soft: 1,
     at: (w, h, W, V, bar) => (W > 700 ? [W - w - 20, bar + 14] : [(W - w) / 2, 4]),
-    free: '#gl,#tags button,#learn *',
+    free: '#tags button',
+    press: 1,
     spot: () => $('#bb .btn'),
     title: '',
     say: () => `Your table is laid. ${Tap} a tool to learn its name, then <b>start brewing.</b>`,
@@ -278,7 +295,9 @@ const STOPS = [
     here: (S) => on(S, 'brew', 'done'),
     enter: () => H.go(`/${HOME}/brew`),
     mini: 1,
-    free: '*',
+    free: '#bb button',
+    press: 1,
+    drag: 1,
     at: (w, h, W, V, bar) => [W - w - (W > 700 ? 20 : 6), shut || W > 700 ? bar + 10 : 4],
     first: () => {
       folded = false;
@@ -303,7 +322,6 @@ const STOPS = [
     lit: () => $('.slam'),
     soft: 1,
     hush: () => !$('.slam'),
-    free: '.slam *',
     first: () => {
       slam = 0;
       sfx.fly();
@@ -322,7 +340,6 @@ const STOPS = [
     here: (S) => on(S, 'done', 'brew'),
     title: 'So close',
     spot: () => $('[data-do=again]'),
-    free: '.done *',
     say: () =>
       `${store.last?.[2] ?? 0} points, and the seal needs 40. The first cup is always practice. <b>Brew again.</b>`,
     enter: () => next('pass'),
@@ -362,7 +379,6 @@ const STOPS = [
     here: () => true,
     next: 'Go on',
     title: 'Your passport',
-    free: '.modal .x',
     spot: () => $('.modal .stamps button') || $('.modal .stats'),
     say: () => {
       const n = Object.keys(store.stamps).length;
@@ -393,7 +409,7 @@ const STOPS = [
     mid: 1,
     fan: 1,
     title: 'You have earned your wings',
-    say: () => `You know all you need. <b>Where would you like to go?</b>`,
+    say: () => `From now on, the whole atlas is open to you. <b>Where would you like to go?</b>`,
     more: fan,
     first: () => {
       sfx.good();
@@ -452,9 +468,10 @@ function around(b, names) {
   return R.length ? [...q, 18] : [...b, (b[2] - b[0]) / 2];
 }
 // Addis Ababa on the relief map
+const capital = () => H.cup.towns?.find((t) => t.name === 'Addis Ababa') || H.cup.towns?.[0];
 function addis() {
   const c = H.cup,
-    t = c.towns?.find((t) => t.name === 'Addis Ababa') || c.towns?.[0];
+    t = capital();
   if (!t) return null;
   const [x, y, z] = c.screen(t.x, c.ground(t.x, t.z) + 0.1, t.z);
   if (z > 1) return null;
@@ -501,6 +518,8 @@ let box = null,
   sayNow = '',
   shut = false;
 export const active = () => running;
+// the stop that is open for the player. None before it has begun, or while the pilot asks something
+const shown = () => (stop?.begun && !asking ? stop : null);
 // main.js reports what the player does
 export const tell = (what, id) => {
   if (!running) return;
@@ -522,8 +541,18 @@ export function start(h, from, ask) {
   box.classList.add('away');
   document.body.append(box);
   document.body.classList.add('touring');
-  addEventListener('click', guard, true);
-  addEventListener('keydown', keys, true);
+  H.rest(true);
+  tone();
+  lock({
+    box,
+    now: () => (shown() && !praise && !box.classList.contains('away') ? stop : null),
+    shown,
+    state: () => H.state(),
+    hole: () => hole,
+    dialog: () => !!H.over.innerHTML,
+    wrong: () => praise || nudge(),
+    leave,
+  });
   last = performance.now();
   raf = requestAnimationFrame(frame);
   const i = BY[BACK[from] || from] ?? 0;
@@ -537,9 +566,9 @@ export function start(h, from, ask) {
 function end() {
   running = false;
   cancelAnimationFrame(raf);
-  removeEventListener('click', guard, true);
-  removeEventListener('keydown', keys, true);
-  document.body.classList.remove('touring', 'tr-quiet');
+  unlock();
+  H.rest(false);
+  document.body.classList.remove('touring', 'tr-quiet', 'tr-veil');
   box?.remove();
   stop = null;
   at = -1;
@@ -599,6 +628,7 @@ function skip() {
 function frame(t) {
   if (!running) return;
   raf = requestAnimationFrame(frame);
+  tend();
   const dt = Math.min(0.1, (t - last) / 1000);
   last = t;
   const S = H.state();
@@ -621,9 +651,7 @@ function frame(t) {
     clock = 0;
     stop.first?.();
     draw();
-    const e = stop.spot?.(S);
-    if (e?.scrollIntoView && e.closest('.body,.modal,.mgrid,.done'))
-      e.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
+    bring(stop.spot?.(S));
   }
   clock += dt;
   if (praise) {
@@ -658,27 +686,18 @@ function lost() {
   draw();
 }
 
-// clicks that would lead away from the tour do nothing but make the ring flash
-function guard(e) {
-  const t = e.target;
-  if (box.contains(t) || asking === 'lost' || stop.free === '*' || box.classList.contains('away') || !stop.begun)
-    return;
-  const b = t.closest?.('[data-do],[data-go],a[href],button,input');
-  if (!b) return;
-  const q = stop.spot?.(H.state());
-  if (!asking && !praise && ((q?.contains && (q.contains(b) || b.contains(q))) || (stop.free && b.matches(stop.free))))
-    return;
-  e.preventDefault();
-  e.stopImmediatePropagation();
-  nudge();
+// the player cannot scroll to a target, so it is brought into view
+const LIST = '.body,.modal,.mgrid,.done';
+function bring(e) {
+  if (e?.closest?.(LIST)) e.scrollIntoView({ block: 'center', behavior: calm ? 'auto' : 'smooth' });
 }
-function keys(e) {
-  if (e.key === 'Escape' && !H.over.innerHTML) {
-    e.preventDefault();
-    e.stopImmediatePropagation();
-    leave();
-  }
-}
+const gone = (e) => {
+  const p = e?.closest?.(LIST)?.getBoundingClientRect(),
+    r = p && e.getBoundingClientRect(),
+    y = p && (r.top + r.bottom) / 2;
+  return !!p && (y < p.top || y > p.bottom);
+};
+// a press on something else: the card shakes and the ring flashes
 function nudge() {
   for (const [e, k] of [
     [$('.tr-card', box), 'no'],
@@ -697,7 +716,7 @@ function build() {
   box.id = 'tour';
   box.setAttribute('aria-label', 'Guided tour');
   box.innerHTML = `<div class="tr-dim"></div><div class="tr-ring"></div><div class="tr-hand" aria-hidden="true"><div><i></i><svg viewBox="-20 -20 150 240" width="150" height="240">${F}</svg></div></div>
-  <div class="tr-card"><button class="tr-face" aria-label="Your pilot">${pilot()}</button><div class="tr-body"><div class="tr-say" aria-live="polite"></div><div class="tr-act"></div></div><button class="tr-x" data-t="leave" aria-label="Leave the tour" title="Leave the tour">${H.ico('x')}</button><div class="tr-foot"><ol class="tr-way">${WAY.map(([k, n]) => `<li title="${n}">${ico(k)}</li>`).join('')}<span class="tr-fly">${flyer}</span></ol><button class="tr-skip" data-t="skip">Skip this stop</button></div></div>`;
+  <div class="tr-card"><button class="tr-face" aria-label="Your pilot">${pilot()}</button><button class="tr-snd" data-t="sound" aria-label="Sound" title="Sound"></button><div class="tr-body"><div class="tr-say" aria-live="polite"></div><div class="tr-act"></div></div><button class="tr-x" data-t="leave" aria-label="Leave the tour" title="Leave the tour">${H.ico('x')}</button><div class="tr-foot"><ol class="tr-way">${WAY.map(([k, n]) => `<li title="${n}">${ico(k)}</li>`).join('')}<span class="tr-fly">${flyer}</span></ol><button class="tr-skip" data-t="skip">Skip this stop</button></div></div>`;
   box.addEventListener('click', (e) => {
     const b = e.target.closest('button');
     if (!b) {
@@ -709,6 +728,9 @@ function build() {
     if (t === 'leave') {
       sfx.tap();
       leave();
+    } else if (t === 'sound') {
+      H.sound();
+      tone();
     } else if (t === 'skip') skip();
     else if (t === 'next') {
       sfx.tap();
@@ -728,6 +750,11 @@ function build() {
       else H.go(h);
     }
   });
+}
+function tone() {
+  const b = $('.tr-snd', box);
+  b.innerHTML = H.ico(store.sound ? 'on' : 'off');
+  b.setAttribute('aria-pressed', store.sound);
 }
 function draw(same) {
   box.dataset.stop = asking || stop.id;
@@ -788,11 +815,12 @@ function draw(same) {
   $('.tr-way', box).style.setProperty('--k', (pos / (WAY.length - 1)).toFixed(4));
   $('.tr-way', box).setAttribute('aria-label', `Stop ${s.way + 1} of ${WAY.length}: ${WAY[s.way][1]}`);
   if (!same) {
+    if (!praise) renew();
     seatT = 0;
     c.classList.remove('in');
     void c.offsetWidth;
     c.classList.add('in');
-    $('[data-t=next],[data-t=on]', act)?.focus({ preventScroll: true });
+    $('[data-t=next],[data-t=on],.tr-fan button', act)?.focus({ preventScroll: true });
     if (praise) sfx.good();
   }
 }
@@ -842,6 +870,7 @@ function place(dt, S) {
   const veil = !!((T && !stop.soft) || ((stop.dim || asking === 'back') && !praise));
   dim.classList.toggle('on', veil);
   dim.classList.toggle('hold', veil);
+  document.body.classList.toggle('tr-veil', veil);
   box.classList.toggle('eye', !!T);
   const hk = hole ? [...hole.slice(0, 4), Math.min(hole[4], hole[2] / 2, hole[3] / 2)].map(half) : null,
     key = hk ? hk.join() + W + V : '';
@@ -857,6 +886,7 @@ function place(dt, S) {
   // window changes
   if ((seatT -= dt) <= 0) {
     seatT = 0.4;
+    if (T && gone(stop.spot(S))) bring(stop.spot(S));
     const p = seat(c.offsetWidth, c.offsetHeight, L, W, V),
       k = [...p, W, V];
     if (!seatAt || Math.hypot(p[0] - seatAt[0], p[1] - seatAt[1]) > 8 || k[2] !== seatAt[2] || k[3] !== seatAt[3]) {

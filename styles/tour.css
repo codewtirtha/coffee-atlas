@@ -169,6 +169,10 @@
   top: 0;
   width: min(468px, calc(100vw - 16px));
   padding: 17px 20px 12px 112px;
+  /* the portrait: left, top, size */
+  --fx: -12px;
+  --fy: -30px;
+  --fw: 112px;
   pointer-events: auto;
   background:
     var(--t-sheet, none) center/100% 100%,
@@ -202,10 +206,10 @@
 }
 .tr-face {
   position: absolute;
-  left: -12px;
-  top: -30px;
-  width: 112px;
-  height: 112px;
+  left: var(--fx);
+  top: var(--fy);
+  width: var(--fw);
+  height: var(--fw);
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -217,6 +221,43 @@
   display: block;
   width: 100%;
   height: 100%;
+}
+/* the switch for the sound sits on the rim of the portrait */
+.tr-snd {
+  --rim: 30px;
+  position: absolute;
+  left: calc(var(--fx) + var(--fw) * 0.146 - var(--rim) / 2);
+  top: calc(var(--fy) + var(--fw) * 0.854 - var(--rim) / 2);
+  width: var(--rim);
+  height: var(--rim);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #3a2010;
+  background: radial-gradient(circle at 36% 28%, #ffe9b4, #d6a75c 62%, #a8773a);
+  box-shadow:
+    0 0 0 1.5px #2a170b,
+    0 3px 6px #1a0c0470;
+  cursor: pointer;
+}
+.tr-snd::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
+}
+.tr-snd:hover {
+  filter: brightness(1.08);
+}
+.tr-snd[aria-pressed="false"] {
+  color: #7a5a34;
+  background: radial-gradient(circle at 36% 28%, #efe0bb, #cdb384);
+}
+.tr-snd svg {
+  width: 62%;
+  height: 62%;
 }
 .pl-scarf {
   transform-origin: 78px 98px;
@@ -476,12 +517,9 @@
 .tr-card.mid {
   width: min(560px, calc(100vw - 16px));
   padding: 26px 30px 16px 172px;
-}
-.tr-card.mid .tr-face {
-  width: 176px;
-  height: 176px;
-  left: -18px;
-  top: -26px;
+  --fx: -18px;
+  --fy: -26px;
+  --fw: 176px;
 }
 .tr-card.mid h2 {
   font-size: 33px;
@@ -576,12 +614,9 @@
 .tr-card.slim {
   width: min(548px, calc(100vw - 16px));
   padding: 13px 46px 9px 96px;
-}
-.tr-card.slim .tr-face {
-  width: 94px;
-  height: 94px;
-  left: -8px;
-  top: -10px;
+  --fx: -8px;
+  --fy: -10px;
+  --fw: 94px;
 }
 .tr-card.slim:not(.yay) .tr-body {
   display: flex;
@@ -607,13 +642,15 @@
   padding: 11px 44px 11px 82px;
   font-size: 16px;
   line-height: 1.3;
+  --fx: -4px;
+  --fy: -4px;
+  --fw: 76px;
 }
 .tr-card.mini .tr-face {
-  width: 76px;
-  height: 76px;
-  left: -4px;
-  top: -4px;
   cursor: pointer;
+}
+.tr-card.mini .tr-snd {
+  --rim: 26px;
 }
 .tr-card.mini .tr-foot {
   display: none;
@@ -631,14 +668,12 @@
   padding: 0;
   background: none;
   box-shadow: none;
-}
-.tr-card.mini.shut .tr-face {
-  width: 62px;
-  height: 62px;
-  left: 0;
-  top: 0;
+  --fx: 0px;
+  --fy: 0px;
+  --fw: 62px;
 }
 .tr-card.mini.shut .tr-body,
+.tr-card.mini.shut .tr-snd,
 .tr-card.mini.shut .tr-x {
   display: none;
 }
@@ -653,6 +688,7 @@
   text-align: center;
 }
 .tr-card.fan .tr-face,
+.tr-card.fan .tr-snd,
 .tr-card.fan .tr-foot {
   display: none;
 }
@@ -785,6 +821,34 @@
 .touring #cheer {
   display: none;
 }
+/* What does not belong to the stop is locked (tour-lock.js). Under the veil it is dark enough. Where
+   the screen stays bright, the locked buttons lose their colour. What is there to be read or looked
+   at keeps it: names on a map, the steps of the brewing, the name of the game, flags, photographs. */
+.touring:not(.tr-veil)
+  :is(button, a, input, select, summary, [data-do], [data-go]):is([inert], [inert] *):not(
+    #labels *,
+    .path *,
+    .logo,
+    .flagb,
+    .fr,
+    :is(button, a, [data-do], [data-go]) *
+  ),
+.touring #expo .exgo button[inert] {
+  filter: grayscale(0.6) sepia(0.3) brightness(0.85) contrast(0.75);
+  transition: filter 0.35s;
+}
+.touring svg[inert] {
+  pointer-events: none;
+}
+.touring #learn [data-go] {
+  display: none;
+}
+.tr-still #gl:not(.hot) {
+  cursor: default;
+}
+.tr-take #gl {
+  cursor: pointer;
+}
 /* while the pilot talks about the map, the panels on it step back */
 .tr-quiet .hubp,
 .tr-quiet .lens,
@@ -903,12 +967,12 @@
   }
   .tr-card {
     padding: 12px 14px 8px 86px;
+    --fx: -3px;
+    --fy: -8px;
+    --fw: 84px;
   }
-  .tr-face {
-    width: 84px;
-    height: 84px;
-    left: -3px;
-    top: -8px;
+  .tr-snd {
+    --rim: 27px;
   }
   .tr-card h2 {
     font-size: 20px;
@@ -932,15 +996,12 @@
   }
   .tr-card.slim {
     padding: 9px 40px 6px 74px;
+    --fx: -2px;
+    --fy: -4px;
+    --fw: 72px;
   }
   .tr-card.slim .tr-way {
     --n: 18px;
-  }
-  .tr-card.slim .tr-face {
-    width: 72px;
-    height: 72px;
-    left: -2px;
-    top: -4px;
   }
   .tr-card.slim .tr-foot {
     margin: 6px -28px 0 0;
@@ -970,12 +1031,9 @@
   .tr-card.mid {
     padding: 104px 20px 12px;
     text-align: center;
-  }
-  .tr-card.mid .tr-face {
-    width: 132px;
-    height: 132px;
-    left: calc(50% - 66px);
-    top: -40px;
+    --fx: calc(50% - 66px);
+    --fy: -40px;
+    --fw: 132px;
   }
   .tr-card.mid h2 {
     margin: 0 0 6px;
@@ -1014,17 +1072,17 @@
     padding: 7px 36px 7px 66px;
     font-size: 15px;
     line-height: 1.25;
+    --fx: -1px;
+    --fy: -2px;
+    --fw: 62px;
   }
-  .tr-card.mini .tr-face {
-    width: 62px;
-    height: 62px;
-    left: -1px;
-    top: -2px;
+  .tr-card.mini .tr-snd {
+    --rim: 24px;
   }
-  .tr-card.mini.shut,
-  .tr-card.mini.shut .tr-face {
+  .tr-card.mini.shut {
     width: 48px;
     height: 48px;
+    --fw: 48px;
   }
   .tr-card.fan {
     padding: 10px 12px 14px;

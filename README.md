@@ -147,7 +147,8 @@ Programs and AI assistants find an overview in [llms.txt](llms.txt) and all fact
 country's stamp into your passport. Points raise your rank from Green Bean to Atlas Keeper.
 
 **First flight.** Choose _Take the guided tour_ on the title page. In about five minutes it leads you through a real
-round of the game, up to your first stamp.
+round of the game, up to your first stamp. On the way only what the pilot shows you can be pressed, so you cannot get
+lost. You can leave the tour at any moment and go on with it later.
 
 ![The title page with the ticket for the guided tour](docs/images/title.jpg)
 
