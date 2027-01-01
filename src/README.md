@@ -1,4 +1,4 @@
-# The code
+# The code of Coffee Atlas
 
 81 JavaScript modules, loaded by the browser as they are. `main.js` is the entry point. It imports most of the game at
 once and fetches the rest when it is needed: the drawings of landmarks, animals, plants and borders, the customs and
@@ -189,7 +189,8 @@ result as an image.
 
 ## The saved game
 
-`store` in `engine/store.js` is one object in `localStorage` under `coffee-alchemy-1`. Its main fields:
+`store` in `engine/store.js` is one object in `localStorage` under `coffee-atlas-1`. A save from before January 2027,
+when the key had another name, moves there once. The main fields:
 
 | Field                                        | Content                                                      |
 | -------------------------------------------- | ------------------------------------------------------------ |

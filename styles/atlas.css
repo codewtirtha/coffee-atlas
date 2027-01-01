@@ -6581,8 +6581,13 @@ input[type="range"]::-webkit-slider-runnable-track {
   touch-action: none;
 }
 /* credits */
-.crdl {
+.title .foot {
+  display: flex;
+  gap: 26px;
   margin: 20px 0 0;
+}
+.crdl {
+  margin: 0;
   padding: 6px 2px;
   border: 0;
   background: none;
@@ -6663,7 +6668,7 @@ input[type="range"]::-webkit-slider-runnable-track {
   font-size: 14.5px;
 }
 @media (max-width: 560px) {
-  .crdl {
+  .title .foot {
     margin-top: 12px;
   }
   .crd h2 {

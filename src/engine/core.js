@@ -71,12 +71,15 @@ export const TYPE = {
 };
 
 export const canvas = $('#gl');
-export const renderer = new THREE.WebGLRenderer({
-  canvas,
-  antialias: true,
-  alpha: true,
-  powerPreference: 'high-performance',
-});
+export const renderer = (() => {
+  try {
+    return new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  } catch (e) {
+    // No WebGL: an old computer, or a search engine. The start page in index.html then shows its text and the way to the guide.
+    document.body.dataset.screen = 'plain';
+    throw e;
+  }
+})();
 renderer.toneMapping = THREE.NeutralToneMapping;
 renderer.toneMappingExposure = 1.05;
 renderer.shadowMap.enabled = true;

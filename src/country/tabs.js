@@ -214,7 +214,8 @@ export const TABS = {
     ${d.tonnes ? `<div class="tile wide">${sacks(clamp(Math.round(Math.log10(w.tn / 10) * 1.9), 1, 9))}<span><b class="num">${fmt(d.tonnes[0])} t</b><small>a year, number ${rk} in the world</small></span></div>` : ''}
     </div>${mini(d, H.W)}${news(d)}${gallery(d)}
     <h2>Earn the stamp</h2><p class="note">Any three of these five.</p><div class="goals">${Q.map(([k, t, n, g]) => `<button class="goal ${S.includes(k) ? 'won' : ''}" data-${g.length > 5 ? 'do="tab" data-v' : g === 'tools' ? 'do="tab" data-v' : 'go'}="${g.length > 5 || g === 'tools' ? g : `/${d.iso}/${g}`}">${t ? th(t) : k === 'place' ? shop(d.iso, d.places?.[0] || { n: d.name, t: 'cafe' }, w.lat, d.sub) : `<span class="bub">${esc(d.words?.[0]?.n || 'Coffee')}</span>`}<b>${esc(n)}</b><small>${S.includes(k) ? 'Earned' : k === 'place' && pl ? `${pl} so far` : k === 'brew' ? '+20 points' : '+10 points'}</small></button>`).join('')}</div>
-    <h2>Open a pack of facts</h2><p class="note">Every new card is worth 2 points.</p>${packs(d)}`;
+    <h2>Open a pack of facts</h2><p class="note">Every new card is worth 2 points.</p>${packs(d)}
+    <h2>All on one page</h2><p class="note">Everything about ${esc(the(d))}, to read, print or share.</p><p><a class="btn line sm" href="guide/${w.page}/" target="_blank" rel="noopener">Open the page</a></p>`;
     },
   ],
   beans: [

@@ -10,3 +10,9 @@ vendor/**                linguist-vendored
 src/art/hand-shapes.js   linguist-generated
 data/relief/*.json       linguist-generated -diff
 data/farms/*.json        linguist-generated -diff
+
+# Written by tools/refresh.py
+guide/**                 linguist-generated
+sitemap.xml              linguist-generated
+llms.txt                 linguist-generated
+assets/**/REUSE.toml     linguist-generated

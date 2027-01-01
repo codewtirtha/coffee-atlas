@@ -3,21 +3,26 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <title>Coffee Atlas: World Origin</title>
+    <title>Coffee Atlas: World Origin | Free coffee game and world map</title>
     <meta
       name="description"
-      content="Explore 197 countries through their coffee: beans, recipes, cafés, tools and traditional brewing, on an antique map with real terrain."
+      content="Play a free browser game about the coffee of 197 countries, or read the guide: recipes, beans, cafés, farms, brewing tools, customs and history, with sources."
     />
     <meta name="theme-color" content="#38241a" />
     <link rel="canonical" href="https://codewtirtha.github.io/coffee-atlas/" />
+    <meta name="robots" content="max-image-preview:large" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Coffee Atlas: World Origin" />
+    <meta property="og:site_name" content="Coffee Atlas: World Origin" />
+    <meta property="og:title" content="Coffee Atlas: World Origin, a free coffee game" />
     <meta
       property="og:description"
       content="An antique atlas you can play. Fly to 197 countries, visit their cafés and farms, and brew the local coffee by hand."
     />
     <meta property="og:url" content="https://codewtirtha.github.io/coffee-atlas/" />
     <meta property="og:image" content="https://codewtirtha.github.io/coffee-atlas/docs/images/world-map.jpg" />
+    <meta property="og:image:width" content="1600" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="The world map of Coffee Atlas, drawn like an old atlas" />
     <meta name="twitter:card" content="summary_large_image" />
     <link
       rel="icon"
@@ -41,17 +46,103 @@
           message.innerHTML =
             "A part of the game did not load.<br>" +
             (local ? "Check that serve.py is still running." : "Check your internet connection.") +
+            '<br>You can also <a href="guide/">read the guide</a>.' +
             '<br><button class="btn sm" style="margin-top:18px" onclick="sessionStorage.tries=0;location.reload()">Try again</button>';
       }
     </script>
     <link rel="preload" href="assets/fonts/vollkorn-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/asapc-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles/fonts.css" onerror="lost()" />
     <link rel="stylesheet" href="styles/base.css" onerror="lost()" />
     <link rel="stylesheet" href="styles/atlas.css" onerror="lost()" />
     <link rel="stylesheet" href="styles/features.css" onerror="lost()" />
     <link rel="stylesheet" href="styles/guest.css" onerror="lost()" />
     <link rel="stylesheet" href="styles/day.css" onerror="lost()" />
     <link rel="stylesheet" href="styles/tour.css" onerror="lost()" />
+    <noscript>
+      <style>
+        #load {
+          display: none;
+        }
+      </style>
+    </noscript>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://codewtirtha.github.io/coffee-atlas/#website",
+            "url": "https://codewtirtha.github.io/coffee-atlas/",
+            "name": "Coffee Atlas: World Origin",
+            "alternateName": "Coffee Atlas",
+            "inLanguage": "en",
+            "description": "A free browser game and an open guide to the coffee of 197 countries.",
+            "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Coffee Atlas",
+              "url": "https://codewtirtha.github.io/coffee-atlas/",
+              "sameAs": ["https://github.com/codewtirtha/coffee-atlas"]
+            }
+          },
+          {
+            "@type": ["VideoGame", "WebApplication"],
+            "@id": "https://codewtirtha.github.io/coffee-atlas/#game",
+            "url": "https://codewtirtha.github.io/coffee-atlas/",
+            "name": "Coffee Atlas: World Origin",
+            "description": "Fly over an antique map of the world, visit the cafés and coffee farms of 197 countries, brew the local drinks by hand, learn the customs and collect passport stamps.",
+            "image": [
+              "https://codewtirtha.github.io/coffee-atlas/docs/images/world-map.jpg",
+              "https://codewtirtha.github.io/coffee-atlas/docs/images/brewing.jpg",
+              "https://codewtirtha.github.io/coffee-atlas/docs/images/farm.jpg",
+              "https://codewtirtha.github.io/coffee-atlas/docs/images/history.jpg"
+            ],
+            "screenshot": "https://codewtirtha.github.io/coffee-atlas/docs/images/country.jpg",
+            "genre": ["Educational game", "Exploration game", "Simulation game"],
+            "playMode": "SinglePlayer",
+            "gamePlatform": "Web browser",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "JavaScript and WebGL",
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "isFamilyFriendly": true,
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "USD"
+            },
+            "about": [
+              {
+                "@type": "Thing",
+                "name": "Coffee",
+                "sameAs": "https://www.wikidata.org/wiki/Q8486"
+              },
+              {
+                "@type": "Thing",
+                "name": "Coffee culture",
+                "sameAs": "https://en.wikipedia.org/wiki/Coffee_culture"
+              }
+            ],
+            "keywords": [
+              "coffee game",
+              "coffee",
+              "coffee around the world",
+              "coffee recipes",
+              "coffee culture",
+              "coffee map",
+              "geography game",
+              "browser game"
+            ],
+            "license": "https://github.com/codewtirtha/coffee-atlas/blob/main/LICENSING.md",
+            "isPartOf": {
+              "@id": "https://codewtirtha.github.io/coffee-atlas/#website"
+            }
+          }
+        ]
+      }
+    </script>
     <script type="importmap">
       { "imports": { "three": "./vendor/three/three.module.js" } }
     </script>
@@ -66,7 +157,115 @@
     <div id="labels"></div>
     <div id="tip" aria-hidden="true"></div>
     <div id="learn" role="tooltip"></div>
-    <main id="ui"></main>
+    <main id="ui">
+      <!-- What search engines see, and browsers without WebGL or JavaScript. The game puts its own screens here. -->
+      <article class="startpage">
+        <header>
+          <h1>Coffee Atlas: World Origin</h1>
+          <p>A free browser game and an open guide to the coffee of 197 countries</p>
+        </header>
+        <p class="need" data-nosnippet>
+          The game needs a browser with JavaScript and WebGL, and here one of them is missing. Everything it knows is
+          also there to read.
+        </p>
+        <p><a class="open" href="guide/">Read the coffee guide</a></p>
+        <h2>The game</h2>
+        <p>
+          Fly across an antique map of the world and land in 197 countries. Walk through coffee farms, pick and taste
+          the harvest, look into cafés, pick up a jebena, a cezve or a phin and brew the local coffee by hand. Be a
+          guest and learn the customs, turn the pages of a pop-up book through a thousand years of coffee history, and
+          collect a stamp from every country in your passport. It is free, without an account and without advertising.
+        </p>
+        <h2>The guide</h2>
+        <ul>
+          <li>
+            <a href="guide/recipes/">Coffee recipes</a>: more than 1,200 drinks, from Turkish coffee to Vietnamese egg
+            coffee, with ingredients and steps
+          </li>
+          <li>
+            <a href="guide/varieties/">Coffee beans</a>: Geisha, Bourbon, Typica, arabica and robusta, and how washed,
+            natural and honey coffees differ
+          </li>
+          <li>
+            <a href="guide/growing-regions/">Growing regions</a>: where coffee grows, how high, when it is picked and
+            how it tastes
+          </li>
+          <li>
+            <a href="guide/cafes/">Historic cafés</a>: the oldest coffee houses you can still visit, and the best coffee
+            cities
+          </li>
+          <li>
+            <a href="guide/tools/">Coffee makers</a>: cezve, jebena, dallah, phin, coffee sock, moka pot, V60 and how
+            people use them
+          </li>
+          <li>
+            <a href="guide/customs/">Coffee customs</a>: how to be a good guest, when to tip and what not to order after
+            noon
+          </li>
+          <li>
+            <a href="guide/history/">History of coffee</a>: who discovered it, where the first coffeehouse was and how
+            it went round the world
+          </li>
+          <li><a href="guide/phrases/">How to order a coffee</a>: “a coffee, please” in every country</li>
+          <li>
+            <a href="guide/coffee-words/">Coffee dictionary</a>: what cortado, piccolo, long black and café Touba mean
+          </li>
+          <li><a href="guide/numbers/">Coffee in numbers</a>: which country grows, sells and drinks the most</li>
+          <li><a href="guide/coffee-prices/">Coffee prices</a>: what a cup costs around the world</li>
+          <li><a href="guide/festivals/">Coffee festivals</a>: fairs and championships, month by month</li>
+          <li><a href="guide/museums-and-farms/">Museums and farms</a>: coffee museums, and farms that let you in</li>
+        </ul>
+        <h2>Coffee by country</h2>
+        <ul class="lands">
+          <li><a href="guide/ethiopia/">Ethiopia</a></li>
+          <li><a href="guide/yemen/">Yemen</a></li>
+          <li><a href="guide/turkiye/">Türkiye</a></li>
+          <li><a href="guide/italy/">Italy</a></li>
+          <li><a href="guide/france/">France</a></li>
+          <li><a href="guide/austria/">Austria</a></li>
+          <li><a href="guide/vietnam/">Vietnam</a></li>
+          <li><a href="guide/india/">India</a></li>
+          <li><a href="guide/indonesia/">Indonesia</a></li>
+          <li><a href="guide/japan/">Japan</a></li>
+          <li><a href="guide/brazil/">Brazil</a></li>
+          <li><a href="guide/colombia/">Colombia</a></li>
+          <li><a href="guide/costa-rica/">Costa Rica</a></li>
+          <li><a href="guide/panama/">Panama</a></li>
+          <li><a href="guide/guatemala/">Guatemala</a></li>
+          <li><a href="guide/mexico/">Mexico</a></li>
+          <li><a href="guide/cuba/">Cuba</a></li>
+          <li><a href="guide/jamaica/">Jamaica</a></li>
+          <li><a href="guide/kenya/">Kenya</a></li>
+          <li><a href="guide/rwanda/">Rwanda</a></li>
+          <li><a href="guide/uganda/">Uganda</a></li>
+          <li><a href="guide/united-states/">United States</a></li>
+          <li><a href="guide/united-kingdom/">United Kingdom</a></li>
+          <li><a href="guide/ireland/">Ireland</a></li>
+          <li><a href="guide/sweden/">Sweden</a></li>
+          <li><a href="guide/finland/">Finland</a></li>
+          <li><a href="guide/norway/">Norway</a></li>
+          <li><a href="guide/greece/">Greece</a></li>
+          <li><a href="guide/portugal/">Portugal</a></li>
+          <li><a href="guide/spain/">Spain</a></li>
+          <li><a href="guide/germany/">Germany</a></li>
+          <li><a href="guide/australia/">Australia</a></li>
+          <li><a href="guide/new-zealand/">New Zealand</a></li>
+          <li><a href="guide/saudi-arabia/">Saudi Arabia</a></li>
+          <li><a href="guide/lebanon/">Lebanon</a></li>
+          <li><a href="guide/morocco/">Morocco</a></li>
+          <li><a href="guide/egypt/">Egypt</a></li>
+          <li><a href="guide/south-korea/">South Korea</a></li>
+          <li><a href="guide/philippines/">Philippines</a></li>
+          <li><a href="guide/malaysia/">Malaysia</a></li>
+          <li><a href="guide/#countries">All 197 countries</a></li>
+        </ul>
+        <h2>An open project</h2>
+        <p>
+          The facts name their sources, the texts are free to use and the code is open. Do you know a café, a recipe or
+          a custom from your country? <a href="https://github.com/codewtirtha/coffee-atlas">Help us on GitHub</a>.
+        </p>
+      </article>
+    </main>
     <div id="over"></div>
     <div id="veil" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <div id="cheer" role="status"></div>
@@ -97,7 +296,6 @@
       <h1>Coffee Atlas</h1>
       <p id="loadmsg">Opening the atlas</p>
     </div>
-    <noscript><p style="padding: 2rem">Coffee Atlas needs JavaScript and WebGL to draw the globe.</p></noscript>
     <script type="module" src="src/main.js" onerror="lost()"></script>
   </body>
 </html>
